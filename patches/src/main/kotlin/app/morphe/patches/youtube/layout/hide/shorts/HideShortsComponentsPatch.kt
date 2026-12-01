@@ -73,9 +73,6 @@ private val hideShortsComponentsResourcePatch = patch {
     )
 
     execute {
-        val hideShortsAppShortcut by hideShortsAppShortcutOption
-        val hideShortsWidget by hideShortsWidgetOption
-
         PreferenceScreen.addShortsPlayerPreferences(
 
                 // Shorts player components.
@@ -127,37 +124,20 @@ private val hideShortsComponentsResourcePatch = patch {
 
             )
 
-        PreferenceScreen.SHORTS.addPreferences(
-            PreferenceCategory(
-                titleKey = "morphe_hide_shorts_category_title",
-                preferences = setOf(
-                    SwitchPreference("morphe_hide_shorts_channel"),
-                    SwitchPreference("morphe_hide_shorts_home"),
-                    SwitchPreference("morphe_hide_shorts_notifications"),
-                    SwitchPreference("morphe_hide_shorts_search"),
-                    SwitchPreference("morphe_hide_shorts_subscriptions"),
-                    SwitchPreference("morphe_hide_shorts_video_description"),
-                    SwitchPreference("morphe_hide_shorts_history")
-                )
-            ),
-
-        )
+        // Flyboy Patches: the Shorts surface toggles (home, search, channel, etc.) are not shown.
+        // Their defaults are permanently on in the extension Settings.
 
         // Verify the file has the expected node, even if the patch option is off.
         resourceXml("res/xml/main_shortcuts.xml").use { shortcuts ->
             val shortsItem = shortcuts.elementByAttribute("android:shortcutId", "shorts-shortcut")
 
-            if (hideShortsAppShortcut == true) {
-                shortsItem.remove()
-            }
+            shortsItem.remove()
         }
 
         resourceXml("res/layout/appwidget_two_rows.xml").use { widget ->
             val shortsItem = widget.elementByAttribute("android:id", "@id/button_shorts_container")
 
-            if (hideShortsWidget == true) {
-                shortsItem.remove()
-            }
+            shortsItem.remove()
         }
     }
 }
@@ -179,9 +159,6 @@ val hideShortsComponentsPatch = patch(
     )
 
     compatibleWith(COMPATIBILITY_YOUTUBE)
-
-    hideShortsAppShortcutOption()
-    hideShortsWidgetOption()
 
     execute {
         addLithoFilter(EXTENSION_FILTER)
