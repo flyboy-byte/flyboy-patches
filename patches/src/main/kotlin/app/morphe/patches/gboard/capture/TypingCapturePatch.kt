@@ -9,9 +9,33 @@ package app.morphe.patches.gboard.capture
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.patch
+import app.morphe.patcher.patch.resourceXml
 import app.morphe.patches.gboard.capture.Constants.COMPATIBILITY_GBOARD
 
 private const val EXTENSION_CLASS = "Lapp/morphe/extension/gboard/capture/TypingCapture;"
+private const val SETTINGS_ACTIVITY = "app.morphe.extension.gboard.capture.CaptureSettingsActivity"
+
+/** Registers the capture settings screen as its own launcher entry, so it needs no Gboard UI hooks. */
+private val captureSettingsManifestPatch = patch {
+    execute {
+        resourceXml("AndroidManifest.xml").use { manifest ->
+            manifest.elements("application").first().appendChild("activity") {
+                setAttribute("android:name", SETTINGS_ACTIVITY)
+                setAttribute("android:label", "Typing capture")
+                setAttribute("android:exported", "true")
+                setAttribute("android:theme", "@android:style/Theme.DeviceDefault")
+                appendChild("intent-filter") {
+                    appendChild("action") {
+                        setAttribute("android:name", "android.intent.action.MAIN")
+                    }
+                    appendChild("category") {
+                        setAttribute("android:name", "android.intent.category.LAUNCHER")
+                    }
+                }
+            }
+        }
+    }
+}
 
 /**
  * Each hook is one static call at method entry that passes only parameter registers (p0 = this),
@@ -26,10 +50,13 @@ val typingCapturePatch = patch(
     description = "Logs masked typing statistics (touch positions, word length and shape, " +
         "kept or changed by autocorrect, deletes) to the app's private storage. Skips password, " +
         "email, URL, number, name, address and incognito fields. Nothing leaves the phone; " +
-        "logs are deleted after 7 days.",
+        "logs are deleted after 7 days. Adds a \"Typing capture\" app icon with Export to Downloads, " +
+        "Pause and Delete controls.",
     default = false,
 ) {
     compatibleWith(COMPATIBILITY_GBOARD)
+
+    dependsOn(captureSettingsManifestPatch)
 
     extendWith("extensions/gboard.mpe")
 

@@ -1,0 +1,155 @@
+package app.morphe.extension.gboard.capture;
+
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.content.DialogInterface;
+import android.graphics.Typeface;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.view.View;
+import android.widget.Button;
+import android.widget.CompoundButton;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.Switch;
+import android.widget.TextView;
+import android.widget.Toast;
+
+import java.io.File;
+
+/**
+ * Typing capture settings, shown as its own icon next to the patched keyboard's launcher icon.
+ * Plain framework views only, so it needs no AndroidX or resource files.
+ */
+public class CaptureSettingsActivity extends Activity {
+    private TextView stats;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setTitle("Typing capture");
+        int pad = dp(16);
+
+        LinearLayout root = new LinearLayout(this);
+        root.setOrientation(LinearLayout.VERTICAL);
+        root.setPadding(pad, pad, pad, pad);
+
+        TextView intro = new TextView(this);
+        intro.setText("Logs masked typing statistics on this phone only: word length and case shape, "
+                + "whether autocorrect kept or changed a word, deletes, and touch positions. It skips "
+                + "password, email, URL, number, name, address and incognito fields. Logs are deleted "
+                + "after 7 days.");
+        root.addView(intro);
+
+        stats = new TextView(this);
+        stats.setTypeface(Typeface.MONOSPACE);
+        stats.setPadding(0, pad, 0, pad);
+        root.addView(stats);
+
+        final Switch paused = new Switch(this);
+        paused.setText("Pause capture");
+        paused.setChecked(CapturePrefs.paused(this));
+        paused.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton b, boolean checked) {
+                CapturePrefs.setPaused(CaptureSettingsActivity.this, checked);
+            }
+        });
+        root.addView(paused);
+
+        Switch auto = new Switch(this);
+        auto.setText("Also export automatically once an hour");
+        auto.setChecked(CapturePrefs.autoExport(this));
+        auto.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton b, boolean checked) {
+                CapturePrefs.setAutoExport(CaptureSettingsActivity.this, checked);
+            }
+        });
+        root.addView(auto);
+
+        Button export = new Button(this);
+        export.setText("Export to Downloads now");
+        export.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) { exportNow(); }
+        });
+        root.addView(export);
+
+        Button wipe = new Button(this);
+        wipe.setText("Delete all captured data");
+        wipe.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) { confirmWipe(); }
+        });
+        root.addView(wipe);
+
+        TextView where = new TextView(this);
+        where.setText("Exports go to Downloads/gboard-capture/ as gboard-capture-YYYYMMDD.txt.");
+        where.setPadding(0, pad, 0, 0);
+        root.addView(where);
+
+        ScrollView scroll = new ScrollView(this);
+        scroll.addView(root);
+        setContentView(scroll);
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        refresh();
+    }
+
+    private File logDir() {
+        return new File(getFilesDir(), "capture");
+    }
+
+    private void refresh() {
+        stats.setText(CaptureStats.summarize(logDir()));
+    }
+
+    private void exportNow() {
+        final Handler ui = new Handler(Looper.getMainLooper());
+        new Thread(new Runnable() {
+            @Override
+            public void run() {
+                String msg;
+                try {
+                    int n = CaptureExport.exportNow(CaptureSettingsActivity.this, logDir());
+                    msg = n == 0 ? "Nothing to export yet."
+                            : "Exported " + n + " file(s) to Downloads/gboard-capture/";
+                } catch (Throwable t) {
+                    msg = "Export failed: " + t.getClass().getSimpleName();
+                }
+                final String shown = msg;
+                ui.post(new Runnable() {
+                    @Override
+                    public void run() {
+                        Toast.makeText(CaptureSettingsActivity.this, shown, Toast.LENGTH_LONG).show();
+                    }
+                });
+            }
+        }, "capture-export-now").start();
+    }
+
+    private void confirmWipe() {
+        new AlertDialog.Builder(this)
+                .setTitle("Delete all captured data?")
+                .setMessage("This deletes the logs on this phone and the exported copies in Downloads/gboard-capture/.")
+                .setNegativeButton("Cancel", null)
+                .setPositiveButton("Delete", new DialogInterface.OnClickListener() {
+                    @Override
+                    public void onClick(DialogInterface d, int which) {
+                        TypingCapture.wipe(CaptureSettingsActivity.this, logDir());
+                        refresh();
+                        Toast.makeText(CaptureSettingsActivity.this, "Deleted", Toast.LENGTH_SHORT).show();
+                    }
+                })
+                .show();
+    }
+
+    private int dp(int v) {
+        return Math.round(v * getResources().getDisplayMetrics().density);
+    }
+}
