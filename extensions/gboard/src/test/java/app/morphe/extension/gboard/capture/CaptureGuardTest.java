@@ -1,0 +1,71 @@
+package app.morphe.extension.gboard.capture;
+
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.assertTrue;
+
+import java.io.File;
+import java.nio.file.Files;
+import org.junit.Test;
+
+public class CaptureGuardTest {
+    private static final int TEXT = 1;
+
+    @Test
+    public void allowsOrdinaryTextFields() {
+        assertTrue(CaptureGuard.allowField(TEXT, 0));
+        assertTrue(CaptureGuard.allowField(TEXT | 0x4000 | 0x8000, 0));
+        assertTrue(CaptureGuard.allowField(TEXT | 0x40, 0)); // short message
+    }
+
+    @Test
+    public void skipsSensitiveFields() {
+        int[] variations = {0x80, 0x90, 0xe0, 0x20, 0xd0, 0x30, 0x10, 0x60, 0x70};
+        for (int v : variations) assertFalse("variation " + v, CaptureGuard.allowField(TEXT | v, 0));
+        assertFalse(CaptureGuard.allowField(2, 0));         // number
+        assertFalse(CaptureGuard.allowField(2 | 0x10, 0));  // number password
+        assertFalse(CaptureGuard.allowField(3, 0));         // phone
+        assertFalse(CaptureGuard.allowField(4, 0));         // date/time
+    }
+
+    @Test
+    public void skipsIncognitoFields() {
+        assertFalse(CaptureGuard.allowField(TEXT, 0x1000000));
+    }
+
+    @Test
+    public void masksWords() {
+        assertEquals("Aaaaa", CaptureGuard.shape("Hello"));
+        assertEquals("aa_a", CaptureGuard.shape("it's"));
+        assertEquals("nnn", CaptureGuard.shape("123"));
+    }
+
+    @Test
+    public void findsTrailingWordAndOutcome() {
+        assertEquals("hello", CaptureGuard.trailingWord("say hello "));
+        assertEquals("don't", CaptureGuard.trailingWord("I don't,"));
+        assertEquals("", CaptureGuard.trailingWord("  "));
+        assertEquals("kept", CaptureGuard.outcome("teh", "teh"));
+        assertEquals("changed", CaptureGuard.outcome("teh", "the"));
+        assertEquals("none", CaptureGuard.outcome("teh", ""));
+        assertEquals("abandoned", CaptureGuard.endKind(1, 0, "a", "prev"));
+        assertEquals("kept", CaptureGuard.endKind(3, 4, "teh", "teh"));
+        assertEquals("changed", CaptureGuard.endKind(3, 4, "teh", "the"));
+    }
+
+    @Test
+    public void logPurgesOldFilesAndWipes() throws Exception {
+        File dir = new File(Files.createTempDirectory("capcheck").toFile(), "capture");
+        CaptureLog log = new CaptureLog(dir, 7);
+        long now = System.currentTimeMillis();
+        log.event(now, "commit", "outcome", "kept", "typedLen", 5);
+        log.event(now - 10L * 86_400_000L, "commit", "outcome", "old");
+        assertEquals(2, dir.listFiles().length);
+        assertEquals(1, log.purgeOld(now));
+        assertEquals(1, dir.listFiles().length);
+        String line = Files.readAllLines(dir.listFiles()[0].toPath()).get(0);
+        assertEquals("{\"t\":" + now + ",\"e\":\"commit\",\"outcome\":\"kept\",\"typedLen\":5}", line);
+        log.wipe();
+        assertEquals(0, dir.listFiles().length);
+    }
+}
