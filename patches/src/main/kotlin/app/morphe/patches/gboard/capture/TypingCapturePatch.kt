@@ -23,7 +23,7 @@ private val captureSettingsManifestPatch = patch {
                 setAttribute("android:name", SETTINGS_ACTIVITY)
                 setAttribute("android:label", "Typing capture")
                 setAttribute("android:exported", "true")
-                setAttribute("android:theme", "@android:style/Theme.DeviceDefault")
+                setAttribute("android:theme", "@android:style/Theme.DeviceDefault.NoActionBar")
                 appendChild("intent-filter") {
                     appendChild("action") {
                         setAttribute("android:name", "android.intent.action.MAIN")

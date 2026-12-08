@@ -8,6 +8,7 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.view.View;
+import android.view.WindowInsets;
 import android.widget.Button;
 import android.widget.CompoundButton;
 import android.widget.LinearLayout;
@@ -29,11 +30,19 @@ public class CaptureSettingsActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setTitle("Typing capture");
-        int pad = dp(16);
+        final int pad = dp(16);
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setPadding(pad, pad, pad, pad);
+
+        // Android 15+ draws apps edge to edge; the manifest uses a no-action-bar theme, so this is the title.
+        TextView title = new TextView(this);
+        title.setText("Typing capture");
+        title.setTextSize(24);
+        title.setTypeface(Typeface.DEFAULT_BOLD);
+        title.setPadding(0, 0, 0, pad);
+        root.addView(title);
 
         TextView intro = new TextView(this);
         intro.setText("Logs masked typing statistics on this phone only: word length and case shape, "
@@ -92,6 +101,15 @@ public class CaptureSettingsActivity extends Activity {
 
         ScrollView scroll = new ScrollView(this);
         scroll.addView(root);
+        // Keep content clear of the status bar and navigation bar.
+        scroll.setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() {
+            @Override
+            @SuppressWarnings("deprecation")
+            public WindowInsets onApplyWindowInsets(View v, WindowInsets insets) {
+                v.setPadding(0, insets.getSystemWindowInsetTop(), 0, insets.getSystemWindowInsetBottom());
+                return insets;
+            }
+        });
         setContentView(scroll);
     }
 
