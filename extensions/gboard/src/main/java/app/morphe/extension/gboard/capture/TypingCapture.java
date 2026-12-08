@@ -1,6 +1,7 @@
 package app.morphe.extension.gboard.capture;
 
 import android.inputmethodservice.InputMethodService;
+import android.util.Log;
 import android.view.MotionEvent;
 import android.view.Window;
 import android.view.inputmethod.EditorInfo;
@@ -30,6 +31,8 @@ public final class TypingCapture {
 
     private static volatile CaptureLog log;
     private static volatile File logDir;
+    private static volatile File diagFile;
+    private static final String TAG = "TypingCapture";
     private static volatile boolean active;
     private static volatile Window hookedWindow;
     private static String composed = "";
@@ -39,7 +42,13 @@ public final class TypingCapture {
     /** From onStartInputView(EditorInfo, boolean): decide whether this field may be captured. */
     public static void onStartInputView(Object self, EditorInfo info, boolean restarting) {
         try {
-            if (!(self instanceof InputMethodService)) return;
+            CaptureDiag.starts++;
+            CaptureDiag.lastHookMs = now();
+            noteHookClass(self);
+            if (!(self instanceof InputMethodService)) {
+                flushDiag();
+                return;
+            }
             InputMethodService ime = (InputMethodService) self;
             if (log == null) {
                 logDir = new File(ime.getFilesDir(), "capture");
@@ -48,20 +57,45 @@ public final class TypingCapture {
             active = !CapturePrefs.paused(ime) && CaptureGuard.allowField(info.inputType, info.imeOptions);
             composed = "";
             if (active) {
+                CaptureDiag.fieldsAllowed++;
                 log.event(now(), "field", "pkg", info.packageName == null ? "" : info.packageName);
                 installTouchTap(ime);
             } else {
+                CaptureDiag.fieldsSkipped++;
                 log.event(now(), "skipped_field"); // no package, no type: nothing about the field
             }
+            Log.i(TAG, "start: captured=" + active + " lines=" + log.linesWritten);
         } catch (Throwable t) {
             active = false;
+            CaptureDiag.error("start", t);
+            Log.w(TAG, "start failed", t);
         }
+        flushDiag();
+    }
+
+    private static void noteHookClass(Object self) {
+        if (self == null) return;
+        CaptureDiag.hookClass = self.getClass().getName();
+        CaptureDiag.hookIsIme = self instanceof InputMethodService;
+        if (diagFile == null && self instanceof Context) {
+            File dir = ((Context) self).getFilesDir();
+            if (dir != null) diagFile = new File(dir, "capture-diag.txt");
+        }
+    }
+
+    private static void flushDiag() {
+        CaptureLog l = log;
+        CaptureDiag.flush(diagFile, l == null ? 0 : l.linesWritten, l == null ? null : l.lastError);
     }
 
     /** From onFinishInput(). */
     public static void onFinishInput(Object self) {
         active = false;
         composed = "";
+        CaptureDiag.finishes++;
+        CaptureDiag.lastHookMs = now();
+        noteHookClass(self);
+        flushDiag();
         try {
             // Hourly mirror of the logs into Downloads/gboard-capture/ (see CaptureExport).
             if (self instanceof Context && logDir != null && CapturePrefs.autoExport((Context) self)) {
@@ -75,9 +109,12 @@ public final class TypingCapture {
     public static void onUpdateSelection(Object self, int oldSS, int oldSE,
                                          int newSS, int newSE, int candS, int candE) {
         try {
+            CaptureDiag.selections++;
+            CaptureDiag.lastHookMs = now();
             if (!(self instanceof InputMethodService)) return;
             InputMethodService ime = (InputMethodService) self;
             if (!active || log == null) return;
+            CaptureDiag.selectionsCaptured++;
             long t = now();
             if (candS >= 0 && candE > candS) {
                 String text = read(ime, newSE - candS, candE - newSE);
@@ -100,14 +137,16 @@ public final class TypingCapture {
                 if (d == -1) log.event(t, "delete", "n", 1);
                 else if (d < -1 || d > 1) log.event(t, "cursor_jump", "delta", d);
             }
-        } catch (Throwable ignored) {
+        } catch (Throwable e) {
             // never break typing
+            CaptureDiag.error("selection", e);
         }
     }
 
     /** Called with every touch that reaches the keyboard window. Never consumes it. */
     static void onTouch(MotionEvent ev) {
         try {
+            CaptureDiag.touches++;
             if (!active || log == null) return;
             int a = ev.getActionMasked();
             // POINTER_DOWN/UP matter: two-thumb typing overlaps touches, and the second thumb
@@ -119,7 +158,8 @@ public final class TypingCapture {
                 log.event(now(), "touch", "a", a, "x", Math.round(ev.getX(i)),
                         "y", Math.round(ev.getY(i)));
             }
-        } catch (Throwable ignored) {
+        } catch (Throwable e) {
+            CaptureDiag.error("touch", e);
         }
     }
 

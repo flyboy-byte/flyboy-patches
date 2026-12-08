@@ -46,7 +46,7 @@ jobs:
           D=extensions/gboard/src
           P=app/morphe/extension/gboard/capture
           javac -cp "/tmp/t/lib/*" -d /tmp/t/out \
-            $D/main/java/$P/CaptureGuard.java $D/main/java/$P/CaptureLog.java $D/main/java/$P/CaptureStats.java $D/test/java/$P/CaptureGuardTest.java
+            $D/main/java/$P/CaptureGuard.java $D/main/java/$P/CaptureLog.java $D/main/java/$P/CaptureStats.java $D/main/java/$P/CaptureDiag.java $D/test/java/$P/CaptureGuardTest.java
           java -cp "/tmp/t/out:/tmp/t/lib/*" org.junit.runner.JUnitCore app.morphe.extension.gboard.capture.CaptureGuardTest
 
       - name: Upload bundle

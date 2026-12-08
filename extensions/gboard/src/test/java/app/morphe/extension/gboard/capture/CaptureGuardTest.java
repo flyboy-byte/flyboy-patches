@@ -94,4 +94,29 @@ public class CaptureGuardTest {
         assertTrue(s, s.contains("Touches: 1"));
         assertTrue(s, s.contains("Sensitive fields skipped: 1"));
     }
+
+    @Test
+    public void diagnosticsRoundTrip() throws Exception {
+        File f = new File(Files.createTempDirectory("capdiag").toFile(), "capture-diag.txt");
+        assertTrue(CaptureDiag.read(f).startsWith("No keyboard activity recorded yet."));
+        CaptureDiag.starts = 2;
+        CaptureDiag.hookClass = "Lphr";
+        CaptureDiag.hookIsIme = true;
+        CaptureDiag.flush(f, 42, null);
+        String s = CaptureDiag.read(f);
+        assertTrue(s, s.contains("start 2,"));
+        assertTrue(s, s.contains("hooked class Lphr (keyboard service)"));
+        assertTrue(s, s.contains("Log lines written: 42"));
+        assertTrue(s, s.contains("Last error: none"));
+    }
+
+    @Test
+    public void logCountsLinesWritten() throws Exception {
+        File dir = new File(Files.createTempDirectory("capcount").toFile(), "capture");
+        CaptureLog log = new CaptureLog(dir, 7);
+        log.event(System.currentTimeMillis(), "test");
+        log.event(System.currentTimeMillis(), "test");
+        assertEquals(2L, log.linesWritten);
+        assertTrue(CaptureStats.summarize(dir), CaptureStats.summarize(dir).contains("Test lines: 2"));
+    }
 }
