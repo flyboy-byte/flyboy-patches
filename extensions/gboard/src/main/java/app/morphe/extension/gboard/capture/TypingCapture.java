@@ -1,0 +1,160 @@
+package app.morphe.extension.gboard.capture;
+
+import android.inputmethodservice.InputMethodService;
+import android.view.MotionEvent;
+import android.view.Window;
+import android.view.inputmethod.EditorInfo;
+import android.view.inputmethod.InputConnection;
+
+import java.io.File;
+import java.lang.reflect.InvocationHandler;
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
+import java.lang.reflect.Proxy;
+
+/**
+ * Entry points called from patched bytecode. Every entry point swallows all errors: a capture bug
+ * must never crash or slow the keyboard.
+ *
+ * What is recorded (all masked; see {@link CaptureGuard}): per touch, x/y/time/action; per word,
+ * its length, its case shape and whether Gboard kept or changed it; deletes; cursor jumps; and
+ * the app package. Raw text is kept only in memory, only for the word being composed, and is
+ * never written unless {@link #CAPTURE_TEXT} is switched on.
+ */
+public final class TypingCapture {
+    /** Off. Flipping this is the opt-in for storing real words. */
+    static final boolean CAPTURE_TEXT = false;
+    static final int RETENTION_DAYS = 7;
+
+    private static volatile CaptureLog log;
+    private static volatile boolean active;
+    private static volatile Window hookedWindow;
+    private static String composed = "";
+
+    private TypingCapture() {}
+
+    /** From onStartInputView(EditorInfo, boolean): decide whether this field may be captured. */
+    public static void onStartInputView(Object self, EditorInfo info, boolean restarting) {
+        try {
+            if (!(self instanceof InputMethodService)) return;
+            InputMethodService ime = (InputMethodService) self;
+            if (log == null) {
+                log = new CaptureLog(new File(ime.getFilesDir(), "capture"), RETENTION_DAYS);
+            }
+            active = CaptureGuard.allowField(info.inputType, info.imeOptions);
+            composed = "";
+            if (active) {
+                log.event(now(), "field", "pkg", info.packageName == null ? "" : info.packageName);
+                installTouchTap(ime);
+            } else {
+                log.event(now(), "skipped_field"); // no package, no type: nothing about the field
+            }
+        } catch (Throwable t) {
+            active = false;
+        }
+    }
+
+    /** From onFinishInput(). */
+    public static void onFinishInput(Object self) {
+        active = false;
+        composed = "";
+    }
+
+    /** From onUpdateSelection(oldSelStart, oldSelEnd, newSelStart, newSelEnd, candStart, candEnd). */
+    public static void onUpdateSelection(Object self, int oldSS, int oldSE,
+                                         int newSS, int newSE, int candS, int candE) {
+        try {
+            if (!(self instanceof InputMethodService)) return;
+            InputMethodService ime = (InputMethodService) self;
+            if (!active || log == null) return;
+            long t = now();
+            if (candS >= 0 && candE > candS) {
+                String text = read(ime, newSE - candS, candE - newSE);
+                String word = text == null ? "" : text;
+                log.event(t, "compose", "len", candE - candS, "shape", CaptureGuard.shape(word),
+                        "prevLen", composed.length());
+                composed = word;
+            } else if (!composed.isEmpty()) {
+                String tail = read(ime, composed.length() + 4, 0);
+                String committed = tail == null ? "" : CaptureGuard.trailingWord(tail);
+                log.event(t, "commit", "outcome",
+                        CaptureGuard.endKind(oldSS, newSS, composed, committed),
+                        "typedLen", composed.length(), "finalLen", committed.length(),
+                        "typedShape", CaptureGuard.shape(composed),
+                        "finalShape", CaptureGuard.shape(committed));
+                if (CAPTURE_TEXT) log.event(t, "text", "typed", composed, "final", committed);
+                composed = "";
+            } else if (oldSS == oldSE && newSS == newSE) {
+                int d = newSS - oldSS;
+                if (d == -1) log.event(t, "delete", "n", 1);
+                else if (d < -1 || d > 1) log.event(t, "cursor_jump", "delta", d);
+            }
+        } catch (Throwable ignored) {
+            // never break typing
+        }
+    }
+
+    /** Called with every touch that reaches the keyboard window. Never consumes it. */
+    static void onTouch(MotionEvent ev) {
+        try {
+            if (!active || log == null) return;
+            int a = ev.getActionMasked();
+            // POINTER_DOWN/UP matter: two-thumb typing overlaps touches, and the second thumb
+            // arrives as a pointer event with its own index.
+            if (a == MotionEvent.ACTION_DOWN || a == MotionEvent.ACTION_UP
+                    || a == MotionEvent.ACTION_CANCEL || a == MotionEvent.ACTION_POINTER_DOWN
+                    || a == MotionEvent.ACTION_POINTER_UP) {
+                int i = ev.getActionIndex();
+                log.event(now(), "touch", "a", a, "x", Math.round(ev.getX(i)),
+                        "y", Math.round(ev.getY(i)));
+            }
+        } catch (Throwable ignored) {
+        }
+    }
+
+    /** Wipe all captured data (wire this to a settings button in the next stage). */
+    public static void wipe() {
+        CaptureLog l = log;
+        if (l != null) l.wipe();
+    }
+
+    private static String read(InputMethodService ime, int before, int after) {
+        InputConnection ic = ime.getCurrentInputConnection();
+        if (ic == null || before < 0) return null;
+        CharSequence b = ic.getTextBeforeCursor(before, 0);
+        CharSequence a = after > 0 ? ic.getTextAfterCursor(after, 0) : "";
+        return (b == null ? "" : b.toString()) + (a == null ? "" : a.toString());
+    }
+
+    /**
+     * Sees touches by wrapping the keyboard window's callback, so no Gboard key class is needed.
+     * Wraps once per window and passes everything through unchanged.
+     */
+    private static void installTouchTap(InputMethodService ime) {
+        Window w = ime.getWindow() == null ? null : ime.getWindow().getWindow();
+        if (w == null || w == hookedWindow) return;
+        final Window.Callback original = w.getCallback();
+        if (original == null) return;
+        w.setCallback((Window.Callback) Proxy.newProxyInstance(
+                Window.Callback.class.getClassLoader(), new Class<?>[]{Window.Callback.class},
+                new InvocationHandler() {
+                    @Override
+                    public Object invoke(Object proxy, Method m, Object[] args) throws Throwable {
+                        if (m.getName().equals("dispatchTouchEvent") && args != null
+                                && args.length == 1 && args[0] instanceof MotionEvent) {
+                            onTouch((MotionEvent) args[0]);
+                        }
+                        try {
+                            return m.invoke(original, args);
+                        } catch (InvocationTargetException e) {
+                            throw e.getCause();
+                        }
+                    }
+                }));
+        hookedWindow = w;
+    }
+
+    private static long now() {
+        return System.currentTimeMillis();
+    }
+}
