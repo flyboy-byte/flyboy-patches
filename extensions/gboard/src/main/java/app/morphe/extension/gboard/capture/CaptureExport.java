@@ -57,6 +57,15 @@ final class CaptureExport {
         }
     }
 
+    /** Export every log now, on the calling thread. Returns how many log files were exported. */
+    static int exportNow(Context ctx, File logDir) throws Exception {
+        exportAll(ctx, logDir);
+        int n = 0;
+        File[] files = logDir.listFiles();
+        if (files != null) for (File f : files) if (CaptureLog.exportName(f.getName()) != null) n++;
+        return n;
+    }
+
     /** Delete every exported file this app made. */
     static void deleteAll(Context ctx) {
         try {

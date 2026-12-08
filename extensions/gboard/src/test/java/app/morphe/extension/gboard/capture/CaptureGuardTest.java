@@ -75,4 +75,23 @@ public class CaptureGuardTest {
         assertTrue(CaptureLog.exportName("notes.txt") == null);
         assertTrue(CaptureLog.exportName(null) == null);
     }
+
+    @Test
+    public void summarizesLogs() throws Exception {
+        File dir = new File(Files.createTempDirectory("capstats").toFile(), "capture");
+        assertEquals("No data captured yet.", CaptureStats.summarize(dir));
+        CaptureLog log = new CaptureLog(dir, 7);
+        long now = System.currentTimeMillis();
+        log.event(now, "commit", "outcome", "kept");
+        log.event(now, "commit", "outcome", "changed");
+        log.event(now, "commit", "outcome", "abandoned");
+        log.event(now, "delete", "n", 1);
+        log.event(now, "touch", "a", 0);
+        log.event(now, "skipped_field");
+        String s = CaptureStats.summarize(dir);
+        assertTrue(s, s.contains("Words finished: 3 (kept 1, changed by autocorrect 1, abandoned 1)"));
+        assertTrue(s, s.contains("Single deletes: 1"));
+        assertTrue(s, s.contains("Touches: 1"));
+        assertTrue(s, s.contains("Sensitive fields skipped: 1"));
+    }
 }

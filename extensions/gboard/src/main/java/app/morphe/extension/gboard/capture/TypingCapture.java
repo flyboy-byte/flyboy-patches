@@ -45,7 +45,7 @@ public final class TypingCapture {
                 logDir = new File(ime.getFilesDir(), "capture");
                 log = new CaptureLog(logDir, RETENTION_DAYS);
             }
-            active = CaptureGuard.allowField(info.inputType, info.imeOptions);
+            active = !CapturePrefs.paused(ime) && CaptureGuard.allowField(info.inputType, info.imeOptions);
             composed = "";
             if (active) {
                 log.event(now(), "field", "pkg", info.packageName == null ? "" : info.packageName);
@@ -64,7 +64,7 @@ public final class TypingCapture {
         composed = "";
         try {
             // Hourly mirror of the logs into Downloads/gboard-capture/ (see CaptureExport).
-            if (self instanceof Context && logDir != null) {
+            if (self instanceof Context && logDir != null && CapturePrefs.autoExport((Context) self)) {
                 CaptureExport.maybeExport((Context) self, logDir, now());
             }
         } catch (Throwable ignored) {
@@ -123,10 +123,12 @@ public final class TypingCapture {
         }
     }
 
-    /** Wipe all captured data (wire this to a settings button in the next stage). */
-    public static void wipe() {
+    /** Wipe all captured data: the private logs and the exported copies. Used by the settings screen. */
+    static void wipe(Context ctx, File dir) {
         CaptureLog l = log;
         if (l != null) l.wipe();
+        else new CaptureLog(dir, RETENTION_DAYS).wipe();
+        CaptureExport.deleteAll(ctx);
     }
 
     private static String read(InputMethodService ime, int before, int after) {
