@@ -87,6 +87,12 @@ public final class CaptureLog {
         return removed;
     }
 
+    /** "cap-20261208.jsonl" -> "gboard-capture-20261208.txt" (a .txt so file apps open it); null if not a log file. */
+    public static String exportName(String logFileName) {
+        if (logFileName == null || !logFileName.startsWith("cap-") || !logFileName.endsWith(".jsonl")) return null;
+        return "gboard-capture-" + logFileName.substring(4, logFileName.length() - 6) + ".txt";
+    }
+
     private static String day(long ms) {
         SimpleDateFormat f = new SimpleDateFormat("yyyyMMdd", Locale.US);
         f.setTimeZone(TimeZone.getDefault());

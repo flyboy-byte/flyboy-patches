@@ -6,6 +6,8 @@ import android.view.Window;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 
+import android.content.Context;
+
 import java.io.File;
 import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.InvocationTargetException;
@@ -27,6 +29,7 @@ public final class TypingCapture {
     static final int RETENTION_DAYS = 7;
 
     private static volatile CaptureLog log;
+    private static volatile File logDir;
     private static volatile boolean active;
     private static volatile Window hookedWindow;
     private static String composed = "";
@@ -39,7 +42,8 @@ public final class TypingCapture {
             if (!(self instanceof InputMethodService)) return;
             InputMethodService ime = (InputMethodService) self;
             if (log == null) {
-                log = new CaptureLog(new File(ime.getFilesDir(), "capture"), RETENTION_DAYS);
+                logDir = new File(ime.getFilesDir(), "capture");
+                log = new CaptureLog(logDir, RETENTION_DAYS);
             }
             active = CaptureGuard.allowField(info.inputType, info.imeOptions);
             composed = "";
@@ -58,6 +62,13 @@ public final class TypingCapture {
     public static void onFinishInput(Object self) {
         active = false;
         composed = "";
+        try {
+            // Hourly mirror of the logs into Downloads/gboard-capture/ (see CaptureExport).
+            if (self instanceof Context && logDir != null) {
+                CaptureExport.maybeExport((Context) self, logDir, now());
+            }
+        } catch (Throwable ignored) {
+        }
     }
 
     /** From onUpdateSelection(oldSelStart, oldSelEnd, newSelStart, newSelEnd, candStart, candEnd). */

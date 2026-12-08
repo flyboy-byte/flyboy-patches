@@ -23,7 +23,7 @@ you distribute, and the "Morphe" name and logos may not be used for this fork.
 ## Gboard typing capture (prototype)
 Pin Gboard `18.5.4.993608717-release-arm64-v8a` (original APK from a source you trust). Select
 **Typing capture (local)** together with **Clone app** so the patched copy installs beside Play Gboard.
-The log is in the clone's private storage (`files/capture/cap-YYYYMMDD.jsonl`), is deleted after 7 days,
+The log is in the clone's private storage (`files/capture/cap-YYYYMMDD.jsonl`), is deleted after 7 days (and mirrored hourly to `Downloads/gboard-capture/` as `gboard-capture-YYYYMMDD.txt` so you can share it; those copies are pruned with it),
 skips password, email, URL, number, name, address and incognito fields, and stores word length and
 case shape rather than the words. Only use it on a phone whose owner knows it is running.
 Status: not yet built or run on a device. Design notes: flyboy-byte/tokalot `tools/gboard-capture-mod/`.

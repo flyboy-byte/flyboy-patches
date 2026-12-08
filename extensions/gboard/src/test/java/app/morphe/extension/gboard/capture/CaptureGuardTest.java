@@ -68,4 +68,11 @@ public class CaptureGuardTest {
         log.wipe();
         assertEquals(0, dir.listFiles().length);
     }
+
+    @Test
+    public void mapsLogNamesToExportNames() {
+        assertEquals("gboard-capture-20261208.txt", CaptureLog.exportName("cap-20261208.jsonl"));
+        assertTrue(CaptureLog.exportName("notes.txt") == null);
+        assertTrue(CaptureLog.exportName(null) == null);
+    }
 }

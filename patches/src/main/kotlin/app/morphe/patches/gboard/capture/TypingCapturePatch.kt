@@ -26,7 +26,7 @@ val typingCapturePatch = patch(
     description = "Logs masked typing statistics (touch positions, word length and shape, " +
         "kept or changed by autocorrect, deletes) to the app's private storage. Skips password, " +
         "email, URL, number, name, address and incognito fields. Nothing leaves the phone; " +
-        "logs are deleted after 7 days.",
+        "logs are deleted after 7 days. Once an hour the log is also copied to Downloads/gboard-capture/.",
     default = false,
 ) {
     compatibleWith(COMPATIBILITY_GBOARD)
