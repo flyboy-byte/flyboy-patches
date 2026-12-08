@@ -8,6 +8,7 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.view.View;
+import android.view.WindowInsets;
 import android.widget.Button;
 import android.widget.CompoundButton;
 import android.widget.LinearLayout;
@@ -24,16 +25,25 @@ import java.io.File;
  */
 public class CaptureSettingsActivity extends Activity {
     private TextView stats;
+    private TextView diag;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setTitle("Typing capture");
-        int pad = dp(16);
+        final int pad = dp(16);
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setPadding(pad, pad, pad, pad);
+
+        // Android 15+ draws apps edge to edge; the manifest uses a no-action-bar theme, so this is the title.
+        TextView title = new TextView(this);
+        title.setText("Typing capture");
+        title.setTextSize(24);
+        title.setTypeface(Typeface.DEFAULT_BOLD);
+        title.setPadding(0, 0, 0, pad);
+        root.addView(title);
 
         TextView intro = new TextView(this);
         intro.setText("Logs masked typing statistics on this phone only: word length and case shape, "
@@ -85,6 +95,41 @@ public class CaptureSettingsActivity extends Activity {
         });
         root.addView(wipe);
 
+        TextView diagTitle = new TextView(this);
+        diagTitle.setText("Diagnostics");
+        diagTitle.setTypeface(Typeface.DEFAULT_BOLD);
+        diagTitle.setPadding(0, pad, 0, 0);
+        root.addView(diagTitle);
+
+        diag = new TextView(this);
+        diag.setTypeface(Typeface.MONOSPACE);
+        diag.setTextSize(12);
+        root.addView(diag);
+
+        Button test = new Button(this);
+        test.setText("Write a test line (checks storage)");
+        test.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                CaptureLog l = new CaptureLog(logDir(), TypingCapture.RETENTION_DAYS);
+                l.event(System.currentTimeMillis(), "test");
+                l.close();
+                refresh();
+                Toast.makeText(CaptureSettingsActivity.this,
+                        l.linesWritten == 1 ? "Test line written and read back" : "Write failed: " + l.lastError,
+                        Toast.LENGTH_LONG).show();
+            }
+        });
+        root.addView(test);
+
+        Button reload = new Button(this);
+        reload.setText("Refresh");
+        reload.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) { refresh(); }
+        });
+        root.addView(reload);
+
         TextView where = new TextView(this);
         where.setText("Exports go to Downloads/gboard-capture/ as gboard-capture-YYYYMMDD.txt.");
         where.setPadding(0, pad, 0, 0);
@@ -92,6 +137,15 @@ public class CaptureSettingsActivity extends Activity {
 
         ScrollView scroll = new ScrollView(this);
         scroll.addView(root);
+        // Keep content clear of the status bar and navigation bar.
+        scroll.setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() {
+            @Override
+            @SuppressWarnings("deprecation")
+            public WindowInsets onApplyWindowInsets(View v, WindowInsets insets) {
+                v.setPadding(0, insets.getSystemWindowInsetTop(), 0, insets.getSystemWindowInsetBottom());
+                return insets;
+            }
+        });
         setContentView(scroll);
     }
 
@@ -107,6 +161,7 @@ public class CaptureSettingsActivity extends Activity {
 
     private void refresh() {
         stats.setText(CaptureStats.summarize(logDir()));
+        diag.setText(CaptureDiag.read(new File(getFilesDir(), "capture-diag.txt")));
     }
 
     private void exportNow() {

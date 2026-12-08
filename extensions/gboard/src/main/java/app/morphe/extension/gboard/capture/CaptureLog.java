@@ -20,6 +20,10 @@ public final class CaptureLog {
     private final File dir;
     private final int retentionDays;
     private BufferedWriter out;
+    /** Lines successfully written since this object was created (diagnostics). */
+    public volatile long linesWritten;
+    /** Last write failure, or null (diagnostics). */
+    public volatile String lastError;
     private String openDay;
 
     public CaptureLog(File dir, int retentionDays) {
@@ -51,8 +55,10 @@ public final class CaptureLog {
             }
             out.write(sb.append("}\n").toString());
             out.flush();
-        } catch (IOException ignored) {
-            // Logging must never break typing.
+            linesWritten++;
+        } catch (IOException e) {
+            // Logging must never break typing; keep the reason for the diagnostics panel.
+            lastError = "log write: " + e;
         }
     }
 
