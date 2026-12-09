@@ -63,7 +63,9 @@ public class WordTrackerTest {
         w.fieldStarted(0);
         long t = type(5000, "", "teh");
         w.onCursorMove(t + 150, 1, "the ");
-        assertEquals("commit[outcome, changed, kind, fix, via, sep, typedLen, 3, len, 3, ed, 2, gap, 100-199]", last("commit"));
+        assertNull("held until the next move", last("commit"));
+        w.onCursorMove(t + 300, 1, "the a");
+        assertEquals("commit[outcome, changed, kind, fix, via, sep, typedLen, 3, len, 3, ed, 2, gap, 100-199, undone, false]", last("commit"));
     }
 
     @Test
@@ -71,7 +73,8 @@ public class WordTrackerTest {
         w.fieldStarted(0);
         long t = type(5000, "", "hel");
         w.onCursorMove(t + 150, 3, "hello ");
-        assertEquals("commit[outcome, changed, kind, completion, via, pick_sep, typedLen, 3, len, 5, ed, 2, gap, 100-199]", last("commit"));
+        w.fieldEnded(t + 1000);
+        assertEquals("commit[outcome, changed, kind, completion, via, pick_sep, typedLen, 3, len, 5, ed, 2, gap, 100-199, undone, false]", last("commit"));
         assertEquals("", w.typed());
     }
 
@@ -157,6 +160,9 @@ public class WordTrackerTest {
         w.onCursorMove(t + 150, 1, "the ");
         w.onCursorMove(t + 600, -1, "teh");
         assertEquals("autocorrect_undo[len, 3, ed, 2]", last("autocorrect_undo"));
+        assertTrue(last("commit"), last("commit").endsWith("undone, true]"));
+        // The commit is written before the undo event.
+        assertTrue(events.indexOf(last("commit")) < events.indexOf(last("autocorrect_undo")));
         assertEquals("undo[typed, teh, result, the]", samples.get(samples.size() - 1));
         assertEquals("teh", w.typed());
     }
