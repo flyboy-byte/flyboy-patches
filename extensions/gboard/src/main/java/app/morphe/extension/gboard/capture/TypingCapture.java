@@ -54,7 +54,10 @@ public final class TypingCapture {
                 logDir = new File(ime.getFilesDir(), "capture");
                 log = new CaptureLog(logDir, RETENTION_DAYS);
             }
-            active = !CapturePrefs.paused(ime) && CaptureGuard.allowField(info.inputType, info.imeOptions);
+            boolean paused = CapturePrefs.paused(ime);
+            String reason = paused ? "skipped: capture paused" : CaptureGuard.reason(info.inputType, info.imeOptions);
+            CaptureDiag.lastField = reason;
+            active = "captured".equals(reason);
             composed = "";
             if (active) {
                 CaptureDiag.fieldsAllowed++;

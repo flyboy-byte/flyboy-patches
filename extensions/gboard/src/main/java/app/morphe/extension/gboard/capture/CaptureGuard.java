@@ -30,21 +30,33 @@ public final class CaptureGuard {
      * and fields whose app asked for incognito (the no-personalized-learning flag).
      */
     public static boolean allowField(int inputType, int imeOptions) {
-        if ((imeOptions & IME_FLAG_NO_PERSONALIZED_LEARNING) != 0) return false;
-        if ((inputType & CLASS_MASK) != CLASS_TEXT) return false;
+        return "captured".equals(reason(inputType, imeOptions));
+    }
+
+    /** Why a field is captured or skipped, for the diagnostics panel. Never includes field content. */
+    public static String reason(int inputType, int imeOptions) {
+        if ((imeOptions & IME_FLAG_NO_PERSONALIZED_LEARNING) != 0) return "skipped: app asked for incognito";
+        int cls = inputType & CLASS_MASK;
+        if (cls != CLASS_TEXT) {
+            switch (cls) {
+                case 0: return "skipped: no input type (raw editor)";
+                case 2: return "skipped: number field";
+                case 3: return "skipped: phone field";
+                case 4: return "skipped: date/time field";
+                default: return "skipped: not a text field (class " + cls + ")";
+            }
+        }
         switch (inputType & VARIATION_MASK) {
-            case VAR_URI:
+            case VAR_URI: return "skipped: URL field";
             case VAR_EMAIL_ADDRESS:
-            case VAR_EMAIL_SUBJECT:
-            case VAR_PERSON_NAME:
-            case VAR_POSTAL_ADDRESS:
+            case VAR_WEB_EMAIL_ADDRESS: return "skipped: email field";
+            case VAR_EMAIL_SUBJECT: return "skipped: email subject";
+            case VAR_PERSON_NAME: return "skipped: name field";
+            case VAR_POSTAL_ADDRESS: return "skipped: address field";
             case VAR_PASSWORD:
             case VAR_VISIBLE_PASSWORD:
-            case VAR_WEB_EMAIL_ADDRESS:
-            case VAR_WEB_PASSWORD:
-                return false;
-            default:
-                return true;
+            case VAR_WEB_PASSWORD: return "skipped: password field";
+            default: return "captured";
         }
     }
 

@@ -8,11 +8,16 @@
 package app.morphe.patches.gboard.capture
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
+import app.morphe.patcher.patch.classDefByOrNull
+import app.morphe.patcher.patch.classDefForEach
+import app.morphe.patcher.patch.mutableClassDefBy
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.patch.resourceXml
+import java.util.logging.Logger
 import app.morphe.patches.gboard.capture.Constants.COMPATIBILITY_GBOARD
 
 private const val EXTENSION_CLASS = "Lapp/morphe/extension/gboard/capture/TypingCapture;"
+private const val INPUT_METHOD_SERVICE = "Landroid/inputmethodservice/InputMethodService;"
 private const val SETTINGS_ACTIVITY = "app.morphe.extension.gboard.capture.CaptureSettingsActivity"
 
 /** Registers the capture settings screen as its own launcher entry, so it needs no Gboard UI hooks. */
@@ -42,7 +47,7 @@ private val captureSettingsManifestPatch = patch {
  * so no scratch register is touched. The extension takes `Object` and checks `instanceof`.
  *
  * Select "Clone app" with it so the patched copy installs next to Play Gboard.
- * UNBUILT AND UNTESTED: no Android toolchain was available when this was written.
+ * Built in CI; patching logs which classes were hooked (visible in Morphe Manager's patch log).
  */
 @Suppress("unused")
 val typingCapturePatch = patch(
@@ -61,19 +66,71 @@ val typingCapturePatch = patch(
     extendWith("extensions/gboard.mpe")
 
     execute {
-        OnStartInputViewFingerprint.method.addInstructions(
-            0,
-            "invoke-static { p0, p1, p2 }, $EXTENSION_CLASS->onStartInputView(" +
-                "Ljava/lang/Object;Landroid/view/inputmethod/EditorInfo;Z)V",
-        )
-        OnFinishInputFingerprint.method.addInstructions(
-            0,
-            "invoke-static { p0 }, $EXTENSION_CLASS->onFinishInput(Ljava/lang/Object;)V",
-        )
-        OnUpdateSelectionFingerprint.method.addInstructions(
-            0,
-            "invoke-static/range { p0 .. p6 }, $EXTENSION_CLASS->onUpdateSelection(" +
-                "Ljava/lang/Object;IIIIII)V",
-        )
+        // The first version matched these methods by name alone. Morphe takes the FIRST matching
+        // method unless validation is on, so if any other class declares a method with the same
+        // name and parameters, the hook can land on code the keyboard never runs. Now each method
+        // is hooked only on classes that descend from InputMethodService, on the most-derived
+        // declaring class (a parent's copy runs via super, so hooking both would double count).
+        val log = Logger.getLogger("TypingCapture")
+        val hooked = HOOKS.map { hook ->
+            val declaring = mutableListOf<String>()
+            classDefForEach { classDef ->
+                if (classDef.methods.any { hook.matches(it) }) declaring += classDef.type
+            }
+            val services = declaring.filter { descendsFromInputMethodService(it) }
+            val targets = services.filter { host ->
+                services.none { other -> other != host && host in ancestors(other) }
+            }
+            targets.forEach { host ->
+                mutableClassDefBy(host).methods.first { hook.matches(it) }.addInstructions(0, hook.smali)
+            }
+            log.info(
+                "Typing capture: ${hook.name} hooked on $targets " +
+                    "(declared by ${declaring.size} class(es), ${services.size} keyboard service(s))",
+            )
+            hook.name to targets
+        }.toMap()
+
+        check(hooked.getValue("onUpdateSelection").isNotEmpty() && hooked.getValue("onStartInputView").isNotEmpty()) {
+            "Typing capture could not find the keyboard service's onStartInputView/onUpdateSelection: $hooked"
+        }
     }
 }
+
+private class Hook(val name: String, val parameters: List<String>, val smali: String) {
+    fun matches(method: com.android.tools.smali.dexlib2.iface.Method) =
+        method.name == name && method.returnType == "V" &&
+            method.parameterTypes.map(CharSequence::toString) == parameters
+}
+
+private val HOOKS = listOf(
+    Hook(
+        "onStartInputView",
+        listOf("Landroid/view/inputmethod/EditorInfo;", "Z"),
+        "invoke-static { p0, p1, p2 }, $EXTENSION_CLASS->onStartInputView(" +
+            "Ljava/lang/Object;Landroid/view/inputmethod/EditorInfo;Z)V",
+    ),
+    Hook(
+        "onFinishInput",
+        emptyList(),
+        "invoke-static { p0 }, $EXTENSION_CLASS->onFinishInput(Ljava/lang/Object;)V",
+    ),
+    Hook(
+        "onUpdateSelection",
+        listOf("I", "I", "I", "I", "I", "I"),
+        "invoke-static/range { p0 .. p6 }, $EXTENSION_CLASS->onUpdateSelection(Ljava/lang/Object;IIIIII)V",
+    ),
+)
+
+/** Superclass chain of [type], nearest first, as far as the APK (and framework name) resolve it. */
+private fun ancestors(type: String): List<String> {
+    val chain = mutableListOf<String>()
+    var current: String? = classDefByOrNull(type)?.superclass
+    while (current != null && current !in chain) {
+        chain += current
+        current = classDefByOrNull(current)?.superclass
+    }
+    return chain
+}
+
+private fun descendsFromInputMethodService(type: String) = INPUT_METHOD_SERVICE in ancestors(type)
