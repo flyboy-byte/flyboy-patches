@@ -119,4 +119,13 @@ public class CaptureGuardTest {
         assertEquals(2L, log.linesWritten);
         assertTrue(CaptureStats.summarize(dir), CaptureStats.summarize(dir).contains("Test lines: 2"));
     }
+
+    @Test
+    public void explainsFieldDecisions() {
+        assertEquals("captured", CaptureGuard.reason(TEXT, 0));
+        assertEquals("skipped: password field", CaptureGuard.reason(TEXT | 0x80, 0));
+        assertEquals("skipped: app asked for incognito", CaptureGuard.reason(TEXT, 0x1000000));
+        assertEquals("skipped: no input type (raw editor)", CaptureGuard.reason(0, 0));
+        assertEquals("skipped: number field", CaptureGuard.reason(2, 0));
+    }
 }

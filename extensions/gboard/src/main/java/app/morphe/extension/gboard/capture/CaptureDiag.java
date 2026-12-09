@@ -21,6 +21,7 @@ public final class CaptureDiag {
     static volatile String hookClass = "(none yet)";
     static volatile boolean hookIsIme;
     static volatile String lastError = "none";
+    static volatile String lastField = "(none yet)";
     static volatile long lastHookMs;
 
     private CaptureDiag() {}
@@ -38,6 +39,7 @@ public final class CaptureDiag {
                 + " (captured " + selectionsCaptured + "), touch " + touches + "\n"
                 + "  fields captured " + fieldsAllowed + ", skipped " + fieldsSkipped + "\n"
                 + "  hooked class " + hookClass + (hookIsIme ? " (keyboard service)" : " (NOT the keyboard service)") + "\n"
+                + "  last field: " + lastField + "\n"
                 + "  last hook at " + when + "\n"
                 + "Log lines written: " + linesWritten + "\n"
                 + "Last error: " + (logError != null ? logError : lastError);
