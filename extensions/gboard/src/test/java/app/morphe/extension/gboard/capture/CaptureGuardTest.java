@@ -64,7 +64,7 @@ public class CaptureGuardTest {
         assertEquals(1, log.purgeOld(now));
         assertEquals(1, dir.listFiles().length);
         String line = Files.readAllLines(dir.listFiles()[0].toPath()).get(0);
-        assertEquals("{\"t\":" + now + ",\"e\":\"commit\",\"outcome\":\"kept\",\"typedLen\":5}", line);
+        assertEquals("{\"t\":" + (now / 1000 * 1000) + ",\"e\":\"commit\",\"outcome\":\"kept\",\"typedLen\":5}", line);
         log.wipe();
         assertEquals(0, dir.listFiles().length);
     }

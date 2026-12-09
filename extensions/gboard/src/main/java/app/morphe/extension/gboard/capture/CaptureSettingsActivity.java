@@ -46,10 +46,11 @@ public class CaptureSettingsActivity extends Activity {
         root.addView(title);
 
         TextView intro = new TextView(this);
-        intro.setText("Logs masked typing statistics on this phone only: word length and case shape, "
-                + "whether autocorrect kept or changed a word, deletes, and touch positions. It skips "
-                + "password, email, URL, number, name, address and incognito fields. Logs are deleted "
-                + "after 7 days.");
+        intro.setText("Logs typing statistics on this phone only: word lengths, whether autocorrect kept "
+                + "or changed a word and by how many letters, key and delete timing in ranges, and the "
+                + "kind of app. No letters, keys or app names are stored, and numbers are never logged "
+                + "as words. It skips password, email, URL, number, name, address and incognito fields. "
+                + "Logs are kept 14 days and are left out of Android backups.");
         root.addView(intro);
 
         stats = new TextView(this);
@@ -89,6 +90,21 @@ public class CaptureSettingsActivity extends Activity {
             }
         });
         root.addView(taps);
+
+        Switch samples = new Switch(this);
+        samples.setText("Word samples: save the typed and corrected word when autocorrect fixes or you "
+                + "undo a fix, common dictionary words only, kept 7 days");
+        samples.setChecked(CapturePrefs.wordSamples(this));
+        samples.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton b, boolean checked) {
+                CapturePrefs.setWordSamples(CaptureSettingsActivity.this, checked);
+                // Turning it off deletes the samples already saved.
+                if (!checked) TypingCapture.wipeWords(logDir());
+                refresh();
+            }
+        });
+        root.addView(samples);
 
         Button export = new Button(this);
         export.setText("Export to Downloads now");
@@ -142,7 +158,9 @@ public class CaptureSettingsActivity extends Activity {
         root.addView(reload);
 
         TextView where = new TextView(this);
-        where.setText("Exports go to Downloads/gboard-capture/ as gboard-capture-YYYYMMDD.txt.");
+        where.setText("Exports go to Downloads/gboard-capture/ as gboard-capture-YYYYMMDD.txt "
+                + "(and gboard-words-YYYYMMDD.txt with word samples on). Delete them from Downloads "
+                + "once you have copied them off the phone.");
         where.setPadding(0, pad, 0, 0);
         root.addView(where);
 
@@ -167,7 +185,7 @@ public class CaptureSettingsActivity extends Activity {
     }
 
     private File logDir() {
-        return new File(getFilesDir(), "capture");
+        return TypingCapture.logDir(this);
     }
 
     private void refresh() {

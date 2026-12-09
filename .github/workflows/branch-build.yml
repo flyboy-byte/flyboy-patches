@@ -41,13 +41,13 @@ jobs:
           set -e
           M=https://repo.maven.apache.org/maven2
           mkdir -p /tmp/t/lib /tmp/t/out
-          curl -fsSL -o /tmp/t/lib/junit.jar "$M/junit/junit/4.13.2/junit-4.13.2.jar"
-          curl -fsSL -o /tmp/t/lib/hamcrest.jar "$M/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 10 -o /tmp/t/lib/junit.jar "$M/junit/junit/4.13.2/junit-4.13.2.jar"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 10 -o /tmp/t/lib/hamcrest.jar "$M/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar"
           D=extensions/gboard/src
           P=app/morphe/extension/gboard/capture
           javac -cp "/tmp/t/lib/*" -d /tmp/t/out \
-            $D/main/java/$P/CaptureGuard.java $D/main/java/$P/CaptureLog.java $D/main/java/$P/CaptureStats.java $D/main/java/$P/CaptureDiag.java $D/test/java/$P/CaptureGuardTest.java
-          java -cp "/tmp/t/out:/tmp/t/lib/*" org.junit.runner.JUnitCore app.morphe.extension.gboard.capture.CaptureGuardTest
+            $D/main/java/$P/CaptureGuard.java $D/main/java/$P/CaptureLog.java $D/main/java/$P/CaptureStats.java $D/main/java/$P/CaptureDiag.java $D/main/java/$P/WordTracker.java $D/main/java/$P/CommonWords.java $D/test/java/$P/CaptureGuardTest.java $D/test/java/$P/WordTrackerTest.java
+          java -cp "/tmp/t/out:/tmp/t/lib/*" org.junit.runner.JUnitCore app.morphe.extension.gboard.capture.CaptureGuardTest app.morphe.extension.gboard.capture.WordTrackerTest
 
       - name: Upload bundle
         uses: actions/upload-artifact@v4

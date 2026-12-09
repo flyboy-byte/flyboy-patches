@@ -23,9 +23,14 @@ you distribute, and the "Morphe" name and logos may not be used for this fork.
 ## Gboard typing capture (prototype)
 Pin Gboard `18.5.4.993608717-release-arm64-v8a` (original APK from a source you trust). Select
 **Typing capture (local)** together with **Clone app** so the patched copy installs beside Play Gboard.
-The log is in the clone's private storage (`files/capture/cap-YYYYMMDD.jsonl`) and is deleted after 7 days.
-It skips password, email, URL, number, name, address and incognito fields, and stores word length and
-case shape rather than the words. The patch adds a **Typing capture** app icon with a summary, **Export to
-Downloads now** (writes `Downloads/gboard-capture/gboard-capture-YYYYMMDD.txt`), Pause, an optional hourly
-auto-export (off by default) and Delete all. Only use it on a phone whose owner knows it is running.
-Status: not yet run on a device. Design notes: flyboy-byte/tokalot `tools/gboard-capture-mod/`.
+The log is in the clone's no-backup private storage (`no_backup/capture/cap-YYYYMMDD.jsonl`) and is
+kept 14 days. It skips password, email, URL, number, name, address and incognito fields, and stores
+derived values only: gap buckets for keys and deletes, word lengths, autocorrect kept/changed with edit
+distance, autocorrect undos, per-field typed/deleted counts and the app category. No letters, key
+identities, package names or exact timings are written, numbers are never logged as words, and
+timestamps are rounded to the second. **Record taps** (off by default) adds which keyboard half each
+press landed on. **Word samples** (off by default) saves typed and corrected words for autocorrect fixes
+and undos only, when the result is one of ~5,100 common dictionary words, kept 7 days in
+`words-YYYYMMDD.jsonl`. The **Typing capture** screen has a summary, **Export to Downloads now**
+(`Downloads/gboard-capture/`), Pause, optional hourly auto-export and Delete all. Only use it on a phone
+whose owner knows it is running. Status: runs on a Pixel 9 (GrapheneOS) since 2.11.0. Design notes: flyboy-byte/tokalot `tools/gboard-capture-mod/`.

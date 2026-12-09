@@ -19,17 +19,20 @@ import java.lang.reflect.Proxy;
  * Entry points called from patched bytecode. Every entry point swallows all errors: a capture bug
  * must never crash or slow the keyboard.
  *
- * What is recorded (all masked; see {@link CaptureGuard}): per touch, x/y/time/action; per word,
- * its length, its case shape and whether Gboard kept or changed it; deletes; cursor jumps; and
- * the app package. Raw text is kept only in memory, only for the word being composed, and is
- * never written unless {@link #CAPTURE_TEXT} is switched on.
+ * What is recorded (derived values only; see {@link WordTracker}): per key and delete, a gap
+ * bucket; per word, its length, whether Gboard kept or changed it and the edit distance; per
+ * field, the app category and typed/deleted counts; cursor jumps; and, only with "Record taps"
+ * on, which half of the keyboard each touch landed on. No characters, key identities, package
+ * names or exact timings are written. Real words go only to the opt-in word samples.
  */
 public final class TypingCapture {
-    /** Off. Flipping this is the opt-in for storing real words. */
-    static final boolean CAPTURE_TEXT = false;
-    static final int RETENTION_DAYS = 7;
+    static final int RETENTION_DAYS = 14;
+    static final int WORD_RETENTION_DAYS = 7;
 
     private static volatile CaptureLog log;
+    private static volatile CaptureLog wordsLog;
+    private static volatile long lastTouchMs = -1;
+    private static volatile int keyboardWidth;
     private static volatile File logDir;
     private static volatile File diagFile;
     private static final String TAG = "TypingCapture";
@@ -40,7 +43,18 @@ public final class TypingCapture {
     private static volatile Window.Callback originalCallback;
     private static String composed = "";
 
+    private static volatile WordTracker tracker;
+
     private TypingCapture() {}
+
+    private static WordTracker tracker() {
+        WordTracker w = tracker;
+        if (w == null) {
+            w = new WordTracker(log);
+            tracker = w;
+        }
+        return w;
+    }
 
     /** From onStartInputView(EditorInfo, boolean): decide whether this field may be captured. */
     public static void onStartInputView(Object self, EditorInfo info, boolean restarting) {
@@ -69,9 +83,11 @@ public final class TypingCapture {
     private static void evaluateField(InputMethodService ime, EditorInfo info, String via) {
         evaluated = true;
         if (log == null) {
-            logDir = new File(ime.getFilesDir(), "capture");
+            logDir = logDir(ime);
             log = new CaptureLog(logDir, RETENTION_DAYS);
         }
+        tracker().fieldStarted(now());
+        tracker().setWordSink(CapturePrefs.wordSamples(ime) ? wordsLog() : null);
         if (info == null) {
             active = false;
             CaptureDiag.lastField = "skipped: no field info (" + via + ")";
@@ -84,7 +100,7 @@ public final class TypingCapture {
         composed = "";
         if (active) {
             CaptureDiag.fieldsAllowed++;
-            log.event(now(), "field", "pkg", info.packageName == null ? "" : info.packageName);
+            log.event(now(), "field", "app", CaptureGuard.appCategory(info.packageName));
         } else {
             CaptureDiag.fieldsSkipped++;
             log.event(now(), "skipped_field"); // no package, no type: nothing about the field
@@ -95,6 +111,36 @@ public final class TypingCapture {
             removeTouchTap();
         }
         Log.i(TAG, via + ": captured=" + active + " lines=" + log.linesWritten);
+    }
+
+    /**
+     * Logs live in the no-backup folder so Android backups never copy them. Files from older
+     * builds in the regular files folder are moved over once.
+     */
+    static File logDir(Context ctx) {
+        File dir = new File(ctx.getNoBackupFilesDir(), "capture");
+        File old = new File(ctx.getFilesDir(), "capture");
+        File[] files = old.listFiles();
+        if (files != null && files.length > 0) {
+            //noinspection ResultOfMethodCallIgnored
+            dir.mkdirs();
+            for (File f : files) {
+                //noinspection ResultOfMethodCallIgnored
+                if (!f.renameTo(new File(dir, f.getName()))) f.delete();
+            }
+            //noinspection ResultOfMethodCallIgnored
+            old.delete();
+        }
+        return dir;
+    }
+
+    private static CaptureLog wordsLog() {
+        CaptureLog w = wordsLog;
+        if (w == null && logDir != null) {
+            w = new CaptureLog(logDir, WORD_RETENTION_DAYS, "words-");
+            wordsLog = w;
+        }
+        return w;
     }
 
     private static void noteHookClass(Object self) {
@@ -114,6 +160,10 @@ public final class TypingCapture {
 
     /** From onFinishInput(). */
     public static void onFinishInput(Object self) {
+        try {
+            if (log != null) tracker().fieldEnded(now());
+        } catch (Throwable ignored) {
+        }
         active = false;
         evaluated = false;
         composed = "";
@@ -149,23 +199,24 @@ public final class TypingCapture {
             if (candS >= 0 && candE > candS) {
                 String text = read(ime, newSE - candS, candE - newSE);
                 String word = text == null ? "" : text;
-                log.event(t, "compose", "len", candE - candS, "shape", CaptureGuard.shape(word),
-                        "prevLen", composed.length());
+                log.event(t, "compose", "len", candE - candS);
                 composed = word;
             } else if (!composed.isEmpty()) {
                 String tail = read(ime, composed.length() + 4, 0);
                 String committed = tail == null ? "" : CaptureGuard.trailingWord(tail);
                 log.event(t, "commit", "outcome",
-                        CaptureGuard.endKind(oldSS, newSS, composed, committed),
-                        "typedLen", composed.length(), "finalLen", committed.length(),
-                        "typedShape", CaptureGuard.shape(composed),
-                        "finalShape", CaptureGuard.shape(committed));
-                if (CAPTURE_TEXT) log.event(t, "text", "typed", composed, "final", committed);
+                        CaptureGuard.endKind(oldSS, newSS, composed, committed), "via", "compose",
+                        "typedLen", composed.length(), "len", committed.length(),
+                        "ed", committed.isEmpty() ? 0 : CaptureGuard.editDistance(composed, committed));
                 composed = "";
-            } else if (oldSS == oldSE && newSS == newSE) {
+            } else if (oldSS == oldSE && newSS == newSE && newSS != oldSS) {
+                // No composing region: Gboard commits text directly in these fields, so rebuild
+                // words from the cursor moves and the text before the cursor.
                 int d = newSS - oldSS;
-                if (d == -1) log.event(t, "delete", "n", 1);
-                else if (d < -1 || d > 1) log.event(t, "cursor_jump", "delta", d);
+                CharSequence before = d >= -WordTracker.MAX_WORD_INSERT
+                        && ime.getCurrentInputConnection() != null
+                        ? ime.getCurrentInputConnection().getTextBeforeCursor(WordTracker.READ_WINDOW, 0) : null;
+                tracker().onCursorMove(t, d, before);
             }
         } catch (Throwable e) {
             // never break typing
@@ -179,14 +230,16 @@ public final class TypingCapture {
             CaptureDiag.touches++;
             if (!active || log == null) return;
             int a = ev.getActionMasked();
-            // POINTER_DOWN/UP matter: two-thumb typing overlaps touches, and the second thumb
-            // arrives as a pointer event with its own index.
-            if (a == MotionEvent.ACTION_DOWN || a == MotionEvent.ACTION_UP
-                    || a == MotionEvent.ACTION_CANCEL || a == MotionEvent.ACTION_POINTER_DOWN
-                    || a == MotionEvent.ACTION_POINTER_UP) {
+            // Only presses, and only which half of the keyboard: x/y would identify the key.
+            // POINTER_DOWN is a second thumb landing while the first is still down.
+            if (a == MotionEvent.ACTION_DOWN || a == MotionEvent.ACTION_POINTER_DOWN) {
+                long t = now();
                 int i = ev.getActionIndex();
-                log.event(now(), "touch", "a", a, "x", Math.round(ev.getX(i)),
-                        "y", Math.round(ev.getY(i)));
+                int w = keyboardWidth;
+                String half = w <= 0 ? "?" : ev.getX(i) < w / 2f ? "L" : "R";
+                log.event(t, "touch", "half", half, "overlap", a == MotionEvent.ACTION_POINTER_DOWN,
+                        "gap", CaptureGuard.gapBucket(lastTouchMs < 0 ? -1 : t - lastTouchMs));
+                lastTouchMs = t;
             }
         } catch (Throwable e) {
             CaptureDiag.error("touch", e);
@@ -194,10 +247,19 @@ public final class TypingCapture {
     }
 
     /** Wipe all captured data: the private logs and the exported copies. Used by the settings screen. */
+    static void wipeWords(File dir) {
+        CaptureLog w = wordsLog;
+        if (w != null) w.wipe();
+        else new CaptureLog(dir, WORD_RETENTION_DAYS, "words-").wipe();
+    }
+
     static void wipe(Context ctx, File dir) {
         CaptureLog l = log;
         if (l != null) l.wipe();
         else new CaptureLog(dir, RETENTION_DAYS).wipe();
+        CaptureLog w = wordsLog;
+        if (w != null) w.wipe();
+        else new CaptureLog(dir, WORD_RETENTION_DAYS, "words-").wipe();
         CaptureExport.deleteAll(ctx);
     }
 
@@ -236,6 +298,7 @@ public final class TypingCapture {
                 }));
         hookedWindow = w;
         originalCallback = original;
+        keyboardWidth = ime.getResources().getDisplayMetrics().widthPixels;
     }
 
     /** Puts the keyboard window's own event handler back, if taps were being recorded. */

@@ -52,11 +52,12 @@ private val captureSettingsManifestPatch = patch {
 @Suppress("unused")
 val typingCapturePatch = patch(
     name = "Typing capture (local)",
-    description = "Logs masked typing statistics (touch positions, word length and shape, " +
-        "kept or changed by autocorrect, deletes) to the app's private storage. Skips password, " +
-        "email, URL, number, name, address and incognito fields. Nothing leaves the phone; " +
-        "logs are deleted after 7 days. Adds a \"Typing capture\" app icon with Export to Downloads, " +
-        "Pause and Delete controls.",
+    description = "Logs typing statistics as derived values only (key and delete timing in ranges, " +
+        "word lengths, autocorrect kept/changed with edit distance, app category) to the app's " +
+        "private, no-backup storage. No letters, keys or app names are stored. Skips password, " +
+        "email, URL, number, name, address and incognito fields. Nothing leaves the phone; logs " +
+        "are kept 14 days. Optional word samples (autocorrect fixes only, common words, 7 days) " +
+        "are off by default. Adds a \"Typing capture\" screen with Export to Downloads, Pause and Delete.",
     default = false,
 ) {
     compatibleWith(COMPATIBILITY_GBOARD)

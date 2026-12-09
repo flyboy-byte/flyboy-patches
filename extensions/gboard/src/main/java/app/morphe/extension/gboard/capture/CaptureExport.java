@@ -133,7 +133,7 @@ final class CaptureExport {
             try {
                 while (c.moveToNext()) {
                     String name = c.getString(1);
-                    if (name != null && name.startsWith("gboard-capture-") && !keep.contains(name)) {
+                    if (name != null && (name.startsWith("gboard-capture-") || name.startsWith("gboard-words-")) && !keep.contains(name)) {
                         r.delete(Uri.withAppendedPath(MediaStore.Downloads.EXTERNAL_CONTENT_URI,
                                 String.valueOf(c.getLong(0))), null, null);
                     }
