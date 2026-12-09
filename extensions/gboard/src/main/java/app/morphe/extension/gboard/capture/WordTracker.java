@@ -41,6 +41,12 @@ final class WordTracker {
     private int fieldTyped;
     private int fieldDeleted;
     private int fieldWords;
+    // Per-field summary, written on field_end so the log answers its own questions.
+    private int fieldKept, fieldCase, fieldCompletion, fieldSplit, fieldFix, fieldOdd;
+    private int fieldUndos, fieldSwipe, fieldTimedKeys;
+    private long fieldActiveMs;
+    /** Gaps longer than this are pauses, not typing, and are left out of the typing speed. */
+    static final long PAUSE_MS = 2000;
 
     private String changedTyped;
     private String changedFinal;
@@ -70,9 +76,22 @@ final class WordTracker {
         if (!fieldOpen) return;
         fieldOpen = false;
         if (fieldTyped > 0 || fieldDeleted > 0) {
-            sink.event(nowMs, "field_end", "typed", fieldTyped, "deleted", fieldDeleted, "words", fieldWords);
+            // "unfinished": the field closed with a word still being typed (e.g. a search box).
+            // corrPer100: deletes per 100 characters typed. cpm: characters per minute while
+            // actively typing (pauses over 2 s left out); -1 when too few keys to tell.
+            int corr = fieldTyped == 0 ? 0 : Math.round(fieldDeleted * 100f / fieldTyped);
+            int cpm = fieldTimedKeys < 5 || fieldActiveMs <= 0 ? -1
+                    : Math.round(fieldTimedKeys * 60000f / fieldActiveMs);
+            sink.event(nowMs, "field_end", "typed", fieldTyped, "deleted", fieldDeleted, "words", fieldWords,
+                    "unfinished", !typed.isEmpty() && !numeric ? 1 : 0,
+                    "corrPer100", corr, "cpm", cpm,
+                    "kept", fieldKept, "fix", fieldFix, "completion", fieldCompletion, "split", fieldSplit,
+                    "case", fieldCase, "odd", fieldOdd, "undo", fieldUndos, "swipeOrVoice", fieldSwipe);
         }
         fieldTyped = fieldDeleted = fieldWords = 0;
+        fieldKept = fieldCase = fieldCompletion = fieldSplit = fieldFix = fieldOdd = 0;
+        fieldUndos = fieldSwipe = fieldTimedKeys = 0;
+        fieldActiveMs = 0;
     }
 
     /** Current partial word, for tests. */
@@ -101,7 +120,12 @@ final class WordTracker {
         int n = before.length();
         char last = n == 0 ? 0 : before.charAt(n - 1);
         boolean endsInWord = n > 0 && CaptureGuard.isWordChar(last);
-        String gap = CaptureGuard.gapBucket(lastKeyMs < 0 ? -1 : t - lastKeyMs);
+        long gapMs = lastKeyMs < 0 ? -1 : t - lastKeyMs;
+        String gap = CaptureGuard.gapBucket(gapMs);
+        if ((delta == 1 || delta == -1) && gapMs >= 0 && gapMs <= PAUSE_MS) {
+            fieldActiveMs += gapMs;
+            fieldTimedKeys++;
+        }
 
         if (delta < 0) {
             if (undo(t, before, endsInWord)) return;
@@ -127,7 +151,7 @@ final class WordTracker {
             } else if (endsInWord) {
                 typed = CaptureGuard.trailingWord(before);
             } else {
-                if (!typed.isEmpty() && !numeric) commit(t, before, "sep");
+                if (!typed.isEmpty() && !numeric) commit(t, before, "sep", gap);
                 typed = "";
                 if (Character.isWhitespace(last)) numeric = false;
             }
@@ -144,12 +168,15 @@ final class WordTracker {
         }
         fieldTyped += delta;
         if (!typed.isEmpty() && !numeric) {
-            commit(t, before, endsInWord ? "pick" : "pick_sep");
+            commit(t, before, endsInWord ? "pick" : "pick_sep", gap);
         } else if (!numeric && !containsDigit(before, delta)) {
             String w = CaptureGuard.trailingWord(before);
             if (!w.isEmpty()) {
                 fieldWords++;
-                sink.event(t, "commit", "outcome", "none", "via", "insert", "len", w.length());
+                fieldSwipe++;
+                // Several characters with no keys typed: a swiped or dictated word.
+                sink.event(t, "commit", "outcome", "none", "via", "swipe_or_voice", "len", w.length(),
+                        "gap", gap);
                 keptSample(t, w);
             }
         }
@@ -158,18 +185,32 @@ final class WordTracker {
     }
 
     private void jump(long t, int delta) {
-        sink.event(t, "cursor_jump", "delta", delta);
+        sink.event(t, "cursor_jump", "dir", delta < 0 ? "left" : "right", "size", jumpSize(Math.abs(delta)));
         typed = "";
         numeric = false;
     }
 
-    private void commit(long t, CharSequence before, String via) {
+    private void commit(long t, CharSequence before, String via, String gap) {
         String fin = CaptureGuard.trailingWord(before);
         String outcome = CaptureGuard.outcome(typed, fin);
         int ed = fin.isEmpty() ? 0 : CaptureGuard.editDistance(typed, fin);
         fieldWords++;
-        sink.event(t, "commit", "outcome", outcome, "via", via,
-                "typedLen", typed.length(), "len", fin.length(), "ed", ed);
+        if ("changed".equals(outcome)) {
+            String kind = changeKind(typed, fin, before);
+            switch (kind) {
+                case "case": fieldCase++; break;
+                case "completion": fieldCompletion++; break;
+                case "split": fieldSplit++; break;
+                case "fix": fieldFix++; break;
+                default: fieldOdd++; break;
+            }
+            sink.event(t, "commit", "outcome", outcome, "kind", kind, "via", via,
+                    "typedLen", typed.length(), "len", fin.length(), "ed", ed, "gap", gap);
+        } else {
+            if ("kept".equals(outcome)) fieldKept++;
+            sink.event(t, "commit", "outcome", outcome, "via", via,
+                    "typedLen", typed.length(), "len", fin.length(), "ed", ed, "gap", gap);
+        }
         if ("changed".equals(outcome)) {
             changedTyped = typed;
             changedFinal = fin;
@@ -180,6 +221,55 @@ final class WordTracker {
             keptSample(t, fin);
         }
         typed = "";
+    }
+
+    /**
+     * What kind of change Gboard made, so spelling fixes can be told apart from other changes:
+     * "case" (only capitals differ), "completion" (the typed letters were the start of the
+     * result), "split" (a missed space: the typed run became several words), "fix" (a small
+     * edit), or "odd" (none of these; likely not autocorrect).
+     */
+    static String changeKind(String typedWord, String fin, CharSequence before) {
+        if (typedWord.equalsIgnoreCase(fin)) return "case";
+        String t = typedWord.toLowerCase(Locale.ROOT);
+        String f = fin.toLowerCase(Locale.ROOT);
+        if (f.length() > t.length() && f.startsWith(t)) return "completion";
+        if (before != null && isSplit(t, before)) return "split";
+        int ed = CaptureGuard.editDistance(t, f);
+        if (ed <= Math.max(2, (t.length() + 2) / 3)) return "fix";
+        return "odd";
+    }
+
+    /** The letters just before the cursor, read across single spaces, match the typed run. */
+    private static boolean isSplit(String typedLower, CharSequence before) {
+        int i = before.length();
+        while (i > 0 && !CaptureGuard.isWordChar(before.charAt(i - 1))) i--;
+        StringBuilder letters = new StringBuilder();
+        boolean sawSpace = false;
+        while (i > 0 && letters.length() < typedLower.length() + 2) {
+            char c = before.charAt(i - 1);
+            if (CaptureGuard.isWordChar(c)) {
+                letters.append(Character.toLowerCase(c));
+            } else if (c == ' ' && i > 1 && CaptureGuard.isWordChar(before.charAt(i - 2))) {
+                sawSpace = true;
+            } else {
+                break;
+            }
+            i--;
+        }
+        if (!sawSpace) return false;
+        String joined = letters.reverse().toString();
+        // Compare with the end of the joined run, as long as the typed run.
+        String tail = joined.length() > typedLower.length()
+                ? joined.substring(joined.length() - typedLower.length()) : joined;
+        return CaptureGuard.editDistance(tail, typedLower) <= Math.max(1, typedLower.length() / 4);
+    }
+
+    static String jumpSize(int n) {
+        if (n <= 5) return "2-5";
+        if (n <= 20) return "6-20";
+        if (n <= 100) return "21-100";
+        return ">100";
     }
 
     /** A backspace right after a changed word that restores what was typed: Gboard's undo. */
@@ -193,6 +283,7 @@ final class WordTracker {
         changedMs = -1;
         lastKeyMs = t;
         fieldDeleted++;
+        fieldUndos++;
         typed = w;
         return true;
     }

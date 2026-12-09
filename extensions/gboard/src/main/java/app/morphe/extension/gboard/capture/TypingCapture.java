@@ -21,9 +21,9 @@ import java.lang.reflect.Proxy;
  *
  * What is recorded (derived values only; see {@link WordTracker}): per key and delete, a gap
  * bucket; per word, its length, whether Gboard kept or changed it and the edit distance; per
- * field, the app category and typed/deleted counts; cursor jumps; and, only with "Record taps"
- * on, which half of the keyboard each touch landed on. No characters, key identities, package
- * names or exact timings are written. Real words go only to the opt-in word samples.
+ * field, the app package and category and typed/deleted counts; cursor jumps; and, only with "Record taps"
+ * on, which half of the keyboard each touch landed on. No characters, key identities or exact
+ * timings are written. Real words go only to the opt-in word samples.
  */
 public final class TypingCapture {
     static final int RETENTION_DAYS = 14;
@@ -97,7 +97,8 @@ public final class TypingCapture {
         composed = "";
         if (active) {
             CaptureDiag.fieldsAllowed++;
-            log.event(now(), "field", "app", CaptureGuard.appCategory(info.packageName));
+            log.event(now(), "field", "app", CaptureGuard.appCategory(info.packageName),
+                    "pkg", info.packageName == null ? "" : info.packageName);
         } else {
             CaptureDiag.fieldsSkipped++;
             log.event(now(), "skipped_field"); // no package, no type: nothing about the field

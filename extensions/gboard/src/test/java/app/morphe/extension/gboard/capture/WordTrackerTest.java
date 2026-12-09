@@ -52,7 +52,7 @@ public class WordTrackerTest {
     public void keptWordCommitsOnSpace() {
         w.fieldStarted(0);
         type(5000, "", "Hello ");
-        assertEquals("commit[outcome, kept, via, sep, typedLen, 5, len, 5, ed, 0]", last("commit"));
+        assertEquals("commit[outcome, kept, via, sep, typedLen, 5, len, 5, ed, 0, gap, 100-199]", last("commit"));
         assertEquals(6, count("key"));
         assertEquals("key[gap, first]", events.get(0));
         assertEquals("key[gap, 100-199]", events.get(1));
@@ -63,7 +63,7 @@ public class WordTrackerTest {
         w.fieldStarted(0);
         long t = type(5000, "", "teh");
         w.onCursorMove(t + 150, 1, "the ");
-        assertEquals("commit[outcome, changed, via, sep, typedLen, 3, len, 3, ed, 2]", last("commit"));
+        assertEquals("commit[outcome, changed, kind, fix, via, sep, typedLen, 3, len, 3, ed, 2, gap, 100-199]", last("commit"));
     }
 
     @Test
@@ -71,7 +71,7 @@ public class WordTrackerTest {
         w.fieldStarted(0);
         long t = type(5000, "", "hel");
         w.onCursorMove(t + 150, 3, "hello ");
-        assertEquals("commit[outcome, changed, via, pick_sep, typedLen, 3, len, 5, ed, 2]", last("commit"));
+        assertEquals("commit[outcome, changed, kind, completion, via, pick_sep, typedLen, 3, len, 5, ed, 2, gap, 100-199]", last("commit"));
         assertEquals("", w.typed());
     }
 
@@ -79,7 +79,7 @@ public class WordTrackerTest {
     public void swipedWordIsInsertWithLengthOnly() {
         w.fieldStarted(0);
         w.onCursorMove(5000, 5, "hello");
-        assertEquals("commit[outcome, none, via, insert, len, 5]", last("commit"));
+        assertEquals("commit[outcome, none, via, swipe_or_voice, len, 5, gap, first]", last("commit"));
     }
 
     @Test
@@ -106,7 +106,7 @@ public class WordTrackerTest {
         assertEquals("cursor_init[]", events.get(0));
         assertEquals("cursor_init[]", events.get(1));
         w.onCursorMove(9000, -20, null);
-        assertEquals("cursor_jump[delta, -20]", last("cursor_jump"));
+        assertEquals("cursor_jump[dir, left, size, 6-20]", last("cursor_jump"));
     }
 
     @Test
@@ -116,7 +116,7 @@ public class WordTrackerTest {
         t = type(t, "code 4821 ", "3rd ");
         // "code" is a word; the digits and "3rd" are not.
         assertEquals(1, count("commit"));
-        assertEquals("commit[outcome, kept, via, sep, typedLen, 4, len, 4, ed, 0]", last("commit"));
+        assertEquals("commit[outcome, kept, via, sep, typedLen, 4, len, 4, ed, 0, gap, 100-199]", last("commit"));
         assertFalse(all(), all().contains("rd"));
     }
 
@@ -126,7 +126,7 @@ public class WordTrackerTest {
         long t = type(5000, "", "hi ");
         w.onCursorMove(t + 150, -1, "hi");
         w.fieldEnded(t + 500);
-        assertEquals("field_end[typed, 3, deleted, 1, words, 1]", last("field_end"));
+        assertEquals("field_end[typed, 3, deleted, 1, words, 1, unfinished, 1, corrPer100, 33, cpm, -1, kept, 1, fix, 0, completion, 0, split, 0, case, 0, odd, 0, undo, 0, swipeOrVoice, 0]", last("field_end"));
         w.fieldEnded(t + 600);
         assertEquals(1, count("field_end"));
     }
@@ -203,5 +203,37 @@ public class WordTrackerTest {
         assertEquals("other", CaptureGuard.appCategory("com.flyboybyte.focusfence"));
         assertNull(CaptureLog.exportName("words-x.txt"));
         assertEquals("gboard-words-20261209.txt", CaptureLog.exportName("words-20261209.jsonl"));
+    }
+
+    @Test
+    public void changeKinds() {
+        assertEquals("case", WordTracker.changeKind("i", "I", "I "));
+        assertEquals("completion", WordTracker.changeKind("hel", "hello", "hello "));
+        assertEquals("split", WordTracker.changeKind("ofthe", "the", "one of the "));
+        assertEquals("split", WordTracker.changeKind("itwasthe", "the", "so it was the "));
+        assertEquals("fix", WordTracker.changeKind("recieve", "receive", "receive "));
+        assertEquals("odd", WordTracker.changeKind("something", "ok", "ok "));
+    }
+
+    @Test
+    public void unfinishedWordAtFieldEnd() {
+        w.fieldStarted(0);
+        type(5000, "", "you");
+        w.fieldEnded(6000);
+        assertEquals("field_end[typed, 3, deleted, 0, words, 0, unfinished, 1, corrPer100, 0, cpm, -1, kept, 0, fix, 0, completion, 0, split, 0, case, 0, odd, 0, undo, 0, swipeOrVoice, 0]", last("field_end"));
+    }
+
+    @Test
+    public void fieldSummaryAnswersTheQuestions() {
+        w.fieldStarted(0);
+        long t = type(5000, "", "hello ");          // kept, 6 keys 150 ms apart
+        t = type(t, "hello ", "teh");
+        w.onCursorMove(t + 150, 1, "hello the ");     // fix
+        w.onCursorMove(t + 400, -1, "hello teh");     // undo
+        w.fieldEnded(t + 1000);
+        String e = last("field_end");
+        assertTrue(e, e.contains("kept, 1, fix, 1,") && e.contains("undo, 1,"));
+        // 9 timed keys over 1,450 ms of active typing.
+        assertTrue(e, e.contains("cpm, 372,") || e.contains("cpm, 375,"));
     }
 }
