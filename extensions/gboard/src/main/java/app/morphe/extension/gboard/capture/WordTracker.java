@@ -51,6 +51,12 @@ final class WordTracker {
     private String changedTyped;
     private String changedFinal;
     private long changedMs = -1;
+    /**
+     * A changed commit is held until the next cursor move, so it can be written with
+     * "undone": true when that move is a backspace that brings the typed word back.
+     */
+    private long pendingMs = -1;
+    private Object[] pendingKv;
 
     WordTracker(Sink sink) {
         this.sink = sink;
@@ -73,6 +79,7 @@ final class WordTracker {
 
     /** Per-field counts, so a correction rate (deleted per 100 typed) can be computed. */
     void fieldEnded(long nowMs) {
+        flushPending(false);
         if (!fieldOpen) return;
         fieldOpen = false;
         if (fieldTyped > 0 || fieldDeleted > 0) {
@@ -105,6 +112,7 @@ final class WordTracker {
      */
     void onCursorMove(long t, int delta, CharSequence before) {
         if (delta == 0) return;
+        if (pendingKv != null && !wouldUndo(t, delta, before)) flushPending(false);
         boolean settling = fieldStartMs >= 0 && t - fieldStartMs < FIELD_SETTLE_MS && typed.isEmpty()
                 && lastKeyMs < 0;
         if (settling && (delta > 1 || delta < -1)) {
@@ -204,8 +212,10 @@ final class WordTracker {
                 case "fix": fieldFix++; break;
                 default: fieldOdd++; break;
             }
-            sink.event(t, "commit", "outcome", outcome, "kind", kind, "via", via,
-                    "typedLen", typed.length(), "len", fin.length(), "ed", ed, "gap", gap);
+            flushPending(false);
+            pendingMs = t;
+            pendingKv = new Object[]{"outcome", outcome, "kind", kind, "via", via,
+                    "typedLen", typed.length(), "len", fin.length(), "ed", ed, "gap", gap};
         } else {
             if ("kept".equals(outcome)) fieldKept++;
             sink.event(t, "commit", "outcome", outcome, "via", via,
@@ -272,11 +282,31 @@ final class WordTracker {
         return ">100";
     }
 
-    /** A backspace right after a changed word that restores what was typed: Gboard's undo. */
+    private void flushPending(boolean undone) {
+        Object[] kv = pendingKv;
+        if (kv == null) return;
+        pendingKv = null;
+        Object[] out = java.util.Arrays.copyOf(kv, kv.length + 2);
+        out[kv.length] = "undone";
+        out[kv.length + 1] = undone;
+        sink.event(pendingMs, "commit", out);
+    }
+
+    private boolean wouldUndo(long t, int delta, CharSequence before) {
+        if (delta >= 0 || before == null || changedMs < 0 || t - changedMs > UNDO_WINDOW_MS) return false;
+        int n = before.length();
+        return n > 0 && CaptureGuard.isWordChar(before.charAt(n - 1))
+                && CaptureGuard.trailingWord(before).equals(changedTyped);
+    }
+
+    /**
+     * A backspace, as the very next action after a changed word, that restores what was typed:
+     * Gboard's undo. The held commit is written with "undone": true, then this event.
+     */
     private boolean undo(long t, CharSequence before, boolean endsInWord) {
-        if (changedMs < 0 || t - changedMs > UNDO_WINDOW_MS || !endsInWord) return false;
+        if (pendingKv == null || !wouldUndo(t, -1, before)) return false;
         String w = CaptureGuard.trailingWord(before);
-        if (!w.equals(changedTyped)) return false;
+        flushPending(true);
         sink.event(t, "autocorrect_undo", "len", w.length(),
                 "ed", CaptureGuard.editDistance(changedTyped, changedFinal));
         fixSample(t, "undo", changedTyped, changedFinal, null);
