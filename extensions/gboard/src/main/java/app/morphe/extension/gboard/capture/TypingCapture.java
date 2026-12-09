@@ -35,6 +35,7 @@ public final class TypingCapture {
     private static final String TAG = "TypingCapture";
     private static volatile boolean active;
     private static volatile Window hookedWindow;
+    private static volatile Window.Callback originalCallback;
     private static String composed = "";
 
     private TypingCapture() {}
@@ -62,10 +63,14 @@ public final class TypingCapture {
             if (active) {
                 CaptureDiag.fieldsAllowed++;
                 log.event(now(), "field", "pkg", info.packageName == null ? "" : info.packageName);
-                installTouchTap(ime);
             } else {
                 CaptureDiag.fieldsSkipped++;
                 log.event(now(), "skipped_field"); // no package, no type: nothing about the field
+            }
+            if (active && CapturePrefs.recordTaps(ime)) {
+                installTouchTap(ime);
+            } else {
+                removeTouchTap();
             }
             Log.i(TAG, "start: captured=" + active + " lines=" + log.linesWritten);
         } catch (Throwable t) {
@@ -208,6 +213,20 @@ public final class TypingCapture {
                     }
                 }));
         hookedWindow = w;
+        originalCallback = original;
+    }
+
+    /** Puts the keyboard window's own event handler back, if taps were being recorded. */
+    private static void removeTouchTap() {
+        Window w = hookedWindow;
+        Window.Callback original = originalCallback;
+        if (w == null || original == null) return;
+        Window.Callback current = w.getCallback();
+        if (current != null && Proxy.isProxyClass(current.getClass())) {
+            w.setCallback(original);
+        }
+        hookedWindow = null;
+        originalCallback = null;
     }
 
     private static long now() {
