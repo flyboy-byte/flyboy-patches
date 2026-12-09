@@ -48,7 +48,7 @@ public class CaptureSettingsActivity extends Activity {
         TextView intro = new TextView(this);
         intro.setText("Logs typing statistics on this phone only: word lengths, whether autocorrect kept "
                 + "or changed a word and by how many letters, key and delete timing in ranges, and the "
-                + "kind of app. No letters, keys or app names are stored, and numbers are never logged "
+                + "app (name and category). No letters or keys are stored, and numbers are never logged "
                 + "as words. It skips password, email, URL, number, name, address and incognito fields. "
                 + "Logs are kept 14 days and are left out of Android backups.");
         root.addView(intro);

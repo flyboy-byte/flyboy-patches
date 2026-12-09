@@ -26,8 +26,8 @@ Pin Gboard `18.5.4.993608717-release-arm64-v8a` (original APK from a source you 
 The log is in the clone's no-backup private storage (`no_backup/capture/cap-YYYYMMDD.jsonl`) and is
 kept 14 days. It skips password, email, URL, number, name, address and incognito fields, and stores
 derived values only: gap buckets for keys and deletes, word lengths, autocorrect kept/changed with edit
-distance, autocorrect undos, per-field typed/deleted counts and the app category. No letters, key
-identities, package names or exact timings are written, numbers are never logged as words, and
+distance, autocorrect undos, per-field typed/deleted counts and the app package and category. No letters, key
+identities or exact timings are written, numbers are never logged as words, and
 timestamps are rounded to the second. **Record taps** (off by default) adds which keyboard half each
 press landed on. **Word samples** (off by default) saves typed and corrected words for autocorrect fixes
 and undos only, when the result is one of ~5,100 common dictionary words, kept 7 days in

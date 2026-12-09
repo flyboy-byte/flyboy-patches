@@ -128,7 +128,7 @@ public final class CaptureGuard {
         return prev[b.length()];
     }
 
-    /** The app's package mapped to a broad category on the phone, so package names are not stored. */
+    /** The app's package mapped to a broad category, logged next to the package name for easy grouping. */
     public static String appCategory(String pkg) {
         if (pkg == null || pkg.isEmpty()) return "unknown";
         String p = pkg.toLowerCase(java.util.Locale.ROOT);
