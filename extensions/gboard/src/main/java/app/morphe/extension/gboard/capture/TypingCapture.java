@@ -34,6 +34,8 @@ public final class TypingCapture {
     private static volatile File diagFile;
     private static final String TAG = "TypingCapture";
     private static volatile boolean active;
+    /** Whether the current field has been checked; cleared when the field finishes. */
+    private static volatile boolean evaluated;
     private static volatile Window hookedWindow;
     private static volatile Window.Callback originalCallback;
     private static String composed = "";
@@ -50,35 +52,49 @@ public final class TypingCapture {
                 flushDiag();
                 return;
             }
-            InputMethodService ime = (InputMethodService) self;
-            if (log == null) {
-                logDir = new File(ime.getFilesDir(), "capture");
-                log = new CaptureLog(logDir, RETENTION_DAYS);
-            }
-            boolean paused = CapturePrefs.paused(ime);
-            String reason = paused ? "skipped: capture paused" : CaptureGuard.reason(info.inputType, info.imeOptions);
-            CaptureDiag.lastField = reason;
-            active = "captured".equals(reason);
-            composed = "";
-            if (active) {
-                CaptureDiag.fieldsAllowed++;
-                log.event(now(), "field", "pkg", info.packageName == null ? "" : info.packageName);
-            } else {
-                CaptureDiag.fieldsSkipped++;
-                log.event(now(), "skipped_field"); // no package, no type: nothing about the field
-            }
-            if (active && CapturePrefs.recordTaps(ime)) {
-                installTouchTap(ime);
-            } else {
-                removeTouchTap();
-            }
-            Log.i(TAG, "start: captured=" + active + " lines=" + log.linesWritten);
+            evaluateField((InputMethodService) self, info, "start");
         } catch (Throwable t) {
             active = false;
             CaptureDiag.error("start", t);
             Log.w(TAG, "start failed", t);
         }
         flushDiag();
+    }
+
+    /**
+     * Decides whether the current field may be captured. Normally runs from onStartInputView,
+     * but Gboard does not always route field starts through that method, so the first
+     * selection update of a field also runs it when no start was seen.
+     */
+    private static void evaluateField(InputMethodService ime, EditorInfo info, String via) {
+        evaluated = true;
+        if (log == null) {
+            logDir = new File(ime.getFilesDir(), "capture");
+            log = new CaptureLog(logDir, RETENTION_DAYS);
+        }
+        if (info == null) {
+            active = false;
+            CaptureDiag.lastField = "skipped: no field info (" + via + ")";
+            return;
+        }
+        boolean paused = CapturePrefs.paused(ime);
+        String reason = paused ? "skipped: capture paused" : CaptureGuard.reason(info.inputType, info.imeOptions);
+        CaptureDiag.lastField = reason + " (" + via + ")";
+        active = "captured".equals(reason);
+        composed = "";
+        if (active) {
+            CaptureDiag.fieldsAllowed++;
+            log.event(now(), "field", "pkg", info.packageName == null ? "" : info.packageName);
+        } else {
+            CaptureDiag.fieldsSkipped++;
+            log.event(now(), "skipped_field"); // no package, no type: nothing about the field
+        }
+        if (active && CapturePrefs.recordTaps(ime)) {
+            installTouchTap(ime);
+        } else {
+            removeTouchTap();
+        }
+        Log.i(TAG, via + ": captured=" + active + " lines=" + log.linesWritten);
     }
 
     private static void noteHookClass(Object self) {
@@ -99,6 +115,7 @@ public final class TypingCapture {
     /** From onFinishInput(). */
     public static void onFinishInput(Object self) {
         active = false;
+        evaluated = false;
         composed = "";
         CaptureDiag.finishes++;
         CaptureDiag.lastHookMs = now();
@@ -121,6 +138,11 @@ public final class TypingCapture {
             CaptureDiag.lastHookMs = now();
             if (!(self instanceof InputMethodService)) return;
             InputMethodService ime = (InputMethodService) self;
+            if (!evaluated) {
+                noteHookClass(self);
+                evaluateField(ime, ime.getCurrentInputEditorInfo(), "selection");
+                flushDiag();
+            }
             if (!active || log == null) return;
             CaptureDiag.selectionsCaptured++;
             long t = now();
