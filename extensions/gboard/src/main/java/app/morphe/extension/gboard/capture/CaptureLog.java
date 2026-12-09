@@ -16,7 +16,7 @@ import java.util.TimeZone;
  * open ({@code retentionDays}), and {@link #wipe()} deletes everything. Nothing here touches the
  * network. Callers pass only already-masked fields.
  */
-public final class CaptureLog {
+public final class CaptureLog implements WordTracker.Sink {
     private final File dir;
     private final int retentionDays;
     private BufferedWriter out;

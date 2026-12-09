@@ -98,7 +98,7 @@ public final class CaptureGuard {
         return outcome(composed, committed);
     }
 
-    private static boolean isWordChar(char c) {
+    static boolean isWordChar(char c) {
         return Character.isLetter(c) || c == '\'' || c == '’';
     }
 }

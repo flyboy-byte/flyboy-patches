@@ -40,7 +40,18 @@ public final class TypingCapture {
     private static volatile Window.Callback originalCallback;
     private static String composed = "";
 
+    private static volatile WordTracker tracker;
+
     private TypingCapture() {}
+
+    private static WordTracker tracker() {
+        WordTracker w = tracker;
+        if (w == null) {
+            w = new WordTracker(log);
+            tracker = w;
+        }
+        return w;
+    }
 
     /** From onStartInputView(EditorInfo, boolean): decide whether this field may be captured. */
     public static void onStartInputView(Object self, EditorInfo info, boolean restarting) {
@@ -72,6 +83,7 @@ public final class TypingCapture {
             logDir = new File(ime.getFilesDir(), "capture");
             log = new CaptureLog(logDir, RETENTION_DAYS);
         }
+        tracker().fieldStarted(now());
         if (info == null) {
             active = false;
             CaptureDiag.lastField = "skipped: no field info (" + via + ")";
@@ -162,10 +174,13 @@ public final class TypingCapture {
                         "finalShape", CaptureGuard.shape(committed));
                 if (CAPTURE_TEXT) log.event(t, "text", "typed", composed, "final", committed);
                 composed = "";
-            } else if (oldSS == oldSE && newSS == newSE) {
+            } else if (oldSS == oldSE && newSS == newSE && newSS != oldSS) {
+                // No composing region: Gboard commits text directly in these fields, so rebuild
+                // words from the cursor moves and the text before the cursor.
                 int d = newSS - oldSS;
-                if (d == -1) log.event(t, "delete", "n", 1);
-                else if (d < -1 || d > 1) log.event(t, "cursor_jump", "delta", d);
+                CharSequence before = d >= -1 ? ime.getCurrentInputConnection() == null ? null
+                        : ime.getCurrentInputConnection().getTextBeforeCursor(48, 0) : null;
+                tracker().onCursorMove(t, d, before);
             }
         } catch (Throwable e) {
             // never break typing
