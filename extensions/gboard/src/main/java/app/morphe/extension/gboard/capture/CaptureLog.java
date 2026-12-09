@@ -19,6 +19,7 @@ import java.util.TimeZone;
 public final class CaptureLog implements WordTracker.Sink {
     private final File dir;
     private final int retentionDays;
+    private final String prefix;
     private BufferedWriter out;
     /** Lines successfully written since this object was created (diagnostics). */
     public volatile long linesWritten;
@@ -27,6 +28,12 @@ public final class CaptureLog implements WordTracker.Sink {
     private String openDay;
 
     public CaptureLog(File dir, int retentionDays) {
+        this(dir, retentionDays, "cap-");
+    }
+
+    /** {@code prefix} is "cap-" for the main log and "words-" for the opt-in word samples. */
+    public CaptureLog(File dir, int retentionDays, String prefix) {
+        this.prefix = prefix;
         this.dir = dir;
         this.retentionDays = retentionDays;
         //noinspection ResultOfMethodCallIgnored
@@ -41,11 +48,12 @@ public final class CaptureLog implements WordTracker.Sink {
             if (!day.equals(openDay)) {
                 close();
                 out = new BufferedWriter(new OutputStreamWriter(
-                        new FileOutputStream(new File(dir, "cap-" + day + ".jsonl"), true),
+                        new FileOutputStream(new File(dir, prefix + day + ".jsonl"), true),
                         StandardCharsets.UTF_8));
                 openDay = day;
             }
-            StringBuilder sb = new StringBuilder("{\"t\":").append(nowMs)
+            // Timestamps are rounded down to the second; gaps are measured in memory, not from these.
+            StringBuilder sb = new StringBuilder("{\"t\":").append(nowMs / 1000 * 1000)
                     .append(",\"e\":").append(quote(type));
             for (int i = 0; i + 1 < kv.length; i += 2) {
                 sb.append(',').append(quote(String.valueOf(kv[i]))).append(':');
@@ -68,11 +76,11 @@ public final class CaptureLog implements WordTracker.Sink {
         openDay = null;
     }
 
-    /** Delete every log file. */
+    /** Delete every file of this log (only files with this log's prefix). */
     public synchronized void wipe() {
         close();
         File[] files = dir.listFiles();
-        if (files != null) for (File f : files) //noinspection ResultOfMethodCallIgnored
+        if (files != null) for (File f : files) if (f.getName().startsWith(prefix)) //noinspection ResultOfMethodCallIgnored
             f.delete();
     }
 
@@ -85,18 +93,25 @@ public final class CaptureLog implements WordTracker.Sink {
         if (files == null) return 0;
         for (File f : files) {
             String n = f.getName();
-            if (n.startsWith("cap-") && n.endsWith(".jsonl")) {
-                String d = n.substring(4, n.length() - 6);
+            if (n.startsWith(prefix) && n.endsWith(".jsonl")) {
+                String d = n.substring(prefix.length(), n.length() - 6);
                 if (d.compareTo(cutoffDay) < 0 && f.delete()) removed++;
             }
         }
         return removed;
     }
 
-    /** "cap-20261208.jsonl" -> "gboard-capture-20261208.txt" (a .txt so file apps open it); null if not a log file. */
+    /**
+     * "cap-20261208.jsonl" -> "gboard-capture-20261208.txt" and "words-20261208.jsonl" ->
+     * "gboard-words-20261208.txt" (a .txt so file apps open it); null if not a log file.
+     */
     public static String exportName(String logFileName) {
-        if (logFileName == null || !logFileName.startsWith("cap-") || !logFileName.endsWith(".jsonl")) return null;
-        return "gboard-capture-" + logFileName.substring(4, logFileName.length() - 6) + ".txt";
+        if (logFileName == null || !logFileName.endsWith(".jsonl")) return null;
+        if (logFileName.startsWith("cap-"))
+            return "gboard-capture-" + logFileName.substring(4, logFileName.length() - 6) + ".txt";
+        if (logFileName.startsWith("words-"))
+            return "gboard-words-" + logFileName.substring(6, logFileName.length() - 6) + ".txt";
+        return null;
     }
 
     private static String day(long ms) {

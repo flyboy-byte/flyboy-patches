@@ -98,6 +98,67 @@ public final class CaptureGuard {
         return outcome(composed, committed);
     }
 
+    /** Inter-key gap in coarse buckets, so exact timing (a typing fingerprint) is not stored. */
+    public static String gapBucket(long ms) {
+        if (ms < 0) return "first";
+        if (ms < 100) return "<100";
+        if (ms < 200) return "100-199";
+        if (ms < 350) return "200-349";
+        if (ms < 600) return "350-599";
+        if (ms < 1000) return "600-999";
+        if (ms < 2000) return "1-2s";
+        return ">2s";
+    }
+
+    /** Levenshtein distance, case-insensitive. Words are short, so the plain table is fine. */
+    public static int editDistance(String a, String b) {
+        a = a.toLowerCase(java.util.Locale.ROOT);
+        b = b.toLowerCase(java.util.Locale.ROOT);
+        int[] prev = new int[b.length() + 1];
+        int[] cur = new int[b.length() + 1];
+        for (int j = 0; j <= b.length(); j++) prev[j] = j;
+        for (int i = 1; i <= a.length(); i++) {
+            cur[0] = i;
+            for (int j = 1; j <= b.length(); j++) {
+                int sub = prev[j - 1] + (a.charAt(i - 1) == b.charAt(j - 1) ? 0 : 1);
+                cur[j] = Math.min(sub, Math.min(prev[j] + 1, cur[j - 1] + 1));
+            }
+            int[] t = prev; prev = cur; cur = t;
+        }
+        return prev[b.length()];
+    }
+
+    /** The app's package mapped to a broad category on the phone, so package names are not stored. */
+    public static String appCategory(String pkg) {
+        if (pkg == null || pkg.isEmpty()) return "unknown";
+        String p = pkg.toLowerCase(java.util.Locale.ROOT);
+        if (has(p, "anthropic", "openai", "chatgpt", "gemini", "bard", "perplexity", "copilot", "deepseek", "mistral", "poe"))
+            return "ai_chat";
+        if (has(p, "whatsapp", "messaging", "mms", "signal", "telegram", "thoughtcrime", "discord", "snapchat",
+                "messenger", "orca", "slack", "teams", "beeper", "element", "viber", "wechat", "line.android"))
+            return "messaging";
+        if (p.equals("com.google.android.gm") || has(p, "email", "mail", "outlook"))
+            return "email";
+        if (has(p, "chrome", "brave", "firefox", "mozilla", "browser", "vanadium", "duckduckgo", "opera", "edge", "kiwi", "bromite", "cromite"))
+            return "browser";
+        if (has(p, "docs", "keep", "notes", "notion", "obsidian", "evernote", "onenote", "office", "word", "editor", "markor", "joplin"))
+            return "notes_docs";
+        if (has(p, "twitter", "instagram", "facebook", "reddit", "tiktok", "mastodon", "threads", "bluesky", "youtube"))
+            return "social";
+        if (has(p, "launcher", "quicksearchbox", "googlequicksearch", "search"))
+            return "launcher_search";
+        if (has(p, "settings", "documentsui", "android.systemui", "permissioncontroller", "packageinstaller"))
+            return "system";
+        if (has(p, "maps", "uber", "lyft"))
+            return "maps";
+        return "other";
+    }
+
+    private static boolean has(String p, String... parts) {
+        for (String part : parts) if (p.contains(part)) return true;
+        return false;
+    }
+
     static boolean isWordChar(char c) {
         return Character.isLetter(c) || c == '\'' || c == '’';
     }

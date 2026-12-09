@@ -9,6 +9,7 @@ final class CapturePrefs {
     private static final String PAUSED = "paused";
     private static final String AUTO_EXPORT = "autoExport";
     private static final String RECORD_TAPS = "recordTaps";
+    private static final String WORD_SAMPLES = "wordSamples";
 
     private CapturePrefs() {}
 
@@ -29,4 +30,8 @@ final class CapturePrefs {
      */
     static boolean recordTaps(Context c) { return sp(c).getBoolean(RECORD_TAPS, false); }
     static void setRecordTaps(Context c, boolean v) { sp(c).edit().putBoolean(RECORD_TAPS, v).apply(); }
+
+    /** Off by default: stores real words for autocorrect fixes only, kept 7 days. */
+    static boolean wordSamples(Context c) { return sp(c).getBoolean(WORD_SAMPLES, false); }
+    static void setWordSamples(Context c, boolean v) { sp(c).edit().putBoolean(WORD_SAMPLES, v).apply(); }
 }
