@@ -41,6 +41,12 @@ final class WordTracker {
     private int fieldTyped;
     private int fieldDeleted;
     private int fieldWords;
+    // Per-field summary, written on field_end so the log answers its own questions.
+    private int fieldKept, fieldCase, fieldCompletion, fieldSplit, fieldFix, fieldOdd;
+    private int fieldUndos, fieldSwipe, fieldTimedKeys;
+    private long fieldActiveMs;
+    /** Gaps longer than this are pauses, not typing, and are left out of the typing speed. */
+    static final long PAUSE_MS = 2000;
 
     private String changedTyped;
     private String changedFinal;
@@ -71,10 +77,21 @@ final class WordTracker {
         fieldOpen = false;
         if (fieldTyped > 0 || fieldDeleted > 0) {
             // "unfinished": the field closed with a word still being typed (e.g. a search box).
+            // corrPer100: deletes per 100 characters typed. cpm: characters per minute while
+            // actively typing (pauses over 2 s left out); -1 when too few keys to tell.
+            int corr = fieldTyped == 0 ? 0 : Math.round(fieldDeleted * 100f / fieldTyped);
+            int cpm = fieldTimedKeys < 5 || fieldActiveMs <= 0 ? -1
+                    : Math.round(fieldTimedKeys * 60000f / fieldActiveMs);
             sink.event(nowMs, "field_end", "typed", fieldTyped, "deleted", fieldDeleted, "words", fieldWords,
-                    "unfinished", !typed.isEmpty() && !numeric ? 1 : 0);
+                    "unfinished", !typed.isEmpty() && !numeric ? 1 : 0,
+                    "corrPer100", corr, "cpm", cpm,
+                    "kept", fieldKept, "fix", fieldFix, "completion", fieldCompletion, "split", fieldSplit,
+                    "case", fieldCase, "odd", fieldOdd, "undo", fieldUndos, "swipeOrVoice", fieldSwipe);
         }
         fieldTyped = fieldDeleted = fieldWords = 0;
+        fieldKept = fieldCase = fieldCompletion = fieldSplit = fieldFix = fieldOdd = 0;
+        fieldUndos = fieldSwipe = fieldTimedKeys = 0;
+        fieldActiveMs = 0;
     }
 
     /** Current partial word, for tests. */
@@ -103,7 +120,12 @@ final class WordTracker {
         int n = before.length();
         char last = n == 0 ? 0 : before.charAt(n - 1);
         boolean endsInWord = n > 0 && CaptureGuard.isWordChar(last);
-        String gap = CaptureGuard.gapBucket(lastKeyMs < 0 ? -1 : t - lastKeyMs);
+        long gapMs = lastKeyMs < 0 ? -1 : t - lastKeyMs;
+        String gap = CaptureGuard.gapBucket(gapMs);
+        if ((delta == 1 || delta == -1) && gapMs >= 0 && gapMs <= PAUSE_MS) {
+            fieldActiveMs += gapMs;
+            fieldTimedKeys++;
+        }
 
         if (delta < 0) {
             if (undo(t, before, endsInWord)) return;
@@ -151,6 +173,7 @@ final class WordTracker {
             String w = CaptureGuard.trailingWord(before);
             if (!w.isEmpty()) {
                 fieldWords++;
+                fieldSwipe++;
                 // Several characters with no keys typed: a swiped or dictated word.
                 sink.event(t, "commit", "outcome", "none", "via", "swipe_or_voice", "len", w.length(),
                         "gap", gap);
@@ -173,9 +196,18 @@ final class WordTracker {
         int ed = fin.isEmpty() ? 0 : CaptureGuard.editDistance(typed, fin);
         fieldWords++;
         if ("changed".equals(outcome)) {
-            sink.event(t, "commit", "outcome", outcome, "kind", changeKind(typed, fin, before), "via", via,
+            String kind = changeKind(typed, fin, before);
+            switch (kind) {
+                case "case": fieldCase++; break;
+                case "completion": fieldCompletion++; break;
+                case "split": fieldSplit++; break;
+                case "fix": fieldFix++; break;
+                default: fieldOdd++; break;
+            }
+            sink.event(t, "commit", "outcome", outcome, "kind", kind, "via", via,
                     "typedLen", typed.length(), "len", fin.length(), "ed", ed, "gap", gap);
         } else {
+            if ("kept".equals(outcome)) fieldKept++;
             sink.event(t, "commit", "outcome", outcome, "via", via,
                     "typedLen", typed.length(), "len", fin.length(), "ed", ed, "gap", gap);
         }
@@ -251,6 +283,7 @@ final class WordTracker {
         changedMs = -1;
         lastKeyMs = t;
         fieldDeleted++;
+        fieldUndos++;
         typed = w;
         return true;
     }

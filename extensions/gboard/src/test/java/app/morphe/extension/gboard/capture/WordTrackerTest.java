@@ -126,7 +126,7 @@ public class WordTrackerTest {
         long t = type(5000, "", "hi ");
         w.onCursorMove(t + 150, -1, "hi");
         w.fieldEnded(t + 500);
-        assertEquals("field_end[typed, 3, deleted, 1, words, 1, unfinished, 1]", last("field_end"));
+        assertEquals("field_end[typed, 3, deleted, 1, words, 1, unfinished, 1, corrPer100, 33, cpm, -1, kept, 1, fix, 0, completion, 0, split, 0, case, 0, odd, 0, undo, 0, swipeOrVoice, 0]", last("field_end"));
         w.fieldEnded(t + 600);
         assertEquals(1, count("field_end"));
     }
@@ -220,6 +220,20 @@ public class WordTrackerTest {
         w.fieldStarted(0);
         type(5000, "", "you");
         w.fieldEnded(6000);
-        assertEquals("field_end[typed, 3, deleted, 0, words, 0, unfinished, 1]", last("field_end"));
+        assertEquals("field_end[typed, 3, deleted, 0, words, 0, unfinished, 1, corrPer100, 0, cpm, -1, kept, 0, fix, 0, completion, 0, split, 0, case, 0, odd, 0, undo, 0, swipeOrVoice, 0]", last("field_end"));
+    }
+
+    @Test
+    public void fieldSummaryAnswersTheQuestions() {
+        w.fieldStarted(0);
+        long t = type(5000, "", "hello ");          // kept, 6 keys 150 ms apart
+        t = type(t, "hello ", "teh");
+        w.onCursorMove(t + 150, 1, "hello the ");     // fix
+        w.onCursorMove(t + 400, -1, "hello teh");     // undo
+        w.fieldEnded(t + 1000);
+        String e = last("field_end");
+        assertTrue(e, e.contains("kept, 1, fix, 1,") && e.contains("undo, 1,"));
+        // 9 timed keys over 1,450 ms of active typing.
+        assertTrue(e, e.contains("cpm, 372,") || e.contains("cpm, 375,"));
     }
 }
