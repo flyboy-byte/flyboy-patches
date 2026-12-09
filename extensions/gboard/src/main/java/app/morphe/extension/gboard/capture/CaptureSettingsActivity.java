@@ -79,6 +79,17 @@ public class CaptureSettingsActivity extends Activity {
         });
         root.addView(auto);
 
+        Switch taps = new Switch(this);
+        taps.setText("Record taps (may break the clipboard panel)");
+        taps.setChecked(CapturePrefs.recordTaps(this));
+        taps.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton b, boolean checked) {
+                CapturePrefs.setRecordTaps(CaptureSettingsActivity.this, checked);
+            }
+        });
+        root.addView(taps);
+
         Button export = new Button(this);
         export.setText("Export to Downloads now");
         export.setOnClickListener(new View.OnClickListener() {
