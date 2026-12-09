@@ -26,6 +26,8 @@ public final class CaptureLog implements WordTracker.Sink {
     /** Last write failure, or null (diagnostics). */
     public volatile String lastError;
     private String openDay;
+    /** Line number within the open day file, so events keep their order when several share a second. */
+    private long seq;
 
     public CaptureLog(File dir, int retentionDays) {
         this(dir, retentionDays, "cap-");
@@ -47,13 +49,17 @@ public final class CaptureLog implements WordTracker.Sink {
             String day = day(nowMs);
             if (!day.equals(openDay)) {
                 close();
+                File f = new File(dir, prefix + day + ".jsonl");
+                seq = countLines(f);
                 out = new BufferedWriter(new OutputStreamWriter(
-                        new FileOutputStream(new File(dir, prefix + day + ".jsonl"), true),
-                        StandardCharsets.UTF_8));
+                        new FileOutputStream(f, true), StandardCharsets.UTF_8));
                 openDay = day;
             }
             // Timestamps are rounded down to the second; gaps are measured in memory, not from these.
+            // "t" is Unix time in ms (UTC, rounded down to the second). "i" counts lines in the
+            // day file from 0 and gives the true order when events share a second.
             StringBuilder sb = new StringBuilder("{\"t\":").append(nowMs / 1000 * 1000)
+                    .append(",\"i\":").append(seq)
                     .append(",\"e\":").append(quote(type));
             for (int i = 0; i + 1 < kv.length; i += 2) {
                 sb.append(',').append(quote(String.valueOf(kv[i]))).append(':');
@@ -63,6 +69,7 @@ public final class CaptureLog implements WordTracker.Sink {
             }
             out.write(sb.append("}\n").toString());
             out.flush();
+            seq++;
             linesWritten++;
         } catch (IOException e) {
             // Logging must never break typing; keep the reason for the diagnostics panel.
@@ -112,6 +119,19 @@ public final class CaptureLog implements WordTracker.Sink {
         if (logFileName.startsWith("words-"))
             return "gboard-words-" + logFileName.substring(6, logFileName.length() - 6) + ".txt";
         return null;
+    }
+
+    private static long countLines(File f) {
+        if (!f.exists()) return 0;
+        long n = 0;
+        try (java.io.InputStream in = new java.io.FileInputStream(f)) {
+            byte[] buf = new byte[8192];
+            int r;
+            while ((r = in.read(buf)) > 0) for (int k = 0; k < r; k++) if (buf[k] == '\n') n++;
+        } catch (IOException e) {
+            return 0;
+        }
+        return n;
     }
 
     private static String day(long ms) {

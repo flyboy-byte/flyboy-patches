@@ -138,12 +138,12 @@ public class CaptureSettingsActivity extends Activity {
         test.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                CaptureLog l = new CaptureLog(logDir(), TypingCapture.RETENTION_DAYS);
+                CaptureLog l = TypingCapture.mainLog(logDir());
+                long before = l.linesWritten;
                 l.event(System.currentTimeMillis(), "test");
-                l.close();
                 refresh();
                 Toast.makeText(CaptureSettingsActivity.this,
-                        l.linesWritten == 1 ? "Test line written and read back" : "Write failed: " + l.lastError,
+                        l.linesWritten == before + 1 ? "Test line written and read back" : "Write failed: " + l.lastError,
                         Toast.LENGTH_LONG).show();
             }
         });

@@ -82,10 +82,7 @@ public final class TypingCapture {
      */
     private static void evaluateField(InputMethodService ime, EditorInfo info, String via) {
         evaluated = true;
-        if (log == null) {
-            logDir = logDir(ime);
-            log = new CaptureLog(logDir, RETENTION_DAYS);
-        }
+        if (log == null) mainLog(logDir(ime));
         tracker().fieldStarted(now());
         tracker().setWordSink(CapturePrefs.wordSamples(ime) ? wordsLog() : null);
         if (info == null) {
@@ -132,6 +129,17 @@ public final class TypingCapture {
             old.delete();
         }
         return dir;
+    }
+
+    /** The main log, shared with the settings screen so line numbers stay in order. */
+    static synchronized CaptureLog mainLog(File dir) {
+        CaptureLog l = log;
+        if (l == null) {
+            logDir = dir;
+            l = new CaptureLog(dir, RETENTION_DAYS);
+            log = l;
+        }
+        return l;
     }
 
     private static CaptureLog wordsLog() {
