@@ -1,0 +1,33 @@
+/*
+ * Flyboy Patches
+ * https://github.com/flyboy-byte/flyboy-patches
+ *
+ * Built on Hushfacebook's Marketplace only patch
+ * (https://github.com/SysAdminDoc/Hushfacebook, GPL-3.0, Copyright 2026 Hushfacebook contributors).
+ * The hooks it depends on (the tab bar filter and the start tab) are ported from there with their
+ * own headers; see docs/FACEBOOK_PROVENANCE.md for the upstream commit each file came from.
+ *
+ * See the included NOTICE file for GPLv3 Section 7 terms that apply to this code.
+ */
+package app.morphe.patches.facebook.navigation.marketplaceonly
+
+import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patches.facebook.navigation.starttab.openOnChosenTabPatch
+import app.morphe.patches.facebook.navigation.tabbar.tabBarFilterPatch
+import app.morphe.patches.shared.compat.AppCompatibilities
+
+/**
+ * Leaves Marketplace, Notifications and the profile or Menu tab in Facebook's tab bar and opens
+ * Facebook on Marketplace. Always on: unlike Hushfacebook's version there is no switch, because
+ * this bundle exists to make Facebook a Marketplace app.
+ */
+@Suppress("unused")
+val marketplaceOnlyPatch = bytecodePatch(
+    name = "Marketplace only",
+    description = "Turns Facebook into a Marketplace app. The tab bar keeps only Marketplace, " +
+        "Notifications and your profile or Menu, and Facebook opens on Marketplace.",
+    default = true,
+) {
+    dependsOn(tabBarFilterPatch, openOnChosenTabPatch)
+    compatibleWith(*AppCompatibilities.facebook())
+}
