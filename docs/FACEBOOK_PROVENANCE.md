@@ -14,7 +14,6 @@ Files keep upstream's header; where Flyboy changed one, a "Modified for Flyboy P
 | `facebook/navigation/starttab/StartTabAnchors.kt` | same | `MAIN_TAB_ACTIVITY` imported from `misc/extension` |
 | `facebook/navigation/starttab/OpenOnChosenTabPatch.kt` | same | no settings, Feeds tab hooks removed, not user-selectable |
 | `facebook/misc/extension/ExtensionSupport.kt` | same | `returnEarly` from the patcher; `MAIN_TAB_ACTIVITY` and `declaredInHierarchy` moved in from `misc/settings/SettingsPatch.kt` |
-| `facebook/misc/extension/FacebookExtensionPatch.kt` | same | only merges the extension; no shared library, no context hook |
 | `facebook/shared/MobileConfigReads.kt`, `Redex.kt` | same | none |
 | `facebook/search/BranchTarget.kt` | `search/MetaAiSearchAnchors.kt` (one function) | split out |
 | `facebook/feed/HoldsString.kt` | `feed/Recommendations.kt` (one function) | split out |
@@ -31,6 +30,11 @@ Files keep upstream's header; where Flyboy changed one, a "Modified for Flyboy P
 | extension `misc/FacebookSignature.java` | same | same-key Meta family caller rule and hook counter removed |
 | `facebook/ads/prefetch/BlockAdPrefetchPatch.kt`, `facebook/ads/telemetry/BlockAdTelemetryPatch.kt` | same | no settings switch, not user-selectable |
 | `facebook/shared/Neuter.kt` | same | `returnEarly` from the patcher |
+| `facebook/notifications/BlockPromotionalNotificationsPatch.kt`, `NotificationAnchors.kt` | same | no settings patch; the hook asks `NotificationFilter`; not user-selectable |
+| `facebook/misc/extension/FacebookExtensionPatch.kt` (rewritten) | same | merges the extension and calls `FlyboyEntry.onApplicationCreate` |
+| `facebook/settings/FlyboySettingsPatch.kt` | `misc/settings/SettingsPatch.kt` (hook sites only) | written here |
+| extension `settings/FlyboyEntry.java`, `FlyboySettings.java` | `settings/SettingsEntry.java` (shortcut idea only) | written here |
+| extension `notifications/NotificationFilter.java` | `notifications/NotificationKinds.java` (push kinds list) | written here |
 | extension `shim/*` | written here | stand-ins for Hushfacebook's logger and hook status |
 
 Not ported: the settings screen, "Install beside Meta's apps" (not needed with no Facebook or

@@ -15,6 +15,8 @@ import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patches.facebook.ads.prefetch.blockAdPrefetchPatch
 import app.morphe.patches.facebook.ads.telemetry.blockAdTelemetryPatch
 import app.morphe.patches.facebook.misc.resignedtrust.fbnsSignersPatch
+import app.morphe.patches.facebook.notifications.blockPromotionalNotificationsPatch
+import app.morphe.patches.facebook.settings.flyboySettingsPatch
 import app.morphe.patches.facebook.misc.resignedtrust.restoreTrustPatch
 import app.morphe.patches.facebook.navigation.starttab.openOnChosenTabPatch
 import app.morphe.patches.facebook.navigation.tabbar.tabBarFilterPatch
@@ -29,12 +31,15 @@ import app.morphe.patches.shared.compat.AppCompatibilities
 val marketplaceOnlyPatch = bytecodePatch(
     name = "Marketplace only",
     description = "Turns Facebook into a Marketplace app. The tab bar keeps only Marketplace, " +
-        "Notifications and your profile or Menu, and Facebook opens on Marketplace.",
+        "Notifications and your profile or Menu, and Facebook opens on Marketplace. Long-press the " +
+        "Facebook icon and pick Marketplace settings to turn the notification filter on or off.",
     default = true,
 ) {
     // The two re-signed fixes keep login, profiles and push working on a build Meta didn't sign.
     dependsOn(tabBarFilterPatch, openOnChosenTabPatch, restoreTrustPatch, fbnsSignersPatch)
     // Ad tracking and background ad downloads stop whether or not an ad ever reaches the screen.
     dependsOn(blockAdPrefetchPatch, blockAdTelemetryPatch)
+    // The settings dialog (long-press the icon) and the push filter it switches.
+    dependsOn(flyboySettingsPatch, blockPromotionalNotificationsPatch)
     compatibleWith(*AppCompatibilities.facebook())
 }
