@@ -6,7 +6,7 @@ package app.morphe.patches.facebook.navigation.starttab
 
 import app.morphe.patches.facebook.feed.holdsString
 import app.morphe.patches.facebook.misc.extension.EXTENSION_PACKAGE
-import app.morphe.patches.facebook.misc.settings.MAIN_TAB_ACTIVITY
+import app.morphe.patches.facebook.misc.extension.MAIN_TAB_ACTIVITY
 import app.morphe.patches.facebook.search.branchTarget
 import app.morphe.patches.facebook.shared.readsMobileConfig
 import com.android.tools.smali.dexlib2.AccessFlags

@@ -11,11 +11,12 @@ Files keep upstream's header; where Flyboy changed one, a "Modified for Flyboy P
 |---|---|---|
 | `patches/shared/compat/AppCompatibilities.kt` | same | none |
 | `facebook/navigation/tabbar/TabBarAnchors.kt`, `TabBarFilterPatch.kt` | same | none |
-| `facebook/navigation/starttab/StartTabAnchors.kt` | same | none |
+| `facebook/navigation/starttab/StartTabAnchors.kt` | same | `MAIN_TAB_ACTIVITY` imported from `misc/extension` |
 | `facebook/navigation/starttab/OpenOnChosenTabPatch.kt` | same | no settings, Feeds tab hooks removed, not user-selectable |
 | `facebook/misc/extension/ExtensionSupport.kt` | same | `returnEarly` from the patcher; `MAIN_TAB_ACTIVITY` and `declaredInHierarchy` moved in from `misc/settings/SettingsPatch.kt` |
 | `facebook/misc/extension/FacebookExtensionPatch.kt` | same | only merges the extension; no shared library, no context hook |
 | `facebook/shared/MobileConfigReads.kt`, `Redex.kt` | same | none |
+| `facebook/search/BranchTarget.kt` | `search/MetaAiSearchAnchors.kt` (one function) | split out |
 | `facebook/feed/HoldsString.kt` | `feed/Recommendations.kt` (one function) | split out |
 | `util/RegisterLiveness.kt`, `util/PatchContracts.kt` | same | none |
 | `util/SuperclassChain.kt` | `util/BytecodeUtils.kt` (one function) | split out |
