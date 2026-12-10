@@ -97,13 +97,15 @@ val viewOnceUnlockPatch = bytecodePatch(
                 method.addInstructionsWithLabels(
                     0,
                     """
-                        const/4 v0, 0x1
-                        if-ne p1, v0, :keep
-                        iget-object v0, p0, $keyRef
+                        move/from16 v0, p1
+                        const/4 v1, 0x1
+                        if-ne v0, v1, :keep
+                        move-object/from16 v0, p0
+                        iget-object v0, v0, $keyRef
                         if-eqz v0, :keep
                         iget-boolean v1, v0, $fromMeRef
                         if-nez v1, :keep
-                        const/4 p1, 0x0
+                        move/16 p1, v1
                     """,
                     ExternalLabel("keep", method.getInstruction(0)),
                 )

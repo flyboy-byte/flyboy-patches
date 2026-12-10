@@ -1,161 +1,72 @@
 /*
- * Ported from MightyMichs-Patches (GPL-3.0), https://github.com/mich111discord/MightyMichs-Patches
- * file patches/src/main/kotlin/mightymich/morphe/patches/com.whatsapp/RemoveMetaAI.kt
- * at commit 3ec12a45a219b7ad35b2431e84419aee7a841ff4 (v1.21.0, 2026-12-09).
- * Modified for Flyboy Patches: package renamed. Research branch, not reviewed for release.
+ * Flyboy Patches, 2026. Anchors (log strings and lookup steps) follow WaEnhancer
+ * (https://github.com/Dev4Mod/WaEnhancer, GPL-3.0) at commit
+ * 88f9e7dc0854dd101e97248a8eb110835c8ec213 (v1.7.0, 2026-12-09),
+ * app/src/main/java/com/wmods/wppenhacer/xposed/core/devkit/Unobfuscator.kt and
+ * features/general/{PropsHook,Others}.kt. WaEnhancer hooks at runtime with
+ * Xposed and DexKit; this file does the same lookups at patch time and edits the bytecode.
+ * Replaces the keyword-guessing versions from MightyMichs-Patches.
  */
 package app.morphe.patches.whatsapp
 
-import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
+import app.morphe.patcher.Fingerprint
+import app.morphe.patcher.StringComparisonType
+import app.morphe.patcher.extensions.InstructionExtensions.addInstructionsWithLabels
+import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
+import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.bytecodePatch
-import app.morphe.patcher.patch.booleanOption
+import app.morphe.patcher.string
+import app.morphe.patcher.util.smali.ExternalLabel
 import com.android.tools.smali.dexlib2.AccessFlags
 
+private const val PATCH = "Remove Meta AI"
+
 /**
- * Hide Meta AI entry points in WhatsApp (home FAB / pill, hub tab, related gates).
- *
- * Anchors for 2.26.x:
- * - preference key bonsai_meta_ai_button_setting_enabled (older builds)
- * - UI hub com.whatsapp.aihub.metaai (AiFragmentBase)
- * - user-visible "Meta AI" / "Ask Meta AI" strings
- *
- * Forces small ()Z show-gates to false and soft-no-ops obvious Meta AI UI setup
- * methods. Soft-success so missing anchors do not fail the patch session.
+ * Server feature flags WaEnhancer turns off for "Disable Meta AI" (Others.kt, v1.7.0). They are
+ * numeric ids read through WhatsApp's boolean flag getter, and can change between versions.
  */
+private val META_AI_FLAGS = listOf(7413, 8025, 6251)
+
+/** WhatsApp's boolean server-flag getter (WaEnhancer loadPropsBooleanMethod). */
+internal object BooleanPropFingerprint : Fingerprint(
+    filters = listOf(string("Unknown BooleanField", StringComparisonType.CONTAINS)),
+)
+
 @Suppress("unused")
 val removeMetaAIPatch = bytecodePatch(
-    name = "Remove Meta AI",
-    description = "Hides Meta AI on the chats home screen (FAB / pill), related hub entry " +
-        "points, and common feature gates. Does not delete existing Meta AI chats.",
-    default = true,
+    name = PATCH,
+    description = "Turns off the server flags behind Meta AI's button and entry points. " +
+        "Does not delete existing Meta AI chats.",
+    default = false,
 ) {
     compatibleWith(WhatsAppCompatibility.WHATSAPP)
 
-    val aggressive by booleanOption(
-        key = "aggressive",
-        default = false,
-        title = "Aggressive hide",
-        description = "Also force extra ()Z methods in Meta-AI-anchored classes. " +
-            "May hide unrelated AI experiments; leave off unless the FAB still shows.",
-    )
-
     execute {
-        val returnFalse = """
-            const/4 v0, 0x0
-            return v0
-        """
+        val method = BooleanPropFingerprint.method
+        if (method.returnType != "Z") {
+            throw PatchException("$PATCH: flag getter ${method.definingClass}->${method.name} returns ${method.returnType}, not boolean")
+        }
+        val types = method.parameterTypes.map { it.toString() }
+        val idIndex = types.indexOfLast { it == "I" }
+        if (idIndex < 0) throw PatchException("$PATCH: flag getter has no int id parameter")
+        val idRegister = (if (AccessFlags.STATIC.isSet(method.accessFlags)) 0 else 1) +
+            types.take(idIndex).sumOf { if (it == "J" || it == "D") 2 else 1 }
+        method.requireWaLocals(PATCH, 2)
 
-        var hits = 0
-        val seen = mutableSetOf<String>()
-
-        val anchors = listOf(
-            "bonsai_meta_ai_button_setting_enabled",
-            "Meta AI",
-            "meta_ai",
-            "MetaAI",
-            "metaai",
-            "AiFragmentBase",
-            "aihub",
-            "com.whatsapp.aihub",
-            "Ask Meta AI",
-            "meta-ai",
+        val checks = META_AI_FLAGS.joinToString("\n") { id ->
+            "const/16 v1, 0x${id.toString(16)}\nif-eq v0, v1, :off"
+        }
+        method.addInstructionsWithLabels(
+            0,
+            """
+                move/from16 v0, p$idRegister
+                $checks
+                goto :keep
+                :off
+                const/4 v0, 0x0
+                return v0
+            """,
+            ExternalLabel("keep", method.getInstruction(0)),
         )
-
-        fun looksLikeShowGate(name: String): Boolean {
-            val n = name.lowercase()
-            return n.contains("meta") ||
-                n.contains("ai") ||
-                n.contains("bonsai") ||
-                n.contains("bot") ||
-                n.startsWith("is") ||
-                n.startsWith("has") ||
-                n.startsWith("should") ||
-                n.startsWith("can") ||
-                n.startsWith("get") ||
-                n.startsWith("check") ||
-                n.length <= 4
-        }
-
-        for (anchor in anchors) {
-            val defs = try {
-                classDefByStrings(anchor)
-            } catch (_: Exception) {
-                emptyList()
-            }
-            for (def in defs) {
-                if (AccessFlags.INTERFACE.isSet(def.accessFlags)) continue
-                val typeName = def.type
-                if (typeName.startsWith("Landroid") ||
-                    typeName.startsWith("Landroidx") ||
-                    typeName.startsWith("Ljava") ||
-                    typeName.startsWith("Lkotlin") ||
-                    typeName.startsWith("Lcom/google")
-                ) {
-                    continue
-                }
-                val inScope =
-                    typeName.contains("whatsapp", ignoreCase = true) ||
-                        typeName.contains("aihub", ignoreCase = true) ||
-                        typeName.contains("metaai", ignoreCase = true) ||
-                        typeName.startsWith("LX/") ||
-                        typeName.startsWith("Lcom/whatsapp")
-                if (!inScope && aggressive != true) continue
-                if (!seen.add(typeName)) continue
-
-                val clazz = try {
-                    mutableClassDefBy(def)
-                } catch (_: Exception) {
-                    continue
-                }
-
-                var local = 0
-                for (method in clazz.methods) {
-                    if (AccessFlags.ABSTRACT.isSet(method.accessFlags)) continue
-                    if (AccessFlags.NATIVE.isSet(method.accessFlags)) continue
-                    val impl = method.implementation ?: continue
-                    val n = method.name
-                    val count = impl.instructions.count()
-
-                    if (method.returnType == "Z" && method.parameterTypes.isEmpty()) {
-                        if (count < 1 || count > 60) continue
-                        if (aggressive != true && !looksLikeShowGate(n)) continue
-                        try {
-                            method.addInstructions(0, returnFalse)
-                            hits++
-                            local++
-                        } catch (_: Exception) {
-                        }
-                        if (local >= if (aggressive == true) 14 else 8) break
-                    }
-
-                    if (method.returnType == "V" && method.parameterTypes.size <= 1) {
-                        if (count < 1 || count > 40) continue
-                        val lower = n.lowercase()
-                        if (!(lower.contains("meta") || lower.contains("aihub") ||
-                                lower.contains("bonsai") || lower.contains("fab"))
-                        ) {
-                            continue
-                        }
-                        if (!(lower.contains("show") || lower.contains("bind") ||
-                                lower.contains("setup") || lower.contains("init") ||
-                                lower.contains("attach") || lower.contains("update") ||
-                                lower.contains("create"))
-                        ) {
-                            continue
-                        }
-                        try {
-                            method.addInstructions(0, "return-void")
-                            hits++
-                        } catch (_: Exception) {
-                        }
-                    }
-                }
-            }
-        }
-        // Soft success — Meta AI UI moves between minor versions.
-        java.util.logging.Logger.getLogger("RemoveMetaAI").let { log ->
-            if (hits == 0) log.warning("RemoveMetaAI: 0 methods patched, this patch did nothing on this APK.")
-            else log.info("RemoveMetaAI: patched $hits method(s).")
-        }
     }
 }

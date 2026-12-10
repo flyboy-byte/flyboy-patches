@@ -12,7 +12,7 @@ Status: research branch only. Nothing here is in a Flyboy release.
 - package renamed to `app.morphe.patches.whatsapp`, with a header on every file naming the source;
 - the 12 "soft-success" patches now log how many methods they changed, and warn when it is 0,
   so a patch that silently does nothing shows up in the Morphe log;
-- **Typing indicator**, **Freeze last seen** and **View once media** were rewritten (see below);
+- **Typing indicator**, **Freeze last seen**, **View once media** and **Remove Meta AI** were rewritten (see below);
 - the preview PNGs under `icons/` were not copied (the patch embeds its icons in
   `WhatsAppIconAssets.kt`).
 
@@ -62,9 +62,10 @@ for the Facebook patch. `WaAnchors.kt` does the same lookups at patch time:
 |---|---|---|
 | Typing indicator | method with `HandleMeComposing/sendComposing` and an int parameter | returns at once (hides typing and recording) |
 | Freeze last seen | method with `presencestatemanager/setAvailable/new-state` | returns at once |
+| Remove Meta AI | the boolean server-flag getter (`Unknown BooleanField`) | flags 7413, 8025 and 6251 read false. WaEnhancer also turns off the `bonsai_meta_ai_button_setting_enabled` pref, which is not done here yet |
 | View once media | method with `INSERT_VIEW_ONCE_SQL` → the two-method interface it calls → `(I)V` setters on FMessage classes implementing it; FMessage found by `FMessage/getSenderUserJid/key.id` | flag 1 becomes 0 when the message key's fromMe is false |
 
-All three now stop the build with an error if an anchor is missing, instead of silently doing
+All four now stop the build with an error if an anchor is missing, instead of silently doing
 nothing. They are compile-checked only (no APK in this environment) and default to off.
 
 ## Triage: useful to an average user × likely to work
@@ -75,7 +76,7 @@ nothing. They are compile-checked only (no APK in this environment) and default 
 | Keep deleted messages | high | high | keep, verify; check that the revoke is still acknowledged |
 | View once media | high | medium | rewritten, needs a phone test |
 | Typing indicator | medium-high | high | rewritten, needs a phone test |
-| Remove Meta AI | high | medium: WaEnhancer turns off the `bonsai_meta_ai_button_setting_enabled` pref and three server flags (7413, 8025, 6251) | next |
+| Remove Meta AI | high | medium (flag ids can move between versions) | rewritten, needs a phone test |
 | Freeze last seen | medium (WhatsApp has partial built-in settings) | high | rewritten, needs a phone test |
 | Usage data | low visible value | high | keep |
 | App icon, AMOLED (resources) | medium | high | keep the resource halves |
@@ -116,6 +117,9 @@ What that means in practice:
   skipping the force-update) make your traffic differ from a real client, which is a second,
   behavioural signal.
 - Running an expired version is the clearest signal of all.
+- Keep deleted messages blocks every revoke, your own included. WaEnhancer only blocks revokes
+  from other people (fromMe false), anchored on `msgstore/edit/revoke` or `msgstore/revoking/`.
+  Worth narrowing the same way.
 - Keep deleted messages needs a check: if the stub stops WhatsApp acknowledging the revoke, the
   server may keep resending it, which would look unusual.
 
@@ -123,6 +127,6 @@ What that means in practice:
 
 1. Get WhatsApp 2.26.48.72 and check which patches hit anything (androguard dump of strings,
    classes, and the methods each patch would touch).
-2. Phone-test the three rewrites, then do Remove Meta AI and re-check Keep deleted messages against WaEnhancer's AntiRevoke.
+2. Phone-test the four rewrites, then narrow Keep deleted messages to other people's deletes.
 3. Drop or disable the patches marked "drop".
 4. Test on a spare number only.
