@@ -23,6 +23,9 @@ import android.os.Handler;
 import android.os.Looper;
 import android.util.Log;
 import android.view.View;
+import android.view.ViewGroup;
+import android.view.ViewTreeObserver;
+import android.widget.Toast;
 import android.widget.CheckBox;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
@@ -30,6 +33,9 @@ import android.widget.TextView;
 
 import androidx.annotation.Nullable;
 
+import java.util.Collections;
+import java.util.Set;
+import java.util.WeakHashMap;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 /**
@@ -72,6 +78,7 @@ public final class FlyboyEntry {
     /** Injection point at the start of the main screen's onCreate. */
     public static void onActivityCreate(Activity activity) {
         noteIntent(activity, activity == null ? null : activity.getIntent());
+        watchTitles(activity);
     }
 
     /** Injection point at the start of the main screen's onNewIntent. */
@@ -87,6 +94,93 @@ public final class FlyboyEntry {
             new Handler(Looper.getMainLooper()).postDelayed(() -> show(activity), SHOW_DELAY_MS);
         } catch (Throwable failure) {
             Log.w(TAG, "could not note the settings request", failure);
+        }
+    }
+
+    /** The screen title is only looked for in the top part of the window. */
+    private static final float TITLE_AREA = 0.15f;
+    /** Smaller text than this is not a screen title. */
+    private static final float TITLE_MIN_SP = 24f;
+    private static final long SCAN_DELAY_MS = 400;
+    private static final String HINT_SHOWN = "settings_hint_shown";
+
+    /** Titles that already carry the long press, held weakly so a closed screen frees them. */
+    private static final Set<View> marked = Collections.newSetFromMap(new WeakHashMap<>());
+
+    /**
+     * Gives the big title at the top of the screen ("Marketplace", "Notifications", the profile
+     * screen's) a long press that opens the settings. The title is found by how it looks, a large
+     * text near the top of the window, not by anything in Facebook's code, which Facebook renames
+     * between releases. Facebook rebuilds its screens as you switch tabs, so the search runs again,
+     * at most every few tenths of a second, whenever the layout changes.
+     */
+    private static void watchTitles(@Nullable Activity activity) {
+        try {
+            if (activity == null) return;
+            View decor = activity.getWindow().getDecorView();
+            Handler handler = new Handler(Looper.getMainLooper());
+            AtomicBoolean queued = new AtomicBoolean();
+            ViewTreeObserver.OnGlobalLayoutListener listener = () -> {
+                if (!queued.compareAndSet(false, true)) return;
+                handler.postDelayed(() -> {
+                    queued.set(false);
+                    try {
+                        if (!activity.isFinishing() && !activity.isDestroyed()) markTitles(activity, decor);
+                    } catch (Throwable failure) {
+                        Log.w(TAG, "title scan failed", failure);
+                    }
+                }, SCAN_DELAY_MS);
+            };
+            decor.getViewTreeObserver().addOnGlobalLayoutListener(listener);
+        } catch (Throwable failure) {
+            Log.w(TAG, "could not watch the titles", failure);
+        }
+    }
+
+    private static void markTitles(Activity activity, View root) {
+        int height = root.getHeight();
+        if (height <= 0) return;
+        float minPixels = TITLE_MIN_SP * activity.getResources().getDisplayMetrics().scaledDensity;
+        int[] at = new int[2];
+        if (markTitlesIn(activity, root, height * TITLE_AREA, minPixels, at)) hintOnce(activity);
+    }
+
+    /** Returns whether a title was newly marked in [view] or below it. */
+    private static boolean markTitlesIn(Activity activity, View view, float limit, float minPixels, int[] at) {
+        if (view.getVisibility() != View.VISIBLE) return false;
+        boolean marked = false;
+        if (view instanceof TextView) {
+            TextView text = (TextView) view;
+            if (text.getTextSize() >= minPixels && text.getText() != null && text.getText().length() > 0
+                    && !FlyboyEntry.marked.contains(view)) {
+                view.getLocationInWindow(at);
+                if (at[1] >= 0 && at[1] < limit) {
+                    view.setOnLongClickListener(v -> {
+                        show(activity);
+                        return true;
+                    });
+                    FlyboyEntry.marked.add(view);
+                    marked = true;
+                }
+            }
+        } else if (view instanceof ViewGroup) {
+            ViewGroup group = (ViewGroup) view;
+            for (int i = 0; i < group.getChildCount(); i++) {
+                marked |= markTitlesIn(activity, group.getChildAt(i), limit, minPixels, at);
+            }
+        }
+        return marked;
+    }
+
+    /** Tells the person once, after the first title was marked, where the settings are. */
+    private static void hintOnce(Activity activity) {
+        try {
+            if (FlyboySettings.get(HINT_SHOWN, false)) return;
+            FlyboySettings.set(HINT_SHOWN, true);
+            Toast.makeText(activity, "Long-press the title at the top for Marketplace settings",
+                    Toast.LENGTH_LONG).show();
+        } catch (Throwable failure) {
+            Log.w(TAG, "could not show the hint", failure);
         }
     }
 
