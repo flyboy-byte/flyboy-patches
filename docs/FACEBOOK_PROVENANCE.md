@@ -35,7 +35,15 @@ Files keep upstream's header; where Flyboy changed one, a "Modified for Flyboy P
 | `facebook/settings/FlyboySettingsPatch.kt` | `misc/settings/SettingsPatch.kt` (hook sites only) | written here |
 | extension `settings/FlyboyEntry.java`, `FlyboySettings.java` | `settings/SettingsEntry.java` (shortcut idea only) | written here |
 | extension `notifications/NotificationFilter.java` | `notifications/NotificationKinds.java` (push kinds list) | written here |
+| `facebook/ads/sponsoredmarketplace/*.kt` (4 files) | same | no settings, always a dependency of Marketplace only; a missing anchor is logged and skipped (`tolerate`), not a build failure; `EXTENSION_CLASSES` from `misc/extension` |
+| `facebook/updates/StopUpdatePromptsPatch.kt`, `Fingerprints.kt` | same | no settings; skipped with a warning if an anchor is missing |
+| `facebook/chats/HideTypingIndicatorPatch.kt`, `TypingAnchors.kt`, `HideReadReceiptsPatch.kt`, `ReadReceiptAnchors.kt` | same | no settings; skipped with a warning if an anchor is missing |
+| `util/ReferenceIndex.kt` | same | none |
+| extension `ads/MarketplaceAdFilter.java` | same | request, video ad and answer hooks only; switches from `FlyboySettings`; answers are read for search results and the feed, not listing pages; no diagnostics, search syntax or filter button |
+| extension `ads/MarketplaceSearchAds.java`, `MarketplacePathRemapper.java` | same | imports point at the shim package |
+| extension `ads/MarketplaceSearchSyntax.java` | same (rule holder, title and JSON readers only) | the title word list replaces the typed search rules; whole-word match |
+| extension `updates/UpdatePrompts.java`, `chats/TypingIndicator.java`, `chats/ReadReceipts.java` | same | switch from `FlyboySettings`, shim imports |
 | extension `shim/*` | written here | stand-ins for Hushfacebook's logger and hook status |
 
-Not ported: the settings screen, "Install beside Meta's apps" (not needed with no Facebook or
+Not ported: Hushfacebook's settings screen (a small dialog of our own replaces it), "Install beside Meta's apps" (not needed with no Facebook or
 Messenger app installed beside it), the feed prefetch guard, and every other Hushfacebook patch.
