@@ -29,6 +29,8 @@ Files keep upstream's header; where Flyboy changed one, a "Modified for Flyboy P
 | `facebook/misc/resignedtrust/Fingerprints.kt` | same | family scope filter fingerprint removed |
 | `facebook/misc/extension/PartialTargets.kt` | same | none (`patchLog` only) |
 | extension `misc/FacebookSignature.java` | same | same-key Meta family caller rule and hook counter removed |
+| `facebook/ads/prefetch/BlockAdPrefetchPatch.kt`, `facebook/ads/telemetry/BlockAdTelemetryPatch.kt` | same | no settings switch, not user-selectable |
+| `facebook/shared/Neuter.kt` | same | `returnEarly` from the patcher |
 | extension `shim/*` | written here | stand-ins for Hushfacebook's logger and hook status |
 
 Not ported: the settings screen, "Install beside Meta's apps" (not needed with no Facebook or

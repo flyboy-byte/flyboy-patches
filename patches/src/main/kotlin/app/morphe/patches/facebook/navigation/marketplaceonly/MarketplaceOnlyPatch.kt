@@ -12,6 +12,8 @@
 package app.morphe.patches.facebook.navigation.marketplaceonly
 
 import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patches.facebook.ads.prefetch.blockAdPrefetchPatch
+import app.morphe.patches.facebook.ads.telemetry.blockAdTelemetryPatch
 import app.morphe.patches.facebook.misc.resignedtrust.fbnsSignersPatch
 import app.morphe.patches.facebook.misc.resignedtrust.restoreTrustPatch
 import app.morphe.patches.facebook.navigation.starttab.openOnChosenTabPatch
@@ -32,5 +34,7 @@ val marketplaceOnlyPatch = bytecodePatch(
 ) {
     // The two re-signed fixes keep login, profiles and push working on a build Meta didn't sign.
     dependsOn(tabBarFilterPatch, openOnChosenTabPatch, restoreTrustPatch, fbnsSignersPatch)
+    // Ad tracking and background ad downloads stop whether or not an ad ever reaches the screen.
+    dependsOn(blockAdPrefetchPatch, blockAdTelemetryPatch)
     compatibleWith(*AppCompatibilities.facebook())
 }
