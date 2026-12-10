@@ -64,3 +64,15 @@ internal fun <T> handleTargets(
 /** A class descriptor as Java writes the name: `Lcom/facebook/Foo;` is `com.facebook.Foo`. */
 internal fun javaName(descriptor: String): String =
     descriptor.removePrefix("L").removeSuffix(";").replace('/', '.')
+
+/**
+ * Runs one optional feature's hooks. A hook this Facebook build doesn't have is logged and the
+ * feature is left out; the build, login and the other features carry on.
+ */
+internal inline fun tolerate(feature: String, block: () -> Unit) {
+    try {
+        block()
+    } catch (failure: PatchException) {
+        patchLog.warning("$feature skipped: ${failure.message}")
+    }
+}

@@ -20,6 +20,14 @@ public final class Logger {
     private Logger() {
     }
 
+    public static void printDebug(LogMessage message) {
+        try {
+            Log.d(TAG + "debug", message.buildMessageString());
+        } catch (Throwable ignored) {
+            // Logging never breaks Facebook.
+        }
+    }
+
     public static void diagnosticDebug(DiagnosticCategory category, String source, LogMessage message) {
         try {
             Log.d(TAG + source, message.buildMessageString());
