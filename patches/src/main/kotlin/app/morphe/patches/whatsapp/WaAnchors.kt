@@ -11,10 +11,15 @@ package app.morphe.patches.whatsapp
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.StringComparisonType
+import app.morphe.patcher.patch.BytecodePatchContext
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.string
 import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
+import app.morphe.util.superclassChain
 import com.android.tools.smali.dexlib2.AccessFlags
+import com.android.tools.smali.dexlib2.iface.ClassDef
+import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
+import com.android.tools.smali.dexlib2.iface.reference.StringReference
 
 /** Sends "typing…" and "recording audio…" (WaEnhancer loadGhostModeMethod). Has an int parameter: 0 typing, 1 recording. */
 internal object SendComposingFingerprint : Fingerprint(
@@ -57,3 +62,40 @@ internal fun earlyReturn(returnType: String): String = when {
     returnType == "J" || returnType == "D" -> "const-wide/16 v0, 0x0\nreturn-wide v0"
     else -> "const/4 v0, 0x0\nreturn v0"
 }
+
+/** Field references for reading `message.key.fromMe` in smali. */
+internal class MessageKeyRefs(val fMessageType: String, val keyRef: String, val fromMeRef: String)
+
+/**
+ * The key field of FMessage and the key's fromMe flag (WaEnhancer loadMessageKeyField: the key
+ * class has three instance fields and a toString that names "Key"; fromMe is its one boolean).
+ */
+internal fun BytecodePatchContext.messageKeyRefs(fMessage: ClassDef, patch: String): MessageKeyRefs {
+    fun fail(reason: String): Nothing = throw PatchException("$patch: $reason")
+    fun isMessageKey(type: String): Boolean {
+        val c = classDefByOrNull(type) ?: return false
+        val instanceFields = c.fields.filter { !AccessFlags.STATIC.isSet(it.accessFlags) }
+        if (instanceFields.size != 3 || instanceFields.count { it.type == "Z" } != 1) return false
+        val toString = c.methods.firstOrNull { it.name == "toString" && it.parameterTypes.isEmpty() }
+            ?: return false
+        return toString.implementation?.instructions?.any { insn ->
+            ((insn as? ReferenceInstruction)?.reference as? StringReference)?.string?.contains("Key") == true
+        } == true
+    }
+    val keyField = fMessage.fields
+        .filter { !AccessFlags.STATIC.isSet(it.accessFlags) && isMessageKey(it.type) }
+        .lastOrNull() ?: fail("no message key field in ${fMessage.type}")
+    if (AccessFlags.PRIVATE.isSet(keyField.accessFlags)) fail("key field ${keyField.name} is private")
+    val keyClass = classDefByOrNull(keyField.type)!!
+    val fromMe = keyClass.fields.single { !AccessFlags.STATIC.isSet(it.accessFlags) && it.type == "Z" }
+    if (AccessFlags.PRIVATE.isSet(fromMe.accessFlags)) fail("fromMe field ${fromMe.name} is private")
+    return MessageKeyRefs(
+        fMessage.type,
+        "${fMessage.type}->${keyField.name}:${keyField.type}",
+        "${keyClass.type}->${fromMe.name}:Z",
+    )
+}
+
+/** True if [type] is [parent] or extends it. */
+internal fun BytecodePatchContext.extendsClass(type: String, parent: String): Boolean =
+    superclassChain(type).any { it == parent }

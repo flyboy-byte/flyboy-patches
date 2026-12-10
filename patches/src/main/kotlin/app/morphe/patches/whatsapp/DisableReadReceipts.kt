@@ -2,7 +2,7 @@
  * Ported from MightyMichs-Patches (GPL-3.0), https://github.com/mich111discord/MightyMichs-Patches
  * file patches/src/main/kotlin/mightymich/morphe/patches/com.whatsapp/DisableReadReceipts.kt
  * at commit 3ec12a45a219b7ad35b2431e84419aee7a841ff4 (v1.21.0, 2026-12-09).
- * Modified for Flyboy Patches: package renamed. Research branch, not reviewed for release.
+ * Modified for Flyboy Patches: package renamed. Not yet tested on a phone.
  */
 package app.morphe.patches.whatsapp
 
@@ -34,7 +34,7 @@ private const val JOB_QUEUE_PARAM = "Lorg/whispersystems/jobqueue/Job;"
 val disableReadReceiptsPatch = bytecodePatch(
     name = "Read receipts",
     description = "Blocks outgoing read receipts (blue ticks). Local read state is kept.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(WhatsAppCompatibility.WHATSAPP)
 

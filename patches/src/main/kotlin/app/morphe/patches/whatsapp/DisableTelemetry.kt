@@ -2,7 +2,7 @@
  * Ported from MightyMichs-Patches (GPL-3.0), https://github.com/mich111discord/MightyMichs-Patches
  * file patches/src/main/kotlin/mightymich/morphe/patches/com.whatsapp/DisableTelemetry.kt
  * at commit 3ec12a45a219b7ad35b2431e84419aee7a841ff4 (v1.21.0, 2026-12-09).
- * Modified for Flyboy Patches: package renamed. Research branch, not reviewed for release.
+ * Modified for Flyboy Patches: package renamed. Not yet tested on a phone.
  */
 package app.morphe.patches.whatsapp
 
@@ -30,7 +30,7 @@ val disableTelemetryPatch = bytecodePatch(
     name = "Usage data",
     description = "Disables Falco analytics event logging and uploads. Leaves crash " +
         "reporting and core WAM/registration telemetry alone.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(WhatsAppCompatibility.WHATSAPP)
 

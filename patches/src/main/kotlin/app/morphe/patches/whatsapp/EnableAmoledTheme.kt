@@ -2,12 +2,10 @@
  * Ported from MightyMichs-Patches (GPL-3.0), https://github.com/mich111discord/MightyMichs-Patches
  * file patches/src/main/kotlin/mightymich/morphe/patches/com.whatsapp/EnableAmoledTheme.kt
  * at commit 3ec12a45a219b7ad35b2431e84419aee7a841ff4 (v1.21.0, 2026-12-09).
- * Modified for Flyboy Patches: package renamed. Research branch, not reviewed for release.
+ * Modified for Flyboy Patches: package renamed; the bytecode half (name-matched gates) removed. Not yet tested on a phone.
  */
 package app.morphe.patches.whatsapp
 
-import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
-import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.patch.resourcePatch
 import org.w3c.dom.Element
 
@@ -24,7 +22,7 @@ import org.w3c.dom.Element
 val enableAmoledThemeResourcePatch = resourcePatch(
     name = "Black AMOLED theme (resources)",
     description = "Sets common background / surface colors to pure black for OLED. " +
-        "Pairs with the night-mode gate patch. Experimental.",
+        "Use with WhatsApp's dark theme. Experimental.",
     default = false,
 ) {
     compatibleWith(WhatsAppCompatibility.WHATSAPP)
@@ -99,90 +97,6 @@ val enableAmoledThemeResourcePatch = resourcePatch(
             "res/values-night-v31/colors.xml",
         )) {
             recolor(path)
-        }
-    }
-}
-
-@Suppress("unused")
-val enableAmoledThemeBytecodePatch = bytecodePatch(
-    name = "Black AMOLED theme (Experimental)",
-    description = "Forces dark / night mode gates and depends on pure-black color " +
-        "resources for OLED. Experimental — may miss some screens.",
-    default = false,
-) {
-    compatibleWith(WhatsAppCompatibility.WHATSAPP)
-    dependsOn(enableAmoledThemeResourcePatch)
-
-    execute {
-        val returnTrue = """
-            const/4 v0, 0x1
-            return v0
-        """
-        val returnFalse = """
-            const/4 v0, 0x0
-            return v0
-        """
-
-        var hits = 0
-        val seen = mutableSetOf<String>()
-        val markers = listOf(
-            "night_mode",
-            "nightMode",
-            "isNightMode",
-            "dark_mode",
-            "darkMode",
-            "isDarkMode",
-            "theme_mode",
-            "ThemeMode",
-            "force_dark",
-            "FORCE_DARK",
-            "ui_mode",
-            "UI_MODE_NIGHT",
-        )
-
-        for (marker in markers) {
-            val defs = try {
-                classDefByStrings(marker)
-            } catch (_: Exception) {
-                emptyList()
-            }
-            for (def in defs) {
-                if (!seen.add(def.type)) continue
-                val t = def.type
-                if (t.startsWith("Landroid") || t.startsWith("Landroidx") ||
-                    t.startsWith("Ljava") || t.startsWith("Lkotlin")
-                ) {
-                    continue
-                }
-                val clazz = try {
-                    mutableClassDefBy(def)
-                } catch (_: Exception) {
-                    continue
-                }
-                for (method in clazz.methods) {
-                    if (method.parameterTypes.isNotEmpty()) continue
-                    if (method.returnType != "Z") continue
-                    val n = method.name.lowercase()
-                    try {
-                        when {
-                            n.contains("night") || n.contains("dark") -> {
-                                if (n.contains("light") || n.contains("disable")) {
-                                    method.addInstructions(0, returnFalse)
-                                } else {
-                                    method.addInstructions(0, returnTrue)
-                                }
-                                hits++
-                            }
-                        }
-                    } catch (_: Exception) {
-                    }
-                }
-            }
-        }
-        // Soft-success
-        java.util.logging.Logger.getLogger("EnableAmoledTheme").let { log ->
-            if (hits == 0) log.warning("EnableAmoledTheme: 0 methods patched, this patch did nothing on this APK.")
-            else log.info("EnableAmoledTheme: patched $hits method(s).")
         }
     }
 }

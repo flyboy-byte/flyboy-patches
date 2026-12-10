@@ -18,7 +18,6 @@ import com.android.tools.smali.dexlib2.AccessFlags
 import com.android.tools.smali.dexlib2.iface.ClassDef
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
-import com.android.tools.smali.dexlib2.iface.reference.StringReference
 
 private const val PATCH = "View once media"
 
@@ -44,25 +43,9 @@ val viewOnceUnlockPatch = bytecodePatch(
 
         // FMessage, its key field and the key's fromMe flag.
         val fMessage = FMessageFingerprint.classDef
-        fun isMessageKey(type: String): Boolean {
-            val c = classDefByOrNull(type) ?: return false
-            val instanceFields = c.fields.filter { !AccessFlags.STATIC.isSet(it.accessFlags) }
-            if (instanceFields.size != 3 || instanceFields.count { it.type == "Z" } != 1) return false
-            val toString = c.methods.firstOrNull { it.name == "toString" && it.parameterTypes.isEmpty() }
-                ?: return false
-            return toString.implementation?.instructions?.any { insn ->
-                ((insn as? ReferenceInstruction)?.reference as? StringReference)?.string?.contains("Key") == true
-            } == true
-        }
-        val keyField = fMessage.fields
-            .filter { !AccessFlags.STATIC.isSet(it.accessFlags) && isMessageKey(it.type) }
-            .lastOrNull() ?: fail("no message key field in ${fMessage.type}")
-        if (AccessFlags.PRIVATE.isSet(keyField.accessFlags)) fail("key field ${keyField.name} is private")
-        val keyClass = classDefByOrNull(keyField.type)!!
-        val fromMe = keyClass.fields.single { !AccessFlags.STATIC.isSet(it.accessFlags) && it.type == "Z" }
-        if (AccessFlags.PRIVATE.isSet(fromMe.accessFlags)) fail("fromMe field ${fromMe.name} is private")
-        val keyRef = "${fMessage.type}->${keyField.name}:${keyField.type}"
-        val fromMeRef = "${keyClass.type}->${fromMe.name}:Z"
+        val refs = messageKeyRefs(fMessage, PATCH)
+        val keyRef = refs.keyRef
+        val fromMeRef = refs.fromMeRef
 
         // The two-method interface called from the INSERT_VIEW_ONCE_SQL method.
         val sql = InsertViewOnceFingerprint.method
@@ -72,23 +55,13 @@ val viewOnceUnlockPatch = bytecodePatch(
             .firstOrNull { AccessFlags.INTERFACE.isSet(it.accessFlags) && it.methods.count() == 2 }
             ?: fail("no two-method interface called from ${sql.definingClass}->${sql.name}")
 
-        fun extendsFMessage(c: ClassDef): Boolean {
-            var type: String? = c.type
-            val seen = mutableSetOf<String>()
-            while (type != null && seen.add(type)) {
-                if (type == fMessage.type) return true
-                type = classDefByOrNull(type)?.superclass
-            }
-            return false
-        }
-
         val implementors = mutableListOf<ClassDef>()
         classDefForEach { c -> if (iface.type in c.interfaces.map { it.toString() }) implementors += c }
         if (implementors.isEmpty()) fail("nothing implements ${iface.type}")
 
         var patched = 0
         for (impl in implementors) {
-            if (!extendsFMessage(impl)) continue
+            if (!extendsClass(impl.type, fMessage.type)) continue
             val mutable = mutableClassDefBy(impl)
             for (method in mutable.methods) {
                 if (method.returnType != "V" || method.parameterTypes.map { it.toString() } != listOf("I")) continue

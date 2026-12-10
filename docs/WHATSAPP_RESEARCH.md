@@ -1,6 +1,6 @@
 # WhatsApp patches: research notes
 
-Status: research branch only. Nothing here is in a Flyboy release.
+Status: released in bundle 2.19.0, every patch off by default, none tested on a phone yet.
 
 ## Where the code came from
 
@@ -13,6 +13,12 @@ Status: research branch only. Nothing here is in a Flyboy release.
 - the 12 "soft-success" patches now log how many methods they changed, and warn when it is 0,
   so a patch that silently does nothing shows up in the Morphe log;
 - **Typing indicator**, **Freeze last seen**, **View once media** and **Remove Meta AI** were rewritten (see below);
+- dropped: Bypass software expired, Raise linked devices limit, Scheduled messages, Spoof shared
+  location, HD media, MicroG compatibility, Mods settings entry/resources, and the name-matched
+  "gates" halves of Enable local backup and Black AMOLED theme (see the triage below);
+- Keep deleted messages only keeps other people's deletes now (a revoke whose key is fromMe
+  goes through);
+- every patch is off by default;
 - the preview PNGs under `icons/` were not copied (the patch embeds its icons in
   `WhatsAppIconAssets.kt`).
 
@@ -117,9 +123,6 @@ What that means in practice:
   skipping the force-update) make your traffic differ from a real client, which is a second,
   behavioural signal.
 - Running an expired version is the clearest signal of all.
-- Keep deleted messages blocks every revoke, your own included. WaEnhancer only blocks revokes
-  from other people (fromMe false), anchored on `msgstore/edit/revoke` or `msgstore/revoking/`.
-  Worth narrowing the same way.
 - Keep deleted messages needs a check: if the stub stops WhatsApp acknowledging the revoke, the
   server may keep resending it, which would look unusual.
 
@@ -127,6 +130,5 @@ What that means in practice:
 
 1. Get WhatsApp 2.26.48.72 and check which patches hit anything (androguard dump of strings,
    classes, and the methods each patch would touch).
-2. Phone-test the four rewrites, then narrow Keep deleted messages to other people's deletes.
-3. Drop or disable the patches marked "drop".
+2. Phone-test everything, starting with the four rewrites and Keep deleted messages.
 4. Test on a spare number only.

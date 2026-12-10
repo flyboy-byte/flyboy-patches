@@ -2,14 +2,16 @@
  * Ported from MightyMichs-Patches (GPL-3.0), https://github.com/mich111discord/MightyMichs-Patches
  * file patches/src/main/kotlin/mightymich/morphe/patches/com.whatsapp/KeepDeletedMessages.kt
  * at commit 3ec12a45a219b7ad35b2431e84419aee7a841ff4 (v1.21.0, 2026-12-09).
- * Modified for Flyboy Patches: package renamed. Research branch, not reviewed for release.
+ * Modified for Flyboy Patches: package renamed; your own deletes (key fromMe) are no longer blocked. Not yet tested on a phone.
  */
 package app.morphe.patches.whatsapp
 
-import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
+import app.morphe.patcher.extensions.InstructionExtensions.addInstructionsWithLabels
+import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.booleanOption
 import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.util.smali.ExternalLabel
 import com.android.tools.smali.dexlib2.AccessFlags
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
@@ -43,9 +45,9 @@ import java.util.logging.Logger
 @Suppress("unused")
 val keepDeletedMessagesPatch = bytecodePatch(
     name = "Keep deleted messages",
-    description = "Show messages that were deleted for everyone. Client-side only; " +
+    description = "Keeps messages other people delete for everyone. Your own deletes still apply. Client-side only; " +
         "already-wiped history cannot be restored.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(WhatsAppCompatibility.WHATSAPP)
 
@@ -155,15 +157,31 @@ val keepDeletedMessagesPatch = bytecodePatch(
         val constructorRef = "${constructor.definingClass}-><init>(" +
             constructor.parameterTypes.joinToString("") { it.toString() } + ")V"
 
-        mutableMethod.addInstructions(
+        // Only other people's deletes are kept. A revoke whose key is fromMe (you deleted it, here
+        // or on a linked device) goes through, as WaEnhancer's AntiRevoke does.
+        val fMessage = FMessageFingerprint.classDef
+        val messageType = applyMethod.parameterTypes[1].toString()
+        if (!extendsClass(messageType, fMessage.type)) {
+            fail("revoke apply method's message parameter $messageType is not an FMessage (${fMessage.type}).")
+        }
+        val refs = messageKeyRefs(fMessage, "Keep deleted messages")
+
+        mutableMethod.addInstructionsWithLabels(
             0,
             """
+                move-object/from16 v0, p1
+                iget-object v0, v0, ${refs.keyRef}
+                if-eqz v0, :block
+                iget-boolean v1, v0, ${refs.fromMeRef}
+                if-nez v1, :apply
+                :block
                 sget-object v0, $ackFieldRef
                 const/4 v1, 0x0
                 new-instance v2, $resultType
                 invoke-direct {v2, v0, v1}, $constructorRef
                 return-object v2
             """,
+            ExternalLabel("apply", mutableMethod.getInstruction(0)),
         )
 
         log.info(
