@@ -18,7 +18,12 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ShortcutInfo;
 import android.content.pm.ShortcutManager;
+import android.graphics.Typeface;
 import android.graphics.drawable.Icon;
+import android.text.Editable;
+import android.text.InputType;
+import android.text.TextWatcher;
+import android.view.Gravity;
 import android.os.Handler;
 import android.os.Looper;
 import android.util.Log;
@@ -26,7 +31,8 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewTreeObserver;
 import android.widget.Toast;
-import android.widget.CheckBox;
+import android.widget.EditText;
+import android.widget.Switch;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
@@ -210,15 +216,37 @@ public final class FlyboyEntry {
         }
     }
 
+    /** Shown under the title. Changes with the bundle's version in gradle.properties. */
+    private static final String VERSION = "2.18.0";
+    private static final int ACCENT = 0xFF1877F2;
+
     private static void show(Activity activity) {
         try {
             if (activity.isFinishing() || activity.isDestroyed() || !showing.compareAndSet(false, true)) return;
+            float density = activity.getResources().getDisplayMetrics().density;
+            int pad = (int) (20 * density);
 
             LinearLayout column = new LinearLayout(activity);
             column.setOrientation(LinearLayout.VERTICAL);
-            int pad = (int) (20 * activity.getResources().getDisplayMetrics().density);
-            column.setPadding(pad, pad / 2, pad, 0);
+            column.setPadding(pad, (int) (4 * density), pad, (int) (8 * density));
 
+            column.addView(section(activity, "Ads"));
+            column.addView(row(activity, "Hide sponsored listings",
+                    "Asks Facebook to leave ads out of the Marketplace feed, skips the ad-only requests and "
+                            + "doesn't draw video ads.",
+                    FlyboySettings.HIDE_SPONSORED, true));
+            column.addView(row(activity, "Hide ads in search",
+                    "Takes ads out of Marketplace search results before they are drawn.",
+                    FlyboySettings.HIDE_SEARCH_ADS, true));
+
+            column.addView(section(activity, "Listings"));
+            column.addView(row(activity, "Hide listings by title words",
+                    "Drops listings whose title holds a word from your list, in search and in the feed. "
+                            + "Whole words only, so a word never matches the middle of another.",
+                    FlyboySettings.HIDE_TITLES, true));
+            column.addView(wordList(activity));
+
+            column.addView(section(activity, "Notifications"));
             column.addView(row(activity, "Quiet notifications",
                     "Stops pushes about feed videos, memories, birthdays, group and event activity, "
                             + "friend suggestions, likes and live videos. Marketplace, chat, comments, "
@@ -226,10 +254,47 @@ public final class FlyboyEntry {
                             + "list inside the Notifications tab.",
                     FlyboySettings.QUIET_NOTIFICATIONS, true));
 
+            column.addView(section(activity, "Chat privacy"));
+            column.addView(row(activity, "Hide typing indicator",
+                    "Others don't see that you're typing in chats and comment boxes.",
+                    FlyboySettings.HIDE_TYPING, false));
+            column.addView(row(activity, "Hide read receipts",
+                    "People don't see that you read their chat messages. Replying may still show it.",
+                    FlyboySettings.HIDE_READ_RECEIPTS, false));
+
+            column.addView(section(activity, "App"));
+            column.addView(row(activity, "Stop update prompts",
+                    "Facebook can't update a patched app, so its update prompts lead nowhere. "
+                            + "Update through Morphe Manager instead.",
+                    FlyboySettings.STOP_UPDATES, true));
+
+            TextView footer = new TextView(activity);
+            footer.setText("Ad and title changes apply to the next thing Marketplace loads. Pull to refresh "
+                    + "if a screen is already open. If something breaks, turn its switch off here.");
+            footer.setTextSize(12);
+            footer.setAlpha(0.6f);
+            footer.setPadding(0, (int) (16 * density), 0, 0);
+            column.addView(footer);
+
             ScrollView scroll = new ScrollView(activity);
             scroll.addView(column);
+
+            LinearLayout header = new LinearLayout(activity);
+            header.setOrientation(LinearLayout.VERTICAL);
+            header.setPadding(pad, (int) (20 * density), pad, (int) (8 * density));
+            TextView title = new TextView(activity);
+            title.setText("Marketplace settings");
+            title.setTextSize(22);
+            title.setTypeface(null, Typeface.BOLD);
+            header.addView(title);
+            TextView version = new TextView(activity);
+            version.setText("Flyboy Patches " + VERSION + " \u00b7 Facebook 585");
+            version.setTextSize(13);
+            version.setAlpha(0.6f);
+            header.addView(version);
+
             new AlertDialog.Builder(activity)
-                    .setTitle("Marketplace settings")
+                    .setCustomTitle(header)
                     .setView(scroll)
                     .setPositiveButton("Done", null)
                     .setOnDismissListener(dialog -> showing.set(false))
@@ -240,25 +305,81 @@ public final class FlyboyEntry {
         }
     }
 
+    private static View section(Context context, String name) {
+        TextView label = new TextView(context);
+        label.setText(name.toUpperCase(java.util.Locale.ROOT));
+        label.setTextSize(12);
+        label.setTypeface(null, Typeface.BOLD);
+        label.setLetterSpacing(0.08f);
+        label.setTextColor(ACCENT);
+        float density = context.getResources().getDisplayMetrics().density;
+        label.setPadding(0, (int) (20 * density), 0, (int) (2 * density));
+        return label;
+    }
+
+    /** A switch row: the name and what it does on the left, the switch on the right. */
     private static View row(Context context, String title, String summary, String key, boolean fallback) {
+        float density = context.getResources().getDisplayMetrics().density;
         LinearLayout row = new LinearLayout(context);
-        row.setOrientation(LinearLayout.VERTICAL);
-        int gap = (int) (12 * context.getResources().getDisplayMetrics().density);
-        row.setPadding(0, gap, 0, gap);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        row.setPadding(0, (int) (10 * density), 0, (int) (10 * density));
 
-        CheckBox box = new CheckBox(context);
-        box.setText(title);
-        box.setTextSize(16);
-        box.setChecked(FlyboySettings.get(key, fallback));
-        box.setOnCheckedChangeListener((button, checked) -> FlyboySettings.set(key, checked));
-        row.addView(box);
-
+        LinearLayout text = new LinearLayout(context);
+        text.setOrientation(LinearLayout.VERTICAL);
+        TextView name = new TextView(context);
+        name.setText(title);
+        name.setTextSize(16);
+        text.addView(name);
         TextView note = new TextView(context);
         note.setText(summary);
         note.setTextSize(13);
-        note.setAlpha(0.7f);
-        note.setPadding((int) (32 * context.getResources().getDisplayMetrics().density), 0, 0, 0);
-        row.addView(note);
+        note.setAlpha(0.65f);
+        text.addView(note);
+        row.addView(text, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
+
+        Switch toggle = new Switch(context);
+        toggle.setChecked(FlyboySettings.get(key, fallback));
+        toggle.setOnCheckedChangeListener((button, checked) -> FlyboySettings.set(key, checked));
+        LinearLayout.LayoutParams at = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        at.setMarginStart((int) (16 * density));
+        row.addView(toggle, at);
+        row.setOnClickListener(v -> toggle.toggle());
         return row;
+    }
+
+    /** The editable word list under its switch, saved as it is typed. */
+    private static View wordList(Context context) {
+        float density = context.getResources().getDisplayMetrics().density;
+        LinearLayout box = new LinearLayout(context);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setPadding(0, 0, 0, (int) (6 * density));
+
+        EditText words = new EditText(context);
+        words.setText(FlyboySettings.getString(FlyboySettings.TITLE_WORDS, FlyboySettings.DEFAULT_TITLE_WORDS));
+        words.setHint("words, separated by commas");
+        words.setTextSize(14);
+        words.setMinLines(3);
+        words.setGravity(Gravity.TOP | Gravity.START);
+        words.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE
+                | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
+        words.addTextChangedListener(new TextWatcher() {
+            @Override public void beforeTextChanged(CharSequence s, int start, int count, int after) { }
+            @Override public void onTextChanged(CharSequence s, int start, int before, int count) { }
+            @Override public void afterTextChanged(Editable s) {
+                FlyboySettings.setString(FlyboySettings.TITLE_WORDS, s.toString());
+            }
+        });
+        box.addView(words);
+
+        TextView reset = new TextView(context);
+        reset.setText("Reset to the starting list");
+        reset.setTextSize(13);
+        reset.setTextColor(ACCENT);
+        reset.setPadding(0, (int) (8 * density), 0, (int) (4 * density));
+        reset.setOnClickListener(v -> words.setText(FlyboySettings.DEFAULT_TITLE_WORDS));
+        box.addView(reset);
+        return box;
     }
 }

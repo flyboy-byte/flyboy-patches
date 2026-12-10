@@ -18,6 +18,10 @@ import app.morphe.patches.facebook.misc.resignedtrust.fbnsSignersPatch
 import app.morphe.patches.facebook.notifications.blockPromotionalNotificationsPatch
 import app.morphe.patches.facebook.settings.flyboySettingsPatch
 import app.morphe.patches.facebook.misc.resignedtrust.restoreTrustPatch
+import app.morphe.patches.facebook.ads.sponsoredmarketplace.hideSponsoredMarketplaceListingsPatch
+import app.morphe.patches.facebook.chats.hideReadReceiptsPatch
+import app.morphe.patches.facebook.chats.hideTypingIndicatorPatch
+import app.morphe.patches.facebook.updates.stopUpdatePromptsPatch
 import app.morphe.patches.facebook.navigation.starttab.openOnChosenTabPatch
 import app.morphe.patches.facebook.navigation.tabbar.tabBarFilterPatch
 import app.morphe.patches.shared.compat.AppCompatibilities
@@ -32,7 +36,8 @@ val marketplaceOnlyPatch = bytecodePatch(
     name = "Marketplace only",
     description = "Turns Facebook into a Marketplace app. The tab bar keeps only Marketplace, " +
         "Notifications and your profile or Menu, and Facebook opens on Marketplace. Long-press the " +
-        "Facebook icon and pick Marketplace settings to turn the notification filter on or off.",
+        "title at the top of any screen for settings: Marketplace ads, a title word list, quiet " +
+        "notifications, chat privacy and update prompts, each with its own switch.",
     default = true,
 ) {
     // The two re-signed fixes keep login, profiles and push working on a build Meta didn't sign.
@@ -41,5 +46,13 @@ val marketplaceOnlyPatch = bytecodePatch(
     dependsOn(blockAdPrefetchPatch, blockAdTelemetryPatch)
     // The settings dialog (long-press the icon) and the push filter it switches.
     dependsOn(flyboySettingsPatch, blockPromotionalNotificationsPatch)
+    // Marketplace ads, the title word list and the optional chat and update switches. Each one skips
+    // itself, with a warning, on a build that lacks its anchors.
+    dependsOn(
+        hideSponsoredMarketplaceListingsPatch,
+        stopUpdatePromptsPatch,
+        hideTypingIndicatorPatch,
+        hideReadReceiptsPatch,
+    )
     compatibleWith(*AppCompatibilities.facebook())
 }

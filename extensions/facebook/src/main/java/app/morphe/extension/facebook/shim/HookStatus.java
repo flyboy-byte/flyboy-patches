@@ -21,6 +21,10 @@ public final class HookStatus {
         Log.d(TAG, family + ": " + hook + " bound");
     }
 
+    public static void counted(String family, String reason) {
+        Log.d(TAG, family + ": " + reason);
+    }
+
     public static void threw(String family, String hook, Throwable failure) {
         Log.w(TAG, family + ": " + hook + " threw", failure);
     }

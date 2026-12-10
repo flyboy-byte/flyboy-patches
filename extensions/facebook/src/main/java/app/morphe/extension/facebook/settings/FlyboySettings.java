@@ -15,6 +15,8 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Properties;
 
 /**
@@ -29,8 +31,24 @@ import java.util.Properties;
 public final class FlyboySettings {
     /** Block the pushes Facebook sends that are not about Marketplace, chats or your own activity. */
     public static final String QUIET_NOTIFICATIONS = "quiet_notifications";
-    /** Hide sponsored listings and search ads in Marketplace. */
+    /** Hide sponsored listings in Marketplace's feed, and its video ads. */
     public static final String HIDE_SPONSORED = "hide_sponsored";
+    /** Take ads out of Marketplace search results. */
+    public static final String HIDE_SEARCH_ADS = "hide_search_ads";
+    /** Hide listings whose title holds a word of the list. */
+    public static final String HIDE_TITLES = "hide_titles";
+    /** The list itself, comma separated. */
+    public static final String TITLE_WORDS = "title_words";
+    /** Words the list starts with. Whole words, matched without regard to case. */
+    public static final String DEFAULT_TITLE_WORDS = "sexy, nude, naked, lingerie, thong, porn, hentai, ecchi, "
+            + "oppai, nsfw, escort, fetish, bdsm, dildo, vibrator, sex toy, sex doll, adult toy, onlyfans, "
+            + "erotic, stripper, topless, busty";
+    /** Stop Facebook's own update prompts, which a patched app can't follow. */
+    public static final String STOP_UPDATES = "stop_updates";
+    /** Don't tell others you're typing. */
+    public static final String HIDE_TYPING = "hide_typing";
+    /** Don't tell people you read their chat messages. */
+    public static final String HIDE_READ_RECEIPTS = "hide_read_receipts";
 
     private static final String TAG = "morphe: FlyboySettings";
     private static final String FILE_NAME = "flyboy_settings.properties";
@@ -62,14 +80,38 @@ public final class FlyboySettings {
         }
     }
 
+    /** The saved text of [key], or [fallback]. */
+    public static String getString(String key, String fallback) {
+        try {
+            String value = load().getProperty(key);
+            return value == null ? fallback : value;
+        } catch (Throwable failure) {
+            return fallback;
+        }
+    }
+
+    /** The comma or line separated list saved under [key], or [fallback]'s, as trimmed words. */
+    public static List<String> words(String key, String fallback) {
+        List<String> out = new ArrayList<>();
+        for (String word : getString(key, fallback).split("[,\\n]")) {
+            String trimmed = word.trim();
+            if (!trimmed.isEmpty()) out.add(trimmed);
+        }
+        return out;
+    }
+
+    public static void set(String key, boolean value) {
+        setString(key, Boolean.toString(value));
+    }
+
     /** Saves [key]. Writes a copy and renames it over the file, so a crash can't leave half a file. */
-    public static synchronized void set(String key, boolean value) {
+    public static synchronized void setString(String key, String value) {
         File target = file;
         if (target == null) return;
         try {
             Properties next = new Properties();
             next.putAll(load());
-            next.setProperty(key, Boolean.toString(value));
+            next.setProperty(key, value);
             File temp = new File(target.getParentFile(), FILE_NAME + ".tmp");
             try (FileOutputStream out = new FileOutputStream(temp)) {
                 next.store(out, null);

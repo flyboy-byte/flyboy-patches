@@ -23,6 +23,8 @@ import java.util.BitSet
 
 /** The package of the Facebook extension, as a smali descriptor prefix. */
 internal const val EXTENSION_PACKAGE = "Lapp/morphe/extension/facebook"
+/** The prefix every extension class shares. */
+internal const val EXTENSION_CLASSES = "Lapp/morphe/extension/"
 
 /** Which patches this build carries. See the class's own comment. */
 internal const val SETTINGS_STATUS = "$EXTENSION_PACKAGE/settings/SettingsStatus;"
