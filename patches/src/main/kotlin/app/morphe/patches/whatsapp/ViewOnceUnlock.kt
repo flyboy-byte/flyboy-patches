@@ -65,5 +65,9 @@ val viewOnceUnlockPatch = bytecodePatch(
             }
         }
         /* soft success: zero hits allowed */
+        java.util.logging.Logger.getLogger("ViewOnceUnlock").let { log ->
+            if (hits == 0) log.warning("ViewOnceUnlock: 0 methods patched, this patch did nothing on this APK.")
+            else log.info("ViewOnceUnlock: patched $hits method(s).")
+        }
     }
 }

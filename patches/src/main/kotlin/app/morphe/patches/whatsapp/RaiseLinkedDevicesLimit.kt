@@ -123,5 +123,9 @@ val raiseLinkedDevicesLimitPatch = bytecodePatch(
                 }
             }
         }
+        java.util.logging.Logger.getLogger("RaiseLinkedDevicesLimit").let { log ->
+            if (hits == 0) log.warning("RaiseLinkedDevicesLimit: 0 methods patched, this patch did nothing on this APK.")
+            else log.info("RaiseLinkedDevicesLimit: patched $hits method(s).")
+        }
     }
 }

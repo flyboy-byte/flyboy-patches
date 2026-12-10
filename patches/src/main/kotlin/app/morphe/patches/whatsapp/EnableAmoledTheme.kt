@@ -180,5 +180,9 @@ val enableAmoledThemeBytecodePatch = bytecodePatch(
             }
         }
         // Soft-success
+        java.util.logging.Logger.getLogger("EnableAmoledTheme").let { log ->
+            if (hits == 0) log.warning("EnableAmoledTheme: 0 methods patched, this patch did nothing on this APK.")
+            else log.info("EnableAmoledTheme: patched $hits method(s).")
+        }
     }
 }

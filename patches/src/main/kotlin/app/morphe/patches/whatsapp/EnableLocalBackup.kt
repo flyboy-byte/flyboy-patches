@@ -151,5 +151,9 @@ val enableLocalBackupBytecodePatch = bytecodePatch(
                 }
             }
         }
+        java.util.logging.Logger.getLogger("EnableLocalBackup").let { log ->
+            if (hits == 0) log.warning("EnableLocalBackup: 0 methods patched, this patch did nothing on this APK.")
+            else log.info("EnableLocalBackup: patched $hits method(s).")
+        }
     }
 }

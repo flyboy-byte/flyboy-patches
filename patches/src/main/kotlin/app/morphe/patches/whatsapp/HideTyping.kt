@@ -48,5 +48,9 @@ val hideTypingPatch = bytecodePatch(
             if (hits > 0) break
         }
         /* soft success: zero hits allowed */
+        java.util.logging.Logger.getLogger("HideTyping").let { log ->
+            if (hits == 0) log.warning("HideTyping: 0 methods patched, this patch did nothing on this APK.")
+            else log.info("HideTyping: patched $hits method(s).")
+        }
     }
 }

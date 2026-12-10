@@ -153,5 +153,9 @@ val removeMetaAIPatch = bytecodePatch(
             }
         }
         // Soft success — Meta AI UI moves between minor versions.
+        java.util.logging.Logger.getLogger("RemoveMetaAI").let { log ->
+            if (hits == 0) log.warning("RemoveMetaAI: 0 methods patched, this patch did nothing on this APK.")
+            else log.info("RemoveMetaAI: patched $hits method(s).")
+        }
     }
 }

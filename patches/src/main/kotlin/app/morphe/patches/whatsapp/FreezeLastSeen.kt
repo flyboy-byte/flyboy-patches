@@ -100,5 +100,9 @@ val freezeLastSeenPatch = bytecodePatch(
                 }
             }
         }
+        java.util.logging.Logger.getLogger("FreezeLastSeen").let { log ->
+            if (hits == 0) log.warning("FreezeLastSeen: 0 methods patched, this patch did nothing on this APK.")
+            else log.info("FreezeLastSeen: patched $hits method(s).")
+        }
     }
 }

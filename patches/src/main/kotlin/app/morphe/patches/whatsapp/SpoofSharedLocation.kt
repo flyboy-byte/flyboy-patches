@@ -109,5 +109,9 @@ val spoofSharedLocationPatch = bytecodePatch(
         // lat/lng options reserved for future setter injection
         latitude
         longitude
+        java.util.logging.Logger.getLogger("SpoofSharedLocation").let { log ->
+            if (hits == 0) log.warning("SpoofSharedLocation: 0 methods patched, this patch did nothing on this APK.")
+            else log.info("SpoofSharedLocation: patched $hits method(s).")
+        }
     }
 }

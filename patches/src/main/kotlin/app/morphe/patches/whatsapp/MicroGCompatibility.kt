@@ -116,5 +116,9 @@ val microGCompatibilityPatch = bytecodePatch(
             }
         }
         // Soft success — zero hits still installs (GMS client may be stripped).
+        java.util.logging.Logger.getLogger("MicroGCompatibility").let { log ->
+            if (hits == 0) log.warning("MicroGCompatibility: 0 methods patched, this patch did nothing on this APK.")
+            else log.info("MicroGCompatibility: patched $hits method(s).")
+        }
     }
 }

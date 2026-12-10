@@ -1,0 +1,111 @@
+# WhatsApp patches: research notes
+
+Status: research branch only. Nothing here is in a Flyboy release.
+
+## Where the code came from
+
+`patches/src/main/kotlin/app/morphe/patches/whatsapp/` is a copy of the WhatsApp patches in
+[MightyMichs-Patches](https://github.com/mich111discord/MightyMichs-Patches) (GPL-3.0) at commit
+`3ec12a45a219b7ad35b2431e84419aee7a841ff4` (v1.21.0, 2026-12-09), path
+`patches/src/main/kotlin/mightymich/morphe/patches/com.whatsapp/`. Changes here:
+
+- package renamed to `app.morphe.patches.whatsapp`, with a header on every file naming the source;
+- the 12 "soft-success" patches now log how many methods they changed, and warn when it is 0,
+  so a patch that silently does nothing shows up in the Morphe log;
+- the preview PNGs under `icons/` were not copied (the patch embeds its icons in
+  `WhatsAppIconAssets.kt`).
+
+Upstream builds against morphe-patcher 1.14.1; this repo uses 2.5.0. The files compiled
+unchanged on 2.5.0 (branch CI run 48572677731).
+
+Upstream says most of its patches were written by AI (Grok), and warns that some users were
+banned (its issue #94).
+
+## How each patch finds its target
+
+WhatsApp is shrunk with R8, so most classes and methods have short generated names (`C7a`, `A00`).
+A few classes keep their real names (for example `SendReadReceiptJob`, `WAFalcoLoggerImpl`), and
+log strings survive. A patch is only reliable if it anchors on something that survives.
+
+| Patch | How it finds code | Fails loudly? | Expected to work? |
+|---|---|---|---|
+| Keep deleted messages | log string in the revoke store, then method shape | yes | yes, if the shape holds |
+| Read receipts | log string + `SendReadReceiptJob` class + call shape | yes | yes |
+| Usage data | `WAFalcoLoggerImpl` by name, method names | partly | yes, if method names are kept (interface methods usually are) |
+| View once media | keyword strings, then methods whose **name** contains view/once and whose instruction text contains "once" | no | very unlikely: names are obfuscated, and dexlib2 instructions don't print their operands, so the text test fails |
+| Typing indicator | keyword strings, then instruction text contains "compos" | no | very unlikely, same instruction-text problem |
+| Freeze last seen | keyword strings, then method **names** like `sendPresence` | no | unlikely |
+| Bypass software expired | keyword strings, method names like `isExpired`, `showForceUpgrade` | no | unlikely; also risky to want |
+| Remove Meta AI | keyword strings, names containing meta/ai/bot | no | unlikely, and the `ai` substring is very broad |
+| MicroG compatibility | keyword strings, names like `isPlayServicesAvailable` | no | maybe, only where Google library classes keep names |
+| Raise linked devices limit | names like `canLink`, `maxDevices` | no | unlikely, and the server enforces the limit anyway |
+| HD media | names like `isHd`, `shouldCompress` | no | unlikely |
+| Scheduled messages | names containing schedule/enabled | no | unlikely, and `is...enabled` is very broad |
+| Spoof shared location | names like `isFromMock` | no | unlikely |
+| Enable local backup | manifest `allowBackup=true` (works) + name-matched gates | no | the manifest half works |
+| Black AMOLED theme | resource colour rewrite (works) + name-matched night gates | no | the resource half works |
+| App icon | resource replacement | yes | yes |
+| Mods settings entry/resources | adds strings only | n/a | adds nothing visible |
+
+All of this is from reading the code. It still needs checking against a real APK
+(WhatsApp 2.26.48.72), which this environment can't download.
+
+## Triage: useful to an average user × likely to work
+
+| Patch | Useful | Feasible to do properly | Plan |
+|---|---|---|---|
+| Read receipts | high (but WhatsApp already has a setting, minus the "you can't see theirs" rule) | high | keep, verify |
+| Keep deleted messages | high | high | keep, verify; check that the revoke is still acknowledged |
+| View once media | high | medium: find the view-once flag on the message class by fingerprint | rewrite |
+| Typing indicator | medium-high | medium: the outgoing `composing` presence stanza has stable strings | rewrite |
+| Remove Meta AI | high | medium: anchor on Meta AI strings and the home FAB | rewrite |
+| Freeze last seen / hide online | medium | low-medium; WhatsApp has built-in privacy settings for both | probably drop |
+| Usage data | low visible value | high | keep |
+| App icon, AMOLED (resources) | medium | high | keep the resource halves |
+| HD media | medium | low; WhatsApp now has an HD toggle | drop |
+| Bypass software expired | low; running an expired build is the riskiest thing you can do | n/a | drop |
+| Linked devices limit, scheduled messages | low; server-enforced | low | drop |
+| Spoof location | not a Flyboy goal | n/a | drop |
+| MicroG, local backup | niche (degoogled phones) | manifest half yes | keep manifest half only |
+
+## Account bans
+
+What is public:
+
+- WhatsApp's help page says a "Temporarily banned" message can mean you are using an
+  unofficial app, and that not switching back can lead to a permanent ban
+  ([WhatsApp FAQ](https://faq.whatsapp.com/1848531392146538)).
+- 2015: WhatsApp blocked users of WhatsApp+, WhatsApp Reborn and OGWhatsApp until they
+  uninstalled ([TechCrunch](https://techcrunch.com/?p=1128480)).
+- 2019 and 2021: further waves against GBWhatsApp and similar mods, first as 24-hour and longer
+  temporary bans with repeat offenders banned for good
+  ([TechCabal, 2021](https://techcabal.com/2021/07/08/times-up-as-whatsapp-threatens-to-block-gb-whatsapp-users/),
+  [WABetaInfo, 2021](https://wabetainfo.com/whatsapp-bans-the-reasons-how-to-protect-your-account-and-flaws-in-their-systems/)).
+
+Why a patched APK is visible to WhatsApp at all: Morphe has to re-sign the APK with a new key,
+and the code changes. The official client proves to the server, at registration and login, that
+it is the genuine build (open-source reimplementations such as yowsup documented that the
+registration token is derived from the official signature and app code). A re-signed build can't
+produce the genuine value on its own. GB-style mods stayed usable only by faking that proof, and
+WhatsApp kept closing the gap, which is why they died out. Flyboy is not going to try to fake
+it: that is an arms race against Meta's anti-abuse systems, and it breaks their terms outright.
+
+What that means in practice:
+
+- Any patched WhatsApp carries some ban risk, whatever the patches do. Use a number you can lose.
+- Patches that only change what your own phone shows (icon, theme, hiding Meta AI, keeping a
+  deleted message on screen) add the least on top of that.
+- Patches that change what your client sends (read receipts, typing, presence, linked devices,
+  skipping the force-update) make your traffic differ from a real client, which is a second,
+  behavioural signal.
+- Running an expired version is the clearest signal of all.
+- Keep deleted messages needs a check: if the stub stops WhatsApp acknowledging the revoke, the
+  server may keep resending it, which would look unusual.
+
+## Next steps
+
+1. Get WhatsApp 2.26.48.72 and check which patches hit anything (androguard dump of strings,
+   classes, and the methods each patch would touch).
+2. Rewrite View once, Typing and Remove Meta AI with real fingerprints that fail loudly.
+3. Drop or disable the patches marked "drop".
+4. Test on a spare number only.

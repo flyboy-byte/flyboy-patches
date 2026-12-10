@@ -66,5 +66,9 @@ val enableScheduledMessagesPatch = bytecodePatch(
                 }
             }
         }
+        java.util.logging.Logger.getLogger("EnableScheduledMessages").let { log ->
+            if (hits == 0) log.warning("EnableScheduledMessages: 0 methods patched, this patch did nothing on this APK.")
+            else log.info("EnableScheduledMessages: patched $hits method(s).")
+        }
     }
 }
