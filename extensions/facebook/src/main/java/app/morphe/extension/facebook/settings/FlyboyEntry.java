@@ -131,10 +131,6 @@ public final class FlyboyEntry {
                             + "friend requests and login alerts still arrive. Does not change the "
                             + "list inside the Notifications tab.",
                     FlyboySettings.QUIET_NOTIFICATIONS, true));
-            column.addView(row(activity, "Hide sponsored listings",
-                    "Removes ads and boosted listings from Marketplace and its search. Takes effect "
-                            + "the next time Facebook starts.",
-                    FlyboySettings.HIDE_SPONSORED, true));
 
             ScrollView scroll = new ScrollView(activity);
             scroll.addView(column);
