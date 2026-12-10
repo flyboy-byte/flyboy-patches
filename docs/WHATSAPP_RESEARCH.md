@@ -12,6 +12,7 @@ Status: research branch only. Nothing here is in a Flyboy release.
 - package renamed to `app.morphe.patches.whatsapp`, with a header on every file naming the source;
 - the 12 "soft-success" patches now log how many methods they changed, and warn when it is 0,
   so a patch that silently does nothing shows up in the Morphe log;
+- **Typing indicator**, **Freeze last seen** and **View once media** were rewritten (see below);
 - the preview PNGs under `icons/` were not copied (the patch embeds its icons in
   `WhatsAppIconAssets.kt`).
 
@@ -50,16 +51,32 @@ log strings survive. A patch is only reliable if it anchors on something that su
 All of this is from reading the code. It still needs checking against a real APK
 (WhatsApp 2.26.48.72), which this environment can't download.
 
+## Rewrites, anchored the WaEnhancer way
+
+[WaEnhancer](https://github.com/Dev4Mod/WaEnhancer) (GPL-3.0, v1.7.0, 2026-12-09) is a maintained
+Xposed module for WhatsApp. It finds its hooks at runtime by WhatsApp's own log strings, which
+survive obfuscation. Its lookups are a tested map of where things live, the way Hushfacebook was
+for the Facebook patch. `WaAnchors.kt` does the same lookups at patch time:
+
+| Patch | Anchor | Change |
+|---|---|---|
+| Typing indicator | method with `HandleMeComposing/sendComposing` and an int parameter | returns at once (hides typing and recording) |
+| Freeze last seen | method with `presencestatemanager/setAvailable/new-state` | returns at once |
+| View once media | method with `INSERT_VIEW_ONCE_SQL` → the two-method interface it calls → `(I)V` setters on FMessage classes implementing it; FMessage found by `FMessage/getSenderUserJid/key.id` | flag 1 becomes 0 when the message key's fromMe is false |
+
+All three now stop the build with an error if an anchor is missing, instead of silently doing
+nothing. They are compile-checked only (no APK in this environment) and default to off.
+
 ## Triage: useful to an average user × likely to work
 
 | Patch | Useful | Feasible to do properly | Plan |
 |---|---|---|---|
 | Read receipts | high (but WhatsApp already has a setting, minus the "you can't see theirs" rule) | high | keep, verify |
 | Keep deleted messages | high | high | keep, verify; check that the revoke is still acknowledged |
-| View once media | high | medium: find the view-once flag on the message class by fingerprint | rewrite |
-| Typing indicator | medium-high | medium: the outgoing `composing` presence stanza has stable strings | rewrite |
-| Remove Meta AI | high | medium: anchor on Meta AI strings and the home FAB | rewrite |
-| Freeze last seen / hide online | medium | low-medium; WhatsApp has built-in privacy settings for both | probably drop |
+| View once media | high | medium | rewritten, needs a phone test |
+| Typing indicator | medium-high | high | rewritten, needs a phone test |
+| Remove Meta AI | high | medium: WaEnhancer turns off the `bonsai_meta_ai_button_setting_enabled` pref and three server flags (7413, 8025, 6251) | next |
+| Freeze last seen | medium (WhatsApp has partial built-in settings) | high | rewritten, needs a phone test |
 | Usage data | low visible value | high | keep |
 | App icon, AMOLED (resources) | medium | high | keep the resource halves |
 | HD media | medium | low; WhatsApp now has an HD toggle | drop |
@@ -106,6 +123,6 @@ What that means in practice:
 
 1. Get WhatsApp 2.26.48.72 and check which patches hit anything (androguard dump of strings,
    classes, and the methods each patch would touch).
-2. Rewrite View once, Typing and Remove Meta AI with real fingerprints that fail loudly.
+2. Phone-test the three rewrites, then do Remove Meta AI and re-check Keep deleted messages against WaEnhancer's AntiRevoke.
 3. Drop or disable the patches marked "drop".
 4. Test on a spare number only.
