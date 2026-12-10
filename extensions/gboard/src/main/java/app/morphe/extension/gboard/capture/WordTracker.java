@@ -214,12 +214,14 @@ final class WordTracker {
             }
             flushPending(false);
             pendingMs = t;
-            pendingKv = new Object[]{"outcome", outcome, "kind", kind, "via", via,
-                    "typedLen", typed.length(), "len", fin.length(), "ed", ed, "gap", gap};
+            pendingKv = new Object[]{"outcome", outcome, "kind", kind, "source", source(via), "via", via,
+                    "typedLen", typed.length(), "len", fin.length(), "ed", ed, "gap", gap,
+                    "dict", inDict(fin), "typedDict", inDict(typed)};
         } else {
             if ("kept".equals(outcome)) fieldKept++;
             sink.event(t, "commit", "outcome", outcome, "via", via,
-                    "typedLen", typed.length(), "len", fin.length(), "ed", ed, "gap", gap);
+                    "typedLen", typed.length(), "len", fin.length(), "ed", ed, "gap", gap,
+                    "dict", inDict(fin));
         }
         if ("changed".equals(outcome)) {
             changedTyped = typed;
@@ -273,6 +275,19 @@ final class WordTracker {
         String tail = joined.length() > typedLower.length()
                 ? joined.substring(joined.length() - typedLower.length()) : joined;
         return CaptureGuard.editDistance(tail, typedLower) <= Math.max(1, typedLower.length() / 4);
+    }
+
+    /**
+     * Who made the change: "autocorrect" when Gboard replaced the word as a separator was typed,
+     * "suggestion" when several characters arrived at once (a tapped suggestion).
+     */
+    static String source(String via) {
+        return "sep".equals(via) ? "autocorrect" : via.startsWith("pick") ? "suggestion" : via;
+    }
+
+    /** Whether a word is one of the ~5,100 common words; the word itself is not logged. */
+    static boolean inDict(String word) {
+        return !word.isEmpty() && CommonWords.contains(word.toLowerCase(Locale.ROOT));
     }
 
     static String jumpSize(int n) {

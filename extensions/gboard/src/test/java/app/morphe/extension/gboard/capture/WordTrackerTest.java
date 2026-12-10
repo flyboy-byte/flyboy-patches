@@ -52,7 +52,7 @@ public class WordTrackerTest {
     public void keptWordCommitsOnSpace() {
         w.fieldStarted(0);
         type(5000, "", "Hello ");
-        assertEquals("commit[outcome, kept, via, sep, typedLen, 5, len, 5, ed, 0, gap, 100-199]", last("commit"));
+        assertEquals("commit[outcome, kept, via, sep, typedLen, 5, len, 5, ed, 0, gap, 100-199, dict, true]", last("commit"));
         assertEquals(6, count("key"));
         assertEquals("key[gap, first]", events.get(0));
         assertEquals("key[gap, 100-199]", events.get(1));
@@ -65,7 +65,7 @@ public class WordTrackerTest {
         w.onCursorMove(t + 150, 1, "the ");
         assertNull("held until the next move", last("commit"));
         w.onCursorMove(t + 300, 1, "the a");
-        assertEquals("commit[outcome, changed, kind, fix, via, sep, typedLen, 3, len, 3, ed, 2, gap, 100-199, undone, false]", last("commit"));
+        assertEquals("commit[outcome, changed, kind, fix, source, autocorrect, via, sep, typedLen, 3, len, 3, ed, 2, gap, 100-199, dict, true, typedDict, false, undone, false]", last("commit"));
     }
 
     @Test
@@ -74,7 +74,7 @@ public class WordTrackerTest {
         long t = type(5000, "", "hel");
         w.onCursorMove(t + 150, 3, "hello ");
         w.fieldEnded(t + 1000);
-        assertEquals("commit[outcome, changed, kind, completion, via, pick_sep, typedLen, 3, len, 5, ed, 2, gap, 100-199, undone, false]", last("commit"));
+        assertEquals("commit[outcome, changed, kind, completion, source, suggestion, via, pick_sep, typedLen, 3, len, 5, ed, 2, gap, 100-199, dict, true, typedDict, false, undone, false]", last("commit"));
         assertEquals("", w.typed());
     }
 
@@ -119,7 +119,7 @@ public class WordTrackerTest {
         t = type(t, "code 4821 ", "3rd ");
         // "code" is a word; the digits and "3rd" are not.
         assertEquals(1, count("commit"));
-        assertEquals("commit[outcome, kept, via, sep, typedLen, 4, len, 4, ed, 0, gap, 100-199]", last("commit"));
+        assertEquals("commit[outcome, kept, via, sep, typedLen, 4, len, 4, ed, 0, gap, 100-199, dict, true]", last("commit"));
         assertFalse(all(), all().contains("rd"));
     }
 
