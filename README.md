@@ -1,6 +1,6 @@
 # Flyboy Patches
 
-Personal patch bundle for YouTube, YouTube Music and Reddit, forked from
+Personal patch bundle for YouTube, YouTube Music, Reddit, Gboard and Facebook, forked from
 [Morphe Patches](https://github.com/MorpheApp/morphe-patches) (itself based on
 [ReVanced](https://github.com/ReVanced)).
 
@@ -10,6 +10,7 @@ project. It is not affiliated with or endorsed by Morphe.
 ## Changes from upstream
 - Rebranded bundle metadata (name, author, source).
 - Gboard: **Typing capture (local)** patch (`patches/.../gboard/capture/`, extension in `extensions/gboard/`). Off by default. Logs masked typing statistics on the phone only; see below.
+- Facebook: **Marketplace only** patch for 585.0.0.47.54 (arm64-v8a or armeabi-v7a, Android 11+ `.apkm`), ported from [Hushfacebook](https://github.com/SysAdminDoC/Hushfacebook). Keeps the Marketplace, Notifications and profile tabs and opens on Marketplace. Long-press the screen title for its settings. See `docs/FACEBOOK_PROVENANCE.md`.
 - Custom additions live in `patches/src/main/kotlin/app/morphe/patches/youtube/custom/`.
 - Full change history is in the Git log.
 
