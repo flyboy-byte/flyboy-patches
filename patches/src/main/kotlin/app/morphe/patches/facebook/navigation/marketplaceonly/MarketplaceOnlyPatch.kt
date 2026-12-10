@@ -12,6 +12,8 @@
 package app.morphe.patches.facebook.navigation.marketplaceonly
 
 import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patches.facebook.misc.resignedtrust.fbnsSignersPatch
+import app.morphe.patches.facebook.misc.resignedtrust.restoreTrustPatch
 import app.morphe.patches.facebook.navigation.starttab.openOnChosenTabPatch
 import app.morphe.patches.facebook.navigation.tabbar.tabBarFilterPatch
 import app.morphe.patches.shared.compat.AppCompatibilities
@@ -28,6 +30,7 @@ val marketplaceOnlyPatch = bytecodePatch(
         "Notifications and your profile or Menu, and Facebook opens on Marketplace.",
     default = true,
 ) {
-    dependsOn(tabBarFilterPatch, openOnChosenTabPatch)
+    // The two re-signed fixes keep login, profiles and push working on a build Meta didn't sign.
+    dependsOn(tabBarFilterPatch, openOnChosenTabPatch, restoreTrustPatch, fbnsSignersPatch)
     compatibleWith(*AppCompatibilities.facebook())
 }

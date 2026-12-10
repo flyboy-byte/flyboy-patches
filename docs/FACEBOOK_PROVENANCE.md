@@ -24,6 +24,11 @@ Files keep upstream's header; where Flyboy changed one, a "Modified for Flyboy P
 | extension `navigation/FacebookTabs.java`, `StartTab.java` | same | none |
 | extension `navigation/StartTabRoute.java` | same | no settings, always Marketplace, Feeds/Reels/Hide tabs code removed |
 | extension `navigation/MarketplaceOnly.java`, `TabBarFilter.java` | same | always on, one mode, no settings state |
+| `facebook/misc/resignedtrust/RestoreTrustPatch.kt` | same | no settings, not user-selectable, no Messenger link test or Instagram/Threads hand-off |
+| `facebook/misc/resignedtrust/FbnsSignersPatch.kt` | same | no settings-patch refusal check |
+| `facebook/misc/resignedtrust/Fingerprints.kt` | same | family scope filter fingerprint removed |
+| `facebook/misc/extension/PartialTargets.kt` | same | none (`patchLog` only) |
+| extension `misc/FacebookSignature.java` | same | same-key Meta family caller rule and hook counter removed |
 | extension `shim/*` | written here | stand-ins for Hushfacebook's logger and hook status |
 
 Not ported: the settings screen, "Install beside Meta's apps" (not needed with no Facebook or
