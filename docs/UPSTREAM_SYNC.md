@@ -8,16 +8,16 @@ upstream work later.
 
 | App | Source | Pinned at | Local notes |
 |---|---|---|---|
-| Whole repo, YouTube, YouTube Music, Reddit, shared code, build | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) (GPL-3.0 + NOTICE terms) | `6cad6cf` (v2.4.0), imported as one commit `dda7a1e` on 2026-12-01 | [UPSTREAM_README.md](UPSTREAM_README.md) is upstream's patch list |
-| YouTube: Remove Shorts | written here | n/a | `patches/.../youtube/custom/removeshorts/`; hide-Shorts options default on; upstream's "Open Shorts in regular player" and "Skip live Shorts" patches removed |
+| Whole repo, YouTube, YouTube Music, Reddit, shared code, build | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) (GPL-3.0 + NOTICE terms) | `26846266` (v2.5.0, 2026-12-04); first imported at `6cad6cf` (v2.4.0) as commit `dda7a1e` on 2026-12-01, synced to v2.5.0 on 2026-12-11 | [UPSTREAM_README.md](UPSTREAM_README.md) is upstream's patch list |
+| YouTube: Remove Shorts | written here | n/a | `patches/.../youtube/custom/removeshorts/`; hide-Shorts options default on; upstream's "Open Shorts in regular player" and "Skip live Shorts" patches removed; decisions in [YOUTUBE_DECISIONS.md](YOUTUBE_DECISIONS.md) |
 | Gboard: Typing capture (local) | written here (no upstream) | n/a | `patches/.../gboard/capture/`, `extensions/gboard/`; design notes in flyboy-byte/tokalot `tools/gboard-capture-mod/`; README section |
 | Facebook: Marketplace only (585.0.0.47.54) | [SysAdminDoc/Hushfacebook](https://github.com/SysAdminDoc/Hushfacebook) (GPL-3.0) | `0451ad4` (v0.20.0, 2026-11-01) | [FACEBOOK_PROVENANCE.md](FACEBOOK_PROVENANCE.md), file by file |
 | WhatsApp (2.26.42 to 2.26.48.72) | [mich111discord/MightyMichs-Patches](https://github.com/mich111discord/MightyMichs-Patches) (GPL-3.0) | `3ec12a4` (v1.21.0, 2026-12-09) | [WHATSAPP_RESEARCH.md](WHATSAPP_RESEARCH.md), [WHATSAPP_DECISIONS.md](WHATSAPP_DECISIONS.md) |
 | WhatsApp anchors | [Dev4Mod/WaEnhancer](https://github.com/Dev4Mod/WaEnhancer) (GPL-3.0) | `88f9e7d` (v1.7.0, 2026-12-09) | `patches/.../whatsapp/WaAnchors.kt` header |
 
-Build versions at the time of writing: `morphe-patcher` 2.5.0 and `morphe-patches-library` 2.3.0
+Build versions at the time of writing: `morphe-patcher` 2.8.2 and `morphe-patches-library` 2.3.3 (bumped by the v2.5.0 sync, branch `claude/morphe-sync-v2.5.0`, not yet built on main)
 (`gradle/libs.versions.toml`), Gradle plugin `app.morphe.patches` 2.1.2 (`settings.gradle.kts`),
-bundle version 2.19.0 (`gradle.properties`).
+bundle version 2.20.0 (`gradle.properties`).
 
 When you sync, update the "Pinned at" column here and the commit in the relevant file header or
 provenance doc, in the same PR.
@@ -31,11 +31,13 @@ histories. Port upstream's *changes since our base* instead:
 git remote add morphe https://github.com/MorpheApp/morphe-patches
 git fetch morphe --tags
 # What changed upstream since our base:
-git diff --stat 6cad6cf <new-upstream-tag>
+git diff --stat 26846266 <new-upstream-tag>
 # Apply those changes as a 3-way patch onto a new branch:
 git checkout -b claude/morphe-sync-<tag> origin/main
-git diff 6cad6cf <new-upstream-tag> -- . ':!.github' ':!README.md' | git apply -3
+git diff 26846266 <new-upstream-tag> -- . ':!.github' ':!README.md' ':!patches-bundle.json' ':!patches-list.json' ':!gradle.properties' ':!CHANGELOG.md' ':!docs' ':!*.DS_Store' | git apply -3
 ```
+
+Notes from the v2.5.0 sync: the diff touched ~1650 files; `git apply` aborts on a file both sides deleted (`interaction/shorts/SkipLiveShortsPatch.kt`) and on `.DS_Store`, so exclude those paths. Only two files conflicted, `Settings.java` and `HideShortsComponentsPatch.kt`; re-take upstream's version and reapply the Shorts edits described in YOUTUBE_DECISIONS.md.
 
 Then resolve conflicts. Places where Flyboy differs from upstream and must be kept:
 
