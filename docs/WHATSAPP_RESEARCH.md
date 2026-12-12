@@ -2,6 +2,9 @@
 
 Status: released in bundle 2.19.0, every patch off by default, none tested on a phone yet.
 
+The decisions behind this first version are summarised in [WHATSAPP_DECISIONS.md](WHATSAPP_DECISIONS.md),
+and how to update for new WhatsApp, WaEnhancer or Morphe versions is in [UPSTREAM_SYNC.md](UPSTREAM_SYNC.md).
+
 ## Where the code came from
 
 `patches/src/main/kotlin/app/morphe/patches/whatsapp/` is a copy of the WhatsApp patches in
@@ -131,4 +134,4 @@ What that means in practice:
 1. Get WhatsApp 2.26.48.72 and check which patches hit anything (androguard dump of strings,
    classes, and the methods each patch would touch).
 2. Phone-test everything, starting with the four rewrites and Keep deleted messages.
-4. Test on a spare number only.
+3. Test on a spare number only.

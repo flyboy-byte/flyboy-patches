@@ -11,11 +11,13 @@ project. It is not affiliated with or endorsed by Morphe.
 - Rebranded bundle metadata (name, author, source).
 - Gboard: **Typing capture (local)** patch (`patches/.../gboard/capture/`, extension in `extensions/gboard/`). Off by default. Logs masked typing statistics on the phone only; see below.
 - Facebook: **Marketplace only** patch for 585.0.0.47.54 (arm64-v8a or armeabi-v7a, Android 11+ `.apkm`), ported from [Hushfacebook](https://github.com/SysAdminDoC/Hushfacebook). Keeps the Marketplace, Notifications and profile tabs and opens on Marketplace. Long-press the screen title for its settings. See `docs/FACEBOOK_PROVENANCE.md`.
-- WhatsApp: 10 patches for 2.26.42 to 2.26.48.72, ported from [MightyMichs-Patches](https://github.com/mich111discord/MightyMichs-Patches), with typing, last seen, view once and Meta AI rewritten on [WaEnhancer](https://github.com/Dev4Mod/WaEnhancer)'s lookups. **All off by default and not yet tested on a phone. A patched WhatsApp can get your number banned: use one you can lose.** See `docs/WHATSAPP_RESEARCH.md`.
+- WhatsApp: 10 patches for 2.26.42 to 2.26.48.72, ported from [MightyMichs-Patches](https://github.com/mich111discord/MightyMichs-Patches), with typing, last seen, view once and Meta AI rewritten on [WaEnhancer](https://github.com/Dev4Mod/WaEnhancer)'s lookups. **All off by default and not yet tested on a phone. A patched WhatsApp can get your number banned: use one you can lose.** See `docs/WHATSAPP_RESEARCH.md` and `docs/WHATSAPP_DECISIONS.md`.
 - Custom additions live in `patches/src/main/kotlin/app/morphe/patches/youtube/custom/`.
 - Full change history is in the Git log.
 
 The upstream patch list is kept in `docs/UPSTREAM_README.md`.
+Where each app's code comes from, and how to sync with Morphe, Hushfacebook, MightyMichs-Patches
+and WaEnhancer later, is in `docs/UPSTREAM_SYNC.md`.
 
 ## License
 GPLv3 with the additional Section 7 terms from the upstream project.
