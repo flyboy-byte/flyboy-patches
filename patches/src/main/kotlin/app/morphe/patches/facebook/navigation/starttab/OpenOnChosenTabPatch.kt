@@ -21,7 +21,7 @@ import app.morphe.patches.facebook.misc.extension.freeLocalsAt
 import app.morphe.patches.facebook.misc.extension.MAIN_TAB_ACTIVITY
 import app.morphe.patches.facebook.misc.extension.declaredInHierarchy
 import app.morphe.patches.shared.compat.AppCompatibilities
-import app.morphe.util.addInstructionsAtControlFlowLabel
+import app.morphe.patcher.util.addInstructionsAtControlFlowLabel
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.builder.BuilderInstruction
 import com.android.tools.smali.dexlib2.iface.Method
