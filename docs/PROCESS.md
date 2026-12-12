@@ -1,0 +1,79 @@
+# How we run this fork: start to finish
+
+The playbook for working on Flyboy Patches: how we took a published patch set and made our own, and
+how to keep it updated. Per-app details live in the other `docs/` files; this file links them.
+Last updated: 2026-12-12.
+
+## 1. Taking a published patch set and making it ours (done once, 2026-12-01)
+1. **Copy the whole upstream repo.** We cloned
+   [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) at a stable tag
+   (v2.4.0), removed its git history, and committed it as our first commit. The pinned commit is
+   recorded in [UPSTREAM_SYNC.md](UPSTREAM_SYNC.md); every later sync starts from it.
+2. **Rename and credit.** Upstream is GPLv3 with Section 7 terms: keep `LICENSE` and `NOTICE`, say
+   the fork is modified and unofficial, and don't use the "Morphe" name or logos. We changed the
+   bundle name, author and source in `patches/build.gradle.kts` and `settings.gradle.kts`, wrote our
+   own `README.md`, and kept upstream's at `docs/UPSTREAM_README.md`. Internal packages stay
+   `app.morphe.*`; renaming them is risky and nobody sees them.
+3. **Put our changes in their own places.** New patches go in their own folders
+   (`patches/.../youtube/custom/...` and the per-app folders), so an upstream update rarely
+   conflicts with them. When we must change an upstream file, we keep the edit small and list the
+   file in that app's decisions doc, so it can be re-applied after a sync.
+4. **Remove upstream patches that fight ours** (for YouTube: "Open Shorts in regular player").
+   See [YOUTUBE_DECISIONS.md](YOUTUBE_DECISIONS.md).
+5. **Replace upstream's automation.** We deleted Morphe's workflows (translations, issue bots,
+   signed releases) and added our own: `build.yml` builds and releases on every push to `main`;
+   `branch-build.yml` builds and tests other branches without releasing.
+6. **Point Morphe Manager at our releases.** `patches-bundle.json` is the file Manager reads from
+   the repo. It must point at our own `.mpp` and must have no `public_key` field (our releases are
+   unsigned; an empty key makes Manager refuse them).
+7. **Add the source on the phone:** Manager → Sources → **+** →
+   `https://github.com/flyboy-byte/flyboy-patches`. The card must say **Flyboy Patches**.
+
+## 2. Updating to a new upstream release
+1. **Check what's new.** Look at upstream's releases page or `git tag` for the newest stable
+   `vX.Y.Z` (skip `-dev` tags). Note the release date, new features, and the YouTube versions it
+   targets (`patches/.../youtube/shared/Constants.kt`).
+2. **Make a branch** (`claude/morphe-sync-vX.Y.Z`). Never sync straight onto `main`.
+3. **Apply upstream's changes** with the 3-way method in [UPSTREAM_SYNC.md](UPSTREAM_SYNC.md):
+   diff from our pinned upstream commit to the new tag, excluding our own files, and
+   `git apply -3`. Exclude paths that both sides deleted, and `.DS_Store` files.
+4. **Fix conflicts by re-taking upstream's file and re-applying our edit**, using the file lists in
+   the app decisions docs. On v2.5.0 only `Settings.java` and `HideShortsComponentsPatch.kt`
+   conflicted.
+5. **Check for new upstream patches or settings that undo ours** (for YouTube: anything new that
+   plays Shorts or adds Shorts toggles).
+6. **Bump the version** in `gradle.properties` and in `patches-bundle.json` (the version and the
+   `.mpp` file name in `download_url` must match).
+7. **Push the branch and read the build.** If it fails, read the log:
+   `gh api repos/flyboy-byte/flyboy-patches/actions/jobs/<job id>/logs`, then search for
+   lines starting with `e:`. Library bumps can break our own code; fix it on the branch.
+8. **Update the docs:** the new pin in UPSTREAM_SYNC.md, the status in the app decisions docs, and
+   any new gotcha here.
+9. **Merge with a pull request** (REST API, since `gh pr create` doesn't work from Claude sessions:
+   `gh api repos/flyboy-byte/flyboy-patches/pulls -f title=... -f head=... -f base=main`). The merge
+   builds and publishes the release.
+10. **Patch on the phone** (section 4) and test.
+
+## 3. Docs-only changes
+Put `[skip ci]` in the commit or pull-request title, so no build or release runs.
+
+## 4. Patching on the phone (Morphe Manager)
+1. Use a clean YouTube APK from Google, at a version the bundle supports. Never re-patch an APK
+   that was already patched.
+2. **Select patches from Flyboy Patches only.** Turn off the official Morphe Patches source (or
+   deselect every one of its patches). Our bundle already contains all of Morphe's patches; mixing
+   the two makes the branding patch run twice and fail with "Provided APK is already modified with
+   Morphe patches (File already exists: MORPHE_BRANDING.TXT)". The Manager then names a different
+   patch as failed (for example Casting), because it depends on Settings, which depends on branding.
+3. Make sure Remove Shorts is on, patch, install.
+4. If an old patched install is on the phone, clear its data once, so saved "off" Shorts settings
+   don't carry over.
+
+## Log
+| Date | What happened |
+|---|---|
+| 2026-12-01 | Forked Morphe Patches v2.4.0, added Remove Shorts, first release `build-1`. Fixed `patches-bundle.json` (pointed at Morphe's file, then an empty `public_key` blocked installs). |
+| 2026-12-01 to 12-10 | Other sessions added Gboard, Facebook and WhatsApp patches (releases up to v2.19.0). |
+| 2026-12-11 | Synced to upstream v2.5.0 on a branch; added YOUTUBE_DECISIONS.md. |
+| 2026-12-12 | Branch build failed: patcher 2.8.2 moved `addInstructionsAtControlFlowLabel` to `app.morphe.patcher.util`; fixed two Facebook imports. Merged PR #21, released v2.20.0. |
+| 2026-12-12 | Patched YouTube 21.35.448 on a Pixel 9 (Android 17, Manager 2.11.0). First try failed from mixing Flyboy and official Morphe patches; worked with Flyboy only. Shorts removal confirmed working by Logan. |
