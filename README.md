@@ -37,4 +37,4 @@ press landed on. **Word samples** (off by default) saves typed and corrected wor
 and undos only, when the result is one of ~5,100 common dictionary words, kept 7 days in
 `words-YYYYMMDD.jsonl`. The **Typing capture** screen has a summary, **Export to Downloads now**
 (`Downloads/gboard-capture/`), Pause, optional hourly auto-export and Delete all. Only use it on a phone
-whose owner knows it is running. Status: runs on a Pixel 9 (GrapheneOS) since 2.11.0. Design notes: flyboy-byte/tokalot `tools/gboard-capture-mod/`.
+whose owner knows it is running. Status: runs on a Pixel 9 (GrapheneOS) since 2.11.0. Decisions: `docs/GBOARD_DECISIONS.md`; resume/handoff: `docs/GBOARD_RESUME.md`; research: `docs/GBOARD_RESEARCH.md`.
