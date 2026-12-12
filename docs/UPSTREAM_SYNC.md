@@ -1,5 +1,7 @@
 # Upstreams and how to sync with them
 
+**Start with [PROCESS.md](PROCESS.md)** for the overall workflow and change log.
+
 Flyboy Patches pulls code from four outside projects. None of them is a Git parent of this repo:
 each was copied in at a known commit. This page lists those commits and how to bring in newer
 upstream work later.

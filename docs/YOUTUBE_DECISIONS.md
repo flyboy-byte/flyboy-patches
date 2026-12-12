@@ -48,14 +48,14 @@ Morphe Manager; the repo is built by GitHub Actions.
 - Upstream stable is `v2.5.0` (2026-12-04); dev is `v2.6.0-dev.10` (2026-12-10, not used).
   YouTube targets in v2.5.0: 21.47.483, 21.46.524, 21.45.90, 21.35.448, 21.30.216.
 - The Shorts removal compiled and shipped on the v2.4.0 base (releases `build-1`, `build-2`,
-  then `v2.x` releases). **Not yet confirmed on a phone** that Shorts can't open from a creator
-  page, search or a shared link.
+  then `v2.x` releases). Synced to v2.5.0 and released as v2.20.0 (2026-12-12); patched on YouTube 21.35.448 and
+  confirmed working on Logan's phone.
 - A v2.5.0 sync is on branch `claude/morphe-sync-v2.5.0`: it also moves `morphe-patcher` 2.5.0 to
   2.8.2 and `morphe-patches-library` 2.3.0 to 2.3.3, so the Gboard, Facebook and WhatsApp code may
   need API fixes. Read the branch CI result before merging.
 
 ## Open items
-- Test on the phone: Shorts from a creator page, from search, and from a shared link.
+- When patching, select Flyboy patches only (see [PROCESS.md](PROCESS.md), section 4).
 - Decide on additional YouTube additions beyond Shorts (none yet).
 - Remove the dead `OpenShortsInRegularPlayerPatch.java` once a build confirms nothing needs it.
 - After a sync, check for new Shorts-related upstream settings or patches that could play Shorts.
