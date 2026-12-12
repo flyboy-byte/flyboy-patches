@@ -50,9 +50,8 @@ Morphe Manager; the repo is built by GitHub Actions.
 - The Shorts removal compiled and shipped on the v2.4.0 base (releases `build-1`, `build-2`,
   then `v2.x` releases). Synced to v2.5.0 and released as v2.20.0 (2026-12-12); patched on YouTube 21.35.448 and
   confirmed working on Logan's phone.
-- A v2.5.0 sync is on branch `claude/morphe-sync-v2.5.0`: it also moves `morphe-patcher` 2.5.0 to
-  2.8.2 and `morphe-patches-library` 2.3.0 to 2.3.3, so the Gboard, Facebook and WhatsApp code may
-  need API fixes. Read the branch CI result before merging.
+- The v2.5.0 sync (PR #21) also moved `morphe-patcher` 2.5.0 to 2.8.2 and `morphe-patches-library`
+  2.3.0 to 2.3.3.
 
 ## Open items
 - When patching, select Flyboy patches only (see [PROCESS.md](PROCESS.md), section 4).
