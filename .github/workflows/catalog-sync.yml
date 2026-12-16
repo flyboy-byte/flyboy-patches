@@ -1,0 +1,46 @@
+name: Mirror patch catalog
+
+# Copies the morphe-patches.software catalog into the `catalog` branch as greppable files, so an
+# AI session (or anyone) can search every community patch without reaching that site.
+# Pushing to `catalog` triggers no build: build.yml only runs on main, branch-build.yml on claude/**.
+
+on:
+  schedule:
+    - cron: '17 9 * * *'  # daily, 09:17 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/catalog-sync.yml'
+      - '.claude/skills/morphe-patch-builder/scripts/build_index.py'
+
+concurrency:
+  group: catalog-sync
+  cancel-in-progress: true
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Download catalog
+        run: |
+          curl -fsSL --retry 3 --retry-delay 10 -A 'flyboy-patches-catalog-mirror' \
+            https://morphe-patches.software/data/bundles.json -o /tmp/bundles.json
+          python3 -c "import json; d=json.load(open('/tmp/bundles.json')); assert len(d['bundles']) > 50, 'catalog looks empty'"
+
+      - name: Build index
+        run: python3 .claude/skills/morphe-patch-builder/scripts/build_index.py /tmp/bundles.json /tmp/catalog
+
+      - name: Publish to the catalog branch
+        working-directory: /tmp/catalog
+        run: |
+          git init -q -b catalog
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898099+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -q -m "Catalog mirror $(date -u +%F) [skip ci]"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" catalog

@@ -20,6 +20,22 @@ The upstream patch list is kept in `docs/UPSTREAM_README.md`.
 Where each app's code comes from, and how to sync with Morphe, Hushfacebook, MightyMichs-Patches
 and WaEnhancer later, is in `docs/UPSTREAM_SYNC.md`.
 
+## 🧩 Build your own patches with Claude
+
+This repo ships **[Morphe Patch Builder](.claude/skills/morphe-patch-builder)**, a Claude skill
+that helps anyone make Morphe patches, even with no experience. Tell Claude the app and what you
+want changed; it searches **every public Morphe bundle** (800+ bundles, 18,000+ patches) for
+existing work, reads the source, and builds your patch from the best pieces, with credit. When an
+app has never been patched, it works out how the app was built (Kotlin, React Native, Flutter,
+webview, Unity…) and learns from apps built the same way.
+
+- **Install and examples:** [skill README](.claude/skills/morphe-patch-builder/README.md)
+- **Search the catalog yourself:** `python3 .claude/skills/morphe-patch-builder/scripts/catalog.py app "pixel camera"`
+- **Raw catalog data:** the [`catalog`](https://github.com/flyboy-byte/flyboy-patches/tree/catalog)
+  branch, refreshed daily from [morphe-patches.software](https://morphe-patches.software)
+- **Working in this repo with an AI:** start from [`CLAUDE.md`](CLAUDE.md) and
+  [`docs/PROCESS.md`](docs/PROCESS.md)
+
 ## License
 GPLv3 with the additional Section 7 terms from the upstream project.
 See [LICENSE](LICENSE) and [NOTICE](NOTICE). Both must stay with any copy
