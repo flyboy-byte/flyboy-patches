@@ -194,7 +194,7 @@ val cameraLooksPatch = bytecodePatch(
                 if (checkCastIdx != -1) {
                     val oneReg = (impl.instructions[checkCastIdx] as? OneRegisterInstruction)?.registerA ?: 0
                     val hookSmali = """
-                        invoke-static {v$oneReg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->getEffectiveLookOrFallback(Lqvj;)Lqvj;
+                        invoke-static/range {v$oneReg .. v$oneReg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->getEffectiveLookOrFallback(Lqvj;)Lqvj;
                         move-result-object v$oneReg
                     """.trimIndent()
                     try {
@@ -238,7 +238,7 @@ val cameraLooksPatch = bytecodePatch(
                     if (retIdx != -1) {
                         val oneReg = (impl.instructions[retIdx] as? com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction)?.registerA ?: 9
                         val retHookSmali = """
-                            invoke-static {v$oneReg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->applyShotParamsDenoiseAndSharpen(Lcom/google/googlex/gcam/ShotParams;)V
+                            invoke-static/range {v$oneReg .. v$oneReg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->applyShotParamsDenoiseAndSharpen(Lcom/google/googlex/gcam/ShotParams;)V
                         """.trimIndent()
                         val retInstructions = retHookSmali.toInstructions(method)
                         var rPos = retIdx
@@ -257,7 +257,7 @@ val cameraLooksPatch = bytecodePatch(
                         val moveIns = impl.instructions[mIdx + 1]
                         val facingReg = (moveIns as? com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction)?.registerA ?: 13
                         val facingSmali = """
-                            invoke-static {v$facingReg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->onCameraFacingChanged(Ljava/lang/Object;)V
+                            invoke-static/range {v$facingReg .. v$facingReg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->onCameraFacingChanged(Ljava/lang/Object;)V
                         """.trimIndent()
                         val facingInstructions = facingSmali.toInstructions(method)
                         var fPos = mIdx + 2
@@ -278,7 +278,7 @@ val cameraLooksPatch = bytecodePatch(
                     if (ins.opcode == com.android.tools.smali.dexlib2.Opcode.CHECK_CAST && ref == "Lqwk;") {
                         val oneReg = (ins as? com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction)?.registerA ?: 8
                         val hookSmali = """
-                            invoke-static {v$oneReg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->getEffectiveQwk(Lqwk;)Lqwk;
+                            invoke-static/range {v$oneReg .. v$oneReg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->getEffectiveQwk(Lqwk;)Lqwk;
                             move-result-object v$oneReg
                         """.trimIndent()
                         try {
@@ -312,11 +312,12 @@ val cameraLooksPatch = bytecodePatch(
                             val reg = when (sIns) {
                                 is com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction -> sIns.registerA
                                 is com.android.tools.smali.dexlib2.iface.instruction.formats.Instruction3rc -> sIns.startRegister
+                                is com.android.tools.smali.dexlib2.iface.instruction.formats.Instruction35c -> sIns.registerC
                                 else -> null
                             } ?: continue
                             val methodName = vectorHooks[2 - j]
                             val hSmali = """
-                                invoke-static {v$reg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->$methodName([F)[F
+                                invoke-static/range {v$reg .. v$reg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->$methodName([F)[F
                                 move-result-object v$reg
                             """.trimIndent()
                             val hInstructions = hSmali.toInstructions(method)
@@ -370,11 +371,12 @@ val cameraLooksPatch = bytecodePatch(
                             val reg = when (sIns) {
                                 is com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction -> sIns.registerA
                                 is com.android.tools.smali.dexlib2.iface.instruction.formats.Instruction3rc -> sIns.startRegister
+                                is com.android.tools.smali.dexlib2.iface.instruction.formats.Instruction35c -> sIns.registerC
                                 else -> null
                             } ?: continue
                             val methodName = vectorHooks[2 - j]
                             val hSmali = """
-                                invoke-static {v$reg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->$methodName([F)[F
+                                invoke-static/range {v$reg .. v$reg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->$methodName([F)[F
                                 move-result-object v$reg
                             """.trimIndent()
                             val hInstructions = hSmali.toInstructions(method)
@@ -578,7 +580,7 @@ val cameraLooksPatch = bytecodePatch(
                         val oneReg = (impl.instructions.getOrNull(gcamAIdx + 1) as? OneRegisterInstruction)?.registerA ?: 3
                         val oneRegHigh = oneReg + 1
                         val hookSmali = """
-                            invoke-static {v$oneReg, v$oneRegHigh}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->initTomteGrain(J)V
+                            invoke-static/range {v$oneReg .. v$oneRegHigh}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->initTomteGrain(J)V
                         """.trimIndent()
                         try {
                             val instructions = hookSmali.toInstructions(method)
@@ -723,7 +725,7 @@ val cameraLooksPatch = bytecodePatch(
                     val ins = impl.instructions[idx] as? FiveRegisterInstruction
                     val reg = ins?.registerD ?: 4
                     val hookSmali = """
-                        invoke-static {v$reg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->filterNoiseScale(F)F
+                        invoke-static/range {v$reg .. v$reg}, Lcom/google/android/patch/cameralooks/TomteInitHelper;->filterNoiseScale(F)F
                         move-result v$reg
                     """.trimIndent()
                     try {
