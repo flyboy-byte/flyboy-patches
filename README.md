@@ -19,6 +19,14 @@ The upstream patch list is kept in `docs/UPSTREAM_README.md`.
 Where each app's code comes from, and how to sync with Morphe, Hushfacebook, MightyMichs-Patches
 and WaEnhancer later, is in `docs/UPSTREAM_SYNC.md`.
 
+## Build your own patches with Claude
+
+[`.claude/skills/morphe-patch-builder`](.claude/skills/morphe-patch-builder) is a Claude skill for
+making Morphe patches: it searches every public Morphe bundle for patches to reuse, and when an app
+has none, learns from similar apps by tech stack. It works on its own, outside this repo; see its
+[README](.claude/skills/morphe-patch-builder/README.md) to install it. The patch catalog it uses is
+mirrored daily to the [`catalog`](https://github.com/flyboy-byte/flyboy-patches/tree/catalog) branch.
+
 ## License
 GPLv3 with the additional Section 7 terms from the upstream project.
 See [LICENSE](LICENSE) and [NOTICE](NOTICE). Both must stay with any copy

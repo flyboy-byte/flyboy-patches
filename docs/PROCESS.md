@@ -69,6 +69,15 @@ Put `[skip ci]` in the commit or pull-request title, so no build or release runs
 4. If an old patched install is on the phone, clear its data once, so saved "off" Shorts settings
    don't carry over.
 
+## 5. Adding a new app or feature: use the skill
+Use the `morphe-patch-builder` skill (`.claude/skills/morphe-patch-builder/`; root `CLAUDE.md`
+points AI sessions to it). It searches the community catalog for every existing patch for the
+app or feature (`scripts/catalog.py app|search|stack|bundle`), falls back to similar apps by tech
+stack when nobody has patched the app, and follows the research → decisions → port → provenance
+method used for Gboard, Facebook and WhatsApp. The catalog is mirrored daily to the `catalog`
+branch by `catalog-sync.yml`. The skill folder is self-contained, so it can be shared and
+imported on its own (see its README).
+
 ## Log
 | Date | What happened |
 |---|---|
@@ -77,3 +86,4 @@ Put `[skip ci]` in the commit or pull-request title, so no build or release runs
 | 2026-12-11 | Synced to upstream v2.5.0 on a branch; added YOUTUBE_DECISIONS.md. |
 | 2026-12-12 | Branch build failed: patcher 2.8.2 moved `addInstructionsAtControlFlowLabel` to `app.morphe.patcher.util`; fixed two Facebook imports. Merged PR #21, released v2.20.0. |
 | 2026-12-12 | Patched YouTube 21.35.448 on a Pixel 9 (Android 17, Manager 2.11.0). First try failed from mixing Flyboy and official Morphe patches; worked with Flyboy only. Shorts removal confirmed working by Logan. |
+| 2026-12-16 | Added CLAUDE.md, the morphe-patch-builder skill and the daily catalog mirror (`catalog` branch). |
