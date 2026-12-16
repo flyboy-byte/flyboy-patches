@@ -24,6 +24,7 @@ import signal
 import subprocess
 import sys
 import tempfile
+import textwrap
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -77,11 +78,14 @@ def show_patches(prs, as_json):
         return
     for r in prs:
         flags = ("on" if r["default"] == "yes" else "off") + (", pre-release" if r["prerelease"] == "yes" else "")
-        print(f"- [{r['repo']} ★{r['stars']}] {r['patch']} ({flags}) {r['packages']}")
+        print(f"- [{r['repo']} ★{r['stars']}] {r['patch']} ({flags})")
         if r["description"]:
-            print(f"    {r['description']}")
+            print(textwrap.fill(r["description"], 86, initial_indent="    ", subsequent_indent="    "))
         if r["versions"]:
-            print(f"    versions: {r['versions'][:200]}")
+            print(textwrap.fill("versions: " + r["versions"].replace(";", ", ")[:300], 86,
+                                initial_indent="    ", subsequent_indent="      "))
+        else:
+            print(f"    apps: {r['packages'].replace(',', ', ')}")
 
 
 # Words that show up in patch names/descriptions when a bundle deals with a given app stack.
