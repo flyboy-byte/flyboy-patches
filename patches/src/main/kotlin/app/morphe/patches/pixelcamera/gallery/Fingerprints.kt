@@ -137,7 +137,7 @@ internal const val GATE_SUSPENDED_FILTER = 4
 /**
  * The same gate in Pixel Camera 10.4.117 and earlier, where the three Photos probes were
  * inline `PackageManager` calls (Gamer92000's original fingerprint). Flyboy Patches keeps both
- * shapes so one patch covers 10.4 and 11.x; [useThirdPartyGalleryPatch] tries the 11.x shape first.
+ * shapes so one patch covers 10.4 and 11.x; [useThirdPartyGalleryPatch] tries this shape first, since it cannot match 11.x.
  *
  * ```
  * .method public final b(Lj$/util/Optional;)V

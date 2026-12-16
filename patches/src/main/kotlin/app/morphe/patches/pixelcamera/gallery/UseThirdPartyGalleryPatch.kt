@@ -114,11 +114,13 @@ val useThirdPartyGalleryPatch = bytecodePatch(
 
         // Pixel Camera 11.x moved the three Photos probes into a helper class (one
         // register each); 10.4 and earlier call PackageManager inline (two registers for
-        // the enabled and suspended probes). Try the 11.x shape first.
-        val newGate = PhotosAvailabilityGateFingerprint.matchOrNull()
-        val legacy = newGate == null
-        val gateMatch = newGate
-            ?: LegacyPhotosAvailabilityGateFingerprint.matchOrNull()
+        // the enabled and suspended probes). Try the 10.4 shape first: it needs direct
+        // PackageManager calls next to the Photos package name, which the 11.x gate no
+        // longer has, so it cannot match 11.x by mistake. The looser 11.x shape could.
+        val legacyGate = LegacyPhotosAvailabilityGateFingerprint.matchOrNull()
+        val legacy = legacyGate != null
+        val gateMatch = legacyGate
+            ?: PhotosAvailabilityGateFingerprint.matchOrNull()
             ?: throw PatchException(
                 "Could not find the Google Photos availability gate in either known shape " +
                     "(11.x: helper probes followed by \"Cannot find Photos package info. " +
