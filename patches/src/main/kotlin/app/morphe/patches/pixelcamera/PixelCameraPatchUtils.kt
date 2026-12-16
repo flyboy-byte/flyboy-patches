@@ -528,7 +528,7 @@ object PixelCameraPatchUtils {
             ?.registerA ?: return false
         impl.replaceInstruction(
             fieldIndex - 1,
-            "const/4 v$register, 0x1".toInstructions(constructor).first()
+            "const/16 v$register, 0x1".toInstructions(constructor).first()
         )
         return true
     }

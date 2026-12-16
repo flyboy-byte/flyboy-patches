@@ -88,3 +88,5 @@ imported on its own (see its README).
 | 2026-12-12 | Patched YouTube 21.35.448 on a Pixel 9 (Android 17, Manager 2.11.0). First try failed from mixing Flyboy and official Morphe patches; worked with Flyboy only. Shorts removal confirmed working by Logan. |
 | 2026-12-16 | Added Pixel Camera patches (gallery for Ente, Add Me, 11.1 feature backports) from Gamer92000 and matteomorganti; see PIXELCAMERA.md. Released v2.21.0. |
 | 2026-12-16 | Added CLAUDE.md, the morphe-patch-builder skill and the daily catalog mirror (`catalog` branch). |
+| 2026-12-16 | v2.21.0 Camera Looks failed on a Pixel 9 (Manager 2.11.0, patcher 2.9.0): `invoke-static {v25}` is invalid, the 35c form only reaches v0 to v15. Hooks whose register is picked at patch time now use `invoke-static/range`. Released v2.21.1. Expect more such fixes: the 11.1 patches had never run on a device. |
+
