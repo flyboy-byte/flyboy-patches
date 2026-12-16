@@ -128,12 +128,16 @@ Install for the Claude apps, examples and the catalog search tool:
 ## How this repo works
 
 ```
-  upstream Morphe ──sync──┐
-  other bundles ──port────┼──► claude/<topic> branch ──PR──► main ──► GitHub release
-  new patches ──write─────┘         (test build)            (auto)      (.mpp)
-                                                                           │
-  morphe-patches.software ──daily──► catalog branch          Morphe Manager ◄┘
-                                     (search data)            on the phone
+upstream Morphe ─┐
+other bundles ───┼─► claude/<topic> branch (test build)
+new patches ─────┘          │ PR
+                            ▼
+                    main ─► GitHub release (.mpp)
+                                    │
+                                    ▼
+                    Morphe Manager on the phone
+
+morphe-patches.software ─daily─► catalog branch (search data)
 ```
 
 | Want to… | Read |
