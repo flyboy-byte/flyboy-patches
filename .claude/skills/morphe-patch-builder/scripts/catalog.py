@@ -17,6 +17,7 @@ from morphe-patches.software and indexed locally. `update` refreshes it; it is a
 """
 
 import csv
+import re
 import json
 import os
 import signal
@@ -88,10 +89,10 @@ STACKS = {
     "react-native": ["react native", "react-native", "hermes", "index.android.bundle", "jsbundle", "js bundle"],
     "flutter": ["flutter", "dart", "libapp.so", "blutter", "reflutter"],
     "webview": ["cordova", "capacitor", "webview", "ionic", "assets/www", "injects javascript", "inject js", "userscript"],
-    "unity": ["unity", "il2cpp", "libil2cpp", "mono", "assembly-csharp"],
-    "xamarin": ["xamarin", "maui", ".net", "dotnet", "mono"],
-    "compose": ["compose", "composable", "jetpack compose"],
-    "native-lib": [".so", "native library", "jni", "arm64", "libc", "frida", "hex patch"],
+    "unity": ["unity", "il2cpp", "libil2cpp", "assembly-csharp", "unityplayer"],
+    "xamarin": ["xamarin", "maui", "dotnet", ".net assembly", "mono runtime"],
+    "compose": ["composable", "jetpack compose", "compose ui", "lazycolumn"],
+    "native-lib": ["libc.so", "native code", "native library", "jni", "arm64", "libc", "frida", "hex patch"],
     "pairip": ["pairip", "license check", "licensecheck", "integrity", "play integrity"],
     "obfuscated": ["obfuscat", "redex", "proguard", "r8", "dexguard"],
     "kotlin": ["kotlin", "coroutine"],
@@ -150,14 +151,14 @@ def main(argv):
     elif cmd == "stack":
         if not args or args[0] not in STACKS:
             sys.exit("Stacks: " + ", ".join(STACKS) + "\nOr use: search <words> for any other keyword.")
-        words = STACKS[args[0]]
+        # Whole-word match, so "unity" doesn't hit "community" or ".so" hit "also".
+        pat = re.compile("|".join(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])" for w in STACKS[args[0]]))
         per_repo = {}
         for r in rows("patches.tsv"):
-            text = (" " + r["patch"] + " " + r["description"] + " ").lower()
-            if any(w in text for w in words):
+            if pat.search((r["patch"] + " " + r["description"]).lower()):
                 per_repo.setdefault(r["repo"], []).append(r)
         for b in rows("bundles.tsv"):
-            if any(w in (" " + b["description"] + " ").lower() for w in words):
+            if pat.search(b["description"].lower()):
                 per_repo.setdefault(b["repo"], [])
         stars = {b["repo"]: int(b["stars"] or 0) for b in rows("bundles.tsv")}
         order = sorted(per_repo, key=lambda k: -stars.get(k, 0))
