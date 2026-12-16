@@ -1,6 +1,6 @@
 # Flyboy Patches
 
-Personal patch bundle for YouTube, YouTube Music, Reddit, Gboard, Facebook and WhatsApp, forked from
+Personal patch bundle for YouTube, YouTube Music, Reddit, Gboard, Facebook, WhatsApp and Pixel Camera, forked from
 [Morphe Patches](https://github.com/MorpheApp/morphe-patches) (itself based on
 [ReVanced](https://github.com/ReVanced)).
 
@@ -12,6 +12,7 @@ project. It is not affiliated with or endorsed by Morphe.
 - Gboard: **Typing capture (local)** patch (`patches/.../gboard/capture/`, extension in `extensions/gboard/`). Off by default. Logs masked typing statistics on the phone only; see below.
 - Facebook: **Marketplace only** patch for 585.0.0.47.54 (arm64-v8a or armeabi-v7a, Android 11+ `.apkm`), ported from [Hushfacebook](https://github.com/SysAdminDoC/Hushfacebook). Keeps the Marketplace, Notifications and profile tabs and opens on Marketplace. Long-press the screen title for its settings. Resume/handoff: `docs/FACEBOOK_RESUME.md`; code origin: `docs/FACEBOOK_PROVENANCE.md`.
 - WhatsApp: 10 patches for 2.26.42 to 2.26.48.72, ported from [MightyMichs-Patches](https://github.com/mich111discord/MightyMichs-Patches), with typing, last seen, view once and Meta AI rewritten on [WaEnhancer](https://github.com/Dev4Mod/WaEnhancer)'s lookups. **All off by default and not yet tested on a phone. A patched WhatsApp can get your number banned: use one you can lose.** See `docs/WHATSAPP_RESEARCH.md` and `docs/WHATSAPP_DECISIONS.md`.
+- Pixel Camera: **Use third-party gallery** (the thumbnail opens your default gallery, e.g. Ente, instead of Google Photos) and **Run Add Me without the EdgeTPU** from [Gamer92000/pixelcamera-patches](https://github.com/Gamer92000/pixelcamera-patches), for 11.1.040 and 10.4.117 (11.3 experimental); plus Camera Looks, Quick Access, Creator Suite, Portrait fix and a clone patch from [matteomorganti/pixel10pro-camera-patches](https://github.com/matteomorganti/pixel10pro-camera-patches) (via [Akshayykadam/Pixel-Camera](https://github.com/Akshayykadam/Pixel-Camera)), 11.1.040 only. How to patch and what came from where: `docs/PIXELCAMERA.md`.
 - Custom additions live in `patches/src/main/kotlin/app/morphe/patches/youtube/custom/`.
 - Full change history is in the Git log.
 

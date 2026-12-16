@@ -86,4 +86,5 @@ imported on its own (see its README).
 | 2026-12-11 | Synced to upstream v2.5.0 on a branch; added YOUTUBE_DECISIONS.md. |
 | 2026-12-12 | Branch build failed: patcher 2.8.2 moved `addInstructionsAtControlFlowLabel` to `app.morphe.patcher.util`; fixed two Facebook imports. Merged PR #21, released v2.20.0. |
 | 2026-12-12 | Patched YouTube 21.35.448 on a Pixel 9 (Android 17, Manager 2.11.0). First try failed from mixing Flyboy and official Morphe patches; worked with Flyboy only. Shorts removal confirmed working by Logan. |
+| 2026-12-16 | Added Pixel Camera patches (gallery for Ente, Add Me, 11.1 feature backports) from Gamer92000 and matteomorganti; see PIXELCAMERA.md. Released v2.21.0. |
 | 2026-12-16 | Added CLAUDE.md, the morphe-patch-builder skill and the daily catalog mirror (`catalog` branch). |
