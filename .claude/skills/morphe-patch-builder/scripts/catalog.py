@@ -19,6 +19,7 @@ from morphe-patches.software and indexed locally. `update` refreshes it; it is a
 import csv
 import json
 import os
+import signal
 import subprocess
 import sys
 import tempfile
@@ -181,4 +182,6 @@ def main(argv):
 
 
 if __name__ == "__main__":
+    if hasattr(signal, "SIGPIPE"):
+        signal.signal(signal.SIGPIPE, signal.SIG_DFL)  # quiet when piped into head
     main(sys.argv[1:])
