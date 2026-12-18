@@ -1,0 +1,108 @@
+{
+ "package": "ru.zen.android",
+ "name": "Дзен",
+ "bundles": [
+  {
+   "repo": "gomelbelarus/zen-morphe-patches",
+   "url": "https://github.com/gomelbelarus/zen-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "gomelbelarus",
+   "description": "Morphe patches for Дзен (ru.zen.android) by «Айфона нет» (4PDA) · t.me/DroidModded",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=gomelbelarus/zen-morphe-patches",
+   "patches": [
+    {
+     "name": "AntiSplash",
+     "description": "Убирает заставку с анимацией (видео/анимация логотипа), которая показывается при запуске приложения после выгрузки из памяти, и искусственную задержку «длительность анимации + 1,5 с». Лента открывается сразу, как только приложение загрузилось; пока идёт загрузка, виден только статичный фон окна. Видео заставки удаляется из APK.",
+     "default": true,
+     "versions": [
+      "ru.zen.android@26.12.0 (experimental)",
+      "ru.zen.android@26.11.2 (experimental)",
+      "ru.zen.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clean",
+     "description": "Удаляет из APK лишнее: папку kotlin, папку assets/dexopt (baseline-профиль), библиотеки x86/x86_64 и неиспользуемые libtrhook2/libxhook, служебные файлы в корне (*.properties, *.proto, DebugProbesKt.bin, kotlin-tooling-metadata.json) и в META-INF (*.version, лицензии, метаданные сборки), переводы на все языки, кроме русского и английского, все ресурсы monetization_ads_* (файлы и записи) и компоненты SDK рекламы из манифеста. Включает патч Remove ads.",
+     "default": true,
+     "versions": [
+      "ru.zen.android@26.12.0 (experimental)",
+      "ru.zen.android@26.11.2 (experimental)",
+      "ru.zen.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Отключает отправку статистики AppMetrica (Яндекс) и трекер myTracker (VK).",
+     "default": true,
+     "versions": [
+      "ru.zen.android@26.12.0 (experimental)",
+      "ru.zen.android@26.11.2 (experimental)",
+      "ru.zen.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Draeable clean",
+     "description": "Удаляет дубликаты графики разных плотностей (ldpi…xxxhdpi) в drawable и mipmap, оставляя xxhdpi. Если варианта xxhdpi нет — остаётся самый чёткий из имеющихся. Векторная графика и ресурсы без плотности не затрагиваются.",
+     "default": true,
+     "versions": [
+      "ru.zen.android@26.12.0 (experimental)",
+      "ru.zen.android@26.11.2 (experimental)",
+      "ru.zen.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide paid subscriptions",
+     "description": "Убирает пункт «Платные подписки» из экрана настроек.",
+     "default": true,
+     "versions": [
+      "ru.zen.android@26.12.0 (experimental)",
+      "ru.zen.android@26.11.2 (experimental)",
+      "ru.zen.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove VideoADS",
+     "description": "Убирает пустые серые блоки-заглушки рекламы (скелетоны «реклама загружается») под видео на экране просмотра и в лентах. Карточка рекламного места сразу удаляется из списка, а если всё же успела появиться — не рисует скелетон.",
+     "default": true,
+     "versions": [
+      "ru.zen.android@26.12.0 (experimental)",
+      "ru.zen.android@26.11.2 (experimental)",
+      "ru.zen.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Убирает рекламу: карточки в ленте и статьях, баннеры, межстраничную и видеорекламу (pre/mid-roll), а также рекламу Яндекса (РСЯ, ADFOX) на веб-страницах внутри приложения (m.dzen.ru во встроенном браузере, вкладка «Главное»). Запросы к рекламным сетям не отправляются.",
+     "default": true,
+     "versions": [
+      "ru.zen.android@26.12.0 (experimental)",
+      "ru.zen.android@26.11.2 (experimental)",
+      "ru.zen.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove advertising ID permission",
+     "description": "Удаляет из AndroidManifest.xml разрешение com.google.android.gms.permission.AD_ID (и разрешения Privacy Sandbox для рекламы, если они есть).",
+     "default": true,
+     "versions": [
+      "ru.zen.android@26.12.0 (experimental)",
+      "ru.zen.android@26.11.2 (experimental)",
+      "ru.zen.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Ultra zip",
+     "description": "Уменьшает размер готового APK: нативные библиотеки (.so) сжимаются, а не хранятся несжатыми (android:extractNativeLibs=true, при установке Android распакует их сам). resources.arsc сжать нельзя — Android 11+ не установит такой APK.",
+     "default": true,
+     "versions": [
+      "ru.zen.android@26.12.0 (experimental)",
+      "ru.zen.android@26.11.2 (experimental)",
+      "ru.zen.android@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

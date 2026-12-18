@@ -1,0 +1,28 @@
+{
+ "package": "tv.medal.recorder",
+ "name": "Medal",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove feed promotion",
+     "description": "Removes the Premium promotion from the clips feed.",
+     "default": true,
+     "versions": [
+      "tv.medal.recorder@7.6.1",
+      "tv.medal.recorder@7.7.2",
+      "tv.medal.recorder@7.8.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

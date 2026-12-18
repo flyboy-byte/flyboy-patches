@@ -1,0 +1,63 @@
+{
+ "package": "com.connected2.ozzy.c2m",
+ "name": "Connected2.me",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable chat in all regions",
+     "description": "Enables sign-in and chat in regions the server blocks. Creating an account still requires a supported region.",
+     "default": true,
+     "versions": [
+      "com.connected2.ozzy.c2m@3.396",
+      "com.connected2.ozzy.c2m@3.397"
+     ]
+    },
+    {
+     "name": "Keep deleted messages",
+     "description": "Keeps messages the other person deletes and marks deleted text messages with 🗑.",
+     "default": true,
+     "versions": [
+      "com.connected2.ozzy.c2m@3.396",
+      "com.connected2.ozzy.c2m@3.397"
+     ]
+    },
+    {
+     "name": "Remove app protection",
+     "description": "Lets a patched build start.",
+     "default": true,
+     "versions": [
+      "com.connected2.ozzy.c2m@3.396",
+      "com.connected2.ozzy.c2m@3.397"
+     ]
+    },
+    {
+     "name": "Remove screenshot restriction",
+     "description": "Allows screenshots of view-once photos and videos.",
+     "default": true,
+     "versions": [
+      "com.connected2.ozzy.c2m@3.396",
+      "com.connected2.ozzy.c2m@3.397"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Enables sign-up and sign-in.",
+     "default": true,
+     "versions": [
+      "com.connected2.ozzy.c2m@3.396",
+      "com.connected2.ozzy.c2m@3.397"
+     ]
+    }
+   ]
+  }
+ ]
+}

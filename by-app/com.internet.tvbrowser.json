@@ -1,0 +1,36 @@
+{
+ "package": "com.internet.tvbrowser",
+ "name": "Browser",
+ "bundles": [
+  {
+   "repo": "XBadFellaX/BadFella-Patches",
+   "url": "https://github.com/XBadFellaX/BadFella-Patches",
+   "stars": 8,
+   "updated": "2026-12-17",
+   "author": "XBadFellaX",
+   "description": "Community app patches by BadFella.",
+   "changelogUrl": "https://raw.githubusercontent.com/XBadFellaX/BadFella-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=XBadFellaX/BadFella-Patches",
+   "patches": [
+    {
+     "name": "Browser TV disable tracking",
+     "description": "Disables first-party usage uploads, Firebase Analytics, and Crashlytics reporting while keeping core browser services.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Browser TV local premium",
+     "description": "Enables the local premium state on startup and billing refresh. Does not grant remote subscriptions or VPN access.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Browser TV remove ads",
+     "description": "Disables custom-ad requests, home-banner loading and Whale video-ad eligibility. Reviewed on 2.18.3 build 523. Website ads are controlled by the browser's own ad blocker.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "package": "com.cricfytv.sports",
+ "name": "CRICFy TV",
+ "bundles": [
+  {
+   "repo": "ginDoki19/GinArena-patch",
+   "url": "https://github.com/ginDoki19/GinArena-patch",
+   "stars": 41,
+   "updated": "2026-12-17",
+   "author": "ginDoki19",
+   "description": "Clean, ad-free Morphe patches for popular Android apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/ginDoki19/GinArena-patch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ginDoki19/GinArena-patch",
+   "patches": [
+    {
+     "name": "Fix search keyboard focus",
+     "description": "Opens search on Android TV and helps keep the keyboard connected during category searches on TV and phones. Clears TV search on navigation or close.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Hide playback controls at stream open",
+     "description": "Keeps playback controls hidden when a stream opens or the player switches between embedded and fullscreen. The controls remain available.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Improve Android TV playback controls",
+     "description": "On Android TV, prefers the seekbar when controls open and helps retain focus when live-source tabs auto-focus. Seeking depends on the stream.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Pin favourite categories to the top",
+     "description": "Long-press categories to pin, reorder or unpin them. Your order is saved.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Remove ads & restrictions",
+     "description": "Stops background bandwidth sharing, removes ads, and hides the player app logo on 7.5.",
+     "default": true,
+     "options": [
+      {
+       "key": "hidePromoMarquee",
+       "title": "Hide promo marquee ticker",
+       "description": "Hides the scrolling announcement/redirect marquee bar on Home and Player screens.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassUpdateGate",
+       "title": "Bypass update & force-update screen",
+       "description": "Skips optional and forced update prompts on Splash startup.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockPromoPushNotifications",
+       "title": "Block promotional push notifications",
+       "description": "Blocks promotional push notifications and skips the notification permission prompt.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassEnvironmentChecks",
+       "title": "Bypass clone, work-profile & sniffer checks",
+       "description": "Allows running inside work profiles, app cloners, or alongside HTTP debugging tools.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripNativeBloat",
+       "title": "Strip unused ad native libraries",
+       "description": "Deletes Unity ad framework libraries nothing can reach, to save about 2 MB. Safe to leave off; not needed for ad removal.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass integrity check",
+     "description": "Disables the native tamper check that makes a re-signed build fail to decrypt the server configuration on startup.",
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Fix next/previous channel buttons",
+     "description": "Makes the player's on-screen next/previous buttons and the TV remote's channel up/down keys switch through every channel of the list in order, instead of cycling a shuffled subset or not switching at all.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the sponsor ads (banner and gate screens) and the full-screen ads. The locked channel dialog is kept.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Remove bandwidth sharing (CashRaven)",
+     "description": "Disables the CashRaven P2P bandwidth-sharing SDK: no opt-in, no consent dialog, no background sharing service, no restart on boot, and the sharing menu entry is hidden.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Remove unnecessary permissions",
+     "description": "Removes the boot-persistence, advertising-ID, install-referrer and package-query permissions the patched build no longer needs.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

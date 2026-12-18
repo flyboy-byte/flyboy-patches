@@ -1,0 +1,50 @@
+{
+ "package": "nl.bright.pro",
+ "name": "Bright",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Turns off Firebase analytics, Crashlytics, sessions and performance collection, advertising-identifier access and the ad-services permissions the inspected build declares. Includes Hide ads; keeps push, configuration, authentication and account services.",
+     "default": true,
+     "versions": [
+      "nl.bright.pro@10.181.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Stops the inspected Google Ad Manager banner loading and layout, and completes the interstitial policy through its genuine no-ad continuation so article navigation is unchanged. Also removes publisher-marked advertorial records before feed layout. The ads SDK initialization and hosted web/video advertising are not covered by this control.",
+     "default": true,
+     "versions": [
+      "nl.bright.pro@10.181.0"
+     ]
+    },
+    {
+     "name": "Read full articles",
+     "description": "Requests complete article bodies through the audited signed API route and renders a script-free reader for eligible publisher article pages. Preserves actual account and subscription state; unavailable articles keep the original experience.",
+     "default": true,
+     "versions": [
+      "nl.bright.pro@10.181.0"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Skips the advertising-consent flow at startup, on retry and when reopened, before native form or network activation, completing every callback through its original continuation. Also stops the inspected Consentmanager web popup on Bright article pages. Never records a consent or age choice; the local age gate keeps its own stored decision. Includes Disable tracking.",
+     "default": true,
+     "versions": [
+      "nl.bright.pro@10.181.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "package": "com.krischase.peptiq",
+ "name": "PeptIQ",
+ "bundles": [
+  {
+   "repo": "mmenzyns/morphe-patches",
+   "url": "https://github.com/mmenzyns/morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-15",
+   "author": "mmenzyns",
+   "description": "Custom Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/mmenzyns/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mmenzyns/morphe-patches",
+   "patches": [
+    {
+     "name": "PeptIQ Bypass Paywall",
+     "description": "Skips PeptIQ's onboarding paywall and premium gates by patching the Hermes bundle.",
+     "default": true,
+     "versions": [
+      "com.krischase.peptiq@1.0.88",
+      "com.krischase.peptiq@any (experimental)"
+     ]
+    },
+    {
+     "name": "PeptIQ Bypass Play License Check",
+     "description": "Disables the PairIP/Play licensing check so PeptIQ runs when installed outside the Play Store.",
+     "default": true,
+     "versions": [
+      "com.krischase.peptiq@1.0.88",
+      "com.krischase.peptiq@any (experimental)"
+     ]
+    },
+    {
+     "name": "PeptIQ Disable OTA Updates",
+     "description": "Disables Expo OTA updates so PeptIQ keeps the patched embedded bundle.",
+     "default": true,
+     "versions": [
+      "com.krischase.peptiq@1.0.88",
+      "com.krischase.peptiq@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

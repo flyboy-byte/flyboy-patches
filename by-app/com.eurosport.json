@@ -1,0 +1,41 @@
+{
+ "package": "com.eurosport",
+ "name": "Eurosport",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes ads, including video pre-rolls on free videos.",
+     "default": true,
+     "versions": [
+      "com.eurosport@8.36.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.eurosport@8.36.0"
+     ]
+    },
+    {
+     "name": "Hide partner promotions",
+     "description": "Hides the \"Watch on\" streaming partner banners.",
+     "versions": [
+      "com.eurosport@8.36.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

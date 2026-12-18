@@ -1,0 +1,40 @@
+{
+ "package": "tech.simha.androidtvremote",
+ "name": "Remote for Android TV",
+ "bundles": [
+  {
+   "repo": "XBadFellaX/BadFella-Patches",
+   "url": "https://github.com/XBadFellaX/BadFella-Patches",
+   "stars": 8,
+   "updated": "2026-12-17",
+   "author": "XBadFellaX",
+   "description": "Community app patches by BadFella.",
+   "changelogUrl": "https://raw.githubusercontent.com/XBadFellaX/BadFella-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=XBadFellaX/BadFella-Patches",
+   "patches": [
+    {
+     "name": "Disable remote page swipes",
+     "description": "Disables swiping between the D-pad or touchpad and number pad. Keeps the switch button and setup page swipes. Requires Remote ATV ad-free. Supports version 6.1.0, build 45.",
+     "versions": [
+      "tech.simha.androidtvremote@6.1.0"
+     ]
+    },
+    {
+     "name": "Increase D-pad hold tolerance",
+     "description": "Keeps a held D-pad arrow pressed while your finger moves. Requires Disable remote page swipes and Remote ATV ad-free.",
+     "versions": [
+      "tech.simha.androidtvremote@6.1.0"
+     ]
+    },
+    {
+     "name": "Remote ATV ad-free",
+     "description": "Disables advertising, restores startup and replaces premium activation with a local ad-free status. Removes the home banner and its spacing. Does not create a server subscription.",
+     "default": true,
+     "versions": [
+      "tech.simha.androidtvremote@6.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

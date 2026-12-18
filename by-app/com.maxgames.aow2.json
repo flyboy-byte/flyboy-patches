@@ -1,0 +1,34 @@
+{
+ "package": "com.maxgames.aow2",
+ "name": "Age Of War 2",
+ "bundles": [
+  {
+   "repo": "legendsciber/morphe-patches",
+   "url": "https://github.com/legendsciber/morphe-patches",
+   "stars": 22,
+   "updated": "2026-11-27",
+   "author": "legendsciber",
+   "description": "legendsciber's Patches - Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/legendsciber/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=legendsciber/morphe-patches",
+   "patches": [
+    {
+     "name": "Age Of War 2 Remove Ads",
+     "description": "Removes every ad: the ironSource and LevelPlay SDK is never initialised, so no interstitial, banner or rewarded video can load or be shown. Ad-gated actions still complete through the game's own no-ad fallback, so post-game navigation and ad-gated rewards proceed instantly without a network connection.",
+     "default": true,
+     "versions": [
+      "com.maxgames.aow2@2026.1.1"
+     ]
+    },
+    {
+     "name": "Age Of War 2 Store Modes Unlock",
+     "description": "All four paid store modes are owned and unlocked without paying: Hacked Mode, Generals Mode, the Let's Party unit skins and the Age Of Spooky unit skins. The game checks ownership through a PlayerPrefs read, and each mode's unlock query now reports as unlocked, so the store rows show as owned and gameplay applies the modes and skins immediately.",
+     "default": true,
+     "versions": [
+      "com.maxgames.aow2@2026.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

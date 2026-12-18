@@ -1,0 +1,34 @@
+{
+ "package": "com.drama.mp4",
+ "name": "Oscar TV",
+ "bundles": [
+  {
+   "repo": "aelrased/OscarTV-Patches",
+   "url": "https://github.com/aelrased/OscarTV-Patches",
+   "stars": 0,
+   "updated": "2026-12-16",
+   "author": "aelrased",
+   "description": "Morphe patches for Oscar TV (mobile and SmartTV): TDM guard bypass + no ads",
+   "changelogUrl": "https://raw.githubusercontent.com/aelrased/OscarTV-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=aelrased/OscarTV-Patches",
+   "patches": [
+    {
+     "name": "Oscar TV SmartTV: TDM guard bypass + no ads",
+     "description": "Bypasses the unofficial TDM player guard, fakes the TDM entitlement locally and removes all ads.",
+     "default": true,
+     "versions": [
+      "com.drama.mp4@1.1.7-tv"
+     ]
+    },
+    {
+     "name": "Oscar TV: TDM guard bypass + no ads",
+     "description": "Bypasses the unofficial TDM player guard, fakes the TDM entitlement locally and removes all ads.",
+     "default": true,
+     "versions": [
+      "com.drama.mp4@1.1.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "package": "com.bittorrent.client",
+ "name": "BitTorrent",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Adds a setting that makes dialogs, snackbars, buttons and cards pure black in dark mode.",
+     "default": true,
+     "versions": [
+      "com.bittorrent.client@8.4.3"
+     ]
+    },
+    {
+     "name": "Fix screen insets",
+     "description": "Keeps main screens and settings clear of system bars and display cutouts on Android 17.",
+     "default": true,
+     "versions": [
+      "com.bittorrent.client@8.4.3"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Pro settings and removes ads.",
+     "default": true,
+     "versions": [
+      "com.bittorrent.client@8.4.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

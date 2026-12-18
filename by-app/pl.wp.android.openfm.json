@@ -1,0 +1,42 @@
+{
+ "package": "pl.wp.android.openfm",
+ "name": "Open FM",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 27,
+   "updated": "2026-12-10",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps. ⚠️ ONLY patches - no proprietary code or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Block telemetry",
+     "description": "Blocks Singular attribution and analytics, Sentry crash reporting, Firebase Analytics, and the web app's trackers (WP statistics, Google Tag Manager and Analytics, Facebook, Gemius, Mux and Sentry), and removes the advertising ID permissions. Push notifications keep working.",
+     "default": true,
+     "versions": [
+      "pl.wp.android.openfm@4.5.1"
+     ]
+    },
+    {
+     "name": "Remove TV",
+     "description": "Removes the TV channels: the home page carousel, the TV button in the header, the menu and footer links and the Pilot WP promos. A link to the TV page opens the home page.",
+     "default": true,
+     "versions": [
+      "pl.wp.android.openfm@4.5.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the banner ads of the open.fm web app, the audio and video ads of its player and the Premium upsell banner, blocks header bidding and ad servers, and disconnects the Google Mobile Ads SDK from the WebView. Ads that a radio station puts into its own stream stay.",
+     "default": true,
+     "versions": [
+      "pl.wp.android.openfm@4.5.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

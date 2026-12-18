@@ -1,0 +1,58 @@
+{
+ "package": "com.gowish.app",
+ "name": "GoWish",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 37,
+   "updated": "2026-12-17",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Block analytics & tracking",
+     "description": "Stops the app's analytics, session replay, and marketing services.",
+     "category": "Privacy",
+     "versions": [
+      "com.gowish.app@9.3.8 (experimental)",
+      "com.gowish.app@9.3.7 (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in with Google through GmsCore instead of Google Play services.",
+     "category": "Setup",
+     "options": [
+      {
+       "key": "cloneApp",
+       "title": "Clone app",
+       "description": "Installs the patched app beside the stock app. When off, the patched app keeps GoWish's package name, and the stock app has to be uninstalled first.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name to install the patched app under when Clone app is on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.mobilestream.gowish",
+       "values": {
+        "Default": "app.mobilestream.gowish"
+       }
+      }
+     ],
+     "versions": [
+      "com.gowish.app@9.3.8 (experimental)",
+      "com.gowish.app@9.3.7 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

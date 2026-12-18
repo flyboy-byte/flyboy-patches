@@ -1,0 +1,46 @@
+{
+ "package": "com.mtv.sai",
+ "name": "SAI Split APKs Installer",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks SAI Split APKs Installer premium by bypassing RevenueCat entitlement checks using stable SDK-anchored fingerprints.",
+     "default": true,
+     "versions": [
+      "com.mtv.sai@2.4.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sabbirdj/viper-patches",
+   "url": "https://github.com/sabbirdj/viper-patches",
+   "stars": 3,
+   "updated": "2026-11-22",
+   "author": "sabbirdj",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sabbirdj/viper-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabbirdj/viper-patches",
+   "patches": [
+    {
+     "name": "Unlock SAI Premium",
+     "description": "Activates SAI Premium by forcing the local entitlement check to true in all three places that read it (ck0, fk0, dk0). Verified on SAI 2.4.3.",
+     "default": true,
+     "versions": [
+      "com.mtv.sai@2.4.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

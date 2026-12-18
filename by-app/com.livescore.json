@@ -1,0 +1,69 @@
+{
+ "package": "com.livescore",
+ "name": "Livescore",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Disables LiveScore banner, native, and interstitial ad requests.",
+     "default": true,
+     "versions": [
+      "com.livescore@10.3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.livescore@10.6"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.livescore@10.6"
+     ]
+    },
+    {
+     "name": "Hide betting content",
+     "description": "Hides odds and betting content.",
+     "versions": [
+      "com.livescore@10.6"
+     ]
+    },
+    {
+     "name": "Exact times",
+     "description": "Shows real dates and times instead of times like \"5m ago\".",
+     "preRelease": true,
+     "versions": [
+      "com.livescore@10.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

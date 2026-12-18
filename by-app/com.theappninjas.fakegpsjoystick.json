@@ -1,0 +1,37 @@
+{
+ "package": "com.theappninjas.fakegpsjoystick",
+ "name": "GPS JoyStick",
+ "bundles": [
+  {
+   "repo": "pigfoot/morphe-patches",
+   "url": "https://github.com/pigfoot/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-04",
+   "author": "pigfoot",
+   "description": "App-scoped Morphe patches built with the official Gradle template",
+   "changelogUrl": "https://raw.githubusercontent.com/pigfoot/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pigfoot/morphe-patches",
+   "patches": [
+    {
+     "name": "GPS JoyStick: Premium",
+     "description": "Enable local Premium features and ad-free use in the original GPS JoyStick 5.3.4 Google Play or Unlocked APK. The correct edition is detected automatically. This does not purchase a subscription. Map access is not guaranteed.",
+     "default": true,
+     "options": [
+      {
+       "key": "mapsApiKey",
+       "title": "Google Maps API key",
+       "description": "Optional Maps key override; this does not guarantee map access. Leave blank to keep the original key.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.theappninjas.fakegpsjoystick@5.3.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

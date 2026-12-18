@@ -1,0 +1,26 @@
+{
+ "package": "chipolo.net.v3",
+ "name": "Chipolo",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "GmsCore support",
+     "description": "Opens Chipolo with its map and Google sign-in on phones without Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "chipolo.net.v3@5.13.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

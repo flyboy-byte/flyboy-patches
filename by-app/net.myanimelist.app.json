@@ -1,0 +1,54 @@
+{
+ "package": "net.myanimelist.app",
+ "name": "MyAnimeList",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Supporter",
+     "description": "Spoofs MAL supporter status to suppress all banner, list, and search ads.",
+     "default": true,
+     "versions": [
+      "net.myanimelist.app@2.3.16"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "0-BlackSpectrum-0/MAL-Patches",
+   "url": "https://github.com/0-BlackSpectrum-0/MAL-Patches",
+   "stars": 2,
+   "updated": "2026-12-06",
+   "author": "0-BlackSpectrum-0",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/0-BlackSpectrum-0/MAL-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=0-BlackSpectrum-0/MAL-Patches",
+   "patches": [
+    {
+     "name": "AMOLED black theme",
+     "description": "Replaces the dark theme backgrounds with solid pure black (#000000).",
+     "default": true,
+     "versions": [
+      "net.myanimelist.app@2.3.15"
+     ]
+    },
+    {
+     "name": "Open links in app",
+     "description": "Opens myanimelist.net web links directly in the MyAnimeList app instead of an external browser.",
+     "default": true,
+     "versions": [
+      "net.myanimelist.app@2.3.15"
+     ]
+    }
+   ]
+  }
+ ]
+}

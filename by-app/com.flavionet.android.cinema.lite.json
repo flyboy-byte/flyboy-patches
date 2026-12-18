@@ -1,0 +1,34 @@
+{
+ "package": "com.flavionet.android.cinema.lite",
+ "name": "Cinema FV-5 Lite",
+ "bundles": [
+  {
+   "repo": "kiraio-moe/Lain-Patches",
+   "url": "https://github.com/kiraio-moe/Lain-Patches",
+   "stars": 79,
+   "updated": "2026-08-20",
+   "author": "kiraio-moe",
+   "description": "Morphe patches ✨",
+   "changelogUrl": "https://raw.githubusercontent.com/kiraio-moe/Lain-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kiraio-moe/Lain-Patches",
+   "patches": [
+    {
+     "name": "Fix Camera Mode Intent",
+     "description": "Fix opening Camera FV-5 Lite when entering camera mode.",
+     "default": true,
+     "versions": [
+      "com.flavionet.android.cinema.lite@2.2.1"
+     ]
+    },
+    {
+     "name": "Higher Video Resolution",
+     "description": "Unlock higher resolutions that limited by the app.",
+     "default": true,
+     "versions": [
+      "com.flavionet.android.cinema.lite@2.2.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

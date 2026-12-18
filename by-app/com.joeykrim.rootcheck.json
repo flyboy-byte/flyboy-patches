@@ -1,0 +1,42 @@
+{
+ "package": "com.joeykrim.rootcheck",
+ "name": "Root Checker",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "AMOLED theme",
+     "description": "Turns the Dark Theme into pure black for OLED screens (backgrounds, toolbar, tabs, status bar and settings) and enables it by default. You can still switch it off in Settings.",
+     "default": true,
+     "versions": [
+      "com.joeykrim.rootcheck@6.5.13"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Marks the Remove Ads purchase as owned: no banners, interstitials, native ads or consent prompts.",
+     "default": true,
+     "versions": [
+      "com.joeykrim.rootcheck@6.5.13"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Marks Root Checker Pro, Verify BusyBox and the Bundle as purchased: unlocks the Pro tabs and the Dark Theme setting and hides the upgrade offers.",
+     "default": true,
+     "versions": [
+      "com.joeykrim.rootcheck@6.5.13"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "package": "com.adobe.premiere",
+ "name": "Adobe Premiere",
+ "bundles": [
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 89,
+   "updated": "2026-12-15",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Unlock Premiere Premium",
+     "description": "Forces local Adobe Premiere entitlement checks (CC services / isPremium gates). Core editing is already free; cloud AI credits remain server-side.",
+     "default": true,
+     "versions": [
+      "com.adobe.premiere@26.5.0",
+      "com.adobe.premiere@26.4.1 (experimental)",
+      "com.adobe.premiere@26.3.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

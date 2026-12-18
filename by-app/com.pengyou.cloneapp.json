@@ -1,0 +1,58 @@
+{
+ "package": "com.pengyou.cloneapp",
+ "name": "Clone App",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops sending usage events, the cloned app list and the private browser's search and download history to the developer, and disables Firebase Analytics.",
+     "default": true,
+     "versions": [
+      "com.pengyou.cloneapp@4.2.3",
+      "com.pengyou.cloneapp@4.2.5",
+      "com.pengyou.cloneapp@4.2.6"
+     ]
+    },
+    {
+     "name": "Fix Manage Google account",
+     "description": "Opens the Google Account settings from Manage Google account.",
+     "default": true,
+     "versions": [
+      "com.pengyou.cloneapp@4.2.3",
+      "com.pengyou.cloneapp@4.2.5",
+      "com.pengyou.cloneapp@4.2.6"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes splash, banner, native and interstitial ads, including the ad shown when a cloned app opens, and the ad consent form.",
+     "default": true,
+     "versions": [
+      "com.pengyou.cloneapp@4.2.3",
+      "com.pengyou.cloneapp@4.2.5",
+      "com.pengyou.cloneapp@4.2.6"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks VIP: multiple copies of each app, batch cloning, bubble mode, custom themes and no ads. Removes the 50% off offer and the Free VIP, Renew VIP and Get F-Code entries.",
+     "default": true,
+     "versions": [
+      "com.pengyou.cloneapp@4.2.3",
+      "com.pengyou.cloneapp@4.2.5",
+      "com.pengyou.cloneapp@4.2.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

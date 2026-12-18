@@ -1,0 +1,72 @@
+{
+ "package": "com.microsoft.emmx",
+ "name": "Microsoft Edge",
+ "bundles": [
+  {
+   "repo": "quantavil/edge-morphe-patches",
+   "url": "https://github.com/quantavil/edge-morphe-patches",
+   "stars": 53,
+   "updated": "2026-11-14",
+   "author": "quantavil",
+   "description": "Custom Morphe patches for Microsoft Edge on Android.",
+   "changelogUrl": "https://raw.githubusercontent.com/quantavil/edge-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=quantavil/edge-morphe-patches",
+   "patches": [
+    {
+     "name": "Change package name",
+     "description": "Changes the application package name in AndroidManifest.xml (e.g. for media display whitelist compatibility or cloning).",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "New package name for Microsoft Edge (defaults to <originalPackage>.morphe if not specified)",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.microsoft.emmx@157.0.4341.53",
+      "com.microsoft.emmx.canary@159.0.4399.0"
+     ]
+    },
+    {
+     "name": "Copilot feature toggle",
+     "description": "Disables all Copilot and Bing Chat feature flags by forcing boolean feature evaluation methods to return false.",
+     "default": true,
+     "versions": [
+      "com.microsoft.emmx@157.0.4341.53",
+      "com.microsoft.emmx.canary@159.0.4399.0"
+     ]
+    },
+    {
+     "name": "Disable Play Store updates",
+     "description": "Disables Play Store updates by setting the version code to the maximum allowed. This patch does not work if the app is installed by mounting and may cause unexpected issues with some apps.",
+     "versions": [
+      "com.microsoft.emmx@157.0.4341.53",
+      "com.microsoft.emmx.canary@159.0.4399.0"
+     ]
+    },
+    {
+     "name": "Disable news notifications",
+     "description": "Disables Bing news and weather push notifications by short-circuiting device push token registration and notification dispatch services.",
+     "default": true,
+     "versions": [
+      "com.microsoft.emmx@157.0.4341.53",
+      "com.microsoft.emmx.canary@159.0.4399.0"
+     ]
+    },
+    {
+     "name": "Telemetry elimination",
+     "description": "Eliminates Microsoft Edge telemetry and tracking by redirecting data collection endpoints (OneCollector, AppCenter, Adjust) to localhost and short-circuiting OneDS and Adjust tracking methods.",
+     "default": true,
+     "versions": [
+      "com.microsoft.emmx@157.0.4341.53",
+      "com.microsoft.emmx.canary@159.0.4399.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

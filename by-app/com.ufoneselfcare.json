@@ -1,0 +1,58 @@
+{
+ "package": "com.ufoneselfcare",
+ "name": "UPTCL",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics, Firebase Sessions, Facebook, TikTok and the app's own event reporting from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.ufoneselfcare@11.0.41"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides banner, native and full-screen ads.",
+     "default": true,
+     "versions": [
+      "com.ufoneselfcare@11.0.41"
+     ]
+    },
+    {
+     "name": "Hide launch promotion",
+     "description": "Hides the promotional banner and video on the launch splash screen and the full-screen offer on the home screen.",
+     "default": true,
+     "versions": [
+      "com.ufoneselfcare@11.0.41"
+     ]
+    },
+    {
+     "name": "Match system bar color",
+     "description": "Colors the status bar and navigation bar white to match the app's screens.",
+     "default": true,
+     "versions": [
+      "com.ufoneselfcare@11.0.41"
+     ]
+    },
+    {
+     "name": "Remove forced update",
+     "description": "Removes the update prompts that block the app at launch.",
+     "default": true,
+     "versions": [
+      "com.ufoneselfcare@11.0.41"
+     ]
+    }
+   ]
+  }
+ ]
+}

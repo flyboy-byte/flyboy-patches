@@ -1,0 +1,89 @@
+{
+ "package": "com.rp.hypertrophy",
+ "name": "RP Hypertrophy",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.rp.hypertrophy@1.1.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Xhehab/Xhehab-Patches",
+   "url": "https://github.com/Xhehab/Xhehab-Patches",
+   "stars": 20,
+   "updated": "2026-11-21",
+   "author": "Xhehab",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Xhehab/Xhehab-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Xhehab/Xhehab-Patches",
+   "patches": [
+    {
+     "name": "Unlock RP Hypertrophy Premium",
+     "description": "Unlock all Paid features",
+     "default": true,
+     "versions": [
+      "com.rp.hypertrophy@1.11.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks the premium training features by answering the web app's subscription request with an active `training` subscription, and disables the PairIP license check so the re-signed build does not open its paywall. Account data that the server owns is not affected.",
+     "default": true,
+     "versions": [
+      "com.rp.hypertrophy@1.11.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "braiNtropy/braintropy-patches",
+   "url": "https://github.com/braiNtropy/braintropy-patches",
+   "stars": 6,
+   "updated": "2026-11-21",
+   "author": "braiNtropy",
+   "description": "Custom patches for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/braiNtropy/braintropy-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=braiNtropy/braintropy-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all subscription features.",
+     "default": true,
+     "category": "Unlock",
+     "versions": [
+      "com.rp.hypertrophy@1.6.0",
+      "com.rp.hypertrophy@1.9.0",
+      "com.rp.hypertrophy@1.11.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

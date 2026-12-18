@@ -1,0 +1,26 @@
+{
+ "package": "in.krosbits.castplugin",
+ "name": "Cast Plug-in for Musicolet",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove app protection",
+     "description": "Lets a patched build start. Cast in Musicolet requires both apps patched with the same signing key.",
+     "default": true,
+     "versions": [
+      "in.krosbits.castplugin@1.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

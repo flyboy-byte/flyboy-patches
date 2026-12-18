@@ -1,0 +1,33 @@
+{
+ "package": "com.halalfire.medicneet",
+ "name": "MedicNEET",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "versions": [
+      "com.halalfire.medicneet@1.5.138"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the AIMTS test series, the PYQ generator, video lectures and tier 1 and 2 questions in every topic. Tier 3 questions and flashcards are not included.",
+     "default": true,
+     "versions": [
+      "com.halalfire.medicneet@1.5.138"
+     ]
+    }
+   ]
+  }
+ ]
+}

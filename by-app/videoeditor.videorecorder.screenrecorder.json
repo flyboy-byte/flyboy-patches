@@ -1,0 +1,76 @@
+{
+ "package": "videoeditor.videorecorder.screenrecorder",
+ "name": "XRecorder",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "default": true,
+     "versions": [
+      "videoeditor.videorecorder.screenrecorder@2.5.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Blocks app-open ads.",
+     "default": true,
+     "versions": [
+      "videoeditor.videorecorder.screenrecorder@2.5.6.1"
+     ]
+    },
+    {
+     "name": "Disable analytics and tracking",
+     "description": "Disables Firebase Analytics, Crashlytics, and advertising ID permissions.",
+     "default": true,
+     "versions": [
+      "videoeditor.videorecorder.screenrecorder@2.5.6.1"
+     ]
+    },
+    {
+     "name": "Disable receipt upload",
+     "description": "Experimental: blocks subscription token uploads. Server-side entitlements remain unchanged.",
+     "versions": [
+      "videoeditor.videorecorder.screenrecorder@2.5.6.1 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable remote config",
+     "description": "Blocks Firebase Remote Config overrides for ads and the server address.",
+     "default": true,
+     "versions": [
+      "videoeditor.videorecorder.screenrecorder@2.5.6.1"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks local Pro tools and ad-free mode. AI features and credits still require server validation. Known issue: the Edit tab may crash on some devices.",
+     "default": true,
+     "versions": [
+      "videoeditor.videorecorder.screenrecorder@2.5.6.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

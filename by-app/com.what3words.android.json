@@ -1,0 +1,34 @@
+{
+ "package": "com.what3words.android",
+ "name": "what3words",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Live Scan, photo import and navigation. Chat and Voice AI are not included.",
+     "default": true,
+     "versions": [
+      "com.what3words.android@5.11"
+     ]
+    },
+    {
+     "name": "Use Mapbox map",
+     "description": "Draws the map with Mapbox instead of Google Maps.",
+     "default": true,
+     "versions": [
+      "com.what3words.android@5.11"
+     ]
+    }
+   ]
+  }
+ ]
+}

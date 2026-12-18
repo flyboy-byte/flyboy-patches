@@ -1,0 +1,36 @@
+{
+ "package": "com.withopal.opal",
+ "name": "Opal",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Skip sign-in",
+     "description": "Skips sign-in and runs Opal without an account. Features that need the Opal server are unavailable.",
+     "default": true,
+     "versions": [
+      "com.withopal.opal@4.21.1",
+      "com.withopal.opal@4.22.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Opal Pro.",
+     "default": true,
+     "versions": [
+      "com.withopal.opal@4.21.1",
+      "com.withopal.opal@4.22.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

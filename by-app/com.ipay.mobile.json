@@ -1,0 +1,27 @@
+{
+ "package": "com.ipay.mobile",
+ "name": "iPay Sri Lanka",
+ "bundles": [
+  {
+   "repo": "IMXEren/mix-patches",
+   "url": "https://gitlab.com/IMXEren/mix-patches",
+   "stars": 7,
+   "updated": "2026-12-17",
+   "author": "IMXEren",
+   "description": "Mix Patches",
+   "changelogUrl": "https://gitlab.com/IMXEren/mix-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=IMXEren/mix-patches",
+   "patches": [
+    {
+     "name": "Bypass device integrity checks",
+     "description": "Bypasses startup validation: client-side licensing and Developer Option / USB / Wireless debugging state checks.",
+     "default": true,
+     "versions": [
+      "com.ipay.mobile@4.17.2",
+      "com.ipay.mobile@4.17.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

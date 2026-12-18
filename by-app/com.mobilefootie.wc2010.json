@@ -1,0 +1,347 @@
+{
+ "package": "com.mobilefootie.wc2010",
+ "name": "FotMob",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "AMOLED black",
+     "description": "Makes the dark theme pure black on OLED screens, with a switch in Patch settings.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Accent colours",
+     "description": "Recolours the app's accent with your club's colours or a colour you choose.",
+     "options": [
+      {
+       "key": "scheme",
+       "title": "Colour scheme",
+       "description": "A club's colours, or the colour entered below. Material You is not available in FotMob.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Arsenal",
+       "values": {
+        "Arsenal": "Arsenal",
+        "Aston Villa": "Aston Villa",
+        "Chelsea": "Chelsea",
+        "Liverpool": "Liverpool",
+        "Manchester City": "Manchester City",
+        "Manchester United": "Manchester United",
+        "Newcastle": "Newcastle",
+        "Tottenham": "Tottenham",
+        "Real Madrid": "Real Madrid",
+        "Barcelona": "Barcelona",
+        "Atlético Madrid": "Atlético Madrid",
+        "Juventus": "Juventus",
+        "Inter": "Inter",
+        "AC Milan": "AC Milan",
+        "Napoli": "Napoli",
+        "Roma": "Roma",
+        "Custom colour": "Custom colour"
+       }
+      },
+      {
+       "key": "customColour",
+       "title": "Custom colour",
+       "description": "A colour as #RRGGBB, for example #2E7D32. Used only when the scheme is \"Custom colour\". It is darkened in the light theme and lightened in the dark theme where it would be hard to read.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Colour-blind palette",
+     "description": "Recolours ratings so they are easier to tell apart with colour blindness.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Disable FotMob+ promo popup",
+     "description": "Disables the FotMob+ promo popup.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Turns off FotMob's ads, as for FotMob+ members.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Disable live match notification",
+     "description": "Turns off the ongoing live match notification.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Disables the rating prompt.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Stops FotMob from asking you to update the app.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Enable FotMob+",
+     "description": "Unlocks FotMob+ features and its ad-free mode in the app, without a real subscription.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Faster animations",
+     "description": "Plays animations at twice the speed.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Floating navigation bar",
+     "description": "Turns the bottom bar into a floating glass bar.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes Google sign-in and Google services work. Requires MicroG RE. Sign in with the Sign in with Google button.",
+     "options": [
+      {
+       "key": "signInOnly",
+       "title": "Push via Google Play services",
+       "description": "Only Google sign-in uses MicroG RE; notifications use Google Play services, which must be installed.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide Predictor promos",
+     "description": "Hides the Predictor game link on match polls.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide betting content",
+     "description": "Hides odds the same way as turning odds off in FotMob's settings, and hides the betting insight on match pages.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide competitions",
+     "description": "Hides the competitions you pick in Patch settings from match lists, leagues and search.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide cookie banners",
+     "description": "Hides cookie banners on news articles opened in the app.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide countries",
+     "description": "Hides the countries you pick in Patch settings from match lists, leagues and search.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Adds switches to hide tabs from the bottom bar.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide match facts cards",
+     "description": "Adds switches to hide cards on the match Facts tab.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide match tabs",
+     "description": "Adds switches to hide tabs on the match page.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide notification permission prompt",
+     "description": "Stops the app asking for notification permission.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide onboarding sheets",
+     "description": "Hides the welcome, onboarding and offer pop-ups.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide promo cards",
+     "description": "Hides the promotional cards FotMob shows in its lists.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Hide social and advertising rows",
+     "description": "Hides the social media and advertising rows on FotMob's Settings screen.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Keep screen on in matches",
+     "description": "Keeps the screen on while a match page is open.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Open articles in browser",
+     "description": "Opens news articles from other sites in your browser instead of inside the app.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Patch settings",
+     "description": "Adds a screen to turn supported features on or off.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Show FotMob+ logo",
+     "description": "Shows the FotMob+ wordmark in the home header.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Slower live refresh",
+     "description": "Refreshes an open live match every 30 seconds instead of every 15.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Spoiler-free mode",
+     "description": "Hides live scores and goal alerts for matches and competitions you mark.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Fixes Google features that check the app's original signature.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Start tab",
+     "description": "Adds a setting to choose the tab FotMob opens on.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Turn off animations",
+     "description": "Turns off animations in the app.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    },
+    {
+     "name": "Use system font",
+     "description": "Uses the system font instead of the app's own font.",
+     "versions": [
+      "com.mobilefootie.wc2010@245.18750.20261204"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable FotMob+",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.mobilefootie.wc2010@238.17666.20260928"
+     ]
+    }
+   ]
+  }
+ ]
+}

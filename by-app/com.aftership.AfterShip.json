@@ -1,0 +1,137 @@
+{
+ "package": "com.aftership.AfterShip",
+ "name": "AfterShip",
+ "bundles": [
+  {
+   "repo": "ihatenodejs/aidans-patches",
+   "url": "https://github.com/ihatenodejs/aidans-patches",
+   "stars": 16,
+   "updated": "2026-11-25",
+   "author": "ihatenodejs",
+   "description": "My Morphe patches and APK decompilation suite",
+   "changelogUrl": "https://raw.githubusercontent.com/ihatenodejs/aidans-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ihatenodejs/aidans-patches",
+   "patches": [
+    {
+     "name": "Add Copy Tracking Number Option",
+     "description": "Adds an option to copy tracking numbers in the multi-shipment selection menu.",
+     "default": true,
+     "category": "Features",
+     "versions": [
+      "com.aftership.AfterShip@5.25.8"
+     ]
+    },
+    {
+     "name": "Bypass Native Signature Check",
+     "description": "Neutralizes APK signature verification in libandroidsig-lib.so so API requests succeed when signed with custom keys.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "com.aftership.AfterShip@5.25.8"
+     ]
+    },
+    {
+     "name": "Custom Google Maps API Key",
+     "description": "Replaces the embedded Google Maps API key with a personal Google Cloud API key so native Google Maps renders on re-signed builds. Note: To use native Google Maps, disable the OpenStreetMap Drop-in Replacement patch.",
+     "category": "Customization",
+     "options": [
+      {
+       "key": "apiKey",
+       "title": "Google Maps API Key",
+       "description": "Custom Google Maps API key from Google Cloud Console (with Maps SDK for Android enabled).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.aftership.AfterShip@5.25.8"
+     ]
+    },
+    {
+     "name": "Full AMOLED Theme",
+     "description": "Themes AfterShip in pure AMOLED black by removing dark gray backgrounds from the bottom navigation bar, account items, cards, and windows.",
+     "default": true,
+     "category": "Customization",
+     "versions": [
+      "com.aftership.AfterShip@5.25.8"
+     ]
+    },
+    {
+     "name": "Hide Broken Tracking Map",
+     "description": "Suppresses the unauthenticated blank white Google Maps view when neither a custom Google Maps API key nor OpenStreetMap is used.",
+     "category": "Interface",
+     "versions": [
+      "com.aftership.AfterShip@5.25.8"
+     ]
+    },
+    {
+     "name": "OpenStreetMap Drop-in Replacement",
+     "description": "Replaces the broken Google Maps view with a free, self-contained OpenStreetMap (Leaflet) engine that renders routes, checkpoints, and dark/light styled tiles without requiring an API key.",
+     "default": true,
+     "category": "Customization",
+     "options": [
+      {
+       "key": "addZoomButtons",
+       "title": "Add Zoom Buttons",
+       "description": "Displays floating + and − zoom buttons on the map.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.aftership.AfterShip@5.25.8"
+     ]
+    },
+    {
+     "name": "Remove Ads and Tracking",
+     "description": "Neutralizes in-app advertisements (Disco Network SDK shopping/cashback ads and list placements), removes the 'Leave us a 5-star review' in-app rating prompt dialogs, zeros the Google Play Advertising ID (AAID), disables first-party behavioral and impression analytics (StatisticsCenter, AbsListImpEventHelper, AutoUploadManager), and blocks diagnostic telemetry (Firebase Analytics, Crashlytics, Logan logging).",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.aftership.AfterShip@5.25.8"
+     ]
+    },
+    {
+     "name": "Remove AfterShip Account Page Links",
+     "description": "Removes the About the app, Share the app, and Feedback links from the Account screen.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.aftership.AfterShip@5.25.8"
+     ]
+    },
+    {
+     "name": "Remove Feedback",
+     "description": "Removes prompting for feedback on shipments.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.aftership.AfterShip@5.25.8"
+     ]
+    },
+    {
+     "name": "Remove Login",
+     "description": "Forces guest mode always on first install, removes login buttons and carousels, strips account/login controls from the Account tab, and suppresses login prompts.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "com.aftership.AfterShip@5.25.8"
+     ]
+    },
+    {
+     "name": "Remove Shipment Sync",
+     "description": "Removes email shipment synchronization features, including prompts, banners, dialogs, empty state sync cards, and account settings.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.aftership.AfterShip@5.25.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

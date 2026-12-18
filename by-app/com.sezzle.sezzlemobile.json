@@ -1,0 +1,414 @@
+{
+ "package": "com.sezzle.sezzlemobile",
+ "name": "Sezzle",
+ "bundles": [
+  {
+   "repo": "ihatenodejs/aidans-patches",
+   "url": "https://github.com/ihatenodejs/aidans-patches",
+   "stars": 16,
+   "updated": "2026-11-25",
+   "author": "ihatenodejs",
+   "description": "My Morphe patches and APK decompilation suite",
+   "changelogUrl": "https://raw.githubusercontent.com/ihatenodejs/aidans-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ihatenodejs/aidans-patches",
+   "patches": [
+    {
+     "name": "Clean Authentication",
+     "description": "Removes the unavailable phone sign-in controls while keeping Google and Apple sign-in.",
+     "default": true,
+     "category": "Security",
+     "options": [
+      {
+       "key": "injectPatchWarning",
+       "title": "Inject patch warning",
+       "description": "Adds a patched-app caution warning below the Google sign-in message on the login screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Clean Home",
+     "description": "Removes store/brand carousels and promotional banners from the Home tab, with an optional shortcut-row cleanup.",
+     "default": true,
+     "category": "Interface",
+     "options": [
+      {
+       "key": "removeShortcuts",
+       "title": "Remove Shortcuts",
+       "description": "Hides the Your Shortcuts row and its quick-action pills. Disabled by default so the Home tab keeps its shortcuts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "removeBrands",
+       "title": "Remove Store and Brand Carousels",
+       "description": "Removes the store header, category store lists, and brand carousels.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removePromotions",
+       "title": "Remove Promotional Banners",
+       "description": "Removes the Home deal, cashback, and subscription promotional banners.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeSezzleSpendBanner",
+       "title": "Remove Sezzle Spend Balance Banner",
+       "description": "Hides the floating Sezzle Spend balance notification. It represents real spendable balance, so this is opt-in.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Configure Shortcuts",
+     "description": "Customizes items displayed in the Your Shortcuts carousel.",
+     "default": true,
+     "category": "Interface",
+     "options": [
+      {
+       "key": "hideReferAFriend",
+       "title": "Hide Refer a Friend",
+       "description": "Hides the Refer a Friend shortcut from the Your Shortcuts carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideGiveaway",
+       "title": "Hide Giveaway",
+       "description": "Hides the Giveaway shortcut from the Your Shortcuts carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideOffers",
+       "title": "Hide Offers",
+       "description": "Hides the Offers shortcut from the Your Shortcuts carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideRewards",
+       "title": "Hide Rewards",
+       "description": "Hides the Rewards shortcut from the Your Shortcuts carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideSezzleMobile",
+       "title": "Hide Sezzle Mobile",
+       "description": "Hides the Sezzle Mobile shortcut from the Your Shortcuts carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideAmazonDeals",
+       "title": "Hide Amazon Deals",
+       "description": "Hides the Amazon Deals shortcut from the Your Shortcuts carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hidePayLaterAnywhere",
+       "title": "Hide Pay Later Anywhere",
+       "description": "Hides the Pay Later Anywhere shortcut from the Your Shortcuts carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideSezzlePoints",
+       "title": "Hide Sezzle Points",
+       "description": "Hides the Sezzle Points shortcut from the Your Shortcuts carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSezzleSpend",
+       "title": "Hide Sezzle Spend",
+       "description": "Hides the Sezzle Spend shortcut from the Your Shortcuts carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSezzleUp",
+       "title": "Hide Sezzle Up",
+       "description": "Hides the Sezzle Up shortcut from the Your Shortcuts carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Enable App Debugging",
+     "description": "Marks the app debuggable so patch developers can use ADB run-as after reinstalling.",
+     "category": "Developer",
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Hide Sezzle Mobile",
+     "description": "Hides Sezzle Mobile offers and account entry points.",
+     "category": "Interface",
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Patch Consent Screen",
+     "description": "Requires consent to a patched-app warning before opening Sezzle authentication.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Remove Ads and Tracking",
+     "description": "Removes ads (AppLovin MAX, Google Mobile Ads, Thanks network, Playtime, InBrain Surveys) and disables analytics and tracking SDKs (AppsFlyer, FullStory, Braze, Firebase Analytics, mParticle, Facebook SDK, AppCenter).",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Remove Promos & Giveaways",
+     "description": "Blocks in-app deal popups, giveaway screens, Knot card-linking dialogs, and marketing banners across the app.",
+     "default": true,
+     "category": "Ads",
+     "options": [
+      {
+       "key": "blockMerchantDealPopovers",
+       "title": "Block Merchant Deal Popovers",
+       "description": "Suppresses in-session merchant deal popovers, store offer modals, and webview deal overlays.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockKnotAccountLinking",
+       "title": "Block Knot Account Linking Promos",
+       "description": "Suppresses Knot card auto-sync onboarding dialogs, activation gates, and account linking banners.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockWalletMarketing",
+       "title": "Block Wallet Marketing",
+       "description": "Removes promotional merchant cards, empty state marketing, and boost banners from wallet screens.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockPlaytimeMarketing",
+       "title": "Block Playtime Marketing",
+       "description": "Neutralizes Playtime campaign listings and rewards promo carousels in Hermes UI.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockReferralsAndSocial",
+       "title": "Block Referrals & Social",
+       "description": "Hides referral invite banners (\"Give and Get\"), contact permission prompts, and social share modals.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockTrivia",
+       "title": "Block Trivia",
+       "description": "Hides live trivia giveaway banners and push-to-start game prompts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "blockNotificationPrompts",
+       "title": "Block Notification Prompts",
+       "description": "Suppresses the pre-permission \"Don't Miss Out!\" marketing dialog (NotificationPermissionModalV2 / EnableNotificationsModal) and bypasses soft push-opt-in gates.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Remove Rewards",
+     "description": "Removes the Rewards bottom navigation tab while keeping Account's Sezzle Points item accessible.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Remove Sezzle Subscriptions",
+     "description": "Removes references to Sezzle Anywhere and Sezzle Premium subscriptions in Account benefits, the Home gift card carousel, Wallet, and Orders help.",
+     "category": "Interface",
+     "options": [
+      {
+       "key": "removeHomeGiftCards",
+       "title": "Remove Gift Cards from Home",
+       "description": "Hides the Home Most Popular Gift Cards carousel. Gift cards require an active Sezzle Anywhere subscription.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Rename Shop to Home",
+     "description": "Renames the Shop bottom navigation tab to Home.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Replace AI Discover with Products",
+     "description": "Replaces the AI Discover navigation tab with Sezzle's original non-AI Products tab and removes the Sezzle AI callout in search. Includes an option to remove the Products tab completely.",
+     "default": true,
+     "category": "Interface",
+     "options": [
+      {
+       "key": "removeProductsTab",
+       "title": "Remove Products Tab",
+       "description": "Removes the Products tab from the navigation bar altogether instead of keeping it as a replacement for Discover.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Suppress In-App Updates and Rating Prompts",
+     "description": "Neutralizes Hermes Redux update sagas, UpdateAppModal dialogs, Play Store URL redirects, trustFall tamper detection, and in-app rating prompts.",
+     "default": true,
+     "category": "Security",
+     "options": [
+      {
+       "key": "suppressForceUpdates",
+       "title": "Suppress Force Updates",
+       "description": "Neutralizes Redux force update sagas, version verification selectors, and UpdateAppModal.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassTrustFall",
+       "title": "Bypass Hermes Tamper Checks",
+       "description": "Forces trustFall, isJailBroken, hookDetected, and canMockLocation to always return false in Hermes JS.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "suppressRatingPrompts",
+       "title": "Suppress Store Rating Prompts",
+       "description": "Suppresses in-app review requests and milestone rating dialogs that redirect to Google Play.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Unlock Custom App Icons",
+     "description": "Enables custom launcher app icons (Arctic, Peach, Glass, Rainbow, Sand, Classic) without requiring a Sezzle Premium subscription.",
+     "default": true,
+     "category": "Customization",
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Unlock Developer Settings",
+     "description": "Makes the internal Development Settings menu visible to every signed-in account.",
+     "category": "Developer",
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    },
+    {
+     "name": "Unlock Receipt Scanner",
+     "description": "Makes the receipt scanner available from Development Settings and forces its V2 flow to render. REQUIRES Unlock Developer Settings to be enabled.",
+     "category": "Features",
+     "versions": [
+      "com.sezzle.sezzlemobile@5.3.24"
+     ]
+    }
+   ]
+  }
+ ]
+}

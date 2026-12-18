@@ -1,0 +1,62 @@
+{
+ "package": "mobi.eup.easygerman",
+ "name": "Todaii: Learn German A1-C1",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 34,
+   "updated": "2026-12-17",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "mobi.eup.easygerman@2.8.2",
+      "mobi.eup.easygerman@2.8.3",
+      "mobi.eup.easygerman@2.8.4"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes Google sign-in work by signing in through microG RE (GmsCore) instead of Google Play services. Needs microG RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "mobi.eup.easygerman@2.8.2",
+      "mobi.eup.easygerman@2.8.3",
+      "mobi.eup.easygerman@2.8.4"
+     ]
+    },
+    {
+     "name": "Premium unlock",
+     "description": "Unlocks the client-side Premium and Premium AI checks and removes ads.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "mobi.eup.easygerman@2.8.2",
+      "mobi.eup.easygerman@2.8.3",
+      "mobi.eup.easygerman@2.8.4"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "mobi.eup.easygerman@2.8.2",
+      "mobi.eup.easygerman@2.8.3",
+      "mobi.eup.easygerman@2.8.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

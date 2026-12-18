@@ -1,0 +1,34 @@
+{
+ "package": "com.martinmagni.fancade",
+ "name": "Fancade",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Free IAP",
+     "description": "Buy any gold pack without paying: each pack grants its gems and its no-ads time (the last pack is permanent), and purchases persist after a restart. No Play payment dialog is shown.",
+     "default": true,
+     "versions": [
+      "com.martinmagni.fancade@1.15.27"
+     ]
+    },
+    {
+     "name": "Remove ads & free rewards",
+     "description": "Interstitial ads no longer show, and reward ads pay out instantly — tap the reward button and the coins/gems are granted without watching a video. The \"watch ad for gems\" button is always available.",
+     "default": true,
+     "versions": [
+      "com.martinmagni.fancade@1.15.27"
+     ]
+    }
+   ]
+  }
+ ]
+}

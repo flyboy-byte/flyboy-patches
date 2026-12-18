@@ -1,0 +1,45 @@
+{
+ "package": "com.thina.welovedeals",
+ "name": "We Love Deals",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 8,
+   "updated": "2026-12-05",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables We Love Deals' PairIP / Play licence verification (including its custom-trial re-check) so the app runs after Morphe re-signs it. Launch gate only — the Flutter deals logic and any server-side checks are untouched.",
+     "default": true,
+     "category": "Compatibility",
+     "versions": [
+      "com.thina.welovedeals@1.2.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "We Love Deals ships no ad SDK, no ad placement and no advertising permission. This only disables any ad-SDK auto-init provider for future builds and removes the vestigial Play-licence permission.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.thina.welovedeals@1.2.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Forces User.has_active_subscription to true in the Dart AOT snapshot (both JSON parse sites), the flag every premium gate branches on, and NOPs the redeem paywall's own branch (tbnz on the gate bool at 0x58eea0) so the redeem flow always runs. Vendor-issued redemption codes and anything the backend re-validates stay server-gated.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "com.thina.welovedeals@1.2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

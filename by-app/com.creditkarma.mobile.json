@@ -1,0 +1,128 @@
+{
+ "package": "com.creditkarma.mobile",
+ "name": "Credit Karma",
+ "bundles": [
+  {
+   "repo": "ihatenodejs/aidans-patches",
+   "url": "https://github.com/ihatenodejs/aidans-patches",
+   "stars": 16,
+   "updated": "2026-11-25",
+   "author": "ihatenodejs",
+   "description": "My Morphe patches and APK decompilation suite",
+   "changelogUrl": "https://raw.githubusercontent.com/ihatenodejs/aidans-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ihatenodejs/aidans-patches",
+   "patches": [
+    {
+     "name": "Remove Tracking",
+     "description": "Neutralizes Google Play Advertising ID tracking, Firebase Analytics, Crashlytics, Datadog telemetry, Kochava attribution, New Relic, Segment, Qualtrics, root/emulator checks, and integrity attestation.",
+     "default": true,
+     "category": "Privacy",
+     "options": [
+      {
+       "key": "zeroAdvertisingId",
+       "title": "Zero Advertising ID",
+       "description": "Spoofs the Google Play Advertising ID and Kochava client to return an all-zero identifier and force limit-ad-tracking.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableFirebaseAnalytics",
+       "title": "Disable Firebase Analytics",
+       "description": "Blocks Firebase Analytics and Google Play AppMeasurement event and property logging.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableCrashlytics",
+       "title": "Disable Crashlytics",
+       "description": "Neutralizes Firebase Crashlytics crash reporting and diagnostic logging.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableDatadog",
+       "title": "Disable Datadog Telemetry",
+       "description": "Blocks Datadog initialization, SDK logger, and background upload workers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableKochava",
+       "title": "Disable Kochava Tracker",
+       "description": "Neutralizes Kochava attribution, event tracking, and background jobs.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableScribe",
+       "title": "Disable Scribe & Diagnostic Uploads",
+       "description": "Neutralizes Intuit Scribe telemetry and diagnostic log upload tasks.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableNewRelic",
+       "title": "Disable New Relic Telemetry",
+       "description": "Blocks Credit Karma New Relic event collection and background upload scheduling.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableSegmentAnalytics",
+       "title": "Disable Segment Analytics",
+       "description": "Blocks Segment event, screen, identity, and lifecycle collection used by the Intuit UXFabric clickstream.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableQualtrics",
+       "title": "Disable Qualtrics Feedback Tracking",
+       "description": "Blocks Qualtrics project initialization, intercept evaluation, and view-visit tracking.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "neutralizeRootDetection",
+       "title": "Neutralize Root & Emulator Detection",
+       "description": "Forces local root, su binary, build tags, and emulator detection checks to report clean across Luciq, MiSnap IAD, ThreatMetrix, and diagnostic loggers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "neutralizeIntegrityAttestation",
+       "title": "Neutralize Integrity & Attestation Checks",
+       "description": "Bypasses NokNok Play Integrity and JailBreak signals, Firebase App Check Play Integrity provider, and ThreatMetrix APK self-hash, tamper code, and malicious app profiling.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.creditkarma.mobile@26.47"
+     ]
+    }
+   ]
+  }
+ ]
+}

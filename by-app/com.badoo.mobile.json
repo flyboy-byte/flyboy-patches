@@ -1,0 +1,86 @@
+{
+ "package": "com.badoo.mobile",
+ "name": "Badoo",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Disable ad network SDKs",
+     "description": "Stops several advertising companies from starting when the app opens. May break rewarded videos.",
+     "versions": [
+      "com.badoo.mobile@5.494.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Stops analytics/tracking companies (AppsFlyer, Sentry…) from collecting data about you.",
+     "default": true,
+     "versions": [
+      "com.badoo.mobile@5.494.0"
+     ]
+    },
+    {
+     "name": "Hide profile plans",
+     "description": "Removes the Badoo Extra / Premium plans card from the Plans tab of the profile.",
+     "default": true,
+     "versions": [
+      "com.badoo.mobile@5.494.0"
+     ]
+    },
+    {
+     "name": "Hide promo banners",
+     "description": "Hides the 'buy Premium/Boost/credits' promotional cards. Sign-in and profile prompts are kept.",
+     "default": true,
+     "versions": [
+      "com.badoo.mobile@5.494.0"
+     ]
+    },
+    {
+     "name": "Hide read receipts",
+     "description": "Stops telling the other person you read their message. The conversation stays unread on the server.",
+     "versions": [
+      "com.badoo.mobile@5.494.0"
+     ]
+    },
+    {
+     "name": "Hide typing indicator",
+     "description": "Stops sending the \"is typing\" notification, so the other person never sees you typing.",
+     "versions": [
+      "com.badoo.mobile@5.494.0"
+     ]
+    },
+    {
+     "name": "Minimal permissions",
+     "description": "Removes precise location and device account list access: the app gets approximate location only and no longer suggests e-mails from your accounts.",
+     "versions": [
+      "com.badoo.mobile@5.494.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Drops the ad configuration the server sends, so no ad placements are loaded. Rewarded videos for credits are not affected.",
+     "default": true,
+     "versions": [
+      "com.badoo.mobile@5.494.0"
+     ]
+    },
+    {
+     "name": "Show unblurred photos",
+     "description": "Turns off the on-device blur that Badoo applies to user card and locked photos.",
+     "default": true,
+     "versions": [
+      "com.badoo.mobile@5.494.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

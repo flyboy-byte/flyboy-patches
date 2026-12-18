@@ -1,0 +1,57 @@
+{
+ "package": "com.openbubbles.messaging",
+ "name": "OpenBubbles",
+ "bundles": [
+  {
+   "repo": "MrCool-888/mrcool-patches",
+   "url": "https://github.com/MrCool-888/mrcool-patches",
+   "stars": 12,
+   "updated": "2026-12-16",
+   "author": "MrCool-888",
+   "description": "Custom Morphe patches for OpenBubbles Wear, Smart Launcher, Icon Pack Studio and wallpaper studio",
+   "changelogUrl": "https://raw.githubusercontent.com/MrCool-888/mrcool-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MrCool-888/mrcool-patches",
+   "patches": [
+    {
+     "name": "Classic reply menu",
+     "description": "Adds inline replies and a separate swipe direction switch in OpenBubbles Settings → Morphe patches.",
+     "versions": [
+      "com.openbubbles.messaging@2.0.0"
+     ]
+    },
+    {
+     "name": "Export chat",
+     "description": "Saves a chat’s messages and available photos and videos as a ZIP from its conversation settings.",
+     "default": true,
+     "versions": [
+      "com.openbubbles.messaging@2.0.0"
+     ]
+    },
+    {
+     "name": "Ready for messages notification control",
+     "description": "Adds a setting to hide or show the background connection notification independently of the Wear bridge.",
+     "default": true,
+     "versions": [
+      "com.openbubbles.messaging@2.0.0"
+     ]
+    },
+    {
+     "name": "Retry iMessage send timeouts",
+     "description": "Automatically resends a timed-out iMessage as a new message once and replaces the failed bubble. Adds a switch in OpenBubbles Settings → Morphe patches.",
+     "default": true,
+     "versions": [
+      "com.openbubbles.messaging@2.0.0"
+     ]
+    },
+    {
+     "name": "Wear companion bridge",
+     "description": "Embeds the Wear companion in OpenBubbles and adds a background notification control.",
+     "default": true,
+     "versions": [
+      "com.openbubbles.messaging@2.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

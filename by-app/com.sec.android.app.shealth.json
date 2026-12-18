@@ -1,0 +1,90 @@
+{
+ "package": "com.sec.android.app.shealth",
+ "name": "Samsung Health",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 459,
+   "updated": "2026-11-30",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Health sharing on non-Samsung phones",
+     "description": "Lets Health data sharing open on non-Samsung phones (experimental, untested with real accounts).",
+     "versions": [
+      "com.sec.android.app.shealth@7.1.3.001",
+      "com.sec.android.app.shealth@7.00.6.011"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bigyank/morphe-patches-samsung",
+   "url": "https://github.com/bigyank/morphe-patches-samsung",
+   "stars": 25,
+   "updated": "2026-10-15",
+   "author": "bigyank",
+   "description": "Morphe patches for Samsung Health on Knox-tripped Galaxy devices",
+   "changelogUrl": "https://raw.githubusercontent.com/bigyank/morphe-patches-samsung/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bigyank/morphe-patches-samsung",
+   "patches": [
+    {
+     "name": "Bypass Samsung Account provider checks",
+     "description": "Replaces com.osp.app.signin with com.notsamsung.dummy in dex and routes account lookups through Android AccountManager instead of Samsung Account's provider.",
+     "default": true,
+     "versions": [
+      "com.sec.android.app.shealth@7.00.6.011",
+      "com.sec.android.app.shealth@7.00.0.107",
+      "com.sec.android.app.shealth@6.32.0.001",
+      "com.sec.android.app.shealth@6.31.3.013"
+     ]
+    },
+    {
+     "name": "Disable Knox integrity checks",
+     "description": "Bypass Knox, root, warranty bit, and SAK checks so Samsung Health runs on Knox-tripped devices (0x1) without root.",
+     "default": true,
+     "versions": [
+      "com.sec.android.app.shealth@7.00.6.011",
+      "com.sec.android.app.shealth@7.00.0.107",
+      "com.sec.android.app.shealth@6.32.0.001",
+      "com.sec.android.app.shealth@6.31.3.013"
+     ]
+    },
+    {
+     "name": "Hide home promotion panel",
+     "description": "Removes the Discover+ advertising card from the home screen by replicating the app's own offline early-exit in the promotion load path. No-ops on builds without the promotion package.",
+     "default": true,
+     "versions": [
+      "com.sec.android.app.shealth@7.00.6.011",
+      "com.sec.android.app.shealth@7.00.0.107",
+      "com.sec.android.app.shealth@6.32.0.001",
+      "com.sec.android.app.shealth@6.31.3.013"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "whythishome/morphe-patches-samsung",
+   "url": "https://github.com/whythishome/morphe-patches-samsung",
+   "stars": 2,
+   "updated": "2026-11-01",
+   "author": "whythishome",
+   "description": "morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/whythishome/morphe-patches-samsung/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=whythishome/morphe-patches-samsung",
+   "patches": [
+    {
+     "name": "Show Health Data Sharing on non-Samsung devices",
+     "description": "Makes the Health Data Sharing tile visible in My Page on non-Samsung Android devices.",
+     "versions": [
+      "com.sec.android.app.shealth@7.00.6.011"
+     ]
+    }
+   ]
+  }
+ ]
+}

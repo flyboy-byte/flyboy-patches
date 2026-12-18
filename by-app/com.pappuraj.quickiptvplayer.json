@@ -1,0 +1,58 @@
+{
+ "package": "com.pappuraj.quickiptvplayer",
+ "name": "Quick IPTV Player",
+ "bundles": [
+  {
+   "repo": "bensmithgb53/Morphe-patchess",
+   "url": "https://github.com/bensmithgb53/Morphe-patchess",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "bensmithgb53",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/bensmithgb53/Morphe-patchess/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bensmithgb53/Morphe-patchess",
+   "patches": [
+    {
+     "name": "Bypass Play Store Startup Prompt",
+     "description": "Removes/bypasses the \"Get this from Play Store to continue using Quick IPTV Player\" block on launch.",
+     "default": true,
+     "versions": [
+      "com.pappuraj.quickiptvplayer@2.4"
+     ]
+    },
+    {
+     "name": "Disable Startup Scan & Clear Stale Health Cache",
+     "description": "Disables automatic full-playlist background scanning on startup/playlist load and clears persisted/cached health results on startup and before fresh Search/Favorites passes.",
+     "default": true,
+     "versions": [
+      "com.pappuraj.quickiptvplayer@2.4"
+     ]
+    },
+    {
+     "name": "Fix Android TV Long-Press Channel Menu",
+     "description": "Fixes holding D-pad Select/OK on a channel row on Android TV so releasing the button keeps the context menu open instead of closing it and playing the channel.",
+     "default": true,
+     "versions": [
+      "com.pappuraj.quickiptvplayer@2.4"
+     ]
+    },
+    {
+     "name": "Improve Live Stream Stability & Auto-Reconnect",
+     "description": "Prevents live streams from permanently stopping when download speed drops to 0 B/s by tuning HTTP read timeouts, monitoring buffering stalls, and automatically reconnecting with exponential backoff on 0 B/s stalls, unexpected stream endings, and recoverable network errors.",
+     "default": true,
+     "versions": [
+      "com.pappuraj.quickiptvplayer@2.4"
+     ]
+    },
+    {
+     "name": "Search & Favorites Stream Health Checker",
+     "description": "Automatically checks matching channels when the on-screen keyboard closes on Search (or immediately when opening Favorites) using sequential, rate-safe probing with retry and generation tracking so playable streams aren't falsely marked failed and rows don't get stuck on \"Not checked yet\".",
+     "default": true,
+     "versions": [
+      "com.pappuraj.quickiptvplayer@2.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

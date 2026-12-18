@@ -1,0 +1,73 @@
+{
+ "package": "com.google.android.apps.googlevoice",
+ "name": "Google Voice",
+ "bundles": [
+  {
+   "repo": "abegumbo-ui/gvoice-patches",
+   "url": "https://github.com/abegumbo-ui/gvoice-patches",
+   "stars": 3,
+   "updated": "2026-11-12",
+   "author": "abegumbo-ui",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=abegumbo-ui/gvoice-patches",
+   "patches": [
+    {
+     "name": "Call recording",
+     "description": "Automatically records every incoming and outgoing Voice call (both sides) to Recordings/Voice calls. Works for calls made over Wi-Fi or mobile data, not calls Voice routes through the carrier.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "Debug log",
+     "description": "Saves the app's own log to Downloads/voice-logcat-<time>.txt each time the app starts, including every push message it receives. For troubleshooting only.",
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "Default phone app",
+     "description": "Lets Google Voice be chosen as the default phone app (Settings > Apps > Default apps > Phone app). Tapping a phone number then opens Voice, and carrier calls get a basic in-call screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Lets Voice sign in and get calls/texts without root by using MicroG RE (install it from Morphe Manager) instead of Google Play Services. Also gives the app its own package name, so it installs next to the original.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name the patched app is installed under.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "app.flip.googlevoice",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "Incoming call fix",
+     "description": "Makes incoming calls ring with MicroG. MicroG can't wake the app for calls like Google Play Services does, so the app briefly shows an invisible overlay when a call comes in. Needs \"Appear on top\", which the app asks for once.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

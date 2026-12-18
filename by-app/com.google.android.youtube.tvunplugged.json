@@ -1,0 +1,48 @@
+{
+ "package": "com.google.android.youtube.tvunplugged",
+ "name": "YouTube TV",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/tv-stream-patches",
+   "url": "https://github.com/semicoloncolonel/tv-stream-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "semicoloncolonel",
+   "description": "Patches for Android TV streaming apps",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/tv-stream-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/tv-stream-patches",
+   "patches": [
+    {
+     "name": "Skip ads",
+     "description": "Removes the ads YouTube adds to on-demand videos and recordings in the official YouTube TV app, along with ad and analytics tracking. Experimental and not yet tested on a device. It needs version 4.01.03, for Android TV devices on Android 12 or later. Commercials that are part of a live broadcast still play.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.google.android.youtube.tvunplugged@4.01.03 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "gittermaster/hulu-tv-adblock-patch",
+   "url": "https://github.com/gittermaster/hulu-tv-adblock-patch",
+   "stars": 1,
+   "updated": "2026-12-09",
+   "author": "gittermaster",
+   "description": "This a adblocking patch for the hulu tv app that is installed via the Morphe App. https://github.com/morpheapp",
+   "changelogUrl": "https://raw.githubusercontent.com/gittermaster/hulu-tv-adblock-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=gittermaster/hulu-tv-adblock-patch",
+   "patches": [
+    {
+     "name": "Skip ads",
+     "description": "Removes the ads YouTube adds to on-demand videos and recordings in the official YouTube TV app, along with ad and analytics tracking. Experimental and not yet tested on a device. It needs version 4.01.03, for Android TV devices on Android 12 or later. Commercials that are part of a live broadcast still play.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.google.android.youtube.tvunplugged@4.01.03 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

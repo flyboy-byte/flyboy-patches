@@ -1,0 +1,50 @@
+{
+ "package": "com.oktransportemadrid",
+ "name": "Madrid Transit Planner & Times",
+ "bundles": [
+  {
+   "repo": "NotknownnA/KnownnPatches",
+   "url": "https://github.com/NotknownnA/KnownnPatches",
+   "stars": 2,
+   "updated": "2026-12-11",
+   "author": "NotknownnA",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/NotknownnA/KnownnPatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=NotknownnA/KnownnPatches",
+   "patches": [
+    {
+     "name": "Disable ad consent",
+     "description": "Skips the ad consent prompt.",
+     "default": true,
+     "versions": [
+      "com.oktransportemadrid@1.51"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Removes ads.",
+     "default": true,
+     "versions": [
+      "com.oktransportemadrid@1.51"
+     ]
+    },
+    {
+     "name": "KnownnPatches backup",
+     "description": "Adds a KnownnPatches section to back up and restore favourites and recents.",
+     "default": true,
+     "versions": [
+      "com.oktransportemadrid@1.51"
+     ]
+    },
+    {
+     "name": "Reduce telemetry",
+     "description": "Reduces analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.oktransportemadrid@1.51"
+     ]
+    }
+   ]
+  }
+ ]
+}

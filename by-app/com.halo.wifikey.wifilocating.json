@@ -1,0 +1,107 @@
+{
+ "package": "com.halo.wifikey.wifilocating",
+ "name": "WiFi Master",
+ "bundles": [
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 22,
+   "updated": "2026-12-18",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Bypass SSL pinning",
+     "description": "Bypasses OkHttp certificate pinning, trusts user-installed certificates and auto-proceeds on WebView SSL errors for TLS inspection.",
+     "versions": [
+      "com.halo.wifikey.wifilocating@5.6.7"
+     ]
+    },
+    {
+     "name": "Bypass signature check",
+     "description": "Skips the signature check that closes the repacked app on startup.",
+     "default": true,
+     "versions": [
+      "com.halo.wifikey.wifilocating@5.6.7"
+     ]
+    },
+    {
+     "name": "Disable analytics / telemetry",
+     "description": "Disables the app's analytics agent and Firebase data collection.",
+     "default": true,
+     "versions": [
+      "com.halo.wifikey.wifilocating@5.6.7"
+     ]
+    },
+    {
+     "name": "MicroG-RE support",
+     "description": "Redirects Google Play Services and Credential Manager to MicroG-RE (or a custom GmsCore vendor group ID) with package and signature spoofing so Google Sign-In works on re-signed builds without Google Play services. Requires a MicroG provider app to be installed. Applied at APK build time (not runtime-toggleable).",
+     "options": [
+      {
+       "key": "gmsCoreVendorGroupId",
+       "title": "GmsCore vendor group ID",
+       "description": "Package prefix of the installed GmsCore / MicroG provider (e.g. app.revanced -> app.revanced.android.gms).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.revanced",
+       "values": {
+        "MicroG-RE (app.revanced)": "app.revanced",
+        "Vanced microG (com.mgoogle)": "com.mgoogle",
+        "Upstream microG (org.microg)": "org.microg"
+       }
+      },
+      {
+       "key": "spoofedSignatureSha1",
+       "title": "Original signing certificate SHA-1",
+       "description": "SHA-1 of WiFi Master's original signing certificate, presented by MicroG for Google Sign-In. Keep in sync with the Spoof Firebase signing certificate patch.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "0227113ec27989fcf07860430d8d7fb2adb5e150",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.halo.wifikey.wifilocating@5.6.7"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes splash, interstitial, banner and native ads, including ads triggered from WebView pages.",
+     "default": true,
+     "versions": [
+      "com.halo.wifikey.wifilocating@5.6.7"
+     ]
+    },
+    {
+     "name": "Spoof Firebase signing certificate",
+     "description": "Uses the original signing-certificate SHA-1 for Firebase requests after repackaging, so Firebase registration and Google Sign-In keep working.",
+     "default": true,
+     "options": [
+      {
+       "key": "originalCertSha1",
+       "title": "Original Firebase SHA-1",
+       "description": "SHA-1 of WiFi Master's original signing certificate, sent as X-Android-Cert. Keep in sync with the MicroG-RE support patch.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "0227113EC27989FCF07860430D8D7FB2ADB5E150",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.halo.wifikey.wifilocating@5.6.7"
+     ]
+    },
+    {
+     "name": "Spoof purchase success",
+     "description": "Reports a successful purchase to the WebView pay page without going through Google Play billing. The entitlement is verified by the app's server, so VIP access may not persist between launches.",
+     "default": true,
+     "versions": [
+      "com.halo.wifikey.wifilocating@5.6.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

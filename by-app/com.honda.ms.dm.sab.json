@@ -1,0 +1,59 @@
+{
+ "package": "com.honda.ms.dm.sab",
+ "name": "RoadSync",
+ "bundles": [
+  {
+   "repo": "subenoeva/roadsync-patches",
+   "url": "https://github.com/subenoeva/roadsync-patches",
+   "stars": 5,
+   "updated": "2026-08-26",
+   "author": "subenoeva",
+   "description": "Morphe patches for Honda RoadSync",
+   "changelogUrl": "https://raw.githubusercontent.com/subenoeva/roadsync-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=subenoeva/roadsync-patches",
+   "patches": [
+    {
+     "name": "Add music sources",
+     "description": "Adds music apps to the list of sources RoadSync can browse and control from the handlebar. Apps must expose a media browser service to be browsable.",
+     "default": true,
+     "options": [
+      {
+       "key": "extraMusicPackages",
+       "title": "Music app packages",
+       "description": "Package names of the music apps to add. An app is only browsable if it declares an android.media.browse.MediaBrowserService; apps without one keep working as plain transport control targets and do not need to be listed here.",
+       "required": true,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [
+        "com.aspiro.tidal",
+        "app.morphe.android.apps.youtube.music"
+       ],
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.honda.ms.dm.sab@26.4.10",
+      "com.honda.ms.dm.sab@any (experimental)"
+     ]
+    },
+    {
+     "name": "Bypass Google login",
+     "description": "Lets RoadSync reach the motorcycle controls without a Google account. Server features (account, trip history, weather) stay unavailable, and pairing a new motorcycle still depends on Honda's server accepting an unauthenticated request.",
+     "default": true,
+     "versions": [
+      "com.honda.ms.dm.sab@26.4.10",
+      "com.honda.ms.dm.sab@any (experimental)"
+     ]
+    },
+    {
+     "name": "Offline pairing",
+     "description": "Lets RoadSync pair a new motorcycle and reach the handlebar controls with no Google account and no network, by serving the vehicle catalog locally instead of from Honda's server. Complements \"Bypass Google login\". Control pages fall back to defaults for the placeholder model.",
+     "default": true,
+     "versions": [
+      "com.honda.ms.dm.sab@26.4.10",
+      "com.honda.ms.dm.sab@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

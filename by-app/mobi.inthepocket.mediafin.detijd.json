@@ -1,0 +1,81 @@
+{
+ "package": "mobi.inthepocket.mediafin.detijd",
+ "name": "De Tijd",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops inventoried Gemius, Snowplow, Firebase, Admantx and Mux measurement while preserving account and push initialization.",
+     "default": true,
+     "versions": [
+      "mobi.inthepocket.mediafin.detijd@5.6.1"
+     ]
+    },
+    {
+     "name": "Hide Mijn Tijd (expert)",
+     "description": "Removes Mijn Tijd from the bottom bar. De essentie, other navigation and manual sign-in remain available.",
+     "versions": [
+      "mobi.inthepocket.mediafin.detijd@5.6.1"
+     ]
+    },
+    {
+     "name": "Hide Premium banner",
+     "description": "Hides the service banner and automatic in-app promotions while preserving push notifications and account access.",
+     "default": true,
+     "versions": [
+      "mobi.inthepocket.mediafin.detijd@5.6.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Suppresses the inventoried native, banner and outstream ad hosts and client ad insertion.",
+     "default": true,
+     "versions": [
+      "mobi.inthepocket.mediafin.detijd@5.6.1"
+     ]
+    },
+    {
+     "name": "Hide newspaper shortcut",
+     "description": "Removes the Krant card from Meer while preserving Puzzles, Videos and Podcasts.",
+     "default": true,
+     "versions": [
+      "mobi.inthepocket.mediafin.detijd@5.6.1"
+     ]
+    },
+    {
+     "name": "Read full articles",
+     "description": "Displays delivered article paragraphs and the De essentie feed without changing account state or normal access requests.",
+     "default": true,
+     "versions": [
+      "mobi.inthepocket.mediafin.detijd@5.6.1"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Skips automatic consent UI and the tracking explainer without granting consent or changing saved choices.",
+     "default": true,
+     "versions": [
+      "mobi.inthepocket.mediafin.detijd@5.6.1"
+     ]
+    },
+    {
+     "name": "Skip onboarding",
+     "description": "Opens the app navigator directly, preserving anonymous account and subscription state.",
+     "default": true,
+     "versions": [
+      "mobi.inthepocket.mediafin.detijd@5.6.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

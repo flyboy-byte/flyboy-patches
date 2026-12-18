@@ -1,0 +1,42 @@
+{
+ "package": "com.fabora.steeltools",
+ "name": "Steel Tools",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Stops the app checking its Play Store licence, so the patched app can open. It does not unlock any tools by itself.",
+     "default": true,
+     "versions": [
+      "com.fabora.steeltools@1.0.23"
+     ]
+    },
+    {
+     "name": "Enable Pro",
+     "description": "Unlocks the Pro and Max tools that run on your device. Tools that run on Fabora's servers, like the Max photo reads, may still need the real subscription.",
+     "default": true,
+     "versions": [
+      "com.fabora.steeltools@1.0.23"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Turns off the app's data collection and background upload services, and removes the ad ID and install tracking permissions. All tools still work.",
+     "default": true,
+     "versions": [
+      "com.fabora.steeltools@1.0.23"
+     ]
+    }
+   ]
+  }
+ ]
+}

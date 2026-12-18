@@ -1,0 +1,86 @@
+{
+ "package": "com.storywise.storywise",
+ "name": "Storywise",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "com.dev2a.junk_journal@1.2.5",
+      "com.dev2a.junk_journal@1.2.6",
+      "com.dev2a.junk_journal@1.3.0",
+      "com.adithya.memoneet@63.3",
+      "com.adithya.memoneet@64.2",
+      "com.storywise.storywise@1.0.3",
+      "com.storywise.storywise@1.0.5"
+     ]
+    },
+    {
+     "name": "Remove forced update",
+     "description": "Removes the update screen that blocks the app when a newer build is published.",
+     "default": true,
+     "versions": [
+      "com.storywise.storywise@1.0.3",
+      "com.storywise.storywise@1.0.5"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks locked lessons, quizzes and the full Report Card without a pass. The server caps the AI tutor at five questions a day and withholds lectures and live sessions. Signing in requires GmsCore support.",
+     "default": true,
+     "versions": [
+      "com.storywise.storywise@1.0.3",
+      "com.storywise.storywise@1.0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "totsiaw/proxma-patches",
+   "url": "https://github.com/totsiaw/proxma-patches",
+   "stars": 31,
+   "updated": "2026-12-16",
+   "author": "totsiaw",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/totsiaw/proxma-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=totsiaw/proxma-patches",
+   "patches": [
+    {
+     "name": "Block update prompt",
+     "description": "Forces Remote Config to report latest_version_name=1.0.3 and android_latest_build=34, matching the installed version so the force-update dialog never appears.",
+     "default": true,
+     "versions": [
+      "com.storywise.storywise@1.0.3"
+     ]
+    },
+    {
+     "name": "Bypass login",
+     "description": "Restores a signed-in user from an embedded assets/sw_cred.json (pre-formatted Firebase credential file) into SharedPreferences before FirebaseAuth initialises, so the constructor picks up the stored user. Falls back to anonymous sign-in (H3/h + zzacq.zza) if the asset is missing. Also short-circuits the Google sign-in provider flow (O5/p pswitch_5) to reuse the current user.",
+     "default": true,
+     "versions": [
+      "com.storywise.storywise@1.0.3"
+     ]
+    },
+    {
+     "name": "Unlock pass",
+     "description": "Unlocks paid content (Monthly Pass: lessons, tutor, reports) by forging pass-expiry and active fields in Firestore document maps the app reads. Also forces latest_version_name and android_latest_build to installed values when present in a Firestore doc, blocking the update prompt via the Firestore path.",
+     "default": true,
+     "versions": [
+      "com.storywise.storywise@1.0.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

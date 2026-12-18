@@ -1,0 +1,34 @@
+{
+ "package": "com.wave.aphelion",
+ "name": "Aphelion",
+ "bundles": [
+  {
+   "repo": "legendsciber/morphe-patches",
+   "url": "https://github.com/legendsciber/morphe-patches",
+   "stars": 22,
+   "updated": "2026-11-27",
+   "author": "legendsciber",
+   "description": "legendsciber's Patches - Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/legendsciber/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=legendsciber/morphe-patches",
+   "patches": [
+    {
+     "name": "Aphelion Ad-Free Hint Unlock",
+     "description": "Unlocks level hints instantly without watching an ad: the share gate's watch ad action grants the hint immediately, with no ad playback required, even offline.",
+     "default": true,
+     "versions": [
+      "com.wave.aphelion@0.5.8"
+     ]
+    },
+    {
+     "name": "Aphelion Installer Source Fix",
+     "description": "Spoofs the installer source as Google Play for every install-source check the game performs, so sideloaded installs pass and the forced Google Play Store redirect on launch is fixed.",
+     "default": true,
+     "versions": [
+      "com.wave.aphelion@0.5.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

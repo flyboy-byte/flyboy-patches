@@ -1,0 +1,38 @@
+{
+ "package": "com.metservice.kryten",
+ "name": "MetService",
+ "bundles": [
+  {
+   "repo": "windwanderer/morphe-patches",
+   "url": "https://github.com/windwanderer/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-16",
+   "author": "windwanderer",
+   "description": "Repo for creating and releasing custom Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/windwanderer/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=windwanderer/morphe-patches",
+   "patches": [
+    {
+     "name": "MetService Premium",
+     "description": "Enable ad-free state.",
+     "default": true,
+     "versions": [
+      "com.metservice.kryten@2.39.0",
+      "com.metservice.kryten@2.37.1",
+      "com.metservice.kryten@2.35.1"
+     ]
+    },
+    {
+     "name": "MetService Remove Splash Delay",
+     "description": "Remove the 2-second splash delay.",
+     "default": true,
+     "versions": [
+      "com.metservice.kryten@2.39.0",
+      "com.metservice.kryten@2.37.1",
+      "com.metservice.kryten@2.35.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "package": "com.pika.dynamicisland",
+ "name": "Pika Spot",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Disables PairIP license verification, VM checks, and repeated background checks.",
+     "default": true,
+     "versions": [
+      "com.pika.dynamicisland@1.5.2"
+     ]
+    },
+    {
+     "name": "Fix server connection",
+     "description": "Fixes the 'Can not connect to server' stop at 30% when the app opens. The app works out its login token from the original app signature, so a re-signed app gets rejected; this makes it use the original signature for that token. Needs the stock Pika! Spot 1.5.2 XAPK.",
+     "default": true,
+     "versions": [
+      "com.pika.dynamicisland@1.5.2"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Turns on the lifetime Life Member (SVIP) state: no ads and every animated theme is free, with no expiry. The VIP screen shows Level: SVIP and Status: life member. Needs the stock Pika! Spot 1.5.2 XAPK.",
+     "default": true,
+     "versions": [
+      "com.pika.dynamicisland@1.5.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

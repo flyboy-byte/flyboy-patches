@@ -1,0 +1,83 @@
+{
+ "package": "flar2.devcheck",
+ "name": "DevCheck",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide menu items",
+     "description": "Hides Manage subscription, Share and About from the main menu.",
+     "default": true,
+     "versions": [
+      "flar2.devcheck@6.63",
+      "flar2.devcheck@6.68"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the Pro tools, tests, themes and colors.",
+     "default": true,
+     "versions": [
+      "flar2.devcheck@6.63",
+      "flar2.devcheck@6.68"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Black AMOLED theme",
+     "description": "Makes the dark theme of every accent color truly black (windows, cards, toolbar, dialogs and Material 3 surfaces). The light theme is not changed.",
+     "default": true,
+     "options": [
+      {
+       "key": "devCheckPureBlackCards",
+       "title": "Pure black cards",
+       "description": "On: windows, cards and the toolbar are #000000 (only raised surfaces such as dialogs stay a hair lighter). Off: cards are a barely lighter black so their edges stay visible.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "flar2.devcheck@6.68"
+     ]
+    },
+    {
+     "name": "Hide menu items",
+     "description": "Hides Manage subscription, Share and About from the main menu.",
+     "default": true,
+     "versions": [
+      "flar2.devcheck@6.68"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the Pro tools, tests, themes and colors.",
+     "default": true,
+     "versions": [
+      "flar2.devcheck@6.68"
+     ]
+    }
+   ]
+  }
+ ]
+}

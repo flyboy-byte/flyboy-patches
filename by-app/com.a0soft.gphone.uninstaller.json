@@ -1,0 +1,42 @@
+{
+ "package": "com.a0soft.gphone.uninstaller",
+ "name": "App Usage",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables PairIP (com.pairip.licensecheck) verification: no install-source check, no Play licensing bind, no paywall/error dialog, no retry loop and no delayed process exit. Required for sideloaded or re-signed APKs, which PairIP would otherwise close after a few seconds.",
+     "default": true,
+     "versions": [
+      "com.a0soft.gphone.uninstaller@6.20"
+     ]
+    },
+    {
+     "name": "Spoof original signature",
+     "description": "Makes the app see the original developer certificate instead of the one used to re-sign the APK. Stops the ~2 second anti-tamper process kill (Process.killProcess + System.exit) scheduled from the window lifecycle, prevents the PRO flag from being reset to the free version, and restores the trusted paths used by widgets, export/backup and history queries.",
+     "default": true,
+     "versions": [
+      "com.a0soft.gphone.uninstaller@6.20"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the PRO entitlement: isPro returns true, the free-build/paywall gate returns false, the \"Upgrade to PRO\" dialog is disabled and the free-version master flag is never set at startup (which also removes the PRO-only placeholders and limits in the widget configuration, usage history, export and backup windows).",
+     "default": true,
+     "versions": [
+      "com.a0soft.gphone.uninstaller@6.20"
+     ]
+    }
+   ]
+  }
+ ]
+}

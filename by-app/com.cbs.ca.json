@@ -1,0 +1,124 @@
+{
+ "package": "com.cbs.ca",
+ "name": "Paramount+",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 37,
+   "updated": "2026-12-17",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Auto-skip intro (experimental)",
+     "description": "Automatically presses Skip Intro. Experimental and not yet confirmed on a device.",
+     "category": "Playback",
+     "preRelease": true,
+     "versions": [
+      "com.cbs.app@17.3.0",
+      "com.cbs.app@17.4.1",
+      "com.cbs.app@17.5.0",
+      "com.cbs.app@17.2.0",
+      "com.cbs.ca@17.5.0"
+     ]
+    },
+    {
+     "name": "Block analytics & tracking",
+     "description": "Stops the app's analytics, ad measurement, and marketing services.",
+     "category": "Privacy",
+     "preRelease": true,
+     "versions": [
+      "com.cbs.app@17.3.0",
+      "com.cbs.app@17.4.1",
+      "com.cbs.app@17.5.0",
+      "com.cbs.app@17.2.0",
+      "com.cbs.ca@17.5.0"
+     ]
+    },
+    {
+     "name": "Enable picture-in-picture",
+     "description": "Offers picture-in-picture for on-demand and live content on devices that support it.",
+     "default": true,
+     "category": "Playback",
+     "preRelease": true,
+     "versions": [
+      "com.cbs.app@17.3.0",
+      "com.cbs.app@17.4.1",
+      "com.cbs.app@17.5.0",
+      "com.cbs.app@17.2.0",
+      "com.cbs.ca@17.5.0"
+     ]
+    },
+    {
+     "name": "Force highest quality",
+     "description": "Plays the highest quality your device and plan allow, instead of lowering it to match the measured connection speed. Turn it off if videos buffer.",
+     "default": true,
+     "category": "Playback",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "serverLimits",
+       "title": "Remove the server's limits",
+       "description": "Experimental. Removes the resolution and bitrate limits that Paramount+ sets for each phone model, so titles can play above 1080p where your plan and screen allow.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.cbs.app@17.3.0",
+      "com.cbs.app@17.4.1",
+      "com.cbs.app@17.5.0",
+      "com.cbs.app@17.2.0",
+      "com.cbs.ca@17.5.0"
+     ]
+    },
+    {
+     "name": "Skip Are you still watching (experimental)",
+     "description": "Stops Paramount+ from asking whether you are still watching. Experimental and not yet confirmed on a device.",
+     "category": "Playback",
+     "preRelease": true,
+     "versions": [
+      "com.cbs.app@17.3.0",
+      "com.cbs.app@17.4.1",
+      "com.cbs.app@17.5.0",
+      "com.cbs.app@17.2.0",
+      "com.cbs.ca@17.5.0"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Removes pre-roll, mid-roll, and pause ads in on-demand videos.",
+     "default": true,
+     "category": "Ads",
+     "preRelease": true,
+     "versions": [
+      "com.cbs.app@17.3.0",
+      "com.cbs.app@17.4.1",
+      "com.cbs.app@17.5.0",
+      "com.cbs.app@17.2.0",
+      "com.cbs.ca@17.5.0"
+     ]
+    },
+    {
+     "name": "Skip launch video",
+     "description": "Opens the app with the static logo instead of the branded intro video.",
+     "default": true,
+     "category": "Playback",
+     "preRelease": true,
+     "versions": [
+      "com.cbs.app@17.3.0",
+      "com.cbs.app@17.4.1",
+      "com.cbs.app@17.5.0",
+      "com.cbs.app@17.2.0",
+      "com.cbs.ca@17.5.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

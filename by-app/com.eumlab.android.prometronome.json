@@ -1,0 +1,83 @@
+{
+ "package": "com.eumlab.android.prometronome",
+ "name": "Pro Metronome",
+ "bundles": [
+  {
+   "repo": "ihatenodejs/aidans-patches",
+   "url": "https://github.com/ihatenodejs/aidans-patches",
+   "stars": 16,
+   "updated": "2026-11-25",
+   "author": "ihatenodejs",
+   "description": "My Morphe patches and APK decompilation suite",
+   "changelogUrl": "https://raw.githubusercontent.com/ihatenodejs/aidans-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ihatenodejs/aidans-patches",
+   "patches": [
+    {
+     "name": "Remove Tracking",
+     "description": "Neutralizes Umeng Analytics, Facebook App Events, Advertising ID harvesting, device fingerprinting, Bolts measurement events, and Google DataTransport telemetry.",
+     "default": true,
+     "category": "Privacy",
+     "options": [
+      {
+       "key": "disableFacebookEvents",
+       "title": "Disable Facebook App Events",
+       "description": "Neutralizes Facebook SDK session logging, purchase tracking, and attribution identifiers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "zeroAdvertisingId",
+       "title": "Zero Advertising ID",
+       "description": "Spoofs the Google Play Advertising ID client to return an all-zero identifier and force limit-ad-tracking.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableTelemetry",
+       "title": "Disable Background Telemetry",
+       "description": "Neutralizes Bolts measurement events and Google DataTransport runtime schedulers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableUmengAnalytics",
+       "title": "Disable Umeng Analytics",
+       "description": "Neutralizes Umeng Analytics initialization, session/page lifecycle tracking, and error reporting.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "neutralizeDeviceFingerprint",
+       "title": "Neutralize Device Fingerprinting",
+       "description": "Replaces hardware-derived device and preset UUIDs with random identifiers and returns an empty device ID.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.eumlab.android.prometronome@1.14"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks all Pro features including polyrhythms, advanced subdivisions, visual beat modes, practice modes, and unlimited presets.",
+     "default": true,
+     "category": "Features",
+     "versions": [
+      "com.eumlab.android.prometronome@1.14"
+     ]
+    }
+   ]
+  }
+ ]
+}

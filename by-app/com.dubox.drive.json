@@ -1,0 +1,338 @@
+{
+ "package": "com.dubox.drive",
+ "name": "TeraBox",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Clone app",
+     "description": "Installs TeraBox as a separate app alongside the original, with its own account. Each copy needs a different clone number.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of this copy.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "com.dubox.drive.clone1",
+       "values": {
+        "Clone 1": "com.dubox.drive.clone1",
+        "Clone 2": "com.dubox.drive.clone2",
+        "Clone 3": "com.dubox.drive.clone3",
+        "Clone 4": "com.dubox.drive.clone4",
+        "Clone 5": "com.dubox.drive.clone5"
+       }
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown on the launcher, in recent apps and in Settings. Leave empty for TeraBox followed by the last part of the package name.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Download generated files",
+     "description": "Downloads files generated in TeraBox chat to the Downloads folder.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Fix Google login",
+     "description": "Restores signing in with a Google account.",
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Fix transfers over VPN",
+     "description": "Runs uploads, downloads and saves from shared links while a VPN is active.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes feed, banner and video ads, plus interstitial and app-open ads. Rewarded ads still play when requested from Benefits.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Hide consent form",
+     "description": "Hides the ad consent form shown at startup.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Hide home shortcuts",
+     "description": "Removes Trending and Short Drama from Home and More, and Translate where it appears. Options hide the Creative Generation tools, Signature, PDF Encryption and Add Watermark too.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideCreativeGeneration",
+       "title": "Hide Creative Generation",
+       "description": "Hides Creative Generation from the home screen and the More screen.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTranslate",
+       "title": "Hide Translate",
+       "description": "Hides Translate from the home screen and the More screen.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideSignature",
+       "title": "Hide Signature",
+       "description": "Hides Signature from the home screen and the More screen.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hidePdfEncryption",
+       "title": "Hide PDF Encryption",
+       "description": "Hides PDF Encryption from the home screen and the More screen.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideAddWatermark",
+       "title": "Hide Add Watermark",
+       "description": "Hides Add Watermark from the home screen and the More screen.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideShortDrama",
+       "title": "Hide Short Drama",
+       "description": "Hides Short Drama from the home screen and the More screen.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideTrending",
+       "title": "Hide Trending",
+       "description": "Hides Trending from the home screen and the More screen.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Hide navigation buttons",
+     "description": "Removes Home, Tera AI or Discover from the bottom bar. Without Home, TeraBox opens on Files.",
+     "options": [
+      {
+       "key": "hideHome",
+       "title": "Hide Home",
+       "description": "Removes Home from the bottom bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTeraAi",
+       "title": "Hide Tera AI",
+       "description": "Removes Tera AI from the bottom bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideDiscover",
+       "title": "Hide Discover",
+       "description": "Removes Discover from the bottom bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Hide pending backup card",
+     "description": "Removes the pending backup card and the camera upload prompt from the top of the Transfer List.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Hide promotions",
+     "description": "Removes Premium and sale offers, plus prize and campaign cards, speed-up prompts, floating invites and coupon popups.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Hide video recommendations",
+     "description": "Removes recommendations below the player.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Remove recent panel",
+     "description": "Removes Recent, Starred and Offline from Home.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Show backup count",
+     "description": "Shows remaining files on Home and Photos, including paused backups.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Sort by original date",
+     "description": "Sorts and displays files by their original modification dates.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Start page",
+     "description": "Opens TeraBox on Home or Files.",
+     "default": true,
+     "options": [
+      {
+       "key": "startPage",
+       "title": "Start page",
+       "description": "The tab shown at launch until another is chosen in the patches menu.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "HOME",
+       "values": {
+        "Home": "HOME",
+        "Files": "FILES"
+       }
+      }
+     ],
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    },
+    {
+     "name": "Unlock Premium Plus",
+     "description": "Unlocks HD, 3x speed and uploads, with HD up to original quality. HD buffers faster over parallel connections.",
+     "default": true,
+     "versions": [
+      "com.dubox.drive@4.29.0",
+      "com.dubox.drive@4.30.0",
+      "com.dubox.drive@4.30.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 22,
+   "updated": "2026-12-18",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Bypass SSL pinning",
+     "description": "Bypasses certificate pinning and trusts user certificates for TLS inspection.",
+     "versions": [
+      "com.dubox.drive@4.30.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

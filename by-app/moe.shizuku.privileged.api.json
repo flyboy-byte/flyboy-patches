@@ -1,0 +1,26 @@
+{
+ "package": "moe.shizuku.privileged.api",
+ "name": "Shizuku",
+ "bundles": [
+  {
+   "repo": "yosarso/yosarso-patches",
+   "url": "https://codeberg.org/yosarso/yosarso-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "yosarso",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/yosarso/yosarso-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=yosarso/yosarso-patches",
+   "patches": [
+    {
+     "name": "Fix Android 17 app discovery",
+     "description": "Restores package and user enumeration on Android 17.",
+     "default": true,
+     "versions": [
+      "moe.shizuku.privileged.api@13.6.0.r1086.2650830c"
+     ]
+    }
+   ]
+  }
+ ]
+}

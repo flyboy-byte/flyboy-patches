@@ -1,0 +1,50 @@
+{
+ "package": "co.steezy.app",
+ "name": "STEEZY",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops RudderStack, Branch, Firebase Sessions and Crashlytics from collecting usage data.",
+     "default": true,
+     "versions": [
+      "co.steezy.app@5.23.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "co.steezy.app@5.23.0"
+     ]
+    },
+    {
+     "name": "Hide upgrade promotions",
+     "description": "Skips the subscription offer shown after sign-up.",
+     "default": true,
+     "versions": [
+      "co.steezy.app@5.23.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks all classes and programs. Requires a STEEZY account.",
+     "default": true,
+     "versions": [
+      "co.steezy.app@5.23.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

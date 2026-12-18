@@ -1,0 +1,33 @@
+{
+ "package": "org.monroeinstitute.expand",
+ "name": "Expand",
+ "bundles": [
+  {
+   "repo": "jaredcat/morphe-patches",
+   "url": "https://github.com/jaredcat/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-12",
+   "author": "jaredcat",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/jaredcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jaredcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Analytics",
+     "description": "Prevents Adjust and Firebase Analytics from collecting or sending analytics.",
+     "versions": [
+      "org.monroeinstitute.expand@2.5.0"
+     ]
+    },
+    {
+     "name": "Unlock Plus",
+     "description": "Unlocks Expand Plus without a subscription.",
+     "default": true,
+     "versions": [
+      "org.monroeinstitute.expand@2.5.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "package": "com.mubi",
+ "name": "MUBI",
+ "bundles": [
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 38,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Allow screenshots & screen recording",
+     "description": "Removes FLAG_SECURE and secure-surface flags from MUBI's players, so screenshots, screen recording and screen mirroring work. DRM-protected video may still render black on some devices.",
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Block analytics & tracking",
+     "description": "No-ops Braze, Firebase Analytics, AppsFlyer, Adjust, Facebook App Events and Segment logging in MUBI. Push notifications and account features keep working.",
+     "default": true,
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Block upgrade & sale deep links",
+     "description": "Makes MUBI's upgrade screen non-exported and disables the upgrade-yearly / blackfriday / flash-sale deep links. Playback and entitlements are unchanged.",
+     "default": true,
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Bypass forced update",
+     "description": "Neutralizes Play Core's update-availability checks so MUBI does not block startup on a newer version. Running an outdated build may break playback.",
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs MUBI beside the official app by changing the package, permission names, provider authorities and launcher label. Play Billing, Cast and Google sign-in may not work on the clone.",
+     "options": [
+      {
+       "key": "mubiPackageName",
+       "title": "Package name",
+       "description": "Package name for the cloned MUBI app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.mubi",
+       "values": null
+      },
+      {
+       "key": "mubiAppName",
+       "title": "App name",
+       "description": "Launcher name for the cloned MUBI app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "MUBI Proteus",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Disable autoplay previews",
+     "description": "Stops MUBI's home/browse screens from autoplaying muted trailers and previews. Opening a title still plays normally.",
+     "default": true,
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Enable picture-in-picture",
+     "description": "Adds PiP support to MUBI's phone/tablet player: playback continues in a floating window when you press Home.",
+     "default": true,
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Force TV (leanback) UI",
+     "description": "Makes MUBI believe the device is a television, so Android TV boxes that misreport their form factor open the leanback UI. Do not enable on phones.",
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Force highest video quality",
+     "description": "Reports a 1 Gbps connection to ExoPlayer/Media3 so MUBI picks the highest available rendition instead of downshifting. May increase data use and buffering on slow connections; server-side caps still apply.",
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Packaging toolkit (signature, install source, MicroG)",
+     "description": "Applies the shared signature, install-source and GmsCore/MicroG patches to MUBI in one step. Does not bypass Play Integrity or fix Play Billing.",
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Prefer external browser over Custom Tabs",
+     "description": "Removes MUBI's Custom Tabs service query so browser links can fall back to the normal external browser. No effect if MUBI launches Custom Tabs directly.",
+     "default": true,
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Remove promo cards & upsell banners",
+     "description": "Disables Braze Content Cards, the Braze feed and card refreshes in MUBI. Push notifications and the app's own screens are untouched.",
+     "default": true,
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Skip TV confirmation dialog",
+     "description": "Closes MUBI's Android TV confirmation screen before it draws. Only useful on TV devices; a flow waiting on a dialog result may stall.",
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Skip pre-roll promos",
+     "description": "Disables MUBI's app-side pre-roll gate when it is a boolean check. Pre-roll injected by the server or embedded in the stream is unaffected.",
+     "default": true,
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Spoof Widevine level for MUBI",
+     "description": "Reports L1 / HDCP 2.2 to MUBI's local DRM checks. Server-side licensing still decides the resolution, so HD may remain unavailable.",
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    },
+    {
+     "name": "Suppress subscription paywall",
+     "description": "Closes MUBI's upgrade screen immediately instead of showing it. Does not unlock playback or grant a subscription; only hides the upsell screen.",
+     "versions": [
+      "com.mubi@100.0",
+      "com.mubi@99.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

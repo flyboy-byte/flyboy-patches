@@ -1,0 +1,42 @@
+{
+ "package": "com.dreamplug.androidapp",
+ "name": "CRED",
+ "bundles": [
+  {
+   "repo": "WZSE/aapam-patches",
+   "url": "https://github.com/WZSE/aapam-patches",
+   "stars": 11,
+   "updated": "2026-12-17",
+   "author": "WZSE",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WZSE/aapam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WZSE/aapam-patches",
+   "patches": [
+    {
+     "name": "Disable CRED Protect",
+     "description": "Suppresses CRED Protect consent prompts before they open, forces CP consent shown status to true, strips card CP nudge banners, and blocks gmail.readonly OAuth with clean cancellation callbacks.",
+     "versions": [
+      "com.dreamplug.androidapp@6.2.1.214",
+      "com.dreamplug.androidapp@6.1.9.205",
+      "com.dreamplug.androidapp@6.1.6.170",
+      "com.dreamplug.androidapp@6.1.4.157",
+      "com.dreamplug.androidapp@6.1.2.144",
+      "com.dreamplug.androidapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Spying & Security Checks",
+     "description": "Removes other app querying & root checks, for NFC support check the our readme file.",
+     "versions": [
+      "com.dreamplug.androidapp@6.2.1.214",
+      "com.dreamplug.androidapp@6.1.9.205",
+      "com.dreamplug.androidapp@6.1.6.170",
+      "com.dreamplug.androidapp@6.1.4.157",
+      "com.dreamplug.androidapp@6.1.2.144",
+      "com.dreamplug.androidapp@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

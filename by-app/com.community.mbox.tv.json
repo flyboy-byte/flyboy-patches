@@ -1,0 +1,129 @@
+{
+ "package": "com.community.mbox.tv",
+ "name": "MovieBox TV",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Custom skip length",
+     "description": "Adds skip lengths from 10 seconds to 10 minutes to the player's speed settings.",
+     "default": true,
+     "versions": [
+      "com.community.mbox.tv@1.2.3.1113.03"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Removes update prompts and forced updates.",
+     "default": true,
+     "versions": [
+      "com.community.mbox.tv@1.2.3.1113.03"
+     ]
+    },
+    {
+     "name": "Fix quality selection",
+     "description": "Makes the quality choices in the player switch the stream to 480p, 720p or 1080p.",
+     "default": true,
+     "versions": [
+      "com.community.mbox.tv@1.2.3.1113.03"
+     ]
+    },
+    {
+     "name": "Prefer highest resolution",
+     "description": "Starts videos at the highest available quality until you pick one in the player.",
+     "default": true,
+     "versions": [
+      "com.community.mbox.tv@1.2.3.1113.03"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ads.",
+     "default": true,
+     "versions": [
+      "com.community.mbox.tv@1.2.3.1113.03"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks full-length playback and VIP titles, and removes region blocks.",
+     "default": true,
+     "versions": [
+      "com.community.mbox.tv@1.2.3.1113.03"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Custom seek step",
+     "description": "Lets you choose how far the player skips when seeking, from the player settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "seekStepSeconds",
+       "title": "Default seek step (seconds)",
+       "description": "Used until a step is chosen in the player settings panel. Default 300 (5 minutes), allowed 1-3600.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 300,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.community.mbox.tv@1.2.3.1113.03"
+     ]
+    },
+    {
+     "name": "Disable forced update",
+     "description": "Hides the blocking update dialog and the update prompt.",
+     "default": true,
+     "versions": [
+      "com.community.mbox.tv@1.2.3.1113.03"
+     ]
+    },
+    {
+     "name": "Prefer highest resolution",
+     "description": "Starts videos at the highest available quality instead of 480p.",
+     "default": true,
+     "versions": [
+      "com.community.mbox.tv@1.2.3.1113.03"
+     ]
+    },
+    {
+     "name": "Serve requested resolution",
+     "description": "Makes quality selection work: 480p, 720p, 1080p and 4K actually switch to that resolution.",
+     "default": true,
+     "versions": [
+      "com.community.mbox.tv@1.2.3.1113.03"
+     ]
+    },
+    {
+     "name": "Unlock VIP",
+     "description": "Unlocks VIP-only content and removes region restrictions.",
+     "default": true,
+     "versions": [
+      "com.community.mbox.tv@1.2.3.1113.03"
+     ]
+    }
+   ]
+  }
+ ]
+}

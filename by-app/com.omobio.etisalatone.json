@@ -1,0 +1,73 @@
+{
+ "package": "com.omobio.etisalatone",
+ "name": "Hutch App",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 8,
+   "updated": "2026-12-05",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Disable SSL pinning",
+     "description": "Unpins the react-native-ssl-pinning OkHttp client so HTTPS traffic can be intercepted, and trusts user-installed CAs (targetSdk 35). Normal TLS validation stays intact.",
+     "category": "Security",
+     "versions": [
+      "com.omobio.etisalatone@4.4.1"
+     ]
+    },
+    {
+     "name": "Disable security checks",
+     "description": "Stops Hutch from refusing to run on rooted, adb-enabled, developer-options or emulator devices. The device-integrity probes (jail-monkey + react-native-device-info) all answer \"clean\".",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "com.omobio.etisalatone@4.4.1"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Disables Google Analytics for Firebase collection (the app's only third-party analytics) and removes the advertising-ID permissions. Push notifications keep working.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.omobio.etisalatone@4.4.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Blocks Hutch's server-driven ads (the home banner carousel and the popup banner) by breaking their API routes in the Hermes bundle, so ad data is never fetched and the ad components render nothing. Hutch bundles no ad SDK; this covers the app's own ad delivery.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.omobio.etisalatone@4.4.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "jzl1/morphe-patches",
+   "url": "https://github.com/jzl1/morphe-patches",
+   "stars": 5,
+   "updated": "2026-11-12",
+   "author": "jzl1",
+   "description": "Patches for some apps I use myself.",
+   "changelogUrl": "https://raw.githubusercontent.com/jzl1/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jzl1/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove environment checks",
+     "description": "Forces every JailMonkey / RootBeer / device-info device-trust check to false (root, developer options, USB debugging, emulator, hook frameworks, debugger, mock location, external storage) and disables the force-quit used by the refusal dialog.",
+     "default": true,
+     "versions": [
+      "com.omobio.etisalatone@4.4.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

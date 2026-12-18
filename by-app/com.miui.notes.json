@@ -1,0 +1,94 @@
+{
+ "package": "com.miui.notes",
+ "name": "Xiaomi Notes",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 459,
+   "updated": "2026-11-30",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable non-HyperOS ROM support",
+     "description": "Makes Xiaomi Notes installable and usable on non-Xiaomi ROMs.",
+     "default": true,
+     "versions": [
+      "com.miui.notes@3.2.7.9"
+     ]
+    },
+    {
+     "name": "Import MIUI backup",
+     "description": "Adds Import MIUI backup to Settings, for notes from a Xiaomi phone's local backup.",
+     "default": true,
+     "versions": [
+      "com.miui.notes@3.2.7.9"
+     ]
+    },
+    {
+     "name": "Import from Xiaomi Cloud",
+     "description": "Copies your notes from Xiaomi Cloud (i.mi.com) into the app.",
+     "default": true,
+     "versions": [
+      "com.miui.notes@3.2.7.9"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Install alongside original (com.miui.notes.morphe)",
+     "description": "Installs it as a separate cloned app (package com.miui.notes.morphe) so it can sit alongside the original Xiaomi Notes.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Cloned package name",
+       "description": "Must match the package name you used when cloning (e.g., com.miui.notes.morphe).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.miui.notes.morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.miui.notes@3.3.2.3"
+     ]
+    },
+    {
+     "name": "Non-MIUI support",
+     "description": "Lets Xiaomi Notes install and run on non-Xiaomi phones by including the missing Xiaomi system pieces it expects.",
+     "default": true,
+     "versions": [
+      "com.miui.notes@3.3.2.3"
+     ]
+    },
+    {
+     "name": "Xiaomi account login",
+     "description": "Experimental. Adds an in-app Xiaomi account login so the app can sign in to Xiaomi services. Cloud sync is not included.",
+     "versions": [
+      "com.miui.notes@3.3.2.3"
+     ]
+    },
+    {
+     "name": "Xiaomi cloud sync",
+     "description": "Experimental. Turns on Xiaomi Cloud notes sync outside MIUI: adds a Xiaomi Cloud screen (sign in, auto sync, sync now) behind the app's cloud entry. Requires \"Xiaomi account login\". It syncs against your real account, so try a secondary account first.",
+     "versions": [
+      "com.miui.notes@3.3.2.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

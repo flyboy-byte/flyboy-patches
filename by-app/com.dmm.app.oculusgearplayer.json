@@ -1,0 +1,26 @@
+{
+ "package": "com.dmm.app.oculusgearplayer",
+ "name": "DMM VR動画プレイヤー",
+ "bundles": [
+  {
+   "repo": "lchanc3/morphe-patches",
+   "url": "https://github.com/lchanc3/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-04",
+   "author": "lchanc3",
+   "description": "Personal Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/lchanc3/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=lchanc3/morphe-patches",
+   "patches": [
+    {
+     "name": "Hand tracking",
+     "description": "Lets you use the app with your hands instead of the Quest controllers. The ray comes from the hand you last pinched with, and a pinch of thumb and index finger is a click, like the trigger.",
+     "default": true,
+     "versions": [
+      "com.dmm.app.oculusgearplayer@9.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "package": "com.shvagerfm.bestronger",
+ "name": "Home workouts BeStronger",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock BeStronger Pro",
+     "description": "Unlocks BeStronger Pro by injecting an active `BeStronger Pro` RevenueCat entitlement into the `CustomerInfo` map the React Native bridge already builds, and by no-opping the legacy purchase sync that can fail on a re-signed build. RevenueCat's native paywall UI and the account's real server-side entitlement are left untouched.",
+     "default": true,
+     "versions": [
+      "com.shvagerfm.bestronger@7.6.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "package": "video.downloader.videodownloader",
+ "name": "Video Downloader",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Video Downloader Disable downloader from download menu",
+     "description": "Stops this app offering itself in Android's 'Download file with' list for web downloads.",
+     "versions": [
+      "video.downloader.videodownloader@2.7.9"
+     ]
+    },
+    {
+     "name": "Video Downloader Popup blocker",
+     "description": "Blocks popups and popunder redirects in the in-app browser with Allow / Block / Always Block prompts. Adds \"Manage popup rules\" as the last item of the 3-dot menu.",
+     "versions": [
+      "video.downloader.videodownloader@2.7.9"
+     ]
+    },
+    {
+     "name": "Video Downloader Remove Ads",
+     "description": "Stops the app from requesting and showing banner ads.",
+     "default": true,
+     "versions": [
+      "video.downloader.videodownloader@2.7.9"
+     ]
+    },
+    {
+     "name": "Video Downloader Remove from default browser list",
+     "description": "Stops this app appearing in Android's default-browser / 'open with' list for web links.",
+     "versions": [
+      "video.downloader.videodownloader@2.7.9"
+     ]
+    },
+    {
+     "name": "Video Downloader Skip splash screen",
+     "description": "Skips the splash screen so the app opens directly to the main screen.",
+     "versions": [
+      "video.downloader.videodownloader@2.7.9"
+     ]
+    },
+    {
+     "name": "Video Downloader Unlock Premium",
+     "description": "Marks the app as having the Remove Ads purchase: no ads, no \"Remove Ads\" menu items and no watch-a-video-to-unlock prompts.",
+     "default": true,
+     "versions": [
+      "video.downloader.videodownloader@2.7.9"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 9,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Disable downloader from download menu",
+     "description": "Removes the http/https <data> entries from BrowserDownloaderActivity's so the app stops offering itself in the system \"Download file with\" chooser for ordinary web downloads.",
+     "versions": []
+    },
+    {
+     "name": "Fix HLS seek playback",
+     "description": "Remuxes classic MPEG-TS HLS downloads to MP4 so seeking in players has no dark frames, and runs the conversion when the download finishes even if the app is minimized.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Popup blocker",
+     "description": "Blocks popups and popunder redirects with Allow / Block / Always Block prompts. Adds \"Manage popup rules\" as the last item of the 3-dot menu.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove from default browser list",
+     "description": "Removes http/https <data> entries from MainTabsActivity's so the app stops appearing as a candidate in the system's default browser / \"open with\" chooser.",
+     "versions": []
+    },
+    {
+     "name": "Skip splash screen",
+     "description": "Skips splash screen so the app opens directly to the main screen.",
+     "versions": []
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Signature verification is spoofed automatically if this patch is selected the purchase check passes.",
+     "default": true,
+     "versions": [
+      "video.downloader.videodownloader@2.7.8"
+     ]
+    },
+    {
+     "name": "Use Your Own Host File For Stronger AdBlock",
+     "description": "Replaces res/raw/hosts.txt with a text/host file you select.",
+     "options": [
+      {
+       "key": "hostsFile",
+       "title": "Host file",
+       "description": "Text/host file that replaces the built-in res/raw/hosts.txt.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "package": "com.syncme.syncmeapp",
+ "name": "Sync.ME",
+ "bundles": [
+  {
+   "repo": "SledgeSune/morphe-patches",
+   "url": "https://github.com/SledgeSune/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-06",
+   "author": "SledgeSune",
+   "description": "Personal Morphe patches. Made by AI (Claude), not me. Personal use only.",
+   "changelogUrl": "https://raw.githubusercontent.com/SledgeSune/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=SledgeSune/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops usage analytics from being sent to Firebase, Mixpanel, Singular and Facebook.",
+     "default": true,
+     "versions": [
+      "com.syncme.syncmeapp@4.71.2.1",
+      "com.syncme.syncmeapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes all ads (banners, native, interstitial and app-open ads), the same way the \"No Ads\" purchase does. Other Premium features stay locked.",
+     "default": true,
+     "versions": [
+      "com.syncme.syncmeapp@4.71.2.1",
+      "com.syncme.syncmeapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide upgrade prompts",
+     "description": "Skips the \"Go Pro\" screen after sign-up and hides Premium sales banners, the Premium sheet after SMS, Premium promo notifications and upgrade banners in the call history.",
+     "default": true,
+     "versions": [
+      "com.syncme.syncmeapp@4.71.2.1",
+      "com.syncme.syncmeapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep navigation bar",
+     "description": "Stops \"aggressive mode\" from hiding the phone's navigation bar.",
+     "default": true,
+     "versions": [
+      "com.syncme.syncmeapp@4.71.2.1",
+      "com.syncme.syncmeapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip app promotions",
+     "description": "Removes the \"free gift\" card after calls and banners promoting other apps.",
+     "default": true,
+     "versions": [
+      "com.syncme.syncmeapp@4.71.2.1",
+      "com.syncme.syncmeapp@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

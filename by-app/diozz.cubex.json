@@ -1,0 +1,28 @@
+{
+ "package": "diozz.cubex",
+ "name": "CubeX Solver",
+ "bundles": [
+  {
+   "repo": "MiguelNinja19/miguel-morphe-patches",
+   "url": "https://github.com/MiguelNinja19/miguel-morphe-patches",
+   "stars": 38,
+   "updated": "2026-12-05",
+   "author": "MiguelNinja19",
+   "description": "🧩Patches for Morphe, made with AI",
+   "changelogUrl": "https://raw.githubusercontent.com/MiguelNinja19/miguel-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MiguelNinja19/miguel-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks all premium-gated features (Advanced Solver / Kociemba, custom color schemes, VIP support, no relaunch screens). Returns true from PremiumHelper.hasActivePurchase() so the entire app behaves as if a premium subscription is active.",
+     "default": true,
+     "versions": [
+      "diozz.cubex@4.1.1",
+      "diozz.cubex@4.1.0",
+      "diozz.cubex@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "package": "ru.iiec.jvdroid",
+ "name": "Jvdroid",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Adds an AMOLED option to Settings > Appearance > Editor theme (dark). Applies only while the Dark theme is active.",
+     "default": true,
+     "versions": [
+      "ru.iiec.cxxdroid@5.6_arm64",
+      "ru.iiec.cxxdroid@6.0_arm64",
+      "ru.iiec.cxxdroid@6.1_arm64",
+      "ru.iiec.jvdroid@2.8",
+      "ru.iiec.jvdroid@2.9",
+      "ru.iiec.pydroid3@8.6_arm64",
+      "ru.iiec.pydroid3@8.72_arm64"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics from collecting usage data.",
+     "default": true,
+     "versions": [
+      "ru.iiec.cxxdroid@5.6_arm64",
+      "ru.iiec.cxxdroid@6.0_arm64",
+      "ru.iiec.cxxdroid@6.1_arm64",
+      "ru.iiec.jvdroid@2.8",
+      "ru.iiec.jvdroid@2.9",
+      "ru.iiec.pydroid3@8.6_arm64",
+      "ru.iiec.pydroid3@8.72_arm64"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium and removes ads.",
+     "default": true,
+     "versions": [
+      "ru.iiec.cxxdroid@5.6_arm64",
+      "ru.iiec.cxxdroid@6.0_arm64",
+      "ru.iiec.cxxdroid@6.1_arm64",
+      "ru.iiec.jvdroid@2.8",
+      "ru.iiec.jvdroid@2.9",
+      "ru.iiec.pydroid3@8.6_arm64",
+      "ru.iiec.pydroid3@8.72_arm64"
+     ]
+    }
+   ]
+  }
+ ]
+}

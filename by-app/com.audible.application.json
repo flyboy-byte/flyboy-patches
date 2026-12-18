@@ -1,0 +1,38 @@
+{
+ "package": "com.audible.application",
+ "name": "Audible",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide membership upselling",
+     "description": "Hides the membership promotion on the Home screen and the free trial bottom sheet.",
+     "default": true,
+     "versions": [
+      "com.audible.application@26.43.17",
+      "com.audible.application@26.45.08",
+      "com.audible.application@26.49.03"
+     ]
+    },
+    {
+     "name": "Open Library on launch",
+     "description": "Opens the Library tab instead of Home on launch. Applies only while signed in.",
+     "default": true,
+     "versions": [
+      "com.audible.application@26.43.17",
+      "com.audible.application@26.45.08",
+      "com.audible.application@26.49.03"
+     ]
+    }
+   ]
+  }
+ ]
+}

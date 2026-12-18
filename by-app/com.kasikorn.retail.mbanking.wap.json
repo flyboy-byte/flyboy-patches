@@ -1,0 +1,26 @@
+{
+ "package": "com.kasikorn.retail.mbanking.wap",
+ "name": "K PLUS",
+ "bundles": [
+  {
+   "repo": "ak-a-ra/kplus-root-bypass",
+   "url": "https://github.com/ak-a-ra/kplus-root-bypass",
+   "stars": 5,
+   "updated": "2026-11-01",
+   "author": "ak-a-ra",
+   "description": "Morphe patch to bypass K PLUS (Kasikornbank) V-Key VGuard root/security detection",
+   "changelogUrl": "https://raw.githubusercontent.com/ak-a-ra/kplus-root-bypass/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ak-a-ra/kplus-root-bypass",
+   "patches": [
+    {
+     "name": "Bypass V-Key root/security detection",
+     "description": "Makes K PLUS report VGSecurityStatus.SAFE so V-Key does not block access.",
+     "default": true,
+     "versions": [
+      "com.kasikorn.retail.mbanking.wap@6.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

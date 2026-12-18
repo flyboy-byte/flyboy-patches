@@ -1,0 +1,26 @@
+{
+ "package": "us.zoom.videomeetings",
+ "name": "Zoom Workplace",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Allow all Android Auto hosts",
+     "description": "Allows Zoom's native meeting and phone interface on any compatible projection host, including DriveDeck, without checking the host package or signing certificate. Keeps the car service discoverable and the patched app working with a new APK signing certificate and unavailable car details.",
+     "default": true,
+     "versions": [
+      "us.zoom.videomeetings@7.2.1.43844"
+     ]
+    }
+   ]
+  }
+ ]
+}

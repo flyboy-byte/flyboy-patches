@@ -1,0 +1,57 @@
+{
+ "package": "fm.castbox.audiobook.radio.podcast",
+ "name": "Castbox",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "fm.castbox.audiobook.radio.podcast@11.27.0-261014339"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics, crash reporting and tracking.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "fm.castbox.audiobook.radio.podcast@11.27.0-261014339"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "SailHighSea/sailhighsea-patches",
+   "url": "https://github.com/SailHighSea/sailhighsea-patches",
+   "stars": 2,
+   "updated": "2026-11-22",
+   "author": "SailHighSea",
+   "description": "Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/SailHighSea/sailhighsea-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=SailHighSea/sailhighsea-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes the banner and interstitial ads. Premium and purchases are not touched.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "fm.castbox.audiobook.radio.podcast@11.26.1-260915290",
+      "fm.castbox.audiobook.radio.podcast@11.24.0-260114369"
+     ]
+    }
+   ]
+  }
+ ]
+}

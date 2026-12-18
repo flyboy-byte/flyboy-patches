@@ -1,0 +1,163 @@
+{
+ "package": "com.google.android.apps.bard",
+ "name": "Gemini",
+ "bundles": [
+  {
+   "repo": "ryuya0124/gemini-microg-patches",
+   "url": "https://github.com/ryuya0124/gemini-microg-patches",
+   "stars": 26,
+   "updated": "2026-12-16",
+   "author": "ryuya0124",
+   "description": "Morphe patches for Gemini with microG and Samsung Secure Folder support",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=ryuya0124/gemini-microg-patches",
+   "patches": [
+    {
+     "name": "Automatic Clone Setup",
+     "description": "Automatically creates the fixed .morphe clone and isolates its permissions and providers. No official Clone app or Expert mode configuration is required.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.76.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.78.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.78.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.80.18.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.80.18.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.80.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.apps.bard@1.0.958859967",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.1029085851"
+     ]
+    },
+    {
+     "name": "Compatible Play Store Update Blocking",
+     "description": "Keeps Google and Gemini version checks working when Disable Play Store updates is also selected.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.76.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.78.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.78.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.80.18.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.80.18.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.80.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.apps.bard@1.0.958859967",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.1029085851"
+     ]
+    },
+    {
+     "name": "Gemini Redirect to Cloned Google App",
+     "description": "Gemini アプリからの連携先 Google アプリをクローン版（com.google.android.googlequicksearchbox.morphe）へリダイレクトします。",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.bard@1.0.958859967",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.1029085851"
+     ]
+    },
+    {
+     "name": "Gemini Standalone Support",
+     "description": "Geminiのsplit APK制約を除去します。Gemini本体機能には別途クローン版Googleアプリが必要です。",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.bard@1.0.958859967",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.1029085851"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Johannes7k75/gemini-work-profile-patches",
+   "url": "https://github.com/Johannes7k75/gemini-work-profile-patches",
+   "stars": 2,
+   "updated": "2026-11-10",
+   "author": "Johannes7k75",
+   "description": "Run the Gemini app inside Android work profiles (Shelter, Island, Secure Folder) with microG — Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Johannes7k75/gemini-work-profile-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Johannes7k75/gemini-work-profile-patches",
+   "patches": [
+    {
+     "name": "Open cloned Google app",
+     "description": "Installs Gemini as a separate clone that opens the patched Google app (patch the Google app with this bundle too).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.bard@any (experimental)",
+      "com.google.android.apps.bard@1.0.995038376"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "2u1jun/gemini-microg-patches",
+   "url": "https://github.com/2u1jun/gemini-microg-patches",
+   "stars": 1,
+   "updated": "2026-12-09",
+   "author": "2u1jun",
+   "description": "Gemini microG, Work Profile, and latest UI/media Morphe patches for Google 17.76.14+",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=2u1jun/gemini-microg-patches",
+   "patches": [
+    {
+     "name": "Automatic Clone Setup",
+     "description": "[DISCONTINUED - No longer updated] Automatically creates the fixed .morphe clone and isolates its permissions and providers. No official Clone app or Expert mode configuration is required.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64",
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.958859967"
+     ]
+    },
+    {
+     "name": "Compatible Play Store Update Blocking",
+     "description": "[DISCONTINUED - No longer updated] Keeps Google and Gemini version checks working when Disable Play Store updates is also selected.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64",
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.958859967"
+     ]
+    },
+    {
+     "name": "Gemini Standalone Support",
+     "description": "[DISCONTINUED - No longer updated] Removes split APK restrictions from Gemini launcher. A patched cloned Google app is still required.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.958859967"
+     ]
+    },
+    {
+     "name": "Gemini Redirect to Cloned Google App",
+     "description": "[DISCONTINUED - No longer updated] Redirects Gemini launcher references to the cloned Google app (com.google.android.googlequicksearchbox.morphe).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.958859967"
+     ]
+    }
+   ]
+  }
+ ]
+}

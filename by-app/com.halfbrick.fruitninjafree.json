@@ -1,0 +1,35 @@
+{
+ "package": "com.halfbrick.fruitninjafree",
+ "name": "Fruit Ninja (Free)",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Free IAP",
+     "description": "Everything in the shop is free. Tap \"Buy\" on any item — remove ads, coin packs, or anything else — and you get it right away. No Google Play payment window opens and you are never charged. If something goes wrong you will just see a \"purchase failed\" message; the game keeps working as normal.",
+     "default": true,
+     "versions": [
+      "com.halfbrick.fruitninjafree@3.98.4"
+     ]
+    },
+    {
+     "name": "Free Ad Rewards",
+     "description": "The \"watch a video\" reward offers give you the reward straight away. Tap one and you get it immediately — no video plays and you no longer need an ad to be available, so the Stash ad cards work even with ad blocking or offline.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.halfbrick.fruitninjafree@3.98.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

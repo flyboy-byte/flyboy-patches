@@ -1,0 +1,34 @@
+{
+ "package": "com.devplank.rastreiocorreios",
+ "name": "Rastreador Correios (Rastreio Black)",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes all ad types and stops the ad service from starting. Requires \"Unlock premium\".",
+     "default": true,
+     "versions": [
+      "com.devplank.rastreiocorreios@1.8.21"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Marks the Remove Ads purchase as owned and hides the purchase offer.",
+     "default": true,
+     "versions": [
+      "com.devplank.rastreiocorreios@1.8.21"
+     ]
+    }
+   ]
+  }
+ ]
+}

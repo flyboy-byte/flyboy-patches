@@ -1,0 +1,481 @@
+{
+ "package": "com.tinder",
+ "name": "Tinder",
+ "bundles": [
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 103,
+   "updated": "2026-12-18",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Tinder Command Hub & Declutter Suite",
+     "description": "Adds the flush native 'k4z3x0r Setting' entry inside Tinder Settings (floating pill default OFF), launcher shortcut, and live declutter controls to hide promoted cards, upsells, and algorithmic clutter.",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Consent Prompt & WebView Preconnect Guard",
+     "description": "Automatically skips repetitive CMP/TCF consent prompts and blocks background ad-SDK WebView preconnect and CustomTabs warmup.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Custom App Label & Update Lock",
+     "description": "Customizes the home screen display name and locks android:versionCode to 2147483647 so Google Play Store does not overwrite your patched build.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Distance First, Quick Block & Rewind Studio",
+     "description": "Pins profile distance first on cards, adds a one-tap Quick Block User button on profiles, and keeps the gamepad Rewind button unlocked and active.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Dual-Unit Distance & Full Bio Reader",
+     "description": "Displays inline dual-unit distances (miles <-> kilometers) on profile cards, expands truncated bios with long-press quick-copy, and strips referral tracking tokens from shared profile links.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Media, Browser & Power Tools",
+     "description": "Hooks in-app browser/media helpers and unlocks live power-user workflows inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder OLED Display & Hardware Studio",
+     "description": "Enables live OLED Pure Black Canvas, Bedtime Warm Dimmer, 120Hz High Refresh Rate, Keep Screen Awake, and ergonomics controls inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Paywall Flow & Dynamic Sheet Blocker",
+     "description": "Blocks forced subscription paywall flows, dynamic server-driven paywall sheets, and headless purchase upsell activities.",
+     "default": true,
+     "category": "01 · Ad-Free & Declutter",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Privacy, Telemetry & Ad Shield",
+     "description": "Hooks native telemetry/ad SDKs and privacy guards, plus live switches in k4z3x0r Setting for link sanitization, anti-phishing, biometric app lock, Recents FLAG_SECURE veil, and flip-to-hide panic shield.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Rewarded Video & Ads-Bouncer Silencer",
+     "description": "Silences Ads-Bouncer rewarded-video paywalls, Watch-an-Ad sheets, and rewarded video bottom-sheet modals.",
+     "default": true,
+     "category": "01 · Ad-Free & Declutter",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Side-by-Side Clone Package",
+     "description": "Renames the package and authorities so you can install a second independent Tinder instance beside the stock app.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Swipe, Super-Like & Boost Safety Guard",
+     "description": "Prevents accidental Super Like, paid Boost, Pass/Like gamepad mis-taps, and unintended Unmatch actions with non-blocking confirmation dialogs plus Sentry rage-shake silencing.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Swipe-Stack & Curated Ad Remover",
+     "description": "Removes sponsored ad cards from both the main swipe stack and curated Explore card stacks, plus sponsored message ad activities.",
+     "default": true,
+     "category": "01 · Ad-Free & Declutter",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    },
+    {
+     "name": "Tinder Upsell Modals, Offer Pills & Banners Remover",
+     "description": "Removes Boost & Primetime Boost upsells, Likes You Gold / MyLikes / Platinum Likes modals, Secret Admirer dialogs, floating offer pills, and plan banners.",
+     "default": true,
+     "category": "01 · Ad-Free & Declutter",
+     "versions": [
+      "com.tinder@17.47.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Tinder AMOLED Theme",
+     "description": "Turns the dark theme backgrounds (main surface, cards, sheets, menus and profile screens) pure black.",
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Block User Button",
+     "description": "Replaces the swipe screen's First Impression button with Tinder's block-user flow.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Chat Privacy",
+     "description": "Stops sending typing indicators (1:1 and room chats). Read receipts are derived server-side when a chat is opened, so they cannot be suppressed client-side.",
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Clean Shares",
+     "description": "Strips tracking parameters from shared profile links and disables screenshot detection (the prompt that offers to share the profile after a screenshot).",
+     "default": true,
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Disable Consent Prompt",
+     "description": "Suppresses Tinder's in-house privacy/consent (TCF) pop-up. No consent is granted.",
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Disable Paywall Flow",
+     "description": "Short-circuits Tinder's central paywall launcher so no paywall screen opens. Also blocks upgrade screens you open yourself.",
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Disable Watch-an-Ad Sheet",
+     "description": "Hides the \"watch an ad\" bottom sheets shown when you are out of likes or rewinds.",
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Disable WebView Preconnect",
+     "description": "Prevents a startup crash on some devices caused by the Google Ads component.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Distance First",
+     "description": "Shows profile distance before Bio and Interests.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Glass UI",
+     "description": "Frosted-glass look for the main screen: floating pill tab bar, glass gamepad buttons and header controls.",
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Hide AI Features",
+     "description": "Hides Tinder's AI photo suggestions entry in the profile media picker.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Hide AI Features",
+     "description": "Hides Tinder's AI photo suggestions entry in the profile media picker.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Hide Premium Settings",
+     "description": "Removes the paid Settings entries (Get Super Likes, Get Boosts, Incognito, Passport Mode) and the Incognito option from Control My Visibility.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Mod Config",
+     "description": "Adds a MOD Config button at the top of My Preferences that opens the mod menu.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Pin Likes You Card",
+     "description": "Keeps the 'Likes you' card pinned at the top of your matches.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Remove Ads",
+     "description": "Removes the ads shown between profiles in the swipe deck.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Remove Offer Pill",
+     "description": "Removes the discount offer pill shown at the bottom of the swipe screen.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Remove Plan Banners",
+     "description": "Removes the Gold/Platinum/Plus self-promotion banners and cards (profile, settings, discovery preferences), the See All Likes button and the Gold paywall that opens when you scroll to the end of the Likes tab.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Remove Rate Prompt",
+     "description": "Removes the in-app review prompt that asks you to rate Tinder with stars on the Play Store.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Remove Upsell Dialogs",
+     "description": "Removes upsell pop-ups such as Boost, Primetime Boost, and Secret Admirer.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Remove Upsells",
+     "description": "Removes sponsored chat messages.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Show Liked Names",
+     "description": "Experimental: asks the Likes grid to render the unblurred name for every like. Real data only appears if the server sent it; photos may stay blurred.",
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Typing Read Proxy",
+     "description": "While the other person is typing, shows the sent-status marker on your outgoing messages and on the chat list, treating their typing as a read receipt.",
+     "versions": [
+      "com.tinder@17.44.0",
+      "com.tinder@17.46.1"
+     ]
+    },
+    {
+     "name": "Tinder Unlimited Rewind",
+     "description": "Lets you rewind without the limit or paywall check.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.46.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Kirby1997/morphe-patches",
+   "url": "https://github.com/Kirby1997/morphe-patches",
+   "stars": 5,
+   "updated": "2026-10-05",
+   "author": "Kirby1997",
+   "description": "A variety of morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Kirby1997/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Kirby1997/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Boost upsell",
+     "description": "Suppresses the standard Boost upsell popup (\"Get Tinder Plus / Gold / Platinum\" prompt that surfaces when out of Boosts).",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable Likes You Gold upsell modal",
+     "description": "Stops the \"pick one of the people who liked you\" Gold Home teaser from appearing, which also removes the crash that happened when selecting a face launched the Gold paywall.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable MyLikes upsell",
+     "description": "Suppresses the \"You've liked amazing people\" Tinder Platinum popup on the Likes Sent tab.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable Platinum Likes upsell",
+     "description": "Suppresses the \"Be Seen Faster / Upgrade Likes\" Tinder Platinum popup.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable Primetime Boost upsell",
+     "description": "Suppresses the Primetime Boost upsell popup.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable Secret Admirer upsell",
+     "description": "Suppresses the Secret Admirer (Gold) upsell popup.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable ads-bouncer rewarded-video paywall",
+     "description": "Suppresses the \"Watch an ad to keep swiping\" rewarded-video bottom sheet shown when out of likes.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable all Tinder paywalls & ads",
+     "description": "Single toggle that applies every safe Tinder ad/upsell patch at once (Boost, MyLikes, Platinum Likes, Primetime, Secret Admirer, headless purchase, Likes You Gold, rewarded video, ads-bouncer paywall, and both swipe-stack ad injectors). Default-off: enable this on its own instead of the individual patches, not alongside them. Excludes the purchase-breaking generic paywall patches.",
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable consent prompt",
+     "description": "Suppresses Tinder's in-house TCF consent popup (\"Privacy preference centre\") by taking CmpLifecycleObserver's existing no-prompt branch unconditionally. No consent is granted, so non-essential tracking stays unpermitted and the popup never appears.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable curated swipe-stack ads",
+     "description": "Stops Tinder inserting sponsored ad cards into curated card stacks (AdCuratedCardStackInjector.shouldInsertAdRec -> false).",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable dynamic paywall sheet",
+     "description": "Suppresses the generic server-driven paywall sheet (PaywallDialogFragment) that LaunchPaywallFlow renders for most upgrade prompts.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable headless purchase upsell",
+     "description": "Suppresses the headless-purchase confirmation upsell popup.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable main swipe-stack ads",
+     "description": "Stops Tinder inserting sponsored ad cards into the main swipe rec-stack (AdMainCardStackInjector.shouldInsertAdRec -> false).",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable paywall flow",
+     "description": "Short-circuits the central LaunchPaywallFlow entry. Suppresses every paywall routed through paywallflow but also disables legitimate purchase flows.",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    },
+    {
+     "name": "Disable rewarded-video modal",
+     "description": "Suppresses the standalone rewarded-video bottom sheet (e.g. \"watch an ad to get a Rewind\").",
+     "default": true,
+     "versions": [
+      "com.tinder@17.15.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

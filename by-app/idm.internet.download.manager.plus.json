@@ -1,0 +1,32 @@
+{
+ "package": "idm.internet.download.manager.plus",
+ "name": "1DM+",
+ "bundles": [
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 9,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Disable sale notification",
+     "description": "Disables server pushed sale notifications.",
+     "default": true,
+     "versions": [
+      "idm.internet.download.manager.plus@20.0"
+     ]
+    },
+    {
+     "name": "Rename 1DM to IDM",
+     "description": "Replaces 1DM+ with IDM+ and 1DM with IDM in app strings.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

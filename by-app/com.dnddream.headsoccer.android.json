@@ -1,0 +1,51 @@
+{
+ "package": "com.dnddream.headsoccer.android",
+ "name": "Head Soccer",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Free Ad Rewards",
+     "description": "Every \"watch ad\" reward is granted instantly — no ad appears, no \"failed to load advertisement\" popup, and nothing to wait for.",
+     "default": true,
+     "versions": [
+      "com.dnddream.headsoccer.android@7.1.12"
+     ]
+    },
+    {
+     "name": "Free Store",
+     "description": "Everything in the shop is free. Tap an item and you get it right away — points, characters and presents — with no Google Play payment screen and nothing charged.",
+     "default": true,
+     "versions": [
+      "com.dnddream.headsoccer.android@7.1.12"
+     ]
+    },
+    {
+     "name": "Unlock Collab Characters",
+     "description": "Characters that normally want Head Boxing, Boom Tank Showdown or Head Basketball installed are unlocked from the start — no other game, no Play Store, nothing to download.",
+     "default": true,
+     "versions": [
+      "com.dnddream.headsoccer.android@7.1.12"
+     ]
+    },
+    {
+     "name": "Remove Ads",
+     "description": "Ad buttons no longer load or play a video — no ad appears and no ad network request is made. Rewards are not granted.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.dnddream.headsoccer.android@8.0.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

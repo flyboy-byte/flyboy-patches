@@ -1,0 +1,152 @@
+{
+ "package": "com.Nanasaki.ftutter",
+ "name": "futatter",
+ "bundles": [
+  {
+   "repo": "rikunode/futatabi",
+   "url": "https://github.com/rikunode/futatabi",
+   "stars": 2,
+   "updated": "2026-12-07",
+   "author": "rikunode",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=rikunode/futatabi",
+   "patches": [
+    {
+     "name": "Append futatabi version to device info",
+     "description": "Append the applied bundle version to the stock device-info text.",
+     "default": true,
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    },
+    {
+     "name": "Board login button",
+     "description": "Replace the catalog Ad button with login on Aimoge and Mebuki only (ARM64).",
+     "default": true,
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Clone futatter for side-by-side installation. Default package suffix: .morphe. Cloning may not work on all devices.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Clone package name, or Default to append .morphe.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Default",
+       "values": null
+      },
+      {
+       "key": "updatePermissions",
+       "title": "Update permissions",
+       "description": "Avoid collisions of custom manifest permissions.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "updateProviders",
+       "title": "Update providers",
+       "description": "Avoid collisions of ContentProvider authorities.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    },
+    {
+     "name": "Compress video attachments",
+     "description": "Compress oversized MP4/WebM attachments on-device to the stock upload limit. Preserve the source; never auto-submit.",
+     "default": true,
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    },
+    {
+     "name": "Default dark mode",
+     "description": "Use dark mode when the theme is unset. Preserve saved choices and allow changing the theme in settings.",
+     "default": true,
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    },
+    {
+     "name": "Image NG (experimental)",
+     "description": "Enable this patch explicitly (OFF by default) / 要有効化。画像NG登録・管理をカタログとピックアップ・NG管理に追加。Android 10+, ARM64. Manual refresh may be required.",
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    },
+    {
+     "name": "Local board bridge",
+     "description": "Auto-register boards and run the local bridge with protected stock reading, replies and new threads (ARM64).",
+     "default": true,
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    },
+    {
+     "name": "Manage viewing cache",
+     "description": "Diagnose and safely trim known Flutter viewing cache files at cold start (1 GiB soft budget, Android 8+). Never clear settings or upload files.",
+     "default": true,
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    },
+    {
+     "name": "Restore launcher icon",
+     "description": "Restore missing adaptive launcher foreground densities from the official APK asset.",
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    },
+    {
+     "name": "Settings search",
+     "description": "Search the existing settings labels and navigate to their original category or row.",
+     "default": true,
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    },
+    {
+     "name": "Thumbnail attachment picker",
+     "description": "Select photos in an in-app thumbnail sheet. Videos and files use the original picker; permission denial falls back.",
+     "default": true,
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    },
+    {
+     "name": "futatabi branding",
+     "description": "Choose the futatabi or original launcher icon, retain futatabi branding, and tailor the settings and feedback entry. Optional.",
+     "default": true,
+     "options": [
+      {
+       "key": "useFutatabiLauncherIcon",
+       "title": "Use futatabi launcher icon",
+       "description": "ON: futatabi icon. OFF: original futatter launcher icon. Other branding stays unchanged.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.Nanasaki.ftutter@3.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

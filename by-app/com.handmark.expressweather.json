@@ -1,0 +1,98 @@
+{
+ "package": "com.handmark.expressweather",
+ "name": "1Weather",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops installs, sessions and in-app events from reaching AppsFlyer.",
+     "default": true,
+     "versions": [
+      "com.handmark.expressweather@13.1.0",
+      "com.handmark.expressweather@12.9.3"
+     ]
+    },
+    {
+     "name": "Hide Shorts",
+     "description": "Hides the 1Weather Shorts card from the Today screen.",
+     "default": true,
+     "versions": [
+      "com.handmark.expressweather@13.1.0",
+      "com.handmark.expressweather@12.9.3"
+     ]
+    },
+    {
+     "name": "Hide Skyla",
+     "description": "Hides the Skyla AI assistant, its prompts and the Summarize buttons.",
+     "default": true,
+     "versions": [
+      "com.handmark.expressweather@13.1.0",
+      "com.handmark.expressweather@12.9.3"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium and removes ads.",
+     "default": true,
+     "versions": [
+      "com.handmark.expressweather@13.1.0",
+      "com.handmark.expressweather@12.9.3"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 16,
+   "updated": "2026-12-12",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops AppsFlyer attribution, Google Analytics for Firebase, Crashlytics, MoEngage and the app's own DataStore/Swish analytics pipeline, skips Google's consent flow and dialog, and removes the advertising-ID and install-attribution permissions. Weather and push notifications keep working.",
+     "default": true,
+     "versions": [
+      "com.handmark.expressweather@13.2.0"
+     ]
+    },
+    {
+     "name": "Hide Shorts",
+     "description": "Hides the 1Weather Shorts card from the Today screen.",
+     "default": true,
+     "versions": [
+      "com.handmark.expressweather@13.2.0"
+     ]
+    },
+    {
+     "name": "Hide Skyla",
+     "description": "Hides the Skyla AI assistant, its prompts and the Summarize buttons.",
+     "default": true,
+     "versions": [
+      "com.handmark.expressweather@13.2.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium and removes ads.",
+     "default": true,
+     "versions": [
+      "com.handmark.expressweather@13.2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

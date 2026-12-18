@@ -1,0 +1,28 @@
+{
+ "package": "fyi.slot.konkr",
+ "name": "slot.",
+ "bundles": [
+  {
+   "repo": "saiyupunch/sai-patches",
+   "url": "https://github.com/saiyupunch/sai-patches",
+   "stars": 1,
+   "updated": "2026-11-07",
+   "author": "saiyupunch",
+   "description": "Repo template for creating and releasing custom Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/saiyupunch/sai-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=saiyupunch/sai-patches",
+   "patches": [
+    {
+     "name": "Android 11 support",
+     "description": "Lowers the minimum Android version from 12 (API 31) to 11 (API 30) so the app can be installed on Android 11.",
+     "default": true,
+     "versions": [
+      "fyi.slot.konkr@2.1.0",
+      "fyi.slot.konkr@2.0.0",
+      "fyi.slot.konkr@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

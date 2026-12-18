@@ -1,0 +1,544 @@
+{
+ "package": "com.kick.mobile",
+ "name": "KICK",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces the dark theme background with pure black. Disables over-the-air updates that would restore the original background.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "jordanwoodson/lurk-morphe-patches",
+   "url": "https://github.com/jordanwoodson/lurk-morphe-patches",
+   "stars": 61,
+   "updated": "2026-12-12",
+   "author": "jordanwoodson",
+   "description": "Privacy patches for Twitch, Kick and Rumble on Android, for Morphe: ad-free streams, no tracking, 7TV/BetterTTV/FrankerFaceZ emotes, background audio, sleep timer and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/jordanwoodson/lurk-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jordanwoodson/lurk-morphe-patches",
+   "patches": [
+    {
+     "name": "Background audio",
+     "description": "Keeps audio playing when you leave Kick and can turn off automatic picture-in-picture.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "Uses a black background in dark mode, with optional near-black cards and panels. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Block update prompts",
+     "description": "Hides optional and required app update prompts. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Chat filters",
+     "description": "Highlights mentions and words you choose. Hides messages by word or sender.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Chat search",
+     "description": "Filters messages in the current chat by word or username.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Chat text size",
+     "description": "Changes chat text size and the space between messages.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Chat timestamps",
+     "description": "Shows when each chat message was sent.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Clean share links",
+     "description": "Removes tracking tags from shared Kick links.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Choose a package name when patching to install a second copy with separate settings and sign-in.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "A unique package name for this install.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.kick.mobile.lurk",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Default video quality",
+     "description": "Caps automatic video quality, with a separate limit for mobile data. Disables over-the-air JavaScript updates.",
+     "options": [
+      {
+       "key": "quality",
+       "title": "Default quality ceiling",
+       "description": "Maximum height for automatic playback. Kick can choose a lower quality.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "1080",
+       "values": {
+        "1080p": "1080",
+        "720p": "720",
+        "480p": "480",
+        "360p": "360",
+        "240p": "240",
+        "160p": "160"
+       }
+      }
+     ],
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Blocks third-party analytics, player tracking and Google PAL requests. Device fingerprinting has a separate switch.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Disable autoplay",
+     "description": "Turns off feed previews by default. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Disable low latency",
+     "description": "Turns off low-latency playback to reduce buffering on weak connections.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Don't save searches",
+     "description": "Stops Kick from saving new searches on this device. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Fill screen",
+     "description": "Zooms video to fill the screen in landscape, cropping the edges.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Fix Back on Home",
+     "description": "Lets Android's Back button or gesture leave Kick from Home. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Fix chat replay",
+     "description": "Makes chat replay follow a recorded stream as it plays. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Guest chat",
+     "description": "Opens read-only guest chat while you stay signed in. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Hide Clips",
+     "description": "Hides Clips tabs and the popular clips row on channels. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Hide Home sections",
+     "description": "Hides the featured carousel, recommended streams or categories on Home. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Hide KICKs tipping",
+     "description": "Hides the gift shop, KICKs purchase button and tipping prompts. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Hide chat highlights",
+     "description": "Hides selected chat extras, including pins, polls, goals, gift notices and banners. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Hide mature content warning",
+     "description": "Dismisses the mature content prompt for signed-out viewers. Regional age checks still apply. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Hide rating prompt",
+     "description": "Stops Kick from asking you to rate the app. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Hide subscription upsells",
+     "description": "Hides Subscribe, Gift a Sub and gift subscription prompts. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Lurk icon",
+     "description": "Adds the Lurk launcher icon. Choose Lurk or the original icon in settings.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Lurk in account menu",
+     "description": "Adds a link to Lurk settings in the signed-in account menu. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Mute live ads",
+     "description": "Mutes and covers live ads when the player detects a break. Experimental.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Player gestures",
+     "description": "Swipe up or down in landscape to adjust brightness on the left and volume on the right.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Refresh stream",
+     "description": "Hold the video to reload a stream or resume a recording at the same spot.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Remove tracking permissions",
+     "description": "Removes advertising ID, ad attribution and install referrer permissions when patching.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Rename app",
+     "description": "Sets the name shown in the launcher and Android settings when you patch the app.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name to show.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Kick Lurk",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Show deleted messages",
+     "description": "Keeps moderated chat messages visible with labels for deletions, timeouts and bans.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Show exact counts",
+     "description": "Shows full viewer and follower counts.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Show video stats",
+     "description": "Shows bitrate, buffering, dropped frames and live delay over the video.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Skip VOD ad sessions",
+     "description": "Plays recorded streams from their original video URL. Experimental. Disables over-the-air JavaScript updates.",
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Skip interval",
+     "description": "Sets how many seconds the rewind and forward buttons skip. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Sleep timer",
+     "description": "Pauses playback after a set time, counted from when playback starts or resumes.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Startup tab",
+     "description": "Opens Kick on Home, Browse or Following.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Stop host redirects",
+     "description": "Stops Kick from switching streams automatically when a channel hosts another. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "System navigation bar",
+     "description": "Makes the strip behind Android's navigation buttons transparent or black translucent.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Tabletop mode",
+     "description": "Keeps the player above the fold and chat below it on a half-open foldable.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Third-party badges",
+     "description": "Shows 7TV badges beside chatters' names. 7TV receives the channel owner's ID.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    },
+    {
+     "name": "Third-party emotes",
+     "description": "Adds 7TV emotes to chat, the picker and autocomplete. 7TV receives the channel owner's ID. Disables over-the-air JavaScript updates.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.9"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bryceaspringfield/morphe-reddit-keyword-filter",
+   "url": "https://github.com/bryceaspringfield/morphe-reddit-keyword-filter",
+   "stars": 6,
+   "updated": "2026-12-11",
+   "author": "bryceaspringfield",
+   "description": "Morphe patch bundle for Reddit and YouTube: keyword, community, and channel filters, YouTube Extras, and fixes",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=bryceaspringfield/morphe-reddit-keyword-filter",
+   "patches": [
+    {
+     "name": "KICK Extras",
+     "description": "Adds Audio only to the player's quality menu, filters of streams, clips, and chat (title words, channels, categories, chat words, and chat users), and switches for the Top gifted shelf, set from a KICK Extras launcher icon.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@40.35.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nawszym/simon-morphe",
+   "url": "https://github.com/nawszym/simon-morphe",
+   "stars": 6,
+   "updated": "2026-11-30",
+   "author": "nawszym",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/nawszym/simon-morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=nawszym/simon-morphe",
+   "patches": [
+    {
+     "name": "CHAT SIZE",
+     "description": "Resize the chat in the VIDEO/CHAT view with three options: Native (stock), Twitch-like (Twitch TV ratio) and Big. The video and the chat panel always meet at the same edge. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@1.9.0"
+     ]
+    },
+    {
+     "name": "CHAT TEXT SIZE",
+     "description": "Two options: Native (stock KICK text and spacing) or Twitch-like (larger 15 sp text, a tighter 6 dp gap, lighter message text and bolder usernames). Toggle in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@1.9.0"
+     ]
+    },
+    {
+     "name": "EMOTES",
+     "description": "Shows 7TV, BTTV and FFZ emotes in the KICK TV chat. One toggle enables all providers, plus a Native/Twitch-like emote size option. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@1.9.0"
+     ]
+    },
+    {
+     "name": "EXPAND CHAT",
+     "description": "Hides the \"Join the Chat\" footer in the VIDEO/CHAT view and lets the chat fill the freed space. Toggle it in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@1.9.0"
+     ]
+    },
+    {
+     "name": "HIDE PINNED",
+     "description": "Removes the pinned message card (and the ad banner attached to it) from the top of the KICK TV chat. Toggle it in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@1.9.0"
+     ]
+    },
+    {
+     "name": "SKIP 18+ WARNING",
+     "description": "Automatically accepts the 18+ mature content warning when a stream opens, so the player starts without the extra click. Toggle it in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@1.9.0"
+     ]
+    },
+    {
+     "name": "STOP ON MINIMIZE",
+     "description": "Stops playback (audio/video) when the app is minimized or exited, so nothing keeps playing in the background. Open a stream again to resume playback. Toggle it in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@1.9.0"
+     ]
+    },
+    {
+     "name": "DEFAULT HOME DESTINATION",
+     "description": "Opens the chosen tab (Home, Categories, Live, Following or Settings) automatically when KICK starts. Pick it in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@1.9.0"
+     ]
+    },
+    {
+     "name": "CHAT BACKGROUND",
+     "description": "Replaces the KICK chat background with pure black (#000000) for AMOLED screens. Toggle it in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@1.9.0"
+     ]
+    },
+    {
+     "name": "DEFAULT SPLIT VIEW",
+     "description": "Opens streams in the video/chat split view by default instead of the small overlay chat. Toggle it in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@1.9.0"
+     ]
+    },
+    {
+     "name": "Simon's Patch Settings",
+     "description": "Adds the accent-coloured Simon's Patch Settings menu to KICK TV. This is the base patch required by every KICK TV tweak.",
+     "default": true,
+     "versions": [
+      "com.kick.mobile@1.9.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

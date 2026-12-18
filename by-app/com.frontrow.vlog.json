@@ -1,0 +1,134 @@
+{
+ "package": "com.frontrow.vlog",
+ "name": "VN",
+ "bundles": [
+  {
+   "repo": "Paresh-Maheshwari/paresh-patches",
+   "url": "https://gitlab.com/Paresh-Maheshwari/paresh-patches",
+   "stars": 76,
+   "updated": "2026-11-01",
+   "author": "Paresh-Maheshwari",
+   "description": "Morphe patches",
+   "changelogUrl": "https://gitlab.com/Paresh-Maheshwari/paresh-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=Paresh-Maheshwari/paresh-patches",
+   "patches": [
+    {
+     "name": "VN Premium",
+     "description": "Unlocks premium features, removes watermark, and hides Pro tab.",
+     "default": true,
+     "versions": [
+      "com.frontrow.vlog@2.12.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "fyfixCOM/vn-patches",
+   "url": "https://github.com/fyfixCOM/vn-patches",
+   "stars": 2,
+   "updated": "2026-12-06",
+   "author": "fyfixCOM",
+   "description": "Community Morphe patch bundle for VN Video Editor (com.frontrow.vlog) - premium unlock, ads & telemetry removal",
+   "changelogUrl": "https://raw.githubusercontent.com/fyfixCOM/vn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=fyfixCOM/vn-patches",
+   "patches": [
+    {
+     "name": "Disable ad & analytics SDKs",
+     "description": "Stops third-party ad, attribution and analytics SDKs from initializing and from loading ads, so ad and tracking libraries stay dormant. SDKs not bundled in the app are skipped safely.",
+     "default": true,
+     "versions": [
+      "com.frontrow.vlog@2.12.0",
+      "com.frontrow.vlog@2.20.0",
+      "com.frontrow.vlog@2.22.1",
+      "com.frontrow.vlog@2.26.2",
+      "com.frontrow.vlog@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable in-app update prompts",
+     "description": "Stops VN from showing the automatic \"new version\" update prompt. Update checks are never observed, so no prompt appears on app start or resume.",
+     "default": true,
+     "versions": [
+      "com.frontrow.vlog@2.12.0",
+      "com.frontrow.vlog@2.20.0",
+      "com.frontrow.vlog@2.22.1",
+      "com.frontrow.vlog@2.26.2",
+      "com.frontrow.vlog@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Pro tab & upgrade prompts",
+     "description": "Hides the Pro tab in the bottom navigation bar so the upgrade entry point disappears. Works standalone or together with Unlock VN Premium.",
+     "default": true,
+     "versions": [
+      "com.frontrow.vlog@2.12.0",
+      "com.frontrow.vlog@2.20.0",
+      "com.frontrow.vlog@2.22.1",
+      "com.frontrow.vlog@2.26.2",
+      "com.frontrow.vlog@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide export nags",
+     "description": "Hides the post-export review dialog and the inspiring-tips guidance banner.",
+     "default": true,
+     "versions": [
+      "com.frontrow.vlog@2.12.0",
+      "com.frontrow.vlog@2.20.0",
+      "com.frontrow.vlog@2.22.1",
+      "com.frontrow.vlog@2.26.2",
+      "com.frontrow.vlog@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide projects ads",
+     "description": "Hides AdsLayout banners (Projects list and other in-app ad slots).",
+     "default": true,
+     "versions": [
+      "com.frontrow.vlog@2.12.0",
+      "com.frontrow.vlog@2.20.0",
+      "com.frontrow.vlog@2.22.1",
+      "com.frontrow.vlog@2.26.2",
+      "com.frontrow.vlog@any (experimental)"
+     ]
+    },
+    {
+     "name": "Reduce tracking (manifest opt-outs)",
+     "description": "Adds first-party analytics collection opt-outs and disables tracking broadcast receivers declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app.",
+     "default": true,
+     "versions": [
+      "com.frontrow.vlog@2.12.0",
+      "com.frontrow.vlog@2.20.0",
+      "com.frontrow.vlog@2.22.1",
+      "com.frontrow.vlog@2.26.2",
+      "com.frontrow.vlog@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ending card",
+     "description": "Removes the \"Made with VN\" ending card from preview and export. Drafts that carry the ending as a timeline clip keep an empty segment that can be deleted like any other clip.",
+     "default": true,
+     "versions": [
+      "com.frontrow.vlog@2.12.0",
+      "com.frontrow.vlog@2.20.0",
+      "com.frontrow.vlog@2.22.1",
+      "com.frontrow.vlog@2.26.2",
+      "com.frontrow.vlog@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock VN Premium",
+     "description": "Spoofs the VN Pro entitlement check. Unlocks premium filters, effects, transitions, templates, fonts and stickers, custom LUT import, chroma key and masks, project folders, removes the project and sharing limits, and unlocks export presets. Server-side features (AI credits, cloud sync) stay locked.",
+     "default": true,
+     "versions": [
+      "com.frontrow.vlog@2.12.0",
+      "com.frontrow.vlog@2.20.0",
+      "com.frontrow.vlog@2.22.1",
+      "com.frontrow.vlog@2.26.2",
+      "com.frontrow.vlog@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "package": "com.prothomalo.chorki",
+ "name": "Chorki TV",
+ "bundles": [
+  {
+   "repo": "HellLord77/media-patches",
+   "url": "https://github.com/HellLord77/media-patches",
+   "stars": 11,
+   "updated": "2026-12-16",
+   "author": "HellLord77",
+   "description": "Media Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/HellLord77/media-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HellLord77/media-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP",
+     "description": "Bypasses PairIP checks.",
+     "default": true,
+     "versions": [
+      "com.prothomalo.chorki@2.0.90",
+      "com.prothomalo.chorki@2.0.88"
+     ]
+    },
+    {
+     "name": "Bypass login",
+     "description": "Bypasses required login.",
+     "default": true,
+     "versions": [
+      "com.prothomalo.chorki@2.0.90",
+      "com.prothomalo.chorki@2.0.88"
+     ]
+    },
+    {
+     "name": "Free content",
+     "description": "Marks content as free.",
+     "default": true,
+     "versions": [
+      "com.prothomalo.chorki@2.0.90",
+      "com.prothomalo.chorki@2.0.88"
+     ]
+    }
+   ]
+  }
+ ]
+}

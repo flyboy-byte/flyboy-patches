@@ -1,0 +1,144 @@
+{
+ "package": "com.google.android.dialer",
+ "name": "Google Phone",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 294,
+   "updated": "2026-12-17",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Enable call recording",
+     "description": "Turns on the built-in call recorder in regions where Google normally hides it. Recordings stay on your phone. Recording calls is regulated in many places, so check what is allowed where you live before using it.",
+     "default": true,
+     "versions": [
+      "com.google.android.dialer@161.0.726587057",
+      "com.google.android.dialer@161.0.726587057-downloadable"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-15",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Enable call recording",
+     "description": "Enables call recorder, check local laws before using it.",
+     "default": true,
+     "versions": [
+      "com.google.android.dialer@161.0.726587057",
+      "com.google.android.dialer@161.0.726587057-downloadable"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "balu100/GoogleDialerEnableCallRecording",
+   "url": "https://github.com/balu100/GoogleDialerEnableCallRecording",
+   "stars": 5,
+   "updated": "2026-12-11",
+   "author": "balu100",
+   "description": "Morphe patch for Google Phone's built-in manual call recording, with obfuscation-resistant fingerprints and bytecode validation.",
+   "changelogUrl": "https://raw.githubusercontent.com/balu100/GoogleDialerEnableCallRecording/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=balu100/GoogleDialerEnableCallRecording",
+   "patches": [
+    {
+     "name": "Clone Google Phone and enable call recording (248 test)",
+     "description": "Build a separate Google Phone clone with the manual Record button and clone crash fixes. Direct call audio still requires system permission.",
+     "default": true,
+     "versions": [
+      "com.google.android.dialer@248.0.1022333004"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Gagan-Pratap-S/GT-morphe-patches",
+   "url": "https://github.com/Gagan-Pratap-S/GT-morphe-patches",
+   "stars": 4,
+   "updated": "2026-11-22",
+   "author": "Gagan-Pratap-S",
+   "description": "Turn any official Google Phone (Google Dialer) APK into a clean, true pitch-black (#000000) AMOLED theme.",
+   "changelogUrl": "https://raw.githubusercontent.com/Gagan-Pratap-S/GT-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Gagan-Pratap-S/GT-morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED Dark Theme",
+     "description": "Converts Google Phone dark theme from grey into pure pitch-black (#000000), enhances dialpad readability with pure white text, and fixes unsaved contact avatar outlines.",
+     "default": true,
+     "versions": [
+      "com.google.android.dialer@241.0.996790549",
+      "com.google.android.dialer@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clone Dialer Package",
+     "description": "Changes package to com.google.android.dialer.amoled for non-rooted install. Leave OFF on rooted devices to mount over stock dialer without crashing.",
+     "default": true,
+     "versions": [
+      "com.google.android.dialer@241.0.996790549",
+      "com.google.android.dialer@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix Cloned DroidGuard Crash",
+     "description": "Prevents Google Phone from crashing on launch when running as a cloned package on non-rooted devices.",
+     "default": true,
+     "versions": [
+      "com.google.android.dialer@241.0.996790549",
+      "com.google.android.dialer@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "HelioFloxZ/HelioFloxZ-Patches",
+   "url": "https://github.com/HelioFloxZ/HelioFloxZ-Patches",
+   "stars": 3,
+   "updated": "2026-09-17",
+   "author": "HelioFloxZ",
+   "description": "Patches For Apps!",
+   "changelogUrl": "https://raw.githubusercontent.com/HelioFloxZ/HelioFloxZ-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HelioFloxZ/HelioFloxZ-Patches",
+   "patches": [
+    {
+     "name": "Change flags",
+     "description": "Adds customizable Google Phone feature flags.",
+     "default": true,
+     "versions": [
+      "com.google.android.dialer@236.0.969488611-downloadable"
+     ]
+    },
+    {
+     "name": "Remove Dialer Support Library",
+     "description": "Removes the unavailable com.google.android.dialer.support shared-library requirement.",
+     "default": true,
+     "versions": [
+      "com.google.android.dialer@236.0.969488611-downloadable"
+     ]
+    },
+    {
+     "name": "Call recording support",
+     "description": "Enables the Google Phone call-recording eligibility check.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.google.android.dialer@236.0.969488611-downloadable"
+     ]
+    }
+   ]
+  }
+ ]
+}

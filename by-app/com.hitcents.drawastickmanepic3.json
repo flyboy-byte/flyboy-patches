@@ -1,0 +1,34 @@
+{
+ "package": "com.hitcents.drawastickmanepic3",
+ "name": "Draw a Stickman: EPIC 3",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Removes advertising and install-referrer permissions, stops advertising startup providers, disables Facebook identifier collection and app-event enqueue/upload, and suppresses the game's native analytics queues.",
+     "default": true,
+     "versions": [
+      "com.hitcents.drawastickmanepic3@1.13.19873"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Handles Unity Ads initialization locally, returns no-fill/not-ready for ads, and returns no bidding token. Null listeners cannot restart the original SDK path.",
+     "default": true,
+     "versions": [
+      "com.hitcents.drawastickmanepic3@1.13.19873"
+     ]
+    }
+   ]
+  }
+ ]
+}

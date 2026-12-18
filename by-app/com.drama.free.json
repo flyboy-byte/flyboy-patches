@@ -1,0 +1,83 @@
+{
+ "package": "com.drama.free",
+ "name": "FreeDrama",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 37,
+   "updated": "2026-12-17",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Block analytics & tracking",
+     "description": "Stops the app's analytics and attribution services.",
+     "category": "Privacy",
+     "versions": [
+      "com.drama.free@6.2.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Pairip VM protection",
+     "description": "Lets the re-signed app start by restoring the strings and methods the native Pairip VM hid, then skipping the VM.",
+     "default": true,
+     "category": "Setup",
+     "versions": [
+      "com.drama.free@6.2.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Pairip license check",
+     "description": "Lets the re-signed app start by passing Pairip's license check and skipping its error dialog.",
+     "default": true,
+     "category": "Setup",
+     "versions": [
+      "com.drama.free@6.2.0 (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in with Google through GmsCore instead of Google Play services.",
+     "category": "Setup",
+     "options": [
+      {
+       "key": "cloneApp",
+       "title": "Clone app",
+       "description": "Installs the patched app beside the stock app. When off, the patched app keeps FreeDrama's package name, and the stock app has to be uninstalled first.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name to install the patched app under when Clone app is on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.mobilestream.freedrama",
+       "values": {
+        "Default": "app.mobilestream.freedrama"
+       }
+      }
+     ],
+     "versions": [
+      "com.drama.free@6.2.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Removes the app-open ad, the ads between episodes, and the ads in the feeds.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.drama.free@6.2.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

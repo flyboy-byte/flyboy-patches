@@ -1,0 +1,64 @@
+{
+ "package": "com.sigstick.myapp",
+ "name": "SigStick",
+ "bundles": [
+  {
+   "repo": "mben25/morphe-patches",
+   "url": "https://github.com/mben25/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-08",
+   "author": "mben25",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/mben25/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mben25/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED Dark Theme",
+     "description": "Makes the dark theme pure black: background, cards and surfaces become #000000 instead of the stock #111111 / #222222 grays.",
+     "versions": [
+      "com.sigstick.myapp@5.28.1"
+     ]
+    },
+    {
+     "name": "Disable All Telemetry",
+     "description": "Blocks Firebase / Google Analytics events, Crashlytics, Sessions, In-App Messaging and FCM delivery metrics, and removes the Advertising ID and AdServices attribution permissions. Sign-in, Remote Config and push keep working.",
+     "default": true,
+     "versions": [
+      "com.sigstick.myapp@5.28.1"
+     ]
+    },
+    {
+     "name": "Disable Send Logs to Developer",
+     "description": "Removes \"Send Logs to Developer\" from Settings, stops the app from collecting its in-memory log buffer, and makes the log export a no-op.",
+     "default": true,
+     "versions": [
+      "com.sigstick.myapp@5.28.1"
+     ]
+    },
+    {
+     "name": "Remove Google Login",
+     "description": "Removes the \"Sign in with Google\" button everywhere it appears. The app keeps working with its anonymous account; anything that needs a Google account (publishing under your name, synced collections) is no longer reachable.",
+     "versions": [
+      "com.sigstick.myapp@5.28.1"
+     ]
+    },
+    {
+     "name": "Remove Settings Links",
+     "description": "Removes Follow Us, Email Us, Terms of Service and Privacy Policy from Settings. Community and Version stay.",
+     "default": true,
+     "versions": [
+      "com.sigstick.myapp@5.28.1"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks SigStick Premium client-side: no ads, 60 stickers per pack, unlimited pack creation and the premium editor features.",
+     "default": true,
+     "versions": [
+      "com.sigstick.myapp@5.28.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

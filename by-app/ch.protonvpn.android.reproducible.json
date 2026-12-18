@@ -1,0 +1,447 @@
+{
+ "package": "ch.protonvpn.android.reproducible",
+ "name": "Proton VPN",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces the dark theme background with pure black and can dim menus, bars and buttons.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Custom accent color",
+     "description": "Changes the accent color. Choose a color in the patches menu.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Stops sending usage statistics and diagnostics to Proton.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Enable guest mode",
+     "description": "Adds Continue as guest to the welcome screen.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Floating navigation bar",
+     "description": "Shows the bottom tabs in a floating bar over the page, as Liquid glass or Material 3. Glass blur requires Android 12 or later, and the glass lens requires Android 13 or later.",
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Hide upgrade promotions",
+     "description": "Hides settings that need a paid plan, upgrade banners, the Discover VPN Plus carousel and special offers.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Material 3 switches",
+     "description": "Adds check and close icons to switches.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Pause VPN",
+     "description": "Adds a Pause button to the connection card. A tap disconnects for the default time, and holding it shows other times. A notification counts down to the reconnect and has a Resume button. The VPN reconnects to the same location when the time is up.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Remove server change delay",
+     "description": "Removes the wait between server changes on free plans.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Show free server locations",
+     "description": "Lists free server locations in Countries and Search and connects to the one you pick. Applies only to free plans.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Split tunneling rules",
+     "description": "Adds category and keyword rules that include or exclude matching apps in split tunneling, new installs included. Reconnect to apply a change.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Unlock LAN connections",
+     "description": "Unlocks LAN connections on free plans.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Unlock NetShield",
+     "description": "Unlocks NetShield ad and tracker blocking on free plans.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Unlock connection preferences",
+     "description": "Unlocks the default connection, recent connections and excluded locations on free plans.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Unlock custom DNS",
+     "description": "Unlocks custom DNS on free plans.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Unlock profiles",
+     "description": "Unlocks profiles on free plans and limits them to free locations. Profiles for other locations are hidden.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Unlock split tunneling",
+     "description": "Unlocks split tunneling on free plans.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "10kx/lustx-patches",
+   "url": "https://codeberg.org/10kx/lustx-patches",
+   "stars": 1,
+   "updated": "2026-12-16",
+   "author": "10kx",
+   "description": "mirror for github since my account [sqzass] got banned lol",
+   "changelogUrl": "https://codeberg.org/10kx/lustx-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=10kx/lustx-patches",
+   "patches": [
+    {
+     "name": "Change App Icon",
+     "description": "Custom icons and names for the disguised app slots.",
+     "options": [
+      {
+       "key": "allImage",
+       "title": "All three: icon",
+       "description": "Icon for all three disguised slots. Per-slot icons override this.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "allLabel",
+       "title": "All three: label",
+       "description": "\"app\" = Proton VPN, \"slot\" = keep the slot name, anything else = custom name.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "slot",
+       "values": null
+      },
+      {
+       "key": "calculatorImage",
+       "title": "Calculator icon (override)",
+       "description": "Calculator slot icon only. Blank uses the shared icon.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "calculatorLabel",
+       "title": "Calculator label (override)",
+       "description": "Blank uses the shared label. Otherwise \"app\", \"slot\", or a custom name.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "notesImage",
+       "title": "Notes icon (override)",
+       "description": "Notes slot icon only. Blank uses the shared icon.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "notesLabel",
+       "title": "Notes label (override)",
+       "description": "Blank uses the shared label. Otherwise \"app\", \"slot\", or a custom name.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "weatherImage",
+       "title": "Weather icon (override)",
+       "description": "Weather slot icon only. Blank uses the shared icon.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "weatherLabel",
+       "title": "Weather label (override)",
+       "description": "Blank uses the shared label. Otherwise \"app\", \"slot\", or a custom name.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "flat",
+       "title": "Flat fallback",
+       "description": "Use plain icons instead of adaptive. Try this if an icon shows blank.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "renameInApp",
+       "title": "Restore in-app name",
+       "description": "Force the in-app name too, not just the launcher name.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Disable Telemetry",
+     "description": "Disables telemetry.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Enable guest mode",
+     "description": "Shows the guest sign-in button.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Upgrade Promotions",
+     "description": "Hides upgrade prompts and locked settings rows.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Lustx Unlocks",
+     "description": "Unlocks premium features on free plans.",
+     "default": true,
+     "options": [
+      {
+       "key": "unlockLan",
+       "title": "Unlock LAN connections",
+       "description": "Unlocks LAN connections on free plans.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockNetShield",
+       "title": "Unlock NetShield",
+       "description": "Unlocks NetShield ad and tracker blocking on free plans.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockCustomDns",
+       "title": "Unlock custom DNS",
+       "description": "Unlocks custom DNS on free plans.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockSplitTunneling",
+       "title": "Unlock split tunneling",
+       "description": "Unlocks split tunneling on free plans.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockConnectionPreferences",
+       "title": "Unlock connection preferences",
+       "description": "Unlocks connection settings on free plans.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockProfiles",
+       "title": "Unlock profiles",
+       "description": "Unlocks profiles on free plans and limits them to free locations.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "filterExcludedLocations",
+       "title": "Filter excluded locations",
+       "description": "Only show free locations in the picker.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Remove Server Change Delay",
+     "description": "Removes the cooldown timer when switching between free servers.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    },
+    {
+     "name": "Show Free Server Locations",
+     "description": "Shows and connects to free servers on free plans.",
+     "default": true,
+     "versions": [
+      "ch.protonvpn.android@5.21.57.0",
+      "ch.protonvpn.android@5.22.3.0",
+      "ch.protonvpn.android.reproducible@5.21.57.0",
+      "ch.protonvpn.android.reproducible@5.22.3.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

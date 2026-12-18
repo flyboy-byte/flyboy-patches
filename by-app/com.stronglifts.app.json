@@ -1,0 +1,26 @@
+{
+ "package": "com.stronglifts.app",
+ "name": "StrongLifts",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro (Root)",
+     "description": "Unlocks all Pro and PowerPack features. Requires root: the patched build must be mounted over the genuine Play-signed install — a normal sideload will not run.",
+     "default": true,
+     "versions": [
+      "com.stronglifts.app@4.4.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "package": "com.huawei.maps.app",
+ "name": "Petal Maps",
+ "bundles": [
+  {
+   "repo": "andersonlucasg3/PetalMaps-NonHuawei",
+   "url": "https://github.com/andersonlucasg3/PetalMaps-NonHuawei",
+   "stars": 10,
+   "updated": "2026-11-16",
+   "author": "andersonlucasg3",
+   "description": "Morphe/ReVanced patch that adds Android Auto support to Petal Maps (reuses the built-in HiCar automotive UI)",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=andersonlucasg3/PetalMaps-NonHuawei",
+   "patches": [
+    {
+     "name": "AccountPicker WebView force",
+     "description": "Forces AccountPickerSignInHubPresenter to always use the WebView H5 login path, bypassing HMS Core availability checks that fail on non-Huawei devices.",
+     "default": true,
+     "versions": [
+      "com.huawei.maps.app@4.7.0.322(001)",
+      "com.huawei.maps.app@4.8.0.300(001)"
+     ]
+    },
+    {
+     "name": "Anti-Repack Bypass",
+     "description": "Neutralizes the native integrity check (SecurityDetect.irpj) that kills the process upon detecting APK re-signing.",
+     "default": true,
+     "versions": [
+      "com.huawei.maps.app@4.7.0.322(001)",
+      "com.huawei.maps.app@4.8.0.300(001)"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the package name from com.huawei.maps.app to morphe.huawei.petal.maps by default, allowing the patched app to coexist with the original. Changing the package name can lead to unexpected issues.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to rename the app to. Leave as 'Default' to use morphe.huawei.petal.maps.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Default",
+       "values": {
+        "Default": "Default"
+       }
+      },
+      {
+       "key": "updatePermissions",
+       "title": "Update permissions",
+       "description": "Update custom permissions declared by the app. Required for Petal Maps coexistence.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "updateProviders",
+       "title": "Update providers",
+       "description": "Update provider authorities declared by the app. Required for Petal Maps coexistence.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.huawei.maps.app@4.7.0.322(001)",
+      "com.huawei.maps.app@4.8.0.300(001)"
+     ]
+    },
+    {
+     "name": "Free rotation",
+     "description": "Lets Petal Maps rotate freely at all times instead of locking the map to portrait until navigation starts.",
+     "default": true,
+     "versions": [
+      "com.huawei.maps.app@4.7.0.322(001)",
+      "com.huawei.maps.app@4.8.0.300(001)"
+     ]
+    },
+    {
+     "name": "Huawei login fix",
+     "description": "Forces the Account Picker sign-in path (b.n) in AccountFactory, which uses the WebView H5 sign-in fallback when HMS Core is missing.",
+     "default": true,
+     "versions": [
+      "com.huawei.maps.app@4.7.0.322(001)",
+      "com.huawei.maps.app@4.8.0.300(001)"
+     ]
+    },
+    {
+     "name": "Main activity orientation fix",
+     "description": "Changes PetalMapsActivity's screenOrientation from \"behind\" to \"unspecified\", allowing the app to rotate freely.",
+     "default": true,
+     "versions": [
+      "com.huawei.maps.app@4.7.0.322(001)",
+      "com.huawei.maps.app@4.8.0.300(001)"
+     ]
+    },
+    {
+     "name": "Manufacturer Check Bypass",
+     "description": "Forces the Huawei manufacturer check to always return true, allowing non-Huawei devices to use the app.",
+     "default": true,
+     "versions": [
+      "com.huawei.maps.app@4.7.0.322(001)",
+      "com.huawei.maps.app@4.8.0.300(001)"
+     ]
+    },
+    {
+     "name": "Skip HMS Core checks",
+     "description": "Skips the HMS Core availability prompt and prevents Petal Maps from closing the map activity when HMS Core is missing.",
+     "default": true,
+     "versions": [
+      "com.huawei.maps.app@4.7.0.322(001)",
+      "com.huawei.maps.app@4.8.0.300(001)"
+     ]
+    }
+   ]
+  }
+ ]
+}

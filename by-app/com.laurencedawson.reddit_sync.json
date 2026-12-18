@@ -1,0 +1,2395 @@
+{
+ "package": "com.laurencedawson.reddit_sync",
+ "name": "Sync for Reddit",
+ "bundles": [
+  {
+   "repo": "wchill/patcheddit",
+   "url": "https://github.com/wchill/patcheddit",
+   "stars": 885,
+   "updated": "2026-12-17",
+   "author": "wchill",
+   "description": "Morphe patches for reddit apps",
+   "changelogUrl": "https://raw.githubusercontent.com/wchill/patcheddit/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=wchill/patcheddit",
+   "patches": [
+    {
+     "name": "Disable Sync for Lemmy bottom sheet",
+     "description": "Disables the bottom sheet at the startup that asks you to signup to \"Sync for Lemmy\".",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "default": true,
+     "category": "Ads & tracking",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Redgifs API",
+     "description": "Fetches a fresh Redgifs API token so Redgifs videos load.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Sync toolbar menu crashes",
+     "description": "Prevents Sort and More options from crashing on feeds and comment threads.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix broken markdown links",
+     "description": "Repairs malformed user and subreddit links while preserving code and ordinary links.",
+     "default": true,
+     "category": "Links",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix comment video links",
+     "description": "Restores native playback of Reddit videos embedded in comments.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix embedded YouTube playback",
+     "description": "Plays YouTube links inside the app without relying on the retired Android YouTube player.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix escaped URLs",
+     "description": "Fixes URLs broken by backslash-escaped punctuation in Reddit posts and comments.",
+     "default": true,
+     "category": "Links",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix post thumbnails",
+     "description": "Fixes loading post thumbnails by correcting their URLs.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix random subreddit",
+     "description": "Restores Random using Reddit search or the optional RedditRand service.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix swipe back transparency",
+     "description": "Shows the previous screen while swiping back on newer Android versions.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix video downloads",
+     "description": "Fixes a bug in Sync's MPD parser resulting in only the audio-track being saved.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Log exceptions",
+     "description": "Logs reported errors and fatal crashes, viewable in Morphe settings.",
+     "default": true,
+     "category": "Diagnostics",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Permanently disable NSFW",
+     "description": "Adds an NSFW lock that cannot be turned off in app settings. Does not activate it automatically.",
+     "category": "Content filtering",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Prefer high refresh rate",
+     "description": "Requests a high display refresh rate on adaptive-refresh devices.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Reddit API fixes",
+     "description": "Restores Reddit API access and login with the fixes required by this app.",
+     "default": true,
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Leave empty to use the RedReader 1.27 default. Custom values must contain exactly 22 letters, digits, underscores or hyphens.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.27",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Restores saved OAuth options from before 2.3.0. Includes Reddit API fixes. Launch the updated app once to save these values in its API settings before deselecting this patch.",
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Leave empty to use the RedReader 1.27 default. Custom values must contain exactly 22 letters, digits, underscores or hyphens.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.27",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Sync Morphe settings",
+     "description": "Adds a Morphe settings menu for included patches, with exception and fatal crash log viewers.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Universal content filtering",
+     "description": "Adds configurable local filters for posts and comment branches.",
+     "default": true,
+     "category": "Content filtering",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "brealorg/breal-morphe-patches",
+   "url": "https://github.com/brealorg/breal-morphe-patches",
+   "stars": 107,
+   "updated": "2026-10-24",
+   "author": "brealorg",
+   "description": "Archived. Unofficial Morphe patch bundle (Boost frozen at 1.12.12). Boost is officially back: github.com/rubenmayayo/boost-for-reddit",
+   "changelogUrl": "https://raw.githubusercontent.com/brealorg/breal-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=brealorg/breal-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Sync for Lemmy bottom sheet",
+     "description": "Hides the startup prompt that asks you to sign up for Sync for Lemmy.",
+     "default": true,
+     "category": "Ads & tracking",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Removes ads.",
+     "default": true,
+     "category": "Ads & tracking",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix /s/ links",
+     "description": "Opens Reddit share links (/s/) by resolving them to the post they point to.",
+     "default": true,
+     "category": "Links",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Redgifs API",
+     "description": "Fetches a fresh Redgifs API token so Redgifs videos load.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix post thumbnails",
+     "description": "Fixes loading post thumbnails by correcting their URLs.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix video downloads",
+     "description": "Fixes video downloads that saved only the audio track.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Modify login WebView",
+     "description": "Adjusts the Reddit login page to prevent sign-in problems.",
+     "default": true,
+     "category": "Login & API",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Restores functionality of the app by using custom client ID.",
+     "default": true,
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Refer to Patcheddit documentation for more information on what to put here.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.25.1",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Use /user/ endpoint",
+     "description": "Opens user profiles through /user/ instead of the deprecated /u/ endpoint.",
+     "default": true,
+     "category": "Login & API",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "RashKash103/sync-up",
+   "url": "https://github.com/RashKash103/sync-up",
+   "stars": 39,
+   "updated": "2026-12-18",
+   "author": "RashKash103",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/RashKash103/sync-up/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RashKash103/sync-up",
+   "patches": [
+    {
+     "name": "Add archive links to menus",
+     "description": "Adds Wayback Machine and archive.today options to the menus behind a post and behind a link.",
+     "default": true,
+     "category": "3. Archives",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Automatically undelete Imgur media",
+     "description": "Loads Imgur images and videos that no longer exist from the Wayback Machine.",
+     "default": true,
+     "category": "3. Archives",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Automatically undelete Reddit content",
+     "description": "Restores the text of removed posts and comments, and the names of deleted authors, from Project Arctic Shift, automatically as a thread opens. This takes the place of Sync Ultra's Restore comment button.",
+     "default": true,
+     "category": "3. Archives",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Back a see-through picture with gray",
+     "description": "Draws a gray backdrop behind a picture whose ink is dark and whose background is transparent, which would otherwise be invisible against the viewer.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Back up every setting",
+     "description": "Writes every setting into a backup, including the ones left at their default, so restoring it puts back exactly what was backed up. Older backups restore as they always have.",
+     "default": true,
+     "category": "8. Advanced",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Back up settings automatically",
+     "description": "Writes Sync's own settings backup into the folder you chose under Settings, Backup, without being asked each time. Adds the rows to that screen.",
+     "default": true,
+     "category": "8. Advanced",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Back up settings to S3",
+     "description": "Sends your settings backup to a bucket in S3-compatible storage, such as Amazon S3, Cloudflare R2, Backblaze B2, or Garage, and restores from there. Set it up under Settings, Backup, or here while patching. Setup guide: https://github.com/RashKash103/sync-up/blob/main/docs/help/s3-backups.md",
+     "default": true,
+     "category": "8. Advanced",
+     "options": [
+      {
+       "key": "s3-endpoint",
+       "title": "S3 endpoint",
+       "description": "The address of the storage, such as https://s3.us-east-1.amazonaws.com or the address of a Garage server. Left empty, it can be set in the app.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "s3-region",
+       "title": "S3 region",
+       "description": "The region the bucket is in. Left empty, us-east-1 is used. Garage needs the s3_region from its garage.toml.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "s3-bucket",
+       "title": "S3 bucket",
+       "description": "The bucket backups are written into.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "s3-folder",
+       "title": "Folder in the bucket",
+       "description": "The prefix backups are written under in the bucket, such as sync-up. Each account's go under a name of their own inside it. Left empty, sync-up is used.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "s3-path-style",
+       "title": "Path-style addressing",
+       "description": "Names the bucket in the path rather than in the host name. Garage and most self-hosted storage need this on; Amazon S3 does not.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "s3-access-key",
+       "title": "S3 access key ID",
+       "description": "The access key ID backups are written with. It is never shown in the app. Anything given here is written into the patched app, where anyone with the APK file can read it, and into the options file used to patch it. Use a key that can only read, write, list, and delete in this one bucket, and do not share the APK.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "s3-secret-key",
+       "title": "S3 secret access key",
+       "description": "The secret that goes with the access key ID. It is never shown in the app. Anything given here is written into the patched app, where anyone with the APK file can read it, and into the options file used to patch it. Use a key that can only read, write, list, and delete in this one bucket, and do not share the APK.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "s3-passphrase",
+       "title": "Encryption passphrase",
+       "description": "Encrypts each backup before it is sent, so the storage only ever holds what nobody can read without this. A backup cannot be restored without it. Left empty, backups are sent unencrypted. Anything given here is written into the patched app, where anyone with the APK file can read it, and into the options file used to patch it. Use a key that can only read, write, list, and delete in this one bucket, and do not share the APK.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "s3-lock",
+       "title": "Lock the S3 settings",
+       "description": "Stops the S3 settings being changed in the app, so whoever patches the app for a group chooses the storage and nobody else can point it elsewhere. Only takes effect where an endpoint, a bucket, and both keys are given above.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "s3-per-account",
+       "title": "Restore only your own account's backups",
+       "description": "Offers each account only the backups that account made when restoring. Off, any account can restore any backup in the bucket. Everyone shares the one key, so this keeps accounts apart in the app, not in the bucket.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Choose pictures with the photo picker",
+     "description": "Opens Android's photo picker instead of the file browser when choosing a picture to upload.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Choose what the bottom bar shows",
+     "description": "Lets each item on the bottom navigation bar — Posts, Actions, Explore and Inbox — be left alone, taken off, or replaced with one of the actions from Sync's own actions sheet, and adds one further button beside them. Covers the navigation rail used in tablet mode as well.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Clone Sync app",
+     "description": "Changes the app package name so that the app can be installed more than once, with \".morphe\" appended to it unless another name is given. Each cloned install needs a package name of its own. Use this rather than the universal \"Clone app\" patch, which leaves the app unable to read or write anything once its providers are renamed, and select only one of the two.",
+     "category": "8. Advanced",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name to use for the cloned app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Default",
+       "values": {
+        "Default": "Default"
+       }
+      },
+      {
+       "key": "updatePermissions",
+       "title": "Update permissions",
+       "description": "Update custom permissions declared by the app. Fixes installation conflicts, but can break features in certain apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "updateProviders",
+       "title": "Update providers",
+       "description": "Update provider names declared by the app. Needed to install a clone beside the copy it was cloned from, since two installed apps may not declare the same provider. The addresses in the app's own code are rewritten to match.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "What the cloned app is called on the home screen, so that it can be told apart from the copy it was cloned from. Left empty, it keeps the name it had.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Continue on another device",
+     "description": "On Android 17 and later, offers the post, subreddit, or picture open in Sync to the reader's other devices with Handoff, opening it there in Sync, or in a browser where Sync is not installed.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Copy the text of any post",
+     "description": "Adds Copy selftext to the Copy menu of a picture or link post that has text, as Sync offers on a text post.",
+     "default": true,
+     "category": "6. Text",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Disable Sync for Lemmy bottom sheet",
+     "description": "Disables the bottom sheet at the startup that asks you to signup to \"Sync for Lemmy\".",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Removes the ads shown between posts.",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Drag pictures into other apps",
+     "description": "Long-press a picture in the viewer and move your finger to drag it into another app, such as one open beside Sync in split screen.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Filter comments",
+     "description": "Filters comments by words, by who wrote them, or by score, on Sync's own Filters screen, and lets post keyword filters take a regular expression or apply to one subreddit.",
+     "default": true,
+     "category": "4. Feed",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix /s/ links",
+     "description": "Opens Reddit's shortened /s/ share links in the app.",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Imgur links",
+     "description": "Resolves Imgur links in the app instead of through Sync's proxy, which no longer exists.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Redgifs API",
+     "description": "Fixes loading RedGifs media, which RedGifs otherwise refuses.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix a superscript holding brackets",
+     "description": "Draws a superscript holding brackets, such as a Wikipedia citation marker, as the marker rather than as broken characters.",
+     "default": true,
+     "category": "6. Text",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix deleting a download",
+     "description": "Makes the Delete button on a finished download delete the saved file, and say so only when it did.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix links broken by Reddit's escaping",
+     "description": "Opens a link whose address contains an underscore or other punctuation. Reddit escapes those in the text it hands out, and Sync builds the link with the backslashes still in it, so the link leads nowhere.",
+     "default": true,
+     "category": "6. Text",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix loading more comments",
+     "description": "Loads the comments behind a \"view more\" from the thread instead of the endpoint Reddit stopped answering.",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix opening albums",
+     "description": "Looks a post up through Reddit's thread endpoint instead of the one Reddit stopped answering, which is what an album is opened by.",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix other discussions",
+     "description": "Lists the other posts of a link under Other discussions again, by searching Reddit for them, since Reddit no longer answers the request Sync makes.",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix post thumbnails",
+     "description": "Fixes loading post thumbnails by correcting their URLs.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix random subreddit",
+     "description": "Opens a random subreddit again, picked by RedditRand or by Reddit search, since Reddit no longer picks one itself.",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix revealing spoilers",
+     "description": "Opens a spoiler where it sits when it is tapped, which Sync otherwise answers with \"Missing post information\".",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix searching for a picture",
+     "description": "Searches for a picture with Google Lens. Sync asks Google's search-by-image page, which Google retired and which now answers every request with an error.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix the video position bar falling behind",
+     "description": "Moves the position bar under a video straight to where the video has reached, instead of animating it there. The animation can be left unfinished for seconds at a time, which leaves the bar sitting still while the video plays on.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix video downloads",
+     "description": "Fixes a bug in Sync's MPD parser resulting in only the audio-track being saved.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Gather this bundle's settings in one place",
+     "description": "Adds a Sync Up screen at the top of the settings holding a copy of every row these patches add, so they can be found and changed without hunting for them. Each row also stays where it already was.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Gestures for the video player",
+     "description": "Double tap a video or GIF to play or pause it rather than zoom, drag sideways to seek, and drag up or down after a double tap for volume.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Haptic feedback (Experimental)",
+     "description": "Adds shaped haptics, as Android's own apps have, when you vote, save, refresh, swipe, scroll, send, or open things, each of which can be turned off. They are off until turned on in Settings > General.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Keep the links in the text of a post",
+     "description": "Keeps the formatting and links in the body shown under a post, which Sync otherwise discards.",
+     "default": true,
+     "category": "6. Text",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Keep transparency in a picture",
+     "description": "Draws the transparent parts of a picture opened in the viewer as the background behind it rather than as white.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Keep your place in a feed",
+     "description": "Returns a feed to the post you were on rather than to the top, where posts have been cleared out of the cache while you were reading.",
+     "default": true,
+     "category": "4. Feed",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Let Android say what was copied",
+     "description": "Drops Sync's own message after copying something on Android 13 and later, which show their own.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Lists of painted and tagged users",
+     "description": "Adds pages to the Comments settings listing the users you have painted and tagged, where each can be searched for, changed, or removed.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Load threads whose text contains a dollar sign",
+     "description": "Stops a thread failing to load when the text in it contains a dollar sign.",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Lock an account with a PIN",
+     "description": "Adds a PIN to the Security settings that is asked for when an account is opened and, if you like, when the app is opened, beside or instead of Sync's fingerprint lock.",
+     "default": true,
+     "category": "7. Privacy",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Make an address in a post tappable",
+     "description": "Draws a bare address in a post's body as a link.",
+     "default": true,
+     "category": "6. Text",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Make room for a superscript",
+     "description": "Stops a comment written as superscript being drawn with its top cut off by the author's name above it.",
+     "default": true,
+     "category": "6. Text",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Modify login WebView",
+     "description": "Modify the WebView used for logging into reddit to prevent login issues",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "More actions on the floating button",
+     "description": "Puts up to four of Sync's own actions beside the feed's floating button.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "More theme colors",
+     "description": "Adds link, background, card, chip, icon, bar, selected tab, rail, pane divider, and navigation pill colors to Theme management, set separately for dark and light mode, and lets its preview show two panes and the navigation pill.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Name the comment sort a thread is in",
+     "description": "Names the sort a thread's comments are actually in, and marks the sort the post suggests, where Sync showed Top for a thread in Best and put (suggested) on whichever sort was picked.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Navigation pill",
+     "description": "Adds a setting under Settings > General for a floating pill that moves through posts, comments, and pictures, opens posts, and goes back, so Sync can be used from the pill alone. Off until turned on.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Offer reasons when reporting",
+     "description": "Offers the subreddit's own rules and Reddit's site-wide reasons when reporting a post, and sends the one chosen as the reason Reddit records. Sync only ever asks for a reason to be typed.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Open links from search",
+     "description": "Opens a link pasted into the search panel, or the end of a Reddit address such as r/pics/comments/abc123, as if it had been tapped in a comment.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Pick colors from the screen or a picture",
+     "description": "Adds a button to Sync's color picker for taking a theme color from a picture, such as a screenshot, and on Android 17 and later an eyedropper for anything on the screen.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Picture-in-picture for videos",
+     "description": "Adds a setting under Settings > Media that keeps a video playing in a small window when you leave the viewer. Off until turned on.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Play Reddit video links in Sync",
+     "description": "Opens a reddit.com/link/…/video/ link, a video uploaded into a post or a comment, in Sync's own video player instead of a browser.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Play Reddit videos that have no HLS playlist",
+     "description": "Plays a Reddit video from its DASH manifest rather than its HLS playlist. Some videos have no playlist at all and answer COULD NOT LOAD VIDEO while downloading perfectly; those play with this on.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Play a YouTube video where Sync's player cannot",
+     "description": "Plays the video in a web view when Sync's YouTube player fails to start, which it now always does: the player asks the official YouTube app for a service Google has removed. Covers the player in a link's sheet and the full screen one.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Predictive back gesture",
+     "description": "Shows the feed while you swipe back from a post, by sliding the post away or shrinking it, on Android 14 and later.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Read Instagram posts in Sync",
+     "description": "Opens an Instagram post as a thread, with its caption, its picture, and its comments, read from a Kittygram instance you host yourself. Nothing is fetched until you set that address, nothing is ever asked of Instagram directly, and a mirrored post cannot be voted on or replied to.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Read X posts in Sync",
+     "description": "Opens an X post as a thread, with its words, its pictures or video, and the replies under it, read from a Shitter instance you host yourself. Nothing is fetched until you set that address, nothing is ever asked of X directly, and a mirrored post cannot be voted on or replied to.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Recover post thumbnails from the archive",
+     "description": "Loads a post's thumbnail from the Wayback Machine when its Reddit preview has been purged.",
+     "default": true,
+     "category": "3. Archives",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Redirect Gfycat links to RedGifs",
+     "description": "Loads Gfycat links from RedGifs, including the autoplaying video Sync asks its own proxy for.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Repair a gallery Reddit says has failed",
+     "description": "Finds the pictures of a gallery that opens empty because Reddit marked them as failed, by asking i.redd.it for them, and leaves a gallery with nothing wrong untouched.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Report a Sync problem",
+     "description": "Adds a row that reports a problem with Sync, or with the patches, as a GitHub issue with the build and the link already filled in, and a way to record what the app logs, and the screen, while the problem happens. Nothing about your account is included, and a GitHub account is needed to post it.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Send a message without a subject",
+     "description": "Sends a message to a person without asking for a subject, which Reddit never shows: a new message arrives as a Reddit Chat message. A message to a subreddit's moderators still asks, since that one is what they see in their queue.",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show a hidden profile from the archive",
+     "description": "Fills in a profile from Project Arctic Shift when Reddit answers with nothing.",
+     "default": true,
+     "category": "3. Archives",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show a subreddit's banner on its feed",
+     "description": "Draws the banner a subreddit sets at the top of its posts, rather than only on its About page.",
+     "default": true,
+     "category": "4. Feed",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show crossposted galleries",
+     "description": "Draws a crosspost of a gallery with its pictures, as the original is drawn, rather than as a link with none.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show downloads as a Live Update",
+     "description": "Shows a download's progress at the top of the notifications, on the lock screen, and in the status bar, on Android 16 and later.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show media in a comment where it sits",
+     "description": "Draws a link in a comment as the picture or video it points at rather than as a chip naming where it goes.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show polls",
+     "description": "Draws a poll's options, what each has been given, and when voting closes under the post, with a link out to vote. Sync otherwise shows a poll as an empty post.",
+     "default": true,
+     "category": "6. Text",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show posts hidden from a profile",
+     "description": "Adds a chip to a profile that fills in the posts and comments its author has taken off it, from Project Arctic Shift. Nothing is asked of the archive until the chip is tapped.",
+     "default": true,
+     "category": "3. Archives",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show the feed while a post is swiped away",
+     "description": "Draws the screen behind a post as it is dragged aside, which is otherwise left black.",
+     "default": true,
+     "category": "4. Feed",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show videos posted in comments",
+     "description": "Draws a video posted in a comment in the comment, and plays it when tapped.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Sign in again without a duplicate account",
+     "description": "Signing in to an account Sync already has replaces it rather than adding a second copy, so the account list stays as it was and the newer sign-in is the one that is used. Without this, signing in again leaves two identical rows in the account switcher, one of them holding credentials that have been superseded.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Restores functionality of the app by using custom client ID.",
+     "default": true,
+     "category": "1. Essentials",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Refer to Sync Up documentation for more information on what to put here. It can be left empty and set in the app afterwards, under Settings > Everything else > Sync Up client; the app cannot sign in until one is given in one place or the other.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Sync Up documentation for more information on what to put here. Default value is RedReader's redirect URI. It can also be changed in the app, under Settings > Everything else > Sync Up client.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Sync Up documentation for more information on what to put here. Default value is RedReader's user agent. It can also be changed in the app, under Settings > Everything else > Sync Up client.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.25.1",
+       "values": null
+      },
+      {
+       "key": "imgur-client-id",
+       "title": "Imgur client ID",
+       "description": "What to identify as when uploading a picture to Imgur. Sync's own has run out of its daily allowance, so uploading fails until this is one of your own; refer to Sync Up documentation for how to get one.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "981c2f80e996ca3",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Stack a link post's picture over its title in columns",
+     "description": "Draws a link post's picture across the top of its card with the title underneath where the feed is in more than one column, instead of beside the title in the width that is left over.",
+     "default": true,
+     "category": "4. Feed",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Stop comments ghosting as a thread folds",
+     "description": "Collapsing or expanding a comment draws the thread twice over for a moment, one copy sliding across the other. Compresses the comments being folded away or unfolded into the space they occupy, so nothing is ever drawn over anything.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Stop the toolbar menus closing the app",
+     "description": "Keeps Sync open when the sort or overflow button in the toolbar is tapped, which closes it on some devices.",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Sync's actions in the share sheet",
+     "description": "Adds Open in browser, Copy title, and Copy as Markdown to the top of Android's share sheet when sharing from Sync, on Android 14 and later.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Tidy interactive posts",
+     "description": "Replaces the notice Reddit leaves on a post Sync cannot draw — a game or another interactive post — with one line saying what it is and a link to open it.",
+     "default": true,
+     "category": "6. Text",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Translate posts and comments",
+     "description": "Translates a post or comment where it sits, on this device, through DeepL, or Google Cloud.",
+     "default": true,
+     "category": "6. Text",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Unblock Imgur",
+     "description": "Loads Imgur pictures, videos, and albums another way where Imgur refuses the region, through DuckDuckGo's image proxy, a Rimgo instance, or a proxy of your own. Off until it is turned on under Settings > Redirects.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Unlock 90 or 120 Hz where Sync is held at 60",
+     "description": "For phones that keep apps at 60 Hz unless they ask for more: Sync asks for the screen's highest refresh rate. Phones that already run it faster see no change.",
+     "default": true,
+     "category": "5. Interface",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Unlock Sync Ultra",
+     "description": "Turns on the Sync Ultra features that work on the phone alone, including painting users and reading text out of images, and removes the offers to buy it. Tagging users works without it, and removed comments are restored by Automatically undelete Reddit content.",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Upload pictures to Reddit",
+     "description": "Uploads a picture to Reddit, which hosts them itself, rather than to Imgur, whether it is being posted or written into a comment. Sync's own Imgur key is shared by every copy of the app and has been spent, so an upload fails; this needs no key of its own, only the account already signed in. Where Reddit cannot be reached the app still tries Imgur as before.",
+     "default": true,
+     "category": "2. Media",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Use /user/ endpoint",
+     "description": "Replaces the deprecated /u profile endpoint with /user.",
+     "default": true,
+     "category": "1. Essentials",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Colorful viewer backgrounds everywhere",
+     "description": "Sync's Use colorful backgrounds applies however a picture is opened, so one opened from the feed is drawn on a color from the picture, as one opened from its post is.",
+     "default": true,
+     "category": "2. Media",
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Floating bottom bar",
+     "description": "Adds settings under Settings > General to draw the bottom bar as a rounded bar floating over the feed, and to put see-through or frosted glass behind the bar and the floating button. Off until turned on.",
+     "default": true,
+     "category": "5. Interface",
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fonts",
+     "description": "Adds an app font, chosen under Settings > General, and families to pick for each view's titles, descriptions, and text, each drawn at the weight that part already had. Adds Inter, Geist, Figtree, Manrope, and Plus Jakarta Sans.",
+     "default": true,
+     "category": "5. Interface",
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Glass look",
+     "description": "Adds a setting under Settings > General that redraws Sync in glass: posts, comments, and settings as panes over a soft wash of the theme's color, glass buttons and chips, dark glass controls in the viewer and the album, and gentle motion, each of which can be shaped or turned off. Off until turned on.",
+     "default": true,
+     "category": "5. Interface",
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Icon sets",
+     "description": "Lets you choose the icons Sync draws from ten sets: Sync's own, Tabler, Lucide, Phosphor, Material Symbols, Material Design Icons, Heroicons, Fluent, Bootstrap, and Iconoir, with a preview of each. Starts on Sync's own. Votes and saves are drawn filled.",
+     "default": true,
+     "category": "5. Interface",
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Resizable panes",
+     "description": "Adds handles in tablet mode that drag to resize the two panes and to widen the side bar, which then shows each button's name.",
+     "default": true,
+     "category": "5. Interface",
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Views per feed",
+     "description": "Change view shows and changes the view of the feed it is opened on where the feed has one of its own, and Customize view opens on that view, with the default view, this feed's view, and every feed's own view at the top. Its View type chips show any view's settings without making it the default.",
+     "default": true,
+     "category": "4. Feed",
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "IMXEren/mix-patches",
+   "url": "https://gitlab.com/IMXEren/mix-patches",
+   "stars": 7,
+   "updated": "2026-12-17",
+   "author": "IMXEren",
+   "description": "Mix Patches",
+   "changelogUrl": "https://gitlab.com/IMXEren/mix-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=IMXEren/mix-patches",
+   "patches": [
+    {
+     "name": "Add Reddit chat",
+     "description": "Adds Reddit chat to the Inbox.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Add archive links to post menu",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Animated profile pictures",
+     "description": "Plays animated profile pictures and animated PNGs in the image viewer.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Choose video quality",
+     "description": "Replaces the viewer's HD button on Reddit videos with a choice of the video's renditions.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Changes the app package name to allow installing Sync alongside the original. By default \".morphe\" is appended to the package name.",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Custom fonts",
+     "description": "Adds fonts picked from files, variable fonts included, to Sync's typeface choices.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Diagnostics",
+     "description": "Saves crash reports and reports on request, with optional detailed tracing.",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Disable Sync for Lemmy bottom sheet",
+     "description": "Disables the bottom sheet at the startup that asks you to signup to \"Sync for Lemmy\".",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Enable predictive back gesture",
+     "description": "Use Android's predictive back navigation.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix /api/info endpoint",
+     "description": "Emulates /api/info.json post lookups via /comments/<id>.json, indirectly fixing Reddit gallery loading.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix /s/ links",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix GIF decoding",
+     "description": "Opens GIFs with a stray byte between frames, which the image viewer fails to load.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Image Post Selftext",
+     "description": "Fixes selftext in image posts to properly render Markdown.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Other discussions",
+     "description": "Uses Reddit search for Other discussions and applies the selected sort.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Reddit Video Links",
+     "description": "Fixes reddit video links (reddit.com/link/.../video) so they open in the native video player.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Redgifs API",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Restore comment",
+     "description": "Fixes the \"Restore Comment\" feature (requires Sync Ultra) by fetching from an alternative API. Also includes UI changes to make this feature more accessible.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix image link detection",
+     "description": "Opens WebP images and image links with a query string in the image viewer instead of the browser.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix imgur links",
+     "description": "Fixes imgur.com/a/ links to properly display in the image viewer.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix inline images",
+     "description": "Fixes images in text posts showing as plain links instead of rendering inline. Also adds captions below the images where applicable.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix post thumbnails",
+     "description": "Fixes loading post thumbnails by correcting their URLs.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix r/random",
+     "description": "Restores random subreddit functionality by fetching from an alternative API.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix random crash",
+     "description": "Fixes an occasional crash while browsing Reddit.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix redirected threads",
+     "description": "Opens threads in subreddits whose thread links the API redirects to a subreddit search.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix subreddit About and Wiki",
+     "description": "Fills empty About and Wiki pages from the subreddit's sidebar widgets and wiki pages.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix video downloads",
+     "description": "Fixes a bug in Sync's MPD parser resulting in only the audio-track being saved.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix webpage previews",
+     "description": "Recovers broken webpage preview images from their own Open Graph metadata.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Hacker News Feed",
+     "description": "Integrates Hacker News (news.ycombinator.com) into Reddit Sync as a custom feed.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Keyword filter matching",
+     "description": "Adds whole-word, regex and loose matching to keyword filters, with per-filter toggles and bulk editing.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Modify login WebView",
+     "description": "Modify the WebView used for logging into Reddit to prevent login issues.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Open Redgifs links in WebView on failure",
+     "description": "Falls back to Sync's in-app WebView when native Redgifs playback fails.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Restore deleted content",
+     "description": "Restores removed posts, comments and banned-subreddit listings from Arctic Shift, with Wayback fallback for unavailable media.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show linked images inline",
+     "description": "Shows direct Reddit images and Giphy GIFs inline in posts and comments.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show linked videos inline",
+     "description": "Shows Reddit videos embedded in post text and comments inline.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show subreddit highlights",
+     "description": "Pins the subreddit's community highlights atop its hot feed, as on the website.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show subreddit weekly stats",
+     "description": "Shows weekly visitors and contributions in place of the online count Reddit no longer returns.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Restores functionality of the app by using custom client ID. Configure the client in Morphe Settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "clientId",
+       "title": "Default client ID",
+       "description": null,
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Default",
+       "values": null
+      },
+      {
+       "key": "redirectUri",
+       "title": "Default redirect URI",
+       "description": null,
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "userAgent",
+       "title": "Default User-Agent",
+       "description": null,
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "org.quantumbadger.redreader/1.25.1",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Translation",
+     "description": "Translates posts and comments into any language without Sync Ultra, with optional auto-translate.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Unhide profile feed",
+     "description": "Loads hidden and removed profile submissions and comments from Arctic Shift.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Unlock Sync Ultra",
+     "description": "Unlocks Sync Ultra Lifetime.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Use /user/ endpoint",
+     "description": "Replaces the deprecated endpoint for viewing user profiles /u with /user, that used to fix a bug.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Use Reddit media uploads",
+     "description": "Uploads images, galleries and videos to Reddit instead of the anonymous Imgur upload. Video comments need a web session.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Use Reddit web session",
+     "description": "Keeps a Reddit website session per account for features the app's API access cannot reach, and retries requests Reddit blocks through it.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Add Best post sort",
+     "description": "Adds Best to the default post sort and subreddit sort menus.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Clone Sync for Reddit",
+     "description": "Changes the app package name to allow installing Sync alongside the original. By default \".morphe\" is appended to the package name.",
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Glide decode fallback",
+     "description": "Lets Glide report a missing decoder and try another image source.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix OAuth rate-limit date parsing",
+     "description": "Reads Reddit's rate-limit response dates on devices using non-English locales.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix install source lookup",
+     "description": "Avoids the startup and Sync Ultra settings crash on Android 10 and older, where the install-source check needs Android 11.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix saved post sort",
+     "description": "Corrects how Sync reads saved default and per-feed post sorts.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "trulow/sync-reddit-fixes",
+   "url": "https://github.com/trulow/sync-reddit-fixes",
+   "stars": 7,
+   "updated": "2026-10-30",
+   "author": "trulow",
+   "description": "Morphe patches that fix load more comments and Reddit galleries in Sync for Reddit and Sync for Reddit Pro",
+   "changelogUrl": "https://raw.githubusercontent.com/trulow/sync-reddit-fixes/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=trulow/sync-reddit-fixes",
+   "patches": [
+    {
+     "name": "Fix Reddit galleries",
+     "description": "Fixes Reddit image galleries failing to load (\"Could not load gallery\") since Reddit blocked /api/info for third-party clients. Galleries are loaded from /comments instead.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Redgifs API",
+     "description": "Fixes \"Error connecting to Redgifs\": answers the Redgifs endpoints Sync relies on that were removed, uses Redgifs' temporary token, and fixes video ids taken from links like redgifs.com/watch/{id}/?92. Works on Sync and Sync Pro. Turn off Patcheddit's \"Fix Redgifs API\" when using this one: both change the same code.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix load more comments",
+     "description": "Fixes \"Error loading more comments\" since Reddit blocked /api/morechildren for third-party clients. The missing comments are loaded from /comments instead. At the bottom of very large threads Reddit's 500 comment limit can still leave some out.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Unlock Sync Ultra",
+     "description": "Unlocks Sync Ultra Lifetime.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "burakdede0/SyncPatch",
+   "url": "https://github.com/burakdede0/SyncPatch",
+   "stars": 3,
+   "updated": "2026-10-22",
+   "author": "burakdede0",
+   "description": "Morphe patches for Sync for Reddit app, built with AI.",
+   "changelogUrl": "https://raw.githubusercontent.com/burakdede0/SyncPatch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=burakdede0/SyncPatch",
+   "patches": [
+    {
+     "name": "Exit on single back press",
+     "description": "Makes the app exit on the first back press.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix hardcoded title fonts",
+     "description": "Replaces hardcoded fonts.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Predictive back gesture",
+     "description": "Enables predictive back gestures.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "edbfi/apk-patches",
+   "url": "https://github.com/edbfi/apk-patches",
+   "stars": 2,
+   "updated": "2026-12-05",
+   "author": "edbfi",
+   "description": "Patches for Morphe + Revanced Patcher",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=edbfi/apk-patches",
+   "patches": [
+    {
+     "name": "Disable Sync for Lemmy bottom sheet",
+     "description": "Removes the Sync for Lemmy promotion that shows at every start.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Removes ads and the ad consent form, and keeps the ad SDKs from starting.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Enable Sync Ultra",
+     "description": "Enables the Sync Ultra features that work without Sync's servers, loads website previews on the device, and hides the cloud features that need them.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix /s/ links",
+     "description": "Opens Reddit share links (/s/) as the post they point to, from the app and from other apps.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Imgur",
+     "description": "Fixes Imgur albums failing to open, album previews in comments and posts staying blank, and Imgur uploads failing.",
+     "default": true,
+     "options": [
+      {
+       "key": "Imgur client ID",
+       "title": null,
+       "description": "The Imgur API client ID to load albums and upload images with. The default is RedReader's.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "c3713d9e7674477",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Other discussions",
+     "description": "Fixes \"Other discussions\" failing to load, by searching Reddit for the link instead.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Redgifs",
+     "description": "Fixes Redgifs videos not loading, Enhanced autoplay's included.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix Tenor previews",
+     "description": "Fixes previews of Tenor links in comments and posts staying blank.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix View more comments",
+     "description": "Fixes \"View more\" not loading further comments.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix galleries",
+     "description": "Fixes Reddit galleries failing to open.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix post thumbnails",
+     "description": "Fixes post thumbnails not loading.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix video downloads",
+     "description": "Fixes downloaded Reddit videos having only audio.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Hide Gfycat link previews",
+     "description": "Hides the blank previews of Gfycat links in comments and posts. Gfycat shut down in 2023.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Restores login and browsing by using another app's Reddit OAuth client.",
+     "default": true,
+     "options": [
+      {
+       "key": "OAuth client ID",
+       "title": null,
+       "description": "The Reddit OAuth client ID of an installed app. The default is RedReader's. Change the redirect URI and User-Agent with it.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "yH0aTnJEt6qUgGn835B4vg",
+       "values": null
+      },
+      {
+       "key": "Redirect URI",
+       "title": null,
+       "description": "The redirect URI registered for the client ID, without characters that need URL encoding.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "User-Agent",
+       "title": null,
+       "description": "The User-Agent sent to Reddit: that of the app the client ID belongs to.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "org.quantumbadger.redreader/1.27",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Use /user/ endpoint",
+     "description": "Requests user profiles from /user/ instead of /u/. Not needed today: Reddit redirects /u/ to /user/, and the app follows the redirect.",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sazap10/sync-patches",
+   "url": "https://github.com/sazap10/sync-patches",
+   "stars": 2,
+   "updated": "2026-11-07",
+   "author": "sazap10",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sazap10/sync-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sazap10/sync-patches",
+   "patches": [
+    {
+     "name": "Default posts sort: Best",
+     "description": "Uses Best as the front page's posts sort until you choose a default posts sort in settings. Subreddits keep Hot, and sorts you saved for a feed are kept.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Disable Crashlytics",
+     "description": "Stops Firebase Crashlytics from collecting and sending crash reports.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Log crashes",
+     "description": "Writes every crash to a text file in Download/SyncCrashes, so crashes can be reported without adb.",
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Skip onboarding",
+     "description": "Opens the main feed on first launch instead of Sync's welcome and setup screens.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Target SDK 36",
+     "description": "Raises targetSdkVersion to 36. Adds export flags to runtime broadcast receivers, declares foreground service types and their permissions, opts out of predictive back, and fixes the toolbar-anchored bottom sheets under enforced edge-to-edge.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "OgunHva/SyncIt",
+   "url": "https://github.com/OgunHva/SyncIt",
+   "stars": 1,
+   "updated": "2026-11-30",
+   "author": "OgunHva",
+   "description": "Morphe patches for Sync for Reddit",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=OgunHva/SyncIt",
+   "patches": [
+    {
+     "name": "Color comment scores",
+     "description": "Colors a comment's score number orange when positive and purple when negative. The more points a comment has, the stronger the color. The word points keeps the normal text color. Hidden scores are left alone.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Color post scores",
+     "description": "Colors a post's score number orange when positive and purple when negative. The more points a post has, the stronger the color. The word points keeps the normal text color.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Hide the card dropdown button",
+     "description": "Hides the expand chevron on the right side of each post in the list, compact and smaller card layouts, and gives its width back to the post text.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Make preview links tappable",
+     "description": "Keeps links in the text under a post tappable in feed previews, where Sync otherwise drops them. Only the links are restored, so the text keeps the size chosen in the app's settings.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Move the card score to the bottom",
+     "description": "Splits the score line out of the post description in the list, compact and smaller card layouts, then stretches the text over the full row height: the title sits at the top, the points and comments at the bottom, and the author line fills the space between them. The post's flair moves onto the score line, right-aligned after the comments. Full card layouts are unchanged.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Show commenter's top subreddits",
+     "description": "Adds a line under each comment with the three subreddits the commenter is most active in, worked out from their recent public activity on Project Arctic Shift. Answers are cached per author; comments without a cache entry ask the archive in the background.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Use /user/ for profiles",
+     "description": "Rewrites the deprecated /u profile path to /user when a Reddit request is built, which Reddit still serves. Safe beside another bundle's string-based fix.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ram-prices/AfterSync",
+   "url": "https://github.com/ram-prices/AfterSync",
+   "stars": 1,
+   "updated": "2026-09-18",
+   "author": "ram-prices",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/ram-prices/AfterSync/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ram-prices/AfterSync",
+   "patches": [
+    {
+     "name": "Center media in posts",
+     "description": "Centers images, GIFs, and videos embedded in a post's own body horizontally. Media in comments stays left-aligned.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Clean up root settings menu",
+     "description": "Removes the dead \"Developer options\" visibility-check code left behind after removing it from Sync for Reddit's settings menu. This is the bytecode fix \"Clean up root settings menu (resources)\" needs to avoid a crash — select that patch too (or select this one, which pulls it in automatically).",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Clean up root settings menu (resources)",
+     "description": "Removes the \"New\" category (\"Developer options\", \"Legacy settings\", and its promotional banner) and moves \"Run setup\" into the \"Other\" category in Sync for Reddit's settings. This patch only edits XML — see \"Clean up root settings menu\" for the matching bytecode fix this resource change requires to avoid a crash.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix blank images in post bodies",
+     "description": "Fixes images embedded directly in a post's own body (not a comment) showing as blank boxes in Sync for Reddit, by giving that render path the available-width value it was never being given.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix comment image margins from missing dimensions",
+     "description": "Fixes comment-embedded preview.redd.it images being boxed as if they were square (causing large empty margins around non-square photos) by giving them the same real-dimension lookup from Reddit's own metadata that post bodies already get.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Fix inline comment/post images",
+     "description": "Fixes comment and post images hosted on preview.redd.it showing as a raw link instead of embedding, widens the size/aspect-ratio limits that reject large images from embedding at all, adds a caption below images whose link text isn't just the bare URL, stops embedded images/GIFs from being stretched to a square, caps their size, gives Giphy embeds a real animated fallback instead of a static link chip when Reddit's own size metadata for them is missing, and properly embeds bare i.redd.it (and similar) image/GIF links pasted directly in a comment instead of showing a small frozen link-preview chip.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Hide online user counter",
+     "description": "Hides the subreddit info screen's \"number of users online\" count, which Reddit's API no longer provides to this app at all (confirmed — not a simple field rename), instead of always showing an incorrect 0. The member count is unaffected.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Rebrand About screen",
+     "description": "Renames \"Everything else\" to \"About\", removes \"Help and support\"/\"Rate app!\"/the original Credits entries, adds a row for the original app's version, and repurposes two Credits rows and their links for Morphe and this patch repo's GitHub page in Sync for Reddit. This is the bytecode fix \"Rebrand About screen (resources)\" needs to avoid a crash — select that patch too (or select this one, which pulls it in automatically).",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Rebrand About screen (resources)",
+     "description": "Renames \"Everything else\" to \"About\", removes \"Help and support\"/\"Rate app!\"/the original Credits entries, adds a row for the original app's version, and repurposes two Credits rows for Morphe and this patch repo's GitHub page in Sync for Reddit. This patch only edits XML — see \"Rebrand About screen\" for the matching bytecode fix this resource change requires to avoid a crash.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove Gestures settings",
+     "description": "Removes the \"Gestures\" section (Swipe to return, Dim behind activity, Swipe to return sensitivity) from Sync for Reddit's General settings screen, including the code that would otherwise crash the settings screen once those preferences no longer exist. This is the bytecode fix \"Remove Gestures settings (resources)\" needs to avoid a crash — select that patch too (or select this one, which pulls it in automatically).",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove Gestures settings (resources)",
+     "description": "Removes the \"Gestures\" section (Swipe to return, Dim behind activity, Swipe to return sensitivity) from Sync for Reddit's General settings screen. This patch only edits XML — see \"Remove Gestures settings\" for the matching bytecode fix this resource change requires to avoid a crash.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove Privacy section",
+     "description": "Removes the \"Privacy\" entry (privacy policy link, Crashlytics toggle, \"Delete Firebase installation ID\", \"Revoke GDPR consent for ads\") from Sync for Reddit's settings, now that telemetry and ads have already been removed.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove Restore purchases",
+     "description": "Removes the \"Restore purchases\" entry from Sync for Reddit's settings, plus the Sync Ultra screen's \"Restore subscription\" and dev-only \"Reset subscription locally\" buttons, now that Ultra and ad removal are unlocked unconditionally and don't depend on this state. This is the bytecode fix \"Remove Restore purchases (resources)\" needs to avoid a crash — select that patch too (or select this one, which pulls it in automatically).",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove Restore purchases (resources)",
+     "description": "Removes the \"Restore purchases\" entry from Sync for Reddit's settings, plus the Sync Ultra screen's \"Restore subscription\" and dev-only \"Reset subscription locally\" buttons, now that Ultra and ad removal are unlocked unconditionally and don't depend on this state. This patch only edits XML — see \"Remove Restore purchases\" for the matching bytecode fix this resource change requires to avoid a crash.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove Sync Ultra screen",
+     "description": "Relocates \"Translate text\"/\"Restore removed comments\"/\"Paint users\"/\"Tag users\" click behavior onto the Comments settings screen, and strips the now-pointless preference-wiring setup code from the Sync Ultra screen. This is the bytecode fix \"Remove Sync Ultra screen (resources)\" needs to avoid a crash — select that patch too (or select this one, which pulls it in automatically).",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove Sync Ultra screen (resources)",
+     "description": "Relocates \"Translate text\"/\"Restore removed comments\" into the existing \"View tweaks\" category and \"Paint users\"/\"Tag users\" into the existing \"Highlighting\" category on the Comments settings screen, then removes everything else on the Sync Ultra screen, including its entry point in the root settings menu. This patch only edits XML — see \"Remove Sync Ultra screen\" for the matching bytecode fix this resource change requires to avoid a crash.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove Ultra cloud backup",
+     "description": "Removes the redundant, Firebase-backend-dependent \"Cloud backup and restore\" section from Sync for Reddit's Backup settings screen. This is the bytecode fix \"Remove Ultra cloud backup (resources)\" needs to avoid a crash — select that patch too (or select this one, which pulls it in automatically).",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove Ultra cloud backup (resources)",
+     "description": "Removes the redundant, Firebase-backend-dependent \"Cloud backup and restore\" section from Sync for Reddit's Backup settings screen. This patch only edits XML — see \"Remove Ultra cloud backup\" for the matching bytecode fix this resource change requires to avoid a crash.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove Website previews",
+     "description": "Removes the \"Website previews\" toggle from Sync for Reddit's Sync Ultra screen and disables the underlying feature. This is the bytecode fix \"Remove Website previews (resources)\" needs to avoid a crash — select that patch too (or select this one, which pulls it in automatically).",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove Website previews (resources)",
+     "description": "Removes the \"Website previews\" toggle from Sync for Reddit's Sync Ultra screen and disables the underlying feature. This patch only edits XML — see \"Remove Website previews\" for the matching bytecode fix this resource change requires to avoid a crash.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Permanently disables ads in Sync for Reddit.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Disables Crashlytics crash reporting, Firebase Analytics collection, and a device/account registration call to Google's servers in Sync for Reddit. Depends on \"Remove telemetry (resources)\" for the Analytics half — that patch is also safe to use alone if you only want the Analytics flag disabled.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Remove telemetry (resources)",
+     "description": "Disables Firebase Analytics data collection in Sync for Reddit. Unlike most \"(resources)\"-suffixed patches in this project, this one is safe to use on its own — see \"Remove telemetry\" for the broader bytecode patch that also disables Crashlytics and a device/account registration call, and depends on this one rather than the other way around.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    },
+    {
+     "name": "Unlock Sync Ultra",
+     "description": "Permanently unlocks Sync Ultra locally, without depending on the abandoned app's validation servers. Also stops the paint/tag cloud-sync jobs, since they'd otherwise keep making network calls to a backend that may no longer respond.",
+     "default": true,
+     "versions": [
+      "com.laurencedawson.reddit_sync@v23.06.30-13:39"
+     ]
+    }
+   ]
+  }
+ ]
+}

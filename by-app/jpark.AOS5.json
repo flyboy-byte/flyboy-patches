@@ -1,0 +1,27 @@
+{
+ "package": "jpark.AOS5",
+ "name": "Anger of Stick 5",
+ "bundles": [
+  {
+   "repo": "MiguelNinja19/miguel-morphe-patches",
+   "url": "https://github.com/MiguelNinja19/miguel-morphe-patches",
+   "stars": 38,
+   "updated": "2026-12-05",
+   "author": "MiguelNinja19",
+   "description": "🧩Patches for Morphe, made with AI",
+   "changelogUrl": "https://raw.githubusercontent.com/MiguelNinja19/miguel-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MiguelNinja19/miguel-morphe-patches",
+   "patches": [
+    {
+     "name": "Free in-app purchases",
+     "description": "Skips Google Play Billing and credits IAP items (gem packs, coin packs, starter packs) directly. Lets the original failure path run after crediting to close the Contacting screen naturally. Also disables the startup purchase-restore flow.",
+     "default": true,
+     "versions": [
+      "jpark.AOS5@1.1.94",
+      "jpark.AOS5@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

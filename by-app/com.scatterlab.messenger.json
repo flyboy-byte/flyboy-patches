@@ -1,0 +1,50 @@
+{
+ "package": "com.scatterlab.messenger",
+ "name": "zeta",
+ "bundles": [
+  {
+   "repo": "yosarso/yosarso-patches",
+   "url": "https://codeberg.org/yosarso/yosarso-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "yosarso",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/yosarso/yosarso-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=yosarso/yosarso-patches",
+   "patches": [
+    {
+     "name": "Force Pro tier",
+     "description": "Use Zeta's Pro tier and an active Zeta Pass, and hide the Zeta Pass offer on My Page.",
+     "default": true,
+     "versions": [
+      "com.scatterlab.messenger@3.55.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Hide Zeta banner ads and skip automatic interstitial ads.",
+     "default": true,
+     "versions": [
+      "com.scatterlab.messenger@3.55.1"
+     ]
+    },
+    {
+     "name": "Restore Google sign-in via MicroG-RE",
+     "description": "Routes Zeta's Google sign-in through MicroG-RE using the original Play signature. Requires MicroG-RE.",
+     "default": true,
+     "versions": [
+      "com.scatterlab.messenger@3.55.1"
+     ]
+    },
+    {
+     "name": "Restore PairIP-protected code",
+     "description": "Replaces PairIP's VM with the original code of the protected methods, restores the string constants, and removes PairIP. arm64 only.",
+     "default": true,
+     "versions": [
+      "com.scatterlab.messenger@3.55.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

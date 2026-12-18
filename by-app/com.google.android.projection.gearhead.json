@@ -1,0 +1,48 @@
+{
+ "package": "com.google.android.projection.gearhead",
+ "name": "Android Auto",
+ "bundles": [
+  {
+   "repo": "Plyrs1/morphe-patches",
+   "url": "https://github.com/Plyrs1/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-08",
+   "author": "Plyrs1",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Plyrs1/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Plyrs1/morphe-patches",
+   "patches": [
+    {
+     "name": "Allow sideloaded apps",
+     "description": "Bypasses Play Store installation checks, allowing sideloaded third-party apps to appear and run on the Android Auto car head unit.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.google.android.projection.gearhead@17.7.663654-release",
+      "com.google.android.projection.gearhead@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ccloud-admin/gearhead-patches",
+   "url": "https://github.com/ccloud-admin/gearhead-patches",
+   "stars": 3,
+   "updated": "2026-11-26",
+   "author": "ccloud-admin",
+   "description": "Android Auto patches for Morphe: show sideloaded car apps without installer tricks",
+   "changelogUrl": "https://raw.githubusercontent.com/ccloud-admin/gearhead-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ccloud-admin/gearhead-patches",
+   "patches": [
+    {
+     "name": "Allow apps from any installer",
+     "description": "Makes Android Auto treat every app as installed from the Google Play Store, so sideloaded Android Auto apps show up in the car launcher without an installer app, developer settings or the \"Unknown sources\" setting.",
+     "default": true,
+     "versions": [
+      "com.google.android.projection.gearhead@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

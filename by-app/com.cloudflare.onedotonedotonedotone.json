@@ -1,0 +1,131 @@
+{
+ "package": "com.cloudflare.onedotonedotonedotone",
+ "name": "1.1.1.1 WARP",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Analytics / Telemetry",
+     "description": "Disables all Cloudflare telemetry by no-oping the analytics bundle builder and the Firebase event dispatchers.",
+     "default": true,
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.11"
+     ]
+    },
+    {
+     "name": "Disable SSL Pinning",
+     "description": "Bypasses OkHttp certificate pinning on Cloudflare API calls to allow TLS traffic inspection.",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.11"
+     ]
+    },
+    {
+     "name": "Spoof WARP+ Unlimited UI",
+     "description": "Forces WarpPlusState to UNLIMITED on every AccountData instance by intercepting the primary constructor before the account type field is written.",
+     "default": true,
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.11"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 103,
+   "updated": "2026-12-18",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "WARP Command Hub & Instant Launch",
+     "description": "Adds an in-app Command Hub (floating pill default OFF), trims SplashActivity launch animations, and cleanly dismisses unprompted WARP+ Unlimited & referral upsell interstitials.",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "WARP Custom App Label & Update Lock",
+     "description": "Customizes the home screen display name and locks android:versionCode to 2147483647 so Google Play Store does not overwrite your patched build.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "WARP Edge Trace, Tunnel Deck & Pure OLED Studio",
+     "description": "Adds a live https://1.1.1.1/cdn-cgi/trace Edge POP/RTT Diagnostics Studio and 1-tap Split-Tunnel, Excluded Apps, DNS Logs, Trusted Wi-Fi, Families & Private DNS Command Deck, paired with Pure Black OLED Canvas, Bedtime Dimmer, 120Hz, Keep Screen Awake, and Double-Back Exit Guard.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "WARP Side-by-Side Clone Package",
+     "description": "Renames the package and authorities so you can install a second independent 1.1.1.1 WARP instance beside the stock app.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "WARP Zero-Telemetry & Privacy Shield",
+     "description": "Blocks FirebaseAnalytics and Crashlytics background telemetry while preserving stock TLS certificate pinning, plus Accidental VPN Disconnect Guard, Link Sanitizer, Anti-Phishing, Biometric Lock, Recents Privacy Veil, and Flip-to-Hide Panic.",
+     "default": true,
+     "category": "02 · Network, Privacy & Security",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 22,
+   "updated": "2026-12-18",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Disable SSL pinning",
+     "description": "Bypasses OkHttp certificate pinning for TLS inspection.",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Disable analytics / telemetry",
+     "description": "Disables Cloudflare analytics and Firebase event logging.",
+     "default": true,
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Spoof WARP+ unlimited UI",
+     "description": "Shows every account as WARP+ unlimited.",
+     "default": true,
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    }
+   ]
+  }
+ ]
+}

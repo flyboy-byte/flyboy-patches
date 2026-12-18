@@ -1,0 +1,84 @@
+{
+ "package": "com.bandcamp.android",
+ "name": "Bandcamp",
+ "bundles": [
+  {
+   "repo": "RookieEnough/De-Vanced",
+   "url": "https://github.com/RookieEnough/De-Vanced",
+   "stars": 1399,
+   "updated": "2026-11-29",
+   "author": "RookieEnough",
+   "description": "ReVanced patches, migrated to Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/RookieEnough/De-Vanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RookieEnough/De-Vanced",
+   "patches": [
+    {
+     "name": "Remove play limits",
+     "description": "Disables purchase nagging and playback limits of not purchased tracks.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "iamhoshino/HoshinoExtraPatches",
+   "url": "https://github.com/iamhoshino/HoshinoExtraPatches",
+   "stars": 91,
+   "updated": "2026-11-29",
+   "author": "iamhoshino",
+   "description": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
+   "changelogUrl": "https://raw.githubusercontent.com/iamhoshino/HoshinoExtraPatches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=iamhoshino/HoshinoExtraPatches",
+   "patches": [
+    {
+     "name": "Allow Mobile Downloads",
+     "description": "Bandcamp: allows audio cache downloads over mobile data without the confirmation dialog.",
+     "category": "Bandcamp",
+     "versions": []
+    },
+    {
+     "name": "Disable Bandcamp Tracker",
+     "description": "Bandcamp: disables the first-party accessibility tracker that pings /api/tracker.",
+     "category": "Bandcamp",
+     "versions": []
+    },
+    {
+     "name": "Disable Onboarding Overlays",
+     "description": "Bandcamp: skips the one-time onboarding overlays for the play queue, long-press downloads and public playlist tooltips.",
+     "category": "Bandcamp",
+     "versions": []
+    },
+    {
+     "name": "Disable Support Banners",
+     "description": "Bandcamp: hides server-pushed banner dialogs such as update prompts, rate-me requests and announcements.",
+     "category": "Bandcamp",
+     "versions": []
+    },
+    {
+     "name": "Enable Hidden Settings",
+     "description": "Bandcamp: turns on hidden feature flags including audio-cache indicators, podcast player controls and public-playlist track visibility.",
+     "category": "Bandcamp",
+     "versions": []
+    },
+    {
+     "name": "Remove Play Count Limit",
+     "description": "Bandcamp: removes the free streaming play limit on unowned tralbums, so full tracks keep playing and the purchase nag never appears.",
+     "category": "Bandcamp",
+     "versions": []
+    },
+    {
+     "name": "Show Search Result Scores",
+     "description": "Bandcamp: always shows relevance scores in search results (admin debug flag show_search_result_score).",
+     "category": "Bandcamp",
+     "versions": []
+    },
+    {
+     "name": "Unlock Playback Speed",
+     "description": "Bandcamp: applies the playback-rate control to every track instead of podcasts only, so 1x, 1.5x and 2x speeds work for music too.",
+     "category": "Bandcamp",
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

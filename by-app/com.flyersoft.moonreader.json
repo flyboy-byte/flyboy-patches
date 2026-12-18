@@ -1,0 +1,74 @@
+{
+ "package": "com.flyersoft.moonreader",
+ "name": "Moon+ Reader",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics from collecting usage data and the Google Mobile Ads SDK from starting at launch.",
+     "default": true,
+     "versions": [
+      "com.flyersoft.moonreader@10.7",
+      "com.flyersoft.moonreader@10.8"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides full-screen ads and the Remove ads button in the side menu.",
+     "default": true,
+     "versions": [
+      "com.flyersoft.moonreader@10.7",
+      "com.flyersoft.moonreader@10.8"
+     ]
+    },
+    {
+     "name": "Unlock pro",
+     "description": "Unlocks Pro features, including PDF annotations and form filling, WebDAV and FTP sync, text-to-speech controls, the home screen widget and extra toolbar and shelf options. On a mount install, the home screen widget is not available.",
+     "default": true,
+     "versions": [
+      "com.flyersoft.moonreader@10.7",
+      "com.flyersoft.moonreader@10.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.flyersoft.moonreader@10.8"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks the Pro features.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.flyersoft.moonreader@10.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

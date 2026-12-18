@@ -1,0 +1,30 @@
+{
+ "package": "com.sonymobile.photopro",
+ "name": "Photography Pro",
+ "bundles": [
+  {
+   "repo": "alalloush/xperia-1v-camera-patches",
+   "url": "https://github.com/alalloush/xperia-1v-camera-patches",
+   "stars": 5,
+   "updated": "2026-11-26",
+   "author": "alalloush",
+   "description": "Morphe patches: Sony Xperia 1 VI camera app on the Xperia 1 V",
+   "changelogUrl": "https://raw.githubusercontent.com/alalloush/xperia-1v-camera-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=alalloush/xperia-1v-camera-patches",
+   "patches": [
+    {
+     "name": "Storage fallback",
+     "description": "Fixes \"Memory unavailable\" on ROMs that cannot create Android/data/<pkg>/files (LineageOS on the Xperia 1 V): the storage probe falls back to the app's internal storage. Photos still go to DCIM through MediaStore.",
+     "default": true,
+     "versions": [
+      "jp.co.sony.mc.cameraapp@1.0.2.A.0.8",
+      "jp.co.sony.mc.cameraapp@1.0.2.A.0.6 (experimental)",
+      "jp.co.sony.mc.cameraapp@any (experimental)",
+      "com.sonymobile.photopro@1.7.2.A.0.9",
+      "com.sonymobile.photopro@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

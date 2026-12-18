@@ -1,0 +1,1114 @@
+{
+ "package": "com.google.android.apps.youtube.music",
+ "name": "YouTube Music",
+ "bundles": [
+  {
+   "repo": "southstar21dev/southstar21-patches",
+   "url": "https://github.com/southstar21dev/southstar21-patches",
+   "stars": 72,
+   "updated": "2026-12-18",
+   "author": "southstar21dev",
+   "description": "Customizable Liquid Glass navigation bars, Doomscroll and ad blocking, and many more patches for Instagram & YouTube Music.",
+   "changelogUrl": "https://raw.githubusercontent.com/southstar21dev/southstar21-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=southstar21dev/southstar21-patches",
+   "patches": [
+    {
+     "name": "Disable dynamic player color",
+     "description": "Keeps the full player's background one neutral color instead of changing with each song's album art, and the Up next sheet and the lyrics too if you like. Switch it on and pick the color (YouTube Music's default, black, dark grey or your own) in the southstar21 Patches menu in the top bar. Requires Morphe Patches with GmsCore support, applied together in Expert mode.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.46.51",
+      "com.google.android.apps.youtube.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Ask Music button",
+     "description": "Removes the Ask Music AI assistant button (the sparkle) from the top bar, the full player, the mini player, the video's fullscreen controls and the search bar, with its banner. It can be switched off again in the southstar21 Patches menu in the top bar. Requires Morphe Patches with GmsCore support, applied together in Expert mode.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.46.51",
+      "com.google.android.apps.youtube.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Home background",
+     "description": "Removes the colored picture behind the top of Home, so it's plain black like the rest of the app. It can be switched off again in the southstar21 Patches menu in the top bar. Requires Morphe Patches with GmsCore support, applied together in Expert mode.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.46.51",
+      "com.google.android.apps.youtube.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Home shelves",
+     "description": "Hides the Home shelves you pick by their title, like Forgotten favorites or Music videos for you, the speed dial if you like, and Premium's smart downloads prompts. Pick them in the southstar21 Patches menu in the top bar. Requires Morphe Patches with GmsCore support, applied together in Expert mode.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.46.51",
+      "com.google.android.apps.youtube.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Library tweaks",
+     "description": "Adds a Downloads tab to search, to find songs, albums and playlists among your downloads, offline too, and makes the Library open with the filter you last picked. Both can be switched off in the southstar21 Patches menu in the top bar. Requires Morphe Patches with GmsCore support, applied together in Expert mode.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.46.51",
+      "com.google.android.apps.youtube.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Liquid Glass navigation bar",
+     "description": "Turns the bottom tab bar into floating iOS 26 style Liquid Glass with live background blur and edge refraction, with the mini player docked beside it as round album art with a progress ring, a glass playback bar above, and the content scrolling on behind them. Lightweight glass (the default, switchable to the full effect in the southstar21 Patches menu in the top bar) blurs on Android 14+ and gets a solid pill before that; the full effect adds refraction on Android 13+ and blur on Android 12+. Requires Morphe Patches with GmsCore support, applied together in Expert mode.",
+     "default": true,
+     "options": [
+      {
+       "key": "blurRadius",
+       "title": "Blur radius",
+       "description": "Blur applied to content behind the bar, in dp.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 4,
+       "values": {
+        "Clear": 2,
+        "Default": 4,
+        "Frosted": 12
+       }
+      },
+      {
+       "key": "refractionStrength",
+       "title": "Refraction strength",
+       "description": "How strongly the glass edge bends the content behind it, from 0 to 100.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 100,
+       "values": {
+        "Off": 0,
+        "Subtle": 30,
+        "Medium": 60,
+        "Default": 100
+       }
+      },
+      {
+       "key": "southstar21Style",
+       "title": "southstar21 style",
+       "description": "Thicker glass, and a press swells the selection into a magnifying drop of glass that wobbles and stretches as you drag it.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.youtube.music@9.46.51",
+      "com.google.android.apps.youtube.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "List cover size",
+     "description": "Makes the covers on the left of songs in playlists bigger, and in the other lists built the same way, like the library's. Pick the size in the southstar21 Patches menu in the top bar. Requires Morphe Patches with GmsCore support, applied together in Expert mode.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.46.51",
+      "com.google.android.apps.youtube.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Notification tweaks",
+     "description": "Puts the repeat button in the playback notification where the like button was, and can leave the album art out of the notification and the lock screen, with a plain color in its place. Pick them in the southstar21 Patches menu in the top bar. Requires Morphe Patches with GmsCore support, applied together in Expert mode.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.46.51",
+      "com.google.android.apps.youtube.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Player tweaks",
+     "description": "Adds player options to the southstar21 Patches menu in the top bar: the buttons under the song with only their icons, without dislike or in your own order, hiding or resizing the album art in the player and the mini player, a thicker seek bar with bigger or bold times under it, fading songs in and out, the player staying open when you start a mix from it, and seeking from the mini player. Requires Morphe Patches with GmsCore support, applied together in Expert mode.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.46.51",
+      "com.google.android.apps.youtube.music@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Gearslip music browser support",
+     "description": "Adds Gearslip access to personal Home and Library using the app's existing account. Enable Morphe's Android Auto patch alongside it. Verifies the real Android caller identity.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageNames",
+       "title": "Trusted Gearslip and DriveDeck packages",
+       "description": "Comma-separated installed Gearslip or DriveDeck host package names. Each caller must own its package under its actual callback UID.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.seb3thehacker.gearslip,app.seb3thehacker.gearslip.dev,app.johninnl.drivedeck,app.johninnl.drivedeck.dev",
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "stivencop414-bot/PatchLab",
+   "url": "https://github.com/stivencop414-bot/PatchLab",
+   "stars": 8,
+   "updated": "2026-12-15",
+   "author": "stivencop414-bot",
+   "description": "Community patches for various apps, compatible with Morphe. Improve privacy, customize features, and reduce ads.",
+   "changelogUrl": "https://raw.githubusercontent.com/stivencop414-bot/PatchLab/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=stivencop414-bot/PatchLab",
+   "patches": [
+    {
+     "name": "AI DJ - Signature Experience",
+     "description": "Integrates PatchLab AI DJ (Gemini, ElevenLabs, Deepgram Aura-2, OpenAI TTS & Android Neural voice, 1-tap LLM presets with fallback & shared key option, BYOK encrypted in Android Keystore, zero-latency prefetch, broadcast vocal DSP with silence trimming, race-free dual-bus dB ducking & AudioFocus fallback without pausing playback, 8-mood console with custom DJ requests and instant stop-voice control). Independent and optional; disabled at runtime until configured by the user.",
+     "default": true,
+     "category": "Interaction",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "AI DJ MediaSession bridge",
+     "description": "Adds a passive, toggleable MediaSession metadata, playback-state, and AudioFocus ducking bridge in PatchLab Music settings to prepare YouTube Music for Stage 2 AI DJ integration. Disabled by default in settings; makes zero network calls.",
+     "default": true,
+     "category": "Interaction",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Allow screenshots and screen recording",
+     "description": "Routes SurfaceView.setSecure(true) through PatchLab Music settings so screenshots and screen recordings work on non-DRM surfaces. Hardware Widevine L1 restrictions remain enforced by Android.",
+     "default": true,
+     "category": "Interaction",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs patched YouTube Music side-by-side under a distinct package name, updating manifest permissions, content provider authorities, hardcoded FileProvider authorities/fallbacks, and the Primes lifecycle allowlist. Signing in requires the \"GmsCore support\" patch and MicroG-RE.",
+     "default": true,
+     "category": "Misc",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name of the patched YouTube Music app. Must differ from com.google.android.apps.youtube.music.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.patchlab.android.apps.youtube.music",
+       "values": {
+        "PatchLab": "app.patchlab.android.apps.youtube.music"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Disable DRC audio compression",
+     "description": "Overrides isDrcEnabled in PlaybackAgnosticUserPreferences to disable Dynamic Range Compression (DRC) and preserve original audio dynamic range. Toggleable in PatchLab Music settings.",
+     "default": true,
+     "category": "Audio",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Disable analytics and telemetry",
+     "description": "Prevents YouTube Music from enabling Firebase Analytics collection and SIM country reporting, disables LogSamplerImpl coordinated sampling, strips Advertising ID permissions from AndroidManifest.xml, and removes tracking query parameters (si, pp, feature, utm_*) from shared links.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Disable audio ducking pause",
+     "description": "Prevents transient notification audio focus events from pausing YouTube Music playback by overriding the willPauseWhenDucked flag on both Media3 and AudioAttributesCompat AudioFocusRequest builders.",
+     "category": "Audio",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Enable audio/video switch and exclusive audio",
+     "description": "Enables switching between Song (audio) and Music Video without Premium paywalls (including on free accounts where YouTube omits linked video counterparts), unlocks exclusive audio-only playback, and prevents audio-only restriction aborts.",
+     "default": true,
+     "category": "Player",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Lets YouTube Music use MicroG-RE (GmsCore, package `app.revanced.android.gms`) instead of Google Play services so non-root installs work and can sign in with a Google account. Required for standard/Shizuku installs; MicroG-RE must be installed (https://github.com/MorpheApp/MicroG-RE/releases/latest).",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Hide ads and promotional UI",
+     "description": "Blocks in-stream audio and video ads, ad triggers and break slots, ad overlays, fullscreen promotional interstitials, MusicMealbar upsells, and sponsored Litho components with runtime toggles in PatchLab Music Settings.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Optimize memory and image cache",
+     "description": "Scales YouTube Music's Glide memory cache and bitmap pool screen budgets (0.5x default) and halves the hardcoded 30 MB / 5 MB Glide bitmap pool ceiling to reduce RAM (PSS/RSS) footprint without affecting audio quality.",
+     "default": true,
+     "category": "Performance",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Optimize network and QUIC",
+     "description": "Removes ad and telemetry domains (googleadservices.com, doubleclick.net, csi.gstatic.com, googlesyndication.com) from Cronet QUIC preconnect hints, disables background NetworkQualityEstimator RTT polling, skips per-request Cronet RequestFinishedInfo telemetry listeners, and adds a PatchLab toggle to disable QUIC on congested or UDP-throttled networks without affecting HTTP/2.",
+     "default": true,
+     "category": "Network",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Optimize startup, CPU, and battery",
+     "description": "Skips launching the high-priority Primes native-crash sidecar thread at startup and disables non-essential AppMeasurement, Phenotype background broadcast, and Primes Lifeboat background components in AndroidManifest.xml to reduce wakeups, scheduled jobs, and CPU overhead.",
+     "default": true,
+     "category": "Performance",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "PatchLab Music settings",
+     "description": "Adds an in-app PatchLab Music settings menu inside YouTube Music Settings to control RAM/cache optimization, startup/battery tuning, privacy, network/QUIC, ad UI hiding, audio, and AI DJ bridge.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Remove background playback restrictions",
+     "description": "Enables background audio playback when switching apps or turning off the screen, including for restricted and kids tracks, toggleable from PatchLab Music Settings.",
+     "default": true,
+     "category": "Player",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    },
+    {
+     "name": "Stability and startup fixes",
+     "description": "Fixes ContentProvider null-map ConcurrentMap.putAll crashes on startup (critical with MicroG-RE) and prevents Litho layout state-update loop crashes.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.50.51",
+      "com.google.android.apps.youtube.music@9.47.53"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "iAmGodKiller/M3-Redesign",
+   "url": "https://github.com/iAmGodKiller/M3-Redesign",
+   "stars": 6,
+   "updated": "2026-12-17",
+   "author": "iAmGodKiller",
+   "description": "M3-Redesign",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=iAmGodKiller/M3-Redesign",
+   "patches": [
+    {
+     "name": "Audio stream info",
+     "description": "Shows the active audio stream's actual codec, bitrate, and sample rate as a subtle line below the song title in the YouTube Music player screen.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.49.51",
+      "com.google.android.apps.youtube.music@9.50.51 (experimental)",
+      "com.google.android.apps.youtube.music@9.49.54 (experimental)",
+      "com.google.android.apps.youtube.music@9.44.56 (experimental)",
+      "com.google.android.apps.youtube.music@9.35.54",
+      "com.google.android.apps.youtube.music@9.15.51"
+     ]
+    },
+    {
+     "name": "M3 Redesign addon",
+     "description": "Redesigns the miniplayer, navigation bar, and Now Playing screen into a customizable Material 3 Expressive layout with wave seekbar, rotating wavy search button, ambient glow, and dynamic album palette.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.49.51",
+      "com.google.android.apps.youtube.music@9.50.51 (experimental)",
+      "com.google.android.apps.youtube.music@9.49.54 (experimental)",
+      "com.google.android.apps.youtube.music@9.44.56 (experimental)",
+      "com.google.android.apps.youtube.music@9.35.54",
+      "com.google.android.apps.youtube.music@9.15.51"
+     ]
+    },
+    {
+     "name": "Playlist song like button",
+     "description": "Adds a native like/unlike button alongside the menu button for every song in YouTube Music playlists.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.49.51",
+      "com.google.android.apps.youtube.music@9.50.51 (experimental)",
+      "com.google.android.apps.youtube.music@9.49.54 (experimental)",
+      "com.google.android.apps.youtube.music@9.44.56 (experimental)",
+      "com.google.android.apps.youtube.music@9.35.54",
+      "com.google.android.apps.youtube.music@9.15.51"
+     ]
+    },
+    {
+     "name": "Transparent status bar",
+     "description": "Makes the status bar completely transparent with true edge-to-edge scrolling across YouTube Music (Home, Samples, Explore, Library, Playlists, Albums, Artists, Search, and Now Playing) while keeping the status bar clock and icons visible.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.49.51",
+      "com.google.android.apps.youtube.music@9.50.51 (experimental)",
+      "com.google.android.apps.youtube.music@9.49.54 (experimental)",
+      "com.google.android.apps.youtube.music@9.44.56 (experimental)",
+      "com.google.android.apps.youtube.music@9.35.54",
+      "com.google.android.apps.youtube.music@9.15.51"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Dyskal/morphe-yt-music-discord-rpc",
+   "url": "https://github.com/Dyskal/morphe-yt-music-discord-rpc",
+   "stars": 5,
+   "updated": "2026-11-13",
+   "author": "Dyskal",
+   "description": "Morphe YT Music Discord RPC integration",
+   "changelogUrl": "https://raw.githubusercontent.com/Dyskal/morphe-yt-music-discord-rpc/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Dyskal/morphe-yt-music-discord-rpc",
+   "patches": [
+    {
+     "name": "Discord rich presence",
+     "description": "Adds Discord rich presence, cover art, and clickable music links. Configure it under Morphe → Misc → Discord rich presence. Requires official Morphe Settings (2.0.0+).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.youtube.music@9.43.51 (experimental)",
+      "com.google.android.apps.youtube.music@9.42.52 (experimental)",
+      "com.google.android.apps.youtube.music@9.41.52 (experimental)",
+      "com.google.android.apps.youtube.music@9.30.53",
+      "com.google.android.apps.youtube.music@9.20.53",
+      "com.google.android.apps.youtube.music@9.15.51"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mormislaw/zeekr-adapt-morphe-patches",
+   "url": "https://github.com/mormislaw/zeekr-adapt-morphe-patches",
+   "stars": 5,
+   "updated": "2026-10-28",
+   "author": "mormislaw",
+   "description": "Morphe patches porting zeekr-adapt: adapt phone apps to Zeekr DHU head units (Waze, Apple Music, Spotify, YouTube Music, Telegram, any app)",
+   "changelogUrl": "https://raw.githubusercontent.com/mormislaw/zeekr-adapt-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mormislaw/zeekr-adapt-morphe-patches",
+   "patches": [
+    {
+     "name": "DHU adapter",
+     "description": "Adapts the app to an automotive head unit (Zeekr DHU) with a high resolution screen that reports a low density: readable single-DPI scaling, floating back/settings button and the opt-in compatibility fixes of zeekr-adapt. Uses Pine framework hooks installed from android:appComponentFactory before Application.onCreate. Preset: Zeekr MediaCenter.",
+     "options": [
+      {
+       "key": "display",
+       "title": "Display / UI",
+       "description": "Category 1. Raises the density the app perceives, recomputes screen dp from the real usable pixels, unlocks orientation, adds the floating back/settings button, rounded corners, WebView text zoom and user agent. Disable for a bare shell (--no-display).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "metricsDpi",
+       "title": "Rendering DPI",
+       "description": "Density used for DisplayMetrics (rendering). Bigger means a larger UI. Keep it equal to the layout DPI. Can also be changed at runtime in the settings panel.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 280,
+       "values": {
+        "200 dpi (x1.25)": 200,
+        "240 dpi (x1.5)": 240,
+        "280 dpi (x1.75, default)": 280,
+        "320 dpi (x2.0)": 320,
+        "360 dpi (x2.25)": 360
+       }
+      },
+      {
+       "key": "configDpi",
+       "title": "Layout DPI",
+       "description": "Density written into Configuration (resource and layout selection). zeekr-adapt keeps it equal to the rendering DPI, a split density breaks fixed-size views.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 280,
+       "values": {
+        "200 dpi (x1.25)": 200,
+        "240 dpi (x1.5)": 240,
+        "280 dpi (x1.75, default)": 280,
+        "320 dpi (x2.0)": 320,
+        "360 dpi (x2.25)": 360
+       }
+      },
+      {
+       "key": "forceOrientation",
+       "title": "Unlock orientation",
+       "description": "Turns every Activity.setRequestedOrientation call into UNSPECIFIED, so portrait-locked apps follow the landscape head unit (--no-orientation disables it).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "fullscreen",
+       "title": "Fullscreen",
+       "description": "Hides the system bars in every activity. Off by default, the dp recompute accounts for the visible bars.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backButton",
+       "title": "Floating button",
+       "description": "Draggable floating button in every activity. Tap: back, long press: settings panel (DPI, button size, alpha, color, restart).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "backButtonOnlySettings",
+       "title": "Floating button opens settings only",
+       "description": "The button shows the current DPI and a tap opens the settings panel instead of going back.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backButtonSize",
+       "title": "Floating button size (dp)",
+       "description": "Size of the floating button, 24 to 96 dp.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 48,
+       "values": null
+      },
+      {
+       "key": "backButtonAlpha",
+       "title": "Floating button opacity",
+       "description": "Opacity of the floating button, 0.05 to 1.0.",
+       "required": true,
+       "type": "kotlin.Float",
+       "default": 0.5,
+       "values": null
+      },
+      {
+       "key": "backButtonColor",
+       "title": "Floating button color",
+       "description": "Color of the floating button as #RRGGBB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#4CAF50",
+       "values": null
+      },
+      {
+       "key": "roundedCorners",
+       "title": "Rounded corners",
+       "description": "Clips the activity content to rounded corners.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "roundedCornersRadius",
+       "title": "Corner radius (dp)",
+       "description": "Radius of the rounded corners.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 16,
+       "values": null
+      },
+      {
+       "key": "fontOverride",
+       "title": "Font override",
+       "description": "File name of a font inside the app's assets/fonts/ to apply to every TextView. Empty: off.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "userAgentOverride",
+       "title": "WebView user agent",
+       "description": "Returned by WebSettings.getDefaultUserAgent. Fixes web-rendered maps rejected by tile servers. Empty: keep the system user agent.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Mozilla/5.0 (Linux; Android 13; Pixel 5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+       "values": null
+      },
+      {
+       "key": "rootBypass",
+       "title": "Root bypass",
+       "description": "Category 2. Hides root and su from the app: Build.TAGS, File.exists, Runtime.exec, ProcessBuilder, PackageManager and root SystemProperties. For apps that refuse to run on rooted or userdebug head units.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "emulatorBypass",
+       "title": "Emulator bypass",
+       "description": "Category 3. De-genericises Build.* and qemu/goldfish SystemProperties.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "automotiveFix",
+       "title": "Automotive de-mask",
+       "description": "Category 4. isAutomotiveOS() and hasSystemFeature(automotive) return false, UiModeManager reports NORMAL, Configuration.uiMode loses CAR and the Android Auto connection query is blocked. Fixes the blank/white screen of car-aware apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "networkBypass",
+       "title": "Network bypass",
+       "description": "Category 5a. NetworkCapabilities.hasCapability/hasTransport and NetworkInfo.isConnected report connected (head unit internet over Ethernet/TBOX without Android validation).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "simReady",
+       "title": "SIM ready",
+       "description": "Category 5b. getSimState returns READY and key_use_cellular_data reads true. Harmful to SIM-aware apps such as phone number registration.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "mediaBridge",
+       "title": "Zeekr MediaCenter bridge",
+       "description": "Category 6. Registers the app's MediaSession with ZeekrMediaCenterService: steering wheel control, cover art, metadata and reboot resume. Adds CoverProvider, RecoveryReceiver and the com.zeekr.mediacenter package query. Media apps only.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "allowCapture",
+       "title": "Allow screen capture",
+       "description": "Category 7. Strips FLAG_SECURE so the screen can be captured or mirrored.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "debug",
+       "title": "Debug logging",
+       "description": "Category 8. Verbose logs, read with adb logcat -s DhuAdapter.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "copySign",
+       "title": "Copy original signature",
+       "description": "Category 9. Stores the genuine signer certificate of the original APK and returns it to the app's own signature self-check. Requires the original, store-signed APK.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "bartlomiejfornalczyk/morphe-patches",
+   "url": "https://github.com/bartlomiejfornalczyk/morphe-patches",
+   "stars": 3,
+   "updated": "2026-10-19",
+   "author": "bartlomiejfornalczyk",
+   "description": "Morphe Patches for Google Maps and YouTube Music that enable music player during navigation",
+   "changelogUrl": "https://raw.githubusercontent.com/bartlomiejfornalczyk/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bartlomiejfornalczyk/morphe-patches",
+   "patches": [
+    {
+     "name": "Allow external media browser connections",
+     "description": "Allows Google Maps, Android Auto, and third-party media controllers to connect to YouTube Music.",
+     "default": true,
+     "options": [
+      {
+       "key": "tileSupermix",
+       "title": "Tile: My Supermix",
+       "description": "Personalized endless radio mix in external media browsers (Google Maps, Android Auto).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tileLikedMusic",
+       "title": "Tile: Liked Music",
+       "description": "Your favorite liked songs library in external media browsers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tileLikeCurrentSong",
+       "title": "Tile: Like Current Song",
+       "description": "Quick thumbs-up action tile for the currently playing track in external media browsers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tileResumePlayback",
+       "title": "Tile: Resume Playback",
+       "description": "Quick resume / unpause action tile in external media browsers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tileDownloadedSongs",
+       "title": "Tile: Downloaded Songs",
+       "description": "Offline downloaded music library in external media browsers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tileMixedForYou",
+       "title": "Tile: Mixed for You",
+       "description": "Mixed for you road trip radio in external media browsers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tilePopCertified",
+       "title": "Tile: Pop Certified",
+       "description": "Certified pop hits playlist in external media browsers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tileDancePartyHits",
+       "title": "Tile: Dance Party Hits",
+       "description": "Upbeat dance & EDM anthems in external media browsers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tilePumpUpEnergy",
+       "title": "Tile: Pump-Up Energy",
+       "description": "High energy workout & driving hits in external media browsers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tileTrending20",
+       "title": "Tile: Trending 20",
+       "description": "Top 20 trending chart playlist in external media browsers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "tileTrendingMusicVideos",
+       "title": "Tile: Trending Music Videos",
+       "description": "Top trending music videos playlist in external media browsers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "tilePopularRightNow",
+       "title": "Tile: Popular Right Now",
+       "description": "Popular hit songs playlist in external media browsers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Allow external media browser launch",
+     "description": "Adds MAIN and DEFAULT intent-filters to MusicActivity so external controllers like Google Maps can open the app.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "JacksonJones2003/origin-island-patches",
+   "url": "https://github.com/JacksonJones2003/origin-island-patches",
+   "stars": 3,
+   "updated": "2026-12-09",
+   "author": "JacksonJones2003",
+   "description": "Patches for use with Morphe that make YouTube Music work with the OriginOS music card (Origin Island and lock screen player) on vivo and iQOO phones",
+   "changelogUrl": "https://raw.githubusercontent.com/JacksonJones2003/origin-island-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JacksonJones2003/origin-island-patches",
+   "patches": [
+    {
+     "name": "Jovi voice requests",
+     "description": "Lets the Jovi voice assistant play songs asked for by voice. Only works in a second copy of YouTube Music installed next to it under the package of QQ Music with the Clone app patch.",
+     "versions": [
+      "com.google.android.apps.youtube.music@any (experimental)",
+      "com.google.android.apps.youtube.music@9.40.51"
+     ]
+    },
+    {
+     "name": "Lyrics in player",
+     "description": "Shows the line of the lyrics that is sung between the cover and the title in the player. Requires the Third-party lyrics patch.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.youtube.music@any (experimental)",
+      "com.google.android.apps.youtube.music@9.40.51"
+     ]
+    },
+    {
+     "name": "Origin Island music card",
+     "description": "Lets the OriginOS music card on the lock screen and Origin Island like songs, switch between repeat and shuffle, show the playlist, the playlists of the library and the downloads, and show the lyrics of the Third-party lyrics patch.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package to install this copy of YouTube Music under.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Keep",
+       "values": {
+        "Keep the package of YouTube Music": "Keep",
+        "Offered by the card as YouTube Music while nothing plays": "cn.missevan",
+        "Offered by the card as Qi Shui Yin Yue while nothing plays": "com.luna.music"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.youtube.music@any (experimental)",
+      "com.google.android.apps.youtube.music@9.40.51"
+     ]
+    },
+    {
+     "name": "Pause on fold",
+     "description": "Pauses what plays when a foldable phone is closed.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube@any (experimental)",
+      "com.google.android.youtube@21.38.123",
+      "com.google.android.apps.youtube.music@any (experimental)",
+      "com.google.android.apps.youtube.music@9.40.51",
+      "com.lastwave.app@any (experimental)",
+      "com.lastwave.app@4.3.1",
+      "com.lastwave.app@5.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "darkfakinaway69/byd-app-morphe-patches",
+   "url": "https://github.com/darkfakinaway69/byd-app-morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "darkfakinaway69",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/darkfakinaway69/byd-app-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=darkfakinaway69/byd-app-morphe-patches",
+   "patches": [
+    {
+     "name": "Assistant autoplay",
+     "description": "Lets the BYD Destroyer Assistant play songs in the background, like Google Assistant (no YouTube Music or Spotify screen). In YouTube Music it also plays the top result for its (or, optionally, any app's) play-from-search requests instead of only showing the search results.",
+     "default": true,
+     "options": [
+      {
+       "key": "everyRequest",
+       "title": "Every request",
+       "description": "YouTube Music: play the top result for every \"play from search\" request, not only the BYD Destroyer Assistant's (which asks for it with its AUTOPLAY extra).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.youtube.music@9.35.54",
+      "com.spotify.musia@9.1.82.2161",
+      "com.spotify.musia@8.9.76.538"
+     ]
+    },
+    {
+     "name": "Live card: Now playing support",
+     "description": "Lets Google Maps Automotive show the song of YouTube Music or Spotify on its \"Live card: Now playing\". Nothing else changes in the music app.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.youtube.music@9.35.54",
+      "com.spotify.musia@9.1.82.2161",
+      "com.spotify.musia@8.9.76.538"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "deernet/Patched_APKs_by_Claude",
+   "url": "https://github.com/deernet/Patched_APKs_by_Claude",
+   "stars": 2,
+   "updated": "2026-12-05",
+   "author": "deernet",
+   "description": "Morphe patch that makes YouTube Music usable with a TV remote on Android TV / Google TV",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=deernet/Patched_APKs_by_Claude",
+   "patches": [
+    {
+     "name": "TV remote navigation",
+     "description": "Makes the app usable with a TV remote: everything you can tap can be selected with the D-pad, the selection is outlined, and the selection starts in the content instead of the mini-player. Only active on Android TV devices.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.youtube.music@any (experimental)",
+      "com.google.android.apps.youtube.music@9.35.54"
+     ]
+    },
+    {
+     "name": "Disable Continue watching pause",
+     "description": "Stops playback from pausing with the \"Video paused. Continue watching?\" prompt when you haven't touched the app for a while. Works on TV boxes and phones.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.youtube.music@any (experimental)",
+      "com.google.android.apps.youtube.music@9.35.54"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "diminDDL/ytm-ru-skippper",
+   "url": "https://github.com/diminDDL/ytm-ru-skippper",
+   "stars": 2,
+   "updated": "2026-11-20",
+   "author": "diminDDL",
+   "description": "Morphe patches for YouTube Music that skip russian tracks and show artist country flags",
+   "changelogUrl": "https://raw.githubusercontent.com/diminDDL/ytm-ru-skippper/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=diminDDL/ytm-ru-skippper",
+   "patches": [
+    {
+     "name": "Auto-skip russian tracks",
+     "description": "Skips tracks using title characters and artist country data from MusicBrainz.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.youtube.music@9.30.53"
+     ]
+    },
+    {
+     "name": "Playback metadata probe",
+     "description": "Logs video IDs, notification track credits, and media-session metadata to Logcat.",
+     "versions": [
+      "com.google.android.apps.youtube.music@9.30.53"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kljjh/flyme-lyrics-patches",
+   "url": "https://github.com/kljjh/flyme-lyrics-patches",
+   "stars": 2,
+   "updated": "2026-12-04",
+   "author": "kljjh",
+   "description": "Community patch source for Flyme status bar lyrics in YouTube Music, using official Morphe third-party lyrics",
+   "changelogUrl": "https://raw.githubusercontent.com/kljjh/flyme-lyrics-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kljjh/flyme-lyrics-patches",
+   "patches": [
+    {
+     "name": "Flyme status bar lyrics",
+     "description": "Requires official Third-party lyrics. Adds an independent Flyme status bar lyrics switch (on by default).",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "unknown-1214/ytmusic-artist-filter-patches",
+   "url": "https://github.com/unknown-1214/ytmusic-artist-filter-patches",
+   "stars": 2,
+   "updated": "2026-11-16",
+   "author": "unknown-1214",
+   "description": "Morphe patch: keep YouTube Music auto mixes to the artists you allow",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=unknown-1214/ytmusic-artist-filter-patches",
+   "patches": [
+    {
+     "name": "Artist filter for auto mixes",
+     "description": "自動ミックス(曲/再生リストから作られるラジオ)に流れてくる曲を、許可したアーティストだけにする。検索・アルバム・自分のプレイリスト・自分で選んだ曲は絞らない。",
+     "default": true,
+     "options": [
+      {
+       "key": "allowedArtists",
+       "title": "Allowed artists",
+       "description": "ミックスに流してよいアーティスト名。カンマ(, または 、)区切り。曲のアーティスト欄に、この名前のどれかが 1 つでも入っていれば通す(共作は 、 区切りで照合)。表記は YT Music の画面に出るとおりに書く。",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "RADWIMPS,野田洋次郎,米津玄師,Creepy Nuts,サカナクション",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.youtube.music@9.20.53",
+      "com.google.android.apps.youtube.music@9.30.53"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "big1mosha/ytmusic-selfhost-scrobble",
+   "url": "https://github.com/big1mosha/ytmusic-selfhost-scrobble",
+   "stars": 1,
+   "updated": "2026-12-02",
+   "author": "big1mosha",
+   "description": "Use self-hosted scrobble like maloja, koito ",
+   "changelogUrl": "https://raw.githubusercontent.com/big1mosha/ytmusic-selfhost-scrobble/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=big1mosha/ytmusic-selfhost-scrobble",
+   "patches": [
+    {
+     "name": "Self-hosted scrobbling",
+     "description": "Scrobbles played tracks to a self-hosted ListenBrainz-compatible server such as Koito or Maloja instead of listenbrainz.org.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "DynamicKeepAlive/dka-kizzy-bridge-patches",
+   "url": "https://github.com/DynamicKeepAlive/dka-kizzy-bridge-patches",
+   "stars": 1,
+   "updated": "2026-12-07",
+   "author": "DynamicKeepAlive",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/DynamicKeepAlive/dka-kizzy-bridge-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=DynamicKeepAlive/dka-kizzy-bridge-patches",
+   "patches": [
+    {
+     "name": "DKA-Kizzy bridge for YouTube Music",
+     "description": "Tells the DKA-Kizzy app which song is playing, so its Rich Presence can show the original thumbnail and the link. Needs the Morphe YouTube Music patches that use video information (for example SponsorBlock or Scrobbling) to be applied too.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "otonieru/youtube-density-omoda",
+   "url": "https://github.com/otonieru/youtube-density-omoda",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "otonieru",
+   "description": "Custom Density to be pair with My Launcher in Chery Omoda",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=otonieru/youtube-density-omoda",
+   "patches": [
+    {
+     "name": "UI density from MyLauncher",
+     "description": "Lets MyLauncher (Settings › Apps › Display size) choose this app's screen density (System, 200, 213 or 240 dpi) while the rest of the head unit keeps its own. Without MyLauncher the app keeps the system's density.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.youtube.music@9.35.54"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "zax4r0/zax-morphe-patches",
+   "url": "https://github.com/zax4r0/zax-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-10",
+   "author": "zax4r0",
+   "description": "Custom Morphe patches for YouTube Music (Pixel Now Playing support) and Instagram (local Story viewer alerts)",
+   "changelogUrl": "https://raw.githubusercontent.com/zax4r0/zax-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zax4r0/zax-morphe-patches",
+   "patches": [
+    {
+     "name": "Change package name",
+     "description": "Renames the YouTube Music package name (default: com.spotify.music) so Pixel Now Playing and other apps recognize it, updating manifest permissions, providers, settings headers, and bytecode fileprovider/package references.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Target package name",
+       "description": "The package name to assign to the patched YouTube Music APK.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "com.spotify.music",
+       "values": {
+        "Spotify (Pixel Now Playing)": "com.spotify.music",
+        "YouTube Music (no morphe)": "app.android.apps.youtube.music"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.youtube.music@9.35.54"
+     ]
+    },
+    {
+     "name": "Fix Now Playing media search",
+     "description": "Prevents YouTube Music's GoodIntentions intent sanitizer from dropping query, title, artist, and focus extras on MEDIA_PLAY_FROM_SEARCH intents, allowing Pixel Now Playing to play songs directly when the app package is renamed.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.youtube.music@9.35.54"
+     ]
+    }
+   ]
+  }
+ ]
+}

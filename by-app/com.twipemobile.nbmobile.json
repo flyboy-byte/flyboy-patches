@@ -1,0 +1,50 @@
+{
+ "package": "com.twipemobile.nbmobile",
+ "name": "Nieuwsblad",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops inventoried native and embedded-reader measurement, remote logging and advertising identifiers while preserving push and account functions.",
+     "default": true,
+     "versions": [
+      "com.twipemobile.nbmobile@22.0.0"
+     ]
+    },
+    {
+     "name": "Hide Premium banner",
+     "description": "Hides publisher paywall cards and subscription buttons without changing server article access, account entitlements or billing.",
+     "default": true,
+     "versions": [
+      "com.twipemobile.nbmobile@22.0.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Suppresses Kaching advertising, sponsored publisher groups and identified Shop and NYT promotion cards.",
+     "default": true,
+     "versions": [
+      "com.twipemobile.nbmobile@22.0.0"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Skips automatic consent and PayOrOk screens and persists normal onboarding completion without recording consent.",
+     "default": true,
+     "versions": [
+      "com.twipemobile.nbmobile@22.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

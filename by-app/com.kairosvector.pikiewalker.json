@@ -1,0 +1,34 @@
+{
+ "package": "com.kairosvector.pikiewalker",
+ "name": "PikieWalker",
+ "bundles": [
+  {
+   "repo": "pigfoot/morphe-patches",
+   "url": "https://github.com/pigfoot/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-04",
+   "author": "pigfoot",
+   "description": "App-scoped Morphe patches built with the official Gradle template",
+   "changelogUrl": "https://raw.githubusercontent.com/pigfoot/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pigfoot/morphe-patches",
+   "patches": [
+    {
+     "name": "PikieWalker rewards without video ads",
+     "description": "Skip reward videos and receive the normal in-app reward. Existing reward amounts and daily limits stay unchanged.",
+     "default": true,
+     "versions": [
+      "com.kairosvector.pikiewalker@2.0.4"
+     ]
+    },
+    {
+     "name": "PikieWalker: Skip Google Play install check",
+     "description": "Let the patched app open without asking you to install it from Google Play. This patch is required and included automatically. Technical reference: Pairip client-side license check.",
+     "default": true,
+     "versions": [
+      "com.kairosvector.pikiewalker@2.0.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

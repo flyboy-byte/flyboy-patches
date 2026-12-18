@@ -1,0 +1,86 @@
+{
+ "package": "com.pawxy.browser",
+ "name": "Pawxy - Fast VPN & Web Browser",
+ "bundles": [
+  {
+   "repo": "10kx/lustx-patches",
+   "url": "https://codeberg.org/10kx/lustx-patches",
+   "stars": 1,
+   "updated": "2026-12-16",
+   "author": "10kx",
+   "description": "mirror for github since my account [sqzass] got banned lol",
+   "changelogUrl": "https://codeberg.org/10kx/lustx-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=10kx/lustx-patches",
+   "patches": [
+    {
+     "name": "Enable media sniffer",
+     "description": "Restores Pawxy's hidden media sniffer to the toolbar.",
+     "default": true,
+     "versions": [
+      "com.pawxy.browser@1.15.1"
+     ]
+    },
+    {
+     "name": "Rate-us popup",
+     "description": "Removes or rewrites the rate-us popup text.",
+     "default": true,
+     "options": [
+      {
+       "key": "removePopup",
+       "title": "Remove popup entirely",
+       "description": "Remove the rate-us dialog instead of rewriting it.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "customTitle",
+       "title": "Dialog title",
+       "description": "New rate-us title text. Only used if remove is off.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Lustx was here",
+       "values": {
+        "Lustx was here": "Lustx was here"
+       }
+      },
+      {
+       "key": "customBody",
+       "title": "Dialog body",
+       "description": "New rate-us body text. Only used if remove is off.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "This build was patched. The original rating prompt was replaced.",
+       "values": {
+        "This build was patched. The original rating prompt was replaced.": "This build was patched. The original rating prompt was replaced."
+       }
+      },
+      {
+       "key": "customConfirm",
+       "title": "Confirm button",
+       "description": "New rate-us button text. Only used if remove is off.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Nice",
+       "values": {
+        "Nice": "Nice"
+       }
+      }
+     ],
+     "versions": [
+      "com.pawxy.browser@1.15.1"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium and removes upsells.",
+     "default": true,
+     "versions": [
+      "com.pawxy.browser@1.15.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "package": "com.tuya.smartlife",
+ "name": "Smart Life",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 34,
+   "updated": "2026-12-17",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Dark device panels",
+     "description": "Darkens device control panels that have no dark mode of their own while the phone is in dark mode, using Android's automatic dark theme. It stays off until its switch in Settings is turned on.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.bardi.smart.home@1.5.3",
+      "com.kawanlama.smartklic@3.1.2"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0"
+     ]
+    },
+    {
+     "name": "Glass cards",
+     "description": "Draws the cards on the Home tab as glass in the app's own colors, and gives the weather card a glass edge over its weather background.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.bardi.smart.home@1.5.3",
+      "com.kawanlama.smartklic@3.1.2"
+     ]
+    },
+    {
+     "name": "Glass navigation bar",
+     "description": "Draws the navigation bar as a floating, translucent capsule with a sliding selection pill, in the app's own colors. Slide a finger along it to switch tabs.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.bardi.smart.home@1.5.3",
+      "com.kawanlama.smartklic@3.1.2"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes \"Sign in with Google\" work by signing in through microG RE (GmsCore) instead of Google Play services. Needs microG RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.bardi.smart.home@1.5.3"
+     ]
+    },
+    {
+     "name": "Hide AI ask bar",
+     "description": "Removes the \"How can I help?\" Tuya AI bar above the navigation bar and at the bottom of device panels.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0"
+     ]
+    },
+    {
+     "name": "Hide Explore tab",
+     "description": "Removes the Explore tab from the navigation bar.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0"
+     ]
+    },
+    {
+     "name": "Hide My Orders",
+     "description": "Removes the \"My Orders\" row from the Me tab.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0"
+     ]
+    },
+    {
+     "name": "Hide Nearby Devices popup",
+     "description": "Removes the \"Access to Nearby Devices\" popup that comes up when you open a device, and opens the panel without asking for the permission. It stays off until its switch in Settings is turned on.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0"
+     ]
+    },
+    {
+     "name": "Hide Plus button",
+     "description": "Removes the \"Plus\" pill from the home header.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0"
+     ]
+    },
+    {
+     "name": "Hide Recommended for you",
+     "description": "Removes the \"Recommended for You\" section and its cards (AI Notes and the rest) from the home screen.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0"
+     ]
+    },
+    {
+     "name": "Hide Rewards Hub",
+     "description": "Removes the \"Rewards Hub\" row and its banner from the Me tab.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0"
+     ]
+    },
+    {
+     "name": "Hide Tuya AI Web Version",
+     "description": "Removes the \"Tuya AI Web Version\" row from the Me tab.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the Google ad banners and ad rows the app shows, such as the one above the Me menu.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Lets the patched app start. A patched app is signed with a different key, which the app's integrity check rejects, so without this it closes a few seconds after it opens.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.bardi.smart.home@1.5.3",
+      "com.kawanlama.smartklic@3.1.2"
+     ]
+    },
+    {
+     "name": "Swipe between tabs",
+     "description": "Swipe sideways to go to the next or previous tab of the navigation bar. Where Scene shows Automation and Tap-to-Run as tabs, it switches between them first.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.bardi.smart.home@1.5.3",
+      "com.kawanlama.smartklic@3.1.2"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Fuku856/smartlife-patches",
+   "url": "https://github.com/Fuku856/smartlife-patches",
+   "stars": 6,
+   "updated": "2026-12-03",
+   "author": "Fuku856",
+   "description": "Morphe patches for SmartLife (com.tuya.smartlife): hide the AI assistant, remove ads and disable telemetry.",
+   "changelogUrl": "https://raw.githubusercontent.com/Fuku856/smartlife-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Fuku856/smartlife-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Disables Firebase Analytics/Crashlytics and automatic page tracking, and stops the app's analytics, log-upload and attribution subsystems from starting.",
+     "default": true,
+     "options": [
+      {
+       "key": "disableFirebase",
+       "title": "Disable Firebase",
+       "description": "Turns off Firebase Analytics and Crashlytics.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disablePageTracking",
+       "title": "Disable page tracking",
+       "description": "Turns off automatic page/event tracking.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stopTrackingSubsystems",
+       "title": "Stop tracking subsystems",
+       "description": "Removes the analytics, log-upload, API event, page tracking and AppsFlyer attribution startup pipelines so they never start.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.tuya.smartlife@any (experimental)",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.12.0"
+     ]
+    },
+    {
+     "name": "Hide AI Plus badge",
+     "description": "Hides the AI \"Plus\" badge (the AI subscription trial entry) next to the \"+\" button at the top of the home tab, while keeping the AI assistant itself. The badge is always hidden while \"Hide AI assistant\" hides the AI assistant. This is a runtime toggle in the in-app \"SmartLife Patches\" settings screen. Hidden by default.",
+     "default": true,
+     "versions": [
+      "com.tuya.smartlife@any (experimental)",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.12.0"
+     ]
+    },
+    {
+     "name": "Hide AI assistant",
+     "description": "Hides the \"Hey Tuya\" AI assistant added in app 7.0 (the AI bar on the home and smart tabs, the device-panel floating ball, the launcher shortcut and the other entry points). This is a runtime toggle: it can be turned on and off in the in-app \"SmartLife Patches\" settings screen (long-press the settings button in the profile tab, or the Settings screen toolbar). Hidden by default.",
+     "default": true,
+     "versions": [
+      "com.tuya.smartlife@any (experimental)",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.12.0"
+     ]
+    },
+    {
+     "name": "Hide Smart App tab",
+     "description": "Hides the \"Smart App\" tab (AI app builder) at the top of the smart tab. This is a runtime toggle in the in-app \"SmartLife Patches\" settings screen. Hidden by default.",
+     "default": true,
+     "versions": [
+      "com.tuya.smartlife@any (experimental)",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.12.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Disables in-app ads (including the AdMob native ad on the home screen), promotional banners, ad push, and ad-related attribution. Stops the corresponding advertising subsystems and removes Home/Profile ad entries.",
+     "default": true,
+     "options": [
+      {
+       "key": "removeAdPipelines",
+       "title": "Stop ad subsystems",
+       "description": "Removes the ad, ad-push and attribution startup pipelines so they never start.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeAdEntries",
+       "title": "Remove Home/Profile ad entries",
+       "description": "Removes the marketing, PID banner and shopping mall cards from Home and the advertising, welfare banner and mall rows from Profile.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeAdServices",
+       "title": "Remove ad services (experimental)",
+       "description": "Also unregisters the ad, marketing booth, ad push and AppsFlyer services. A screen that still looks one of them up may crash, so this is off by default.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.tuya.smartlife@any (experimental)",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.12.0"
+     ]
+    },
+    {
+     "name": "Hide home recommendations",
+     "description": "Hides the \"おすすめ\" (Recommended) cards on the home screen. This is a runtime toggle in the in-app \"SmartLife Patches\" settings screen. Hidden by default.",
+     "default": true,
+     "versions": [
+      "com.tuya.smartlife@any (experimental)",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.12.0"
+     ]
+    },
+    {
+     "name": "Hide navigation tabs",
+     "description": "Lets you remove the Explore, Smart and Mall tabs from the bottom navigation bar. Each tab is a runtime toggle in the in-app \"SmartLife Patches\" settings screen. Home and Profile always stay. All tabs are shown by default.",
+     "default": true,
+     "versions": [
+      "com.tuya.smartlife@any (experimental)",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.12.0"
+     ]
+    },
+    {
+     "name": "Hide scene recommendations",
+     "description": "Hides the recommended scenes (\"お勧め\") shown under the automation and tap-to-run lists of the smart tab. This is a runtime toggle in the in-app \"SmartLife Patches\" settings screen. Hidden by default.",
+     "default": true,
+     "versions": [
+      "com.tuya.smartlife@any (experimental)",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.12.0"
+     ]
+    },
+    {
+     "name": "Liquid glass navigation bar",
+     "description": "Turns the bottom navigation bar into a floating glass capsule with an animated selection lens that you can drag between tabs. The screen behind it is refracted on Android 13 and newer; older versions get a translucent capsule. It can be switched off in the in-app \"SmartLife Patches\" settings screen.",
+     "default": true,
+     "versions": [
+      "com.tuya.smartlife@any (experimental)",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.12.0"
+     ]
+    },
+    {
+     "name": "SmartLife Patches settings",
+     "description": "Adds two ways to open the in-app \"SmartLife Patches\" settings screen: long-press the settings button at the top of the profile tab, or long-press the toolbar of the app's Settings screen.",
+     "default": true,
+     "versions": [
+      "com.tuya.smartlife@any (experimental)",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.12.0"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Keeps the original APK signature visible to the app after re-signing, so the app's integrity self-check passes instead of showing \"integrity check failed\" and quitting, and so email/phone + password login keeps working. Enabled by default because the app does not start without it.",
+     "default": true,
+     "versions": [
+      "com.tuya.smartlife@any (experimental)",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.12.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

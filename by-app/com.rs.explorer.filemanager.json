@@ -1,0 +1,80 @@
+{
+ "package": "com.rs.explorer.filemanager",
+ "name": "RS File Manager",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium features in app.",
+     "default": true,
+     "versions": [
+      "com.rs.explorer.filemanager@2.3.0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 9,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Clean sidebar",
+     "description": "Hides the Bookmarks, remote-connection and Category sections from the navigation sidebar, and hides Encrypt and Downloader from the Storage section.",
+     "versions": [
+      "com.rs.explorer.filemanager@2.3.1.2"
+     ]
+    },
+    {
+     "name": "Disable downloader from download menu",
+     "description": "Strips RsDownloadActivity's intent filters so it no longer offers itself as a handler in the system download/\"complete action using\" chooser.",
+     "versions": [
+      "com.rs.explorer.filemanager@2.3.1.2"
+     ]
+    },
+    {
+     "name": "Disable rate us dialog",
+     "description": "Overrides show() on the in-app \"rate us\" dialog so it's still built but never displayed.",
+     "versions": [
+      "com.rs.explorer.filemanager@2.3.1.2"
+     ]
+    },
+    {
+     "name": "Hide more actions",
+     "description": "Hides Hide, Add to desktop, Encrypt, Decrypt, Add bookmark, Web Search, Copy to, Move to, Transfer, and Playing from the \"More actions\" menu.",
+     "versions": [
+      "com.rs.explorer.filemanager@2.3.1.2"
+     ]
+    },
+    {
+     "name": "Hide network, tools and bookmarks on home page",
+     "description": "Hides the Network, Tools and Bookmarks sections from the home page section list.",
+     "versions": [
+      "com.rs.explorer.filemanager@2.3.1.2"
+     ]
+    },
+    {
+     "name": "Skip splash screen",
+     "description": "Skips Splash Screen From 2nd App Opening",
+     "versions": [
+      "com.rs.explorer.filemanager@2.3.1.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

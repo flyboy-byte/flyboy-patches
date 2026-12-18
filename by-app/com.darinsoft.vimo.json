@@ -1,0 +1,34 @@
+{
+ "package": "com.darinsoft.vimo",
+ "name": "VLLO",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops AppsFlyer, Firebase Analytics, and Facebook from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.darinsoft.vimo@14.0.2"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium editing features, removes ads and the export watermark, and skips the ad before importing audio. Hides the store button. The AI tools are not included.",
+     "default": true,
+     "versions": [
+      "com.darinsoft.vimo@14.0.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

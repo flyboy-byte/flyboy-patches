@@ -1,0 +1,110 @@
+{
+ "package": "org.mozilla.focus",
+ "name": "Firefox Focus",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Add-on support",
+     "description": "Adds an Extensions menu to install and manage uBlock Origin, Violentmonkey, Tampermonkey, Dark Reader and Cookie-Editor, and shows their popups. Add-ons run in private mode, like every Focus tab; their data survives Erase. Installed add-ons are checked for updates from addons.mozilla.org at most once a day.",
+     "default": true,
+     "versions": [
+      "org.mozilla.focus@162.0"
+     ]
+    },
+    {
+     "name": "DNS filter",
+     "description": "Forces a family-safe DNS filter and locks the browser's Secure DNS setting.",
+     "options": [
+      {
+       "key": "dohUrl",
+       "title": "DNS-over-HTTPS resolver",
+       "description": "The https address of the DNS-over-HTTPS resolver the browser must use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "https://doh.cleanbrowsing.org/doh/family-filter/",
+       "values": {
+        "CleanBrowsing Family": "https://doh.cleanbrowsing.org/doh/family-filter/",
+        "CleanBrowsing Adult": "https://doh.cleanbrowsing.org/doh/adult-filter/",
+        "Cloudflare for Families": "https://family.cloudflare-dns.com/dns-query",
+        "AdGuard Family": "https://family.adguard-dns.com/dns-query"
+       }
+      },
+      {
+       "key": "customDohUrl",
+       "title": "Custom DNS-over-HTTPS resolver",
+       "description": "Optional. Your own https address, for example a NextDNS address (https://dns.nextdns.io/<id>). When filled in it replaces the resolver chosen above; leave it empty to use that one.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "dohMode",
+       "title": "Mode",
+       "description": "Strict never uses the normal DNS, so nothing loads while the resolver is unreachable. Fallback is easier to get around.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "strict",
+       "values": {
+        "Strict (no browsing when the resolver is down)": "strict",
+        "Fallback (use the normal DNS when the resolver is down)": "fallback"
+       }
+      }
+     ],
+     "versions": [
+      "org.mozilla.focus@162.0"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Disables the rating prompt.",
+     "default": true,
+     "versions": [
+      "org.mozilla.focus@162.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables the usage ping and experiments.",
+     "default": true,
+     "versions": [
+      "org.mozilla.focus@162.0"
+     ]
+    },
+    {
+     "name": "Enable about:config",
+     "description": "Enables about:config.",
+     "default": true,
+     "versions": [
+      "org.mozilla.focus@162.0"
+     ]
+    },
+    {
+     "name": "Hide promotional prompts",
+     "description": "Hides the search widget promo and tip bubbles.",
+     "default": true,
+     "versions": [
+      "org.mozilla.focus@162.0"
+     ]
+    },
+    {
+     "name": "Move address bar to the bottom",
+     "description": "Moves the address bar to the bottom of the screen.",
+     "default": true,
+     "versions": [
+      "org.mozilla.focus@162.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

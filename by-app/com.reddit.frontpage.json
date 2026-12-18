@@ -1,0 +1,3561 @@
+{
+ "package": "com.reddit.frontpage",
+ "name": "Reddit",
+ "bundles": [
+  {
+   "repo": "jkennethcarino/adobo",
+   "url": "https://github.com/jkennethcarino/adobo",
+   "stars": 326,
+   "updated": "2026-11-21",
+   "author": "jkennethcarino",
+   "description": "Patches for Morphe to disable ads, trackers and analytics, remove Reddit ads everywhere, always open Gboard in incognito mode, and much more! ",
+   "changelogUrl": "https://raw.githubusercontent.com/jkennethcarino/adobo/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jkennethcarino/adobo",
+   "patches": [
+    {
+     "name": "Colorize comment indent lines",
+     "description": "Replaces the default gray comment indent lines with color-coded lines.",
+     "default": true,
+     "options": [
+      {
+       "key": "isCurrentLevelOnly",
+       "title": "Show indent line at current depth only",
+       "description": null,
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "indentLineColors1",
+       "title": "Line color 1",
+       "description": "The hex color (#RRGGBB or #AARRGGBB) for comment indent line at depth 1.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#2A9D8F",
+       "values": {
+        "Default (Teal Cascade)": "#2A9D8F",
+        "Material (Crimson Flash)": "#F44336",
+        "Nord (Frost Mint)": "#8FBCBB",
+        "Solarized (Crimson Ember)": "#DC322F",
+        "Monokai (Charcoal Stone)": "#272822",
+        "Synthwave (Neon Blizzard)": "#0066FF"
+       }
+      },
+      {
+       "key": "indentLineColors2",
+       "title": "Line color 2",
+       "description": "The hex color (#RRGGBB or #AARRGGBB) for comment indent line at depth 2.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#C96B2C",
+       "values": {
+        "Default (Burnt Apricot)": "#C96B2C",
+        "Material (Sunset Blaze)": "#FF5722",
+        "Nord (Ice Shard)": "#88C0D0",
+        "Solarized (Rust Orange)": "#CB4B16",
+        "Monokai (Neon Pink)": "#F92672",
+        "Synthwave (Laser Pink)": "#FF2E88"
+       }
+      },
+      {
+       "key": "indentLineColors3",
+       "title": "Line color 3",
+       "description": "The hex color (#RRGGBB or #AARRGGBB) for comment indent line at depth 3.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#7A8F3A",
+       "values": {
+        "Default (Olive Moss)": "#7A8F3A",
+        "Material (Marigold Glow)": "#FF9800",
+        "Nord (Arctic Skies)": "#81A1C1",
+        "Solarized (Dark Ochre)": "#B58900",
+        "Monokai (Lime Pop)": "#A6E22E",
+        "Synthwave (Cyber Violet)": "#9B5CFF"
+       }
+      },
+      {
+       "key": "indentLineColors4",
+       "title": "Line color 4",
+       "description": "The hex color (#RRGGBB or #AARRGGBB) for comment indent line at depth 4.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#8C4A5B",
+       "values": {
+        "Default (Muted Mulberry)": "#8C4A5B",
+        "Material (Honey Gold)": "#FFC107",
+        "Nord (Deep Aurora)": "#5E81AC",
+        "Solarized (Moss Green)": "#859900",
+        "Monokai (Sunset Amber)": "#FD971F",
+        "Synthwave (Electric Cyan)": "#2DE2E6"
+       }
+      },
+      {
+       "key": "indentLineColors5",
+       "title": "Line color 5",
+       "description": "The hex color (#RRGGBB or #AARRGGBB) for comment indent line at depth 5.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#4A6FA5",
+       "values": {
+        "Default (Slate Blue)": "#4A6FA5",
+        "Material (Electric Lemon)": "#FFEB3B",
+        "Nord (Fjord Wave)": "#6D8FB3",
+        "Solarized (Deep Cyan)": "#2AA198",
+        "Monokai (Electric Cyan)": "#66D9EF",
+        "Synthwave (Miami Sunset)": "#FF5FA2"
+       }
+      },
+      {
+       "key": "indentLineColors6",
+       "title": "Line color 6",
+       "description": "The hex color (#RRGGBB or #AARRGGBB) for comment indent line at depth 6.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#B85C38",
+       "values": {
+        "Default (Rust Clay)": "#B85C38",
+        "Material (Lime Zing)": "#CDDC39",
+        "Nord (Winter Denim)": "#7AA0C4",
+        "Solarized (Ocean Blue)": "#268BD2",
+        "Monokai (Vivid Purple)": "#AE81FF",
+        "Synthwave (Rad Orange)": "#FF8A3D"
+       }
+      },
+      {
+       "key": "indentLineColors7",
+       "title": "Line color 7",
+       "description": "The hex color (#RRGGBB or #AARRGGBB) for comment indent line at depth 7.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#6B7A2B",
+       "values": {
+        "Default (Juniper Berry)": "#6B7A2B",
+        "Material (Sprout Green)": "#8BC34A",
+        "Nord (Powder Blue)": "#8BB2D1",
+        "Solarized (Cosmic Iris)": "#6C71C4",
+        "Monokai (Vintage Straw)": "#E6DB74",
+        "Synthwave (Retro Gold)": "#FFD166"
+       }
+      },
+      {
+       "key": "indentLineColors8",
+       "title": "Line color 8",
+       "description": "The hex color (#RRGGBB or #AARRGGBB) for comment indent line at depth 8.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#7B5E8E",
+       "values": {
+        "Default (Heather Purple)": "#7B5E8E",
+        "Material (Shamrock Green)": "#4CAF50",
+        "Nord (Pale Ice)": "#9BC4DC",
+        "Solarized (Royal Magenta)": "#D33682",
+        "Monokai (Stark Frost)": "#F8F8F2",
+        "Synthwave (Arcade Lime)": "#3CFF7F"
+       }
+      }
+     ],
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Disable bottom navigation bar auto-hide",
+     "description": "Prevents the bottom navigation bar from hiding when scrolling down.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Disable home feed auto-refresh",
+     "description": "Disables the automatic refresh of the home feed after viewing a post or after being away from the app.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Disable home feed refresh on back to exit",
+     "description": "Disables the back-to-top scroll and home feed refresh on back navigation to exit.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Disable home feed swipe",
+     "description": "Disables the horizontal page swipe gesture used to switch feeds.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Disable home screen redirect",
+     "description": "Disables the automatic redirect to the home screen after being away from the app or returning from the background.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Disable post detail swipe",
+     "description": "Disables the horizontal swipe gesture used to navigate between posts.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Disable screenshot banner",
+     "description": "Disables the banner that shows up after taking a screenshot.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Enable guest mode",
+     "description": "Enables browsing Reddit without signing in.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide Ask button from search bar",
+     "description": "Hides the Ask button (Reddit Answers) from the search bar.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide awards",
+     "description": "Hides the awards on Reddit posts and comments.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide community highlights",
+     "description": "Hides the community highlights section.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide community menu badge",
+     "description": "Hides the red notification badge on the community menu (hamburger menu).",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide crosspost",
+     "description": "Hides the crosspost on Reddit posts.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide mod queue's auto-enforce banner",
+     "description": "Hide the auto-enforce promotion banner in the mod queue.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide post view counts",
+     "description": "Removes the \"views\" indicator from the post metadata.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide prominent search bar",
+     "description": "Hides the new prominent search bar on the main screen. Applicable only to version 2026.24.0 and earlier.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide related posts",
+     "description": "Hides the related posts section displayed at the bottom of a post.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide search answers preview",
+     "description": "Hides the Reddit Answers preview section at the top of search results.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide share count",
+     "description": "Hides the share count on Reddit posts.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide upvote scores",
+     "description": "Hides the scores on Reddit posts and comments.",
+     "options": [
+      {
+       "key": "hidePostScores",
+       "title": "Hide post scores",
+       "description": "Removes scores from posts in feeds and search results.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideCommentScores",
+       "title": "Hide comment scores",
+       "description": "Removes scores from comments in threads and search results.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide user community badges",
+     "description": "Hides the user community badges on Reddit comments.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide user flairs",
+     "description": "Hides the user flairs on Reddit comments.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Hide videos for you",
+     "description": "Hides the \"Videos for you\" or video carousel recommendation section between feed posts.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Make system navigation bar transparent",
+     "description": "Sets the system navigation bar to fully transparent.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Open external links directly",
+     "description": "Opens external links directly without going through out.reddit.com.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Remove ads and telemetry",
+     "description": "Removes ads and telemetry everywhere.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    },
+    {
+     "name": "Sanitize share links",
+     "description": "Unshortens and removes the tracking query parameters from shared links.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 103,
+   "updated": "2026-12-18",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Reddit Clean Share Links & Screenshot Popup Silencer",
+     "description": "Strips utm_*, share_id, and rdt tracking parameters from shared links, supports old.reddit.com / vxreddit.com host rewriting, bypasses saved image watermarks, and silences screenshot share popups and shake-to-report prompts.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Command Hub & Declutter Suite",
+     "description": "Adds the flush native 'k4z3x0r Setting' entry inside Reddit Settings (floating pill default OFF), launcher shortcut, and live declutter controls to hide promoted cards, upsells, and algorithmic clutter.",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Comment Thread Rainbow & Collapse Suite",
+     "description": "Renders rainbow comment depth guide bars, supports auto-collapsing or remembering collapsed comment threads, adds a floating parent-comment jumper, and enables one-tap clean text copy.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Custom App Label & Update Lock",
+     "description": "Customizes the home screen display name and locks android:versionCode to 2147483647 so Google Play Store does not overwrite your patched build.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Feed Filter Studio & AutoModerator Collapser",
+     "description": "Filters promoted feed ads, recommendation shelves, and custom muted keywords, regexes, flairs, subreddits, or domains at the data-model layer while automatically collapsing pinned AutoModerator bot replies.",
+     "default": true,
+     "category": "01 · Ad-Free & Declutter",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Feed Read-State, Crosspost & Score Declutter",
+     "description": "Hides already-read posts, crosspost cards, view/share/upvote counts, noisy flairs/badges, community highlights, live streams, and nagging banners.",
+     "default": true,
+     "category": "01 · Ad-Free & Declutter",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Gesture, Volume & Auto-Scroll Navigation",
+     "description": "Adds double-tap card upvoting, volume-key post/comment stepping, hands-free feed auto-scroll with speed control, post-detail swipe guard, and full-screen reply comfort.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Inline Translator & Deleted Post Vault",
+     "description": "Provides inline translation for posts and comments, caches viewed bodies locally to recover deleted/removed content, and surfaces selftext previews in home feeds.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Mature Content & NSFW Policy Shield",
+     "description": "Bypasses repetitive 18+ mature-content confirmation sheets or optionally enforces a strict client-side NSFW content blocker across feeds and search.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Media Viewer, Gallery & Redgifs Saver",
+     "description": "Applies pure black media viewer backgrounds, locks swiping within the current subreddit, enables batch gallery & Redgifs audio saving, constrains feed media height, and stops video autoplay.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Media, Browser & Power Tools",
+     "description": "Hooks in-app browser/media helpers and unlocks live power-user workflows inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Navigation Bar & Feed Position Lock",
+     "description": "Customizes bottom navigation tabs, pins the bottom bar against auto-hide, blocks background feed auto-refresh to preserve scroll position, configures launch tab, and cleans search bar clutter.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Network Proxy, QUIC & Notification Tuner",
+     "description": "Configures custom HTTP/SOCKS proxy & API rerouting with QUIC control, upgrades notification channels for Phone Link reliability, and unlocks internal debug flags & local crash logs.",
+     "default": true,
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit OLED Display & Hardware Studio",
+     "description": "Enables live OLED Pure Black Canvas, Bedtime Warm Dimmer, 120Hz High Refresh Rate, Keep Screen Awake, and ergonomics controls inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Privacy, Telemetry & Ad Shield",
+     "description": "Hooks native telemetry/ad SDKs and privacy guards, plus live switches in k4z3x0r Setting for link sanitization, anti-phishing, biometric app lock, Recents FLAG_SECURE veil, and flip-to-hide panic shield.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Side-by-Side Clone Package",
+     "description": "Renames the package and authorities so you can install a second independent Reddit instance beside the stock app.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit Typography, Edge-to-Edge & Tablet Grid",
+     "description": "Unlocks granular text-size scaling and system font overrides, transparent status/navigation bars with immersive mode, and multi-column tablet/side-panel layouts.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    },
+    {
+     "name": "Reddit User Insights & Hidden Profile Search",
+     "description": "Displays compact account-insight pills beside comment authors and enables searching hidden/curated user profiles with private account-switcher mode.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 38,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Block AutoMod comments",
+     "description": "Hides all comments from u/AutoModerator, including stickied bot comments. AutoModerator posts are kept. Client-side only; off by default.",
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Content filters",
+     "description": "Adds patch-time keyword, community, author and flair filters for feed posts (optionally comments), and locally bypasses Reddit's NSFW/spoiler/quarantine gates and over-18 account flags. Server-side filtering still applies. Off by default.",
+     "options": [
+      {
+       "key": "redditContentFilterKeywords",
+       "title": "Keywords to hide",
+       "description": "Comma-separated words or phrases hidden from titles, bodies and flairs (case-insensitive, literal match).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "redditContentFilterCommunities",
+       "title": "Communities to hide",
+       "description": "Comma-separated subreddit names, with or without the r/ prefix.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "redditContentFilterAuthors",
+       "title": "Authors to hide",
+       "description": "Comma-separated user names, with or without the u/ prefix.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "redditContentFilterFlairs",
+       "title": "Flairs to hide",
+       "description": "Comma-separated flair texts. Use community::flair to scope a rule to one community.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "redditContentFilterMatchMode",
+       "title": "Match mode",
+       "description": "Hide a row when any rule matches, or only when every configured category matches.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "any",
+       "values": {
+        "Any rule": "any",
+        "All configured categories": "all"
+       }
+      },
+      {
+       "key": "redditContentFilterBypassGates",
+       "title": "Bypass built-in content gates",
+       "description": "Force over-18 account flags and clear local NSFW/spoiler/quarantine blur gates. Server-side filters still apply.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "redditContentFilterComments",
+       "title": "Also filter comments",
+       "description": "Apply the keyword/author filters to comment rows in threads as well as feed posts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Disable Click Tracking",
+     "description": "Forces the outbound click-tracking account preference off at the Account deserialization choke point (local; server-side click analytics may still be recorded). Enabled by default.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Disable Reddit video autoplay",
+     "description": "Forces Reddit's video autoplay preference to 'Never' so videos only play after a tap. Scoped to Reddit; off by default.",
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Employee Debug Flags",
+     "description": "Spoofs is_employee locally at the Account JSON adapter, exposing Reddit's internal employee/debug UI menus (mostly non-functional without the employee backend, and a few may misbehave — enable for exploration only). Off by default.",
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide crossposts",
+     "description": "Hides crossposts in feeds and listings, keeping ordinary posts and comments. Client-side only; off by default.",
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide live streams",
+     "description": "Hides live streams and broadcasts in feeds and listings. Client-side only; off by default.",
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide read posts",
+     "description": "Hides posts Reddit has marked as read/visited in feeds and listings. Client-side only; off by default.",
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Open Reddit links in external browser",
+     "description": "Opens outbound Reddit links in the default external browser instead of Reddit's in-app Custom Tab. Falls back to the in-app tab if launching fails. Off by default.",
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Reddit: Diagnostic crash log",
+     "description": "DIAGNOSTIC ONLY - writes the full stack trace to Downloads/reddit-crash-*.txt when the app crashes, for remote diagnosis. Off by default; enable when asked to produce a crash log. Installs on the first account sync after launch; crashes before that are not captured. Chain-forwards to the original crash handler.",
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Hides promoted posts in feeds and banner ads in comment threads.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Show deleted posts and comments",
+     "description": "Shows the original text of posts and comments deleted or removed on Reddit, restored at render time from the free Arctic Shift archive (no API key; falls back to PullPush). Only the ids of deleted rows in the listings you open are sent, and restored text is prefixed with [archived]. Coverage depends on the archive; needs network. Off by default.",
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Unlock Account Entitlements",
+     "description": "Locally flips account-gating flags at the Account JSON adapter: can_create_subreddit, can_edit_name, password_set (kills the SSO 'set password' nag) and has_verified_email. Off by default; server entitlements still rule API actions.",
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Flips the local isGold/has_gold_subscription account flags at the JSON adapter to enable Reddit Premium UI (custom icons, premium screens). Server-side perks cannot be unlocked.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.41.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0 (experimental)",
+      "com.reddit.frontpage@2026.39.0 (experimental)",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bin0culars/bin0culars-patches",
+   "url": "https://github.com/bin0culars/bin0culars-patches",
+   "stars": 37,
+   "updated": "2026-12-17",
+   "author": "bin0culars",
+   "description": "Patches for my favourite apps to improve the quality of life; especially on a tablet.",
+   "changelogUrl": "https://raw.githubusercontent.com/bin0culars/bin0culars-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bin0culars/bin0culars-patches",
+   "patches": [
+    {
+     "name": "Account switcher private mode",
+     "description": "Lets you choose whether the account switcher offers Anonymous Browsing or Incognito, even with one account. Choose in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Always show Hide",
+     "description": "Keeps the Hide option in the post menu on Home, even when Reddit swaps it for recommendation options. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Posts and comments",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "AutoModerator comments",
+     "description": "Collapses or hides comments from u/AutoModerator, other bot accounts and comments moderators pin at the top. Choose in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Posts and comments",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Change share domain",
+     "description": "Replaces reddit.com in shared links with vxreddit.com, redditez.com or a custom domain. Configure in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Links and sharing",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Chat bubbles",
+     "description": "Adds Open as bubble to the long-press menu of a chat, so the chat opens in a floating window over other apps. Needs bubbles allowed for Reddit in Android settings.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Collapse all comments",
+     "description": "Adds a button next to the comment count on a post that collapses or expands all comments. Choose what it collapses in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Posts and comments",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Collapsed page headers",
+     "description": "Opens communities, custom feeds and profiles with the banner header folded into the top bar. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Colorize comment indent lines",
+     "description": "Gives each reply level in a comment thread its own line colour. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Posts and comments",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Comment emoji reply",
+     "description": "Press and hold a comment to reply with an emoji. Turn it on or off in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Posts and comments",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Content-type filter",
+     "description": "Show only videos, images, text or link posts on Home and Popular.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Create button in communities",
+     "description": "Adds a Create post button to the top bar of each community. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Navigation bar",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Custom Feeds sidebar row",
+     "description": "Adds an option to show Custom Feeds as its own collapsible section above Favorites in the sidebar, listing each of your custom feeds. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Navigation bar",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Custom settings name",
+     "description": "Adds an option to rename the bin0culars mods entry in the sidebar, Reddit Settings and its pages. Settings → bin0culars mods → Appearance.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Customize navigation bar",
+     "description": "Restyles the bottom navigation bar (the side rail on tablets): floating glass, solid or ready-made templates, plus a search button and Home tabs in the top bar. Turn it on in Settings → bin0culars mods → Navigation bar.",
+     "default": true,
+     "category": "Navigation bar",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Disable bottom bar auto-hide",
+     "description": "Keeps the bottom navigation bar visible while scrolling. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Navigation bar",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Disable home feed auto-refresh",
+     "description": "Stops the home feed from reloading and jumping to the top when you come back to the app. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Disable refresh on back to exit",
+     "description": "Pressing back on the home feed exits without scrolling to the top and reloading. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Stops the AppsFlyer attribution SDK and turns off Firebase Crashlytics, Analytics and Sessions data collection.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Double-tap to upvote",
+     "description": "Double-tap a post in the feed to upvote it and show an upvote animation.",
+     "default": true,
+     "category": "Posts and comments",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Download all from gallery",
+     "description": "Tapping Download on a gallery post asks whether to save just the current item or every item in the gallery.",
+     "default": true,
+     "category": "Media viewer",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Feed auto-scroll",
+     "description": "Adds a play/pause button to the navigation bar that slowly scrolls the feed on screen.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Finer text size",
+     "description": "Gives Reddit's Increase text size slider finer steps: 85% to 150% in 5% steps, then 180% and 200%. Adds a Text size row to Settings → bin0culars mods → Appearance.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Full-screen reply",
+     "description": "Opens replies in the older full-screen editor that shows the comment you're replying to, with a button to quote it. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Posts and comments",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Hide exit hint",
+     "description": "Adds an option to hide the \"If you're trying to exit the app, swipe again\" hint when pressing back on Home. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Hide suspension banner",
+     "description": "Adds an option to hide the banner Reddit shows while your account is suspended or permanently banned. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Hide viewed posts",
+     "description": "Hides posts you've already viewed on Home, Following and Popular. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "High-contrast navigation buttons",
+     "description": "Shows the unselected buttons of the navigation bar and the top tabs in black or white instead of grey. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Navigation bar",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Home feed tabs",
+     "description": "Adds swipeable For You, Following and Popular tabs to the home feed. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Mods AI search",
+     "description": "AI search in the bin0culars mods search bar: describe what you want and on-device Gemini Nano, or a downloaded AI model on other phones, finds the settings, including Reddit's own. Can open a pre-filled GitHub feature request.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Navigation bar editor",
+     "description": "Adds an editor to reorder, remove and add back navigation bar buttons or add shortcuts, and an option to move You to the Home top bar. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Navigation bar",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Navigation label size",
+     "description": "Makes the button names in the bottom navigation bar bigger or smaller. Change it in Settings → bin0culars mods → Navigation bar.",
+     "default": true,
+     "category": "Navigation bar",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Post quick buttons",
+     "description": "Adds options to choose the two buttons on the right of the bar under posts (Repost, Share, Download, Copy link, Copy text, Award, Save, Follow post, Hide) or hide them. Set them in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Posts and comments",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Post side panel",
+     "description": "Opens posts in a panel on the right on tablets in landscape, or in a bottom sheet on phones. Each can be turned on or off in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Posts and comments",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Rounded post cards",
+     "description": "Adds an option to show feed posts as rounded cards with space between them.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Same-subreddit full-screen media",
+     "description": "Lets full-screen videos and images show only posts from the subreddit you opened. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Media viewer",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "See-through status bar",
+     "description": "Lets the home feed scroll up under the status bar, with an optional fade. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Share post content",
+     "description": "App shortcuts and \"Share via…\" in the share sheet send the post's image, video or text instead of its link.",
+     "default": true,
+     "category": "Links and sharing",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Skip mature post dialog",
+     "description": "Adds an option to open 18+ posts without the \"Mature post\" confirmation when Mature content is on in your Reddit settings. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Posts and comments",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Snap feed scrolling",
+     "description": "Each flick on the feed glides to the next or previous post. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Swipe on bottom bar to hide or pin",
+     "description": "Swipe down on the bottom bar to hide it, swipe up to keep it visible. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Navigation bar",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Swipe up for comments",
+     "description": "In the full-screen video player, swiping up opens the comments and the next video is a sideways swipe away. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Media viewer",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Tablet grid feed",
+     "description": "Shows the feed as a grid with 2 or 3 columns on tablets and other wide screens. Phones are unchanged.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Video picture-in-picture",
+     "description": "Lets a playing full-screen video continue in a small window or in the background when you leave the app. Settings → bin0culars mods.",
+     "default": true,
+     "category": "Media viewer",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Video playback speed",
+     "description": "Adds Reddit's playback speed controls to the full-screen video player. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Media viewer",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Volume key navigation",
+     "description": "Volume down jumps to the next post on feeds and the next top-level comment on a post's page; volume up goes back. Normal volume while media plays. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Posts and comments",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Wallpaper colors",
+     "description": "Recolors Reddit's blue accents and grey surfaces to match your wallpaper (Android 12+). Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    },
+    {
+     "name": "Swipe posts",
+     "description": "Swipe a post in the feed left or right to hide it, save it or run another action. Turn it on in Settings → bin0culars mods.",
+     "default": true,
+     "category": "Posts",
+     "preRelease": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.0",
+      "com.reddit.frontpage@2026.47.0",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Alastor-Kaneki/Morphe-Patches",
+   "url": "https://github.com/Alastor-Kaneki/Morphe-Patches",
+   "stars": 17,
+   "updated": "2026-10-15",
+   "author": "Alastor-Kaneki",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Alastor-Kaneki/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Alastor-Kaneki/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Download Reddit gallery originals",
+     "description": "Adds an in-app Download Originals button and share target. Fetches gallery metadata from Arctic Shift (fallback to Reddit) and saves original-quality images or a ZIP.",
+     "versions": [
+      "com.reddit.frontpage@any (experimental)"
+     ]
+    },
+    {
+     "name": "Reddit native post-menu originals (2026.41.0)",
+     "description": "Use Reddit's actual post overflow-menu event to identify the current post, show a contextual Save Originals action, and let the existing downloader save the original images or ZIP without a share link.",
+     "versions": [
+      "com.reddit.frontpage@2026.41.0 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Mubelotix/my-morphe-patches",
+   "url": "https://github.com/Mubelotix/my-morphe-patches",
+   "stars": 11,
+   "updated": "2026-10-02",
+   "author": "Mubelotix",
+   "description": "Some android app patches I made",
+   "changelogUrl": "https://raw.githubusercontent.com/Mubelotix/my-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mubelotix/my-morphe-patches",
+   "patches": [
+    {
+     "name": "Reroute API calls",
+     "default": true,
+     "options": [
+      {
+       "key": "proxyHost",
+       "title": null,
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "proxyCookies",
+       "title": null,
+       "description": null,
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.reddit.frontpage@2025.03.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Santodan/santodan-patches",
+   "url": "https://github.com/Santodan/santodan-patches",
+   "stars": 10,
+   "updated": "2026-12-03",
+   "author": "Santodan",
+   "description": "Some patches made with AI for Morphe-Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Santodan/santodan-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Santodan/santodan-patches",
+   "patches": [
+    {
+     "name": "Reddit - Content filters (Experimental)",
+     "description": "Adds keyword and per-community flair filters under Morphe > Filters. Home-feed flair filtering requires Show flairs in home feed, which is installed automatically.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0"
+     ]
+    },
+    {
+     "name": "Reddit - Show flairs in home feed (Experimental)",
+     "description": "Shows native post flair badges below titles in the home feed, including cached and joined-community posts. Controlled by Morphe > Layout.",
+     "versions": [
+      "com.reddit.frontpage@2026.47.0"
+     ]
+    },
+    {
+     "name": "Reddit - Start as guest",
+     "description": "Skips the forced startup login screen using Reddit's native browse-logged-out action. Login remains available from the account menu. Already included upstream in Morphe Patches PR #3109: https://github.com/MorpheApp/morphe-patches/pull/3109",
+     "versions": [
+      "com.reddit.frontpage@2026.37.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sabopura/sabopura-morphe-patches",
+   "url": "https://github.com/sabopura/sabopura-morphe-patches",
+   "stars": 8,
+   "updated": "2026-11-28",
+   "author": "sabopura",
+   "description": "Patches for use with Morphe: danmaku comments for YouTube and Twitch, Twitch chat and player enhancements, and cleanup for Reddit, SmartNews, Pinterest, pixiv, Google News and Sankaku.",
+   "changelogUrl": "https://raw.githubusercontent.com/sabopura/sabopura-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabopura/sabopura-morphe-patches",
+   "patches": [
+    {
+     "name": "Auto-translate Reddit content",
+     "description": "Automatically invokes Reddit's existing post and comment translation path.",
+     "default": true,
+     "options": [
+      {
+       "key": "auto_translate",
+       "title": "Auto-translate",
+       "description": "Translate visible posts and comments without tapping the translate indicator.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "target_language",
+       "title": "Target language",
+       "description": "BCP-47 language tag sent through Reddit's translation request header.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "ja",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.46.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "henr1klmb/henr1k-patches",
+   "url": "https://github.com/henr1klmb/henr1k-patches",
+   "stars": 7,
+   "updated": "2026-11-17",
+   "author": "henr1klmb",
+   "description": "Custom patches for multiple Apps",
+   "changelogUrl": "https://raw.githubusercontent.com/henr1klmb/henr1k-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=henr1klmb/henr1k-patches",
+   "patches": [
+    {
+     "name": "Hide AutoModerator comments",
+     "description": "Automatically collapses comments from AutoModerator in threads by default.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.46.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bryceaspringfield/morphe-reddit-keyword-filter",
+   "url": "https://github.com/bryceaspringfield/morphe-reddit-keyword-filter",
+   "stars": 6,
+   "updated": "2026-12-11",
+   "author": "bryceaspringfield",
+   "description": "Morphe patch bundle for Reddit and YouTube: keyword, community, and channel filters, YouTube Extras, and fixes",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=bryceaspringfield/morphe-reddit-keyword-filter",
+   "patches": [
+    {
+     "name": "Disable QUIC",
+     "description": "Adds a switch in Settings > Morphe, off by default, that keeps Reddit's network stack off QUIC (HTTP/3), so its requests go over TCP.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Fix search media taps",
+     "description": "Opens the tapped post from a search's Media tab. Reddit opens the post next to it after an account is blocked, or when the viewer leaves out a hidden, removed, or promoted post listed before it. ",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Hide Premium and ad promotions",
+     "description": "Adds a switch in Settings > Morphe, off by default, that hides Reddit Premium upsells and the Advertise on Reddit rows in the settings screen, the Reddit Premium row in the navigation drawer, and the Pro and publisher promo banners.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Hide Reddit Gold",
+     "description": "Adds a switch in Settings > Morphe, off by default, that hides the Gold (award) button and the award counts on posts and comments.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Hide keyword content",
+     "description": "Hides posts and comments by keyword, subreddit, author, flair, type, score, and number of comments. Select it together with Morphe Patches' Reddit patches, whose settings screen (Settings > Morphe) gets the Keyword filter sections.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Hide popups",
+     "description": "Adds switches in Settings > Morphe, off until turned on, to hide the bottom snackbars (Post hidden, Saved, and the like) and the crosspost suggestion sheet shown after submitting a post.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Media options",
+     "description": "Adds switches in Settings > Morphe, off until turned on, to turn captions on by default, open older posts' media links in a player, and show media Reddit marks with a caution without the blur.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Morphe branding",
+     "description": "Adds switches, off until turned on in Settings > Morphe, for the Morphe logo in place of Reddit's Snoo, Morphe's loading animation in place of Reddit's, and the Morphe launcher icon. ",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Navigation and sidebar",
+     "description": "Adds switches in Settings > Morphe, off until turned on, to hide the Inbox button, sidebar rows, and the sidebar button's badge, and to keep the top and bottom bars shown while a feed scrolls.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "No Gold effects",
+     "description": "Adds a switch in Settings > Morphe, off by default, that hides the gold animation, glow, and shimmer on posts and comments given Gold.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Pure black background",
+     "description": "Shows Reddit's dark theme background in pure black instead of dark gray, for OLED screens; a switch in Settings > Morphe also turns the dark theme's Compose surfaces black.",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Say subreddits",
+     "description": "Adds a switch, off until turned on in Settings > Morphe, which renames communities to subreddits throughout Reddit's own text, in English and Spanish, and in the keyword filter's settings. ",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Screen refresh rate",
+     "description": "Asks the screen for a chosen refresh rate from Settings > Morphe: Default (the system's choice), 60, 90, or 120. Each time Reddit's main activity starts or resumes, its window asks for the closest display mode the screen supports.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    },
+    {
+     "name": "Start page",
+     "description": "Opens a chosen page when Reddit starts: Home (the default, no change), Popular, Latest, or a community the user types. Select it together with Morphe Patches' Reddit patches, whose settings screen (Settings > Morphe) gets the Start page row.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "warleysr/reddit-nsfw-blocker",
+   "url": "https://github.com/warleysr/reddit-nsfw-blocker",
+   "stars": 4,
+   "updated": "2026-11-02",
+   "author": "warleysr",
+   "description": "Morphe patch to remove NSFW content from Reddit",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=warleysr/reddit-nsfw-blocker",
+   "patches": [
+    {
+     "name": "Block NSFW content",
+     "description": "Hides NSFW posts, always turns off 'Show mature content' (also on the Reddit account) and turns on safe search and NSFW image blurring. Removes the NSFW options from settings and incognito mode. This patch cannot be turned off in the app settings.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.39.0",
+      "com.reddit.frontpage@2026.42.0",
+      "com.reddit.frontpage@2026.44.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "TahmidSummy/proxy-patches",
+   "url": "https://github.com/TahmidSummy/proxy-patches",
+   "stars": 3,
+   "updated": "2026-11-07",
+   "author": "TahmidSummy",
+   "description": "Route an app's traffic through your own HTTP/HTTPS proxy, with optional login. Patches for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/TahmidSummy/proxy-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TahmidSummy/proxy-patches",
+   "patches": [
+    {
+     "name": "Proxy",
+     "description": "Routes all of the app's traffic through your HTTP, HTTPS or SOCKS5 proxy, with optional username and password. Set it up in the app: long-press the app icon → Proxy settings (the login is entered there, never baked into the APK). Nothing goes direct, even if the proxy is down, unless you turn on \"Run without proxy\" there.",
+     "options": [
+      {
+       "key": "proxyHost",
+       "title": "Proxy host (optional)",
+       "description": "Starting value. Hostname or IP address of the proxy, for example proxy.example.com. You can also leave this empty and set it in the app (long-press the app icon → Proxy settings). Until a proxy is set, the app has no internet.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "proxyPort",
+       "title": "Proxy port",
+       "description": "Starting value. For example 443 for an HTTPS proxy, 8080 for a plain HTTP proxy, or 1080 for SOCKS5.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 443,
+       "values": null
+      },
+      {
+       "key": "proxyType",
+       "title": "Proxy type",
+       "description": "Starting value. HTTPS: the connection to the proxy itself is encrypted (such as Caddy forward_proxy). HTTP: a plain HTTP proxy. SOCKS5: a SOCKS5 proxy (not encrypted).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "https",
+       "values": {
+        "HTTPS (encrypted connection to the proxy)": "https",
+        "HTTP": "http",
+        "SOCKS5": "socks5"
+       }
+      }
+     ],
+     "versions": [
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "DrTron1c/reddit-user-insights",
+   "url": "https://github.com/DrTron1c/reddit-user-insights",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "DrTron1c",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/DrTron1c/reddit-user-insights/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=DrTron1c/reddit-user-insights",
+   "patches": [
+    {
+     "name": "User insights",
+     "description": "Shows each user's top 3 subreddits next to their name and unhides hidden profiles.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.2",
+      "com.reddit.frontpage@2026.48.1",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.40.0"
+     ]
+    },
+    {
+     "name": "User insights pills in comments",
+     "description": "Draws the top subreddits inside the comment header, right after the name.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.2",
+      "com.reddit.frontpage@2026.48.1",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.40.0"
+     ]
+    },
+    {
+     "name": "User insights settings entry",
+     "description": "Adds User Insights to Reddit's settings, above the Morphe entry. Reddit 2026.30.0 or newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0",
+      "com.reddit.frontpage@2026.49.0",
+      "com.reddit.frontpage@2026.48.2",
+      "com.reddit.frontpage@2026.48.1",
+      "com.reddit.frontpage@2026.46.0",
+      "com.reddit.frontpage@2026.45.0",
+      "com.reddit.frontpage@2026.44.0",
+      "com.reddit.frontpage@2026.40.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nullfieldloop/redditpatch",
+   "url": "https://github.com/nullfieldloop/redditpatch",
+   "stars": 2,
+   "updated": "2026-12-16",
+   "author": "nullfieldloop",
+   "description": "Morphe patch bundle making the official Reddit Android app look and work like RIF is fun",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=nullfieldloop/redditpatch",
+   "patches": [
+    {
+     "name": "Change app name",
+     "description": "Renames the app, and can change the package name so it installs alongside the official Reddit app.",
+     "options": [
+      {
+       "key": "app-name",
+       "title": "App name",
+       "description": "Pick 'Reddit (RIF)', keep 'Reddit', or type your own name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Reddit (RIF)",
+       "values": {
+        "Reddit (RIF)": "Reddit (RIF)",
+        "Keep original (Reddit)": "Reddit"
+       }
+      },
+      {
+       "key": "package-name",
+       "title": "Package name",
+       "description": "Use a different package name to install alongside the official Reddit app, or leave empty to replace it.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "com.reddit.frontpage.rif",
+       "values": {
+        "Side-by-side (com.reddit.frontpage.rif)": "com.reddit.frontpage.rif",
+        "Keep original (update in place)": ""
+       }
+      }
+     ],
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Compact feed density",
+     "description": "Makes Classic (compact) the default feed view on new installs. Reddit's own view switcher still works, and the view you pick is kept in Incognito and when logged out. The default can be switched back to Card in redditpatch settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "feed-density",
+       "title": "Feed density",
+       "description": "Classic (RIF-style, recommended) or Compact (experimental).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "CLASSIC",
+       "values": {
+        "Classic (RIF-style, recommended)": "CLASSIC",
+        "Compact (experimental)": "COMPACT"
+       }
+      }
+     ],
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Disable ad telemetry",
+     "description": "Stops ad analytics events and ad tracking pixels, and turns off Incognito analytics. Off by default because MorpheApp/morphe-patches has its own version.",
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Disable auto-refresh and back-to-exit refresh",
+     "description": "Stops the Home feed refreshing by itself when you return to the app, and makes Back exit normally instead of scrolling to the top and refreshing first. Off by default because MorpheApp/morphe-patches has its own version.",
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Disable video autoplay",
+     "description": "Stops videos and GIF previews playing by themselves in feeds and on post pages. Can be switched off in redditpatch settings.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Filter subreddits in Home and Popular",
+     "description": "Hides posts from the subreddits on your filter list (the same list r/all uses) in Reddit's own feeds. A feed where every post is from one subreddit is left alone, so you can still open a filtered subreddit. Can be switched off in redditpatch settings.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Hide UI clutter",
+     "description": "Removes the Games on Reddit and Recently Visited sections from the community drawer. Can be switched off in redditpatch settings.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides promoted posts in feeds and ads between comments. Off by default because MorpheApp/morphe-patches has its own version.",
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Hide navigation clutter",
+     "description": "Hides the Games tab and Reddit Answers, and adds RIF-style Refresh and Incognito buttons to the bottom bar (the buttons can be switched off in redditpatch settings).",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Log exceptions",
+     "description": "Saves crashes and errors on the device so you can read them in redditpatch settings.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a redditpatch page with its switches and a crash log viewer: inside Morphe's settings when MorpheApp/morphe-patches is applied, otherwise as its own screen. With MorpheApp/morphe-patches it also turns on Morphe's Home feed tabs on first launch and adds an Apply recommended Morphe settings button.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Persistent anonymous browsing",
+     "description": "Keeps Anonymous (Incognito) browsing on until you turn it off: no 30-minute inactivity timeout, no exit when the app is swiped away or restarted, and no exit when opening links.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Quick anonymous toggle",
+     "description": "Skips Reddit's Anonymous (Incognito) intro and confirmation screens, so Incognito turns on and off in one tap, including from the bottom bar's Incognito button.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Restore r/all feed",
+     "description": "Brings back a real r/all: a RIF-style feed with per-account sign-in, voting, comments, images, GIFs, videos, user profiles and Incognito support, opened from the Popular tab (or its own tab).",
+     "default": true,
+     "options": [
+      {
+       "key": "rall-client-id",
+       "title": "r/all OAuth client ID",
+       "description": "Reddit installed-app client ID used to sign in for r/all. Leave empty to use the RedReader 1.27 default (same as rifpatch). Can also be overridden in the r/all setup panel.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "rall-redirect-uri",
+       "title": "r/all OAuth redirect URI",
+       "description": "Redirect URI registered for the client ID above. Leave empty for the RedReader 1.27 default.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "rall-user-agent",
+       "title": "r/all API user agent",
+       "description": "User agent sent to Reddit's OAuth API for r/all. Leave empty for the RedReader 1.27 default.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "Sanitize share links",
+     "description": "Shares the full post link with tracking parameters removed, instead of a reddit.com/.../s/ short link. Can be switched off in redditpatch settings. Off by default because MorpheApp/morphe-patches has its own version.",
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    },
+    {
+     "name": "r/all in sidebar",
+     "description": "Adds an r/all row to the top of Reddit's sidebar that opens r/all, so it can be reached when Home has no feed tabs. Can be switched off in redditpatch settings.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.49.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beepboopmachine/redsave",
+   "url": "https://github.com/beepboopmachine/redsave",
+   "stars": 1,
+   "updated": "2026-11-23",
+   "author": "beepboopmachine",
+   "description": "Morphe patches for Reddit featuring native feed media downloader",
+   "changelogUrl": "https://raw.githubusercontent.com/beepboopmachine/redsave/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=beepboopmachine/redsave",
+   "patches": [
+    {
+     "name": "Download media",
+     "description": "Adds a native-styled download pill between Repost and Share in the feed action bar, and overrides native media download.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.47.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ilko-nikolov/morphe-reddit-phonelink-patches",
+   "url": "https://github.com/ilko-nikolov/morphe-reddit-phonelink-patches",
+   "stars": 1,
+   "updated": "2026-12-12",
+   "author": "ilko-nikolov",
+   "description": "Morphe patch bundle for Reddit Android that fixes notification flags (GROUP_SUMMARY and channel importance) so Windows 11 Phone Link receives and shows toast banners.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=ilko-nikolov/morphe-reddit-phonelink-patches",
+   "patches": [
+    {
+     "name": "Fix Phone Link notifications",
+     "description": "Prevents Reddit from setting FLAG_GROUP_SUMMARY on individual notifications so Link to Windows forwards them to PC.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "High-importance notifications channel",
+     "description": "Creates the default Reddit notifications channel with IMPORTANCE_HIGH (4) so Windows Phone Link shows banners on fresh installs.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "pholcroft/reddit-reader-morphe-source",
+   "url": "https://github.com/pholcroft/reddit-reader-morphe-source",
+   "stars": 1,
+   "updated": "2026-12-13",
+   "author": "pholcroft",
+   "description": "Reddit Reader patch source for Morphe Manager",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=pholcroft/reddit-reader-morphe-source",
+   "patches": [
+    {
+     "name": "Always show Hide",
+     "description": "Adds an option to always show Hide in the menu of feed posts, also when Reddit replaces it with recommendation options. This patch works with Reddit 2026.40.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "App icon",
+     "description": "Adds an option to select from the Reddit app icons available in the manifest.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "AutoModerator comments",
+     "description": "Adds an option to collapse or hide comments from u/AutoModerator, other bot accounts and comments pinned by moderators.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Collapse all comments",
+     "description": "Adds an option to show a button next to the comment count of a post that collapses or expands all comments. This patch works with Reddit 2026.40.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Collapsed page headers",
+     "description": "Adds an option to open communities, custom feeds and profiles with the header collapsed into the top bar. Collapsing community headers works with Reddit 2026.24.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Colorize comment indent lines",
+     "description": "Adds an option to give each reply level in a comment thread its own line color.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Comment emoji reply",
+     "description": "Adds an option to reply to a comment with an emoji by pressing and holding it. This patch works with Reddit 2026.40.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Complete hidden comment ads",
+     "description": "Uses Reddit's empty ad result when Hide comment ads is on. Keeps comment loading active.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.40.0"
+     ]
+    },
+    {
+     "name": "Content-type filter",
+     "description": "Adds an option to show only video, image, text or link posts in the Home and Popular feeds.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Copy text",
+     "description": "Adds an option to make post and comment text selectable and copyable. This patch works with Reddit 2026.24.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Custom Feeds sidebar row",
+     "description": "Adds an option to show Custom Feeds as its own row above Favorites in the sidebar. With Reddit 2026.40.0 and newer, it is a collapsible section with a row for each of your custom feeds.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Custom branding name for Reddit",
+     "description": "Changes the Reddit app name to the name specified in patch options.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name of the app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Reddit Morphe",
+       "values": {
+        "Default": "Reddit Morphe"
+       }
+      }
+     ],
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Custom font",
+     "description": "Adds an option to replace Reddit Sans / Roboto with a custom TTF or OTF font file at runtime.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Customize navigation bar",
+     "description": "Adds options to restyle the bottom navigation bar, or the side rail on tablets, as a floating translucent or solid capsule. This patch works with Reddit 2026.24.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Customize post layout",
+     "description": "Adds options to show or hide the view count of posts, to move the vote and comment buttons of posts to the right side, to swap the vote and comment buttons, to hide the username, user avatar, subreddit icon and mod badges in the header of posts in the feeds, and to hide the whole header of posts that show the author. Moving and swapping the buttons works with Reddit 2026.39.0 and newer, and the header options work with Reddit 2026.24.0 and newer. While a header option is on, Reddit 2026.47.0 and newer show the header layout of the home feed in feeds that would use the newer credit bar layout.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Default video quality",
+     "description": "Adds options to set the default video quality on Wi-Fi and mobile networks.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Disable bottom bar auto-hide",
+     "description": "Adds options to keep the bottom navigation bar visible while scrolling, and to turn this on or off by swiping up or down on the bar.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Disable home feed auto-refresh",
+     "description": "Adds an option to stop the home feed from reloading and jumping to the top when you return to the app.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Disable modern home",
+     "description": "Adds an option to disable the modern home UI. This patch works with Reddit 2026.24.0 and earlier, and 2026.40.0 and later.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Disable post detail swipe",
+     "description": "Adds an option to stop swiping sideways in a post from opening the next or previous post.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Disable refresh on back to exit",
+     "description": "Adds an option to exit the app with back on the home feed without first scrolling to the top and reloading. This patch works with Reddit 2026.24.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Disable screenshot popup",
+     "description": "Adds an option to disable the popup that appears when taking a screenshot.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Disables the AppsFlyer attribution SDK and Firebase Analytics, Crashlytics and Sessions data collection.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Double-tap to upvote",
+     "description": "Adds an option to upvote a post in the feed by double-tapping it. This patch works with Reddit 2026.24.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Downloads",
+     "description": "Adds options to choose the folder and file name of downloaded images and videos, to download videos that Reddit offers no download for, such as the videos of some subreddits and videos in comments, and to download every item of a gallery post. Downloading videos in comments works with Reddit 2026.37.0 and newer, and downloading every item of a gallery works with Reddit 2026.44.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Enable debugging",
+     "description": "Adds options for exporting Morphe logs and for blocking or forcing Reddit experiments.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Feed auto-scroll",
+     "description": "Adds an option to slowly scroll the feed on screen automatically.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Feed media max height",
+     "description": "Adds an option to change the maximum height of images, videos and galleries in the feed.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Finer text size",
+     "description": "Adds an option to give the Increase text size slider finer steps, from 85% to 200%.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Fix NSFW warnings and unintended reveals",
+     "description": "Makes the NSFW warning and the back gesture return to the previous screen instead of the home screen. This patch works with Reddit 2026.24.0 and newer. With Reddit 2026.40.0 and newer, also prevents brief flashes of NSFW posts and profiles and stops tagged feed images from opening when NSFW viewing is off.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Flair filters",
+     "description": "Adds an option to hide feed posts with a flair of a community.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Force system font",
+     "description": "Adds an option that renders Reddit with the device system font instead of Reddit Sans / Roboto.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Full width feed media",
+     "description": "Adds an option to show images and videos edge to edge in the feed and post details, without side padding and rounded corners.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Full-screen reply",
+     "description": "Adds an option to write replies in the older full-screen editor, which shows the comment you are replying to with a button to quote it. This patch works with Reddit 2026.24.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide Answers preview",
+     "description": "Adds an option to hide the Reddit Answers preview at the top of search results.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide Ask button",
+     "description": "Adds an option to hide Ask button in the search bar.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide People also search for section",
+     "description": "Adds an option to hide the 'People also search for' section from search results.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide Reddit search",
+     "description": "Permanently hides the Reddit search in the contextual menu. This patch does not work with root mounting",
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide Related Posts section",
+     "description": "Adds an option to hide the 'Related Posts' section below the comments of a post.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide Trending shelves",
+     "description": "Adds an option to hide the Trending shelves from feed and search suggestions.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide Videos for you shelf",
+     "description": "Adds an option to hide the 'Videos for you' shelf in the home feed. This patch works with Reddit 2026.40.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Adds options to hide ads.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide comment flairs and badges",
+     "description": "Adds options to hide user avatars, user flairs and community badges next to the authors of comments.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide communities shelf",
+     "description": "Adds an option to hide the related or suggested communities shelf in subreddits.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide community highlights",
+     "description": "Adds an option to hide the Community highlights section at the top of subreddits.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide community menu badge",
+     "description": "Adds an option to hide the red dot on the community menu button.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide exit hint",
+     "description": "Adds an option to hide the \"swipe again to exit\" hint when pressing back on the home feed.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide home tabs",
+     "description": "Adds options to hide the For You, Following and Popular tabs of the home feed. This patch works with Reddit 2026.40.0 and later.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide interactive posts",
+     "description": "Adds an option to hide game and other interactive app posts from the home feed and other recommended feeds.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide media viewer components",
+     "description": "Adds options to hide the \"See the conversation\" button, the title, buttons and video controls of the media viewer, and the status bar with them. Hiding the title, buttons and video controls requires Reddit 2026.38.0 or newer, and hiding the status bar requires Reddit 2026.40.0 or newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide navigation buttons",
+     "description": "Adds an editor to reorder, remove and add back buttons or add shortcut buttons in the navigation bar, and an option to show a Create post button in communities when the Create button is removed.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide post buttons",
+     "description": "Adds options to hide the buttons of posts in the feeds, the post detail screen and the media viewer, such as the Join, vote, comment, award, repost and share buttons. Hiding the buttons below posts works with Reddit 2026.24.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide sidebar components",
+     "description": "Adds options to hide the sidebar components.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Hide suspension banner",
+     "description": "Adds an option to hide the banner shown while your account is suspended or banned.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "High quality avatars",
+     "description": "Adds an option to show user avatars in full resolution instead of the low resolution version.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "High-contrast navigation buttons",
+     "description": "Adds an option to show the unselected buttons of the navigation bar and the top tabs in black or white instead of grey.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Home feed tabs",
+     "description": "Adds options to show the For You, Following and Popular tabs on the home feed, and to switch them by swiping or only by tapping. This patch works with Reddit 2026.40.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Immersive mode",
+     "description": "Adds an option to hide the system status bar throughout Reddit.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Keep feed position",
+     "description": "Adds an option to keep the feed at the same position after closing a post, image or video, instead of moving the opened post to the top of the screen.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Keep media viewer in subreddit",
+     "description": "Adds an option to show only posts from the same subreddit when swiping through the full screen media viewer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Keyword filters",
+     "description": "Adds an option to hide feed posts with a title or text that matches a regular expression.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Media viewer black background",
+     "description": "Adds an option to use a black background behind images and videos in the media viewer, instead of the theme background color.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Media viewer fade",
+     "description": "Adds an option to lower or remove the dark fade behind the caption when viewing images and videos.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Navigation label size",
+     "description": "Adds an option to change the text size of the navigation bar button names.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Open links directly",
+     "description": "Adds an option to skip over redirection URLs in external links.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Open links externally",
+     "description": "Adds an option to always open links in your browser instead of with the in-app-browser.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Open system share sheet",
+     "description": "Adds an option to always open the system share sheet instead of the in-app share sheet. This patch works with Reddit 2026.24.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Permanently disable NSFW content",
+     "description": "Adds an option to permanently disable NSFW content and NSFW search results. This patch works with Reddit 2026.40.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Post quick buttons",
+     "description": "Adds options to choose the two buttons on the right of the bar below posts (Repost, Share, Download, Copy link, Copy text, Award, Save, Follow post or Hide), or to hide them. This patch works with Reddit 2026.40.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Post side panel",
+     "description": "Adds options to open posts in a panel next to the feed on wide tablet screens, or in a bottom sheet over the feed on narrower screens.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Private browsing mode",
+     "description": "Adds an option to choose whether private browsing uses Anonymous Browsing or Incognito. This patch works with Reddit 2026.40.0 to 2026.47.0.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "RIF views",
+     "description": "Adds opt-in RIF feed and comment views to Morphe settings. Uses Reddit's data and actions.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.40.0"
+     ]
+    },
+    {
+     "name": "Reddit Reader",
+     "description": "Defaults to Compact view, simplifies feeds and comments, and enables full-screen replies. You can change the individual defaults in Morphe settings.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0"
+     ]
+    },
+    {
+     "name": "Redgifs audio",
+     "description": "Adds an option to play the original Redgifs video, which has audio, instead of Reddit's silent copy.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Remember collapsed comments",
+     "description": "Adds an option to keep comments you collapsed collapsed when reopening a post.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Remove subreddit dialog",
+     "description": "Adds options to remove the NSFW community warning, mature post and notifications suggestion dialogs by dismissing them automatically.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Rounded post cards",
+     "description": "Adds an option to show feed posts as rounded cards with space between them, optionally stacked as a deck on home feeds. This patch works with Reddit 2026.40.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Sanitize sharing links",
+     "description": "Adds options to remove tracking query parameters from shared links and to share them with an embed-friendly domain.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Search hidden profiles",
+     "description": "Adds an option to make the profile search find the posts of profiles that hide their posts or comments.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "See-through status bar",
+     "description": "Adds an option to let the home feed scroll up under the status bar, with an optional fade. This patch works with Reddit 2026.40.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Settings assistant",
+     "description": "Adds AI search to the settings search: describe what you want to do, and on-device Gemini Nano or a downloaded AI model finds the settings.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Settings in sidebar",
+     "description": "Adds an option to show the Morphe settings at the top of the sidebar.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Share post content",
+     "description": "Adds an option to share the image, video or text of a post instead of its link when using app shortcuts or \"Share via...\" in the share sheet.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Show flairs in home feed",
+     "description": "Adds an option to show post flair badges in the home feed. This patch works with Reddit 2026.24.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Show post text in feed",
+     "description": "Adds an option to show the text of image, gallery and video posts below the media in feeds, like the preview text of text posts. This patch works with Reddit 2026.24.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Snap feed scrolling",
+     "description": "Adds an option to make each flick on a feed glide to the next or previous post. This patch works with Reddit 2026.37.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Spoofs the signature of the app to fix notification issues.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0",
+      "com.reddit.frontpage@2024.02.0"
+     ]
+    },
+    {
+     "name": "Start as guest",
+     "description": "Skips the forced startup login screen using Reddit's native guest browsing mode.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Subreddit filters",
+     "description": "Adds an option to hide feed posts from subreddits with a name that matches a regular expression. Posts are not hidden inside the subreddit itself.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Swipe up for comments",
+     "description": "Adds an option to open the comments by swiping up in the media viewer, and to swipe sideways for the next post. This patch works with Reddit 2026.24.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Tablet grid feed",
+     "description": "Adds an option to show feeds as a grid with 2 or 3 columns on tablets.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Theme",
+     "description": "Adds options to change the background, secondary background and accent colors of the light and dark themes, to use the wallpaper colors, and to color the Reddit logo. This patch works with Reddit 2026.37.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Video picture-in-picture",
+     "description": "Adds options to continue a playing full screen video in a small window or in the background when you leave the app. This patch works with Reddit 2026.40.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Video playback speed",
+     "description": "Adds an option to show Reddit's playback speed controls in the full-screen video player. This patch works with Reddit 2026.40.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    },
+    {
+     "name": "Volume key navigation",
+     "description": "Adds an option to use the volume keys to move between posts on feeds and between top-level comments on a post's page. This patch works with Reddit 2026.37.0 and newer.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.50.0 (experimental)",
+      "com.reddit.frontpage@2026.49.0 (experimental)",
+      "com.reddit.frontpage@2026.48.2 (experimental)",
+      "com.reddit.frontpage@2026.40.0",
+      "com.reddit.frontpage@2026.24.0",
+      "com.reddit.frontpage@2026.10.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pomee4/morphe-patches",
+   "url": "https://github.com/pomee4/morphe-patches",
+   "stars": 1,
+   "updated": "2026-11-26",
+   "author": "pomee4",
+   "description": "Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/pomee4/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pomee4/morphe-patches",
+   "patches": [
+    {
+     "name": "Swipe actions",
+     "description": "Adds swipe actions to comments and posts: swipe left or right to vote, save, reply, hide, share, collapse and more. Each direction has a first and a second action, picked by how far it is swiped. Posts swipe in feeds, subreddits, profiles, saved posts and history. Settings: Reddit settings, General, Swipe actions.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.46.0 (experimental)",
+      "com.reddit.frontpage@2026.45.0 (experimental)",
+      "com.reddit.frontpage@2026.44.0 (experimental)",
+      "com.reddit.frontpage@2026.40.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "the-nelsonator/custom-morphe-patches",
+   "url": "https://github.com/the-nelsonator/custom-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-07",
+   "author": "the-nelsonator",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/the-nelsonator/custom-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=the-nelsonator/custom-morphe-patches",
+   "patches": [
+    {
+     "name": "Hide suspended account banner",
+     "description": "Hides the red suspended/locked account banner on the Home and Inbox screens.",
+     "default": true,
+     "versions": [
+      "com.reddit.frontpage@2026.24.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

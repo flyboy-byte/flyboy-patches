@@ -1,0 +1,92 @@
+{
+ "package": "io.raindrop.raindropio",
+ "name": "Raindrop.io",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Accent color",
+     "description": "Replaces the accent color with the wallpaper color on Android 12 and later, or with a chosen color. A new wallpaper color applies after the app restarts.",
+     "default": true,
+     "options": [
+      {
+       "key": "materialYou",
+       "title": "Material You",
+       "description": "Takes the accent from the wallpaper on Android 12 and later.",
+       "required": true,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "Hex color such as #1988E0. Applies when Material You is off or unavailable. Leave empty for the stock accent.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "io.raindrop.raindropio@4.8.1",
+      "io.raindrop.raindropio@4.8.3"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "io.raindrop.raindropio@4.8.1",
+      "io.raindrop.raindropio@4.8.3"
+     ]
+    },
+    {
+     "name": "Hide AI assistant",
+     "description": "Hides the AI assistant button on the home screen, in collections and in the reader.",
+     "default": true,
+     "versions": [
+      "io.raindrop.raindropio@4.8.1",
+      "io.raindrop.raindropio@4.8.3"
+     ]
+    },
+    {
+     "name": "Hide Settings links",
+     "description": "Hides the Web and Desktop app, Blog, Help and Support links in Settings.",
+     "default": true,
+     "versions": [
+      "io.raindrop.raindropio@4.8.1",
+      "io.raindrop.raindropio@4.8.3"
+     ]
+    },
+    {
+     "name": "Hide upgrade promotions",
+     "description": "Hides the Go Pro entry in Settings.",
+     "default": true,
+     "versions": [
+      "io.raindrop.raindropio@4.8.1",
+      "io.raindrop.raindropio@4.8.3"
+     ]
+    },
+    {
+     "name": "Unlock pro",
+     "description": "Unlocks reminders and highlight notes. Adds duplicate and broken link filters, collection and tag suggestions, full-text search of saved pages, Wayback Machine copies and a weekly bookmark export to Downloads. Requires a signed-in account.",
+     "default": true,
+     "versions": [
+      "io.raindrop.raindropio@4.8.1",
+      "io.raindrop.raindropio@4.8.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

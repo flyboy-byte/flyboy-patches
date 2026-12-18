@@ -1,0 +1,27 @@
+{
+ "package": "tv.wuaki.apptv",
+ "name": "Rakuten TV",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/tv-stream-patches",
+   "url": "https://github.com/semicoloncolonel/tv-stream-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "semicoloncolonel",
+   "description": "Patches for Android TV streaming apps",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/tv-stream-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/tv-stream-patches",
+   "patches": [
+    {
+     "name": "Skip ads",
+     "description": "Removes the pre-roll and mid-roll ads from on-demand videos, and the pre-roll from live channels.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.wuaki.apptv@4.14.6 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,555 @@
+{
+ "package": "com.whatsapp",
+ "name": "WhatsApp",
+ "bundles": [
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 89,
+   "updated": "2026-12-15",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "App icon",
+     "description": "Choose a blue/red/gold launcher icon, or pick a PNG from your phone.",
+     "options": [
+      {
+       "key": "iconStyle",
+       "title": "Style",
+       "description": "Bundled preset, or Custom file to use the image option below.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "blue",
+       "values": {
+        "Blue": "blue",
+        "Red": "red",
+        "Gold premium": "gold",
+        "Custom file": "custom"
+       }
+      },
+      {
+       "key": "customIconFile",
+       "title": "Custom icon PNG",
+       "description": "Pick a square PNG from your phone (transparent background recommended). Used when Style is Custom file, or whenever a path is set. Ideal size ~432×432 px (xxxhdpi); the same file is copied to all densities.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Black AMOLED theme (Experimental)",
+     "description": "Forces dark / night mode gates and depends on pure-black color resources for OLED. Experimental — may miss some screens.",
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Black AMOLED theme (resources)",
+     "description": "Sets common background / surface colors to pure black for OLED. Pairs with the night-mode gate patch. Experimental.",
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Bypass software expired / force update",
+     "description": "Skips client-side software-expired, force-upgrade, and OTP version-block dialogs on 2.26.48.x (\"Something is wrong with your version…\"). Soft-success. Keep a current base APK.",
+     "default": true,
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Enable local backup (gates)",
+     "description": "Soft-bypasses client gates that block local chat backup when Google Drive / Play Services appear missing. Prefer offline Databases folder.",
+     "default": true,
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Enable local backup (manifest)",
+     "description": "Sets android:allowBackup=true so the package can participate in device backup agents (Seedvault / adb). Does not implement Drive.",
+     "default": true,
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Enable scheduled messages (Experimental)",
+     "description": "Forces local is_scheduled_messages / schedule entry gates. Server may still block create/send. Soft-success on 2.26.48.x.",
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Freeze last seen (Experimental)",
+     "description": "Stops sending last-seen presence updates when possible. Soft-success on 2.26.48.x.",
+     "options": [
+      {
+       "key": "freezeLastSeen",
+       "title": "Freeze last seen",
+       "description": "Block outbound last-seen / available presence updates.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "HD media (Experimental)",
+     "description": "Forces local HD / original media quality gates. Server may still recompress. Soft-success.",
+     "options": [
+      {
+       "key": "forceOriginalMedia",
+       "title": "Prefer original quality",
+       "description": "Force original/HD style flags when present.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Keep deleted messages",
+     "description": "Show messages that were deleted for everyone. Client-side only; already-wiped history cannot be restored.",
+     "default": true,
+     "options": [
+      {
+       "key": "highlight",
+       "title": "Highlight deleted messages",
+       "description": "Reserved for future UI tinting of kept-deleted rows.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "MicroG compatibility",
+     "description": "Treats Google Play Services checks as successful so WhatsApp works better with microG. Does not replace microG itself.",
+     "default": true,
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Mods settings entry",
+     "description": "Placeholder: adds the MightyMich strings but does not inject a Settings row yet. Disabled by default so it cannot be mistaken for a working UI patch.",
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Mods settings resources",
+     "description": "Adds English strings for the planned MightyMich section in WhatsApp Settings.",
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Raise linked devices limit (Experimental)",
+     "description": "Raises client-side linked PC/Web device limit (option Max linked devices, default 10). Server may still cap companions. Soft-success on 2.26.48.x.",
+     "options": [
+      {
+       "key": "maxLinkedDevices",
+       "title": "Max linked devices",
+       "description": "Preferred client-side limit (5-20). Default 10. Official server limit may still apply.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "10",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Read receipts",
+     "description": "Blocks outgoing read receipts (blue ticks). Local read state is kept.",
+     "default": true,
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Meta AI",
+     "description": "Hides Meta AI on the chats home screen (FAB / pill), related hub entry points, and common feature gates. Does not delete existing Meta AI chats.",
+     "default": true,
+     "options": [
+      {
+       "key": "aggressive",
+       "title": "Aggressive hide",
+       "description": "Also force extra ()Z methods in Meta-AI-anchored classes. May hide unrelated AI experiments; leave off unless the FAB still shows.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Spoof shared location (Experimental)",
+     "description": "Optional one-shot location pin helpers (lat/lng options). USE ONLY LAWFULLY AND ETHICALLY under local law. Soft-success. Live location not supported.",
+     "options": [
+      {
+       "key": "spoofLatitude",
+       "title": "Snapshot latitude",
+       "description": "Decimal degrees (e.g. 52.2297). Empty = do not force in bytecode.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "spoofLongitude",
+       "title": "Snapshot longitude",
+       "description": "Decimal degrees (e.g. 21.0122). Empty = do not force in bytecode.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Typing indicator",
+     "description": "If enabled, others won't see when you are typing.",
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "Usage data",
+     "description": "Disables Falco analytics event logging and uploads. Leaves crash reporting and core WAM/registration telemetry alone.",
+     "default": true,
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    },
+    {
+     "name": "View once media",
+     "description": "Allow reopening and saving view once photos and videos.",
+     "default": true,
+     "versions": [
+      "com.whatsapp@2.26.48.72",
+      "com.whatsapp@2.26.47.82",
+      "com.whatsapp@2.26.46.82",
+      "com.whatsapp@2.26.46.0 (experimental)",
+      "com.whatsapp@2.26.45.99",
+      "com.whatsapp@2.26.45.93",
+      "com.whatsapp@2.26.43.76",
+      "com.whatsapp@2.26.43.75",
+      "com.whatsapp@2.26.43.74 (experimental)",
+      "com.whatsapp@2.26.43.72 (experimental)",
+      "com.whatsapp@2.26.44.70 (experimental)",
+      "com.whatsapp@2.26.42.70 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BOPBOP-glitch/WhatsApp-share",
+   "url": "https://github.com/BOPBOP-glitch/WhatsApp-share",
+   "stars": 11,
+   "updated": "2026-09-29",
+   "author": "BOPBOP-glitch",
+   "description": "WhatsApp share",
+   "changelogUrl": "https://raw.githubusercontent.com/BOPBOP-glitch/WhatsApp-share/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=BOPBOP-glitch/WhatsApp-share",
+   "patches": [
+    {
+     "name": "Anti Detector",
+     "description": "Bypass root, emulator, and custom ROM detection.",
+     "versions": [
+      "com.whatsapp@2.26.27.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Anti Revoke",
+     "description": "Prevent others from deleting their messages or statuses.",
+     "versions": [
+      "com.whatsapp@2.26.27.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Anti View Once",
+     "description": "View ephemeral media without limits and allow screenshots.",
+     "versions": [
+      "com.whatsapp@2.26.27.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Freeze Last Seen",
+     "description": "Freeze the last seen time.",
+     "versions": [
+      "com.whatsapp@2.26.27.4 (experimental)"
+     ]
+    },
+    {
+     "name": "HD Media",
+     "description": "Send images and videos without compression.",
+     "versions": [
+      "com.whatsapp@2.26.27.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Read Receipts",
+     "description": "Read messages without sending blue ticks.",
+     "versions": [
+      "com.whatsapp@2.26.27.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Typing",
+     "description": "Type without broadcasting the typing indicator.",
+     "versions": [
+      "com.whatsapp@2.26.27.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Login Fix",
+     "description": "Experimental login compatibility patch for a re-signed APK. Requires compatible microG-RE components. Enable only if registration/login fails.",
+     "versions": [
+      "com.whatsapp@2.26.27.4 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

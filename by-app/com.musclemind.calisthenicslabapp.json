@@ -1,0 +1,34 @@
+{
+ "package": "com.musclemind.calisthenicslabapp",
+ "name": "Calisthenics Lab",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Disables the PairIP Play licence and installer check so a re-signed build launches instead of opening the Play Store listing or shutting itself down after 30 seconds. Required for every build of this app.",
+     "default": true,
+     "versions": [
+      "com.musclemind.calisthenicslabapp@2026.11.9"
+     ]
+    },
+    {
+     "name": "Unlock Calisthenics Lab Pro",
+     "description": "Unlocks Calisthenics Lab Pro by injecting an active `Pro` RevenueCat entitlement into the `CustomerInfo` map the `purchases_flutter` bridge already serialises for every Dart-side call. The real customer info, RevenueCat's native paywall UI and the account's server-side entitlement are left untouched. Requires the PairIP patch to launch.",
+     "default": true,
+     "versions": [
+      "com.musclemind.calisthenicslabapp@2026.11.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

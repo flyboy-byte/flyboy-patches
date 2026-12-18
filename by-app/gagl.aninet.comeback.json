@@ -1,0 +1,58 @@
+{
+ "package": "gagl.aninet.comeback",
+ "name": "AniNet",
+ "bundles": [
+  {
+   "repo": "willyouallow/aninet-morphe-patches",
+   "url": "https://github.com/willyouallow/aninet-morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-02",
+   "author": "willyouallow",
+   "description": "Morphe patches for AniNet: no ads, no Play license check, no updater.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=willyouallow/aninet-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Removes the Play integrity check that closes the app on non-Play installs.",
+     "default": true,
+     "versions": [
+      "gagl.aninet.comeback@0.4.9",
+      "gagl.aninet.comeback@0.4.8 (experimental)",
+      "gagl.aninet.comeback@0.4.7 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Neutralizes the AppLovin MAX bridge so no ads are loaded or shown.",
+     "default": true,
+     "versions": [
+      "gagl.aninet.comeback@0.4.9",
+      "gagl.aninet.comeback@0.4.8 (experimental)",
+      "gagl.aninet.comeback@0.4.7 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable in-app updater",
+     "description": "Neutralises the self-updater URLs baked into libapp.so.",
+     "default": true,
+     "versions": [
+      "gagl.aninet.comeback@0.4.9",
+      "gagl.aninet.comeback@0.4.8 (experimental)",
+      "gagl.aninet.comeback@0.4.7 (experimental)"
+     ]
+    },
+    {
+     "name": "Harden manifest",
+     "description": "Blocks cleartext traffic and removes advertisement-only permissions.",
+     "default": true,
+     "versions": [
+      "gagl.aninet.comeback@0.4.9",
+      "gagl.aninet.comeback@0.4.8 (experimental)",
+      "gagl.aninet.comeback@0.4.7 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

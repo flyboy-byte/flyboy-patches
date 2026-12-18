@@ -1,0 +1,26 @@
+{
+ "package": "com.vmi.apneo.android",
+ "name": "Apneo",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Apneo Pro (Root)",
+     "description": "Unlocks all Pro features by forcing the web app's profile funnel (`fromRemoteUserProfile`) to report `subscriptionState=Subscribed` and `lockState=Unlocked`, regardless of the server-computed entitlement. Also falls back to Firebase guest sign-in (anonymous, then a generated email/password account) when Google Sign-In fails (e.g. on re-signed builds whose SHA-1 is not registered in the developer's Firebase project). Server-side receipt validation is left untouched. Requires root: use a mount install so Google Sign-In still sees the original signing certificate (standalone re-signed builds fail its SHA-1 check, and this project's Anonymous/Email providers are disabled).",
+     "default": true,
+     "versions": [
+      "com.vmi.apneo.android@1.5.13827"
+     ]
+    }
+   ]
+  }
+ ]
+}

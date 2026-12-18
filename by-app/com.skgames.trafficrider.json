@@ -1,0 +1,34 @@
+{
+ "package": "com.skgames.trafficrider",
+ "name": "Traffic Rider",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Traffic Rider Ads Removal + Instant Rewards",
+     "description": "Removes ads and grants rewarded rewards instantly: interstitial/banner/app-open never show, rewarded videos fire onUserEarnedReward(1.0) instantly without ad.",
+     "default": true,
+     "versions": [
+      "com.skgames.trafficrider@2.21"
+     ]
+    },
+    {
+     "name": "Traffic Rider IAP Bypass",
+     "description": "Everything in the store is free with one tap — in-game currency, double cash, remove ads, extra continues, all bikes and packs. Just tap Buy and it grants instantly, no Google Play payment needed.",
+     "default": true,
+     "versions": [
+      "com.skgames.trafficrider@2.21"
+     ]
+    }
+   ]
+  }
+ ]
+}

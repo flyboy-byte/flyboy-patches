@@ -1,0 +1,99 @@
+{
+ "package": "com.gameduell.mobile.belote",
+ "name": "Belote.com",
+ "bundles": [
+  {
+   "repo": "smtgpm/morphe-patches-smtgpm",
+   "url": "https://github.com/smtgpm/morphe-patches-smtgpm",
+   "stars": 4,
+   "updated": "2026-12-14",
+   "author": "smtgpm",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/smtgpm/morphe-patches-smtgpm/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=smtgpm/morphe-patches-smtgpm",
+   "patches": [
+    {
+     "name": "Browse the tricks of the round",
+     "description": "Adds arrows under the Last trick panel to look back at every trick played in the round.",
+     "default": true,
+     "versions": [
+      "com.gameduell.mobile.belote@2.12.9",
+      "com.gameduell.mobile.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Claim rewards automatically",
+     "description": "Claims the free daily wheel spin, opens every unopened card pack fast, and claims daily missions as soon as they are done.",
+     "default": true,
+     "versions": [
+      "com.gameduell.mobile.belote@2.12.9",
+      "com.gameduell.mobile.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics and tracking",
+     "description": "Turns off Firebase Analytics, Adjust, Braze and the Facebook SDK's tracking, and hides the advertising ID.",
+     "default": true,
+     "versions": [
+      "com.gameduell.mobile.belote@2.12.9",
+      "com.gameduell.mobile.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep the game connection in the background",
+     "description": "Switching to another app for a few minutes, e.g. to read a message, no longer drops you from the table.",
+     "default": true,
+     "versions": [
+      "com.gameduell.mobile.belote@2.12.9",
+      "com.gameduell.mobile.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "MicroG-RE support",
+     "description": "Allows Google sign-in through MicroG-RE (needed after patching).",
+     "default": true,
+     "versions": [
+      "com.gameduell.mobile.belote@2.12.9",
+      "com.gameduell.mobile.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove full-screen ads",
+     "description": "Removes every full-screen ad in the game. Optional reward videos stay.",
+     "default": true,
+     "versions": [
+      "com.gameduell.mobile.belote@2.12.9",
+      "com.gameduell.mobile.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Rotate in both landscape directions",
+     "description": "The game turns with the phone when it is held upside down in landscape.",
+     "default": true,
+     "versions": [
+      "com.gameduell.mobile.belote@2.12.9",
+      "com.gameduell.mobile.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Show win rates at the table",
+     "description": "Shows each player's win rate under their name at the table, without opening their profile.",
+     "default": true,
+     "versions": [
+      "com.gameduell.mobile.belote@2.12.9",
+      "com.gameduell.mobile.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Speed up the game",
+     "description": "Stops the loading screen from hanging when a download stalls, e.g. behind a VPN, and shows the result screen right after the last trick.",
+     "default": true,
+     "versions": [
+      "com.gameduell.mobile.belote@2.12.9",
+      "com.gameduell.mobile.belote@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "package": "com.giamping.sevpn",
+ "name": "VPN Gate",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Enable premium",
+     "description": "Enables premium: removes all ads and unlocks unlimited VPN session time (free sessions are capped at 30 to 60 minutes). VPN Gate 20261111 only.",
+     "default": true,
+     "versions": [
+      "com.giamping.sevpn@20261111"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "V1b3Harshal/morphe-patches",
+   "url": "https://github.com/V1b3Harshal/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-11",
+   "author": "V1b3Harshal",
+   "description": "V1b3Harshal Morphe patches: VPN Gate premium unlock and ad removal",
+   "changelogUrl": "https://raw.githubusercontent.com/V1b3Harshal/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=V1b3Harshal/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable premium",
+     "description": "Enables premium: removes all ads and unlocks unlimited VPN session time (free sessions are capped at 30 to 60 minutes). VPN Gate 20262028.",
+     "default": true,
+     "versions": [
+      "com.giamping.sevpn@20262028"
+     ]
+    },
+    {
+     "name": "Mark used servers",
+     "description": "Adds a ★ to servers you have connected to before, based on the app's local history. The mark stays after reloading the server list.",
+     "default": true,
+     "versions": [
+      "com.giamping.sevpn@20262028"
+     ]
+    },
+    {
+     "name": "Remove anti-robot prompt",
+     "description": "Skips the \"Input secure num\" robot check, so connecting, reloading servers, opening history and adding custom servers no longer ask for the number.",
+     "default": true,
+     "versions": [
+      "com.giamping.sevpn@20262028"
+     ]
+    }
+   ]
+  }
+ ]
+}

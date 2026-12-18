@@ -1,0 +1,120 @@
+{
+ "package": "com.newsbreak.crimeradar",
+ "name": "CrimeRadar",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks CrimeRadar premium subscription, raises followed locations limit, removes ads, and disables PairIP licence checks.",
+     "default": true,
+     "versions": [
+      "com.newsbreak.crimeradar@26.43.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JacobPlaysGames/CrimeRadar-Morphe-Patches",
+   "url": "https://github.com/JacobPlaysGames/CrimeRadar-Morphe-Patches",
+   "stars": 2,
+   "updated": "2026-09-10",
+   "author": "JacobPlaysGames",
+   "description": "Morphe patches for CrimeRadar - premium bypass and modifications",
+   "changelogUrl": "https://raw.githubusercontent.com/JacobPlaysGames/CrimeRadar-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JacobPlaysGames/CrimeRadar-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Branding",
+     "description": "Changes app name to 'CrimeRadar+' and tints the icon for easy identification.",
+     "default": true,
+     "versions": [
+      "com.newsbreak.crimeradar@26.33.1",
+      "com.newsbreak.crimeradar@26.34.0"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the app package name to allow installing alongside the original.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "New package name",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.newsbreak.crimeradar.patched",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.newsbreak.crimeradar@26.33.1",
+      "com.newsbreak.crimeradar@26.34.0"
+     ]
+    },
+    {
+     "name": "Debug Settings",
+     "description": "Adds a CrimeRadar+ debug info entry to the settings screen.",
+     "versions": [
+      "com.newsbreak.crimeradar@26.33.1",
+      "com.newsbreak.crimeradar@26.34.0"
+     ]
+    },
+    {
+     "name": "Notification Limits Raised",
+     "description": "Raises per-category daily push caps and heads-up push limits.",
+     "default": true,
+     "versions": [
+      "com.newsbreak.crimeradar@26.33.1",
+      "com.newsbreak.crimeradar@26.34.0"
+     ]
+    },
+    {
+     "name": "Premium Bypass",
+     "description": "Bypasses premium subscription checks to unlock all premium features.",
+     "default": true,
+     "versions": [
+      "com.newsbreak.crimeradar@26.33.1",
+      "com.newsbreak.crimeradar@26.34.0"
+     ]
+    },
+    {
+     "name": "Remove History Cap",
+     "description": "Removes the 200-item local reading history limit.",
+     "default": true,
+     "versions": [
+      "com.newsbreak.crimeradar@26.33.1",
+      "com.newsbreak.crimeradar@26.34.0"
+     ]
+    },
+    {
+     "name": "Replay Minutes Override",
+     "description": "Overrides daily replay listening time limits to unlimited.",
+     "default": true,
+     "versions": [
+      "com.newsbreak.crimeradar@26.33.1",
+      "com.newsbreak.crimeradar@26.34.0"
+     ]
+    },
+    {
+     "name": "Telemetry Kill",
+     "description": "Disables Instabug and Adjust telemetry SDKs for privacy.",
+     "default": true,
+     "versions": [
+      "com.newsbreak.crimeradar@26.33.1",
+      "com.newsbreak.crimeradar@26.34.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

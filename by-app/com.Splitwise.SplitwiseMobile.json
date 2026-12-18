@@ -1,0 +1,224 @@
+{
+ "package": "com.Splitwise.SplitwiseMobile",
+ "name": "Splitwise",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Splitwise Pro features (charts, receipt scanning, itemization, default splits, transaction import), forces Person.isPro()=true, and suppresses all upsell banners and paywall prompts in the Account, Activity, and Balances tabs.",
+     "default": true,
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.7.3"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bufferk/morphe-patches",
+   "url": "https://github.com/bufferk/morphe-patches",
+   "stars": 143,
+   "updated": "2026-10-25",
+   "author": "bufferk",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/bufferk/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bufferk/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Spoofs Splitwise Pro subscription status everywhere it is checked — bypasses the server-driven feature gate (charts, receipt scanning, currency conversion, default splits, auto-split, transaction import, itemization), forces Person.isPro() to true for receipt quality and UI gating, and suppresses all in-app upsell ad banners (home-screen, recent activity, post-add-expense). Works entirely client-side with no server interaction.",
+     "default": true,
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.4.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "lokesh-sparrow/loki-patches",
+   "url": "https://github.com/lokesh-sparrow/loki-patches",
+   "stars": 137,
+   "updated": "2026-12-17",
+   "author": "lokesh-sparrow",
+   "description": "Your apps. Your rules. Open-source Morphe patches for Android: less clutter, more privacy, and one Loki Patches menu in every app.",
+   "changelogUrl": "https://raw.githubusercontent.com/lokesh-sparrow/loki-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=lokesh-sparrow/loki-patches",
+   "patches": [
+    {
+     "name": "AMOLED black (Splitwise)",
+     "description": "Pure black instead of dark grey in dark mode; cards stay a shade lighter. Switch in Loki Patches > Appearance.",
+     "default": true,
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Enable premium features (Splitwise)",
+     "description": "Treats the account as Pro: unlimited expenses, search, charts, export, currency conversion, reminders, itemization and the other Pro features.",
+     "default": true,
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support (Splitwise)",
+     "description": "Google sign-in, Drive and notifications work through MicroG-RE instead of Google Play services. MicroG-RE must be installed and signed in.",
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Pro ads and upsells",
+     "description": "Removes Splitwise's ads, the Pro upsells and cards, the Pro tour, the hiring promo and the rate-the-app prompt.",
+     "default": true,
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Material You (Splitwise)",
+     "description": "The dark theme takes the neutral colours of your wallpaper instead of its own greys. Switch in Loki Patches > Appearance. Android 12 and newer.",
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove analytics and crash reporting",
+     "description": "Turns off Firebase Analytics, Crashlytics and the advertising-ID collection the app declares in its manifest.",
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "abhis1n/Morphe-Patches",
+   "url": "https://github.com/abhis1n/Morphe-Patches",
+   "stars": 20,
+   "updated": "2026-06-17",
+   "author": "abhis1n",
+   "description": "Morphe Patches for Splitwise",
+   "changelogUrl": "https://raw.githubusercontent.com/abhis1n/Morphe-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=abhis1n/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Enable Features",
+     "description": "Enables features by skipping checks",
+     "default": true,
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.5.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "RayBourn/medium",
+   "url": "https://github.com/RayBourn/medium",
+   "stars": 3,
+   "updated": "2026-11-02",
+   "author": "RayBourn",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/RayBourn/medium/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RayBourn/medium",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Spoofs Splitwise Pro subscription status everywhere it is checked — bypasses the server-driven feature gate (charts, receipt scanning, currency conversion, default splits, auto-split, transaction import, itemization), forces Person.isPro() to true for receipt quality and UI gating, and suppresses all in-app upsell ad banners (home-screen, recent activity, post-add-expense). Works entirely client-side with no server interaction.",
+     "default": true,
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.4.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "official-Arvind/Jigar-Morphe",
+   "url": "https://github.com/official-Arvind/Jigar-Morphe",
+   "stars": 0,
+   "updated": "2026-12-17",
+   "author": "official-Arvind",
+   "description": "Jigar Morphe — Free Android patches for Morphe (root & non-root): Google Photos Pixel XL unlimited backup & storage-aware Move to free queue, LinkedIn, Truecaller, Splitwise, Gboard & more · morphe-patches, ad-blocker, privacy",
+   "changelogUrl": "https://raw.githubusercontent.com/official-Arvind/Jigar-Morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=official-Arvind/Jigar-Morphe",
+   "patches": [
+    {
+     "name": "AMOLED black (Splitwise)",
+     "description": "Pure black instead of dark grey in dark mode; cards stay a shade lighter. Switch in Jigar Patches > Appearance.",
+     "default": true,
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Enable premium features (Splitwise)",
+     "description": "Treats the account as Pro: unlimited expenses, search, charts, export, currency conversion, reminders, itemization and the other Pro features.",
+     "default": true,
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support (Splitwise)",
+     "description": "Google sign-in, Drive and notifications work through MicroG-RE instead of Google Play services. MicroG-RE must be installed and signed in.",
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Pro ads and upsells",
+     "description": "Removes Splitwise's ads, the Pro upsells and cards, the Pro tour, the hiring promo and the rate-the-app prompt.",
+     "default": true,
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Material You (Splitwise)",
+     "description": "The dark theme takes the neutral colours of your wallpaper instead of its own greys. Switch in Jigar Morphe > Appearance. Android 12 and newer.",
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove analytics and crash reporting",
+     "description": "Turns off Firebase Analytics, Crashlytics and the advertising-ID collection the app declares in its manifest.",
+     "versions": [
+      "com.Splitwise.SplitwiseMobile@26.11.3",
+      "com.Splitwise.SplitwiseMobile@26.12.1",
+      "com.Splitwise.SplitwiseMobile@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

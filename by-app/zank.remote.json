@@ -1,0 +1,42 @@
+{
+ "package": "zank.remote",
+ "name": "Zank Remote",
+ "bundles": [
+  {
+   "repo": "yogeshchavan-jd/zank-remote-morphe-patches",
+   "url": "https://github.com/yogeshchavan-jd/zank-remote-morphe-patches",
+   "stars": 4,
+   "updated": "2026-11-16",
+   "author": "yogeshchavan-jd",
+   "description": "Morphe patches for Zank Remote Android & TV controller",
+   "changelogUrl": "https://raw.githubusercontent.com/yogeshchavan-jd/zank-remote-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=yogeshchavan-jd/zank-remote-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable signature check",
+     "description": "Bypasses PairIP Play Integrity and license checks to allow patched APKs to run.",
+     "default": true,
+     "versions": [
+      "zank.remote@21.0.7"
+     ]
+    },
+    {
+     "name": "Remove Ads",
+     "description": "Disables App Open ads and interstitial ad prompts.",
+     "default": true,
+     "versions": [
+      "zank.remote@21.0.7"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Pro features including Air Mouse mode and Floating Remote without subscription.",
+     "default": true,
+     "versions": [
+      "zank.remote@21.0.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

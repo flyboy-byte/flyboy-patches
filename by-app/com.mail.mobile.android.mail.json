@@ -1,0 +1,50 @@
+{
+ "package": "com.mail.mobile.android.mail",
+ "name": "mail.com",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Turns off the inbox ads, banners, native ads and interstitials and stops the ad tracking pixels. The promotional cards the server places in the inbox (storage and eSIM hints, for example) go away with them.",
+     "default": true,
+     "versions": [
+      "com.mail.mobile.android.mail@9.22.1"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Disables the rating prompt.",
+     "default": true,
+     "versions": [
+      "com.mail.mobile.android.mail@9.22.1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables the app's usage tracking (Tracking2, Brain), INFOnline audience measurement, app monitoring and Sentry crash reporting. Push notifications keep working.",
+     "default": true,
+     "versions": [
+      "com.mail.mobile.android.mail@9.22.1"
+     ]
+    },
+    {
+     "name": "Hide upsells",
+     "description": "Hides the upgrade offer.",
+     "default": true,
+     "versions": [
+      "com.mail.mobile.android.mail@9.22.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

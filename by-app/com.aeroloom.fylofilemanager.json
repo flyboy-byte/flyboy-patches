@@ -1,0 +1,52 @@
+{
+ "package": "com.aeroloom.fylofilemanager",
+ "name": "Fylo - File Manager",
+ "bundles": [
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-15",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Unlocks Fylo File Manager Pro",
+     "default": true,
+     "versions": [
+      "com.aeroloom.fylofilemanager@3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Santodan/santodan-patches",
+   "url": "https://github.com/Santodan/santodan-patches",
+   "stars": 10,
+   "updated": "2026-12-03",
+   "author": "Santodan",
+   "description": "Some patches made with AI for Morphe-Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Santodan/santodan-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Santodan/santodan-patches",
+   "patches": [
+    {
+     "name": "Fylo - Enable Pro",
+     "description": "Enable local Pro features at startup and after billing refresh. Updated from Morning Entree's Fylo 1.9 approach. Disables the Pairip launch license check for rebuilt APKs. Select only one Fylo Pro patch. Verified bytecode target: Fylo 2.9.",
+     "versions": [
+      "com.aeroloom.fylofilemanager@2.9"
+     ]
+    },
+    {
+     "name": "Fylo - Enable Pro (Experimental, any version)",
+     "description": "Enable local Pro features at startup and after billing refresh. Updated from Morning Entree's Fylo 1.9 approach. Disables the Pairip launch license check for rebuilt APKs. Select only one Fylo Pro patch. No version restriction; the shared billing contract also covers earlier releases, and unsupported bytecode layouts are rejected.",
+     "versions": [
+      "com.aeroloom.fylofilemanager@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

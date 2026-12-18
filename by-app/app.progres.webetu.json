@@ -1,0 +1,63 @@
+{
+ "package": "app.progres.webetu",
+ "name": "Webetu",
+ "bundles": [
+  {
+   "repo": "RabehX/rabehx-patches",
+   "url": "https://github.com/RabehX/rabehx-patches",
+   "stars": 14,
+   "updated": "2026-11-23",
+   "author": "RabehX",
+   "description": "Free-time patches for apps",
+   "changelogUrl": "https://raw.githubusercontent.com/RabehX/rabehx-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RabehX/rabehx-patches",
+   "patches": [
+    {
+     "name": "Allow screenshots",
+     "description": "Removes the FLAG_SECURE screen capture block and disables Android 14+ screenshot detection callbacks so screenshots and recordings work everywhere.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "app.progres.webetu@2.5.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry and OTA updates",
+     "description": "Disables Expo OTA updates so patched JS bundles are not overwritten, removes Sentry crash/performance telemetry and root checks, and strips leaked debug tooling while keeping Firebase push notifications working.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "app.progres.webetu@2.5.0"
+     ]
+    },
+    {
+     "name": "Fix screen freeze",
+     "description": "Fixes dashboard buttons becoming disabled after resuming from the background.",
+     "default": true,
+     "category": "Fixes",
+     "versions": [
+      "app.progres.webetu@2.5.0"
+     ]
+    },
+    {
+     "name": "Remove PairIP protection",
+     "description": "Removes Google Play's PairIP anti-tamper wrapper, restores the original Application class, strips com.pairip.* components and CHECK_LICENSE, and neuters the license client.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "app.progres.webetu@2.5.0"
+     ]
+    },
+    {
+     "name": "Remove screen watermark",
+     "description": "Removes the diagonal student registration number watermark overlaid on screens.",
+     "default": true,
+     "category": "UI",
+     "versions": [
+      "app.progres.webetu@2.5.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

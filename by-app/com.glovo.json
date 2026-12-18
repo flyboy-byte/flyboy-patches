@@ -1,0 +1,57 @@
+{
+ "package": "com.glovo",
+ "name": "Glovo",
+ "bundles": [
+  {
+   "repo": "artur9010/artur-morphe",
+   "url": "https://github.com/artur9010/artur-morphe",
+   "stars": 2,
+   "updated": "2026-12-07",
+   "author": "artur9010",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/artur9010/artur-morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=artur9010/artur-morphe",
+   "patches": [
+    {
+     "name": "Dark mode (experimental)",
+     "description": "Experimental. Switches Glovo's Compose design system to a dark palette. Most screens turn dark, but Glovo has no dark theme of its own: the map stays light, backend images are not recoloured and some screens may still have unreadable elements. Off by default.",
+     "versions": [
+      "com.glovo@2026.49.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables Firebase Analytics, Crashlytics, Performance and Sessions, Google Analytics events, Adjust attribution/events, Perseus analytics and Datadog RUM. Push notifications and Firebase Messaging keep working. No residential-proxy SDK is present in this app version.",
+     "default": true,
+     "versions": [
+      "com.glovo@2026.49.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the advertising components from the home feed and other BDUI screens, the sticky ad bar and the ad slot on the ongoing order screen.",
+     "default": true,
+     "versions": [
+      "com.glovo@2026.49.0"
+     ]
+    },
+    {
+     "name": "MicroG-RE maps support",
+     "description": "Draws Google Maps with MicroG-RE's Mapbox renderer, which needs no API key and does not check the app's signing certificate. Fixes the black map in a re-signed app. Needs MicroG-RE 7.0.0 or later installed. Without it the app keeps using Google Play Services.",
+     "default": true,
+     "versions": [
+      "com.glovo@2026.49.0"
+     ]
+    },
+    {
+     "name": "Skip splash intro",
+     "description": "Skips Glovo's animated launch screen and opens the main screen directly.",
+     "default": true,
+     "versions": [
+      "com.glovo@2026.49.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "package": "com.playfy.tv",
+ "name": "Playfy TV",
+ "bundles": [
+  {
+   "repo": "ginDoki19/GinArena-patch",
+   "url": "https://github.com/ginDoki19/GinArena-patch",
+   "stars": 41,
+   "updated": "2026-12-17",
+   "author": "ginDoki19",
+   "description": "Clean, ad-free Morphe patches for popular Android apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/ginDoki19/GinArena-patch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ginDoki19/GinArena-patch",
+   "patches": [
+    {
+     "name": "Hide playback controls at stream open",
+     "description": "Keeps playback controls hidden when a stream opens or the player switches between embedded and fullscreen. The controls remain available.",
+     "default": true,
+     "versions": [
+      "com.playfy.tv@1.7"
+     ]
+    },
+    {
+     "name": "Improve Android TV playback controls",
+     "description": "On Android TV, prefers the seekbar over play/pause when controls open. Seeking depends on the stream.",
+     "default": true,
+     "versions": [
+      "com.playfy.tv@1.7"
+     ]
+    },
+    {
+     "name": "Pin favourite categories to the top",
+     "description": "Long-press categories to pin, reorder or unpin them. Your order is saved.",
+     "default": true,
+     "versions": [
+      "com.playfy.tv@1.7"
+     ]
+    },
+    {
+     "name": "Remove ads & restrictions",
+     "description": "Removes ads and tracking, and hides the player app logo.",
+     "default": true,
+     "options": [
+      {
+       "key": "removePushNotifications",
+       "title": "Remove push notifications",
+       "description": "Disables FCM push notifications and the notification permission prompt.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassUpdateGate",
+       "title": "Bypass update & force-update screen",
+       "description": "Skips forced update screens. With this on the app never updates itself — re-patch a newer stock version to update.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassEnvironmentChecks",
+       "title": "Bypass sniffer-app check",
+       "description": "Bypasses the sniffer-app lockout. Only turn this on if the app refuses to run on your device.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripNativeAndTelemetryBloat",
+       "title": "Strip native & telemetry bloat",
+       "description": "Deletes unused libraries and tracking components to save space. Not needed for ad removal.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.playfy.tv@1.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

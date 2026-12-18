@@ -1,0 +1,28 @@
+{
+ "package": "com.mventus.selfcare.activity",
+ "name": "Vi App",
+ "bundles": [
+  {
+   "repo": "wasperversa/morphe-rasp-patches",
+   "url": "https://github.com/wasperversa/morphe-rasp-patches",
+   "stars": 6,
+   "updated": "2026-12-04",
+   "author": "wasperversa",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/wasperversa/morphe-rasp-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=wasperversa/morphe-rasp-patches",
+   "patches": [
+    {
+     "name": "Disable RASP",
+     "description": "Bypasses device security checks such as root, USB debugging, and modified environment detection, so the app can be used normally on any device.",
+     "default": true,
+     "versions": [
+      "com.mventus.selfcare.activity@10.33.1",
+      "com.mventus.selfcare.activity@10.35.0",
+      "com.mventus.selfcare.activity@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

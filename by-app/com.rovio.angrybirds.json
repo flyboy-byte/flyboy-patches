@@ -1,0 +1,50 @@
+{
+ "package": "com.rovio.angrybirds",
+ "name": "Angry Birds Classic",
+ "bundles": [
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 18,
+   "updated": "2026-12-16",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "Disable Amazon Appstore redirects",
+     "description": "Prevents update, connection, and help prompts from redirecting to the Amazon Appstore.",
+     "default": true,
+     "versions": [
+      "com.rovio.angrybirds@8.0.3"
+     ]
+    },
+    {
+     "name": "Enable display cutout",
+     "description": "Allows the game to render into the display cutout area, removing black bars on tall aspect ratio screens.",
+     "default": true,
+     "versions": [
+      "com.rovio.angrybirds@8.0.3"
+     ]
+    },
+    {
+     "name": "Remove Amazon Appstore check",
+     "description": "Removes the Amazon Appstore licensing check so the game can launch without the Amazon Appstore installed.",
+     "default": true,
+     "versions": [
+      "com.rovio.angrybirds@8.0.3"
+     ]
+    },
+    {
+     "name": "Remove tracking",
+     "description": "Disables Flurry, Firebase Analytics, Facebook App Events, and install referrer tracking.",
+     "default": true,
+     "versions": [
+      "com.rovio.angrybirds@8.0.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

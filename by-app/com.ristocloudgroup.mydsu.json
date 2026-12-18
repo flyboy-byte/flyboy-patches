@@ -1,0 +1,37 @@
+{
+ "package": "com.ristocloudgroup.mydsu",
+ "name": "MyDSU",
+ "bundles": [
+  {
+   "repo": "AtomicDonuts/mydsu-morphe-patches",
+   "url": "https://github.com/AtomicDonuts/mydsu-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-04",
+   "author": "AtomicDonuts",
+   "description": "0ms Offline QR Mensa shortcut patch for MyDSU (compatible with Morphe)",
+   "changelogUrl": "https://raw.githubusercontent.com/AtomicDonuts/mydsu-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AtomicDonuts/mydsu-morphe-patches",
+   "patches": [
+    {
+     "name": "QR Mensa Offline Shortcut",
+     "description": "Abilita la scorciatoia statica 'QR Mensa' ad avvio istantaneo (0 ms offline) intercettando la rete POSIX/JVM prima dell'engine Flutter.",
+     "default": true,
+     "options": [
+      {
+       "key": "showDrawerIcon",
+       "title": "Mostra anche icona nel Drawer",
+       "description": "Aggiunge un'icona separata 'QR Mensa' nel cassetto delle applicazioni oltre alla scorciatoia statica.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.ristocloudgroup.mydsu@2026.3.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

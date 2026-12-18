@@ -1,0 +1,38 @@
+{
+ "package": "pl.edu.vulcan.hebe.ce",
+ "name": "eduVULCAN",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 27,
+   "updated": "2026-12-10",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps. ⚠️ ONLY patches - no proprietary code or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Block eduVULCAN telemetry",
+     "description": "Blocks Firebase Analytics, Crashlytics, Performance and Sessions, plus the built-in Mnemos usage tracker. Push notifications and Firebase Remote Config keep working.",
+     "default": true,
+     "versions": [
+      "pl.edu.vulcan.hebe.ce@26.08.00 (G)",
+      "pl.edu.vulcan.hebe.ce@26.09.00 (G)",
+      "pl.edu.vulcan.hebe.ce@26.09.01 (G)"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Reports an active Premium capability on every student account and removes the premium lock overlays. Billing and the store stay available.",
+     "default": true,
+     "versions": [
+      "pl.edu.vulcan.hebe.ce@26.08.00 (G)",
+      "pl.edu.vulcan.hebe.ce@26.09.00 (G)",
+      "pl.edu.vulcan.hebe.ce@26.09.01 (G)"
+     ]
+    }
+   ]
+  }
+ ]
+}

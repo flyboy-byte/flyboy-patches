@@ -1,0 +1,72 @@
+{
+ "package": "com.ansangha.drdriving",
+ "name": "Dr. Driving",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Dr. Driving Ad Removal",
+     "description": "Removes all Google AdMob ads (banner, interstitial, rewarded).",
+     "default": true,
+     "versions": [
+      "com.ansangha.drdriving@1.73"
+     ]
+    },
+    {
+     "name": "Dr. Driving Unlimited Coins",
+     "description": "Coins inflated to 1,000,000,000 on save load; purchases, upgrades, rentals and repairs never cost coins.",
+     "default": true,
+     "versions": [
+      "com.ansangha.drdriving@1.73"
+     ]
+    },
+    {
+     "name": "Dr. Driving Unlimited Gold",
+     "description": "Gold is inflated to 1,000,000,000 on save load; gold packs in the store also grant gold.",
+     "default": true,
+     "versions": [
+      "com.ansangha.drdriving@1.73"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dunecache/oyasumi-patches",
+   "url": "https://github.com/dunecache/oyasumi-patches",
+   "stars": 22,
+   "updated": "2026-11-14",
+   "author": "dunecache",
+   "description": "Morphe patches for ADM (com.dv.adm): ad suppression, rating prompt removal, and download/torrent limit tweaks.",
+   "changelogUrl": "https://raw.githubusercontent.com/dunecache/oyasumi-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dunecache/oyasumi-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Skip AdMob banner creation and all three AdMob reveal paths, so no banner, interstitial or rewarded video is loaded or shown.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.ansangha.drdriving@1.73"
+     ]
+    },
+    {
+     "name": "Unlimited coins",
+     "description": "Make every coin purchase succeed regardless of how much gold is held, and make every coin spend add coins instead of removing them, so the balance never decreases.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.ansangha.drdriving@1.73"
+     ]
+    }
+   ]
+  }
+ ]
+}

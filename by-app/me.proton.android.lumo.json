@@ -1,0 +1,63 @@
+{
+ "package": "me.proton.android.lumo",
+ "name": "Proton Lumo",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Fix input spacing",
+     "description": "Removes excess space above the text input.",
+     "default": true,
+     "versions": [
+      "me.proton.android.lumo@2.2.0-gms",
+      "me.proton.android.lumo@2.2.0-nogms"
+     ]
+    },
+    {
+     "name": "Material 3 switches",
+     "description": "Shows switches in the Material 3 style with check and close icons.",
+     "default": true,
+     "versions": [
+      "me.proton.android.lumo@2.2.0-gms",
+      "me.proton.android.lumo@2.2.0-nogms"
+     ]
+    },
+    {
+     "name": "Remove tap highlight",
+     "description": "Removes the highlight flash on tapped buttons and links.",
+     "default": true,
+     "versions": [
+      "me.proton.android.lumo@2.2.0-gms",
+      "me.proton.android.lumo@2.2.0-nogms"
+     ]
+    },
+    {
+     "name": "Store encryption key in TEE",
+     "description": "Stores the local encryption key in the TEE instead of StrongBox. Prevents the Encryption error on devices whose StrongBox rejects the key.",
+     "default": true,
+     "versions": [
+      "me.proton.android.lumo@2.2.0-gms",
+      "me.proton.android.lumo@2.2.0-nogms"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks unlimited projects and removes upgrade prompts. Usage limits for models, messages and images still apply.",
+     "default": true,
+     "versions": [
+      "me.proton.android.lumo@2.2.0-gms",
+      "me.proton.android.lumo@2.2.0-nogms"
+     ]
+    }
+   ]
+  }
+ ]
+}

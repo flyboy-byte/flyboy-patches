@@ -1,0 +1,34 @@
+{
+ "package": "kallossoft.videotophoto",
+ "name": "Video To Photo",
+ "bundles": [
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 9,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Skip splash delay",
+     "description": "Shortens the splash screen waits.",
+     "default": true,
+     "versions": [
+      "kallossoft.videotophoto@5.0.2"
+     ]
+    },
+    {
+     "name": "Unlock Pro and skip onboarding",
+     "description": "Unlocks Pro features and skips the onboarding screens.",
+     "default": true,
+     "versions": [
+      "kallossoft.videotophoto@5.0.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

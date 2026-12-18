@@ -1,0 +1,33 @@
+{
+ "package": "com.google.android.contacts",
+ "name": "Google Contacts",
+ "bundles": [
+  {
+   "repo": "mben25/morphe-patches",
+   "url": "https://github.com/mben25/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-08",
+   "author": "mben25",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/mben25/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mben25/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED Dark Theme",
+     "description": "Makes the dark theme pure black: the window, contact lists and cards become #000000, while dialogs and menus stay near-black so they remain visible. Applies to both the default palette and \"Use system colors\". Turn on dark mode to see it.",
+     "versions": [
+      "com.google.android.contacts@4.90.16.998876676"
+     ]
+    },
+    {
+     "name": "Add microG support",
+     "description": "Lets Google Contacts sign in to your Google account through microG instead of Play services, so contacts sync, Phenotype and push work on a de-Googled phone. Every Play services name the app uses is pointed at microG's, and microG is told to vouch for stock Contacts. Needs microG installed: MicroG-RE or ReVanced GmsCore. Not for root (mount) installs.",
+     "default": true,
+     "versions": [
+      "com.google.android.contacts@4.90.16.998876676"
+     ]
+    }
+   ]
+  }
+ ]
+}

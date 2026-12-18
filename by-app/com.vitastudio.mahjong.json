@@ -1,0 +1,34 @@
+{
+ "package": "com.vitastudio.mahjong",
+ "name": "Vita Mahjong",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Vita Mahjong Remove Ads",
+     "description": "Removes banners and interstitials and makes rewarded ads pay out instantly without a video. Ad-gated buttons stay usable even when no ad is filled or the placement config is missing.",
+     "default": true,
+     "versions": [
+      "com.vitastudio.mahjong@3.50.1"
+     ]
+    },
+    {
+     "name": "Vita Mahjong Restore Purchases",
+     "description": "On a fresh install, \"Restore Purchases\" reports the no-ads pack and the yearly VIP subscription as already owned, so those entitlements activate without a real Google Play purchase.",
+     "default": true,
+     "versions": [
+      "com.vitastudio.mahjong@3.50.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

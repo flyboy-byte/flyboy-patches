@@ -1,0 +1,34 @@
+{
+ "package": "io.mrarm.mctoolbox",
+ "name": "Toolbox for Minecraft PE",
+ "bundles": [
+  {
+   "repo": "legendsciber/morphe-patches",
+   "url": "https://github.com/legendsciber/morphe-patches",
+   "stars": 22,
+   "updated": "2026-11-27",
+   "author": "legendsciber",
+   "description": "legendsciber's Patches - Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/legendsciber/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=legendsciber/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass Google Play Install Check",
+     "description": "App always behaves as if installed from Google Play, bypassing the install source check.",
+     "default": true,
+     "versions": [
+      "io.mrarm.mctoolbox@5.4.58"
+     ]
+    },
+    {
+     "name": "Premium",
+     "description": "Enables premium features by bypassing in-app purchase verification.",
+     "default": true,
+     "versions": [
+      "io.mrarm.mctoolbox@5.4.58"
+     ]
+    }
+   ]
+  }
+ ]
+}

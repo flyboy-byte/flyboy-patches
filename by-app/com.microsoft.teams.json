@@ -1,0 +1,79 @@
+{
+ "package": "com.microsoft.teams",
+ "name": "Microsoft Teams",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Privacy Enhancements",
+     "description": "Suppresses outbound read receipts and prevents admin quiet-hours policies from overriding your presence status.",
+     "default": true,
+     "versions": [
+      "com.microsoft.teams@1416/1.0.0.2026152302"
+     ]
+    },
+    {
+     "name": "Unlock Teams",
+     "description": "Unlocks Teams Premium features.",
+     "default": true,
+     "versions": [
+      "com.microsoft.teams@1416/1.0.0.2026152302"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "abadi718/morphe-patches",
+   "url": "https://github.com/abadi718/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-16",
+   "author": "abadi718",
+   "description": "Custom Morphe / Morph Manager patches (including Microsoft Teams incoming call silence fix)",
+   "changelogUrl": "https://raw.githubusercontent.com/abadi718/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=abadi718/morphe-patches",
+   "patches": [
+    {
+     "name": "Teams incoming call silence fix",
+     "description": "Stops Microsoft Teams incoming call vibration when silenced via Volume/Power buttons on Samsung One UI.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "buzzCraft/MorpheTeamsPatch",
+   "url": "https://github.com/buzzCraft/MorpheTeamsPatch",
+   "stars": 1,
+   "updated": "2026-11-14",
+   "author": "buzzCraft",
+   "description": "Patch to open sigin in desktop mode",
+   "changelogUrl": "https://raw.githubusercontent.com/buzzCraft/MorpheTeamsPatch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=buzzCraft/MorpheTeamsPatch",
+   "patches": [
+    {
+     "name": "Desktop User-Agent for Login",
+     "description": "Spoofs the WebView user agent to a desktop Chrome user agent during Microsoft login, allowing login as a desktop client instead of mobile. Works with conditional access policies that block mobile user agents.",
+     "versions": [
+      "com.microsoft.teams@1416/1.0.0.2026152302"
+     ]
+    },
+    {
+     "name": "Privacy Enhancements",
+     "description": "Suppresses outbound read receipts and prevents admin quiet-hours policies from overriding your presence status.",
+     "default": true,
+     "versions": [
+      "com.microsoft.teams@1416/1.0.0.2026152302"
+     ]
+    }
+   ]
+  }
+ ]
+}

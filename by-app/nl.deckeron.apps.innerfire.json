@@ -1,0 +1,65 @@
+{
+ "package": "nl.deckeron.apps.innerfire",
+ "name": "Wim Hof Method",
+ "bundles": [
+  {
+   "repo": "alexandreL/morphe-patches",
+   "url": "https://github.com/alexandreL/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-13",
+   "author": "alexandreL",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/alexandreL/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=alexandreL/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Facebook app events",
+     "description": "Neutralise l'envoi des events applicatifs vers le SDK Facebook.",
+     "default": true,
+     "versions": [
+      "nl.deckeron.apps.innerfire@80.1.37"
+     ]
+    },
+    {
+     "name": "Disable Sentry",
+     "description": "Empêche l'initialisation du SDK Sentry (crash reporting et télémétrie).",
+     "default": true,
+     "versions": [
+      "nl.deckeron.apps.innerfire@80.1.37"
+     ]
+    },
+    {
+     "name": "Disable tracking defaults",
+     "description": "Désactive Firebase Analytics, Crashlytics et les events Facebook par défaut, et retire la permission AD_ID.",
+     "default": true,
+     "versions": [
+      "nl.deckeron.apps.innerfire@80.1.37"
+     ]
+    },
+    {
+     "name": "Make app debuggable (dev)",
+     "description": "Active android:debuggable pour inspecter les données locales avec run-as. À réserver au debug, ne pas publier.",
+     "versions": [
+      "nl.deckeron.apps.innerfire@80.1.37"
+     ]
+    },
+    {
+     "name": "Remove PairIP license check",
+     "description": "Désactive le contrôle de licence PairIP qui ferme l'application lorsqu'elle n'est pas installée par le Play Store.",
+     "default": true,
+     "versions": [
+      "nl.deckeron.apps.innerfire@80.1.37"
+     ]
+    },
+    {
+     "name": "Skip onboarding",
+     "description": "Marque l'introduction sécurité, les demandes Health Connect et les notifications comme déjà faites, pour ne plus les revoir à chaque installation.",
+     "default": true,
+     "versions": [
+      "nl.deckeron.apps.innerfire@80.1.37"
+     ]
+    }
+   ]
+  }
+ ]
+}

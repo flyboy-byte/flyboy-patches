@@ -1,0 +1,345 @@
+{
+ "package": "com.instagram.barcelona",
+ "name": "Threads",
+ "bundles": [
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 103,
+   "updated": "2026-12-18",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Threads Anti-Screenshot Detection Shield",
+     "description": "Neutralizes ScreenshotSkipScreenshotInvoker and Activity.registerScreenCaptureCallback listeners and blocks screenshot telemetry pings.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Background Feed Refresh Blocker",
+     "description": "Suppresses automatic timeline refresh requests right after returning from background so you never lose your reading position.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Command Hub & Declutter Suite",
+     "description": "Adds the flush native 'k4z3x0r Setting' entry inside Threads Settings (floating pill default OFF), launcher shortcut, and live declutter controls to hide promoted cards, upsells, and algorithmic clutter.",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Custom App Label & Update Lock",
+     "description": "Customizes the home screen display name and locks android:versionCode to 2147483647 so Google Play Store does not overwrite your patched build.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Custom Typography & Launcher Icon",
+     "description": "Unlocks live system typography overrides (Serif, Monospace, Sans Condensed) inside k4z3x0r Setting and customizes launcher icon styling.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads EXIF Scrubber & High-Res Media Vault",
+     "description": "Adds lossless JPEG APP1 EXIF/GPS metadata scrubbing before sharing photos and captures original Tigon photo, video, carousel, and voice streams for one-tap saving.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Incognito Search History Guard",
+     "description": "Prevents RecentSearchDataSource and Tigon search-history endpoints from saving or syncing your recent searches.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Media, Browser & Power Tools",
+     "description": "Hooks in-app browser/media helpers and unlocks live power-user workflows inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads OLED Display & Hardware Studio",
+     "description": "Enables live OLED Pure Black Canvas, Bedtime Warm Dimmer, 120Hz High Refresh Rate, Keep Screen Awake, and ergonomics controls inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Precise Location & Clipboard Privacy Guard",
+     "description": "Hooks LocationPluginImpl to block background precise GPS reads and automatically strips xmt, igshid, and fbclid trackers from copied Threads URLs.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Privacy, Telemetry & Ad Shield",
+     "description": "Hooks native telemetry/ad SDKs and privacy guards, plus live switches in k4z3x0r Setting for link sanitization, anti-phishing, biometric app lock, Recents FLAG_SECURE veil, and flip-to-hide panic shield.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Re-Signed Integrity & Notification Guard",
+     "description": "Restores original Meta certificate identity on PackageManager.getPackageInfo lookups so screens, login flows, and notification setup work cleanly on re-signed builds.",
+     "default": true,
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Repost Hold Guard & Post Declutter",
+     "description": "Adds Hold-to-Repost confirmation, keyword comment filtering, and granular toggles to hide ghost post bubbles, interest/notification prompts, post buttons, Create Group, and Instagram buttons.",
+     "default": true,
+     "category": "01 · Ad-Free & Declutter",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads SIM Region & Carrier Spoofer",
+     "description": "Redirects TelephonyManager SIM and network country ISO queries so you can spoof your region live inside k4z3x0r Setting.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Share Sheet & Profile Avatar Studio",
+     "description": "Strips direct-share targets and tracking params from Intent.createChooser, enables floating pill tab bar styling, and unlocks full-size HD profile picture viewing.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Side-by-Side Clone Package",
+     "description": "Renames the package and authorities so you can install a second independent Threads instance beside the stock app.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Strip Ad-ID & Advertising Telemetry",
+     "description": "Removes AD_ID and AdServices permissions from AndroidManifest.xml and neutralizes AdvertisingIdClient lookups at runtime.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Trust User CA Certificates",
+     "description": "Updates fb_network_security_config.xml to trust user-installed CA certificates and bypass static pinning for local HTTPS inspection.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    },
+    {
+     "name": "Threads Video Playback & HD Quality Studio",
+     "description": "Adds live controls for disabling video autoplay, stopping endless video looping, and forcing maximum CDN image quality.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.instagram.barcelona@459.0.0.50.69"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "durgesh0505/chiggi_morphe_patches",
+   "url": "https://github.com/durgesh0505/chiggi_morphe_patches",
+   "stars": 65,
+   "updated": "2026-11-09",
+   "author": "durgesh0505",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/durgesh0505/chiggi_morphe_patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=durgesh0505/chiggi_morphe_patches",
+   "patches": [
+    {
+     "name": "Change app name",
+     "description": "Changes the app name shown under the launcher icon. Set the desired name in the patch options.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the app icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Threads Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.barcelona@434.0.0.41.74"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the app package name so the patched app installs alongside the original Threads. Set the desired package name in the patch options. WARNING: Meta apps hardcode many component/provider references — renaming the package can break Facebook login (SSO), content providers, or push. Disable this patch if you hit such issues.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The new application package name (e.g. com.instagram.barcelona.morphe).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.instagram.barcelona.morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.barcelona@434.0.0.41.74"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides sponsored posts and injected \"suggested\" netego units from the Threads feed. Marks every media as organic (Media.DED) and blocks the feed ad-injection scheduler (BarcelonaSpoolFeedCacheHandler). Client-side only.",
+     "default": true,
+     "versions": [
+      "com.instagram.barcelona@434.0.0.41.74"
+     ]
+    },
+    {
+     "name": "Remove AD_ID permission",
+     "description": "Removes the advertising-id (AD_ID) permissions so the device advertising id cannot be read for ad tracking. Does not disable Meta's core analytics.",
+     "default": true,
+     "versions": [
+      "com.instagram.barcelona@434.0.0.41.74"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "zeldrisho/morphe-patches",
+   "url": "https://github.com/zeldrisho/morphe-patches",
+   "stars": 28,
+   "updated": "2026-11-20",
+   "author": "zeldrisho",
+   "description": "Yet another Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/zeldrisho/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zeldrisho/morphe-patches",
+   "patches": [
+    {
+     "name": "Change app name",
+     "description": "Changes the app name shown in the launcher.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the app icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Threads Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.barcelona@434.0.0.41.74",
+      "com.instagram.barcelona@445.0.0.46.83",
+      "com.instagram.barcelona@449.0.0.54.82",
+      "com.instagram.barcelona@453.0.0.56.79"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Allows a renamed clone alongside Threads. Login, content providers or push may break.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The new application package name (e.g. com.instagram.barcelona.morphe).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.instagram.barcelona.morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.barcelona@434.0.0.41.74",
+      "com.instagram.barcelona@445.0.0.46.83",
+      "com.instagram.barcelona@449.0.0.54.82",
+      "com.instagram.barcelona@453.0.0.56.79"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes sponsored posts from the Threads feed. Other surfaces are unaffected.",
+     "default": true,
+     "versions": [
+      "com.instagram.barcelona@434.0.0.41.74",
+      "com.instagram.barcelona@445.0.0.46.83",
+      "com.instagram.barcelona@449.0.0.54.82",
+      "com.instagram.barcelona@453.0.0.56.79"
+     ]
+    },
+    {
+     "name": "Hide suggested accounts",
+     "description": "Removes suggested-account units from the Threads feed. Other suggestion surfaces are unchanged.",
+     "versions": [
+      "com.instagram.barcelona@453.0.0.56.79"
+     ]
+    },
+    {
+     "name": "Open links externally",
+     "description": "Opens web links externally when possible; otherwise Threads handles them normally.",
+     "default": true,
+     "versions": [
+      "com.instagram.barcelona@434.0.0.41.74",
+      "com.instagram.barcelona@445.0.0.46.83",
+      "com.instagram.barcelona@449.0.0.54.82",
+      "com.instagram.barcelona@453.0.0.56.79"
+     ]
+    },
+    {
+     "name": "Remove AD_ID permission",
+     "description": "Removes advertising ID permissions. Meta's own analytics are unaffected.",
+     "default": true,
+     "versions": [
+      "com.instagram.barcelona@434.0.0.41.74",
+      "com.instagram.barcelona@445.0.0.46.83",
+      "com.instagram.barcelona@449.0.0.54.82",
+      "com.instagram.barcelona@453.0.0.56.79"
+     ]
+    }
+   ]
+  }
+ ]
+}

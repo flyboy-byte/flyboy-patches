@@ -1,0 +1,66 @@
+{
+ "package": "it.octogram.android",
+ "name": "OctoGram",
+ "bundles": [
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 18,
+   "updated": "2026-12-16",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "Anti-delete messages",
+     "description": "Prevents server-deleted messages from being removed locally.",
+     "default": true,
+     "versions": [
+      "it.octogram.android@3.6.1 Beta 2"
+     ]
+    },
+    {
+     "name": "Anti-disappearing media",
+     "description": "Keeps view-once and self-destructing media viewable forever.",
+     "default": true,
+     "versions": [
+      "it.octogram.android@3.6.1 Beta 2"
+     ]
+    },
+    {
+     "name": "Bypass content restrictions",
+     "description": "Bypasses restricted-content gates and channel no-forward checks.",
+     "default": true,
+     "versions": [
+      "it.octogram.android@3.6.1 Beta 2"
+     ]
+    },
+    {
+     "name": "Enable premium",
+     "description": "Unlocks premium feature UI and shows the premium badge on self only.",
+     "default": true,
+     "versions": [
+      "it.octogram.android@3.6.1 Beta 2"
+     ]
+    },
+    {
+     "name": "Hide typing indicator",
+     "description": "Prevents typing status from being sent to other users.",
+     "default": true,
+     "versions": [
+      "it.octogram.android@3.6.1 Beta 2"
+     ]
+    },
+    {
+     "name": "Remove sponsored messages",
+     "description": "Stops sponsored messages from being fetched and shown in channels.",
+     "default": true,
+     "versions": [
+      "it.octogram.android@3.6.1 Beta 2"
+     ]
+    }
+   ]
+  }
+ ]
+}

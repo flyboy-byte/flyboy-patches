@@ -1,0 +1,50 @@
+{
+ "package": "de.application_systems.TheLonging",
+ "name": "THE LONGING",
+ "bundles": [
+  {
+   "repo": "Darkaxt/morphe-patches",
+   "url": "https://github.com/Darkaxt/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-03",
+   "author": "Darkaxt",
+   "description": "Custom Morphe patches for Android apps and games",
+   "changelogUrl": "https://raw.githubusercontent.com/Darkaxt/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Darkaxt/morphe-patches",
+   "patches": [
+    {
+     "name": "Fix 4:3 / Foldable Book & Drawing UI Scaling",
+     "description": "Scales the Book, Thoughts, Book Shelf, and Drawing overlays to 0.75x on narrow (< 1.4) aspect ratios instead of 1.05x so menus fit cleanly inside the full-screen 4:3 stone HUD border without shrinking the game into a 16:9 letterbox.",
+     "default": true,
+     "versions": [
+      "de.application_systems.TheLonging@1.26"
+     ]
+    },
+    {
+     "name": "Fix 4:3 / Foldable Starting Intro Camera",
+     "description": "Aligns Scene 13's Intro Camera viewport to the centered 16:9 stone frame on narrow (< 1.75) aspect ratios so the starting intro animation is no longer cropped on the left and right edges.",
+     "default": true,
+     "versions": [
+      "de.application_systems.TheLonging@1.26"
+     ]
+    },
+    {
+     "name": "Fix 4:3 / Foldable Video Cutscene Scaling",
+     "description": "Switches VideoPlayer from FitVertically to FitInside so cutscenes, dreams, and ending videos never crop horizontally on 4:3 tablets, foldables, or ultrawides.",
+     "default": true,
+     "versions": [
+      "de.application_systems.TheLonging@1.26"
+     ]
+    },
+    {
+     "name": "Fix Foldable Live Aspect Ratio",
+     "description": "Removes permanent aspect-ratio caching in GetAspectRatio() so folding or unfolding mid-session immediately updates camera zoom, room borders, HUD, and UI scaling.",
+     "default": true,
+     "versions": [
+      "de.application_systems.TheLonging@1.26"
+     ]
+    }
+   ]
+  }
+ ]
+}

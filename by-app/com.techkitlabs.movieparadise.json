@@ -1,0 +1,41 @@
+{
+ "package": "com.techkitlabs.movieparadise",
+ "name": "Movie Paradise",
+ "bundles": [
+  {
+   "repo": "Hiosdra/morphe-patches",
+   "url": "https://github.com/Hiosdra/morphe-patches",
+   "stars": 7,
+   "updated": "2026-10-30",
+   "author": "Hiosdra",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Hiosdra/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Hiosdra/morphe-patches",
+   "patches": [
+    {
+     "name": "Movie Paradise - GmsCore support (microG login)",
+     "description": "Routes Google Play Services through microG (MicroG-RE) so Google sign-in works without stock Play Services.",
+     "versions": [
+      "com.techkitlabs.movieparadise@5.2.0"
+     ]
+    },
+    {
+     "name": "Movie Paradise - PairIP license bypass",
+     "description": "Neutralises Google Play integrity/license checks (PairIP) so a repackaged build launches.",
+     "default": true,
+     "versions": [
+      "com.techkitlabs.movieparadise@5.2.0"
+     ]
+    },
+    {
+     "name": "Movie Paradise - Force RevenueCat entitlement (experimental)",
+     "description": "Forces RevenueCat entitlements active. Experimental: premium is server-authoritative, so this likely unlocks nothing.",
+     "preRelease": true,
+     "versions": [
+      "com.techkitlabs.movieparadise@5.2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

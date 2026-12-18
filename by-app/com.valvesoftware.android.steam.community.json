@@ -1,0 +1,195 @@
+{
+ "package": "com.valvesoftware.android.steam.community",
+ "name": "Steam",
+ "bundles": [
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 23,
+   "updated": "2026-12-09",
+   "author": "JoFSlash",
+   "description": "Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Black theme",
+     "description": "Makes the background of the store and community pages black. The app's own screens, such as the library and Steam Guard, keep their colors.",
+     "default": true,
+     "category": "Reading",
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Changes the package name, so the patched app installs next to the official Steam app instead of replacing it. Keep Steam Guard in the official app. Push notifications and Steam links may not work in the clone.",
+     "category": "App",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of the cloned app. Each install needs its own package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.valvesoftware.android.steam.community.clone",
+       "values": {
+        "Default": "com.valvesoftware.android.steam.community.clone"
+       }
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown under the clone's launcher icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Steam Clone",
+       "values": {
+        "Default": "Steam Clone",
+        "Steam": "Steam"
+       }
+      }
+     ],
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom CSS and JavaScript",
+     "description": "Runs your own CSS and JavaScript, set in the patch's options, on the store and community pages. JavaScript there can act as you on Steam: never paste any you don't understand.",
+     "category": "Reading",
+     "options": [
+      {
+       "key": "css",
+       "title": "CSS",
+       "description": "CSS for the store and community pages.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "javaScript",
+       "title": "JavaScript",
+       "description": "JavaScript to run once on each store and community page.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    },
+    {
+     "name": "Direct links",
+     "description": "Opens links to other sites directly, without Steam's page that says you are leaving. That page also warns about known scam sites, so this is off by default.",
+     "category": "Reading",
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    },
+    {
+     "name": "Filter reviews",
+     "description": "Hides reviews shorter than 40 characters, and those that people found funny rather than helpful, on game pages.",
+     "category": "Reading",
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    },
+    {
+     "name": "Game links",
+     "description": "Adds links to SteamDB, PCGamingWiki and HowLongToBeat to game pages.",
+     "default": true,
+     "category": "Store",
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide owned games",
+     "description": "Hides the games you own or ignore in the store's result pages and lists, but not in the suggestions shown while you type.",
+     "category": "Store",
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide recommendations",
+     "description": "Hides the banner, gift cards and recommendations on the store's front page, and the curators, broadcasts and similar games on game pages. Featured games, discounts and your wishlist stay.",
+     "default": true,
+     "category": "Store",
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    },
+    {
+     "name": "Lowest price",
+     "description": "Shows on a game's page the lowest price it has ever had, from IsThereAnyDeal. Needs your own free IsThereAnyDeal API key, set in the patch's options. IsThereAnyDeal gets the id of each game you open, and nothing about your account.",
+     "category": "Store",
+     "options": [
+      {
+       "key": "apiKey",
+       "title": "IsThereAnyDeal API key",
+       "description": "From isthereanydeal.com/apps/my. Without it the patch does nothing. The key is in the patched app, so don't share that app.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "country",
+       "title": "Country",
+       "description": "Two-letter code of the country whose prices to show.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "US",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    },
+    {
+     "name": "ProtonDB rating",
+     "description": "Shows on a game's page how well it runs on Linux and the Steam Deck, from ProtonDB. ProtonDB gets the id of each game you open, and nothing about your account.",
+     "category": "Store",
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip age check",
+     "description": "Skips the page that asks for your date of birth before a game's page. Games your account's settings hide stay hidden.",
+     "category": "Store",
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    },
+    {
+     "name": "Stop autoplay",
+     "description": "Trailers in the store play only when you tap them.",
+     "default": true,
+     "category": "Store",
+     "versions": [
+      "com.valvesoftware.android.steam.community@3.10.14",
+      "com.valvesoftware.android.steam.community@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

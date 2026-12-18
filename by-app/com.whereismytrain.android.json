@@ -1,0 +1,129 @@
+{
+ "package": "com.whereismytrain.android",
+ "name": "Where is my Train",
+ "bundles": [
+  {
+   "repo": "ch3thanhs/stylus",
+   "url": "https://github.com/ch3thanhs/stylus",
+   "stars": 36,
+   "updated": "2026-12-14",
+   "author": "ch3thanhs",
+   "description": "A collection of font-related Morphe patches to improve readability/accessibility.",
+   "changelogUrl": "https://raw.githubusercontent.com/ch3thanhs/stylus/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ch3thanhs/stylus",
+   "patches": [
+    {
+     "name": "Custom font",
+     "description": "Replaces the bundled Google Sans, Nunito Sans, and Roboto UI fonts with your own font.",
+     "category": "Font",
+     "options": [
+      {
+       "key": "customFontFile",
+       "title": "Custom font",
+       "description": "The file path to your font. Tap the file picker and select it. The font must be in TTF or OTF format. A variable font is recommended so heading and body text keep their different weights.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "fontFeatureSettings",
+       "title": "Font feature settings",
+       "description": "Optional OpenType features for the custom font. For example, enter 'ss01' 1 to use Inter's open-style digits. You can also paste a CSS declaration such as font-feature-settings: \"ss01\" 1;. Android ignores features that the selected font does not support.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.whereismytrain.android@7.1.5.1012928357"
+     ]
+    },
+    {
+     "name": "Force system font",
+     "description": "Uses the device's system font for UI text.",
+     "default": true,
+     "category": "Font",
+     "versions": [
+      "com.whereismytrain.android@7.1.5.1012928357"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shuhaibnc/morphe-patches",
+   "url": "https://github.com/shuhaibnc/morphe-patches",
+   "stars": 25,
+   "updated": "2026-12-05",
+   "author": "shuhaibnc",
+   "description": "🐈‍⬛ Patches for niche apps",
+   "changelogUrl": "https://raw.githubusercontent.com/shuhaibnc/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=shuhaibnc/morphe-patches",
+   "patches": [
+    {
+     "name": "Amoled Dark Theme",
+     "description": "Changes selected night theme colors to pure black.",
+     "default": true,
+     "versions": [
+      "com.whereismytrain.android@7.1.5.974952539"
+     ]
+    },
+    {
+     "name": "Change Accent Color",
+     "description": "Changes the accent color throughout the app.",
+     "default": true,
+     "options": [
+      {
+       "key": "accent_color",
+       "title": "Accent Color",
+       "description": "Choose the color to apply throughout the app.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#1E90FF",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.whereismytrain.android@7.1.5.974952539"
+     ]
+    },
+    {
+     "name": "Change Accent Color (Bytecode Dependency)",
+     "description": "Applies the selected accent color to the app's bytecode.",
+     "default": true,
+     "options": [
+      {
+       "key": "accent_color",
+       "title": "Accent Color",
+       "description": "Choose the color to apply to the night theme.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#1E90FF",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.whereismytrain.android@7.1.5.974952539"
+     ]
+    },
+    {
+     "name": "Enable Internal Settings",
+     "description": "Shows additional location settings that are normally hidden.",
+     "default": true,
+     "versions": [
+      "com.whereismytrain.android@7.1.5.974952539"
+     ]
+    },
+    {
+     "name": "Hide Items From Sidebar",
+     "description": "Hides sharing, rating, reporting, feature request, and language options.",
+     "default": true,
+     "versions": [
+      "com.whereismytrain.android@7.1.5.974952539"
+     ]
+    }
+   ]
+  }
+ ]
+}

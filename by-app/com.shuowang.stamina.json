@@ -1,0 +1,34 @@
+{
+ "package": "com.shuowang.stamina",
+ "name": "Stamina Triathlon Training",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Neutralises PairIP's Play licence verification, so a re-signed build does not open the Play Store listing, show a licence error, or shut down on launch.",
+     "default": true,
+     "versions": [
+      "com.shuowang.stamina@1.24.2"
+     ]
+    },
+    {
+     "name": "Unlock Stamina Pro",
+     "description": "Unlocks Stamina Pro by injecting an active `pro` RevenueCat entitlement into the `CustomerInfo` map the React Native bridge already builds, and by no-opping the purchase sync that can fail on a re-signed build. RevenueCat's native paywall UI and the account's real server-side entitlement are left untouched.",
+     "default": true,
+     "versions": [
+      "com.shuowang.stamina@1.24.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

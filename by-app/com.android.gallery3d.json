@@ -1,0 +1,26 @@
+{
+ "package": "com.android.gallery3d",
+ "name": "LG Gallery",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 459,
+   "updated": "2026-11-30",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable non-LG ROM support",
+     "description": "Makes LG Gallery installable and usable on non-LG ROMs.",
+     "default": true,
+     "versions": [
+      "com.android.gallery3d@9.60.32"
+     ]
+    }
+   ]
+  }
+ ]
+}

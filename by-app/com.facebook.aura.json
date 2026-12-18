@@ -1,0 +1,121 @@
+{
+ "package": "com.facebook.aura",
+ "name": "Muse",
+ "bundles": [
+  {
+   "repo": "luvztroy/muse-patches",
+   "url": "https://github.com/luvztroy/muse-patches",
+   "stars": 3,
+   "updated": "2026-12-13",
+   "author": "luvztroy",
+   "description": "Android patches for Morphe Manager. Custom names, MC Debug and local trust.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=luvztroy/muse-patches",
+   "patches": [
+    {
+     "name": "Copy crash log",
+     "description": "Copies the crash log to the clipboard when the app crashes.",
+     "default": true,
+     "versions": [
+      "com.facebook.aura@13.0.0.4.159",
+      "com.facebook.aura@14.0.0.4.149",
+      "com.facebook.aura@15.0.0.3.156",
+      "com.facebook.aura@15.0.0.9.156",
+      "com.facebook.aura@16.0.0.2.159",
+      "com.facebook.aura@18.0.0.14.161",
+      "com.facebook.aura@19.0.0.18.147",
+      "com.facebook.aura@20.0.0.10.143"
+     ]
+    },
+    {
+     "name": "Debug settings long-press",
+     "description": "Open Internal Settings by long-pressing the top-left menu button.",
+     "default": true,
+     "versions": [
+      "com.facebook.aura@20.0.0.10.143"
+     ]
+    },
+    {
+     "name": "Enable MC Debug",
+     "description": "Enable internal settings.",
+     "default": true,
+     "versions": [
+      "com.facebook.aura@13.0.0.4.159",
+      "com.facebook.aura@14.0.0.4.149",
+      "com.facebook.aura@15.0.0.3.156",
+      "com.facebook.aura@15.0.0.9.156",
+      "com.facebook.aura@16.0.0.2.159",
+      "com.facebook.aura@18.0.0.14.161",
+      "com.facebook.aura@19.0.0.18.147",
+      "com.facebook.aura@20.0.0.10.143"
+     ]
+    },
+    {
+     "name": "Import/export Mobile Config overrides",
+     "description": "Copy the app's mc_overrides.json file in and out.",
+     "default": true,
+     "versions": [
+      "com.facebook.aura@13.0.0.4.159",
+      "com.facebook.aura@14.0.0.4.149",
+      "com.facebook.aura@15.0.0.3.156",
+      "com.facebook.aura@15.0.0.9.156",
+      "com.facebook.aura@16.0.0.2.159",
+      "com.facebook.aura@18.0.0.14.161",
+      "com.facebook.aura@19.0.0.18.147",
+      "com.facebook.aura@20.0.0.10.143"
+     ]
+    },
+    {
+     "name": "Local trust",
+     "description": "Relax local caller checks. Reduces caller protection.",
+     "default": true,
+     "versions": [
+      "com.facebook.aura@13.0.0.4.159",
+      "com.facebook.aura@14.0.0.4.149",
+      "com.facebook.aura@15.0.0.3.156",
+      "com.facebook.aura@15.0.0.9.156",
+      "com.facebook.aura@16.0.0.2.159",
+      "com.facebook.aura@18.0.0.14.161",
+      "com.facebook.aura@19.0.0.18.147",
+      "com.facebook.aura@20.0.0.10.143"
+     ]
+    },
+    {
+     "name": "Side-by-side clone",
+     "description": "Change package and app name; fix standalone install.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Unique app ID, different from com.facebook.aura.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.facebook.aura.mcdebug",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown in the launcher and share menu.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Muse",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.aura@13.0.0.4.159",
+      "com.facebook.aura@14.0.0.4.149",
+      "com.facebook.aura@15.0.0.3.156",
+      "com.facebook.aura@15.0.0.9.156",
+      "com.facebook.aura@16.0.0.2.159",
+      "com.facebook.aura@18.0.0.14.161",
+      "com.facebook.aura@19.0.0.18.147",
+      "com.facebook.aura@20.0.0.10.143"
+     ]
+    }
+   ]
+  }
+ ]
+}

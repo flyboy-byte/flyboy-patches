@@ -1,0 +1,88 @@
+{
+ "package": "de.motain.iliga",
+ "name": "OneFootball",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.153.1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, attribution and crash reporting.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.153.1"
+     ]
+    },
+    {
+     "name": "Hide betting content",
+     "description": "Hides the betting cards.",
+     "versions": [
+      "de.motain.iliga@15.153.1"
+     ]
+    },
+    {
+     "name": "Exact times",
+     "description": "Shows real dates and times instead of times like \"5m ago\".",
+     "preRelease": true,
+     "versions": [
+      "de.motain.iliga@15.155.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "TorbenStriegel/morphe-patches-custom",
+   "url": "https://github.com/TorbenStriegel/morphe-patches-custom",
+   "stars": 9,
+   "updated": "2026-11-22",
+   "author": "TorbenStriegel",
+   "description": "Custom Morphe patches (Weather&Radar, Skat). Built from the official Morphe patches template.",
+   "changelogUrl": "https://raw.githubusercontent.com/TorbenStriegel/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TorbenStriegel/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Disables banner, interstitial, native, app-open and rewarded ads.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.145.0",
+      "de.motain.iliga@15.148.0"
+     ]
+    },
+    {
+     "name": "Hide match FanShop promotions",
+     "description": "Hides the FanShop product carousel on the match overview.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.145.0",
+      "de.motain.iliga@15.148.0"
+     ]
+    },
+    {
+     "name": "Hide match betting odds",
+     "description": "Disables bookmaker betting cards and odds on the match overview while retaining match predictions.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.145.0",
+      "de.motain.iliga@15.148.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

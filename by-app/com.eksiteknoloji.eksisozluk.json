@@ -1,0 +1,42 @@
+{
+ "package": "com.eksiteknoloji.eksisozluk",
+ "name": "Ekşi Sözlük",
+ "bundles": [
+  {
+   "repo": "HvQ/eksi-morphe",
+   "url": "https://github.com/HvQ/eksi-morphe",
+   "stars": 15,
+   "updated": "2026-12-11",
+   "author": "HvQ",
+   "description": "Eksisozluk app morphed",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=HvQ/eksi-morphe",
+   "patches": [
+    {
+     "name": "Hide ads",
+     "description": "Removes Ekşi Sözlük ad placements and disables ad loading.",
+     "default": true,
+     "versions": [
+      "com.eksiteknoloji.eksisozluk@2.5.2"
+     ]
+    },
+    {
+     "name": "Open external links in browser",
+     "description": "Opens external web links in the default browser instead of a Chrome Custom Tab.",
+     "default": true,
+     "versions": [
+      "com.eksiteknoloji.eksisozluk@2.5.2"
+     ]
+    },
+    {
+     "name": "Relative entry timestamps",
+     "description": "Shows the age of entries younger than 48 hours next to the entry date, for example \"12 sa 3 dk\".",
+     "default": true,
+     "versions": [
+      "com.eksiteknoloji.eksisozluk@2.5.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

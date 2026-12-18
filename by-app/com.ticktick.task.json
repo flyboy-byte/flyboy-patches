@@ -1,0 +1,112 @@
+{
+ "package": "com.ticktick.task",
+ "name": "TickTick",
+ "bundles": [
+  {
+   "repo": "Paresh-Maheshwari/paresh-patches",
+   "url": "https://gitlab.com/Paresh-Maheshwari/paresh-patches",
+   "stars": 76,
+   "updated": "2026-11-01",
+   "author": "Paresh-Maheshwari",
+   "description": "Morphe patches",
+   "changelogUrl": "https://gitlab.com/Paresh-Maheshwari/paresh-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=Paresh-Maheshwari/paresh-patches",
+   "patches": [
+    {
+     "name": "Restore notifications",
+     "description": "Spoofs the original signing certificate so Firebase Cloud Messaging accepts the re-signed app and task/reminder notifications keep working.",
+     "default": true,
+     "versions": [
+      "com.ticktick.task@8.2.4.0",
+      "com.ticktick.task@8.1.3.3",
+      "com.ticktick.task@8.0.6.1"
+     ]
+    },
+    {
+     "name": "Restore reminder alarms",
+     "description": "Restores task/reminder alarm scheduling on re-signed apps.",
+     "default": true,
+     "versions": [
+      "com.ticktick.task@8.2.4.0",
+      "com.ticktick.task@8.1.3.3",
+      "com.ticktick.task@8.0.6.1"
+     ]
+    },
+    {
+     "name": "TickTick Premium",
+     "description": "Unlocks premium features, removes limits, and enables AI tools.",
+     "default": true,
+     "versions": [
+      "com.ticktick.task@8.2.4.0",
+      "com.ticktick.task@8.1.3.3",
+      "com.ticktick.task@8.0.6.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "XBadFellaX/BadFella-Patches",
+   "url": "https://github.com/XBadFellaX/BadFella-Patches",
+   "stars": 8,
+   "updated": "2026-12-17",
+   "author": "XBadFellaX",
+   "description": "Community app patches by BadFella.",
+   "changelogUrl": "https://raw.githubusercontent.com/XBadFellaX/BadFella-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=XBadFellaX/BadFella-Patches",
+   "patches": [
+    {
+     "name": "Disable analytics collection",
+     "description": "Disables declared analytics and crash collection and removes advertising permissions. Keeps Firebase Messaging and location permissions. Does not guarantee zero tracking.",
+     "default": true,
+     "versions": [
+      "com.ticktick.task@8.3.0.2",
+      "com.ticktick.task@8.3.1.1",
+      "com.ticktick.task@8.3.2.0",
+      "com.ticktick.task@any (experimental)"
+     ]
+    },
+    {
+     "name": "Restore notifications",
+     "description": "Restores Firebase certificate metadata on re-signed apps, with an Android 17 compatible token setup. Push delivery still requires device testing.",
+     "default": true,
+     "versions": [
+      "com.ticktick.task@8.3.0.2",
+      "com.ticktick.task@8.3.1.1",
+      "com.ticktick.task@8.3.2.0",
+      "com.ticktick.task@any (experimental)"
+     ]
+    },
+    {
+     "name": "Restore reminder alarms",
+     "description": "Restores task/reminder alarm scheduling on re-signed apps.",
+     "default": true,
+     "versions": [
+      "com.ticktick.task@8.3.0.2",
+      "com.ticktick.task@8.3.1.1",
+      "com.ticktick.task@8.3.2.0",
+      "com.ticktick.task@any (experimental)"
+     ]
+    },
+    {
+     "name": "TickTick Premium",
+     "description": "Enables client-side premium features and limits. Does not grant server-side AI access or a subscription.",
+     "default": true,
+     "versions": [
+      "com.ticktick.task@8.3.0.2",
+      "com.ticktick.task@8.3.1.1",
+      "com.ticktick.task@8.3.2.0",
+      "com.ticktick.task@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Routes Google sign-in, Google Calendar integration and push notifications through microG RE instead of Google Play services. Requires microG RE installed.",
+     "preRelease": true,
+     "versions": [
+      "com.ticktick.task@8.3.2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

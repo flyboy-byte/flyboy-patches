@@ -1,0 +1,73 @@
+{
+ "package": "com.regasoftware.udisc",
+ "name": "UDisc",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks UDisc Pro subscription.",
+     "default": true,
+     "versions": [
+      "com.regasoftware.udisc@24.3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kiraio-moe/Lain-Patches",
+   "url": "https://github.com/kiraio-moe/Lain-Patches",
+   "stars": 79,
+   "updated": "2026-08-20",
+   "author": "kiraio-moe",
+   "description": "Morphe patches ✨",
+   "changelogUrl": "https://raw.githubusercontent.com/kiraio-moe/Lain-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kiraio-moe/Lain-Patches",
+   "patches": [
+    {
+     "name": "Course Maps Fix",
+     "description": "Fix course maps not rendered by using your own Google Maps API key.",
+     "default": true,
+     "options": [
+      {
+       "key": "apiKey",
+       "title": "Google Maps API Key",
+       "description": "The API key you created in Google Cloud Console. The Free key should be enough for normal daily use. DON'T SHARE YOUR OWN KEY!\nIn the Google Cloud Console: Create a project -> Enable Maps SDK for Android -> A billing account is required, you will be prompted to create one if none exists (You will not get charged as long the monthly $200 limit not passed, use wisely) -> Under Credentials, create an API key. The easiest way is to leave it unrestricted. If you do, fill in the patched app package name and SHA-1 signature. -> If the maps still blank, either the app signature is invalid; the project missing Maps SDK for Android or billing account.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.regasoftware.udisc@24.1.2"
+     ]
+    },
+    {
+     "name": "Login Fix",
+     "description": "Fix login issue by spoofing the installation source to Play Store.",
+     "default": true,
+     "versions": [
+      "com.regasoftware.udisc@24.1.2"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Enable premium features.",
+     "default": true,
+     "versions": [
+      "com.regasoftware.udisc@24.1.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

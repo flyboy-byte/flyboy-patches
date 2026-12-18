@@ -1,0 +1,42 @@
+{
+ "package": "com.rebeltwins.aliensdrivemecrazy",
+ "name": "Aliens Drive Me Crazy",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Instant rewards",
+     "description": "Reward buttons (free revive, double coins) pay out instantly without playing any ad video (native libil2cpp.so patch for both arm64-v8a and armeabi-v7a).",
+     "default": true,
+     "versions": [
+      "com.rebeltwins.aliensdrivemecrazy@3.2.11"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops all interstitial/commercial-break ads between games (native libil2cpp.so patch for both arm64-v8a and armeabi-v7a; rewarded videos are handled by the instant-rewards patch).",
+     "default": true,
+     "versions": [
+      "com.rebeltwins.aliensdrivemecrazy@3.2.11"
+     ]
+    },
+    {
+     "name": "Unlimited coins",
+     "description": "Coin save reads always return ~1.34 billion coins (native libil2cpp.so patch on Org.TotalCoins for both arm64-v8a and armeabi-v7a).",
+     "default": true,
+     "versions": [
+      "com.rebeltwins.aliensdrivemecrazy@3.2.11"
+     ]
+    }
+   ]
+  }
+ ]
+}

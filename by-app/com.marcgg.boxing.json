@@ -1,0 +1,34 @@
+{
+ "package": "com.marcgg.boxing",
+ "name": "The Shadow Boxing Workout App",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Stops the app checking its Play Store licence, so the patched app can open. It does not unlock premium by itself.",
+     "default": true,
+     "versions": [
+      "com.marcgg.boxing@1.13.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Forces the local premium flag to true, so all Premium workouts, programs, the workout builder, custom workouts, full history/stats and coach voice settings open without a subscription. Server-side content gating may still block content; unproven until phone-tested.",
+     "default": true,
+     "versions": [
+      "com.marcgg.boxing@1.13.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

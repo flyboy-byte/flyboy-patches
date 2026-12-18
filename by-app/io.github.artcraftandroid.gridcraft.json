@@ -1,0 +1,47 @@
+{
+ "package": "io.github.artcraftandroid.gridcraft",
+ "name": "GridCraft",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Custom branding",
+     "description": "Renames GridCraft to Microsoft Excel and gives it the Microsoft Excel launcher icon. Choose another name or GridCraft's original icon.",
+     "default": true,
+     "options": [
+      {
+       "key": "customName",
+       "title": "App name",
+       "description": "Name shown in the launcher and Android app information. Leave empty to keep GridCraft.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Microsoft Excel",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Launcher icon applied when patching.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "excel",
+       "values": {
+        "Original GridCraft": "original",
+        "Microsoft Excel (default)": "excel"
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

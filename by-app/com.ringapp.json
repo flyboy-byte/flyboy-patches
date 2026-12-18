@@ -1,0 +1,42 @@
+{
+ "package": "com.ringapp",
+ "name": "Ring",
+ "bundles": [
+  {
+   "repo": "kaveet/morphe-patches",
+   "url": "https://github.com/kaveet/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-11",
+   "author": "kaveet",
+   "description": "My Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/kaveet/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kaveet/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide Neighbors",
+     "description": "Hides Neighbors from the dashboard, sidebar and toolbar.",
+     "default": true,
+     "versions": [
+      "com.ringapp@3.120.0"
+     ]
+    },
+    {
+     "name": "Hide Shop Deals",
+     "description": "Hides Shop Deals from the toolbar, sidebar and For You feed.",
+     "default": true,
+     "versions": [
+      "com.ringapp@3.120.0"
+     ]
+    },
+    {
+     "name": "Hide dashboard cards",
+     "description": "Hides the shortcut tiles, in-app messages and promotions on the dashboard.",
+     "default": true,
+     "versions": [
+      "com.ringapp@3.120.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

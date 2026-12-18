@@ -1,0 +1,37 @@
+{
+ "package": "com.IvanAF.ClimbAMIYPfree",
+ "name": "Climb!",
+ "bundles": [
+  {
+   "repo": "MiguelNinja19/miguel-morphe-patches",
+   "url": "https://github.com/MiguelNinja19/miguel-morphe-patches",
+   "stars": 38,
+   "updated": "2026-12-05",
+   "author": "MiguelNinja19",
+   "description": "🧩Patches for Morphe, made with AI",
+   "changelogUrl": "https://raw.githubusercontent.com/MiguelNinja19/miguel-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MiguelNinja19/miguel-morphe-patches",
+   "patches": [
+    {
+     "name": "Free in-app purchases",
+     "description": "Skips purchase signature verification and forces billing to report success. Patches RunnerBillingSecurity.verifyPurchase to always return true, Purchase.isAcknowledged/getPurchaseState to return valid values, and the billing bridge callbacks.",
+     "versions": [
+      "com.IvanAF.ClimbAMIYPfree@6.0.6",
+      "com.IvanAF.ClimbAMIYPfree@6.0.5",
+      "com.IvanAF.ClimbAMIYPfree@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Simulates the purchase of the 'climbnoads' IAP product by injecting a fake Purchase into the purchase list when the game queries purchases. The game finds 'climbnoads' and treats No Ads as purchased.",
+     "default": true,
+     "versions": [
+      "com.IvanAF.ClimbAMIYPfree@6.0.6",
+      "com.IvanAF.ClimbAMIYPfree@6.0.5",
+      "com.IvanAF.ClimbAMIYPfree@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

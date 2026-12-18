@@ -1,0 +1,24 @@
+{
+ "package": "com.bytecaretech.merokarobar",
+ "name": "Karobar",
+ "bundles": [
+  {
+   "repo": "franticg33k/morphe-patches",
+   "url": "https://github.com/franticg33k/morphe-patches",
+   "stars": 30,
+   "updated": "2026-12-01",
+   "author": "franticg33k",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/franticg33k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=franticg33k/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Karobar's premium features by editing the Dart AOT snapshot (lib/arm64-v8a/libapp.so). Forces UserModelExtension.hasPremiumAccess and UserModelExtension.isPaidUser to return true, and keeps the post-login \"subscription expired\" sheet from firing on an expired account. Client-side only: features the backend enforces still hit their server-side limits.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

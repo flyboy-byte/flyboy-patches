@@ -1,0 +1,40 @@
+{
+ "package": "com.hbwares.wordfeud.free",
+ "name": "Wordfeud",
+ "bundles": [
+  {
+   "repo": "Jeroenimo02/Wordfeud-Word-Finder",
+   "url": "https://github.com/Jeroenimo02/Wordfeud-Word-Finder",
+   "stars": 3,
+   "updated": "2026-12-09",
+   "author": "Jeroenimo02",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Jeroenimo02/Wordfeud-Word-Finder/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Jeroenimo02/Wordfeud-Word-Finder",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes the banner and full-screen ads and skips the ad consent popup. The ad SDKs no longer start with the app, Firebase Analytics is turned off and the advertising ID permissions are removed. Notifications keep working.",
+     "default": true,
+     "versions": [
+      "com.hbwares.wordfeud.free@5.7.1",
+      "com.hbwares.wordfeud.free@5.8.0",
+      "com.hbwares.wordfeud.free@5.8.2",
+      "com.hbwares.wordfeud.free@any (experimental)"
+     ]
+    },
+    {
+     "name": "Word Finder overlay",
+     "description": "Adds a floating button on the game screen that opens a list of all possible moves.",
+     "default": true,
+     "versions": [
+      "com.hbwares.wordfeud.free@5.7.1",
+      "com.hbwares.wordfeud.free@5.8.0",
+      "com.hbwares.wordfeud.free@5.8.2",
+      "com.hbwares.wordfeud.free@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

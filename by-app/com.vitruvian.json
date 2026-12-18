@@ -1,0 +1,42 @@
+{
+ "package": "com.vitruvian",
+ "name": "Vitruvian",
+ "bundles": [
+  {
+   "repo": "jayblah/morphe-patches",
+   "url": "https://github.com/jayblah/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-03",
+   "author": "jayblah",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/jayblah/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jayblah/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Just Lift",
+     "description": "Unlocks Just Lift mode, its progression toggles and mirror mode.",
+     "default": true,
+     "versions": [
+      "com.vitruvian@v2.3.4"
+     ]
+    },
+    {
+     "name": "Enable workout sounds",
+     "description": "Unlocks the workout sounds setting that is disabled in the app.",
+     "default": true,
+     "versions": [
+      "com.vitruvian@v2.3.4"
+     ]
+    },
+    {
+     "name": "Unlock workout modes",
+     "description": "Makes every workout mode available (Old School, Pump, Echo, Eccentric, etc.) in Just Lift, routines and single exercises. Echo still requires a Trainer+ or newer.",
+     "default": true,
+     "versions": [
+      "com.vitruvian@v2.3.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "package": "ginlemon.flowerfree",
+ "name": "Smart Launcher",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 030"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks the Pro features.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 030"
+     ]
+    },
+    {
+     "name": "Fix Galaxy Buds3 Pro widget",
+     "description": "Fixes widget configuration on Samsung One UI 8.5 and keeps the widget layout in sync with its size.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 030"
+     ]
+    },
+    {
+     "name": "Hide promotions",
+     "description": "Hides promo banners, rating and survey prompts.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 030"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Keeps the patched app starting normally.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 030"
+     ]
+    },
+    {
+     "name": "Hide hidden apps entry",
+     "description": "Moves Hidden apps from the drawer menu to a long press on the drawer title.",
+     "preRelease": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 030"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-15",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Enables Pro features.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 029"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 020"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MrCool-888/mrcool-patches",
+   "url": "https://github.com/MrCool-888/mrcool-patches",
+   "stars": 12,
+   "updated": "2026-12-16",
+   "author": "MrCool-888",
+   "description": "Custom Morphe patches for OpenBubbles Wear, Smart Launcher, Icon Pack Studio and wallpaper studio",
+   "changelogUrl": "https://raw.githubusercontent.com/MrCool-888/mrcool-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MrCool-888/mrcool-patches",
+   "patches": [
+    {
+     "name": "Auto-lock home screen editing",
+     "description": "Re-locks editing after 15 minutes or when the screen turns off by default. Change these options in Smart Launcher under Settings → Home screen.",
+     "options": [
+      {
+       "key": "timeoutMinutes",
+       "title": "Re-lock after (minutes)",
+       "description": "Initial time after editing is unlocked. Set to 0 to turn off the timer. You can change this in Smart Launcher settings.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 15,
+       "values": null
+      },
+      {
+       "key": "lockOnScreenOff",
+       "title": "Re-lock when the screen turns off",
+       "description": "Initial screen-off setting. You can change this in Smart Launcher settings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 031"
+     ]
+    },
+    {
+     "name": "Enable Pro",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 031"
+     ]
+    },
+    {
+     "name": "Fix Galaxy Buds3 Pro widget",
+     "description": "Fixes widget configuration on Samsung One UI 8.5 and keeps the widget layout in sync with its size.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 031"
+     ]
+    },
+    {
+     "name": "True app hiding",
+     "description": "Adds a switch under Manage hidden apps. While enabled, the App page menu entry is hidden and a 2-second hold on the All apps title opens Hidden apps.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 031"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "NotknownnA/KnownnPatches",
+   "url": "https://github.com/NotknownnA/KnownnPatches",
+   "stars": 2,
+   "updated": "2026-12-11",
+   "author": "NotknownnA",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/NotknownnA/KnownnPatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=NotknownnA/KnownnPatches",
+   "patches": [
+    {
+     "name": "Disable signature check",
+     "description": "Spoofs the certificate hash and disables the anti-tamper System.exit kill switch.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 030"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics and Crashlytics collection.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 030"
+     ]
+    },
+    {
+     "name": "Enable premium",
+     "description": "Unlocks premium features.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 030"
+     ]
+    },
+    {
+     "name": "Hide promotions",
+     "description": "Removes promotion rows, screens and promo push handling.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 030"
+     ]
+    },
+    {
+     "name": "Remove privacy gate",
+     "description": "Removes the first-run privacy/terms gate and enables the continue action.",
+     "default": true,
+     "versions": [
+      "ginlemon.flowerfree@6.6 build 030"
+     ]
+    }
+   ]
+  }
+ ]
+}

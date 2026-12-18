@@ -1,0 +1,66 @@
+{
+ "package": "com.offshore.picasso",
+ "name": "Picasso",
+ "bundles": [
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 18,
+   "updated": "2026-12-16",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "Bypass VPN check",
+     "description": "Skips the network interface check that blocks the app on a VPN or proxy.",
+     "default": true,
+     "versions": [
+      "com.offshore.picasso@10.14.5"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Turns off Firebase Analytics collection and Crashlytics reporting.",
+     "default": true,
+     "versions": [
+      "com.offshore.picasso@10.14.5"
+     ]
+    },
+    {
+     "name": "Disable update prompt",
+     "description": "Skips the launch version check that shows the update dialog.",
+     "default": true,
+     "versions": [
+      "com.offshore.picasso@10.14.5"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner, native, interstitial and rewarded ads.",
+     "default": true,
+     "versions": [
+      "com.offshore.picasso@10.14.5"
+     ]
+    },
+    {
+     "name": "Remove unused permissions",
+     "description": "Removes phone state, advertising id, install referrer and badge permissions.",
+     "default": true,
+     "versions": [
+      "com.offshore.picasso@10.14.5"
+     ]
+    },
+    {
+     "name": "Skip login",
+     "description": "Treats the app as signed in and never shows the login screen.",
+     "default": true,
+     "versions": [
+      "com.offshore.picasso@10.14.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

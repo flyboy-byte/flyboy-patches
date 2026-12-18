@@ -1,0 +1,26 @@
+{
+ "package": "pl.safe.intercom",
+ "name": "SAFE Intercom",
+ "bundles": [
+  {
+   "repo": "WunderWungiel/morphe-patches",
+   "url": "https://github.com/WunderWungiel/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "WunderWungiel",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WunderWungiel/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WunderWungiel/morphe-patches",
+   "patches": [
+    {
+     "name": "Allow local network access",
+     "description": "Adds and requests local network access on Android 17 so intercoms work without a VPN.",
+     "default": true,
+     "versions": [
+      "pl.safe.intercom@2.0.0.6528"
+     ]
+    }
+   ]
+  }
+ ]
+}

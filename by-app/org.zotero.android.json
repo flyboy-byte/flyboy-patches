@@ -1,0 +1,93 @@
+{
+ "package": "org.zotero.android",
+ "name": "Zotero",
+ "bundles": [
+  {
+   "repo": "raphaelbahat/zotero-self-hosted-sync",
+   "url": "https://github.com/raphaelbahat/zotero-self-hosted-sync",
+   "stars": 9,
+   "updated": "2026-09-24",
+   "author": "raphaelbahat",
+   "description": "Unofficial, not affiliated with Zotero. A patch bundle for Morphe that points the official Zotero Android app at your own self-hosted sync server (e.g. altero) instead of zotero.org.",
+   "changelogUrl": "https://raw.githubusercontent.com/raphaelbahat/zotero-self-hosted-sync/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=raphaelbahat/zotero-self-hosted-sync",
+   "patches": [
+    {
+     "name": "Custom sync server",
+     "description": "Redirects Zotero's sync API and live-update stream to your own server.",
+     "default": true,
+     "category": "Sync",
+     "options": [
+      {
+       "key": "server",
+       "title": "Server address",
+       "description": "HTTPS origin of your self-hosted Zotero server, for example https://zotero.example.org. Only the host (with an optional port) is accepted: no path and no trailing slash. A missing scheme is assumed to be https://.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "streaming",
+       "title": "Streaming address (optional)",
+       "description": "Full WebSocket URL for live updates, for example wss://zotero.example.org/stream or ws://zotero.example.org/stream. A path is allowed. Leave empty to derive it from the server address as wss://<server>/stream.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "org.zotero.android@1.0.0-247"
+     ]
+    },
+    {
+     "name": "Custom sync server: allow cleartext streaming",
+     "description": "Adds the chosen streaming host to the app's cleartext allow-list when the stream URL is ws:// or http://.",
+     "default": true,
+     "category": "Sync",
+     "options": [
+      {
+       "key": "server",
+       "title": "Server address",
+       "description": "HTTPS origin of your self-hosted Zotero server, for example https://zotero.example.org. Only the host (with an optional port) is accepted: no path and no trailing slash. A missing scheme is assumed to be https://.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "streaming",
+       "title": "Streaming address (optional)",
+       "description": "Full WebSocket URL for live updates, for example wss://zotero.example.org/stream or ws://zotero.example.org/stream. A path is allowed. Leave empty to derive it from the server address as wss://<server>/stream.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "org.zotero.android@1.0.0-247"
+     ]
+    },
+    {
+     "name": "Enable verbose logging",
+     "description": "For development only. Plants Timber's debug tree so the app's own log lines reach logcat — expect a lot of output, and do not patch this into a build you rely on.",
+     "category": "Diagnostics",
+     "versions": [
+      "org.zotero.android@1.0.0-247"
+     ]
+    },
+    {
+     "name": "Recover attachments with an unusable modification time",
+     "description": "Temporary workaround: the Zotero Android app discards an attachment whose stored modification time it cannot parse, instead of repairing it, so the file is never uploaded. Reported upstream: https://github.com/zotero/zotero-android/issues/351",
+     "default": true,
+     "category": "Sync",
+     "versions": [
+      "org.zotero.android@1.0.0-247"
+     ]
+    }
+   ]
+  }
+ ]
+}

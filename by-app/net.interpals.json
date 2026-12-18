@@ -1,0 +1,42 @@
+{
+ "package": "net.interpals",
+ "name": "InterPals",
+ "bundles": [
+  {
+   "repo": "2eno/morphe-patches",
+   "url": "https://github.com/2eno/morphe-patches",
+   "stars": 12,
+   "updated": "2026-10-10",
+   "author": "2eno",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/2eno/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=2eno/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ad placements",
+     "description": "Turns off all ad placements of the app, also the ones shown before the ad config is loaded.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Download photos",
+     "description": "Adds \"Download photo\" to the menu of the photo viewer.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Feed age and gender filter",
+     "description": "Adds \"Age & gender\" to the filter of the feed.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide ads",
+     "description": "Blocks banner, interstitial, rewarded, app open and native Google ads.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,565 @@
+{
+ "package": "com.strava",
+ "name": "Strava",
+ "bundles": [
+  {
+   "repo": "RookieEnough/De-Vanced",
+   "url": "https://github.com/RookieEnough/De-Vanced",
+   "stars": 1399,
+   "updated": "2026-11-29",
+   "author": "RookieEnough",
+   "description": "ReVanced patches, migrated to Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/RookieEnough/De-Vanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RookieEnough/De-Vanced",
+   "patches": [
+    {
+     "name": "Add 'Give Kudos' button to 'Group Activity'",
+     "description": "Adds a button that triggers the same action as shaking your phone would.",
+     "default": true,
+     "versions": [
+      "com.strava@477.14"
+     ]
+    },
+    {
+     "name": "Add activity export",
+     "description": "Adds an \"Export GPX\" item to the activity overflow menu, which saves the activity's GPS track as a GPX file in Downloads/Strava.",
+     "default": true,
+     "versions": [
+      "com.strava@477.14"
+     ]
+    },
+    {
+     "name": "Add media download",
+     "description": "Extends the full-screen media viewer menu with items to copy or open their URLs or download them directly.",
+     "default": true,
+     "versions": [
+      "com.strava@477.14"
+     ]
+    },
+    {
+     "name": "Add route export",
+     "description": "Allows exporting and downloading Strava routes as GPX or TCX files directly from the app.",
+     "default": true,
+     "versions": [
+      "com.strava@477.14"
+     ]
+    },
+    {
+     "name": "Block Snowplow tracking",
+     "description": "Blocks Snowplow analytics. See https://snowplow.io for more information.",
+     "default": true,
+     "versions": [
+      "com.strava@477.14"
+     ]
+    },
+    {
+     "name": "Disable Quick Edit",
+     "description": "Prevents the Quick Edit prompt from popping up.",
+     "default": true,
+     "versions": [
+      "com.strava@477.14"
+     ]
+    },
+    {
+     "name": "Enable password login",
+     "description": "Re-enables password login after having used an OTP code.",
+     "default": true,
+     "versions": [
+      "com.strava@477.14"
+     ]
+    },
+    {
+     "name": "Hide distractions",
+     "description": "Hides elements that are not essential.",
+     "default": true,
+     "options": [
+      {
+       "key": "upselling",
+       "title": "Upselling",
+       "description": "Elements that suggest you subscribe.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "promo",
+       "title": "Promotions",
+       "description": "Elements that promote features, challenges, clubs, etc.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "followSuggestions",
+       "title": "Who to Follow",
+       "description": "Popular athletes, followers, people near you etc.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "challengeSuggestions",
+       "title": "Suggested Challenges",
+       "description": "Random challenges Strava wants you to join.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "joinChallenge",
+       "title": "Join Challenge",
+       "description": "Challenges your follows have joined.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "joinClub",
+       "title": "Joined a club",
+       "description": "Clubs your follows have joined.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "activityLookback",
+       "title": "Activity lookback",
+       "description": "Your activity from X years ago",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.strava@477.14"
+     ]
+    },
+    {
+     "name": "Overwrite media upload parameters",
+     "description": "Overwrites the compression, resize and trim media (images and videos) parameters returned by Strava's server before upload.",
+     "default": true,
+     "options": [
+      {
+       "key": "compressionQuality",
+       "title": "Compression quality (percent)",
+       "description": "This is used as the JPEG quality setting (≤ 100).",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "maxDuration",
+       "title": "Max duration (seconds)",
+       "description": "The maximum length (≤ 3600) of a video before it gets trimmed.",
+       "required": false,
+       "type": "kotlin.Long",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "maxSize",
+       "title": "Max size (pixels)",
+       "description": "The image gets resized so that the smaller dimension (width/height) does not exceed this value (≤ 10000).",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.strava@477.14"
+     ]
+    },
+    {
+     "name": "Unlock subscription features",
+     "description": "Unlocks \"Routes\", \"Matched Runs\" and \"Segment Efforts\".",
+     "default": true,
+     "versions": [
+      "com.strava@477.14"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Strava Premium features. Also re-enables password login after OTP.",
+     "default": true,
+     "versions": [
+      "com.strava@480.15"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 38,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Block analytics and data collection",
+     "description": "Stops Strava's Braze telemetry bootstrap (session + engagement tracking, endpoint sdk.iad-07.braze.com) before it is configured. Firebase Analytics collection and Facebook auto event logging are already off in Strava's own manifest; this removes the one tracker pipe that is actually live. Push, GPS, and recording keep working.",
+     "default": true,
+     "versions": [
+      "com.strava@480.15",
+      "com.strava@486.9"
+     ]
+    },
+    {
+     "name": "Force password login (OTP bypass)",
+     "description": "Always shows the password login field instead of the OTP code flow. OFF by default: breaks log-in AND sign-up for OTP-only accounts. Enable only if your Strava account has an actual password.",
+     "versions": [
+      "com.strava@480.15",
+      "com.strava@486.9"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Strava Premium features.",
+     "default": true,
+     "versions": [
+      "com.strava@480.15",
+      "com.strava@486.9"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 8,
+   "updated": "2026-12-05",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces standard dark mode with pure black backgrounds on OLED/AMOLED screens — saves battery and looks cleaner at night. The dark surface colors (#141413 / #21211f / #43423f) are remapped to a black ladder; light mode is untouched.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.strava@490.15",
+      "com.strava@486.11",
+      "com.strava@486.9"
+     ]
+    },
+    {
+     "name": "Custom app name",
+     "description": "Renames the Strava app on your home screen (Settings > Apps) to the value of the stravaAppName option. Leave the option empty to keep the original name.",
+     "category": "Theme",
+     "options": [
+      {
+       "key": "stravaAppName",
+       "title": "Custom launcher name",
+       "description": "The app name shown in the launcher and app drawer. Empty = keep \"Strava\".",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.strava@490.15",
+      "com.strava@486.11",
+      "com.strava@486.9"
+     ]
+    },
+    {
+     "name": "Extra settings screen",
+     "description": "Adds a dedicated 'Extra Settings' menu at the top of the app Settings to toggle patch features on or off — theme mode switching, patch toggles and patch info. Accent color is a build-time option.",
+     "default": true,
+     "category": "Interface",
+     "options": [
+      {
+       "key": "stravaAccent",
+       "title": "Accent color",
+       "description": "Replaces the Strava orange brand color family app-wide.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Strava orange",
+       "values": {
+        "Strava orange": "Strava orange",
+        "Material You (Android 12+)": "Material You (Android 12+)",
+        "Blue": "Blue",
+        "Green": "Green",
+        "Purple": "Purple",
+        "Pink": "Pink",
+        "Teal": "Teal",
+        "Red": "Red",
+        "Mono": "Mono"
+       }
+      },
+      {
+       "key": "suConsoleExport",
+       "title": "Export SuperUser debug console",
+       "description": "Exports Strava's hidden SuperUserToolsActivity for adb access (feature-switch console, modular-UI tools, network settings). DEBUG-ONLY: any on-device app could then launch it. Off by default.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "unlockShareOverlays",
+       "title": "Unlock share overlay designs",
+       "description": "Removes the subscriber lock from the sticker/share overlay carousel (all client-rendered designs become selectable).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.strava@490.15",
+      "com.strava@486.11",
+      "com.strava@486.9"
+     ]
+    },
+    {
+     "name": "Extract native libraries (emulator support)",
+     "description": "Flips android:extractNativeLibs to true so the ARM-only libraries are unpacked to disk. Required to run Strava on x86_64 emulators with ARM translation (otherwise it dies at startup with 'couldn't find DSO to load'). On real devices it only costs disk space.",
+     "category": "Misc",
+     "versions": [
+      "com.strava@490.15",
+      "com.strava@486.11",
+      "com.strava@486.9"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Blocks hidden background tracking: strips Sentry, Embrace, Facebook and Snowplow analytics, disables Firebase analytics, empties the advertising ID and suppresses the local analytics-event cache — better privacy and less background data. Push notifications keep working; the first-party Strava network sender remains active.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.strava@490.15",
+      "com.strava@486.11",
+      "com.strava@486.9"
+     ]
+    },
+    {
+     "name": "Remove upsells & promos",
+     "description": "Hides subscription banners, upgrade pop-ups, promo cards and feed clutter. Covers Strava's server-driven modular promos (matched by shape so new server types stay covered), the subscription bottom-sheet upsells and the dedicated upsell screens (Year in Sport 2026, Best Efforts Data Peek, Device Connect). Runtime toggles in Extra Settings; the Settings Subscriptions section is stripped.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.strava@490.15",
+      "com.strava@486.11",
+      "com.strava@486.9"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks paid Strava Subscriber features — training analysis, advanced stats and the subscriber surfaces — by spoofing the PAID subscription state with a far-future expiry. Also re-enables password login after OTP.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "com.strava@490.15",
+      "com.strava@486.11",
+      "com.strava@486.9"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mben25/morphe-patches",
+   "url": "https://github.com/mben25/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-08",
+   "author": "mben25",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/mben25/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mben25/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED Dark Theme",
+     "description": "Pure-black backgrounds in Strava's dark mode. Light mode is unchanged.",
+     "versions": [
+      "com.strava@491.10"
+     ]
+    },
+    {
+     "name": "Custom accent color",
+     "description": "Replaces Strava's orange and its lighter and darker shades with a color of your choice, in light and dark theme, including the Compose screens.",
+     "options": [
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "Hex color (#RRGGBB) that replaces Strava's orange. Lighter and darker shades are generated from it.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#2F7CF6",
+       "values": {
+        "Blue": "#2F7CF6",
+        "Purple": "#8E44EF",
+        "Teal": "#00A3A3",
+        "Green": "#2EAD4B",
+        "Yellow": "#FFC700",
+        "Pink": "#E8337A",
+        "Red": "#E53935"
+       }
+      },
+      {
+       "key": "recolorDrawables",
+       "title": "Recolor icons and badges",
+       "description": "Also recolor orange in vector icons, badges and map pins, including the Strava logo shown inside the app.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.strava@491.10"
+     ]
+    },
+    {
+     "name": "Custom app name",
+     "description": "Renames Strava on the home screen and in the app drawer.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown in the launcher and app drawer.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Strava",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.strava@491.10"
+     ]
+    },
+    {
+     "name": "Custom map route color",
+     "description": "Changes the color of route and activity lines drawn on maps, independently of the accent color.",
+     "options": [
+      {
+       "key": "routeColor",
+       "title": "Route color",
+       "description": "Hex color (#RRGGBB) of route and activity lines on maps. Lighter secondary lines are generated from it.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#E53935",
+       "values": {
+        "Strava orange": "#FC5200",
+        "Blue": "#2F7CF6",
+        "Purple": "#8E44EF",
+        "Teal": "#00A3A3",
+        "Green": "#2EAD4B",
+        "Yellow": "#FFC700",
+        "Pink": "#E8337A",
+        "Red": "#E53935"
+       }
+      },
+      {
+       "key": "recordingColor",
+       "title": "Recording line color",
+       "description": "Hex color (#RRGGBB) of the live line while recording. Leave empty to keep Strava's blue.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": {
+        "Strava orange": "#FC5200",
+        "Blue": "#2F7CF6",
+        "Purple": "#8E44EF",
+        "Teal": "#00A3A3",
+        "Green": "#2EAD4B",
+        "Yellow": "#FFC700",
+        "Pink": "#E8337A",
+        "Red": "#E53935"
+       }
+      }
+     ],
+     "versions": [
+      "com.strava@491.10"
+     ]
+    },
+    {
+     "name": "Disable All Telemetry",
+     "description": "Blocks Strava's own analytics (Snowplow to c.strava.com) and every third-party tracker: Braze, Embrace, Sentry, Facebook app events, Google Analytics, Iterable push tracking and Mapbox telemetry. Also empties the advertising ID. Push notifications, recording, maps and share links keep working.",
+     "default": true,
+     "versions": [
+      "com.strava@491.10"
+     ]
+    },
+    {
+     "name": "Extra settings screen",
+     "description": "Adds an \"Extra Settings\" row at the top of Strava's Settings with runtime switches for every hidden upsell group, celebration pop-ups, and a touch lock for the recording screen.",
+     "default": true,
+     "versions": [
+      "com.strava@491.10"
+     ]
+    },
+    {
+     "name": "Extract native libraries",
+     "description": "Unpacks the ARM libraries to disk so Strava starts on x86_64 emulators with ARM translation. Not needed on a phone; it only costs storage there.",
+     "versions": [
+      "com.strava@491.10"
+     ]
+    },
+    {
+     "name": "Force password login",
+     "description": "Shows the password field instead of the emailed one-time code at log-in. Only enable if your Strava account has a password: OTP-only accounts can no longer log in or sign up with it on.",
+     "versions": [
+      "com.strava@491.10"
+     ]
+    },
+    {
+     "name": "Remove upsells & promos",
+     "description": "Hides subscription banners, upgrade pop-ups and screens, sponsored and promo cards, the Performance Predictions banner and the Settings \"Subscriptions\" section. Each group can be turned back on from Extra Settings.",
+     "default": true,
+     "versions": [
+      "com.strava@491.10"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Strava subscriber features (training analysis, advanced stats, Runna-gated features) by spoofing a PAID subscription that expires in 2099.",
+     "default": true,
+     "versions": [
+      "com.strava@491.10"
+     ]
+    },
+    {
+     "name": "Unlock SuperUser debug console",
+     "description": "Exports Strava's hidden SuperUser tools (feature switches, modular UI tools, network settings) so adb can open them. Debug only: any app on the phone could then launch it.",
+     "versions": [
+      "com.strava@491.10"
+     ]
+    },
+    {
+     "name": "Unlock share designs",
+     "description": "Makes every sticker and share-image design in the activity share carousel selectable, including the subscriber-only ones.",
+     "default": true,
+     "versions": [
+      "com.strava@491.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "package": "jp.co.celsys.clipstudiopaint.googleplay",
+ "name": "Clip Studio Paint",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Lower Android requirement",
+     "description": "Lowers the minimum Android version to Android 12.",
+     "default": true,
+     "versions": [
+      "jp.co.celsys.clipstudiopaint.googleplay@5.2.1",
+      "jp.co.celsys.clipstudiopaint.googleplay@5.2.0",
+      "jp.co.celsys.clipstudiopaint.googleplay@5.1.4"
+     ]
+    },
+    {
+     "name": "Open drawing on launch",
+     "description": "Opens the selected Studio or Simple Mode workspace on launch.",
+     "default": true,
+     "versions": [
+      "jp.co.celsys.clipstudiopaint.googleplay@5.2.1",
+      "jp.co.celsys.clipstudiopaint.googleplay@5.2.0",
+      "jp.co.celsys.clipstudiopaint.googleplay@5.1.4"
+     ]
+    },
+    {
+     "name": "Skip plan selection",
+     "description": "Opens the app in doodle mode without showing the plan selection screen. Log in from the home screen to use a plan.",
+     "default": true,
+     "versions": [
+      "jp.co.celsys.clipstudiopaint.googleplay@5.2.1",
+      "jp.co.celsys.clipstudiopaint.googleplay@5.2.0",
+      "jp.co.celsys.clipstudiopaint.googleplay@5.1.4"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Removes the monthly drawing time limit. Unlocks saving and exporting in doodle mode and full-length timelapse export with an optional logo.",
+     "default": true,
+     "versions": [
+      "jp.co.celsys.clipstudiopaint.googleplay@5.2.1",
+      "jp.co.celsys.clipstudiopaint.googleplay@5.2.0",
+      "jp.co.celsys.clipstudiopaint.googleplay@5.1.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "lenemter/csp-android-12",
+   "url": "https://github.com/lenemter/csp-android-12",
+   "stars": 2,
+   "updated": "2026-11-17",
+   "author": "lenemter",
+   "description": "Morphe patch to downgrade minimum CSP version to SDK 31 (Android 12)",
+   "changelogUrl": "https://raw.githubusercontent.com/lenemter/csp-android-12/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=lenemter/csp-android-12",
+   "patches": [
+    {
+     "name": "Clip Studio Paint Android 12 Compatibility",
+     "description": "Enables Clip Studio Paint 5.1.4 to run on Android 12 (API 31) by backporting API 33+ calls and fixing resource crashes.",
+     "default": true,
+     "versions": [
+      "jp.co.celsys.clipstudiopaint.googleplay@5.1.4",
+      "jp.co.celsys.clipstudiopaint.googleplay@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clip Studio Paint Android 12 Resources",
+     "description": "Fixes AndroidManifest.xml and XML drawables for Android 12 compatibility.",
+     "default": true,
+     "versions": [
+      "jp.co.celsys.clipstudiopaint.googleplay@5.1.4",
+      "jp.co.celsys.clipstudiopaint.googleplay@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

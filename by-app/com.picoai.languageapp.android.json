@@ -1,0 +1,42 @@
+{
+ "package": "com.picoai.languageapp.android",
+ "name": "Pingo",
+ "bundles": [
+  {
+   "repo": "thebugsmith/bugsmith-morphe-patches",
+   "url": "https://github.com/thebugsmith/bugsmith-morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-02",
+   "author": "thebugsmith",
+   "description": "Patches for apps I like for use with morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/thebugsmith/bugsmith-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=thebugsmith/bugsmith-morphe-patches",
+   "patches": [
+    {
+     "name": "Pingo Google login",
+     "description": "Replaces the signature-bound GMS Google Sign-In with a browser OAuth code flow (PKCE) against the app's own installed-app OAuth client so Google login works on a re-signed build.",
+     "default": true,
+     "versions": [
+      "com.picoai.languageapp.android@5.4.10"
+     ]
+    },
+    {
+     "name": "Pingo Google login (manifest)",
+     "description": "Registers the OAuth redirect activity and its com.googleusercontent.apps intent filter so the browser-based Google login can receive the authorization code.",
+     "default": true,
+     "versions": [
+      "com.picoai.languageapp.android@5.4.10"
+     ]
+    },
+    {
+     "name": "Pingo Premium",
+     "description": "Unlocks premium features by bypassing Superwall paywall checks.",
+     "default": true,
+     "versions": [
+      "com.picoai.languageapp.android@5.4.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "package": "com.unknownworlds.subnautica",
+ "name": "Subnautica",
+ "bundles": [
+  {
+   "repo": "steeepaaaan/pdalife-morphe-patches",
+   "url": "https://github.com/steeepaaaan/pdalife-morphe-patches",
+   "stars": 4,
+   "updated": "2026-10-27",
+   "author": "steeepaaaan",
+   "description": "morphe patches for the cracked apps from PDALIFE to remove the annoying popups",
+   "changelogUrl": "https://raw.githubusercontent.com/steeepaaaan/pdalife-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=steeepaaaan/pdalife-morphe-patches",
+   "patches": [
+    {
+     "name": "Neutralize PDALIFE JNI_OnLoad (universal)",
+     "description": "Universal patch: Patches libPDALIFE.so's JNI_OnLoad to return immediately without installing hooks. Prevents PDALIFE banner/toast from being set up.",
+     "versions": [
+      "com.playdigious.slimerancher@1.1.1103",
+      "com.unknownworlds.subnautica@1.22.83811",
+      "com.twodboy.wog2@1.0.29878322",
+      "com.kleientertainment.doNotStarvePocket@1.19.22"
+     ]
+    },
+    {
+     "name": "Remove PDALIFE Application from manifest",
+     "description": "Removes android:name=\"com.pdalife.PdaApplication\" from AndroidManifest.xml so the PDALIFE injector never runs.",
+     "versions": [
+      "com.playdigious.slimerancher@1.1.1103",
+      "com.unknownworlds.subnautica@1.22.83811",
+      "com.twodboy.wog2@1.0.29878322",
+      "com.kleientertainment.doNotStarvePocket@1.19.22"
+     ]
+    },
+    {
+     "name": "Remove PDALIFE config assets",
+     "description": "Deletes assets/PDALIFE.conf and assets/PDALIFE.bin from the APK. Keeps libPDALIFE.so so native onCreate methods resolve.",
+     "default": true,
+     "versions": [
+      "com.playdigious.slimerancher@1.1.1103",
+      "com.unknownworlds.subnautica@1.22.83811",
+      "com.twodboy.wog2@1.0.29878322",
+      "com.kleientertainment.doNotStarvePocket@1.19.22"
+     ]
+    }
+   ]
+  }
+ ]
+}

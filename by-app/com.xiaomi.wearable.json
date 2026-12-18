@@ -1,0 +1,49 @@
+{
+ "package": "com.xiaomi.wearable",
+ "name": "Mi Fitness",
+ "bundles": [
+  {
+   "repo": "d3vv3/mifitness-patches",
+   "url": "https://github.com/d3vv3/mifitness-patches",
+   "stars": 0,
+   "updated": "2026-12-17",
+   "author": "d3vv3",
+   "description": "Morphe patches for Xiaomi Mi Fitness",
+   "changelogUrl": "https://raw.githubusercontent.com/d3vv3/mifitness-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=d3vv3/mifitness-patches",
+   "patches": [
+    {
+     "name": "Enable calendar sync",
+     "description": "Enables syncing the phone calendar to the watch on phones that are not made by Xiaomi.",
+     "default": true,
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    },
+    {
+     "name": "Enable camera settings",
+     "description": "Shows the camera settings page to connect the remote camera shutter of watches that hide it.",
+     "default": true,
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    },
+    {
+     "name": "Fix login",
+     "description": "Fixes login for the patched app, which is no longer signed by Xiaomi.",
+     "default": true,
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    },
+    {
+     "name": "Force English locale",
+     "description": "Forces the watch to use the English locale.",
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "package": "pl.orange.mojeorange",
+ "name": "Mój Orange",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 27,
+   "updated": "2026-12-10",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps. ⚠️ ONLY patches - no proprietary code or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Block telemetry",
+     "description": "Blocks Firebase Analytics and Crashlytics, Quantum Metric session replay, AppsFlyer, Synerise event tracking and sponsored offer reporting.",
+     "default": true,
+     "versions": [
+      "pl.orange.mojeorange@5.153.0.87591"
+     ]
+    },
+    {
+     "name": "Hide notification prompt",
+     "description": "Stops the popup asking to turn on notifications.",
+     "default": true,
+     "versions": [
+      "pl.orange.mojeorange@5.153.0.87591"
+     ]
+    },
+    {
+     "name": "Hide offer carousels",
+     "description": "Removes the offer carousels from the home screen.",
+     "default": true,
+     "versions": [
+      "pl.orange.mojeorange@5.153.0.87591"
+     ]
+    },
+    {
+     "name": "Hide stories",
+     "description": "Removes the Instagram-style stories row at the top of the home screen.",
+     "default": true,
+     "versions": [
+      "pl.orange.mojeorange@5.153.0.87591"
+     ]
+    }
+   ]
+  }
+ ]
+}

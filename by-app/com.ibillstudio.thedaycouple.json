@@ -1,0 +1,34 @@
+{
+ "package": "com.ibillstudio.thedaycouple",
+ "name": "The Couple (Days in Love)",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide trial dialog",
+     "description": "Hides the subscription free-trial dialog shown when entering the app.",
+     "default": true,
+     "versions": [
+      "com.ibillstudio.thedaycouple@v4.0.11"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Premium and Premium Plus features locally, including legacy features and the digital album quota.",
+     "default": true,
+     "versions": [
+      "com.ibillstudio.thedaycouple@v4.0.11"
+     ]
+    }
+   ]
+  }
+ ]
+}

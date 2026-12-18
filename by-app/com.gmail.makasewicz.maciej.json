@@ -1,0 +1,32 @@
+{
+ "package": "com.gmail.makasewicz.maciej",
+ "name": "Simple Weight Tracker",
+ "bundles": [
+  {
+   "repo": "Santodan/santodan-patches",
+   "url": "https://github.com/Santodan/santodan-patches",
+   "stars": 10,
+   "updated": "2026-12-03",
+   "author": "Santodan",
+   "description": "Some patches made with AI for Morphe-Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Santodan/santodan-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Santodan/santodan-patches",
+   "patches": [
+    {
+     "name": "Simple Weight Tracker - Import weights from JSON",
+     "description": "Adds an Import weights button to the Records screen that reads a weights JSON ({\"weights\":[{\"date\":<epoch ms>,\"weight\":<kg>}]}) and inserts the records into Simple Weight Tracker, skipping timestamps that already exist. Verified bytecode target: Simple Weight Tracker 4.0.0.",
+     "versions": [
+      "com.gmail.makasewicz.maciej@4.0.0"
+     ]
+    },
+    {
+     "name": "Simple Weight Tracker - Unlock premium",
+     "description": "Unlock Simple Weight Tracker premium features locally and remove the purchase prompts by forcing the native entitlement gates to report an active subscription. Verified bytecode target: Simple Weight Tracker 4.0.0. Native billing and cache paths are left intact.",
+     "versions": [
+      "com.gmail.makasewicz.maciej@4.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

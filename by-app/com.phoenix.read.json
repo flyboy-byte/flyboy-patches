@@ -1,0 +1,46 @@
+{
+ "package": "com.phoenix.read",
+ "name": "Hongguo",
+ "bundles": [
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 89,
+   "updated": "2026-12-15",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Force Indonesian language (Experimental)",
+     "description": "Attempts to force app_language / locale preference to Indonesian if the build exposes that gate. Does not translate Chinese strings. Experimental.",
+     "versions": [
+      "com.phoenix.read@7.4.7.32",
+      "com.phoenix.read@7.4.7 (experimental)",
+      "com.phoenix.read@7.4.5.69 (experimental)"
+     ]
+    },
+    {
+     "name": "Force ad-free (Experimental)",
+     "description": "Forces local ad-free / no-ad VIP flags. Some interstitial ads may still load from server. Experimental.",
+     "versions": [
+      "com.phoenix.read@7.4.7.32",
+      "com.phoenix.read@7.4.7 (experimental)",
+      "com.phoenix.read@7.4.5.69 (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Premium / VIP",
+     "description": "Forces local VIP / unlock gates so locked short-drama episodes are treated as unlocked. Server DRM may still block some streams. Soft-success.",
+     "default": true,
+     "versions": [
+      "com.phoenix.read@7.4.7.32",
+      "com.phoenix.read@7.4.7 (experimental)",
+      "com.phoenix.read@7.4.5.69 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1055 @@
+{
+ "package": "com.facebook.katana",
+ "name": "Facebook",
+ "bundles": [
+  {
+   "repo": "RookieEnough/De-Vanced",
+   "url": "https://github.com/RookieEnough/De-Vanced",
+   "stars": 1399,
+   "updated": "2026-11-29",
+   "author": "RookieEnough",
+   "description": "ReVanced patches, migrated to Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/RookieEnough/De-Vanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RookieEnough/De-Vanced",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Makes Facebook's native dark themes use pure-black AMOLED surfaces.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Clean Home feed",
+     "description": "Hides Home Reels panels, the Stories tray, and exact recommendation feed units.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "De-Vanced Settings",
+     "description": "Adds De-Vanced controls to Facebook Profile Settings.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Disable all ads",
+     "description": "Blocks Facebook sponsored feed units, Stories ads, Reels ads, Marketplace ads, and Instant Games/Audience Network ads.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Disable analytics and telemetry",
+     "description": "Blocks Facebook Analytics2, Falco, Papaya, QPL, XAnalytics, crash/trace uploads, and attribution trackers.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Disable auto refresh",
+     "description": "Keeps the current feed position when you return to Facebook within ten minutes.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Download Media",
+     "description": "Adds a native-styled Download media action to Facebook Reels and Stories menus.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Facebook signature compatibility",
+     "description": "Keeps Facebook first-party navigation working after signing with the established De-Vanced key.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Material You theme",
+     "description": "Tints Facebook's dark theme with the phone's wallpaper palette.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Media quality controls",
+     "description": "Applies De-Vanced resolution choices to Facebook Reels and video Stories.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Messenger install compatibility",
+     "description": "Namespaces Facebook's shared signature permissions so official Messenger installs beside a re-signed Facebook build.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Open Marketplace on launch",
+     "description": "Opens Marketplace when Facebook is started from its launcher icon.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Optimize Facebook",
+     "description": "Suppresses explicit GC stalls, trims extension caches under memory pressure, and reduces render-time reflection.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Picture-in-picture",
+     "description": "Extends Facebook picture-in-picture to every supported video surface.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    },
+    {
+     "name": "Reels 2x speed",
+     "description": "Adds hold-to-speed and slide-to-lock gestures for Shorts.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@580.0.0.51.74"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "andrewliang25/morphe-patches",
+   "url": "https://github.com/andrewliang25/morphe-patches",
+   "stars": 189,
+   "updated": "2026-12-15",
+   "author": "andrewliang25",
+   "description": "Andrew's Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/andrewliang25/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=andrewliang25/morphe-patches",
+   "patches": [
+    {
+     "name": "[Ad] Block ad telemetry",
+     "description": "Stops Facebook watching for screenshots of ads and reporting which apps you install for ad attribution.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Ad] Block background ad prefetch",
+     "description": "Stops Facebook downloading ads and its ad model in the background, which saves data, battery and storage.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Ad] Disable Audience Network",
+     "description": "Stops Facebook serving ads to other apps. Those apps then show their own ads or none, and rewarded ads can fail.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Feed] Block feed auto refresh",
+     "description": "Keeps your place in the news feed when you come back to Facebook. Pull down to refresh the feed.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Feed] Hide page suggestions and promo cards",
+     "description": "Removes the items that Facebook adds to the feed, such as \"Pages you may like\", promo cards and surveys. \"Suggested for you\" posts stay.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Feed] Hide post prompts",
+     "description": "Removes the prompts Facebook adds inside a post, such as \"Are you interested in this post?\".",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Feed] Hide sponsored posts",
+     "description": "Removes sponsored posts from the news feed, with no gap left behind.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Fix] Restore screens on re-signed builds",
+     "description": "Makes profiles and some Settings pages open again on a re-signed build. A Root Mount install does not need this patch.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[General] AMOLED black theme",
+     "description": "Makes Facebook's dark mode black instead of dark grey. Turn on dark mode in Facebook first. You can turn it off in Andrew's Patch Setting.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[General] Andrew's Patch Setting",
+     "description": "Adds \"Andrew's Patch Setting\" to the top of the Facebook menu. There you can turn some patches on or off without patching again, and see the credits and licenses.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[General] Hide affiliate product links",
+     "description": "Removes the product cards of affiliate shop links from Reels, feed posts and comments. The \"Commission eligible\" label stays.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[General] Open links in external browser",
+     "description": "Opens web links in your default browser instead of Facebook's in-app browser. Facebook pages still open in the app.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Reels] Download any reel",
+     "description": "Adds a Download button beside every reel. Videos save at the best quality the player streams.",
+     "default": true,
+     "options": [
+      {
+       "key": "saveAsH264",
+       "title": "Save as H.264",
+       "description": "Saves videos as H.264 with AAC sound, so that apps such as WhatsApp can send them. The device converts a video in another format. This makes the save slower and the file larger.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Reels] Hide interest prompts",
+     "description": "Removes the \"Are you interested in this reel?\" prompt from Reels.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Reels] Hide sponsored reels",
+     "description": "Removes ads from Reels and Watch, including product banners over a reel and ads inside a video.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Reels] Picture-in-picture",
+     "description": "Keeps a reel playing in a small window when you leave Facebook from the Reels tab. Only vertical reels get a window. Needs Android 12 or later.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Stories] Disable auto advance",
+     "description": "Keeps each story on the screen until you tap or swipe to the next one.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Stories] Download any story",
+     "description": "Adds Save to the menu of any story, including stories with music. Videos save at the best quality the player streams.",
+     "default": true,
+     "options": [
+      {
+       "key": "saveAsH264",
+       "title": "Save as H.264",
+       "description": "Saves videos as H.264 with AAC sound, so that apps such as WhatsApp can send them. The device converts a video in another format. This makes the save slower and the file larger.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Stories] Hide sponsored stories",
+     "description": "Removes ad cards from the story viewer, so swiping through stories only shows stories people posted.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    },
+    {
+     "name": "[Stories] View stories anonymously",
+     "description": "Stops Facebook telling the server which stories you saw, so you are not in the viewer list. Stories that you saw still show as seen on this device.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@577.0.0.50.72"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 103,
+   "updated": "2026-12-18",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Facebook Built-In Icon & Native Labs Studio",
+     "description": "Unlocks live switching across Facebook's 10 built-in LoginActivity launcher icon themes, Force SDR anti-HDR eye protection, and one-tap dormant MobileConfig & Tab Customization labs.",
+     "default": true,
+     "category": "03 · Appearance & UX",
+     "versions": [
+      "com.facebook.katana@591.1.0.61.56"
+     ]
+    },
+    {
+     "name": "Facebook Command Hub & Declutter Suite",
+     "description": "Adds the flush native 'k4z3x0r Setting' entry inside Facebook Settings (floating pill default OFF), launcher shortcut, and live declutter controls to hide promoted cards, upsells, and algorithmic clutter.",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.facebook.katana@591.1.0.61.56"
+     ]
+    },
+    {
+     "name": "Facebook Custom App Label & Update Lock",
+     "description": "Customizes the home screen display name and locks android:versionCode to 2147483647 so Google Play Store does not overwrite your patched build.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.facebook.katana@591.1.0.61.56"
+     ]
+    },
+    {
+     "name": "Facebook Media, Browser & Power Tools",
+     "description": "Hooks in-app browser/media helpers and unlocks live power-user workflows inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & UX",
+     "versions": [
+      "com.facebook.katana@591.1.0.61.56"
+     ]
+    },
+    {
+     "name": "Facebook Meta Family Coexistence",
+     "description": "Namespaces shared Meta signature permissions (FB_APP_COMMUNICATION and receiver.permission.ACCESS) so re-signed Facebook installs beside Meta Business Suite, Messenger, Instagram, Threads, and Facebook Lite without changing package name.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.facebook.katana@591.1.0.61.56"
+     ]
+    },
+    {
+     "name": "Facebook OLED Display & Hardware Studio",
+     "description": "Enables live OLED Pure Black Canvas, Bedtime Warm Dimmer, 120Hz High Refresh Rate, Keep Screen Awake, and ergonomics controls inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & UX",
+     "versions": [
+      "com.facebook.katana@591.1.0.61.56"
+     ]
+    },
+    {
+     "name": "Facebook Privacy, Telemetry & Ad Shield",
+     "description": "Hooks native telemetry/ad SDKs and privacy guards, plus live switches in k4z3x0r Setting for link sanitization, anti-phishing, biometric app lock, Recents FLAG_SECURE veil, and flip-to-hide panic shield.",
+     "default": true,
+     "category": "01 · Privacy & Stealth",
+     "versions": [
+      "com.facebook.katana@591.1.0.61.56"
+     ]
+    },
+    {
+     "name": "Facebook Side-by-Side Clone Package",
+     "description": "Renames the package and authorities so you can install a second independent Facebook instance beside the stock app.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.facebook.katana@591.1.0.61.56"
+     ]
+    },
+    {
+     "name": "Facebook Tigon Network & HD Media Vault",
+     "description": "Hooks TigonRequestBuilder to capture progressive HD video, Reels, Story, and full-resolution photo streams for one-tap gallery downloads inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & UX",
+     "versions": [
+      "com.facebook.katana@591.1.0.61.56"
+     ]
+    },
+    {
+     "name": "Facebook Vivo & OEM Launcher Badge Sync",
+     "description": "Synchronizes and clears stale Vivo OriginOS, iQOO, and OEM launcher icon notification counts without dismissing active Android status-bar notifications.",
+     "default": true,
+     "category": "02 · Feed & Ad Declutter",
+     "versions": [
+      "com.facebook.katana@591.1.0.61.56"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "SapitoSucio/FroggoMorphePatches",
+   "url": "https://github.com/SapitoSucio/FroggoMorphePatches",
+   "stars": 96,
+   "updated": "2026-09-07",
+   "author": "SapitoSucio",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/SapitoSucio/FroggoMorphePatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=SapitoSucio/FroggoMorphePatches",
+   "patches": [
+    {
+     "name": "Block Facebook Feed ads (573)",
+     "description": "Blocks sponsored and promoted units in the Facebook 573 Feed without touching Reels or Stories.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@573.0.0.37.74"
+     ]
+    },
+    {
+     "name": "Block Facebook Reels ads (573)",
+     "description": "Blocks sponsored Reels in the swipe feed plus Reels/video banners, video ads, and commercial breaks.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@573.0.0.37.74"
+     ]
+    },
+    {
+     "name": "Block Facebook Story ads (573)",
+     "description": "Filters Story ad buckets only at the concrete X68 provider return boundary.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@573.0.0.37.74"
+     ]
+    },
+    {
+     "name": "Block Facebook automatic refresh (573)",
+     "description": "Suppresses lifecycle feed refresh while preserving explicit refresh paths.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@573.0.0.37.74"
+     ]
+    },
+    {
+     "name": "Download Facebook Media (573)",
+     "description": "Adds direct downloads for the visible Story, Reel, and video media through MediaStore.",
+     "default": true,
+     "options": [
+      {
+       "key": "facebookImageFolder",
+       "title": "Facebook image folder",
+       "description": "Relative MediaStore folder prefix. The creator name is appended after @.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Pictures/FroggoPatches/Facebook/@",
+       "values": {
+        "Pictures/FroggoPatches/Facebook/@": "Pictures/FroggoPatches/Facebook/@"
+       }
+      },
+      {
+       "key": "facebookVideoFolder",
+       "title": "Facebook video folder",
+       "description": "Folder below Movies. The creator name is appended after @.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "FroggoPatches/Facebook/@",
+       "values": {
+        "Movies/FroggoPatches/Facebook/@": "FroggoPatches/Facebook/@"
+       }
+      }
+     ],
+     "versions": [
+      "com.facebook.katana@573.0.0.37.74"
+     ]
+    },
+    {
+     "name": "Change Facebook app theme (573)",
+     "description": "Adds AMOLED Black and Material You palettes while preserving Facebook's light/dark mode selection.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "theme",
+       "title": "Theme",
+       "description": "AMOLED Black changes Facebook's dark palette. Material You uses Android dynamic colors in dark mode; light mode stays unchanged.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Material You",
+       "values": {
+        "AMOLED Black": "AMOLED Black",
+        "Material You": "Material You"
+       }
+      }
+     ],
+     "versions": [
+      "com.facebook.katana@573.0.0.37.74"
+     ]
+    },
+    {
+     "name": "Facebook 573 AI content diagnostics",
+     "description": "Logs Facebook GenAI structural flags for Feed stories without filtering them.",
+     "preRelease": true,
+     "versions": [
+      "com.facebook.katana@573.0.0.37.74"
+     ]
+    },
+    {
+     "name": "Facebook 573 AI filter + recommendation diagnostics",
+     "description": "Filters detected AI Feed stories and logs structural metadata for DiscoverFeedUnit recommendation candidates in one bytecode injection.",
+     "preRelease": true,
+     "versions": [
+      "com.facebook.katana@573.0.0.37.74"
+     ]
+    },
+    {
+     "name": "Facebook 573 Feed recommendation diagnostics",
+     "description": "Logs structural metadata for injected Feed stories without filtering them.",
+     "preRelease": true,
+     "versions": [
+      "com.facebook.katana@573.0.0.37.74"
+     ]
+    },
+    {
+     "name": "Hide Facebook AI content (573)",
+     "description": "Filters Feed posts carrying Facebook's GenAI transparency metadata (Contenido de IA).",
+     "preRelease": true,
+     "versions": [
+      "com.facebook.katana@573.0.0.37.74"
+     ]
+    },
+    {
+     "name": "Stop Facebook Story auto-advance (573)",
+     "description": "Leaves photo and video Stories on their completed frame until the viewer navigates manually.",
+     "default": true,
+     "preRelease": true,
+     "options": [
+      {
+       "key": "loopStories",
+       "title": "Loop Stories",
+       "description": "When enabled, each completed Story restarts instead of advancing to the next Story.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.katana@573.0.0.37.74"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Just-a-lurker/facebook-morphe-patches",
+   "url": "https://github.com/Just-a-lurker/facebook-morphe-patches",
+   "stars": 4,
+   "updated": "2026-12-08",
+   "author": "Just-a-lurker",
+   "description": "Ad-removal patches for Facebook (Morphe)",
+   "changelogUrl": "https://raw.githubusercontent.com/Just-a-lurker/facebook-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Just-a-lurker/facebook-morphe-patches",
+   "patches": [
+    {
+     "name": "Block Instant Games ads",
+     "description": "Games you play inside Facebook show no ads. Rewarded ads give no reward.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Block ad telemetry",
+     "description": "Stops ad screenshot detection, ad install attribution and several ways Facebook sends your advertising ID.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Block background ad prefetch",
+     "description": "Stops the background jobs that download ads and the ad-ranking model before you see them.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Dark mode on tablets",
+     "description": "Turns Facebook's dark mode on for tablets, where its Settings page has no Dark mode row. Phones keep Facebook's own light or dark choice. Off by default: pick it in Morphe Manager before patching. By default a tablet is always dark; the Follow the system theme option makes it dark only while the system's dark theme is on.",
+     "options": [
+      {
+       "key": "followSystemTheme",
+       "title": "Follow the system theme",
+       "description": "On a tablet, turn dark mode on only while the system's dark theme is on. When off, a tablet is always dark. A change of the system theme shows fully once Facebook restarts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Disable Audience Network",
+     "description": "Stops Facebook serving its ads inside other apps on your phone.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Fix internal links after re-signing",
+     "description": "Lets Facebook's family trust checks accept this re-signed app itself, fixing internal Bloks links such as saved Marketplace listings that silently fail to open.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Hide affiliate product links",
+     "description": "Removes affiliate shopping cards from reels, feed posts and comments, Shop now cards on reels, and the shop banner on a profile opened from one.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Hide sponsored Marketplace listings",
+     "description": "Removes ads and boosted listings from Marketplace's feed and search results.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Hide sponsored posts",
+     "description": "Removes sponsored and promoted posts from the news feed, including ads swapped in later.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Hide sponsored profile posts",
+     "description": "Removes the ads between posts on someone's profile or a Page.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Hide sponsored reels",
+     "description": "Removes ads from Reels and Watch, including product banners over reels and mid-roll ads.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Hide sponsored search results",
+     "description": "Removes the ads from Facebook's search results.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Hide sponsored stories",
+     "description": "Removes ad cards from the story viewer.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    },
+    {
+     "name": "Install beside Meta's apps",
+     "description": "Lets stock Messenger, Facebook Lite, Business Suite and Workplace install and update beside this re-signed Facebook. Without it, Android refuses one of them because they share two permissions with Facebook. Works as soon as you patch it in, with no switch.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MegaTheLEGEND/Facebook-Marketplace",
+   "url": "https://github.com/MegaTheLEGEND/Facebook-Marketplace",
+   "stars": 4,
+   "updated": "2026-10-24",
+   "author": "MegaTheLEGEND",
+   "description": "Doing Meta's job for them. Facebook marketplace completely separate from Facebook itself.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=MegaTheLEGEND/Facebook-Marketplace",
+   "patches": [
+    {
+     "name": "Marketplace only",
+     "description": "Opens Facebook directly on Marketplace and (optionally) hides the bottom tab bar. Built for Facebook 582.0.0.50.54 (com.facebook.katana).",
+     "default": true,
+     "options": [
+      {
+       "key": "hideTabBar",
+       "title": "Hide bottom tab bar",
+       "description": "Hides the Facebook tab bar (Feed / Reels / Watch / Notifications / Menu) so they aren't one tap away. Turn off to only change which tab opens at launch.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "lockNavigation",
+       "title": "Lock navigation to Marketplace",
+       "description": "Disables swiping between tabs and the left-hand Facebook menu (hamburger button and edge swipe), so Reels, Groups, Dating etc. can't be reached from the main screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "externalLinks",
+       "title": "Open links in the system browser",
+       "description": "Never use Facebook's in-app WebView browser; every link opens in the default browser app.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockReels",
+       "title": "Block Reels / fullscreen video viewer",
+       "description": "Reels (and any other video opened in Facebook's fullscreen Watch/Reels viewer) can no longer be opened from feeds, profiles, deep links or notifications.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "marketplaceIsHome",
+       "title": "Marketplace is the home tab",
+       "description": "Back on Marketplace's root leaves the app instead of jumping to the Facebook Home feed.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "returnToMarketplace",
+       "title": "Never switch away from Marketplace",
+       "description": "Redirects every tab switch to Marketplace, including Facebook's \"return to Home feed after being away\" reset, so coming back to the app after a long time still shows Marketplace.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "forceDarkMode",
+       "title": "Always use dark mode",
+       "description": "Pins Facebook's own Dark mode setting to \"On\" and makes the dark-theme decision points (is-dark check, theme application, FDS resolver) always dark, regardless of the system theme.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockGroupSuggestions",
+       "title": "Remove group suggestions",
+       "description": "Removes the \"Recommended groups\" block on Marketplace search and the \"Related groups\" block on listing pages (Facebook's GYSJ units) by switching their MobileConfig flags off.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockFacebookSearch",
+       "title": "Keep search inside Marketplace",
+       "description": "Removes the \"Search in all of Facebook\" and \"Search with Meta AI\" entries from Marketplace search, and blocks every other way into Facebook global search (e.g. profile > More options > Search).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideProfileSettingsNote",
+       "title": "Hide profile \"Go to settings\" note",
+       "description": "Removes the paragraph with the \"Go to settings\" link on the Marketplace profile screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "aboutPage",
+       "title": "Add an About page to the account menu",
+       "description": "Adds an \"About\" row to the list that opens from the top-right account button on Marketplace. It opens a dialog describing this app.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.katana@582.0.0.50.54"
+     ]
+    },
+    {
+     "name": "Marketplace rename",
+     "description": "Changes the package name to io.focalpoint.prism, the app name to Marketplace and the launcher icon to a storefront (all configurable), so the patched app installs next to the stock Facebook app. Uses the \"Clone app\" patch for the package name.",
+     "default": true,
+     "options": [
+      {
+       "key": "newPackageName",
+       "title": "Package name",
+       "description": "Package name of the patched app. Must be unique on the device.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "io.focalpoint.prism",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown under the launcher icon and in the system app list.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Marketplace",
+       "values": null
+      },
+      {
+       "key": "changeIcon",
+       "title": "Change launcher icon",
+       "description": "Replaces the launcher icon with the bundled Marketplace storefront icon.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.katana@582.0.0.50.54"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "anhtuan1402/aqua-patches",
+   "url": "https://github.com/anhtuan1402/aqua-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "anhtuan1402",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/anhtuan1402/aqua-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=anhtuan1402/aqua-patches",
+   "patches": [
+    {
+     "name": "Allow screenshots & bypass Profile Picture Guard",
+     "description": "Removes FLAG_SECURE restrictions and bypasses Profile Picture Guard so you can take screenshots, record screens, and view guarded profile pictures freely. Supports live toggling in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Anonymous Story view",
+     "description": "View friends' and pages' Facebook Stories without sending seen receipts. Configurable in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Check for patch updates",
+     "description": "Notifies you inside Facebook when a newer Aqua Patches release is published on GitHub.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Disable feed auto-refresh",
+     "description": "Prevents Facebook from automatically refreshing and jumping your News Feed back to the top when returning to the app, while keeping manual pull-to-refresh working.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Prevents Facebook from showing in-app update prompts or launching Play Store / AppManager upgrade flows.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Hide Facebook ads, suggestions & Reels",
+     "description": "Filters Sponsored posts, Multi-Ads, People You May Know, Suggested Pages, Feed Reels/Stories, and provides Friends-only Focus Mode in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Hide Meta AI",
+     "description": "Hides Meta AI comment suggestion pills, NUX banners, search prompts, and floating AI buttons. Configurable in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Hide navigation tabs",
+     "description": "Lets you hide unused tabs (Reels, Video, Marketplace, Friends, Dating) from Facebook's navigation bar live in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Hold Stories at the end",
+     "description": "Prevents Facebook Stories from auto-advancing when a photo timer or video ends; tap or swipe still advances normally. Configurable in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Liquid Glass navigation bar",
+     "description": "Moves Facebook's navigation tab bar to the bottom as a compact iOS-style floating pill styled in crisp Facebook Light/Dark colors with native scroll-away auto-hide and live Aqua Settings toggles.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "One-tap Media Downloader",
+     "description": "Adds a floating one-tap Aqua download button to save HD Videos, Reels, Stories, and full-resolution Photos directly to Movies/Aqua and Pictures/Aqua.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Open links in external browser & clean tracking",
+     "description": "Opens links in your default external browser instead of Facebook's in-app browser and strips tracking parameters (fbclid, mibextid, utm_*) on open and clipboard copy.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Confirm before Like & Add Friend",
+     "description": "Shows a confirmation dialog before triggering Like, Add Friend, Follow, Poke, or Call actions to prevent accidental taps while browsing profiles. Supports live toggling in Aqua Settings.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Copy post & comment text freely",
+     "description": "Allows long-pressing any post caption, comment, or profile bio to select and copy specific text freely. Supports live toggling in Aqua Settings.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Friends-only Focus mode",
+     "description": "Adds a Focus Mode toggle in Aqua Settings that hides Reels, discovery units, and suggested page posts so your feed stays focused on friends and groups.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    },
+    {
+     "name": "Hide Facebook ads & suggestions",
+     "description": "Filters Sponsored posts, Multi-Ads, People You May Know, Suggested Pages, and Quick Promotions from News Feed. Configurable in Aqua Settings.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.katana@590.1.0.55.111",
+      "com.facebook.katana@590.0.0.3.111"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Prophet1218/Facebook-patches",
+   "url": "https://github.com/Prophet1218/Facebook-patches",
+   "stars": 1,
+   "updated": "2026-12-15",
+   "author": "Prophet1218",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Prophet1218/Facebook-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Prophet1218/Facebook-patches",
+   "patches": [
+    {
+     "name": "Liquid glass tab bar",
+     "description": "Replaces the bottom tab bar with the floating liquid glass bar of the Lucent and Iris apps (refraction, colour-adapting edge light, spring capsule, magnifying drop on press). Use it together with Hushfacebook, with its Rounded tab bar and Glass tab bar turned off.",
+     "default": true,
+     "versions": [
+      "com.facebook.katana@589.0.0.103.55",
+      "com.facebook.katana@588.0.0.42.55",
+      "com.facebook.katana@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

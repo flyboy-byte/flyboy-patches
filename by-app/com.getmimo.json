@@ -1,0 +1,54 @@
+{
+ "package": "com.getmimo",
+ "name": "Mimo",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.getmimo@9.30"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "AWTMODS/AWT-Morphe",
+   "url": "https://github.com/AWTMODS/AWT-Morphe",
+   "stars": 5,
+   "updated": "2026-12-06",
+   "author": "AWTMODS",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/AWTMODS/AWT-Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AWTMODS/AWT-Morphe",
+   "patches": [
+    {
+     "name": "Force premium subscription tier",
+     "description": "Overwrites the SubscriptionTier parameter with the premium enum constant in the Mimo IAP-model constructor.",
+     "default": true,
+     "versions": [
+      "com.getmimo@9.39"
+     ]
+    },
+    {
+     "name": "Signature spoof",
+     "description": "Redirects PackageManager.getPackageInfo(...) through the universal SignatureSpoof helper so the original release signing certificate is returned, bypassing license/signature checks. REQUIRES the universal 'Signature spoof' patch to be enabled as well.",
+     "default": true,
+     "versions": [
+      "com.getmimo@9.39"
+     ]
+    }
+   ]
+  }
+ ]
+}

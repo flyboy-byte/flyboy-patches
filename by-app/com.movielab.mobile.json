@@ -1,0 +1,72 @@
+{
+ "package": "com.movielab.mobile",
+ "name": "MovieLab",
+ "bundles": [
+  {
+   "repo": "PerfLite/morphe-patches-MovieLab",
+   "url": "https://github.com/PerfLite/morphe-patches-MovieLab",
+   "stars": 3,
+   "updated": "2026-12-17",
+   "author": "PerfLite",
+   "description": "Патчи Morphe для MovieLab",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=PerfLite/morphe-patches-MovieLab",
+   "patches": [
+    {
+     "name": "Отключение автообновления",
+     "description": "Отключение проверки и запроса обновлений приложения.",
+     "versions": [
+      "com.movielab.mobile@2.0.22-movielab-mobile",
+      "com.movielab.tv@2.0.15-movielab-tv"
+     ]
+    },
+    {
+     "name": "Отключение рекламы",
+     "description": "Удаление видео-прероллов VAST/VMAP, баннеров на паузе, нативных рекламных блоков и рекламных эндпоинтов.",
+     "default": true,
+     "versions": [
+      "com.movielab.mobile@2.0.22-movielab-mobile",
+      "com.movielab.tv@2.0.15-movielab-tv"
+     ]
+    },
+    {
+     "name": "Отключение телеметрии",
+     "description": "Нейтрализация аналитики и отслеживания Firebase Analytics, Crashlytics и OneSignal.",
+     "default": true,
+     "versions": [
+      "com.movielab.mobile@2.0.22-movielab-mobile",
+      "com.movielab.tv@2.0.15-movielab-tv"
+     ]
+    },
+    {
+     "name": "Установка отдельным приложением (клон)",
+     "description": "Устанавливает пропатченное приложение рядом с оригиналом под своим именем пакета и названием.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Имя пакета",
+       "description": "Имя пакета для клона. Должно быть уникальным среди установленных копий.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "com.movielab.mobile.morphe",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "Название приложения",
+       "description": "Название для клона приложения, чтобы отличать его от оригинала.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "MovieLab Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.movielab.mobile@2.0.22-movielab-mobile",
+      "com.movielab.tv@2.0.15-movielab-tv"
+     ]
+    }
+   ]
+  }
+ ]
+}

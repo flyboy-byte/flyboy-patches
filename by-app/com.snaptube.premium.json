@@ -1,0 +1,82 @@
+{
+ "package": "com.snaptube.premium",
+ "name": "SnapTube",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Stops the app from sending your usage data and from tracking you for ads.",
+     "default": true,
+     "versions": [
+      "com.snaptube.premium@7.63.0.76330810"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes all ads, including the \"watch an ad to download\" prompts.",
+     "default": true,
+     "versions": [
+      "com.snaptube.premium@7.63.0.76330810"
+     ]
+    },
+    {
+     "name": "Stop background activity",
+     "description": "Stops the app from waking itself up in the background.",
+     "default": true,
+     "versions": [
+      "com.snaptube.premium@7.63.0.76330810"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 9,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Clean SnapTube Settings Page",
+     "description": "Select A Modded Build By Balatan Or HeroMods Not A Stock Apk...Hides WhatsApp clean, System clean and the Vault, Status Saver, Recover deleted files, Share and Feedback tiles from the Tools tab, plus the Download tools and Phone clean categories from Settings.",
+     "versions": [
+      "com.snaptube.premium@7.69.1.76903901"
+     ]
+    },
+    {
+     "name": "Disable Annoying Snaptube Notifications",
+     "description": "Turns off the Toolbar, Recommended contents, and Tool notifications channels by default.",
+     "versions": [
+      "com.snaptube.premium@7.69.1.76903901"
+     ]
+    },
+    {
+     "name": "Remove Watch Ad To Download",
+     "description": "Removes the requirement to watch a rewarded ad before a download starts.",
+     "versions": [
+      "com.snaptube.premium@7.69.1.76903901"
+     ]
+    },
+    {
+     "name": "Remove from default browser list",
+     "description": "Strips the LinkHandleActivity alias's unscoped so the app stops appearing as a candidate in the system's default browser / \"open with\" chooser.",
+     "versions": [
+      "com.snaptube.premium@7.69.1.76903901"
+     ]
+    }
+   ]
+  }
+ ]
+}

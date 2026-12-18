@@ -1,0 +1,57 @@
+{
+ "package": "com.finch.finch",
+ "name": "Finch",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 294,
+   "updated": "2026-12-17",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Plus",
+     "description": "Unlocks Finch Plus features without a subscription, including the Plus shop items, extra themes and customization, seasonal event tiers, the monthly recap, and Plus insights. It also clears the upgrade prompts. This is the arm64 build. Cloud backup and cross-device sync run on Finch's own servers and still need the real subscription. Re-signing breaks Google sign-in, so log in with email instead.",
+     "default": true,
+     "versions": [
+      "com.finch.finch@3.73.179"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 89,
+   "updated": "2026-12-15",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Reduces Adjust / analytics style callbacks where possible. Flutter Sentry/Amplitude may still run partially.",
+     "versions": [
+      "com.finch.finch@3.73.235",
+      "com.finch.finch@3.73.0 (experimental)",
+      "com.finch.finch@3.72.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Plus",
+     "description": "Forces RevenueCat Plus entitlement checks so Finch treats the account as Finch Plus (cosmetics, full activity libraries, shop perks).",
+     "default": true,
+     "versions": [
+      "com.finch.finch@3.73.235",
+      "com.finch.finch@3.73.0 (experimental)",
+      "com.finch.finch@3.72.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

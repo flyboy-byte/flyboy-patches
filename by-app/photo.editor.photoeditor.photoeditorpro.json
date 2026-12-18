@@ -1,0 +1,95 @@
+{
+ "package": "photo.editor.photoeditor.photoeditorpro",
+ "name": "Photo Editor Pro",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable push notifications",
+     "description": "Blocks push notifications and the prompt asking to allow them.",
+     "default": true,
+     "versions": [
+      "photo.editor.photoeditor.photoeditorpro@1.791.265",
+      "photo.editor.photoeditor.photoeditorpro@1.802.266",
+      "photo.editor.photoeditor.photoeditorpro@1.811.267",
+      "photo.editor.photoeditor.photoeditorpro@1.823.268"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes banner, interstitial, app-open and rewarded ads.",
+     "default": true,
+     "versions": [
+      "photo.editor.photoeditor.photoeditorpro@1.791.265",
+      "photo.editor.photoeditor.photoeditorpro@1.802.266",
+      "photo.editor.photoeditor.photoeditorpro@1.811.267",
+      "photo.editor.photoeditor.photoeditorpro@1.823.268"
+     ]
+    },
+    {
+     "name": "Hide share options",
+     "description": "Removes share buttons from the save screen and centers the saved photo.",
+     "default": true,
+     "versions": [
+      "photo.editor.photoeditor.photoeditorpro@1.791.265",
+      "photo.editor.photoeditor.photoeditorpro@1.802.266",
+      "photo.editor.photoeditor.photoeditorpro@1.811.267",
+      "photo.editor.photoeditor.photoeditorpro@1.823.268"
+     ]
+    },
+    {
+     "name": "Inspect AI requests",
+     "description": "Shows the network calls an AI tool makes, such as HTTP requests and Firebase uploads. Keeps a log of them.",
+     "default": true,
+     "versions": [
+      "photo.editor.photoeditor.photoeditorpro@1.791.265",
+      "photo.editor.photoeditor.photoeditorpro@1.802.266",
+      "photo.editor.photoeditor.photoeditorpro@1.811.267",
+      "photo.editor.photoeditor.photoeditorpro@1.823.268"
+     ]
+    },
+    {
+     "name": "Show AI progress",
+     "description": "Shows the current stage of AI Remove and Enhance on their loading screens.",
+     "default": true,
+     "versions": [
+      "photo.editor.photoeditor.photoeditorpro@1.791.265",
+      "photo.editor.photoeditor.photoeditorpro@1.802.266",
+      "photo.editor.photoeditor.photoeditorpro@1.811.267",
+      "photo.editor.photoeditor.photoeditorpro@1.823.268"
+     ]
+    },
+    {
+     "name": "Speed up AI tools",
+     "description": "Shortens the AI tool wait by polling for the result more often and uploading the photo in larger chunks.",
+     "default": true,
+     "versions": [
+      "photo.editor.photoeditor.photoeditorpro@1.791.265",
+      "photo.editor.photoeditor.photoeditorpro@1.802.266",
+      "photo.editor.photoeditor.photoeditorpro@1.811.267",
+      "photo.editor.photoeditor.photoeditorpro@1.823.268"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks pro tools and removes export watermarks and upgrade prompts.",
+     "default": true,
+     "versions": [
+      "photo.editor.photoeditor.photoeditorpro@1.791.265",
+      "photo.editor.photoeditor.photoeditorpro@1.802.266",
+      "photo.editor.photoeditor.photoeditorpro@1.811.267",
+      "photo.editor.photoeditor.photoeditorpro@1.823.268"
+     ]
+    }
+   ]
+  }
+ ]
+}

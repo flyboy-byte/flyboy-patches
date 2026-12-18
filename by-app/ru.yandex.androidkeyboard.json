@@ -1,0 +1,226 @@
+{
+ "package": "ru.yandex.androidkeyboard",
+ "name": "Yandex Keyboard",
+ "bundles": [
+  {
+   "repo": "Ser1-1y/nyandex",
+   "url": "https://github.com/Ser1-1y/nyandex",
+   "stars": 8,
+   "updated": "2026-12-15",
+   "author": "Ser1-1y",
+   "description": "Yandex Music patches for Morphe: LRCLIB lyrics, Monet theme, hideable tabs, privacy fixes",
+   "changelogUrl": "https://raw.githubusercontent.com/Ser1-1y/nyandex/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ser1-1y/nyandex",
+   "patches": [
+    {
+     "name": "Брендинг Nyandex",
+     "description": "Заменяет «Яндекс Клавиатура» на «Nyandex Клавиатура» в логотипе настроек, а «Я» в логотипе на кота с «N».",
+     "default": true,
+     "category": "Кастомизация",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Отдельный аккаунт Passport",
+     "description": "Требуется для работы. Создаёт собственный тип аккаунта Passport, не мешая работе других приложений Яндекс.",
+     "default": true,
+     "category": "Обязательные",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Отключить push-уведомления",
+     "description": "Отключает регистрацию в Firebase и push-уведомления, в том числе запросы через сервисы Google.",
+     "default": true,
+     "category": "Онлайн функции",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Отключить Алису",
+     "description": "Убирает чат и поиск с Алисой и отключает их серверы.",
+     "default": true,
+     "category": "Онлайн функции",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Отключить аккаунт и синхронизацию",
+     "description": "Отключает вход в Яндекс ID и облачную синхронизацию словаря и настроек.",
+     "default": true,
+     "category": "Онлайн функции",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Отключить голосовой ввод",
+     "description": "Убирает кнопку микрофона и голосовой ввод, отключает сервер распознавания речи и забирает доступ к микрофону.",
+     "default": true,
+     "category": "Онлайн функции",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Отключить загрузки",
+     "description": "Отключает загрузку словарей, конфигурации, обновлений, фонов, тем и стикеров и убирает вкладку стикеров. Новые языки нельзя будет скачать, работают только встроенные словари (русский и английский) и темы.",
+     "default": true,
+     "category": "Онлайн функции",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Отключить нейро-функции",
+     "description": "Отключает облачные нейро-функции: исправление, переписывание, эмодзи, поздравления и генерацию картинок. Они отправляют набранный текст на сервер. Локальный нейрокорректор продолжает работать.",
+     "default": true,
+     "category": "Онлайн функции",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Отключить переводчик",
+     "description": "Отключает сервер переводчика. Перевод отправляет текст на сервер.",
+     "default": true,
+     "category": "Онлайн функции",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Отключить поиск GIF и картинок",
+     "description": "Отключает поиск GIF, картинок и стикеров. Поиск отправляет запрос на сервер.",
+     "default": true,
+     "category": "Онлайн функции",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Отключить телеметрию",
+     "description": "Отключает сбор и отправку статистики набора, AppMetrica, Pulse, статистику кликов подсказок, рекламный идентификатор Google и Firebase datatransport.",
+     "default": true,
+     "category": "Приватность",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Подменить подпись приложения",
+     "description": "Нужен для входа. Клавиатура видит свою оригинальную подпись Яндекса, поэтому вход через Яндекс ID работает после переподписи APK в Morphe.",
+     "default": true,
+     "category": "Обязательные",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Скрыть промо",
+     "description": "Скрывает промо в панели подсказок (Нейрокорректор, плавающий режим, Алиса), просьбу оценить приложение, баннер обновления и истории в настройках.",
+     "default": true,
+     "category": "Кастомизация",
+     "options": [
+      {
+       "key": "hideSuggestPromo",
+       "title": "Промо в панели подсказок",
+       "description": "«Включите Нейрокорректор», «Попробуйте плавающий режим» и плашка Алисы.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideRateBar",
+       "title": "Просьба оценить",
+       "description": "Плашка «Оцените клавиатуру».",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideSettingsPromo",
+       "title": "Промо в настройках",
+       "description": "Баннер и диалог обновления, истории о новых функциях и промо-карточки с сервера.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideAliceButtons",
+       "title": "Кнопки Алисы",
+       "description": "Убирает кнопку чата с Алисой из панели подсказок и AI-панели.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Удаление тем",
+     "description": "Добавляет кнопку «Удалить темы» на экран тем: удаляет скачанные темы и их картинки.",
+     "default": true,
+     "category": "Кастомизация",
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    },
+    {
+     "name": "Улучшенный набор",
+     "description": "Включает локально то, что Яндекс обычно включает с сервера: новые модели автокоррекции, подсказок и свайпа из встроенного словаря и распознавание промахов по пробелу.",
+     "default": true,
+     "category": "Кастомизация",
+     "options": [
+      {
+       "key": "newModels",
+       "title": "Новые модели",
+       "description": "Экспериментальный профиль русского словаря: новые модели языка, свайпа и автокоррекции.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "spaceTapModel",
+       "title": "Промахи по пробелу",
+       "description": "Модель нажатий учитывает пробел: меньше слипшихся слов и букв вместо пробела.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "ru.yandex.androidkeyboard@132.6",
+      "ru.yandex.androidkeyboard@132.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "package": "me.edgan.redditslide",
+ "name": "Slide (fork)",
+ "bundles": [
+  {
+   "repo": "brealorg/breal-morphe-patches",
+   "url": "https://github.com/brealorg/breal-morphe-patches",
+   "stars": 107,
+   "updated": "2026-10-24",
+   "author": "brealorg",
+   "description": "Archived. Unofficial Morphe patch bundle (Boost frozen at 1.12.12). Boost is officially back: github.com/rubenmayayo/boost-for-reddit",
+   "changelogUrl": "https://raw.githubusercontent.com/brealorg/breal-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=brealorg/breal-morphe-patches",
+   "patches": [
+    {
+     "name": "Spoof client",
+     "description": "Allows modifying Slide's client ID, redirect URI and user agent in settings. Patch options will modify default values.",
+     "default": true,
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Refer to Patcheddit documentation for more information on what to put here.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.25.1",
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

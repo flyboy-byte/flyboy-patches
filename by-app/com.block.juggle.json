@@ -1,0 +1,286 @@
+{
+ "package": "com.block.juggle",
+ "name": "Block Blast",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock VIP",
+     "description": "Unlock ViP features in app.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@10.4.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ImNoammm/Noams-Morphe-Patches",
+   "url": "https://github.com/ImNoammm/Noams-Morphe-Patches",
+   "stars": 64,
+   "updated": "2026-12-09",
+   "author": "ImNoammm",
+   "description": "My Morphe patches for the apps I use, in one source for Morphe Manager.",
+   "changelogUrl": "https://raw.githubusercontent.com/ImNoammm/Noams-Morphe-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ImNoammm/Noams-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Animation theme",
+     "description": "The iOS-based app's animation themes: one colour transform over the game's effects (Neon, Gold, Ice, Rainbow and more), with previews and a live preview on the Themes page.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Block ads",
+     "description": "No ad is ever requested or shown; flows that would wait on an ad continue at once. Toggleable in the Mod settings.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Block online access",
+     "description": "Takes away the app's permission to use the internet, so nothing in it (game, ads, analytics) can go online.",
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Block themes",
+     "description": "The block looks of the iOS-based app (ASCII, Nothing, pixel, neon, glass and more), picked in the Mod settings.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Colour theme",
+     "description": "The iOS-based app's colour themes for the game screen (OLED, Midnight, Candy and more), picked with previews on the Mod settings Themes page.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Debug log",
+     "description": "Writes the screens the game opens to files/bbmod.log in the app's data (for troubleshooting the patches).",
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Disable impossible levels",
+     "description": "Replace impossible Classic trays with a playable three-piece sequence. Works with Android and iOS generation; toggleable in Mod settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "enabled",
+       "title": "Disable impossible levels",
+       "description": "Require a way to place all three pieces, including line clears between moves.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Disable revive",
+     "description": "A Classic game ends at game over without the revive offer, as in the iOS-based app.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Disable screen shake",
+     "description": "Adds a screen-shake toggle to the Mod settings, off to start with.",
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Drag speed",
+     "description": "How far a held piece moves for each finger movement, on every screen size.",
+     "options": [
+      {
+       "key": "ratio",
+       "title": "Drag ratio",
+       "description": "1.5 is what the iOS game uses.",
+       "required": false,
+       "type": "kotlin.Float",
+       "default": 1.5,
+       "values": {
+        "Finger speed (1x)": 1,
+        "iOS (1.5x)": 1.5,
+        "Fast (2x)": 2
+       }
+      }
+     ],
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Extra effects",
+     "description": "The iOS-based app's seven extra effects: magnet drag, particles, landing bounce, big-clear flash, score pulse, thumbs-up and touch haptics. All off by default, toggled in Mod settings.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Fake best score",
+     "description": "Show a chosen number as the Classic best score; the real record keeps tracking underneath and comes back when the option is turned off. Set in Mod settings.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Faster game over",
+     "description": "The result screen opens as soon as the board has filled, without the extra wait.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Fresh Classic games",
+     "description": "Every new Classic game starts on an empty board in the original skin, and the tutorial is skipped.",
+     "default": true,
+     "options": [
+      {
+       "key": "emptyBoard",
+       "title": "Empty board",
+       "description": "No pre-filled cells at the start of a game.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "originalSkin",
+       "title": "Original skin",
+       "description": "Go back to the original look when a game starts (all-clears change the skin during a game).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "skipTutorial",
+       "title": "Skip the tutorial",
+       "description": "A fresh install starts with a normal game instead of the scripted tutorial.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Hide percent-of-players popups",
+     "description": "Hides the \"you defeat X% of players\" fail animation and the chapter top-rank badge. Toggleable in Mod settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "enabled",
+       "title": "Hide \"% of players\" messages",
+       "description": "The Adventure defeat percent and the top-rank badge.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Login days",
+     "description": "The score multiplier uses a fixed number of login days instead of counting the days you open the game.",
+     "options": [
+      {
+       "key": "days",
+       "title": "Login days",
+       "description": "Clears score 1 + log10(days) + 1/(1 + days mod 10) times the base (1 day: x1.5, 10 days: x3).",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1,
+       "values": {
+        "1 day (a new install)": 1,
+        "7 days": 7,
+        "30 days": 30,
+        "100 days": 100
+       }
+      }
+     ],
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Menu theme",
+     "description": "The iOS-based app's menu themes for the home screen; Original follows the colour theme. Picked with previews on the Mod settings Themes page.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Remove startup credits",
+     "description": "Removes the Hungry Studio wordmark from the boot splash (the activity window background shown while the engine loads), leaving its plain gradient until the loading screen appears.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "Tidy settings menu",
+     "description": "More games becomes the game's own Back-to-home button (and More games is gone everywhere), and the default-skin row hides itself while the patches' own themes are in use. Toggleable in the Mod settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "homeButton",
+       "title": "More games becomes Back to home",
+       "description": "Starting state of the toggle in the Mod settings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    },
+    {
+     "name": "iOS generation algorithm",
+     "description": "Classic trays are dealt by the real iOS 7.4.3 game code, which runs inside the app and plays along with every move; Android's own algorithm is skipped. Toggleable in the Mod settings.",
+     "default": true,
+     "versions": [
+      "com.block.juggle@11.0.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

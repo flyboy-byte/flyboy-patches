@@ -1,0 +1,42 @@
+{
+ "package": "com.lastwave.app",
+ "name": "LastWave",
+ "bundles": [
+  {
+   "repo": "JacksonJones2003/origin-island-patches",
+   "url": "https://github.com/JacksonJones2003/origin-island-patches",
+   "stars": 3,
+   "updated": "2026-12-09",
+   "author": "JacksonJones2003",
+   "description": "Patches for use with Morphe that make YouTube Music work with the OriginOS music card (Origin Island and lock screen player) on vivo and iQOO phones",
+   "changelogUrl": "https://raw.githubusercontent.com/JacksonJones2003/origin-island-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JacksonJones2003/origin-island-patches",
+   "patches": [
+    {
+     "name": "Origin Island music card",
+     "description": "Lets the OriginOS music card on the lock screen and Origin Island show lyrics, like songs, switch between repeat and shuffle, and show the playlist and play from it.",
+     "default": true,
+     "versions": [
+      "com.lastwave.app@any (experimental)",
+      "com.lastwave.app@4.3.1",
+      "com.lastwave.app@5.0.0"
+     ]
+    },
+    {
+     "name": "Pause on fold",
+     "description": "Pauses what plays when a foldable phone is closed.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube@any (experimental)",
+      "com.google.android.youtube@21.38.123",
+      "com.google.android.apps.youtube.music@any (experimental)",
+      "com.google.android.apps.youtube.music@9.40.51",
+      "com.lastwave.app@any (experimental)",
+      "com.lastwave.app@4.3.1",
+      "com.lastwave.app@5.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

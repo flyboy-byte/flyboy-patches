@@ -1,0 +1,90 @@
+{
+ "package": "com.shazam.android",
+ "name": "Shazam",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.shazam.android@17.3.0-261203"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes Google sign-in and Google services work. Requires MicroG RE. Sign in with the Sign in with Google button.",
+     "versions": [
+      "com.shazam.android@17.3.0-261203"
+     ]
+    },
+    {
+     "name": "Hide promotions",
+     "description": "Hides the Apple Music and Apple Music Classical offers.",
+     "default": true,
+     "versions": [
+      "com.shazam.android@17.3.0-261203"
+     ]
+    },
+    {
+     "name": "Open in Morphe YouTube apps",
+     "description": "Opens songs in the Morphe YouTube apps, or a modified Spotify, when installed.",
+     "default": true,
+     "options": [
+      {
+       "key": "youTubeMusicPackage",
+       "title": "YouTube Music package",
+       "description": "Package name of the patched YouTube Music app that \"Open in YouTube Music\" should open.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.youtube.music",
+       "values": {
+        "Morphe YouTube Music": "app.morphe.android.apps.youtube.music"
+       }
+      },
+      {
+       "key": "youTubePackage",
+       "title": "YouTube package",
+       "description": "Package name of the patched YouTube app that \"Open in YouTube\" should open.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.youtube",
+       "values": {
+        "Morphe YouTube": "app.morphe.android.youtube"
+       }
+      },
+      {
+       "key": "spotifyPackage",
+       "title": "Spotify package",
+       "description": "Package name of a modified Spotify app that \"Open in Spotify\" should open. Leave empty for the stock Spotify.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.shazam.android@17.3.0-261203"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Fixes sign-in, Google features and the Spotify connection.",
+     "default": true,
+     "versions": [
+      "com.shazam.android@17.3.0-261203"
+     ]
+    }
+   ]
+  }
+ ]
+}

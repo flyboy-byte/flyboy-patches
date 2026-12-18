@@ -1,0 +1,164 @@
+{
+ "package": "com.mygate.user",
+ "name": "MyGate",
+ "bundles": [
+  {
+   "repo": "bufferk/morphe-patches",
+   "url": "https://github.com/bufferk/morphe-patches",
+   "stars": 143,
+   "updated": "2026-10-25",
+   "author": "bufferk",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/bufferk/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bufferk/morphe-patches",
+   "patches": [
+    {
+     "name": "MyGate",
+     "description": "Unlocks MyGate premium, removes ads, fixes notifications and e-Intercom.",
+     "default": true,
+     "versions": [
+      "com.mygate.user@7.38.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WZSE/aapam-patches",
+   "url": "https://github.com/WZSE/aapam-patches",
+   "stars": 11,
+   "updated": "2026-12-17",
+   "author": "WZSE",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WZSE/aapam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WZSE/aapam-patches",
+   "patches": [
+    {
+     "name": "Block Flutter Ads",
+     "description": "Removes home feed advertisements and sponsored community notice cards.",
+     "default": true,
+     "versions": [
+      "com.mygate.user@7.37.0",
+      "com.mygate.user@7.38.2"
+     ]
+    },
+    {
+     "name": "Unlock Premium Plan",
+     "description": "Enables premium resident status and removes promotional banners.",
+     "default": true,
+     "versions": [
+      "com.mygate.user@7.37.0",
+      "com.mygate.user@7.38.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "RayBourn/medium",
+   "url": "https://github.com/RayBourn/medium",
+   "stars": 3,
+   "updated": "2026-11-02",
+   "author": "RayBourn",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/RayBourn/medium/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RayBourn/medium",
+   "patches": [
+    {
+     "name": "MyGate",
+     "description": "Unlocks MyGate premium, removes ads, fixes notifications and e-Intercom.",
+     "default": true,
+     "versions": [
+      "com.mygate.user@7.38.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "tokudai-vs/tokudai-patches",
+   "url": "https://github.com/tokudai-vs/tokudai-patches",
+   "stars": 2,
+   "updated": "2026-12-09",
+   "author": "tokudai-vs",
+   "description": "Ad-free experience, UI cleanup, and MicroG-RE GmsCore notification support for MyGate.",
+   "changelogUrl": "https://raw.githubusercontent.com/tokudai-vs/tokudai-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=tokudai-vs/tokudai-patches",
+   "patches": [
+    {
+     "name": "Clean up Settings page",
+     "description": "Removes plan info, referral cards, cancellation links, and blank dividers from the Settings screen.",
+     "default": true,
+     "versions": [
+      "com.mygate.user@7.38.2",
+      "com.mygate.user@7.39.0",
+      "com.mygate.user@7.40.1",
+      "com.mygate.user@7.41.0",
+      "com.mygate.user@7.41.1",
+      "com.mygate.user@7.42.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Enables push notifications, gate approvals, and e-Intercom on re-signed APKs using MicroG-RE (GmsCore).",
+     "default": true,
+     "options": [
+      {
+       "key": "gmsCoreVendor",
+       "title": "GmsCore vendor package",
+       "description": "The package name of the MicroG-RE / GmsCore build.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "app.revanced.android.gms",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.mygate.user@7.38.2",
+      "com.mygate.user@7.39.0",
+      "com.mygate.user@7.40.1",
+      "com.mygate.user@7.41.0",
+      "com.mygate.user@7.41.1",
+      "com.mygate.user@7.42.0"
+     ]
+    },
+    {
+     "name": "Hide bottom navigation bar",
+     "description": "Hides the bottom navigation bar and expands the main view full screen.",
+     "default": true,
+     "versions": [
+      "com.mygate.user@7.38.2",
+      "com.mygate.user@7.39.0",
+      "com.mygate.user@7.40.1",
+      "com.mygate.user@7.41.0",
+      "com.mygate.user@7.41.1",
+      "com.mygate.user@7.42.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner ads, sponsored cards, ad SDK loaders, and neutralizes the VIP crown icon.",
+     "default": true,
+     "versions": [
+      "com.mygate.user@7.38.2",
+      "com.mygate.user@7.39.0",
+      "com.mygate.user@7.40.1",
+      "com.mygate.user@7.41.0",
+      "com.mygate.user@7.41.1",
+      "com.mygate.user@7.42.0"
+     ]
+    },
+    {
+     "name": "Remove home screen bloat",
+     "description": "Hides community posts from the home screen and filters unused shortcuts from Quick Actions.",
+     "default": true,
+     "versions": [
+      "com.mygate.user@7.38.2",
+      "com.mygate.user@7.39.0",
+      "com.mygate.user@7.40.1",
+      "com.mygate.user@7.41.0",
+      "com.mygate.user@7.41.1",
+      "com.mygate.user@7.42.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

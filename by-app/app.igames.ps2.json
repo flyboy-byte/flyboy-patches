@@ -1,0 +1,33 @@
+{
+ "package": "app.igames.ps2",
+ "name": "IGAMES+PS2",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Change games folder",
+     "description": "Saves downloaded games to Download/IGAMESPS2/ISO so the ISO files can be copied out and played in an emulator or with Open PS2 Loader (OPL) on a real PS2.",
+     "versions": [
+      "app.igames.ps2@2.2.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Enables Premium, removes ads and shows the subscription screen as purchased.",
+     "default": true,
+     "versions": [
+      "app.igames.ps2@2.2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

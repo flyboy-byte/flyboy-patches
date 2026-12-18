@@ -1,0 +1,27 @@
+{
+ "package": "com.openrice.android",
+ "name": "OpenRice 開飯喇",
+ "bundles": [
+  {
+   "repo": "ghostknow/morphe-patches",
+   "url": "https://github.com/ghostknow/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "ghostknow",
+   "description": "Unofficial Morphe patches for 穿梭, LIHKG and myTV SUPER (mobile & Android TV)",
+   "changelogUrl": "https://raw.githubusercontent.com/ghostknow/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ghostknow/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads by disabling the full-screen and in-feed ad loaders.",
+     "default": true,
+     "versions": [
+      "com.openrice.android@any (experimental)",
+      "com.openrice.android@7.22.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

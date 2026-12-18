@@ -1,0 +1,74 @@
+{
+ "package": "org.mozilla.fenix",
+ "name": "Firefox Nightly",
+ "bundles": [
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 9,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Close duplicate tabs",
+     "description": "Adds Close duplicate tabs to the tab tray 3 dot menu. Toggle in Mod Settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "Hide fullscreen toast",
+     "description": "Removes the toast shown when a video goes fullscreen. Toggle in Mod Settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "Long press to select tab range",
+     "description": "In tab tray selection mode, long press a second tab to select every tab between. Toggle in Mod Settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "New tab next to current tab",
+     "description": "Opens new tabs right after the current tab and adds an add-to-end button (+ with a down arrow) beside + that opens a tab at the end. Both are toggles in Mod Settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "Old style 3 dot menu And Extension Pinning",
+     "description": "Adds \"Mod Settings\" to the 3 dot menu and switches between the stock bottom sheet menu and the old style popup menu.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "Remember tab scroll position",
+     "description": "Keeps the tab tray scroll position when it is closed and reopened.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "Tab scroll button",
+     "description": "Adds up and down buttons beside + in the tab tray that jump to the first and last tab. Toggle in Mod Settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    }
+   ]
+  }
+ ]
+}

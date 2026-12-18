@@ -1,0 +1,44 @@
+{
+ "package": "com.indymobileapp.document.scanner",
+ "name": "Clear Scanner",
+ "bundles": [
+  {
+   "repo": "SailHighSea/sailhighsea-patches",
+   "url": "https://github.com/SailHighSea/sailhighsea-patches",
+   "stars": 2,
+   "updated": "2026-11-22",
+   "author": "SailHighSea",
+   "description": "Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/SailHighSea/sailhighsea-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=SailHighSea/sailhighsea-patches",
+   "patches": [
+    {
+     "name": "Local auto backup",
+     "description": "Replaces cloud sync with a local backup. The Sync button opens the backup screen the first time. After a backup file has been chosen, Sync overwrites that file automatically.",
+     "default": true,
+     "versions": [
+      "com.indymobileapp.document.scanner@10.2.18"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner, interstitial and app open ads, and the \"get Pro\" ad banners.",
+     "default": true,
+     "versions": [
+      "com.indymobileapp.document.scanner@10.2.18"
+     ]
+    },
+    {
+     "name": "Disable popups",
+     "description": "Removes the \"rate this app\" popup and the \"upgrade to Pro\" screen shown on start.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.indymobileapp.document.scanner@10.2.56",
+      "com.indymobileapp.document.scanner@10.2.18"
+     ]
+    }
+   ]
+  }
+ ]
+}

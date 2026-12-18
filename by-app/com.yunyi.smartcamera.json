@@ -1,0 +1,27 @@
+{
+ "package": "com.yunyi.smartcamera",
+ "name": "Yi iot",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide ads",
+     "description": "Removes splash, interstitial, banner and native ads. Hides promotional cards and popups on Home and Highlights. Keeps the optional ad that unlocks an alarm video.",
+     "default": true,
+     "versions": [
+      "com.yunyi.smartcamera@5.2.2_20261124",
+      "com.yunyi.smartcamera@5.2.3_20261208"
+     ]
+    }
+   ]
+  }
+ ]
+}

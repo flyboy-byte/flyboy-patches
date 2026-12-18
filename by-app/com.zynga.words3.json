@@ -1,0 +1,42 @@
+{
+ "package": "com.zynga.words3",
+ "name": "Words With Friends 2",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes ads: full-screen, rewarded, banner, in-game and house-promo ads are never loaded or shown. The banner area stays empty. This does not grant the paid ads-free package or any rewarded-ad rewards.",
+     "default": true,
+     "versions": [
+      "com.zynga.words3@64.00.02"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Turns off Google Analytics and Firebase Analytics collection and Facebook auto-logging, and removes the advertising ID permissions. Some tracking runs inside the game code or through the app's own wrapper and cannot be reached by a patch. Gameplay, account sign-in and turn notifications still work.",
+     "default": true,
+     "versions": [
+      "com.zynga.words3@64.00.02"
+     ]
+    },
+    {
+     "name": "Unlock hint power-ups",
+     "description": "Word Clue hints, Word Radar (heat map) and Hindsight always act as if their timed versions are active, so the aids can be used without owning them. Does not grant coins, store items, Swap+ or any other power-up, and does not change your account inventory. Words With Friends 2 64.00.02 only.",
+     "default": true,
+     "versions": [
+      "com.zynga.words3@64.00.02"
+     ]
+    }
+   ]
+  }
+ ]
+}

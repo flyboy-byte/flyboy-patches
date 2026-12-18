@@ -1,0 +1,36 @@
+{
+ "package": "com.soulbreakers.mymoveset",
+ "name": "MyMoveset",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops the install identifier from reaching Expo and usage events from reaching Google. Disables OTA updates.",
+     "default": true,
+     "versions": [
+      "com.soulbreakers.mymoveset@1.4.0",
+      "com.soulbreakers.mymoveset@1.5.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks unlimited move views, goals and move cards, manual sync, earlier library updates and card customization. Disables OTA updates.",
+     "default": true,
+     "versions": [
+      "com.soulbreakers.mymoveset@1.4.0",
+      "com.soulbreakers.mymoveset@1.5.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "package": "com.maxgames.stickwarlegacy",
+ "name": "Stick War: Legacy",
+ "bundles": [
+  {
+   "repo": "picarica/My-moprhe-patches",
+   "url": "https://github.com/picarica/My-moprhe-patches",
+   "stars": 3,
+   "updated": "2026-09-25",
+   "author": "picarica",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/picarica/My-moprhe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=picarica/My-moprhe-patches",
+   "patches": [
+    {
+     "name": "Remove Google Play requirement",
+     "description": "Disables Stick War: Legacy's mandatory PairIP startup, signature, and Google Play license gates while preserving its instrumented runtime, Unity asset packs, and optional integrations.",
+     "default": true,
+     "versions": [
+      "com.maxgames.stickwarlegacy@2026.1.983"
+     ]
+    }
+   ]
+  }
+ ]
+}

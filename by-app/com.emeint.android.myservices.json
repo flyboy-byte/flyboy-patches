@@ -1,0 +1,108 @@
+{
+ "package": "com.emeint.android.myservices",
+ "name": "Ana Vodafone",
+ "bundles": [
+  {
+   "repo": "Kero309x/Kero309x-patches",
+   "url": "https://github.com/Kero309x/Kero309x-patches",
+   "stars": 5,
+   "updated": "2026-11-12",
+   "author": "Kero309x",
+   "description": "Independent, clean-room Morphe patch bundle, built for multiple applications. Twenty patches for Anghami 8.0.28 today; no runtime device verification yet.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Kero309x/Kero309x-patches",
+   "patches": [
+    {
+     "name": "Skip the store licence check",
+     "description": "Stops the bundled licence client from validating the installation before the application starts.",
+     "default": true,
+     "category": "Store and upsells",
+     "versions": [
+      "com.emeint.android.myservices@2026.11.1"
+     ]
+    },
+    {
+     "name": "Disable the forced update requirement",
+     "description": "Stops the client from blocking the app, or opening the store, when the server marks this build as outdated.",
+     "default": true,
+     "category": "Store and upsells",
+     "versions": [
+      "com.emeint.android.myservices@2026.11.1"
+     ]
+    },
+    {
+     "name": "Disable usage tracking",
+     "description": "Stops the app reporting its usage, social-media, survey and experiment events.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.emeint.android.myservices@2026.11.1"
+     ]
+    },
+    {
+     "name": "Ignore the server's remote wipe and forced logout",
+     "description": "Stops a silent push from clearing the app's data or logging the account out.",
+     "default": true,
+     "category": "Account and entitlements",
+     "versions": [
+      "com.emeint.android.myservices@2026.11.1"
+     ]
+    },
+    {
+     "name": "Hide the promotional card",
+     "description": "Stops the home, recharge and payment screens from drawing the promotional gift card.",
+     "default": true,
+     "category": "Ads and promotion",
+     "versions": [
+      "com.emeint.android.myservices@2026.11.1"
+     ]
+    },
+    {
+     "name": "Use the current connection for Vodafone Cash",
+     "description": "Lets the Vodafone Cash service use the connection the device already has, instead of asking for mobile data.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.emeint.android.myservices@2026.11.1"
+     ]
+    },
+    {
+     "name": "Remove the saved account limit",
+     "description": "Lets the app keep more than five accounts and switch between all of them.",
+     "default": true,
+     "category": "Account and entitlements",
+     "versions": [
+      "com.emeint.android.myservices@2026.11.1"
+     ]
+    },
+    {
+     "name": "Disable certificate pinning",
+     "description": "Stops the app refusing servers whose certificate is not one of its two pinned keys.",
+     "default": true,
+     "category": "Network and security",
+     "versions": [
+      "com.emeint.android.myservices@2026.11.1"
+     ]
+    },
+    {
+     "name": "Keep the password of each account",
+     "description": "Stops the app forgetting the password of an account, so it stops asking for it every time.",
+     "default": true,
+     "category": "Account and entitlements",
+     "versions": [
+      "com.emeint.android.myservices@2026.11.1"
+     ]
+    },
+    {
+     "name": "Allow screenshots",
+     "description": "Stops the app hiding its screens from screenshots and screen recordings.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.emeint.android.myservices@2026.11.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

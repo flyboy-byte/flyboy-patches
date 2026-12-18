@@ -1,0 +1,64 @@
+{
+ "package": "com.raongames.growcastle",
+ "name": null,
+ "bundles": [
+  {
+   "repo": "REP-Julian/Morphe-Patches",
+   "url": "https://github.com/REP-Julian/Morphe-Patches",
+   "stars": 4,
+   "updated": "2026-12-15",
+   "author": "REP-Julian",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/REP-Julian/Morphe-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=REP-Julian/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Offline Mode Gate",
+     "description": "Routes Android network checks and URL.openConnection through OfflineGate so Offline Mode cuts off Java/SDK internet.",
+     "versions": [
+      "com.raongames.growcastle@1.51.11"
+     ]
+    },
+    {
+     "name": "Overlay menu (Experimental)",
+     "description": "Experimental: adds the MORPHE floating overlay menu with 23 runtime toggles for GrowCastle.",
+     "versions": [
+      "com.raongames.growcastle@1.51.11"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Disables in-game ads by forcing CanShowAd() (0x22196D4) to return false.",
+     "default": true,
+     "versions": [
+      "com.raongames.growcastle@1.51.11"
+     ]
+    },
+    {
+     "name": "Spoof install source",
+     "description": "Spoofs PackageManager and InstallSourceInfo installer getters to return com.android.vending (Google Play Store).",
+     "default": true,
+     "versions": [
+      "com.raongames.growcastle@1.51.11"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Spoofs PackageManager.getPackageInfo signatures to the original raongames Play Store certificate (SHA-1: 88e6c6d2542b2ef707f5856031905e7e40a4c474).",
+     "default": true,
+     "versions": [
+      "com.raongames.growcastle@1.51.11"
+     ]
+    },
+    {
+     "name": "Unlock 120 FPS",
+     "description": "Unlocks 120 FPS rendering (vSyncCount=0, targetFrameRate=120) without altering game simulation speed.",
+     "default": true,
+     "versions": [
+      "com.raongames.growcastle@1.51.11"
+     ]
+    }
+   ]
+  }
+ ]
+}

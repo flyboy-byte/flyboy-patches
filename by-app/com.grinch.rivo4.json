@@ -1,0 +1,59 @@
+{
+ "package": "com.grinch.rivo4",
+ "name": "Rivo",
+ "bundles": [
+  {
+   "repo": "csagataj2/morphe-patches",
+   "url": "https://github.com/csagataj2/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "csagataj2",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/csagataj2/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=csagataj2/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP",
+     "description": "Bypasses the Google Play PairIP license wrapper so re-signed builds can start.",
+     "default": true,
+     "versions": [
+      "com.grinch.rivo4@2.4"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner and post-call ads from Rivo.",
+     "default": true,
+     "versions": [
+      "com.grinch.rivo4@2.4"
+     ]
+    },
+    {
+     "name": "Remove analytics",
+     "description": "Disables Aptabase and Firebase/AdMob analytics collection in Rivo.",
+     "default": true,
+     "versions": [
+      "com.grinch.rivo4@2.4"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks all Rivo Pro features without a subscription.",
+     "default": true,
+     "versions": [
+      "com.grinch.rivo4@2.4"
+     ]
+    },
+    {
+     "name": "Clear View call controls",
+     "description": "Adds a compact call screen for an attached, closed Samsung Clear View type-15 cover.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.grinch.rivo4@2.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

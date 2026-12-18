@@ -1,0 +1,313 @@
+{
+ "package": "org.readera",
+ "name": "ReadEra",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Accent color",
+     "description": "Replaces ReadEra's yellow with the wallpaper color on Android 12 and later, or green below 12. Another color can be picked in the patches menu.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "App theme",
+     "description": "Adds a black AMOLED theme for the library, menus and Settings, picked in the patches menu. Book pages keep their own colors.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Background listening",
+     "description": "Keeps Read aloud playing after switching apps or turning the screen off.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Clock and battery page indicators",
+     "description": "Adds Clock and Battery to the Indicator of pages choices, next to line, page number, percent and off.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Colored quotes",
+     "description": "Saves selected text as a quote in one of five colors, picked from the text selection menu.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Copy with source",
+     "description": "Copies selected text with the book title and author. Found under More in the text selection menu.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Custom fonts",
+     "description": "Adds reading fonts from a folder on the device. The folder is picked on ReadEra's Fonts screen.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Dictionary section",
+     "description": "Adds a side menu page with the words saved from every book.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Dictionary word colors",
+     "description": "Saves a selected word to Dictionary in one of five colors.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Full book descriptions",
+     "description": "Shows the whole book description in About document, including very short and very long ones.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Import log-named text files",
+     "description": "Adds .txt files to the library even when their name ends in log.txt or json.txt, or they sit in a logs folder.",
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Library full screen",
+     "description": "Hides the status bar and navigation bar in the library, as full-screen mode does in the reader. Turned on in the patches menu.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Library view modes",
+     "description": "Adds Full, Brief, Thumbnails and Grid layouts for book lists to the library menu.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Lock screen on Read chapter aloud",
+     "description": "Locks the phone when Read chapter aloud starts, and the chapter keeps playing. Turned on in the patches menu. Needs device admin access.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Material 3 controls",
+     "description": "Gives switches, checkboxes and radio buttons in Settings and dialogs the Material 3 look.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "More sleep timer choices",
+     "description": "Adds 5 and 10 minute options to the Read aloud sleep timer, plus Own value for any time from 1 to 60 minutes.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Omit words and symbols",
+     "description": "Makes Read aloud skip the words and symbols on a list, without changing the book. The list is edited in the patches menu.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Page counter in long chapters",
+     "description": "Keeps the page counter next to the chapter title in chapters of 1,000 pages or more.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Page thumbnails",
+     "description": "Adds a button next to the page slider that shows the book's pages as thumbnails.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Pause Read aloud for short sounds",
+     "description": "Pauses Read aloud while another app plays a short sound, such as a notification, and resumes it afterwards.",
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Quotes and notes section",
+     "description": "Adds a side menu page with the quotes, bookmarks and reviews from every book. Tapping one opens the book at that spot. The top share button sends all listed quotes and reviews.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Read aloud from selection",
+     "description": "Starts Read aloud from the selected text. Found under More in the text selection menu.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Read aloud notification controls",
+     "description": "Adds Stop, Previous and Next buttons to the Read aloud notification. On Android 7 to 10 it also counts down the sleep timer. On Android 13 and later a sleep timer button shows the current timer and switches it between Off, 15, 30, 45 and 60 minutes.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Read chapter aloud",
+     "description": "Reads one chapter aloud and stops at its end. Long-press the chapter in Contents to start.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Read footnotes aloud",
+     "description": "Reads each footnote aloud where the book refers to it, in place of its number. Works in EPUB, FB2 and MOBI books.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Remove nags",
+     "description": "Removes the rate-the-app and promotion pop-ups and the Go to Premium button.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Search bookmarks and quotes",
+     "description": "Adds a search field to the Bookmarks and Quotes tabs inside a book. The tab then lists only rows whose text or note contains what you type.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Search selection in book",
+     "description": "Searches the book for the selected text and lists every match. Found under More in the text selection menu.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Skip headers and footers",
+     "description": "Makes Read aloud skip page headers, footers and page numbers in PDF and DjVu files.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Speech pitch slider",
+     "description": "Adds a voice pitch slider from 0.5x to 2x to Settings > Text to speech (TTS).",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Speech rate slider",
+     "description": "Sets Read aloud speed from 0.1x to 4x with a slider on the Speech rate screen.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Spoken sentence highlight color",
+     "description": "Adds a Spoken sentence highlight color row to the hxreborn patches menu. Read aloud paints the sentence it speaks in Stock, Yellow, Green, Blue or Pink.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    },
+    {
+     "name": "Stop Read aloud at book end",
+     "description": "Stops Read aloud and removes its notification when the book ends.",
+     "default": true,
+     "versions": [
+      "org.readera@26.05.20+2300",
+      "org.readera@26.11.06+2360"
+     ]
+    }
+   ]
+  }
+ ]
+}

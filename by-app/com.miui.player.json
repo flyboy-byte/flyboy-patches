@@ -1,0 +1,223 @@
+{
+ "package": "com.miui.player",
+ "name": "小米音乐",
+ "bundles": [
+  {
+   "repo": "sjshb57/Morphe-Patches",
+   "url": "https://github.com/sjshb57/Morphe-Patches",
+   "stars": 29,
+   "updated": "2026-12-17",
+   "author": "sjshb57",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sjshb57/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sjshb57/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Block Membership Web Pages",
+     "description": "Closes hybrid web pages whose home URL contains vip, including non-promotional membership pages.",
+     "default": true,
+     "category": "Promotions",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Clean APK Files",
+     "description": "Removes selected auxiliary files from the APK root. May affect some features.",
+     "default": true,
+     "category": "Cleanup",
+     "versions": [
+      "com.miui.player@4.41.1.23-R",
+      "com.weico.international@7.0.0",
+      "com.gzhi.neatreader.r2.main@8.3.5",
+      "com.paget96.batteryguru@2.5.1.3",
+      "vomic.v1@1.3.0",
+      "com.PixelStudio@5.57",
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Fix Xiaomi Account Login",
+     "description": "Requests system account access when needed. Login remains automatic after authorization.",
+     "default": true,
+     "category": "Account",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Headphone Promotion Dialog",
+     "description": "Suppresses the Bluetooth headphone promotion dialog.",
+     "default": true,
+     "category": "Promotions",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Home Ads",
+     "description": "Hides the home page promotional banner card.",
+     "default": true,
+     "category": "Home",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Home Membership Entry",
+     "description": "Hides the green membership entry icon on the home page.",
+     "default": true,
+     "category": "Home",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Home Membership Promotions",
+     "description": "Hides the home page membership promotion card, including its status display.",
+     "default": true,
+     "category": "Home",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Membership Center Bottom Entry",
+     "description": "Hides the bottom membership center entry on the My page.",
+     "default": true,
+     "category": "My page",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Membership Information Text",
+     "description": "Hides the membership information text on the My page.",
+     "default": true,
+     "category": "My page",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Mini Player Promotion Bubbles",
+     "description": "Suppresses promotional and playback-related bubbles handled by the mini player bubble manager.",
+     "default": true,
+     "category": "Promotions",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide My Page Ads",
+     "description": "Hides the promotional banner on the My page.",
+     "default": true,
+     "category": "My page",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Player Membership Promotions",
+     "description": "Suppresses the membership marketing popup in the player.",
+     "default": true,
+     "category": "Player",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Player Progress Bar Ads",
+     "description": "Hides the promotional ad entry on the player progress bar.",
+     "default": true,
+     "category": "Player",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Recent Songs Promotion",
+     "description": "Hides the membership promotion based on recently played VIP songs.",
+     "default": true,
+     "category": "My page",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Subscription Promotions",
+     "description": "Hides membership subscription and renewal prompts on the My page.",
+     "default": true,
+     "category": "My page",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Hide Vocal Accompaniment Badge",
+     "description": "Hides the vocal accompaniment badge in the player.",
+     "default": true,
+     "category": "Player",
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    },
+    {
+     "name": "Remove Unused Languages",
+     "description": "Removes translations except the selected languages, keeping default resources.",
+     "default": true,
+     "category": "Cleanup",
+     "options": [
+      {
+       "key": "keptLocales",
+       "title": "Languages to keep",
+       "description": "Android language qualifiers to keep, e.g. zh-rCN, en-rUS, ja or b+zh+Hans. Default resources are always kept.",
+       "required": true,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [
+        "zh",
+        "zh-rCN",
+        "zh-rTW",
+        "b+zh",
+        "b+zh+CN",
+        "b+zh+TW",
+        "b+zh+Hans",
+        "b+zh+Hans+CN",
+        "b+zh+Hans+TW",
+        "b+zh+Hant",
+        "b+zh+Hant+CN",
+        "b+zh+Hant+TW"
+       ],
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.miui.player@4.41.1.23-R",
+      "com.weico.international@7.0.0",
+      "com.gzhi.neatreader.r2.main@8.3.5",
+      "com.paget96.batteryguru@2.5.1.3",
+      "vomic.v1@1.3.0",
+      "com.PixelStudio@5.57",
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Support Non-Xiaomi Devices",
+     "description": "Makes the Xiaomi Cloud system library optional to allow installation on non-Xiaomi devices.",
+     "default": true,
+     "category": "Misc",
+     "preRelease": true,
+     "versions": [
+      "com.miui.player@4.41.1.23-R"
+     ]
+    }
+   ]
+  }
+ ]
+}

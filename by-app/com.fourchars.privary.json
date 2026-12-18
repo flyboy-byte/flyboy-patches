@@ -1,0 +1,42 @@
+{
+ "package": "com.fourchars.privary",
+ "name": "PRIVARY Secure Photo Vault",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks premium features and skips the purchase screen.",
+     "default": true,
+     "versions": [
+      "com.fourchars.privary@3.3.6 Lancelot"
+     ]
+    },
+    {
+     "name": "Google Drive upload",
+     "description": "Lets you back up photos to Google Drive even on phones without Google's services.",
+     "default": true,
+     "versions": [
+      "com.fourchars.privary@3.3.6 Lancelot"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes all ads from the app.",
+     "default": true,
+     "versions": [
+      "com.fourchars.privary@3.3.6 Lancelot"
+     ]
+    }
+   ]
+  }
+ ]
+}

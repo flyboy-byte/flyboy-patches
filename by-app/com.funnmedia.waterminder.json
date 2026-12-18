@@ -1,0 +1,42 @@
+{
+ "package": "com.funnmedia.waterminder",
+ "name": "WaterMinder",
+ "bundles": [
+  {
+   "repo": "Juankyyy/morphe-patches",
+   "url": "https://github.com/Juankyyy/morphe-patches",
+   "stars": 2,
+   "updated": "2026-10-15",
+   "author": "Juankyyy",
+   "description": "custom morphe patches by juankyyy",
+   "changelogUrl": "https://raw.githubusercontent.com/Juankyyy/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Juankyyy/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove license check",
+     "description": "Skips the Play license check so the app starts on installs outside Google Play.",
+     "default": true,
+     "versions": [
+      "com.funnmedia.waterminder@5.10.10"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all Premium features.",
+     "default": true,
+     "versions": [
+      "com.funnmedia.waterminder@5.10.10"
+     ]
+    },
+    {
+     "name": "Update check off by default",
+     "description": "Disables automatic update checks by default. Keep it off and update only via Morphe.",
+     "default": true,
+     "versions": [
+      "com.funnmedia.waterminder@5.10.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

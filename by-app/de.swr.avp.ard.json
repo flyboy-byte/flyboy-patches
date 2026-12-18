@@ -1,0 +1,56 @@
+{
+ "package": "de.swr.avp.ard",
+ "name": "ARD Mediathek",
+ "bundles": [
+  {
+   "repo": "PyFlat-JR/Morphe-Patches",
+   "url": "https://github.com/PyFlat-JR/Morphe-Patches",
+   "stars": 5,
+   "updated": "2026-12-06",
+   "author": "PyFlat-JR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/PyFlat-JR/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=PyFlat-JR/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Hold to speed up",
+     "description": "Adds a YouTube-like gesture: hold the video to temporarily play it faster, drag down to keep the speed.",
+     "default": true,
+     "options": [
+      {
+       "key": "speed",
+       "title": "Speed",
+       "description": "Playback speed while holding the video.",
+       "required": true,
+       "type": "float (Kotlin reflection is not available)",
+       "default": 2,
+       "values": null
+      },
+      {
+       "key": "holdDelay",
+       "title": "Hold delay",
+       "description": "Milliseconds the video must be held before it speeds up.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 400,
+       "values": null
+      },
+      {
+       "key": "lockEnabled",
+       "title": "Drag down to lock the speed",
+       "description": "While holding, drag down to keep the speed after lifting the finger. Hold again or tap the lock badge to unlock.",
+       "required": true,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "de.swr.avp.ard@any (experimental)",
+      "de.swr.avp.ard@12.6.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

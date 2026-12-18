@@ -1,0 +1,26 @@
+{
+ "package": "com.openwith.app",
+ "name": "Open with",
+ "bundles": [
+  {
+   "repo": "Mlkem/Morphe",
+   "url": "https://github.com/Mlkem/Morphe",
+   "stars": 5,
+   "updated": "2026-12-16",
+   "author": "Mlkem",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Mlkem/Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mlkem/Morphe",
+   "patches": [
+    {
+     "name": "Enable Pro file-type handling",
+     "description": "Open with 1.2.1 (11) and 1.4 (20) local test: enables the shared Pro flag used by file-type settings and routing, and removes the two Play installation licence startup calls for a re-signed build. Phone testing pending.",
+     "versions": [
+      "com.openwith.app@1.2.1 (experimental)",
+      "com.openwith.app@1.4 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

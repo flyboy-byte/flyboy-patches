@@ -1,0 +1,241 @@
+{
+ "package": "com.lidl.eci.lidlplus",
+ "name": "Lidl Plus",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 27,
+   "updated": "2026-12-10",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps. ⚠️ ONLY patches - no proprietary code or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Auto claim coupons",
+     "description": "Activates every coupon that needs no article choice as soon as the coupon list loads. Each activation is the app's own \"Activate\" action, and refusals stay silent.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Block telemetry",
+     "description": "Blocks Firebase Analytics, Crashlytics and Performance, AppsFlyer, Adjust, Marketing Cloud analytics, the app's own event tracker (including the one used by the React Native screens) and the digital leaflet activity reports.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Custom Google Maps key",
+     "description": "Replaces the app's Google Maps API key. The original key is locked to the developer's signing certificate, so maps stay grey in a re-signed app. Use a key you own that allows the app's package name and the SHA-1 of the key the patched app is signed with.",
+     "options": [
+      {
+       "key": "mapApiKey",
+       "title": "Google Maps API key",
+       "description": "A Maps SDK for Android key, starting with AIza.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24",
+      "pl.inpost.inmobile@4.23.1",
+      "pl.inpost.inmobile@4.24.0",
+      "pl.inpost.inmobile@4.25.0",
+      "pl.zabka.apb2c@4.50.0",
+      "pl.zabka.apb2c@4.51.2",
+      "pl.zabka.apb2c@4.52.1"
+     ]
+    },
+    {
+     "name": "Dark mode",
+     "description": "Makes Lidl Plus follow the system dark theme. Android's Force Dark darkens the window, native and React Native screens, and the Compose screens are recoloured through their paints. The loyalty card and code screens stay light so their QR codes keep scanning, and the launch screen turns dark.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide home shortcuts",
+     "description": "Removes the round shortcut bubbles at the top of the home screen (WorldOfNeeds), the product catalog categories (productCatalog) and the small blue business model chips under the store header (businessModels).",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide info cards",
+     "description": "Removes the dismissible info cards (tipcards) from the home screen, such as the verify data, notifications and location prompts.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide leaflets",
+     "description": "Removes the leaflet (brochures and digital leaflet) carousels from the home screen.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide offers and promotions",
+     "description": "Removes the offers and promotions carousels from the home screen. The Coupons tab is unchanged.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide online shop cards",
+     "description": "Removes every online shop card from the home screen: the shop teaser, search, campaign and Deal of the Day variants (onlineshop1cx*).",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide online shop tab",
+     "description": "Removes the link to the online shop from the bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide product carousels",
+     "description": "Removes the featured products, recommended products and product catalog starting page modules from the home screen.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide product of the day",
+     "description": "Removes the online shop Deal of the Day card from the home screen.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide promo banners and messages",
+     "description": "Removes Lidl's promo banners, video banners and the home message from the home screen.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide recipes and inspirations",
+     "description": "Removes the recipes carousel and the product showcase (inspiration) carousels from the home screen.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide sponsored ads",
+     "description": "Removes the sponsored brand deal slots (brandDeals_slot_a and brandDeals_slot_b) from the home screen. Their ad requests and view tracking are never made.",
+     "default": true,
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    },
+    {
+     "name": "Hide store header",
+     "description": "Removes the usual store header (store name, opening hours and store picker) from the home screen.",
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,836 @@
+{
+ "package": "com.andrewshu.android.reddit",
+ "name": "rif is fun",
+ "bundles": [
+  {
+   "repo": "wchill/patcheddit",
+   "url": "https://github.com/wchill/patcheddit",
+   "stars": 885,
+   "updated": "2026-12-17",
+   "author": "wchill",
+   "description": "Morphe patches for reddit apps",
+   "changelogUrl": "https://raw.githubusercontent.com/wchill/patcheddit/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=wchill/patcheddit",
+   "patches": [
+    {
+     "name": "Block ads",
+     "description": "Prevents native ad slots and feed, banner, and image-album ad loading.",
+     "default": true,
+     "category": "Ads & tracking",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Explain Reddit blocks",
+     "description": "Explains recognized signed-in feed blocks without changing requests or other API errors.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fake reddit premium",
+     "description": "Allows using pro features without ads.",
+     "default": true,
+     "category": "Ads & tracking",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix Redgifs API",
+     "description": "Restores native Redgifs playback and handles unavailable videos.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix broken markdown links",
+     "description": "Repairs malformed user and subreddit links while preserving code and ordinary links.",
+     "default": true,
+     "category": "Links",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix comment video links",
+     "description": "Restores native playback of Reddit videos embedded in comments.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix embedded YouTube playback",
+     "description": "Updates the in-app YouTube player without changing your external link settings.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix escaped URLs",
+     "description": "Fixes URLs broken by backslash-escaped punctuation in Reddit posts and comments.",
+     "default": true,
+     "category": "Links",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix history import",
+     "description": "Adds missing visits from backups without replacing existing browsing history.",
+     "default": true,
+     "category": "Advanced",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix random subreddit",
+     "description": "Restores Random using Reddit search or the optional RedditRand service.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Inline media",
+     "description": "Shows images, albums, animated images, and videos in comments and text posts.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Log exceptions",
+     "description": "Logs reported errors and fatal crashes, viewable in Morphe settings.",
+     "default": true,
+     "category": "Diagnostics",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Permanently disable NSFW",
+     "description": "Adds an NSFW lock that cannot be turned off in app settings. Does not activate it automatically.",
+     "category": "Content filtering",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Post to profile",
+     "description": "Adds account-aware profile destinations to Submit and the own-profile menu.",
+     "default": true,
+     "category": "Comments & posting",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Prefer high refresh rate",
+     "description": "Requests a high display refresh rate on adaptive-refresh devices.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "RIF Morphe settings",
+     "description": "Adds a Morphe settings menu for included patches, with exception and fatal crash log viewers.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Reddit API fixes",
+     "description": "Restores Reddit API access and login with the fixes required by this app.",
+     "default": true,
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Leave empty to use the RedReader 1.27 default. Custom values must contain exactly 22 letters, digits, underscores or hyphens.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.27",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Restores saved OAuth options from before 2.3.0. Includes Reddit API fixes. Launch the updated app once to save these values in its API settings before deselecting this patch.",
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Leave empty to use the RedReader 1.27 default. Custom values must contain exactly 22 letters, digits, underscores or hyphens.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.27",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Universal content filtering",
+     "description": "Adds configurable local filters for posts and comment branches.",
+     "default": true,
+     "category": "Content filtering",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Use public imgur API",
+     "description": "Fixes Imgur album and gallery loading, thumbnails, and links with titles.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "brealorg/breal-morphe-patches",
+   "url": "https://github.com/brealorg/breal-morphe-patches",
+   "stars": 107,
+   "updated": "2026-10-24",
+   "author": "brealorg",
+   "description": "Archived. Unofficial Morphe patch bundle (Boost frozen at 1.12.12). Boost is officially back: github.com/rubenmayayo/boost-for-reddit",
+   "changelogUrl": "https://raw.githubusercontent.com/brealorg/breal-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=brealorg/breal-morphe-patches",
+   "patches": [
+    {
+     "name": "Fake reddit premium",
+     "description": "Allows using pro features without ads.",
+     "default": true,
+     "category": "Ads & tracking",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Modify login WebView",
+     "description": "Adjusts the Reddit login page to prevent sign-in problems.",
+     "default": true,
+     "category": "Login & API",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Restores functionality of the app by using custom client ID.",
+     "default": true,
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Refer to Patcheddit documentation for more information on what to put here.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.25.1",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Use public imgur API",
+     "description": "Fixes Imgur albums not loading.",
+     "default": true,
+     "category": "Login & API",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MojiRS/morphe-rif-patches",
+   "url": "https://github.com/MojiRS/morphe-rif-patches",
+   "stars": 6,
+   "updated": "2026-12-02",
+   "author": "MojiRS",
+   "description": "Custom Morphe patch bundle for rif is fun (Reddit is Fun)",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=MojiRS/morphe-rif-patches",
+   "patches": [
+    {
+     "name": "Explain processing videos",
+     "description": "Says when a Reddit video is still processing instead of showing an error.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix random subreddit",
+     "description": "Adds an optional randnsfw row to the sidebar (off by default). Patcheddit fixes r/random and r/randnsfw.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Hide blocked mod comments",
+     "description": "Adds a setting to hide mod comments from blocked users (off by default).",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Inline comment images",
+     "description": "Shows tables in comments and text posts inline. Patcheddit covers other types of inline media.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Keep reply box above keyboard",
+     "description": "Keeps the reply box unobscured above the keyboard.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Reddit image hosting",
+     "description": "Allows uploading media in posts and comments directly to Reddit for hosting. Replaces rif's broken imgur hosting.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Repair broken gallery images",
+     "description": "Shows galleries that still fail to load because some of their images can't be found (e.g. deleted), by leaving those images out.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "edbfi/apk-patches",
+   "url": "https://github.com/edbfi/apk-patches",
+   "stars": 2,
+   "updated": "2026-12-05",
+   "author": "edbfi",
+   "description": "Patches for Morphe + Revanced Patcher",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=edbfi/apk-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes ads and the ad consent form, and keeps the ad SDKs from starting.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Enable golden platinum",
+     "description": "Enables the golden platinum features that work without rif's servers, hides those that need them, and makes the ads setting switch only ads.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix /s/ links",
+     "description": "Opens Reddit share links (/s/) as the post they point to, from the app and from other apps.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix Imgur",
+     "description": "Fixes Imgur albums and album thumbnails failing to load, and links with a title in them.",
+     "default": true,
+     "options": [
+      {
+       "key": "Imgur client ID",
+       "title": null,
+       "description": "The Imgur API client ID to load albums with. The default is the app's own.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "4d7e2f74f1a519c",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix Redgifs",
+     "description": "Fixes Redgifs videos not loading.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix YouTube player",
+     "description": "Fixes the built-in YouTube player, which showed a black screen and error code 0.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix galleries",
+     "description": "Fixes Reddit galleries and inline Reddit videos failing to load, including gallery images Reddit marks as failed.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix load more comments",
+     "description": "Fixes \"load more comments\" not loading further comments.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix markdown links",
+     "description": "Shows markdown links that Reddit leaves as raw text, such as links to u/name, as links.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix media links",
+     "description": "Opens reddit.com/media links as the Reddit-hosted image they wrap.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Keep typed text in view",
+     "description": "Keeps the line being typed in view when writing a long reply.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Restores login and browsing by using another app's Reddit OAuth client.",
+     "default": true,
+     "options": [
+      {
+       "key": "OAuth client ID",
+       "title": null,
+       "description": "The Reddit OAuth client ID of an installed app. The default is RedReader's. Change the redirect URI and User-Agent with it.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "yH0aTnJEt6qUgGn835B4vg",
+       "values": null
+      },
+      {
+       "key": "Redirect URI",
+       "title": null,
+       "description": "The redirect URI registered for the client ID, without characters that need URL encoding.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "User-Agent",
+       "title": null,
+       "description": "The User-Agent sent to Reddit: that of the app the client ID belongs to.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "org.quantumbadger.redreader/1.27",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nullfieldloop/rifpatch",
+   "url": "https://github.com/nullfieldloop/rifpatch",
+   "stars": 2,
+   "updated": "2026-12-10",
+   "author": "nullfieldloop",
+   "description": "Morphe patch bundle for RIF is fun 5.6.22",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=nullfieldloop/rifpatch",
+   "patches": [
+    {
+     "name": "Anonymous browsing",
+     "description": "Adds an Anonymous browsing toggle (browses without your account, cookies, or local history) and a Search subreddits option with an NSFW toggle under Search posts in the 3-dots menu.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Block ads",
+     "description": "Prevents native ad slots and feed, banner, and image-album ad loading.",
+     "default": true,
+     "category": "Ads & tracking",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Changes the app name and optionally the package name for side-by-side installation.",
+     "options": [
+      {
+       "key": "app-name",
+       "title": "App name",
+       "description": "Choose 'RIF Patched', keep the original 'rif is fun', or enter a custom name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "RIF Patched",
+       "values": {
+        "RIF Patched": "RIF Patched",
+        "Keep original (rif is fun)": "rif is fun"
+       }
+      },
+      {
+       "key": "package-name",
+       "title": "Package name",
+       "description": "Set a custom package name to install side-by-side, or leave empty to update the existing app in place.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "com.andrewshu.android.reddit.patched",
+       "values": {
+        "Side-by-side (com.andrewshu.android.reddit.patched)": "com.andrewshu.android.reddit.patched",
+        "Keep original (update in place)": ""
+       }
+      }
+     ],
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Explain Reddit blocks",
+     "description": "Explains recognized signed-in feed blocks without changing requests or other API errors.",
+     "default": true,
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fake reddit premium",
+     "description": "Allows using pro features without ads.",
+     "default": true,
+     "category": "Ads & tracking",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix Redgifs API",
+     "description": "Restores native Redgifs playback and handles unavailable videos.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix broken markdown links",
+     "description": "Repairs malformed user and subreddit links while preserving code and ordinary links.",
+     "default": true,
+     "category": "Links",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix comment video links",
+     "description": "Restores native playback of Reddit videos embedded in comments.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix embedded YouTube playback",
+     "description": "Updates the in-app YouTube player without changing your external link settings.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix escaped URLs",
+     "description": "Fixes URLs broken by backslash-escaped punctuation in Reddit posts and comments.",
+     "default": true,
+     "category": "Links",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix history import",
+     "description": "Adds missing visits from backups without replacing existing browsing history.",
+     "default": true,
+     "category": "Advanced",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Fix random subreddit",
+     "description": "Restores Random using Reddit search or the optional RedditRand service.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Inline media",
+     "description": "Shows images, albums, animated images, and videos in comments and text posts.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Log exceptions",
+     "description": "Logs reported errors and fatal crashes, viewable in Morphe settings.",
+     "default": true,
+     "category": "Diagnostics",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Permanently disable NSFW",
+     "description": "Adds an NSFW lock that cannot be turned off in app settings. Does not activate it automatically.",
+     "category": "Content filtering",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Post to profile",
+     "description": "Adds account-aware profile destinations to Submit and the own-profile menu.",
+     "default": true,
+     "category": "Comments & posting",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Prefer high refresh rate",
+     "description": "Requests a high display refresh rate on adaptive-refresh devices.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "RIF Morphe settings",
+     "description": "Adds a Morphe settings menu for included patches, with exception and fatal crash log viewers.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Reddit API fixes",
+     "description": "Restores Reddit API access and login with the fixes required by this app.",
+     "default": true,
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Leave empty to use the RedReader 1.27 default. Custom values must contain exactly 22 letters, digits, underscores or hyphens.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.27",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Restores saved OAuth options from before 2.3.0. Includes Reddit API fixes. Launch the updated app once to save these values in its API settings before deselecting this patch.",
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Leave empty to use the RedReader 1.27 default. Custom values must contain exactly 22 letters, digits, underscores or hyphens.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.27",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Universal content filtering",
+     "description": "Adds configurable local filters for posts and comment branches.",
+     "default": true,
+     "category": "Content filtering",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    },
+    {
+     "name": "Use public imgur API",
+     "description": "Fixes Imgur album and gallery loading, thumbnails, and links with titles.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.andrewshu.android.reddit@5.6.22"
+     ]
+    }
+   ]
+  }
+ ]
+}

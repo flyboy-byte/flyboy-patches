@@ -1,0 +1,44 @@
+{
+ "package": "com.nianticlabs.pokemongo",
+ "name": "Pokémon GO",
+ "bundles": [
+  {
+   "repo": "belalsalah74/pogo-2",
+   "url": "https://github.com/belalsalah74/pogo-2",
+   "stars": 3,
+   "updated": "2026-10-20",
+   "author": "belalsalah74",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/belalsalah74/pogo-2/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=belalsalah74/pogo-2",
+   "patches": [
+    {
+     "name": "Enhanced throw",
+     "description": "Installs the experimental native research loader for Pokémon GO 0.433.1 / 0.431.0 arm64-v8a.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.pokemongo@0.433.1",
+      "com.nianticlabs.pokemongo@0.431.0"
+     ]
+    },
+    {
+     "name": "Google web sign-in",
+     "description": "Replaces Google Play Services sign-in with a browser-based Google login so Google accounts work in re-signed builds. Pokémon GO 0.433.1 / 0.431.0.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.pokemongo@0.433.1",
+      "com.nianticlabs.pokemongo@0.431.0"
+     ]
+    },
+    {
+     "name": "Spoof signature (ROM support)",
+     "description": "Adds FAKE_PACKAGE_SIGNATURE and fake-signature metadata with Niantic's original certificate for ROMs/microG setups that support signature spoofing. Pokémon GO 0.431.0.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.pokemongo@0.431.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

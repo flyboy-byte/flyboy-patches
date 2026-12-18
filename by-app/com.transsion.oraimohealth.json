@@ -1,0 +1,50 @@
+{
+ "package": "com.transsion.oraimohealth",
+ "name": "oraimo health",
+ "bundles": [
+  {
+   "repo": "benzophury/oraimo-health-morphe-patches",
+   "url": "https://github.com/benzophury/oraimo-health-morphe-patches",
+   "stars": 4,
+   "updated": "2026-12-10",
+   "author": "benzophury",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/benzophury/oraimo-health-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=benzophury/oraimo-health-morphe-patches",
+   "patches": [
+    {
+     "name": "DNS Hardcoding",
+     "description": "Hardcodes DNS lookup in OkHttp to fail locally with UnknownHostException, preventing any remote DNS or HTTP traffic.",
+     "default": true,
+     "versions": [
+      "com.transsion.oraimohealth@2.1.0"
+     ]
+    },
+    {
+     "name": "Instant Launch",
+     "description": "Removes the splash screen countdown timer (0 sec wait) for instant application startup.",
+     "default": true,
+     "versions": [
+      "com.transsion.oraimohealth@2.1.0"
+     ]
+    },
+    {
+     "name": "Manifest Debloat",
+     "description": "Prunes background telemetry upload services, aggressive keepalive daemons, and cloud activities from AndroidManifest.xml.",
+     "default": true,
+     "versions": [
+      "com.transsion.oraimohealth@2.1.0"
+     ]
+    },
+    {
+     "name": "Offline Network Mode",
+     "description": "Forces network utilities to report disconnected and disables network change listeners.",
+     "default": true,
+     "versions": [
+      "com.transsion.oraimohealth@2.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

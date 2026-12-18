@@ -1,0 +1,66 @@
+{
+ "package": "be.persgroep.android.news.mobilevk",
+ "name": "Volkskrant",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Android Auto nieuws",
+     "description": "Makes Nieuws the primary Android Auto tab with publisher-supplied spoken audio. Selecting a headline starts the ordered feed at that article, with Previous, Next and Up next through the existing car player. Premium audio keeps its entitlement.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilevk@7.53.1"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Suppresses native analytics collectors and queued uploads, advertising identifiers, ContentSquare/Heap WebView instrumentation and known web collector requests while preserving content, account and push.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilevk@7.53.1"
+     ]
+    },
+    {
+     "name": "Hide Premium banner",
+     "description": "Suppresses marketing templates, sticky purchase prompts and premium label presentation, retaining manual account navigation.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilevk@7.53.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Suppresses native ad requests, header bidding, video prerolls, body ad DTOs and exact article newsletter promotions; filters known web advertising resources.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilevk@7.53.1"
+     ]
+    },
+    {
+     "name": "Read full articles",
+     "description": "Renders all editorial body components received from the article API using the normal successful empty marketing-template result, without changing account or purchase entitlements.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilevk@7.53.1"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Completes automatic consent refresh without opening the advertising choice screen or writing acceptance; automatically finishes first-launch login, welcome and notification setup with fresh subscriptions off; manual privacy, account and notification settings remain available.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilevk@7.53.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

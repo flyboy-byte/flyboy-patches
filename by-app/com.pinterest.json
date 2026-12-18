@@ -1,0 +1,1047 @@
+{
+ "package": "com.pinterest",
+ "name": "Pinterest",
+ "bundles": [
+  {
+   "repo": "browzomje/browzomje-patches",
+   "url": "https://github.com/browzomje/browzomje-patches",
+   "stars": 90,
+   "updated": "2026-12-09",
+   "author": "browzomje",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/browzomje/browzomje-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=browzomje/browzomje-patches",
+   "patches": [
+    {
+     "name": "Choose startup tab",
+     "description": "Choose Home, Search or Saved for fresh launcher starts. Keeps deep links, notifications and restored sessions unchanged. Configure in Morphe settings.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Copy direct link",
+     "description": "Adds a \"Copy direct link\" option to the pin menu, copying the direct CDN media link instead of the Pinterest web link.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Disable AppsFlyer tracking",
+     "description": "Neutralises the AppsFlyer attribution SDK, so no install, event or uninstall data leaves the device.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Disable Google Engage",
+     "description": "Stops Pinterest publishing your content to Google (Discover, Assistant, Play Store).",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Disable Google Engage worker",
+     "description": "Blocks the periodic Google Engage job, the other way content reaches Google.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Removes sponsored pins from the home, search, related and board feeds. Also carries the \"Hide product pins\" and \"Hide board modules in search\" filters, the default-on \"Hide sponsored search terms\" filter, and the opt-in \"Hide video pins\" filter and the default-on \"Hide AI-labeled Pins\" filter, all switchable from the Morphe settings screen.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Disable email confirmation dialog",
+     "description": "Closes the \"confirm your email\" modal, and similar ones, when enabled in Morphe settings.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Disable third-party trackers",
+     "description": "Turns off the embedded advertising and telemetry SDKs (AdMob, Bugsnag, Firebase, Privacy Sandbox) and strips the Advertising ID permission. This patch leaves Firebase Messaging enabled.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Download board",
+     "description": "Adds an option to the board's \"…\" menu to bulk download the images and videos of the loaded pins.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Download images in highest available quality",
+     "description": "Checks for an original image before downloading, with automatic fallback to the largest available app variant.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Download pin from long press",
+     "description": "Adds a download action to the long-press pin menu, including the list layout on Pinterest 14.45.0.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Download video",
+     "description": "Adds a \"Download video\" option to the pin menu, saving the clip to the Downloads folder.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Filter pin menu actions",
+     "description": "Hides selected native pin menu actions by their localized labels, one per line.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "GmsCore support for Pinterest",
+     "description": "Enables Google sign-in and push registration through microG-RE when available. Email sign-in remains available.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Hide Create nav button",
+     "description": "Hides the \"+\" (create Pin) navigation button, when enabled in Morphe settings.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Hide Notifications nav button",
+     "description": "Hides the notifications navigation button, when enabled in Morphe settings.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Hide Search nav button",
+     "description": "Hides the search navigation button, when enabled in Morphe settings.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Hide ad views",
+     "description": "Collapses Pinterest's ad-only views, so no ad chrome is drawn even if the app builds one. Follows the \"Disable ads\" switch.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Hide comments",
+     "description": "Hides the pin comments section, the comment preview and the comments button, when the matching Morphe setting is enabled.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Hide greeting header buttons",
+     "description": "Hides the create and inbox buttons in the home feed header, when the matching Morphe settings are enabled.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Hide repeat Save in saved pin menus",
+     "description": "Hides Save on long press for pins already on a board you own or collaborate on when viewing saved pins. Open the pin to save it to another board.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Hide save for later tooltip",
+     "description": "Always hides the save-for-later education popup without disabling the Save button.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Hide screenshot share menu",
+     "description": "Removes the panel Pinterest opens after a screenshot, and stops it watching for screenshots where possible.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Hide search history",
+     "description": "Hides the \"Recent searches\" section on the search screen and below the search bar. Pinterest still logs searches server-side.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Keep Home feed",
+     "description": "Keeps the Home feed when returning to Home instead of refreshing automatically. Pull-to-refresh remains available. Off by default and in the recommended preset; enable it in Morphe settings.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Morphe runtime names",
+     "description": "Resolves the class Pinterest builds its toasts with, so Morphe's messages look like the app's own.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Morphe settings entry",
+     "description": "Adds the \"Morphe\" item to the Account Settings list to open the toggle screen.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Morphe settings screen (label)",
+     "description": "Renames the reused string resource for the \"Morphe\" entry in Settings, across all languages.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Morphe settings screen (manifest)",
+     "description": "Registers the Morphe settings Activity in the manifest, with an intent-filter for the morphe:// scheme.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Neutralize advertising ID",
+     "description": "Returns an empty Google Advertising ID and forces \"limit ad tracking\", without crashing the app.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Open links in the default browser",
+     "description": "Opens links in the phone's default browser instead of Pinterest's in-app browser, when the matching Morphe setting is enabled.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Quick save to profile",
+     "description": "Tap Save to add or remove a Pin from your profile. Press and hold Save on an open Pin to choose a board.",
+     "versions": [
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Repair Firebase registration",
+     "description": "Uses the original Pinterest certificate fingerprint in Firebase Installations requests to help a re-signed app register for push notifications.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Sanitize copied links",
+     "description": "Turns the pin.it link that \"Copy link\" copies, whose slug identifies who shared it, into the plain pin link. Switchable from Morphe settings.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Sanitize shared links",
+     "description": "Strips tracking parameters from the link on the Android share sheet and resolves pin.it short links to the plain pin link. Switchable from Morphe settings.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Set pin as wallpaper",
+     "description": "Adds a \"Set as wallpaper\" option to the pin menu, which downloads the image and sets it as the device wallpaper.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Show Create in the bottom bar",
+     "description": "Moves Pinterest's Create button from the Home header to the bottom navigation.",
+     "versions": [
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Show Messages in the bottom bar",
+     "description": "Moves Pinterest's Inbox from the Home header to the bottom navigation.",
+     "versions": [
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Show image download button",
+     "description": "Adds an image download action before Save, with a separate row when space is limited.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Show pin image information",
+     "description": "Shows optional image dimensions and format below the image or instead of like/comment actions.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Use the system share sheet",
+     "description": "Opens the Android system share sheet instead of Pinterest's in-app share sheet, when the matching Morphe setting is enabled.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "SouBryan/pinterest-morphed",
+   "url": "https://github.com/SouBryan/pinterest-morphed",
+   "stars": 43,
+   "updated": "2026-08-09",
+   "author": "SouBryan",
+   "description": "Morphe patches for Pinterest — removes ads, ad SDKs, trackers and analytics for a clean, distraction-free feed.",
+   "changelogUrl": "https://raw.githubusercontent.com/SouBryan/pinterest-morphed/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=SouBryan/pinterest-morphed",
+   "patches": [
+    {
+     "name": "Disable Android Privacy Sandbox Ad Services",
+     "description": "Removes the AD_SERVICES_CONFIG property so Android Privacy Sandbox ad APIs (Topics, Attribution Reporting, Custom Audiences) are not opted into.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Disable AppsFlyer tracking",
+     "description": "Neutralises the AppsFlyer attribution / tracking SDK. init() becomes a no-op and isStopped() always returns true, so no events, installs, uninstalls or attribution data are transmitted.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Disable Bugsnag crash tracking",
+     "description": "Removes the Bugsnag API key metadata so the crash reporting SDK cannot initialize or upload telemetry.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Disable Firebase services",
+     "description": "Adds the officially documented Firebase off-switches (`firebase_analytics_collection_deactivated`, `firebase_crashlytics_collection_enabled=false`, `firebase_performance_collection_deactivated`, `google_analytics_adid_collection_enabled=false`) so the Firebase Analytics, Crashlytics and Performance SDKs go dormant.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Disable Google Ads SDK",
+     "description": "Removes the Google Mobile Ads (AdMob) initialization metadata so the SDK never starts.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Disable Google Engage integration",
+     "description": "Removes the Google Engage broadcast receiver so Pinterest cannot publish content recommendations back to Google (Discover, Assistant, Play Store, etc.).",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Disable Google Engage worker",
+     "description": "Rewrites GoogleEngageWorker.createWork() to return null so WorkManager fails the periodic job and no content recommendations are ever published to Google.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Hide ad views",
+     "description": "Collapses Pinterest's ad-specific views (TextAdView, promoted closeup action bars, board sponsor headers, …) to zero-size on construction, so ad chrome never draws even if the feed adapter tries to render one.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Hide promoted pins",
+     "description": "Neutralises every ad-indicator field on the Pinterest pin/story models (is_promoted, promoted_is_*, is_native, ad_data, ...) so Promoted Pins, shopping-carousel ads, native-content ads and click-out CTAs are never rendered or fired.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Opt out of Google Analytics",
+     "description": "Sets the default Google Analytics consent flags to false so the Firebase Measurement SDK does not collect analytics, ad data or personalization signals.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Remove Advertising ID permission",
+     "description": "Strips the com.google.android.gms.permission.AD_ID permission so any residual SDK cannot read the device's Google Advertising ID.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Restore Google login (signature spoofing)",
+     "description": "Experimental, off by default. Adds the signature-spoof metadata read by microG-RE and by the XSpoofSignatures LSPosed module, so \"Continue with Google\" may work on devices with a working signature-spoofing setup. Not confirmed working end-to-end; no-op without such a setup.",
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Sanitize copied links",
+     "description": "Resolves Pinterest short URLs (pin.it/…, pinterest.com/url_shortener/…) to their canonical pin URL before they are placed on the system clipboard, so \"Copy link\" no longer produces a fingerprinted short link.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    },
+    {
+     "name": "Sanitize sharing links",
+     "description": "Strips UTM and click-ID tracking parameters from the URL the app puts on the Android share sheet, so friends receive clean pin links.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.30.0",
+      "com.pinterest@14.29.0",
+      "com.pinterest@14.28.0",
+      "com.pinterest@14.27.0",
+      "com.pinterest@14.26.0",
+      "com.pinterest@14.25.0",
+      "com.pinterest@14.24.0",
+      "com.pinterest@14.23.0",
+      "com.pinterest@14.22.0",
+      "com.pinterest@14.21.0",
+      "com.pinterest@14.20.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 38,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Ad-free feed (remove promoted Pins)",
+     "description": "Removes promoted/sponsored Pins from every feed, search result, and board list during deserialization, so they never render. Organic pinning, boards and saving are unaffected.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.41.0"
+     ]
+    },
+    {
+     "name": "Block analytics and data collection",
+     "description": "No-ops Firebase screen/event tracking and AppsFlyer attribution + event logging (concrete SDK entry points, verified in 14.41.0). Push notifications keep working; Pinterest features are untouched.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.41.0"
+     ]
+    },
+    {
+     "name": "Enable media downloads",
+     "description": "Enables the pin-level image download eligibility flag. Use the separate experimental video download patch for supported video Pins.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.41.0"
+     ]
+    },
+    {
+     "name": "Enable video download",
+     "description": "Experimental: enables the download row on video Pins and saves an available MP4. Streaming-only or unavailable videos are reported instead of saved as images.",
+     "versions": [
+      "com.pinterest@14.41.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Block usage tracking",
+     "description": "Stops the app from sending your activity to Firebase and AppsFlyer.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.40.0",
+      "com.pinterest@14.41.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Delete button in pin menu",
+     "description": "Adds a delete button to the menu that opens when you press and hold your saved pin. On older app versions it takes the place of the WhatsApp button.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.40.0",
+      "com.pinterest@14.41.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Glass navigation bar",
+     "description": "Gives the bottom navigation buttons a frosted glass look.",
+     "default": true,
+     "options": [
+      {
+       "key": "glassStyle",
+       "title": "Glass style",
+       "description": "Separate buttons: glass on each navigation button. Single pill: one glass pill behind all buttons.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "separate",
+       "values": {
+        "Separate buttons": "separate",
+        "Single pill": "pill"
+       }
+      }
+     ],
+     "versions": [
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    },
+    {
+     "name": "Remove promoted pins",
+     "description": "Removes ads from your feed, search results and boards.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0",
+      "com.pinterest@14.40.0",
+      "com.pinterest@14.41.0",
+      "com.pinterest@14.44.0",
+      "com.pinterest@14.45.0",
+      "com.pinterest@14.46.0",
+      "com.pinterest@14.47.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Mubelotix/my-morphe-patches",
+   "url": "https://github.com/Mubelotix/my-morphe-patches",
+   "stars": 11,
+   "updated": "2026-10-02",
+   "author": "Mubelotix",
+   "description": "Some android app patches I made",
+   "changelogUrl": "https://raw.githubusercontent.com/Mubelotix/my-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mubelotix/my-morphe-patches",
+   "patches": [
+    {
+     "name": "Remove GMA ads",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.23.0"
+     ]
+    },
+    {
+     "name": "Remove promoted content",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.23.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "archivesteak/Quest",
+   "url": "https://github.com/archivesteak/Quest",
+   "stars": 8,
+   "updated": "2026-10-14",
+   "author": "archivesteak",
+   "description": "Morphe patches for Pinterest and Gboard",
+   "changelogUrl": "https://raw.githubusercontent.com/archivesteak/Quest/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=archivesteak/Quest",
+   "patches": [
+    {
+     "name": "Copy image",
+     "description": "Adds \"Copy image\" below \"Download image\" in the Pin menu.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0"
+     ]
+    },
+    {
+     "name": "Customize long-press menu",
+     "description": "Adds Download and Copy image to the menu shown when holding a Pin, and settings to choose which items the menu shows.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0"
+     ]
+    },
+    {
+     "name": "Enable image download",
+     "description": "Restores the \"Download image\" option in the Pin menu and share sheet.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0"
+     ]
+    },
+    {
+     "name": "Enable video download",
+     "description": "Adds \"Download image\" to the menu of video Pins and saves the video in the best available quality.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0"
+     ]
+    },
+    {
+     "name": "Share image with Android",
+     "description": "Adds an option to share the image of a Pin with Android's share sheet, instead of the app's share menu.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0"
+     ]
+    },
+    {
+     "name": "Show date posted",
+     "description": "Adds an option to show the date a Pin was posted, above its creator.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.39.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sabopura/sabopura-morphe-patches",
+   "url": "https://github.com/sabopura/sabopura-morphe-patches",
+   "stars": 8,
+   "updated": "2026-11-28",
+   "author": "sabopura",
+   "description": "Patches for use with Morphe: danmaku comments for YouTube and Twitch, Twitch chat and player enhancements, and cleanup for Reddit, SmartNews, Pinterest, pixiv, Google News and Sankaku.",
+   "changelogUrl": "https://raw.githubusercontent.com/sabopura/sabopura-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabopura/sabopura-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Bugsnag Telemetry",
+     "description": "Makes the Bugsnag SDK discard every error and session report.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0"
+     ]
+    },
+    {
+     "name": "Disable General Telemetry",
+     "description": "Skips Pinterest's analytics, attribution, ads measurement and tracking startup tasks.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0"
+     ]
+    },
+    {
+     "name": "Remove Promoted Pins",
+     "description": "Makes every pin report itself as not promoted and not an active ad, which disables Pinterest's ad handling for pins.",
+     "default": true,
+     "versions": [
+      "com.pinterest@14.43.0",
+      "com.pinterest@14.44.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

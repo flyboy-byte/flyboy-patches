@@ -1,0 +1,34 @@
+{
+ "package": "net.sjava.officereader",
+ "name": "Office Reader",
+ "bundles": [
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 18,
+   "updated": "2026-12-16",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "AMOLED theme",
+     "description": "Makes dark mode pure black for AMOLED screens, including the status and navigation bars.",
+     "default": true,
+     "versions": [
+      "net.sjava.officereader@5.0.6"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium and removes Family-apps promos from the About screens.",
+     "default": true,
+     "versions": [
+      "net.sjava.officereader@5.0.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

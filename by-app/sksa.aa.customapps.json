@@ -1,0 +1,34 @@
+{
+ "package": "sksa.aa.customapps",
+ "name": "AAAD",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "AAAD Premium",
+     "description": "Unlocks AAAD Pro subscription features by bypassing Stripe and Firebase subscription checks.",
+     "default": true,
+     "versions": [
+      "sksa.aa.customapps@2.8.5"
+     ]
+    },
+    {
+     "name": "AAAD Security Bypass",
+     "description": "Disables AAAD's anti-tamper, anti-debug, and integrity checks to allow running on patched installations.",
+     "default": true,
+     "versions": [
+      "sksa.aa.customapps@2.8.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

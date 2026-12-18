@@ -1,0 +1,39 @@
+{
+ "package": "cn.xender",
+ "name": "Xender",
+ "bundles": [
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 9,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Clean main UI",
+     "description": "Hides the bottom navigation bar, the top-right guide icon, and the Rate/Help/About drawer items, keeps the connect/create/join buttons on top, and stops them from being auto-hidden.",
+     "versions": [
+      "cn.xender@18.8.0.prime"
+     ]
+    },
+    {
+     "name": "Skip splash screen",
+     "description": "Jumps straight to the main activity from the splash screen, skipping the splash animation entirely.",
+     "versions": [
+      "cn.xender@18.8.0.prime"
+     ]
+    },
+    {
+     "name": "Speed up splash screen",
+     "description": "Enters the main activity directly after the splash screen.",
+     "versions": [
+      "cn.xender@18.8.0.prime"
+     ]
+    }
+   ]
+  }
+ ]
+}

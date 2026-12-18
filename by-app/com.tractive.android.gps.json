@@ -1,0 +1,33 @@
+{
+ "package": "com.tractive.android.gps",
+ "name": "Tractive",
+ "bundles": [
+  {
+   "repo": "Parideboy/macrofactor-patches",
+   "url": "https://github.com/Parideboy/macrofactor-patches",
+   "stars": 4,
+   "updated": "2026-12-17",
+   "author": "Parideboy",
+   "description": "Morphe patch bundle: Tovo Pro unlock with device-computed Statistiche, MacroFactor, MacroFactor Workouts, Hevy, Targapp",
+   "changelogUrl": "https://raw.githubusercontent.com/Parideboy/macrofactor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Parideboy/macrofactor-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Stops PairIP's licensing wrap from checking the APK signature, so a patched (re-signed) build keeps running instead of shutting itself down.",
+     "versions": [
+      "com.tractive.android.gps@26.50.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks the Tractive Premium surfaces computed on the device (Pro badge, paywall bypass, history, fence, radar and activity screens) by reporting the stored subscription as ACTIVE on the PREMIUM plan. Features Tractive serves only to subscribed accounts from its backend can still stay locked.",
+     "default": true,
+     "versions": [
+      "com.tractive.android.gps@26.50.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "package": "easy.sudoku.puzzle.solver.free",
+ "name": "Easy Sudoku",
+ "bundles": [
+  {
+   "repo": "browzomje/browzomje-patches",
+   "url": "https://github.com/browzomje/browzomje-patches",
+   "stars": 90,
+   "updated": "2026-12-09",
+   "author": "browzomje",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/browzomje/browzomje-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=browzomje/browzomje-patches",
+   "patches": [
+    {
+     "name": "Disable ad SDK",
+     "description": "Stops the AppLovin MAX mediation stack — and with it Pangle, Amazon APS, Chartboost, InMobi, Mintegral, Fyber, Bigo and the rest — from ever initialising. The game starts faster and makes no ad-network requests at all. Requires \"Remove ads\": on its own it would only make the app fail to find ads, not stop asking for them.",
+     "default": true,
+     "versions": [
+      "easy.sudoku.puzzle.solver.free@5.70.0"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Hands out an empty Google Advertising ID with \"limit ad tracking\" turned on, and stops AppsFlyer from sending install attribution and events. The game keeps working normally: nothing in it waits for attribution data.",
+     "default": true,
+     "versions": [
+      "easy.sudoku.puzzle.solver.free@5.70.0"
+     ]
+    },
+    {
+     "name": "Instant rewards",
+     "description": "Grants the reward of every \"watch an ad\" button — hints, streak repairs, extra puzzles — immediately, without playing a video. This is what keeps those buttons working once \"Remove ads\" is enabled: without it the game believes no video is available and hands out nothing.",
+     "default": true,
+     "versions": [
+      "easy.sudoku.puzzle.solver.free@5.70.0"
+     ]
+    },
+    {
+     "name": "Reclaim ad banner space",
+     "description": "Collapses the empty strip the banner used to occupy at the bottom of the board, so the puzzle gets the space back instead of staring at a blank rectangle. Only useful together with \"Remove ads\".",
+     "default": true,
+     "versions": [
+      "easy.sudoku.puzzle.solver.free@5.70.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Turns off every ad Easy Sudoku shows: the home banner, the interstitials between puzzles, the app-open ad and all the background preloading. It works by telling the game its own \"ads removed\" purchase is already active, which also unlocks the Fun, Ice and Killer Sudoku modes that are otherwise gated behind watching ads. Keep \"Instant rewards\" enabled too, or the \"watch an ad for a hint\" buttons stop giving anything.",
+     "default": true,
+     "versions": [
+      "easy.sudoku.puzzle.solver.free@5.70.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

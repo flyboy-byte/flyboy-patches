@@ -1,0 +1,26 @@
+{
+ "package": "com.djezzy.internet",
+ "name": "Djezzy",
+ "bundles": [
+  {
+   "repo": "dunecache/oyasumi-patches",
+   "url": "https://github.com/dunecache/oyasumi-patches",
+   "stars": 22,
+   "updated": "2026-11-14",
+   "author": "dunecache",
+   "description": "Morphe patches for ADM (com.dv.adm): ad suppression, rating prompt removal, and download/torrent limit tweaks.",
+   "changelogUrl": "https://raw.githubusercontent.com/dunecache/oyasumi-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dunecache/oyasumi-patches",
+   "patches": [
+    {
+     "name": "Force Walk & Win steps to 10000",
+     "description": "Report 10,000 steps to Djezzy's Walk & Win campaign, both on every step-counter event and once when the step stream is first subscribed. The subscribe push is a zero followed by 10,000, because one value cannot both open the counter's accumulation window and jump through it.",
+     "default": true,
+     "versions": [
+      "com.djezzy.internet@3.0.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "package": "com.vivo.vivotws",
+ "name": "vEarphones",
+ "bundles": [
+  {
+   "repo": "iamhoshino/HoshinoPatches",
+   "url": "https://github.com/iamhoshino/HoshinoPatches",
+   "stars": 649,
+   "updated": "2026-11-28",
+   "author": "iamhoshino",
+   "description": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
+   "changelogUrl": "https://raw.githubusercontent.com/iamhoshino/HoshinoPatches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=iamhoshino/HoshinoPatches",
+   "patches": [
+    {
+     "name": "Accept any earphones",
+     "description": "Show any paired Bluetooth audio device as a Vivo TWS earphone so it can be selected and connected.",
+     "category": "Misc",
+     "options": [
+      {
+       "key": "vivoSpoofedModel",
+       "title": "Spoofed TWS model",
+       "description": "Model reported to the app. 16 = vivo TWS Neo, 1 = vivo TWS 1, 28 = vivo TWS 2.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 16,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

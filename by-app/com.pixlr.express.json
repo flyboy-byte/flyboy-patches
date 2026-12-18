@@ -1,0 +1,92 @@
+{
+ "package": "com.pixlr.express",
+ "name": "Pixlr",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Disables Firebase Analytics, Singular, Facebook App Events, Crashlytics and the app's own usage events.",
+     "default": true,
+     "versions": [
+      "com.pixlr.express@3.9.3",
+      "com.pixlr.express@3.9.4"
+     ]
+    },
+    {
+     "name": "Hide home sections",
+     "description": "Hides the selected sections from the home screen.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideFeatured",
+       "title": "Hide featured carousel",
+       "description": "Hides the featured carousel at the top.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideAiCreate",
+       "title": "Hide AI Create",
+       "description": "Hides the AI Create row.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideAiTools",
+       "title": "Hide AI Tools",
+       "description": "Hides the AI Tools row.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideAiVideo",
+       "title": "Hide AI Video",
+       "description": "Hides the AI Video banner and tiles.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.pixlr.express@3.9.3",
+      "com.pixlr.express@3.9.4"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ads and the advertising consent prompt.",
+     "default": true,
+     "versions": [
+      "com.pixlr.express@3.9.3",
+      "com.pixlr.express@3.9.4"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium stickers and effects. Removes ads, subscription screens, the daily save limit and the video watermark. AI tools need account credits.",
+     "default": true,
+     "versions": [
+      "com.pixlr.express@3.9.3",
+      "com.pixlr.express@3.9.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

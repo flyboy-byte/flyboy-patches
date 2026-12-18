@@ -1,0 +1,26 @@
+{
+ "package": "com.aige.hipaint",
+ "name": "HiPaint",
+ "bundles": [
+  {
+   "repo": "GoldRift/morphe-patches",
+   "url": "https://github.com/GoldRift/morphe-patches",
+   "stars": 9,
+   "updated": "2026-11-11",
+   "author": "GoldRift",
+   "description": "Strong (fitness tracker) and HiPaint patches",
+   "changelogUrl": "https://raw.githubusercontent.com/GoldRift/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=GoldRift/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Subscription",
+     "description": "Unlocks subscription features. Spoofs the original app signature so the unlock is accepted.",
+     "default": true,
+     "versions": [
+      "com.aige.hipaint@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

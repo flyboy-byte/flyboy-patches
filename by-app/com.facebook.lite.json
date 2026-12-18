@@ -1,0 +1,713 @@
+{
+ "package": "com.facebook.lite",
+ "name": "Facebook Lite",
+ "bundles": [
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 103,
+   "updated": "2026-12-18",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Facebook Lite Anti-Phishing Punycode Guard",
+     "description": "Detects xn-- Punycode homograph and lookalike phishing domains before opening external links.",
+     "default": true,
+     "category": "05 · Security & Vault",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Anti-Unsend And Recalled Message Vault",
+     "description": "Neutralizes msg.action.msyslite.GlobalMessageDelete inside unpacked Superpack secondary DEX files and captures visible chat messages into an offline 200-entry ring buffer viewable in Aurora Hub.",
+     "default": true,
+     "category": "01 · Privacy & Ghost Mode",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Aurora Control Hub",
+     "description": "Installs the exclusive Aurora v6.0 Settings Hub entry, dynamic launcher shortcut, and opt-in floating quick-access pill (default OFF) with Safe Mode and strictly isApplied-gated controls.",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Auto Cache Eco Cleaner",
+     "description": "Automatically trims temporary cache files on background when exceeding your MB threshold and adds 1-tap cache cleanup in the Hub.",
+     "default": true,
+     "category": "03 · Media & UX Tools",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Badge And Promo Notif Killer",
+     "description": "Disables launcher badge presence, empty-app reminders, balance simulation notifications, and campaign promo receivers.",
+     "default": true,
+     "category": "02 · Ads & Feed Declutter",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Biometric App Lock",
+     "description": "Adds a live-toggleable local PIN lock screen when returning to Facebook Lite from the background.",
+     "default": true,
+     "category": "05 · Security & Vault",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite C2PA GenAI Provenance Stripper",
+     "description": "Reversibly neutralizes com.meta.genai.c2pa.ProvenanceSignerFactory and C2paJni inside unpacked Superpack secondary DEX files.",
+     "default": true,
+     "category": "01 · Privacy & Ghost Mode",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Call Confirmation Shield",
+     "description": "Prompts for explicit confirmation before connecting outgoing RTC voice or video calls to prevent accidental taps.",
+     "default": true,
+     "category": "05 · Security & Vault",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Cold-Start Developer Lab",
+     "description": "Exposes a live inspector for Facebook Lite primary_dex_features cold-start flags and Hook Health telemetry inside the Aurora Hub.",
+     "default": true,
+     "category": "03 · Media & UX Tools",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Custom Launcher Label",
+     "description": "Changes Facebook Lite's launcher display name to a custom label.",
+     "category": "06 · Setup & Coexistence",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Custom Typography Scale",
+     "description": "Scales Facebook Lite font size independently (75%-140%) without changing Android system font settings.",
+     "default": true,
+     "category": "04 · Appearance & Themes",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Direct Creator Profile Router",
+     "description": "Bypasses standalone or empty creator Reels shells and routes directly to the creator's main profile.",
+     "default": true,
+     "category": "02 · Ads & Feed Declutter",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Doomscroll Focus Guard",
+     "description": "Tracks continuous foreground browsing duration and triggers a gentle break reminder when your focus limit is reached.",
+     "default": true,
+     "category": "03 · Media & UX Tools",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Double-Back Exit Guard",
+     "description": "Requires pressing Back twice within 2 seconds to prevent accidental exits from Facebook Lite.",
+     "default": true,
+     "category": "03 · Media & UX Tools",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Ear Safety Volume Ceiling",
+     "description": "Caps media volume to a user-configured maximum percentage (35%-100%) on resume.",
+     "default": true,
+     "category": "03 · Media & UX Tools",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Exclusive Text Copy Studio",
+     "description": "Unlocks native text selection and clipboard copying across news feed posts and comment threads.",
+     "default": true,
+     "category": "03 · Media & UX Tools",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite External Browser Redirect",
+     "description": "Intercepts BrowserLiteProxyActivity and FBLiteBrowserLiteActivity to open external links directly in your default browser.",
+     "default": true,
+     "category": "01 · Privacy & Ghost Mode",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Flip-to-Hide Panic Shield",
+     "description": "Detects placing your phone face-down and immediately hides Facebook Lite to Home while engaging App Lock.",
+     "default": true,
+     "category": "05 · Security & Vault",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Force SDR Anti-HDR Brightness",
+     "description": "Locks window color mode to SDR and prevents HDR Reels videos from spiking screen brightness at night.",
+     "default": true,
+     "category": "04 · Appearance & Themes",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite High Refresh Rate Lock",
+     "description": "Requests the highest supported display refresh rate mode (90Hz/120Hz/144Hz) for fluid scrolling.",
+     "default": true,
+     "category": "04 · Appearance & Themes",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Keep Screen Awake",
+     "description": "Prevents the screen from dimming or sleeping while browsing media, Reels, or active calls.",
+     "default": true,
+     "category": "04 · Appearance & Themes",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Keyword Content Filter",
+     "description": "Filters out feed cards matching custom comma-separated keywords configured inside the Aurora Hub.",
+     "default": true,
+     "category": "02 · Ads & Feed Declutter",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Link Tracking Stripper",
+     "description": "Unwraps l.facebook.com/l.php redirects and removes fbclid, utm_*, __cft__, and __tn__ parameters from launched URLs and clipboard links.",
+     "default": true,
+     "category": "01 · Privacy & Ghost Mode",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Media Downloader And Auto-Advance",
+     "description": "Adds an HD/SD quality video download picker (Downloads/FacebookLiteX0R/) and optional auto-advance to the next Reel.",
+     "default": true,
+     "category": "03 · Media & UX Tools",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Meta AI Surface Purge",
+     "description": "Hides Meta AI, Ask Meta AI, and Imagine prompt surfaces across Feed and Search.",
+     "default": true,
+     "category": "02 · Ads & Feed Declutter",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Meta Ecosystem Coexistence",
+     "description": "Namespaces shared Meta signature permissions so re-signed Facebook Lite installs cleanly alongside stock Facebook, Messenger, Instagram, and WhatsApp without duplicate-permission errors.",
+     "category": "06 · Setup & Coexistence",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Native System Font Override",
+     "description": "Blocks downloaded Meta fonts (Optimistic, Instagram Sans) and renders news feed posts and comments using Android's native system typeface.",
+     "default": true,
+     "category": "04 · Appearance & Themes",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Navigation Bar Declutter",
+     "description": "Hides unwanted Reels, Marketplace, or Video tabs from the navigation bar based on your live Aurora Hub configuration.",
+     "default": true,
+     "category": "04 · Appearance & Themes",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Night Bedtime Dimmer",
+     "description": "Overlays a touch-transparent dimming veil (5%-70%) for comfortable low-light reading.",
+     "default": true,
+     "category": "04 · Appearance & Themes",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite PYMK And Suggestions Hider",
+     "description": "Hides People You May Know and Suggested for you shelves from the active view tree.",
+     "default": true,
+     "category": "02 · Ads & Feed Declutter",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Play Store Update Shield",
+     "description": "Sets android:versionCode to 2147483647 so Google Play Store does not overwrite your patched Facebook Lite.",
+     "category": "06 · Setup & Coexistence",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Protocol Ghost Read And Typing Shield",
+     "description": "Reversibly neutralizes msg.action.msyslite.MarkThreadAsRead and SendTypingIndication inside unpacked Superpack secondary DEX files before ART loads them (100% non-root, Android 14+ DCL read-only safe).",
+     "default": true,
+     "category": "01 · Privacy & Ghost Mode",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Protocol Impression Telemetry Shield",
+     "description": "Reversibly neutralizes FBLiteSafetyNoticeImpressionReportMutation and UpdateSharedLinkMetaDataMutation inside unpacked Superpack secondary DEX files.",
+     "default": true,
+     "category": "01 · Privacy & Ghost Mode",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Protocol Meta AI Consent Blocker",
+     "description": "Reversibly neutralizes FBLiteGenAINuxConsentStatusQuery and FBLiteGenAIWriteConsentMutation inside unpacked Superpack secondary DEX files.",
+     "default": true,
+     "category": "02 · Ads & Feed Declutter",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Protocol PYMK And Upsell Blocker",
+     "description": "Reversibly neutralizes FBLitePYMKQuery and FBLiteEncryptedBackupsAutoEBUpsellQuery inside unpacked Superpack secondary DEX files.",
+     "default": true,
+     "category": "02 · Ads & Feed Declutter",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Protocol Reels And Feed Ad Shield",
+     "description": "Reversibly neutralizes FB_FEED_ADS_DELIVERY and Reels VPV ad actions inside unpacked Superpack secondary DEX files.",
+     "default": true,
+     "category": "02 · Ads & Feed Declutter",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Pure Black OLED Surface",
+     "description": "Applies true #000000 OLED black decor, status bar, and navigation bar colors.",
+     "default": true,
+     "category": "04 · Appearance & Themes",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Recents Privacy Veil",
+     "description": "Applies FLAG_SECURE to mask Facebook Lite previews in Android Recent Apps and prevent background screen capture.",
+     "default": true,
+     "category": "05 · Security & Vault",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Reels And Video Auto-Mute",
+     "description": "Mutes media volume once at session entry so Reels and autoplay videos never blare unexpectedly.",
+     "default": true,
+     "category": "03 · Media & UX Tools",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Reels Double-Tap Time Skip",
+     "description": "Double-tap the left or right half of any video or Reel to seek backward or forward by 5s/10s/15s with an on-screen HUD.",
+     "default": true,
+     "category": "03 · Media & UX Tools",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Screencast Reporter Guard",
+     "description": "Disables Facebook Lite's built-in ScreencastActivity and ScreencastService screen-recording bug-reporter components.",
+     "default": true,
+     "category": "01 · Privacy & Ghost Mode",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Short Video Scrubber Bar",
+     "description": "Overlays a compact seek bar and quick skip buttons on Reels and short videos whenever native playback controls are hidden.",
+     "default": true,
+     "category": "03 · Media & UX Tools",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Side-by-Side Clone Package",
+     "description": "Renames package & authorities to com.facebook.lite.x0r ('Facebook Lite X0R') so you can install alongside stock Facebook Lite.",
+     "category": "06 · Setup & Coexistence",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Sponsored Surface Filter",
+     "description": "Live-toggleable view-tree filter that hides Sponsored, Paid partnership, and Promoted cards.",
+     "default": true,
+     "category": "02 · Ads & Feed Declutter",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Stories And Reels Shelf Hider",
+     "description": "Hides top Stories and Reels shelves from the news feed for a distraction-free reading layout.",
+     "default": true,
+     "category": "02 · Ads & Feed Declutter",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Strict Permission Stripper",
+     "description": "Strips Contacts, Calendar, Fine/Coarse Location, Phone State, and Call-Answer permissions from AndroidManifest.xml for minimal-footprint browsing.",
+     "category": "06 · Setup & Coexistence",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Telemetry And Oxygen Shield",
+     "description": "Disables Analytics2, MemoryDump, GraphQLExposeWorker, FirstPartyMessagingAppsDetectionService, Oxygen updater services, LastUsedTimestampProvider, and strips AD_ID/GET_TASKS/READ_CALL_LOG permissions.",
+     "default": true,
+     "category": "01 · Privacy & Ghost Mode",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Update And Consent Silencer",
+     "description": "Disables PlayCore update prompts, age-consent wrappers, and background app-update download receivers.",
+     "default": true,
+     "category": "01 · Privacy & Ghost Mode",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Upsell And Backup Nudge Blocker",
+     "description": "Hides Encrypted Backups upsell prompts and cross-app Messenger/Facebook install banners.",
+     "default": true,
+     "category": "02 · Ads & Feed Declutter",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    },
+    {
+     "name": "Facebook Lite Zero-Rated And Silent Guard",
+     "description": "Blocks background OpenZeroRatedCheckoutActivity and SilentAppActivity popups from interrupting your session.",
+     "default": true,
+     "category": "01 · Privacy & Ghost Mode",
+     "versions": [
+      "com.facebook.lite@543.0.0.6.108"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BlazeFTL/FaceBook-Lite-Morphe",
+   "url": "https://codeberg.org/BlazeFTL/FaceBook-Lite-Morphe",
+   "stars": 5,
+   "updated": "2026-11-28",
+   "author": "BlazeFTL",
+   "description": "Morphe Patches To Remove Ads From Facebook Lite",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FaceBook-Lite-Morphe/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FaceBook-Lite-Morphe",
+   "patches": [
+    {
+     "name": "Clone install",
+     "description": "Installs the patched app as a second copy next to the first, under an app name and package name you choose. The first start after installing only sets up; names hardcoded in the app's code are fixed from the second start.",
+     "options": [
+      {
+       "key": "Clone package name",
+       "title": "Clone package name",
+       "description": "Package name of the second copy. It must have exactly 17 characters (the same as com.facebook.lite) so names hardcoded in the app can be rewritten in place, and it should differ from com.facebook.lite only in the last character, which keeps the rewritten code valid. Lowercase letters, digits and underscores in parts split by dots, and not com.facebook.lite.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.facebook.litd",
+       "values": null
+      },
+      {
+       "key": "Clone app name",
+       "title": "Clone app name",
+       "description": "Name shown under the clone's icon and in the system settings.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Facebook Lite 2",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Disable in-app browser",
+     "description": "Opens links in the phone's default browser instead of Facebook Lite's built-in browser.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Double tap to seek",
+     "description": "Double tap the left or right side of a reel or video to go back or forward 10 seconds. Switched in the Morphe settings screen.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Hide sponsored posts",
+     "description": "Hides sponsored posts in the news feed and removes sponsored reels as they load.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Install beside Meta's apps",
+     "description": "Lets the patched app install while Facebook, Messenger or other Meta apps are installed, by renaming the permissions it shares with them.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Long Press On Apps's Icon To See The Option. Adds a settings screen to the app icon's long-press menu, with a font size slider.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Open profile when no reels",
+     "description": "When a creator's Reels page says \"No reels yet\", opens their main profile for you (3 dot menu > View main profile). Switched in the Morphe settings screen.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Seek bar for short videos",
+     "description": "Adds a seek bar and the back and forward 10 second buttons to reels and videos under a minute, when the app's own controls are not showing. Switched in the Morphe settings screen.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Skip creator's Reels page",
+     "description": "When a creator's Reels page opens (tapping their name in a reel), always opens their main profile and its Reels tab, even when the page has reels. Switched in the Morphe settings screen.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Use system font",
+     "description": "Blocks the downloaded Meta fonts (Optimistic, Instagram Sans, emoji, ...) so the app falls back to the system font.",
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Use system font in feed",
+     "description": "Draws feed text with the system font instead of the font the server sends.",
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Video download and auto next reel",
+     "description": "Adds a button to download the playing video in HD or SD (you choose the quality), and moves to the next reel when one ends. These are switched in the Morphe settings screen.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ngkbthg/facebook-lite-morphe",
+   "url": "https://github.com/ngkbthg/facebook-lite-morphe",
+   "stars": 2,
+   "updated": "2026-12-15",
+   "author": "ngkbthg",
+   "description": "Morphe patches for Facebook Lite",
+   "changelogUrl": "https://raw.githubusercontent.com/ngkbthg/facebook-lite-morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ngkbthg/facebook-lite-morphe",
+   "patches": [
+    {
+     "name": "Clone install",
+     "description": "Installs the patched app as a second copy next to the first, under an app name and package name you choose. The first start after installing only sets up; names hardcoded in the app's code are fixed from the second start.",
+     "options": [
+      {
+       "key": "Clone package name",
+       "title": "Clone package name",
+       "description": "Package name of the second copy. It must have exactly 17 characters (the same as com.facebook.lite) so names hardcoded in the app can be rewritten in place, and it should differ from com.facebook.lite only in the last character, which keeps the rewritten code valid. Lowercase letters, digits and underscores in parts split by dots, and not com.facebook.lite.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.facebook.litd",
+       "values": null
+      },
+      {
+       "key": "Clone app name",
+       "title": "Clone app name",
+       "description": "Name shown under the clone's icon and in the system settings.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Facebook Lite 2",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Disable in-app browser",
+     "description": "Opens links in the phone's default browser instead of Facebook Lite's built-in browser.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Double tap to seek",
+     "description": "Double tap the left or right side of a reel or video to go back or forward 10 seconds. Switched in the Morphe settings screen.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Hide sponsored posts",
+     "description": "Hides sponsored posts in the news feed and removes sponsored reels as they load.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Install beside Meta's apps",
+     "description": "Lets the patched app install while Facebook, Messenger or other Meta apps are installed, by renaming the permissions it shares with them.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Long Press On Apps's Icon To See The Option. Adds a settings screen to the app icon's long-press menu, with a font size slider.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Open profile when no reels",
+     "description": "When a creator's Reels page says \"No reels yet\", opens their main profile for you (3 dot menu > View main profile). Switched in the Morphe settings screen.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Seek bar for short videos",
+     "description": "Adds a seek bar and the back and forward 10 second buttons to reels and videos under a minute, when the app's own controls are not showing. Switched in the Morphe settings screen.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Skip creator's Reels page",
+     "description": "When a creator's Reels page opens (tapping their name in a reel), always opens their main profile and its Reels tab, even when the page has reels. Switched in the Morphe settings screen.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Use system font",
+     "description": "Blocks the downloaded Meta fonts (Optimistic, Instagram Sans, emoji, ...) so the app falls back to the system font.",
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Use system font in feed",
+     "description": "Draws feed text with the system font instead of the font the server sends.",
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    },
+    {
+     "name": "Video download and auto next reel",
+     "description": "Adds a button to download the playing video in HD or SD (you choose the quality), and moves to the next reel when one ends. These are switched in the Morphe settings screen.",
+     "default": true,
+     "versions": [
+      "com.facebook.lite@536.0.0.11.107"
+     ]
+    }
+   ]
+  }
+ ]
+}

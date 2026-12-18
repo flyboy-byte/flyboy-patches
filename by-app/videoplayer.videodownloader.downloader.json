@@ -1,0 +1,97 @@
+{
+ "package": "videoplayer.videodownloader.downloader",
+ "name": "All Video Downloader & Ace Player",
+ "bundles": [
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 9,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Boost Splash Screen",
+     "description": "Fixes Remove Ads And Remove Ads Lite Gettings Stuck In Splash Screen Useless if you also select skip splash and language activity patch. Also stops the splash from hiding the on-screen navigation buttons.",
+     "options": [
+      {
+       "key": "boostDelayMs",
+       "title": "Splash duration (ms)",
+       "description": "How long the splash screen stays visible before continuing.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 100,
+       "values": null
+      }
+     ],
+     "versions": [
+      "videoplayer.videodownloader.downloader@1.9.8"
+     ]
+    },
+    {
+     "name": "Disable ad dialog when reopening app",
+     "description": "Prevents the full-screen \"loading ad\" dialog from appearing when the app is reopened after being minimized.",
+     "versions": [
+      "videoplayer.videodownloader.downloader@1.9.8"
+     ]
+    },
+    {
+     "name": "Disable downloader from download menu",
+     "description": "Strips WebDownloadActivity's intent-filter data so it no longer offers itself as a handler in the system download/\"complete action using\" chooser.",
+     "versions": [
+      "videoplayer.videodownloader.downloader@1.9.8"
+     ]
+    },
+    {
+     "name": "Disable persistent foreground service",
+     "description": "Stops the notification shortcut service from running as a foreground service so the app no longer stays alive in the background after being removed from recents.",
+     "default": true,
+     "versions": [
+      "videoplayer.videodownloader.downloader@1.9.8"
+     ]
+    },
+    {
+     "name": "Disable rate dialogs",
+     "description": "Prevents the rate and star rating dialogs from showing.",
+     "default": true,
+     "versions": [
+      "videoplayer.videodownloader.downloader@1.9.8"
+     ]
+    },
+    {
+     "name": "Hide Scan (AD) menu item",
+     "description": "Removes the Scan (AD) row from the browser overflow menu.",
+     "default": true,
+     "versions": [
+      "videoplayer.videodownloader.downloader@1.9.8"
+     ]
+    },
+    {
+     "name": "Remove from default browser list",
+     "description": "Removes the unscoped http/https <data> entries from MainActivity's first intent-filter carrying them so the app stops appearing as a candidate in the system's default browser / \"open with\" chooser.",
+     "versions": [
+      "videoplayer.videodownloader.downloader@1.9.8"
+     ]
+    },
+    {
+     "name": "Skip splash and language screens",
+     "description": "Jumps straight to the main activity from the splash screen, skipping the splash animation, the language-selection screen, DONT UNSELECT THIS,IT HAS SIGNATURE BYPASS INCLUDED.",
+     "default": true,
+     "versions": [
+      "videoplayer.videodownloader.downloader@1.9.8"
+     ]
+    },
+    {
+     "name": "Skip tips screen",
+     "description": "Closes the onboarding tips screen as soon as it opens.",
+     "default": true,
+     "versions": [
+      "videoplayer.videodownloader.downloader@1.9.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "package": "com.brother.printservice",
+ "name": "Brother Print Service Plugin",
+ "bundles": [
+  {
+   "repo": "pholcroft/brother-morphe-patches",
+   "url": "https://github.com/pholcroft/brother-morphe-patches",
+   "stars": 1,
+   "updated": "2026-11-18",
+   "author": "pholcroft",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/pholcroft/brother-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pholcroft/brother-morphe-patches",
+   "patches": [
+    {
+     "name": "Faster print previews",
+     "description": "Speed up print previews by remembering your printer's details instead of asking for them every time. The first preview may be slower while the app learns; later previews will open much faster.",
+     "default": true,
+     "versions": [
+      "com.brother.printservice@1.17.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "package": "com.android.chrome",
+ "name": "Google Chrome",
+ "bundles": [
+  {
+   "repo": "Alastor-Kaneki/Morphe-Patches",
+   "url": "https://github.com/Alastor-Kaneki/Morphe-Patches",
+   "stars": 17,
+   "updated": "2026-10-15",
+   "author": "Alastor-Kaneki",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Alastor-Kaneki/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Alastor-Kaneki/Morphe-Patches",
+   "patches": [
+    {
+     "name": "MonkeyScript userscript manager",
+     "description": "Adds the Chrome 150 Material You userscript manager and cloning. Trichrome builds need the matching original Trichrome Library APK installed before the patched Chrome APK.",
+     "default": true,
+     "versions": [
+      "com.android.chrome@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "matthewclso/chrome-morphe",
+   "url": "https://github.com/matthewclso/chrome-morphe",
+   "stars": 11,
+   "updated": "2026-09-30",
+   "author": "matthewclso",
+   "description": "Chrome Morphe: Incognito controls, black mode, true bottom toolbar, and more for Android Chrome.",
+   "changelogUrl": "https://raw.githubusercontent.com/matthewclso/chrome-morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=matthewclso/chrome-morphe",
+   "patches": [
+    {
+     "name": "Android autofill",
+     "description": "Allows Google's system autofill service in regular tabs only. Enable Autofill using another service in Chrome settings. Android autofill is disabled in Incognito.",
+     "versions": [
+      "com.android.chrome@153.0.8010.53"
+     ]
+    },
+    {
+     "name": "Chrome customization",
+     "description": "Morphe settings, Incognito toolbar switch, remembered browsing mode, black theme and true bottom controls.",
+     "default": true,
+     "versions": [
+      "com.android.chrome@153.0.8010.53"
+     ]
+    },
+    {
+     "name": "MicroG sign-in",
+     "description": "Routes Chrome account sign-in through Morphe MicroG. Requires separate account setup in Morphe settings.",
+     "versions": [
+      "com.android.chrome@153.0.8010.53"
+     ]
+    },
+    {
+     "name": "Separate Chrome Morphe installation",
+     "description": "Installs as Chrome Morphe alongside stock Chrome. Exact-build only.",
+     "versions": [
+      "com.android.chrome@153.0.8010.53"
+     ]
+    }
+   ]
+  }
+ ]
+}

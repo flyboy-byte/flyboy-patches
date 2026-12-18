@@ -1,0 +1,158 @@
+{
+ "package": "app.seb3thehacker.gearslip",
+ "name": "Gearslip",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Control car display density",
+     "description": "Adds a density submenu under Screen for larger text and controls, including hosted navigation apps. Choose the car's density or 160–240 DPI. Keeps resolution unchanged; reconnect to apply.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.3.31-alpha"
+     ]
+    },
+    {
+     "name": "Hide apps from drawer",
+     "description": "Adds an Apps card to Gearslip's phone settings. Every installed car app is ticked by default; unticking one hides its tile from the car drawer. Does not disable or uninstall apps.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.3.12-alpha",
+      "app.seb3thehacker.gearslip@0.3.31-alpha"
+     ]
+    },
+    {
+     "name": "Keep music player entries",
+     "description": "Shows only the music player when an app also provides a car Settings service, including YT Music Morphe. Uses Gearslip's existing docked player.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.3.12-alpha",
+      "app.seb3thehacker.gearslip@0.3.31-alpha"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "DutchPharaoh/DutchPharaoh-Patches",
+   "url": "https://github.com/DutchPharaoh/DutchPharaoh-Patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "DutchPharaoh",
+   "description": "A collection of Morphe patches by DutchPharaoh, in one source.",
+   "changelogUrl": "https://raw.githubusercontent.com/DutchPharaoh/DutchPharaoh-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=DutchPharaoh/DutchPharaoh-Patches",
+   "patches": [
+    {
+     "name": "Audio with a locked phone",
+     "description": "Starts the car audio (audio through Gearslip) when the phone is still locked as it is connected. Gearslip shows itself over the lock screen only for the moment it asks Android for the audio, then steps aside to the lock screen again.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.5.4-alpha"
+     ]
+    },
+    {
+     "name": "Directions on the car's dashboard",
+     "description": "Shows the directions on the car's dashboard (instrument cluster), as Android Auto does: claims the car's navigation focus while an app navigates, and also sends the turns and distances in the newer messages (0x8006/0x8007) that cars on protocol 1.6 and later read.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.5.4-alpha"
+     ]
+    },
+    {
+     "name": "Keep music player entries",
+     "description": "Shows only the music player when an app also provides a car Settings service, including YT Music Morphe.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.5.4-alpha"
+     ]
+    },
+    {
+     "name": "Lanes image",
+     "description": "Shows the lanes image a navigation app sends, as Android Auto does, instead of Gearslip's own drawing of the lane list. Waze sends a single placeholder lane (a right arrow) in that list, and the real lanes only in the image.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.5.4-alpha"
+     ]
+    },
+    {
+     "name": "Nav bar pin limit",
+     "description": "Lets you pin more apps to the car's nav bar. Gearslip allows 3.",
+     "default": true,
+     "options": [
+      {
+       "key": "pinLimit",
+       "title": "Pinned apps",
+       "description": "How many apps you can pin to the nav bar.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 5,
+       "values": {
+        "4": 4,
+        "5": 5,
+        "6": 6
+       }
+      }
+     ],
+     "versions": [
+      "app.seb3thehacker.gearslip@0.5.4-alpha"
+     ]
+    },
+    {
+     "name": "No route auto-start",
+     "description": "Removes the 5-second countdown on the Go button of a route preview (alternative routes in Waze), so the route only starts when you tap Go, as in Android Auto.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.5.4-alpha"
+     ]
+    },
+    {
+     "name": "Notifications button",
+     "description": "Adds a bell to the car's nav bar, left of the clock, that opens a screen with only the phone's notifications and lights up when a new one comes in. The dashboard stays as it is.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.5.4-alpha"
+     ]
+    },
+    {
+     "name": "Sharper video",
+     "description": "Sends the car a sharper picture, as Gearslip 0.4 did: up to 25 Mbit/s over a cable and 15 Mbit/s over Wi-Fi, instead of 8. The phone gets warmer; Gearslip still lowers it when the phone is hot.",
+     "versions": [
+      "app.seb3thehacker.gearslip@0.5.4-alpha"
+     ]
+    },
+    {
+     "name": "Waze hide sound button",
+     "description": "Removes Waze's sound button from the top row. Its place stays free, so the other buttons don't move and Waze's trip bar can start in the top-right corner, also in split screen.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.5.4-alpha"
+     ]
+    },
+    {
+     "name": "Waze map buttons",
+     "description": "Keeps Waze's trip bar on the right edge clear: the report button moves next to search, the zoom button to the bottom right, and the pan button is removed.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.5.4-alpha"
+     ]
+    },
+    {
+     "name": "Waze pinch to zoom",
+     "description": "Lets you zoom the Waze map by pinching, as in Android Auto. Gearslip sends only the zoom, not the scroll, to Waze while you pinch.",
+     "default": true,
+     "versions": [
+      "app.seb3thehacker.gearslip@0.5.4-alpha"
+     ]
+    }
+   ]
+  }
+ ]
+}

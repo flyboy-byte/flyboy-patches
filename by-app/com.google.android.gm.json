@@ -1,0 +1,188 @@
+{
+ "package": "com.google.android.gm",
+ "name": "Gmail",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 459,
+   "updated": "2026-11-30",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Add microG-RE support",
+     "description": "Builds microG Gmail, a separate app next to the built-in Gmail that signs in through microG-RE. Not for root installs.",
+     "category": "microG-RE",
+     "options": [
+      {
+       "key": "keepIconAndName",
+       "title": "Keep Gmail's icon and name",
+       "description": "No microG badge on the icon and no \"microG\" in the name. Still a separate app.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package microG Gmail installs under. com.google.android.gm only on phones without Gmail.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.android.gm.microg",
+       "values": null
+      },
+      {
+       "key": "syncMinutes",
+       "title": "Background sync (minutes)",
+       "description": "Extra mail check besides push (push needs MicroG-RE 7.4.0+). 0 = off.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 15,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "Pure black dark mode.",
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Block remote images",
+     "description": "Loads images in mail only when you tap Show pictures, so tracking pixels don't fire when you open it.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Renames Gmail on the home screen.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Shown on the home screen and in the app switcher.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Mail",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Extra compact list",
+     "description": "Tightens the conversation list (all densities) so more mail fits on screen.",
+     "options": [
+      {
+       "key": "squareAvatars",
+       "title": "Square sender pictures",
+       "description": "Sender pictures in the conversation list as squares, as before 2014.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Hide AI",
+     "description": "Hides Gemini, Help me write, Polish, summaries, the AI inbox and Gemini replies.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes sponsored mail from the inbox, Promotions and Social.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Hide upsells",
+     "description": "Hides storage nags and Google One, Gemini and Workspace upgrade offers.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Mark as read in notifications",
+     "description": "Adds Mark as read to new-mail notifications of Exchange, IMAP and POP3 accounts.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops logging, surveys, promo fetches and link-click tracking.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Skip Play Protect screen",
+     "description": "Keeps Gmail working where Google shows \"This device isn't Play Protect certified\".",
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Strip link trackers",
+     "description": "Opens links without Google's redirect and without utm and click-tracking parameters.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Turn off Smart Compose",
+     "description": "Turns off Smart Compose and Smart Reply, so what you type isn't sent to Google for suggestions.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Mlkem/Morphe",
+   "url": "https://github.com/Mlkem/Morphe",
+   "stars": 5,
+   "updated": "2026-12-16",
+   "author": "Mlkem",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Mlkem/Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mlkem/Morphe",
+   "patches": [
+    {
+     "name": "Gmail account visibility",
+     "description": "Adds Account visibility to Gmail settings and a long press on the account avatar. Hide or show individual switcher accounts, with Show all recovery. Keeps the current account visible. Does not hide mail, All inboxes, notifications or Android accounts. Creates a separate GmsCore copy; phone testing pending.",
+     "versions": [
+      "com.google.android.gm@2026.10.26.1012468012.Release (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

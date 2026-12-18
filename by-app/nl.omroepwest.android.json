@@ -1,0 +1,42 @@
+{
+ "package": "nl.omroepwest.android",
+ "name": "Omroep West",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Includes ad removal. Stops audited app, audience and video measurements, optional identifiers and queued telemetry while retaining news, local state, push, playback and native failure completion.",
+     "default": true,
+     "versions": [
+      "nl.omroepwest.android@20.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes native and nested ad placements, Outbrain/Start.io promotions, Blue Billywig video-ad inputs and vertical-video ad rows while retaining content, indices and native failure completion.",
+     "default": true,
+     "versions": [
+      "nl.omroepwest.android@20.1"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Includes ad and tracking controls. Skips automatic cookie and player consent and notification permission prompts; hides cookie settings in both menus. Preserves real choices, native continuation, manual notification settings, push and user-selected embed privacy gates.",
+     "default": true,
+     "versions": [
+      "nl.omroepwest.android@20.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "package": "com.guochao.faceshow",
+ "name": "BuzzCast",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock SVIP",
+     "description": "Unlocks SViP features in app.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.2.97"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Block app open reports",
+     "description": "Stops the app from telling BuzzCast every time you open it.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Dark mode",
+     "description": "Automatically darkens the app's screens. The app has no dark theme of its own, so this darkens screens automatically (video, photos and animations are not inverted). Blacks look dark grey, not pure black.",
+     "options": [
+      {
+       "key": "buzzCastAlwaysDark",
+       "title": "Always dark",
+       "description": "Use dark mode all the time. Turn off to follow the phone's dark mode setting.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Stops the app from collecting your usage and advertising data.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Download chat media",
+     "description": "Adds a \"Download\" option to the menu that opens when you press and hold a photo or video in a chat, saving it to the gallery.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide fan club popup after follow",
+     "description": "Hides the \"Fan group / Join the fan club\" promotional popup that opens right after you follow a streamer. Opening the fan club by tapping its button still works.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide first recharge popups",
+     "description": "Hides the first-recharge offer pop-ups.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide floating hearts",
+     "description": "Hides the hearts that float up at the bottom right of the live screen, above the gift icon.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide gift tip",
+     "description": "Hides the \"Send gifts to the broadcaster to help him/her on the top\" bubble that pops up above the gift icon in live rooms.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide go-live tip",
+     "description": "Hides the \"Go live\" bubble that floats above the camera button.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide home banner",
+     "description": "Hides the promotional banner in the middle of the home list.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide join and follow messages",
+     "description": "Hides the \"joined\" and \"followed\" messages, the join banner, and the automatic \"follow me\" and \"support the streamer\" chat messages, and the floating \"Follow now +\" row.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide live room cards",
+     "description": "Hides the rotating event and gift cards in the corner of live rooms.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide live room games",
+     "description": "Hides the floating game widgets in live rooms: the \"Join\" wheel (dish wheel / room games) and the Nautical King pirate ship card. The turntable can still be opened manually from the live menu.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide live room notice",
+     "description": "Removes the \"healthy live streaming\" message shown in every live chat.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide rating prompts",
+     "description": "Stops the pop-ups that ask you to rate the app.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide splash promo",
+     "description": "Skips the full-screen promotion shown when the app opens.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Hide update prompt",
+     "description": "Stops the pop-up that asks you to update the app.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Prevent screenshot detection",
+     "description": "Stops the app noticing when you take a screenshot or record the screen.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Remove screenshot restriction",
+     "description": "Allows screenshots and screen recording in the app.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    },
+    {
+     "name": "Unlock SVIP",
+     "description": "Unlocks SVIP features and removes ads and purchase pop-ups.",
+     "default": true,
+     "versions": [
+      "com.guochao.faceshow@3.3.02"
+     ]
+    }
+   ]
+  }
+ ]
+}

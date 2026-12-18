@@ -1,0 +1,36 @@
+{
+ "package": "de.sector27.muellkalender",
+ "name": "Müllkalender",
+ "bundles": [
+  {
+   "repo": "Pilotkosinus/Muellpatch",
+   "url": "https://github.com/Pilotkosinus/Muellpatch",
+   "stars": 1,
+   "updated": "",
+   "author": "Pilotkosinus",
+   "description": "Morphe-Patches für die Müllkalender-App: Tonnenart im Kalender anzeigen und Push-Benachrichtigungen bei Sondermeldungen.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Pilotkosinus/Muellpatch",
+   "patches": [
+    {
+     "name": "Announcement notifications",
+     "description": "Adds a switch to the \"Extra Einstellungen (patched)\" page to get a push notification once for every new announcement of the waste collection (cancellations, delays). The app checks every 30 minutes in the background.",
+     "default": true,
+     "versions": [
+      "de.sector27.muellkalender@2.0.81",
+      "de.sector27.muellkalender@any (experimental)"
+     ]
+    },
+    {
+     "name": "Calendar waste type",
+     "description": "Adds the waste type(s) and bin color(s) of the pickup day to the title of exported calendar events (e.g. \"Müllabholung – Wertstoffe 🟡 (Street)\") and adds an \"Extra Einstellungen (patched)\" page with a switch to turn this off. Events already exported for the street are replaced instead of duplicated.",
+     "default": true,
+     "versions": [
+      "de.sector27.muellkalender@2.0.81",
+      "de.sector27.muellkalender@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

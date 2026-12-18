@@ -1,0 +1,70 @@
+{
+ "package": "com.Flanne.MinutesTillDawn.roguelike.shooting.fr.gp",
+ "name": "20 Minutes Till Dawn",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP signature, license & VM gate",
+     "description": "Neutralises the PairIP signature and license gates, restores the virtualised lifecycle methods with real Unity delegating bodies, and skips the startup VM program. Required for every other 20 Minutes Till Dawn patch. Credits: fynnaly.",
+     "default": true,
+     "versions": [
+      "com.Flanne.MinutesTillDawn.roguelike.shooting.fr.gp@8.7"
+     ]
+    },
+    {
+     "name": "Free in-app purchases",
+     "description": "Every shop purchase is granted instantly — no Google Play payment sheet, no real charge. Covers coins, packs, the one-year battle pass and the First Purchase / Ad-Free Forever bundles, which are claimed by tapping Buy once like any other product.",
+     "default": true,
+     "versions": [
+      "com.Flanne.MinutesTillDawn.roguelike.shooting.fr.gp@8.7"
+     ]
+    },
+    {
+     "name": "Remove ads & grant ad rewards",
+     "description": "Removes every ad (rewarded, interstitial, app-open, banner, MREC) and grants rewarded-ad rewards instantly — no video ever plays, and no ad can appear anywhere in the game.",
+     "default": true,
+     "versions": [
+      "com.Flanne.MinutesTillDawn.roguelike.shooting.fr.gp@8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "fynnaly/morphe-patches",
+   "url": "https://github.com/fynnaly/morphe-patches",
+   "stars": 2,
+   "updated": "2026-11-02",
+   "author": "fynnaly",
+   "description": "Morphe Patch.",
+   "changelogUrl": "https://raw.githubusercontent.com/fynnaly/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=fynnaly/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP signature, license & VM gate",
+     "description": "Neutralises the PairIP signature and license gates, restores the virtualised lifecycle methods with real Unity delegating bodies, and skips the startup VM program. Required for every Minutes Till Dawn patch.",
+     "default": true,
+     "versions": [
+      "com.Flanne.MinutesTillDawn.roguelike.shooting.fr.gp@8.6"
+     ]
+    },
+    {
+     "name": "Skip rewarded ads",
+     "description": "Grants the rewarded-ad reward without playing the video, so every \"watch an ad to unlock\" gate (heroes, guns, coupons, daily gift) resolves instantly.",
+     "default": true,
+     "versions": [
+      "com.Flanne.MinutesTillDawn.roguelike.shooting.fr.gp@8.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

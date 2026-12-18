@@ -1,0 +1,79 @@
+{
+ "package": "com.untappdllc.app",
+ "name": "Untappd",
+ "bundles": [
+  {
+   "repo": "2eno/morphe-patches",
+   "url": "https://github.com/2eno/morphe-patches",
+   "stars": 12,
+   "updated": "2026-10-10",
+   "author": "2eno",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/2eno/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=2eno/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide ads",
+     "description": "Blocks banner, interstitial, rewarded, app open and native Google ads.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide feed ads",
+     "description": "Removes the ad slots from the activity feed.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide sponsored content",
+     "description": "Removes sponsored beers, venues and posts from all lists.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "TylerPauley/patches",
+   "url": "https://github.com/TylerPauley/patches",
+   "stars": 1,
+   "updated": "2026-12-16",
+   "author": "TylerPauley",
+   "description": "Morphe patches for apps I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/TylerPauley/patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TylerPauley/patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Disables ad initialization and bundled ad SDK startup hooks so banners, MRECs and interstitials no longer load.",
+     "default": true,
+     "versions": [
+      "com.untappdllc.app@5.0.3"
+     ]
+    },
+    {
+     "name": "Remove tracking",
+     "description": "Disables Sentry, Firebase Analytics/Performance and Microsoft Clarity reporting.",
+     "default": true,
+     "versions": [
+      "com.untappdllc.app@5.0.3"
+     ]
+    },
+    {
+     "name": "Show hidden dev settings",
+     "description": "Reveals the hidden Dev Settings screen in Settings, including location override, promo/badge test toggles and onboarding resets.",
+     "default": true,
+     "versions": [
+      "com.untappdllc.app@5.0.3"
+     ]
+    },
+    {
+     "name": "Unlock Insider UI",
+     "description": "Treats the account as an Insider in the client-side user state (app icons, flairs, saved check-in drafts, ad-free UI). Server-validated perks remain gated.",
+     "versions": [
+      "com.untappdllc.app@5.0.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

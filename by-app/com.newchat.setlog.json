@@ -1,0 +1,58 @@
+{
+ "package": "com.newchat.setlog",
+ "name": "setlog",
+ "bundles": [
+  {
+   "repo": "uta-a/cutlog",
+   "url": "https://github.com/uta-a/cutlog",
+   "stars": 5,
+   "updated": "2026-11-15",
+   "author": "uta-a",
+   "description": "setlog Android 向けの、投稿前編集を追加する Morphe パッチバンドル（非公式）",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=uta-a/cutlog",
+   "patches": [
+    {
+     "name": "MicroG-RE Google ログイン",
+     "description": "Google ID token の取得だけを公式 MicroG-RE 経由にします。setlog のサーバー認証は変更しません。",
+     "default": true,
+     "versions": [
+      "com.newchat.setlog@1.3"
+     ]
+    },
+    {
+     "name": "インストール元チェック",
+     "description": "Google Play 以外からインストールした setlog が起動時のインストール元チェックで止まらないようにします。Play ライセンスの確認は変更しません。",
+     "default": true,
+     "versions": [
+      "com.newchat.setlog@1.3"
+     ]
+    },
+    {
+     "name": "ファイルから投稿",
+     "description": "撮影画面に「ファイルから」ボタンを追加し、端末内の動画を今のログとして投稿できるようにします。",
+     "default": true,
+     "versions": [
+      "com.newchat.setlog@1.3"
+     ]
+    },
+    {
+     "name": "投稿前編集",
+     "description": "撮影直後に編集画面を表示し、フィルターやテキストを焼き込んでから投稿できるようにします。撮影画面に cutlog の設定ボタンを追加します。",
+     "default": true,
+     "versions": [
+      "com.newchat.setlog@1.3"
+     ]
+    },
+    {
+     "name": "撮影秒数の選択",
+     "description": "撮影画面に撮影する長さ（2〜15 秒）を選ぶボタンを追加します。",
+     "default": true,
+     "versions": [
+      "com.newchat.setlog@1.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "package": "com.idntimes.idntimes",
+ "name": "IDN",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 34,
+   "updated": "2026-12-17",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Allow Developer options",
+     "description": "Lets short movies play while Developer options are turned on, instead of asking to turn them off.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.idntimes.idntimes@6.69.1",
+      "com.idntimes.idntimes@6.70.0",
+      "com.idntimes.idntimes@6.70.1"
+     ]
+    },
+    {
+     "name": "Block device fingerprinting",
+     "description": "Stops FingerprintJS Pro from collecting and sending a device fingerprint. Leave it out if the app keeps asking you to verify.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.idntimes.idntimes@6.69.1",
+      "com.idntimes.idntimes@6.70.0",
+      "com.idntimes.idntimes@6.70.1"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.idntimes.idntimes@6.69.1",
+      "com.idntimes.idntimes@6.70.0",
+      "com.idntimes.idntimes@6.70.1"
+     ]
+    },
+    {
+     "name": "Fix server error after idle",
+     "description": "Logs in again when the session has expired, instead of showing \"kesalahan server\".",
+     "default": true,
+     "category": "Fix",
+     "versions": [
+      "com.idntimes.idntimes@6.69.1",
+      "com.idntimes.idntimes@6.70.0",
+      "com.idntimes.idntimes@6.70.1"
+     ]
+    },
+    {
+     "name": "Hide Create button",
+     "description": "Removes the \"+\" button (write news, start a live stream) from the middle of the navigation bar. The switch is in Fakh Patches.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.idntimes.idntimes@6.69.1",
+      "com.idntimes.idntimes@6.70.0",
+      "com.idntimes.idntimes@6.70.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the Google ad banners from the home, article, quiz, event and live screens, and the promo popups.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.idntimes.idntimes@6.69.1",
+      "com.idntimes.idntimes@6.70.0",
+      "com.idntimes.idntimes@6.70.1"
+     ]
+    },
+    {
+     "name": "Hide home tabs",
+     "description": "Adds switches to hide the Nonton, IDN Live, Berita and Quiz tabs in Fakh Patches.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.idntimes.idntimes@6.69.1",
+      "com.idntimes.idntimes@6.70.0",
+      "com.idntimes.idntimes@6.70.1"
+     ]
+    },
+    {
+     "name": "Hide package banner",
+     "description": "Removes the \"Beli Paket\" banner from the profile, since packages cannot be bought in a patched app. The switch is in Fakh Patches.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.idntimes.idntimes@6.69.1",
+      "com.idntimes.idntimes@6.70.0",
+      "com.idntimes.idntimes@6.70.1"
+     ]
+    },
+    {
+     "name": "Redirect Gold purchase",
+     "description": "Opens connect.idn.media/my-account/gold in the browser instead of the in-app Gold top up.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.idntimes.idntimes@6.69.1",
+      "com.idntimes.idntimes@6.70.0",
+      "com.idntimes.idntimes@6.70.1"
+     ]
+    },
+    {
+     "name": "Stop autoplay",
+     "description": "Adds a switch to stop the video previews and the automatic sliding of the home banners in Fakh Patches.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.idntimes.idntimes@6.69.1",
+      "com.idntimes.idntimes@6.70.0",
+      "com.idntimes.idntimes@6.70.1"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.idntimes.idntimes@6.69.1",
+      "com.idntimes.idntimes@6.70.0",
+      "com.idntimes.idntimes@6.70.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "package": "com.roku.web.trc",
+ "name": "The Roku Channel",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/tv-stream-patches",
+   "url": "https://github.com/semicoloncolonel/tv-stream-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "semicoloncolonel",
+   "description": "Patches for Android TV streaming apps",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/tv-stream-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/tv-stream-patches",
+   "patches": [
+    {
+     "name": "Block analytics & tracking",
+     "description": "Stops the analytics and audience-measurement services in the app's web pages. Experimental, not yet tested on a device.",
+     "category": "Privacy",
+     "versions": [
+      "com.roku.web.trc@2.0.90",
+      "com.roku.web.trc@2.0.94"
+     ]
+    },
+    {
+     "name": "Disable Pairip license check",
+     "description": "Lets the patched app start by skipping Google's Pairip license check.",
+     "default": true,
+     "versions": [
+      "com.fox.foxone@1.20.0",
+      "com.fox.foxone@1.21.0",
+      "com.fox.foxone@1.22.0",
+      "com.roku.web.trc@2.0.90",
+      "com.roku.web.trc@2.0.94"
+     ]
+    },
+    {
+     "name": "Hide device identifiers",
+     "description": "Hides details about your device from the app. Choose which ones in the patch options.",
+     "options": [
+      {
+       "key": "deviceIds",
+       "title": "Android ID and advertising ID",
+       "description": "Gives the app a random Android ID and a zeroed advertising ID. The DRM ID is left alone, so playback works.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideVpn",
+       "title": "VPN connection",
+       "description": "Hides an active VPN from the app's checks on the device. The app's servers can still detect a VPN from your IP address.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "wifiNetworks",
+       "title": "Nearby Wi-Fi networks",
+       "description": "Hides nearby Wi-Fi networks and the name of yours. Smart-home setup in the app can be affected.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "bluetooth",
+       "title": "Bluetooth scanning",
+       "description": "Stops the app's scans for Bluetooth devices and beacons, and hides paired devices from it. Smart-home setup in the app stops working. Remotes and controllers keep working.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backgroundLocation",
+       "title": "Background location",
+       "description": "Removes the app's access to your location while it is closed or in the background.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "air.com.vudu.air.DownloaderTablet@10.20.a016",
+      "com.moviesanywhere.goo@1.33.0-tv",
+      "com.abc.abcnews@11.12.0",
+      "com.abc.abcnews@11.13.0",
+      "com.cbsnews.ott@8.6.0-1792693002",
+      "com.cnbc.client@7.10.0",
+      "com.zumobi.msnbc@7.9.1",
+      "com.nbcnews.msnbc.mobile@7.10.2 (experimental)",
+      "com.fox.fts.android@2.18.1",
+      "com.fox.fts.android@2.19.1",
+      "com.foxnews.android@5.6.0",
+      "com.tubitv@10.44.5001",
+      "com.tubitv@10.46.5000",
+      "com.tubitv@10.48.5000",
+      "com.disney.disneyplus@26.20.0+rc3-2026.11.02",
+      "com.disney.disneyplus@26.21.0+rc3-2026.11.17",
+      "com.disney.disneyplus@26.22.0+rc3-2026.12.02",
+      "tv.pluto.android@17.4.0",
+      "tv.pluto.android@17.3.0",
+      "com.wbd.hbomax@22.0.0.36",
+      "com.wbd.hbomax@22.1.0.82",
+      "com.wbd.stream@22.0.0.36",
+      "com.wbd.stream@22.1.0.82",
+      "com.peacocktv.peacockandroid@7.11.200",
+      "com.peacocktv.peacockandroid@7.10.200",
+      "com.epix.epix.now@241.0.2026241001",
+      "com.fox.foxone@1.20.0",
+      "com.fox.foxone@1.21.0",
+      "com.fox.foxone@1.22.0",
+      "com.bydeluxe.d3.android.program.starz@6.12.1",
+      "com.bydeluxe.d3.android.program.starz@6.12.2",
+      "com.bydeluxe.d3.android.program.starz@6.12.3",
+      "com.bydeluxe.d3.android.program.starz@6.12.0",
+      "com.pbs.video@5.27.0",
+      "com.espn.score_center@6.13.2",
+      "com.gotv.nflgamecenter.us.lite@18.27.0",
+      "com.gotv.nflgamecenter.us.lite@18.28.0",
+      "com.gotv.nflgamecenter.us.lite@18.29.0",
+      "com.nbaimd.gametime.nba2011@1.2.0.20261103221954",
+      "com.nbaimd.gametime.nba2011@1.4.0.20261113201204",
+      "com.nbaimd.gametime.nba2011@1.1.0.20261026155843",
+      "com.justwatch.justwatch@26.43.8",
+      "com.justwatch.justwatch@26.44.5",
+      "com.justwatch.justwatch@26.45.4",
+      "com.justwatch.justwatch@26.48.2",
+      "com.bamnetworks.mobile.android.gameday.atbat@26.21.0.76",
+      "com.bamnetworks.mobile.android.gameday.atbat@26.22.0.23",
+      "com.nexstar.newsnation@4.94",
+      "com.nexstar.newsnation@4.71",
+      "com.roku.web.trc@2.0.90",
+      "com.roku.web.trc@2.0.94"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Removes the Roku bumper, pre-roll, and mid-roll ads from videos.",
+     "default": true,
+     "versions": [
+      "com.roku.web.trc@2.0.90",
+      "com.roku.web.trc@2.0.94"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "gittermaster/hulu-tv-adblock-patch",
+   "url": "https://github.com/gittermaster/hulu-tv-adblock-patch",
+   "stars": 1,
+   "updated": "2026-12-09",
+   "author": "gittermaster",
+   "description": "This a adblocking patch for the hulu tv app that is installed via the Morphe App. https://github.com/morpheapp",
+   "changelogUrl": "https://raw.githubusercontent.com/gittermaster/hulu-tv-adblock-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=gittermaster/hulu-tv-adblock-patch",
+   "patches": [
+    {
+     "name": "Block analytics & tracking",
+     "description": "Stops the analytics and audience-measurement services in the app's web pages. Experimental, not yet tested on a device.",
+     "category": "Privacy",
+     "versions": [
+      "com.roku.web.trc@2.0.90"
+     ]
+    },
+    {
+     "name": "Disable Pairip license check",
+     "description": "Lets the patched app start by skipping Google's Pairip license check.",
+     "default": true,
+     "versions": [
+      "com.fox.foxone@1.20.0",
+      "com.fox.foxone@1.21.0",
+      "com.roku.web.trc@2.0.90"
+     ]
+    },
+    {
+     "name": "Hide device identifiers",
+     "description": "Hides details about your device from the app. Choose which ones in the patch options.",
+     "options": [
+      {
+       "key": "deviceIds",
+       "title": "Android ID and advertising ID",
+       "description": "Gives the app a random Android ID and a zeroed advertising ID. The DRM ID is left alone, so playback works.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideVpn",
+       "title": "VPN connection",
+       "description": "Hides an active VPN from the app's checks on the device. The app's servers can still detect a VPN from your IP address.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "wifiNetworks",
+       "title": "Nearby Wi-Fi networks",
+       "description": "Hides nearby Wi-Fi networks and the name of yours. Smart-home setup in the app can be affected.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "bluetooth",
+       "title": "Bluetooth scanning",
+       "description": "Stops the app's scans for Bluetooth devices and beacons, and hides paired devices from it. Smart-home setup in the app stops working. Remotes and controllers keep working.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backgroundLocation",
+       "title": "Background location",
+       "description": "Removes the app's access to your location while it is closed or in the background.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "air.com.vudu.air.DownloaderTablet@10.20.a016",
+      "com.moviesanywhere.goo@1.33.0-tv",
+      "com.abc.abcnews@11.12.0",
+      "com.abc.abcnews@11.13.0",
+      "com.cbsnews.ott@8.6.0-1792693002",
+      "com.cnbc.client@7.10.0",
+      "com.zumobi.msnbc@7.9.1",
+      "com.nbcnews.msnbc.mobile@7.10.2 (experimental)",
+      "com.fox.fts.android@2.18.1",
+      "com.fox.fts.android@2.19.1",
+      "com.foxnews.android@5.6.0",
+      "com.tubitv@10.44.5001",
+      "com.tubitv@10.46.5000",
+      "com.disney.disneyplus@26.20.0+rc3-2026.11.02",
+      "com.disney.disneyplus@26.21.0+rc3-2026.11.17",
+      "tv.pluto.android@17.4.0",
+      "tv.pluto.android@17.3.0",
+      "com.wbd.hbomax@22.0.0.36",
+      "com.wbd.hbomax@22.1.0.82",
+      "com.wbd.stream@22.0.0.36",
+      "com.wbd.stream@22.1.0.82",
+      "com.peacocktv.peacockandroid@7.11.200",
+      "com.peacocktv.peacockandroid@7.10.200",
+      "com.epix.epix.now@241.0.2026241001",
+      "com.fox.foxone@1.20.0",
+      "com.fox.foxone@1.21.0",
+      "com.bydeluxe.d3.android.program.starz@6.12.1",
+      "com.bydeluxe.d3.android.program.starz@6.12.2",
+      "com.bydeluxe.d3.android.program.starz@6.12.0",
+      "com.pbs.video@5.27.0",
+      "com.espn.score_center@6.13.2",
+      "com.gotv.nflgamecenter.us.lite@18.27.0",
+      "com.gotv.nflgamecenter.us.lite@18.28.0",
+      "com.gotv.nflgamecenter.us.lite@18.29.0",
+      "com.nbaimd.gametime.nba2011@1.2.0.20261103221954",
+      "com.nbaimd.gametime.nba2011@1.4.0.20261113201204",
+      "com.nbaimd.gametime.nba2011@1.1.0.20261026155843",
+      "com.justwatch.justwatch@26.43.8",
+      "com.justwatch.justwatch@26.44.5",
+      "com.justwatch.justwatch@26.45.4",
+      "com.bamnetworks.mobile.android.gameday.atbat@26.21.0.76",
+      "com.nexstar.newsnation@4.94",
+      "com.nexstar.newsnation@4.71",
+      "com.roku.web.trc@2.0.90"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Removes the Roku bumper, pre-roll, and mid-roll ads from videos.",
+     "default": true,
+     "versions": [
+      "com.roku.web.trc@2.0.90"
+     ]
+    }
+   ]
+  }
+ ]
+}

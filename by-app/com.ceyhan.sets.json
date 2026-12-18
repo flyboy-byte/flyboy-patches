@@ -1,0 +1,70 @@
+{
+ "package": "com.ceyhan.sets",
+ "name": "Hidden Settings",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Adds a setting that makes the background, app bar and navigation bar pure black in dark mode. Cards, the drawer and bottom sheets go black, dim or keep their color. Find it in the app's Settings under hxreborn patches.",
+     "default": true,
+     "versions": [
+      "com.ceyhan.sets@7.47"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "com.ceyhan.sets@7.47"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner and interstitial ads and the ad consent form. Rewarded ads the app offers for a feature are left untouched.",
+     "default": true,
+     "versions": [
+      "com.ceyhan.sets@7.47"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Hidden Settings Premium features, including the AI assistant.",
+     "default": true,
+     "versions": [
+      "com.ceyhan.sets@7.47"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kiraio-moe/Lain-Patches",
+   "url": "https://github.com/kiraio-moe/Lain-Patches",
+   "stars": 79,
+   "updated": "2026-08-20",
+   "author": "kiraio-moe",
+   "description": "Morphe patches ✨",
+   "changelogUrl": "https://raw.githubusercontent.com/kiraio-moe/Lain-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kiraio-moe/Lain-Patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlock premium features such as Disable Ads and access AI Assistant.",
+     "default": true,
+     "versions": [
+      "com.ceyhan.sets@7.34"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "package": "com.nike.plusgps",
+ "name": "Nike Run Club",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 8,
+   "updated": "2026-12-05",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Disable tracker components",
+     "description": "Disables Adobe's extension-discovery service and messaging activities and sets the Firebase Analytics collection opt-outs.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.nike.plusgps@4.80.0",
+      "com.nike.plusgps@4.80.1"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Disables Adobe (Omniture) analytics by stopping the Adobe Experience Platform extension registration, so no tracking payload is built or sent.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.nike.plusgps@4.80.0",
+      "com.nike.plusgps@4.80.1"
+     ]
+    },
+    {
+     "name": "Enable app-wide dark theme",
+     "description": "Extends Nike Run Club's dark theme to the View-based screens (top bar, toolbars, settings shell) by pointing the light theme alias at Nike's own shipped dark theme. Pairs with 'Enable dark mode', which covers the Compose surface.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.nike.plusgps@4.80.0",
+      "com.nike.plusgps@4.80.1"
+     ]
+    },
+    {
+     "name": "Enable dark mode",
+     "description": "Turns on Nike Run Club's built-in dark theme by forcing the DefaultDesignManager colour-mode gate, so the Compose UI renders dark.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.nike.plusgps@4.80.0",
+      "com.nike.plusgps@4.80.1"
+     ]
+    },
+    {
+     "name": "Nike obfuscator access-gate bypass",
+     "description": "Nike Run Club's libnike-obfuscator.so refuses to decrypt its client configuration when the APK is not signed with Nike's key, which breaks the OIDC login (accounts.nike.com answers HTTP 500). This patch forces the library's access gate to allow the transform in every ABI, so the OIDC client id decrypts correctly on re-signed builds.",
+     "default": true,
+     "category": "Compatibility",
+     "versions": [
+      "com.nike.plusgps@4.80.0",
+      "com.nike.plusgps@4.80.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Nike Run Club ships no ad SDK or placement; this disables any ad-SDK auto-init provider and removes the advertising-ID / ad-services / referrer permissions so no advertising ID is exposed.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.nike.plusgps@4.80.0",
+      "com.nike.plusgps@4.80.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

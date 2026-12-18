@@ -1,0 +1,3061 @@
+{
+ "package": "com.zing.zalo",
+ "name": "Zalo",
+ "bundles": [
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 103,
+   "updated": "2026-12-18",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "1-Tap Master Ghost Mode & Stealth Receipts",
+     "description": "Activates 1-Tap Master Ghost Mode (6 stealth shields) and suppresses Read/Delivery/Typing receipts with per-chat stealth overrides.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "1-Tap Media, Story Saver & Expired Media",
+     "description": "Adds 1-tap avatar, cover, Story, ZVideo, and HLS media downloads and keeps expired media accessible.",
+     "default": true,
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "44.1kHz Studio Voice Notes, Speed & .m4a Saver",
+     "description": "Upgrades voice messages to crisp 44.1kHz studio audio with persistent playback speed control, on-device voice-to-text transcript, and 1-tap .m4a audio export.",
+     "default": true,
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "5x2 Contacts Grid, Focus Reader & Profile MP3 Music",
+     "description": "Expands search recent contacts to a dense 5x2 grid, adds distraction-free Chat Focus Reader mode, and restores Profile MP3 Music.",
+     "default": true,
+     "category": "05 · Layout & Declutter",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Ad-Free Inbox, Timeline, Stories & ZVideo Blocker",
+     "description": "Removes inbox ZInstant ads, timeline sponsored cards, Story/Community/Adtima offline ads, ZVideo ads, rolled-media/reaction promos, mutual-feed surveys, and fixed notification-restriction nag banners.",
+     "default": true,
+     "category": "07 · Ads & Telemetry",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Adaptive Launcher Icon Studio",
+     "description": "[15+ Presets] • 11 Adaptive Icons (incl. Black Classic & Black Inverted) + Live Disguise Aliases (Notes, Calculator, Calendar & optional Alternate App Name) + Custom Icon Import • Live switching in Aurora v5.0 Hub without re-patching",
+     "default": true,
+     "category": "04 · Appearance",
+     "options": [
+      {
+       "key": "customForeground",
+       "title": "Custom icon: foreground",
+       "description": "Adaptive icon foreground layer, 432x432 (108dp at xxxhdpi). Keep the art inside the centre 288x288.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customMonochrome",
+       "title": "Custom icon: monochrome",
+       "description": "Themed-icon silhouette (Android 13+), 432x432, white on transparent.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customNotification",
+       "title": "Custom icon: notification",
+       "description": "Status-bar notification icon, 96x96, white on transparent.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customBackgroundImage",
+       "title": "Custom icon: background image",
+       "description": "Adaptive icon background layer, 432x432. Set this or the background color, not both.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customBackgroundColor",
+       "title": "Custom icon: background color",
+       "description": "Solid adaptive icon background. Set this or the background image, not both.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "alternateAppName",
+       "title": "Disguise alias: alternate app name",
+       "description": "Optional custom disguise launcher name (e.g. \"Work Notes\") switchable live inside Aurora Settings without re-patching.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Anti-Recall Keeper & Recalled Message Vault",
+     "description": "Keeps incoming recalled messages visible in-place with clean inline badges and archives them in a local searchable Recalled Message Vault with TXT/JSON export.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Biometric Chat & App Lock",
+     "description": "Secures Zalo & private chats with fail-closed biometric/PIN authentication.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Bottom Navigation Customizer & Minimal Top Bar",
+     "description": "Hides and reorders Zalo bottom navigation tabs and streamlines the top bar for a cleaner workspace.",
+     "default": true,
+     "category": "05 · Layout & Declutter",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "CRM Contact Notes, Bookmarks, Reminders & Drafts",
+     "description": "Stores searchable offline CRM notes per contact, Group Focus Digest & VN Money Tally, unlimited local message bookmarks, per-chat local follow-up reminders, and auto-saved composer drafts.",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Call, Send & Sticker Confirmation Guards",
+     "description": "Prevents accidental taps with confirmation prompts before calling or sending messages/media/stickers (with 60s grace unlock), and hides chat-list call buttons.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Chat Ergonomics, Multi-Select & Pin Jump",
+     "description": "Auto-hides keyboard on scroll, expands input lines & multi-select to 200/100, keeps screen awake, and adds 1-tap pin jump.",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Chat File Keeper & Bulk Media Purge",
+     "description": "Auto-archives chat documents in Chat File Keeper and adds 1-tap per-chat Delete All Media.",
+     "default": true,
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clean Search, Private DNS & Block Update/Rating Nags",
+     "description": "Removes OA promos from global search, bypasses built-in DoH so Android Private DNS / AdGuard work, and blocks rating & update popups.",
+     "default": true,
+     "category": "07 · Ads & Telemetry",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom & Per-Contact Notification Ringtones",
+     "description": "Sets custom global alert sounds and distinct per-contact notification tones with Android 8+ channel sound-reset protection.",
+     "default": true,
+     "category": "06 · Notifications",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom Reactions, Thanos Delete & Disable Chat FX",
+     "description": "Unlocks custom & native expanded chat reaction emojis, hides quick media heart/forward icons (opt-in), adds Thanos snap instant-delete animations, and disables distracting chat effects.",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom Wallpaper, Typeface, Font Scale & Timestamps",
+     "description": "Applies custom per-chat wallpapers with WCAG AAA high-contrast timestamps, loads custom .ttf/.otf typefaces, and fine-tunes global font scaling from 89% to 160%.",
+     "default": true,
+     "category": "04 · Appearance",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Dynamic Accent Colors, Bubble Text & Avatar Comet",
+     "description": "Personalizes header gradients, dynamic accent themes, 5-target chat text & bubble colors, and animated avatar comet rings.",
+     "default": true,
+     "category": "04 · Appearance",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "EXIF Scrubber, CCCD Mosaic & Local .kxv Vault",
+     "description": "Losslessly strips GPS/camera EXIF from shared photos, adds Privacy Mosaic & CCCD Anti-Fraud Watermark Studio, and unlocks the Local Offline AES-256-GCM (.kxv) Vault with Decoy PIN.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "External Link Opener, Partial Copy & Exact Time",
+     "description": "Opens links in external browser, unlocks partial substring & zero-width-free copy, and shows exact HH:mm:ss timestamps.",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Floating Mini Chat Heads & Foldable Bounds Guard",
+     "description": "Enables touch-safe floating Mini Chat Heads, smart screen-edge clamping across rotations, and opt-in adaptive Dual-Pane split Messages layout on foldables & tablets.",
+     "default": true,
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Glass Inbox Filter Chips, Tags & Work Labels",
+     "description": "Adds Liquid Glass inbox filter chips, custom color chat tags, and unlocks Comm4Work chat classification labels.",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Google Photos Picker Redirect",
+     "description": "[Opt-In] • Redirects Zalo's built-in Google Photos media picker & queries manifest to a patched/cloned Google Photos package",
+     "category": "08 · Backup & System",
+     "options": [
+      {
+       "key": "photosPackage",
+       "title": "Photos package name",
+       "description": "Package name of your patched Google Photos app. Its provider authority is derived as <package>.contentprovider.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "app.morphe.android.apps.photos",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Group Member Nicknames & Quick Header Rename",
+     "description": "Enables custom group member nicknames and adds 1-tap quick contact rename in the chat header.",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hidden Zalo Client Features Lab (Undo, HTTP/3, CameraX, PDF)",
+     "description": "Adds 7 opt-in live toggles unlocking 40 verified hidden Zalo client flags: 10s Undo Delete, Floating Date, Realtime Inbox Preview, In-Chat Audio Player, MiniApp PDF, Native View Origin, HTTP/3 (QUIC), Modern CameraX, MediaPipe Face FX, Story Beauty, Friend Cleanup, E2EE Incognito, Clone Group, Account Data Export, Native TTS/STT (incl. E2EE), AI Vision OCR, CallStyle, and JPEG XL/HEIC.",
+     "default": true,
+     "category": "10 · Experimental Labs",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Inbox Privacy Declutter & Compact Layout",
+     "description": "Adds per-chat inbox privacy declutter, local chat highlight flags, compact inbox row layout, and hides Media & Business boxes.",
+     "default": true,
+     "category": "05 · Layout & Declutter",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Inline 8-Language Chat Translator & Smart Auto-Reply",
+     "description": "Translates chat messages inline across 8 languages and runs schedule-linked auto-reply profiles (Driving/After-Work/Meeting/Weekend + VIP skip).",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Lossless Original Photos & Wall Picker",
+     "description": "Sends uncompressed full-resolution photos and enables 4-surface Wall/Comment Google Photos picking.",
+     "default": true,
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "MicroG Dynamite Google Maps Location Bridge",
+     "description": "Routes Zalo's in-app location sharing map cleanly through 16KB-page-size crash-safe MicroG Dynamite Google Maps or an optional custom Google Maps API key (no MicroG required).",
+     "default": true,
+     "category": "08 · Backup & System",
+     "options": [
+      {
+       "key": "mapsApiKey",
+       "title": "Custom Google Maps API key",
+       "description": "Optional Google Maps SDK API key to inject into com.google.android.geo.API_KEY in AndroidManifest.xml (enables Maps directly without MicroG).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "MicroG-RE Drive Backup, OAuth, Intervals & Media Age",
+     "description": "Restores Google Drive backup UI, bridges Drive tokens & OAuth consent cleanly through MicroG-RE, bypasses Drive Contacts permission nags, unlocks 1h/3h/6h/12h intervals, and removes cloud media age cutoffs.",
+     "default": true,
+     "category": "08 · Backup & System",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "My Cloud PIN Lock, 10-Chat & Share Pinning",
+     "description": "Unlocks My Cloud PIN protection, raises pinned-chat limit to 10, and pins favorite chats at top of Share/Forward sheet.",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Non-Root Fast Push Accelerator & Keep-Alive",
+     "description": "Eliminates delayed Zalo messages on aggressive OEM ROMs with rate-budgeted FCM WakeLock, 15s reconnect cap, and clean Keep-Alive.",
+     "default": true,
+     "category": "06 · Notifications",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Notification Burst Cooldown & History Log",
+     "description": "Adds 500-entry offline notification history log and burst cooldown throttling.",
+     "default": true,
+     "category": "06 · Notifications",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Notification Quick Mark-Read, Promo & Stranger Filter",
+     "description": "Adds 1-tap Mark as Read directly on notifications, silences OA promo blasts, and controls stranger message alerts.",
+     "default": true,
+     "category": "06 · Notifications",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "OLED Night Comfort Dimmer & 120Hz Refresh Lock",
+     "description": "Adds a zero-overlay OLED night comfort & warm amber dimmer plus 90/120/144Hz high refresh rate lock for silky scrolling.",
+     "default": true,
+     "category": "04 · Appearance",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Official Accounts & zStyle Blocker",
+     "description": "Hides Official Accounts & zStyle boxes from Messages with per-OA VN Bank/EVN allowlist support.",
+     "default": true,
+     "category": "05 · Layout & Declutter",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Offline HTML/TXT Chat History Exporter",
+     "description": "Exports complete Zalo conversation transcripts cleanly to offline HTML and plain-text archives via Android SAF.",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Offline VietQR Invoice, Bill Splitter & Entity Studio",
+     "description": "Generates scannable VietQR Invoice PNG cards (45+ VN NAPAS banks, CRC-16), Group Bill Splitter, Multi-Photo A4 PDF Binder, Zero-Perm Calendar Meeting Extractor, and Chat Entity Extractor (VN STK/Phones/Couriers).",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "On-Device Image OCR, QR Scanner & Media Inspector",
+     "description": "Extracts Vietnamese/English text and scans QR/VietQR codes offline from chat images, and inspects resolution, file size, EXIF camera metadata, and GPS risk live on photos & videos.",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Passcode Relock Grace Timer",
+     "description": "Configures background relock grace intervals before re-prompting for biometric/PIN lock.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Per-Contact Call Auto-Record & Auto-Mute",
+     "description": "Adds per-contact UID whitelist rules for automatic call recording and opt-in auto-mute microphone on call join.",
+     "default": true,
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "PrismGlass AGSL Nav Dock, Chat & Context Menu",
+     "description": "Renders clean-room Cauchy-dispersion PrismGlass refractive glass across the navigation dock, chat chrome, and conversation context menus, plus an opt-in Full-Bleed iOS 26 Floating Glass mode.",
+     "default": true,
+     "category": "04 · Appearance",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Pro Camera & 1080p Video Capture",
+     "description": "Upgrades Camera2/CameraX capture JPEG quality (95%/100% Pro Lossless) and unlocks 1080p/60fps video uploads.",
+     "default": true,
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Protected Chat Screenshot & Copy Freedom",
+     "description": "Adds opt-in screenshot, screen recording, forwarding, and copy freedom in protected conversations.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Punycode Anti-Phishing & Link Redirect Sandbox",
+     "description": "Detects Punycode/IDN/VNeID/VN-Bank lookalike scam links with SSRF-safe HEAD preview, interactive redirect chain sandbox, and URL tracker stripping.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Pure-Java 1:1 & Group Voice/Video Call Recorder",
+     "description": "Records 1:1 and group voice/video calls cleanly in AAC/Opus/H.264/HEVC using 100% pure-Java MediaMuxer, plus per-contact Call Recordings history in the Messages long-press menu & Chat Info filtered by direction and time.",
+     "default": true,
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Read-Only Composer Lock, Custom TTL & E2EE",
+     "description": "Locks the message input box on chosen announcement/work chats, unlocks flexible disappearing message timers (10s–7d), and enables End-to-End Encryption controls across supported chats.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Recents Shield, Message Blur & Lockscreen Redactor",
+     "description": "Blanks Zalo previews in Android Recents, adds 1-tap shoulder-surfing Message Privacy Blur, and redacts lockscreen previews.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Rich Text Toolbar, Inline VN Calculator & Quick Replies",
+     "description": "Adds Markdown/Rich Text toolbar (Aa), inline Vietnamese money/math calculator (=150k*3+30k + 1-tap VietQR), uncapped quick replies, and expandable input lines.",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Scheduled Message Queue & Birthday Auto-Sender",
+     "description": "Adds a local scheduled message queue with once/daily/yearly repeat scheduling inside Aurora Studios.",
+     "default": true,
+     "category": "03 · Studios & Productivity",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Side-by-side app clone",
+     "description": "[Opt-In] • Isolated ARM64 Zalo clone package (com.zing.zalo.clone) with custom label so you can run a second account beside stock Zalo",
+     "category": "09 · Setup & Coexistence",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Clone package name",
+       "description": "Unique Android package for this clone. Do not select the stock package.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "com.zing.zalo.clone",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "Clone app name",
+       "description": "Name displayed in the launcher and Android app settings.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Zalo Aurora",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Smart Media & Cache Auto-Purge",
+     "description": "Reclaims stale Zalo cache & media files older than 7-90 days while strictly protecting .kxv encrypted vaults and databases.",
+     "default": true,
+     "category": "08 · Backup & System",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Stealth Hidden Chat Search & Biometric Shield",
+     "description": "Hides protected conversation UIDs from local search suggestions and requires biometric unlock before revealing stealth threads.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Stealth Story Viewer, Online Status & Peek",
+     "description": "Views stories & online status privately and adds Read-Only Peek & Pop chat preview without triggering read receipts.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Sticker/GIF Saver, Hidden Packs & Compact Tray",
+     "description": "Saves stickers & GIFs, shares hidden sticker packs, disables sticker autoplay & suggestion clutter, and compacts the sticker tray.",
+     "default": true,
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Timeline, Stories, zCloud & UI Clutter Blocker",
+     "description": "Hides Stories bar, Feed Video & ZVideo tab, disables video autoplay & precache reload, holds stories at end, stops auto-sharing profile updates, and strips friend cards, tooltips, zCloud prompts, Birthday Hub & Discovery dots.",
+     "default": true,
+     "category": "05 · Layout & Declutter",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "True-Black OLED Static Theme",
+     "description": "[Opt-In] • Static resource-level True-Black #000000 dark mode backgrounds with subtly lifted sheets/bubbles and optional pure-black call screen",
+     "category": "04 · Appearance",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unfriend & Group Leave Protection",
+     "description": "Adds two-tap confirmation protection before unfriending a contact or leaving a group.",
+     "default": true,
+     "category": "01 · Security & Privacy",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "VN Notification Keyword Rules & @All Mute",
+     "description": "Adds Work-Hours Quiet Schedule with VIP/call bypass, Vietnamese diacritic-insensitive alert rules, and Group @All mute.",
+     "default": true,
+     "category": "06 · Notifications",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Video Call Beauty, Rotation, Volume Boost & HUD",
+     "description": "Adds clean-room GPU Bilateral Video Call Beauty Studio (6 presets, 5 sliders), smooth landscape rotation, live Wi-Fi/4G/5G call network quality HUD, earpiece/speaker volume boost, and silences Call-Ended toasts.",
+     "default": true,
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Video Call Speaker Volume Fix",
+     "description": "[Opt-In] • Hardware workaround re-applying speaker audio routing after video call connect for devices with low speaker volume",
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Voice Note Mic Gain & Noise Gate DSP",
+     "description": "Adds pure-Java 16-bit PCM mic gain boost (1.0x-3.0x) with soft-knee limiter and configurable noise-gate threshold.",
+     "default": true,
+     "category": "02 · Calls & Media",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Zalo Core & Aurora Hub",
+     "description": "[11 Features] • ARM64 ELF64 Native Signature Fix • Aurora v5.1 Spatial Glass Hub (222+ langs, Dual When ON/OFF cards) • 1-Tap Smart Scenarios & Undo • 1-Tap Safe Mode • Live Hook Health & Crash Flight Recorder • Opt-In Aurora Update Radar • Portable .kxprof Backup • Safe Category-Scoped Cache Sweeper • Chat Media Cache Breakdown • Optional Dev Tools Menu",
+     "default": true,
+     "category": "08 · Backup & System",
+     "options": [
+      {
+       "key": "feedbackEndpoint",
+       "title": "Feedback gateway URL",
+       "description": "Cloudflare Worker endpoint for 1-tap bug reports & feedback.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "https://zaxor-feedback.k4z3x0r.workers.dev/v1/report",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Zalo custom app name",
+     "description": "[Opt-In] • Customizes Zalo's home-screen launcher display name (e.g. Zalo Aurora) without cloning the package",
+     "category": "09 · Setup & Coexistence",
+     "options": [
+      {
+       "key": "appName",
+       "title": "Launcher app name",
+       "description": "Custom home-screen display name for Zalo.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Zalo Aurora",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Zero-Telemetry, Background Trackers & QoS Blocker",
+     "description": "Strips Advertising ID & Firebase Crashlytics, silences background GPS/WebView/MainTab/Timeline/QoS trackers and ZaloSDK preload wakeups, and blocks Zalo QoS tracking endpoints.",
+     "default": true,
+     "category": "07 · Ads & Telemetry",
+     "versions": [
+      "com.zing.zalo@26.12.02",
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "zeldrisho/morphe-patches",
+   "url": "https://github.com/zeldrisho/morphe-patches",
+   "stars": 28,
+   "updated": "2026-11-20",
+   "author": "zeldrisho",
+   "description": "Yet another Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/zeldrisho/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zeldrisho/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Forces pure black surfaces across Zalo's dark theme, including the Me tab root. Light mode is untouched.",
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Bypass Zalo Drive Contacts permission gate",
+     "description": "Allows Drive photo restore account selection without Contacts permission.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Bypass native startup tamper check",
+     "description": "Allows the re-signed app to start on the supported arm64 Zalo build; removes other native ABIs.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Change Zalo app icon",
+     "description": "Replaces the launcher icon with a user-supplied PNG.",
+     "options": [
+      {
+       "key": "iconPath",
+       "title": "PNG icon path",
+       "description": "Path accessible to the patcher. Use a square, non-interlaced 48–512 px PNG, at most 1 MiB, with padding for adaptive masking.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Change Zalo app name",
+     "description": "Changes the app name shown in the launcher.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the app icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Zalo Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Change Zalo package name",
+     "description": "Allows a renamed clone alongside Zalo. Login, push, sharing and deep links may be affected.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The new application package name (for example com.zing.zalo.morphe).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.zing.zalo.morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Chat reaction picker",
+     "description": "Allows the enabled reaction UI without a matching local subscription package. Server restrictions may still apply.",
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Configurable native backup interval",
+     "description": "Sets Zalo 26.08.01's automatic backup interval to 1, 3, 6 or 12 hours. Existing backup requirements still apply. For 26.10.02 use the in-app interval settings.",
+     "options": [
+      {
+       "key": "hours",
+       "title": "Backup interval (hours)",
+       "description": "Choose 1, 3, 6, or 12 hours.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "6",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.08.01"
+     ]
+    },
+    {
+     "name": "Custom Zalo call ringtone",
+     "description": "Adds a global incoming-call audio file choice; the setting is unavailable in the current Zeldris settings screen, so the native ringtone is used by default.",
+     "versions": [
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Customize Zalo accent color",
+     "description": "Recolors Zalo's brand theme attributes from preset colors. Hardcoded colors, images and third-party branding keep their native values.",
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Blocks selected offline and Google-served ads. Story and community sponsored placements require a separate patch.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Disable sponsored placements",
+     "description": "Disables Story and community sponsored placements. Server-delivered and Official Account promotions may remain.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Disable telemetry and crash reporting",
+     "description": "Stops selected Zalo analytics and crash reporting. Messaging is unaffected.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Enable Google Drive photo backup",
+     "description": "Makes Zalo's Google Drive photo backup available to more accounts. Google authorization and Drive retention still apply.",
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Enable avatar saving",
+     "description": "Restores Save photo for avatars opened from a profile and allows screenshots. Other screenshot protections are unchanged.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Enable bubble chat",
+     "description": "Keeps Zalo's bubble-chat entry point available when supported by Android and notification settings.",
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Enable profile cover saving",
+     "description": "Restores Save photo for profile cover photos and allows screenshots. Other viewers are unchanged.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Enable stranger notifications",
+     "description": "Adds an initially off in-app switch to allow Stranger Box notifications. Off uses Zalo's native gate; other settings and delivery restrictions still apply.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Filter promo notifications",
+     "description": "Filters Timeline, Stories and Zalo Video notifications. Message, call, friend-request and birthday notifications are unaffected.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide Business Box",
+     "description": "Hides Business Box from the chat list without hiding ordinary or user-initiated Official Account chats.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide Media Box",
+     "description": "Hides Media Box from the chat list without deleting its content.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide Newsfeed promotions",
+     "description": "Hides native Zinstant ad rows and suggested Zalo Video sections in Newsfeed automatically. Ordinary video posts remain visible.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide chat list ads",
+     "description": "Removes ad cards from the chat list. Server-delivered promotions and other ads may remain.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide navigation tabs",
+     "description": "Adds settings to hide Discovery, Contacts and Timeline individually. Tabs stay visible until hidden in Zeldris Patches; restart to apply.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide zStyle conversation",
+     "description": "Hides the exact name zStyle – Phong cách Zalo from the chat list. Another conversation with the same name is also hidden.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Keep expired media accessible",
+     "description": "Keeps locally stored large chat media accessible after expiry. Missing files and server restrictions are unaffected.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Keep recalled messages",
+     "description": "Adds an initially off recall-retention switch in Zeldris Patches. Preserves locally received content with a recalled label; cannot recover missing content. Restart to apply.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Mark Zalo conversation read from notifications",
+     "description": "Adds a mark-as-read action to eligible message notifications using Zalo's native handler.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Native backup interval settings",
+     "description": "Adds a backup interval choice in Zeldris Patches. Native is the default; existing backup requirements apply.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Notification sound settings",
+     "description": "Kept for compatibility with existing patch selections; the notification settings shortcut is hidden.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Open links externally by default",
+     "description": "Sets Zalo's existing link preference to the external browser by default while preserving the in-app browser option.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Prefer original photo quality",
+     "description": "Enables original photo quality by default. Upload limits and video are unaffected.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Remove AD_ID permission",
+     "description": "Removes Zalo's advertising ID permissions. Messaging is unaffected.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Remove media backup age limit",
+     "description": "Includes media of any age in Drive backup and restore. Drive retention and excluded media still apply.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Save Zalo stories",
+     "description": "Adds the native save action to ordinary photo and video stories from other accounts.",
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Suppress outbound seen status",
+     "description": "Stops sending read receipts while preserving delivery acknowledgements.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Suppress outbound typing status",
+     "description": "Stops sending typing indicators. Incoming typing status is unaffected.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "microG Drive support",
+     "description": "Uses microG-RE for Google Drive account selection and sign-in. Requires app.revanced.android.gms and the app.revanced account type.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.08.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Nezumi-2711/morphe-patches",
+   "url": "https://github.com/Nezumi-2711/morphe-patches",
+   "stars": 13,
+   "updated": "2026-12-16",
+   "author": "Nezumi-2711",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Nezumi-2711/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Nezumi-2711/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Use true-black backgrounds in Zalo's dark mode, with slightly lifted popups, sheets and chat bubbles, and a dimmed call screen that can be made true black in Nezumi's Settings.",
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Auto skin smoothing in video calls",
+     "description": "Turns on Zalo's skin smoothing (\"Mịn da\") automatically when a 1-1 video call starts, so you don't have to switch it on from the call menu every time. Can be turned off in Nezumi's Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Backup frequency",
+     "description": "Adds an auto-backup frequency option to Nezumi Settings (every 1, 2, 6 or 12 hours) for chat and media backups. Zalo's own interval is used when it is shorter.",
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Bug log",
+     "description": "Adds a Debugging section to Nezumi's Settings with a local log the user can export and share with the developer. Errors, crashes and ANRs are always recorded and named by patch; detailed logging and turning the log off completely are options.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Bypass conversation protection",
+     "description": "Unblock screenshots, screen recording, forwarding, copying and saving media in protected conversations when enabled in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Call recording",
+     "description": "Adds a record button to the Zalo call screen for 1-1 and group calls, with options to auto-record voice, video and/or group calls and to auto-send each 1-1 recording to the other person. Voice recordings are saved as m4a (AAC) or ogg (Opus) in Music/ZaloRecordings; video calls (1-1, and group calls while a camera is on) can be recorded with picture as mp4 in Movies/ZaloRecordings, optionally without your own camera. A popup shows how each recording is processed, saved and sent; it can be hidden into a chip and reopened.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Chat File Keeper",
+     "description": "Experimental: this patch is still being tested and may not work correctly yet. Backs up chat photos, videos, voice messages and files, encrypted, to your own S3 server and shows them again in the chat after Zalo deletes them from its servers. Set up in Nezumi Settings.",
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Chat heads instead of Android bubbles",
+     "description": "Use Zalo's overlay chat heads rather than native Android bubbles on Android 11 and newer.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Chat reaction picker",
+     "description": "Allow the enabled chat reaction UI without a matching subscription package.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Clone package",
+     "description": "Install an ARM64 Zalo clone alongside the original with a custom package and app name. Separate accounts are required.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Clone package name",
+       "description": "Unique Android package for this clone. Do not select the stock package.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.zing.zalo.clone",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "Clone app name",
+       "description": "Name displayed in the launcher and Android app settings.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Zalo Clone",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Conversation folders",
+     "description": "Adds a liquid glass tab bar to the top of Messages: All, Focused, Other, Unread, Personal, Groups and your own folders. Long-press a conversation to add it to folders. Configurable in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Custom accent color",
+     "description": "Choose Zalo's accent color and light header gradient in Nezumi's Settings (Android 11+). Buttons, links, tabs, checkmarks and the header follow it, with white or black text picked for contrast. Applied after restarting Zalo.",
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Custom app icon and name",
+     "description": "Adds launcher icon presets (Original, Nature, Glitch, Pixel, and an optional Custom icon from your own images) that can be switched in Nezumi's Settings. The splash screen and Zalo notifications follow the selected icon. When a Custom icon is supplied, App info shows it regardless of the selected preset. An optional alternate app name can be switched there too; when one is supplied, App info, notifications and the share sheet always show it. Text inside Zalo is not changed.",
+     "options": [
+      {
+       "key": "customForeground",
+       "title": "Custom icon: foreground",
+       "description": "Adaptive icon foreground layer, 432x432 (108dp at xxxhdpi). Keep the art inside the centre 288x288.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customMonochrome",
+       "title": "Custom icon: monochrome",
+       "description": "Themed-icon silhouette (Android 13+), 432x432, white on transparent.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customNotification",
+       "title": "Custom icon: notification",
+       "description": "Status-bar notification icon, 96x96, white on transparent.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customBackgroundImage",
+       "title": "Custom icon: background image",
+       "description": "Adaptive icon background layer, 432x432. Set this or the background color, not both.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customBackgroundColor",
+       "title": "Custom icon: background color",
+       "description": "Solid adaptive icon background. Set this or the background image, not both.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "alternateAppName",
+       "title": "Alternate app name",
+       "description": "Optional second launcher name (up to 30 characters), switchable in Nezumi's Settings. When set, App info, notifications and the share sheet always show it.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Custom font",
+     "description": "Choose a font in Nezumi's Settings for Zalo's text, chat messages, info card, options, and contacts.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Custom sounds",
+     "description": "Choose custom notification and incoming-call sounds in Nezumi's Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Customize navigation tabs",
+     "description": "Hide and reorder the tabs of Zalo's main navigation bar in Nezumi Settings. The first tab opens when Zalo starts.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Export chat history",
+     "description": "Adds an Export chat row to chat info that saves the messages and photos stored on this device as a ZIP file with a chat-style HTML page.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Fix video call volume",
+     "description": "Fixes very low incoming voice volume on video calls by re-applying the speaker route after the call connects. Only enable this if your video calls are too quiet on speaker.",
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide Business Box in Messages",
+     "description": "Hide the Business Box row in Messages when enabled in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide Media Box in Messages",
+     "description": "Hide the Media Box row in Messages when enabled in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide OA accounts in Messages",
+     "description": "Hide OA accounts in Messages and/or mute their notifications. Both options are configurable in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide Zalo Video ads",
+     "description": "Stop Zalo Video from loading sponsored videos, overlay, comment and outstream ads when enabled in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide ads in Messages",
+     "description": "Hide Z Instant Ads rows in Zalo's Messages page when enabled in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide delivery receipts",
+     "description": "Suppress outgoing message delivery ACKs when enabled in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide feed ads",
+     "description": "Remove sponsored and advertising items from Zalo's user feed when enabled in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide read receipts",
+     "description": "Keep outgoing read receipts private while retaining delivery ACKs when enabled in Nezumi Settings. Adds a Mark as read button to the chat toolbar for sending a read receipt on demand; the button can be hidden in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide text typing",
+     "description": "Hide outgoing text typing in direct and group chats when enabled in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Keep recalled messages",
+     "description": "Keep received messages and locally available photos after another user recalls them, when enabled in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Liquid glass navigation bar",
+     "description": "Turn the main-screen tab bar into a floating glass pill that content scrolls behind. Can be switched off in Nezumi Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Lock chats",
+     "description": "Lock individual chats behind your fingerprint or screen lock. Locked chats open only after you authenticate, and stay open until you leave the app or turn the screen off (optionally a few minutes longer). Adds a Lock chat row to chat info and a Locked chats list to Nezumi's Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Mark as read from notifications",
+     "description": "Adds Mark as read to chat, reaction, message error and missed Zalo call notifications, and Mark all as read when two or more conversations have notifications. Read receipts follow the Hide read receipts setting.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Message input lines",
+     "description": "Adds a setting to change how many lines the chat message input shows before scrolling.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Mute @All notifications",
+     "description": "Block @All and forced notifications in muted group chats. Configurable in Nezumi Settings and per group in the group options.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Native signature fix",
+     "description": "Allow Zalo 26.11.01 ARM64 to start after patching and re-signing. ARMv7 is not supported.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Notification keyword filter",
+     "description": "Hides notifications whose content contains one of your keywords. Messages that mention you are still notified. Keywords are set in Nezumi Settings.",
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Open links in external browser",
+     "description": "Applies Zalo's \"Mở bằng trình duyệt web\" choice (Settings > Privacy > Chọn cách mở link) to all links, including link-preview video cards, feed and comment links, group board/My Cloud links and scanned QR links. Zalo's own links (zalo.me) still open in Zalo. You must select \"Mở bằng trình duyệt web\" in that setting; with the default \"Mở bằng Zalo\" nothing changes.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Passcode relock grace",
+     "description": "Adds 5, 10 and 30 minute options to Zalo's passcode lock timeout, plus a \"When app closes or screen turns off\" option that keeps Zalo unlocked while you switch apps and locks it when the screen turns off or Zalo is closed.",
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Replace Google services via microG",
+     "description": "Use microG for Google Drive photo backup and Google Maps. Requires microG (app.revanced.android.gms).",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Rich text formatting",
+     "description": "Adds a formatting toolbar (Aa) to the message composer and sends bold, italic, underline, strikethrough, size, color, lists and indent as rich text that the Zalo app and Zalo Web display. Copying a formatted message or composer text and pasting it into the composer keeps the formatting. Toggle in Nezumi's Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Save media",
+     "description": "Adds Save to Gallery for profile avatar, profile cover, Story, Zalo Video, feed videos, and post videos and photos.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Send photos in original quality",
+     "description": "Unlocks Zalo's native original-photo quality option and selects it by default while preserving its normal quality picker.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Share sheet pinned chats",
+     "description": "Adds a Pinned section at the top of the share and forward sheet with your pinned chats (Zalo's own pins plus chats you pin by hand). Adds a Pin to share sheet switch to chat info.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Unlimited quick messages",
+     "description": "Remove the client-side limit on the number of quick messages, ignoring the server-provided cap.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "View online status privately",
+     "description": "Hide your activity and show confirmed current-online status in the individual chat header when available.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Conversation labels",
+     "description": "Unlocks Zalo's conversation labels, synced with Zalo Web/PC, and adds a glass tab bar to filter Messages by label, unread, personal or groups.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Conversation notes",
+     "description": "Adds a private note to every chat, with formatting, from a Private note row in chat info or a header button that shows when the chat has a note.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Custom gallery picker",
+     "description": "Lets the chat picker's gallery button open any installed gallery or file app instead of Google Photos. Long-press the button to change the app.",
+     "default": true,
+     "preRelease": true,
+     "options": [
+      {
+       "key": "photosPackage",
+       "title": "Default gallery app",
+       "description": "Package name of the gallery app to open by default, e.g. app.morphe.android.apps.photos. Leave empty to be asked on first use.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Delete all media",
+     "description": "Adds a Delete all item to each Media Store tab in chat info that deletes every photo, video, link, file or voice message in it after a confirmation.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Hide Zalo Video in feed",
+     "description": "Hides the Zalo Video tray shown between posts in the Newsfeed.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Improve camera capture quality",
+     "description": "Fixes overexposed or blurry photos from Zalo's in-app camera by taking real full-resolution photos and prioritising quality over shutter speed.",
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Modern UI",
+     "description": "Reskins the main and chat screens: flat header, folding search bar, rounded joined bubbles and tighter spacing. Each part can be turned off.",
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Open documents in app",
+     "description": "Opens PDF, text and HTML files from chats in a built-in viewer instead of another app.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MrZen287/zensetting-patches",
+   "url": "https://github.com/MrZen287/zensetting-patches",
+   "stars": 9,
+   "updated": "2026-12-17",
+   "author": "MrZen287",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/MrZen287/zensetting-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MrZen287/zensetting-patches",
+   "patches": [
+    {
+     "name": "Bảng chọn cảm xúc",
+     "description": "Mở rộng lựa chọn cảm xúc cho tin nhắn.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Bật biệt danh trong nhóm",
+     "description": "Mở khóa tính năng đặt và hiển thị biệt danh thành viên trong nhóm chat.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Bỏ giới hạn tin nhắn nhanh",
+     "description": "Bỏ giới hạn số lượng mẫu tin nhắn nhanh.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Bố cục danh sách tin nhắn mới",
+     "description": "Chuyển huy hiệu số tin nhắn chưa đọc lên góc trên bên phải avatar và đưa thời gian gửi xuống dòng thứ 3.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Chặn quảng cáo toàn diện",
+     "description": "Gộp 6 bản vá chặn quảng cáo: quảng cáo chung, nội dung tài trợ, Nhật ký, Tin nhắn, Zalo Video và thông báo khuyến mãi.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Chống dội thông báo (Cooldown)",
+     "description": "Tắt chuông và rung lặp lại khi một hội thoại hoặc nhóm dội nhiều tin liên tiếp trong khoảng thời gian tùy chỉnh ở Cài đặt Zen. Cuộc gọi đến không bao giờ bị tắt tiếng.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Chống theo dõi & Telemetry",
+     "description": "Gộp 4 bản vá quyền riêng tư: chặn tracker chạy nền, chặn máy chủ tracking Zalo/CCT, tắt dữ liệu chẩn đoán và bỏ quyền mã quảng cáo.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Cửa sổ chat nổi",
+     "description": "Hiện cửa sổ chat nổi thay cho bong bóng Android.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Dọn rác & tối ưu giao diện",
+     "description": "Gộp dọn rác giao diện (chấm đỏ Khám phá, Sinh nhật, Video ngắn, gợi ý KB, Stories, ZVideo, zCloud, autoplay, đánh giá app) cùng ẩn zBusiness/zStyle, Business Box và Media Box.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Ghi âm cuộc gọi",
+     "description": "Ghi âm cuộc gọi 1–1 và cuộc gọi nhóm (thoại & video MP4). Hỗ trợ tùy chỉnh định dạng âm thanh (AAC/Opus, bitrate), chất lượng và codec video (H.264/H.265), ghi tự động hoặc thủ công.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Giao diện kính lỏng (Liquid Glass)",
+     "description": "Mở rộng hiệu ứng kính lỏng trong suốt cho toàn bộ giao diện (thanh dock, tab thư mục, tiêu đề, khung chat, thanh Aa, hộp thoại & menu) trên cả màn ngoài và màn trong Fold.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Giữ tin nhắn đã thu hồi",
+     "description": "Giữ bản tin nhắn đã nhận trên thiết bị khi người gửi thu hồi.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Gửi ảnh chất lượng gốc",
+     "description": "Thêm tùy chọn gửi ảnh dưới dạng tệp gốc.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Lưu & bảo toàn media",
+     "description": "Gộp 3 bản vá media: lưu ảnh/video từ các màn hình hỗ trợ, giữ quyền mở media hết hạn trên máy và bỏ giới hạn tuổi media khi sao lưu.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Lưới liên hệ đã tìm",
+     "description": "Hiển thị tối đa 10 liên hệ đã tìm trong Global Search V3 theo lưới 5 cột × 2 hàng, giữ thao tác mở liên hệ và sửa lịch sử.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Mời Zen một ly cà phê",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Mở liên kết bằng trình duyệt ngoài",
+     "description": "Mở liên kết trong trình duyệt của thiết bị.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Nhật ký lỗi Zen",
+     "description": "Ghi lỗi và cho phép xuất nhật ký trong Zen Setting.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Nền đen màn hình gọi",
+     "description": "Thêm tùy chọn nền đen khi gọi ở chế độ tối.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Sao lưu Drive & Maps qua microG",
+     "description": "Hỗ trợ đăng nhập/sao lưu Google Drive và hiển thị Google Maps khi dùng microG.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Tab hội thoại tùy chọn",
+     "description": "Tạo tối đa 8 tab hội thoại tùy chỉnh, có nhãn màu và số tin chưa đọc. Nhấn giữ để đổi tên, sắp xếp hoặc xóa tab. Chạm lại tab đang chọn để đổi màu. Phễu lọc ở cạnh Tất cả trên Blur nhẹ và Liquid Glass. Vuốt vùng tin nhắn để chuyển tab. Bật trong Zen Setting → Hội thoại.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Thanh điều hướng Zen",
+     "description": "Thêm nút Cài đặt Zen vào thanh điều hướng dưới, hỗ trợ avatar đầu màn hình Tin nhắn/Chat và dọn badge dư.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Thông báo tin nhắn người lạ",
+     "description": "Cho phép nhận thông báo khi người lạ nhắn tin.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Tin nhắn hai cột cho máy gập",
+     "description": "Beta. Mở cuộc trò chuyện bên cạnh danh sách trên màn hình rộng.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Tin nhắn thoại chất lượng cao",
+     "description": "Nâng chất lượng ghi âm tin nhắn thoại AAC từ 16 kHz / 64 kbps lên 44.1 kHz / 128 kbps.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Tùy chỉnh bảo vệ trò chuyện",
+     "description": "Thêm tùy chọn điều chỉnh giới hạn bảo vệ trong hội thoại.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Tùy chỉnh số dòng nhập tin nhắn",
+     "description": "Mở rộng khung nhập tin nhắn tự động giãn tối đa tới thanh tiêu đề (mặc định 0, không cần công tắc).",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Tùy chỉnh âm báo",
+     "description": "Đổi âm báo tin nhắn và nhạc chuông cuộc gọi.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Tăng giới hạn chọn nhiều ảnh & tin nhắn",
+     "description": "Nâng giới hạn chọn nhiều tin nhắn lên 200 và gửi hàng loạt ảnh lên 100.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Tương thích chữ ký APK",
+     "description": "Bản vá phụ thuộc cho APK Zalo được ký lại bằng Morphe.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Tạo bản Zalo thứ hai",
+     "description": "Đổi tên gói để cài song song với Zalo hiện có.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Tên gói bản sao",
+       "description": "Dùng tên gói Android riêng cho bản sao, khác tên gói Zalo gốc.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.zing.zalo.clone",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "Tên ứng dụng bản sao",
+       "description": "Tên hiển thị trên màn hình chính và trong Cài đặt Android.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Zalo Clone",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Tắt thông báo @All",
+     "description": "Tùy chọn chặn thông báo @All và thông báo bắt buộc trong nhóm đã tắt thông báo.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Viền sao băng cho avatar",
+     "description": "Thêm viền ánh sáng chuyển động và tùy chọn màu.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Xem trạng thái hoạt động riêng tư",
+     "description": "Tùy chỉnh việc chia sẻ trạng thái hoạt động của bạn.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Đánh dấu đã đọc từ thông báo",
+     "description": "Thêm thao tác đánh dấu đã đọc ngay trên thông báo.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Định dạng chữ trong tin nhắn",
+     "description": "Thêm nút Aa để in đậm, nghiêng, gạch chân, đổi cỡ chữ, màu và tạo danh sách ngay trong ô soạn tin.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Đổi biểu tượng Zalo",
+     "description": "Chọn biểu tượng Gốc, Thiên nhiên, Glitch, Pixel hoặc dùng ảnh của bạn. Biểu tượng màn hình mở và thông báo thay đổi theo lựa chọn.",
+     "default": true,
+     "options": [
+      {
+       "key": "customForeground",
+       "title": "Biểu tượng tùy chỉnh · Lớp trước",
+       "description": "Ảnh lớp trước 432 × 432. Đặt hình chính trong vùng giữa 288 × 288.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customMonochrome",
+       "title": "Biểu tượng tùy chỉnh · Đơn sắc",
+       "description": "Ảnh đơn sắc cho Android 13 trở lên, 432 × 432, hình trắng trên nền trong suốt.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customNotification",
+       "title": "Biểu tượng tùy chỉnh · Thông báo",
+       "description": "Biểu tượng thanh trạng thái 96 × 96, hình trắng trên nền trong suốt.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customBackgroundImage",
+       "title": "Biểu tượng tùy chỉnh · Ảnh nền",
+       "description": "Ảnh nền 432 × 432. Chọn một trong hai tùy chọn ảnh nền hoặc màu nền.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customBackgroundColor",
+       "title": "Biểu tượng tùy chỉnh · Màu nền",
+       "description": "Màu nền đồng nhất. Chọn một trong hai tùy chọn màu nền hoặc ảnh nền.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Đổi phông chữ",
+     "description": "Dùng phông chữ tùy chọn trong Zalo.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Đổi tên gợi nhớ nhanh ở tiêu đề chat",
+     "description": "Nhấn giữ tên người nhận ở thanh tiêu đề chat 1-1 để mở nhanh bảng đổi tên gợi nhớ.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Ẩn tab điều hướng",
+     "description": "Chọn các tab muốn ẩn trên thanh điều hướng.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Ẩn thông báo kết thúc cuộc gọi",
+     "description": "Ẩn thông báo nhỏ khi bên kia kết thúc cuộc gọi.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Ẩn trạng thái đang nhập",
+     "description": "Thêm tùy chọn ẩn báo hiệu đang nhập tin nhắn.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Ẩn trạng thái đã nhận",
+     "description": "Thêm tùy chọn ẩn xác nhận đã nhận tin.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Ẩn trạng thái đã xem",
+     "description": "Thêm tùy chọn ẩn xác nhận đã xem tin nhắn.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Ẩn tài khoản OA",
+     "description": "Tùy chỉnh hiển thị hội thoại OA trong tab Tin nhắn.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ElectroHeavenVN/morphe-patches",
+   "url": "https://github.com/ElectroHeavenVN/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-12",
+   "author": "ElectroHeavenVN",
+   "description": "Morphe patches for Zalo",
+   "changelogUrl": "https://raw.githubusercontent.com/ElectroHeavenVN/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ElectroHeavenVN/morphe-patches",
+   "patches": [
+    {
+     "name": "Clone app",
+     "description": "Change Zalo package name and update the app name to allow multiple installations.",
+     "options": [
+      {
+       "key": "cloneNumber",
+       "title": "Clone number",
+       "description": "The clone number appended to the package name and app name (e.g. 2 -> Zalo Morphe 2). Leave empty to use the default name.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02"
+     ]
+    },
+    {
+     "name": "Integrate ZaloXposed",
+     "description": "Integrates ZaloXposed using a rootless Xposed framework (NPatch or LSPatch). Must be enabled for other Zalo patches from EHVN patches to work.",
+     "default": true,
+     "options": [
+      {
+       "key": "loader",
+       "title": "Xposed framework",
+       "description": "Select the rootless Xposed framework to integrate into the APK.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "NPatch",
+       "values": {
+        "NPatch (x64 only)": "NPatch",
+        "LSPatch (all ABIs)": "LSPatch"
+       }
+      },
+      {
+       "key": "provider",
+       "title": "Inject file provider",
+       "description": "Injects a file provider to manage internal app data files. Useful for backup/restore Zalo data.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "cleartext",
+       "title": "Allow cleartext traffic",
+       "description": "Forces android:usesCleartextTraffic=\"true\" in manifest to allow plain HTTP traffic.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02"
+     ]
+    },
+    {
+     "name": "Block ads & tracking",
+     "description": "Block/hide ads and limit tracking.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Chat heads instead of Android bubbles",
+     "description": "Mini Chat chat-head mode instead of Android bubbles.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Custom background",
+     "description": "Use a custom background image.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Custom disappearing TTL",
+     "description": "Override the disappearing-message timer.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Custom sounds",
+     "description": "Use a custom call ringtone.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Custom theme",
+     "description": "Enable custom theme support. Exclusive to EHVN Patches/ZaloXposed.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Customize navigation tabs",
+     "description": "Customize the bottom navigation row.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Disable chat effects",
+     "description": "Hide fullscreen chat effects.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Extend conversation menu",
+     "description": "Allows extending conversation menu: grid menu, group right menu, and group settings menu.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Fake group role",
+     "description": "Fake my role in groups (client side only).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Hide Business Box in Messages",
+     "description": "Hide the Business Box in Messages.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Hide Media Box in Messages",
+     "description": "Hide the Media Box in Messages.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Hide read receipts",
+     "description": "Suppress outbound seen status.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Hide text typing",
+     "description": "Suppress outbound typing status.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Keep deleted messages",
+     "description": "Prevent incoming messages from being deleted.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Keep recalled messages",
+     "description": "Prevent incoming messages from being recalled.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Restore Google Drive backup",
+     "description": "Restore Google Drive backup support.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Restore profile music",
+     "description": "Restore the old ZingMP3 music on the profile page, replace the ZStyle options.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Send photos in original quality",
+     "description": "Send photos in original quality by default.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Share hidden sticker packs",
+     "description": "Allow sharing sticker packs hidden by Zalo.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Unlock ZCloud",
+     "description": "Unlock ZCloud features. Does not increase My Documents capacity (server side checks).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    },
+    {
+     "name": "Unlock zStyle",
+     "description": "Unlock ZStyle features. Does not unlock the profile customization feature exclusive to ZStyle (server side checks).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zing.zalo@26.09.01",
+      "com.zing.zalo@26.10.01",
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.12.01"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mnhqngl/quang-patches",
+   "url": "https://github.com/mnhqngl/quang-patches",
+   "stars": 4,
+   "updated": "2026-11-07",
+   "author": "mnhqngl",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/mnhqngl/quang-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mnhqngl/quang-patches",
+   "patches": [
+    {
+     "name": "Allow Zalo to see Photos (Zalo)",
+     "description": "Thêm Google Photos bản Morphe vào <queries> của Zalo để Zalo nhìn thấy app này.",
+     "default": true,
+     "options": [
+      {
+       "key": "photosPackage",
+       "title": "Package Photos (Morphe)",
+       "description": "Phải trùng với package đã nhập ở patch \"Change Photos picker package (Zalo)\".",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Change Photos picker package (Zalo)",
+     "description": "Nút Google Photos trong trình chọn ảnh của Zalo sẽ mở Google Photos bản Morphe.",
+     "default": true,
+     "options": [
+      {
+       "key": "photosPackage",
+       "title": "Package Photos (Morphe)",
+       "description": "Package name của Google Photos đã patch bằng Morphe trên máy bạn. Authority của provider được suy ra là <package>.contentprovider.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.10.02",
+      "com.zing.zalo@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rustybrozen/anhpan-patches",
+   "url": "https://github.com/rustybrozen/anhpan-patches",
+   "stars": 3,
+   "updated": "2026-12-09",
+   "author": "rustybrozen",
+   "description": "My personal patches and tweaks",
+   "changelogUrl": "https://raw.githubusercontent.com/rustybrozen/anhpan-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rustybrozen/anhpan-patches",
+   "patches": [
+    {
+     "name": "Allow patched app to start",
+     "description": "Prevents Zalo from crashing on startup after patching (arm64 only).",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Clean chat list",
+     "description": "Hide previews, avatars, dates, draft labels, or rename chats.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom call ringtone",
+     "description": "Replaces Zalo's default incoming call ringtone with your system ringtone or the sound chosen in Android Settings > Apps > Zalo > Notifications > Calls (set to None to mute).",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix notification sound reset",
+     "description": "Fixes Zalo resetting message notification sounds to None. Change the sound in Android Settings > Apps > Zalo > Notifications > Messages, or set to None to mute.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Force highest video quality",
+     "description": "Tries to upload videos to Feed and Story at higher bitrate (may be affected by server-side limits).",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Highlight chats",
+     "description": "Long-press a chat to highlight it as unread.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Minimal top bar & media",
+     "description": "Hide the search bar, QR/add buttons, and quick heart/share buttons on media.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Read-only chats",
+     "description": "Long-press a chat to lock it so you cannot send messages by mistake.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads & tracking",
+     "description": "Removes ads from chats and feed, and completely stops background tracking, usage logging, and crash reports.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Save recalled messages",
+     "description": "Keep messages after they are unsent and mark them as recalled.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Zaloz",
+     "description": "You know, a dumb stupid social app should be dressed in something special. Replaces the app icon and renames the app.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Custom name for the patched Zalo app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "ZaLoz",
+       "values": {
+        "ZaLoz": "ZaLoz",
+        "ZaLồn": "ZaLồn"
+       }
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.11.01",
+      "com.zing.zalo@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "segfawlt/morphe-patches-zalo",
+   "url": "https://github.com/segfawlt/morphe-patches-zalo",
+   "stars": 2,
+   "updated": "2026-12-10",
+   "author": "segfawlt",
+   "description": "Một số patch hữu ích cho Zalo (Morphe) ",
+   "changelogUrl": "https://raw.githubusercontent.com/segfawlt/morphe-patches-zalo/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=segfawlt/morphe-patches-zalo",
+   "patches": [
+    {
+     "name": "Block Official Accounts",
+     "description": "Allows selectively blocking any Official Account via long-press or Zalo Tweaks, plus an optional hide-all-except-allowlist mode.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Bypass native signature check",
+     "description": "Neutralizes native signature verification and System.exit exit-helper via version-safe AArch64 pattern scanning.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide Me tab promo items",
+     "description": "Allows hiding zBusiness, zCloud, and zStyle entries from the Me tab.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide Media Box & Business Box",
+     "description": "Allows hiding Media Box and Business Box from the Messages list.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide Zalo Video and Newsfeed cards",
+     "description": "Allows hiding Zalo Video tab/auto-open and Newsfeed video/OA suggestion cards.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide bottom bar tabs",
+     "description": "Allows hiding Contacts, Discovery, and Timeline tabs in Zalo Tweaks.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide my Seen status",
+     "description": "Hides your outgoing 'Đã xem' status while still showing others', with a quick toggle in the main chat top bar.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide zStyle OA",
+     "description": "Allows hiding the zStyle Official Account from the Messages list.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Remove ads and telemetry",
+     "description": "Disables ad loaders, tracking sinks, sponsored feed cards, and blackholes 45 ad/telemetry URLs.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Zalo Tweaks settings",
+     "description": "Adds the 'Zalo Tweaks' / 'Tùy chỉnh Zalo' menu inside Zalo Settings, with update checker, restart prompt, and bug log export.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.11.02",
+      "com.zing.zalo@26.11.01"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "anhtuan1402/aqua-patches",
+   "url": "https://github.com/anhtuan1402/aqua-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "anhtuan1402",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/anhtuan1402/aqua-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=anhtuan1402/aqua-patches",
+   "patches": [
+    {
+     "name": "Bypass conversation protection",
+     "description": "Unblock screenshots, screen recording, forwarding, copying and saving media in protected conversations when enabled in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Chat reaction picker",
+     "description": "Allow the enabled chat reaction UI without a matching subscription package.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Confirm before calling",
+     "description": "Show a confirmation dialog before placing a voice, video, or group call from a chat header to prevent accidental calls, controlled via Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Custom Google Maps API key",
+     "description": "Replaces Zalo's Google Maps API key with your own so Maps and live location sharing keep working after the app is re-signed. Create a Maps SDK for Android key in Google Cloud Console and restrict it to package com.zing.zalo with the SHA-1 of the key that signs your patched app (Morphe Manager shows it), or leave the key unrestricted. Does nothing while the key is empty.",
+     "options": [
+      {
+       "key": "apiKey",
+       "title": "Google Maps API key",
+       "description": "Your own Maps SDK for Android API key (starts with \"AIza\"). Leave empty to keep Zalo's key.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Disable update popups",
+     "description": "Block Zalo's Google Play in-app update prompts, remote update nags, and new-version notifications so patched installs are not nagged to overwrite themselves.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Drive backup via microG",
+     "description": "Enable Google Drive photo backup and use microG for Drive accounts and authentication.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide Zalo Video ads",
+     "description": "Stop Zalo Video from loading sponsored videos, overlay, comment and outstream ads when enabled in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide ads in Messages",
+     "description": "Hide Z Instant Ads rows in Zalo's Messages page when enabled in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide extra tabs",
+     "description": "Hide unwanted tabs such as Discovery, Zalo Video, or Timeline from Zalo's navigation, individually configurable in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide feed ads",
+     "description": "Remove sponsored and advertising items from Zalo's user feed when enabled in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide read receipts",
+     "description": "Keep outgoing read receipts private while retaining delivery ACKs when enabled in Aqua Settings. Adds a Mark as read button to the chat toolbar for sending a read receipt on demand; the button can be hidden in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Hide typing indicator",
+     "description": "Prevent Zalo from sending \"Typing...\" status to others while you compose messages, controlled via Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Keep recalled messages",
+     "description": "Keep and restore received messages (including live and offline/deferred recalls) with a clear recalled badge beside the sent time when enabled in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Liquid Glass navigation bar",
+     "description": "Transform Zalo's bottom navigation bar into a floating translucent Liquid Glass capsule with live blurred backdrop refraction and a fluid active-tab indicator when enabled in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Native signature fix",
+     "description": "Allow Zalo ARM64 to start after patching and re-signing. ARMv7 is not supported.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Notify on patch updates",
+     "description": "Check GitHub for newer Aqua patch releases and notify you in-app when an update is available, with a manual check option in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Preview chat on long press",
+     "description": "Show an iPhone-style Peek & Pop read-only chat preview when long-pressing a conversation in Zalo without triggering read receipts, controlled via Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "Unlock original quality photos",
+     "description": "Unlocks sending original-quality photos without requiring a zCloud subscription when enabled in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    },
+    {
+     "name": "View online status privately",
+     "description": "Hide your activity and show confirmed current-online status in the individual chat header when available.",
+     "default": true,
+     "versions": [
+      "com.zing.zalo@26.12.01",
+      "com.zing.zalo@26.11.01"
+     ]
+    }
+   ]
+  }
+ ]
+}

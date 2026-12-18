@@ -1,0 +1,58 @@
+{
+ "package": "nl.marktplaats.android",
+ "name": "Marktplaats",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ThreatMetrix",
+     "description": "Stops ThreatMetrix initialization, device/security profiling and its session headers. Independent and enabled by default.",
+     "default": true,
+     "versions": [
+      "nl.marktplaats.android@16.19.0"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Disables optional measurement while preserving normal marketplace services.",
+     "default": true,
+     "versions": [
+      "nl.marktplaats.android@16.19.0"
+     ]
+    },
+    {
+     "name": "Google sign-in via microG-Re",
+     "description": "Routes Google sign-in through an installed microG-Re with Credential Manager support. Preserves the original route when that service is unavailable; device sign-in testing is required.",
+     "default": true,
+     "versions": [
+      "nl.marktplaats.android@16.19.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes explicit display/native advertising slots and advertising startup while preserving genuine seller listings, promoted seller inventory, search metadata and functional services.",
+     "default": true,
+     "versions": [
+      "nl.marktplaats.android@16.19.0"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Prevents the startup cookie popup from being displayed and requests the SDK's reject-all choice. Manual privacy settings remain available.",
+     "default": true,
+     "versions": [
+      "nl.marktplaats.android@16.19.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "package": "autoclicker.clicker.autoclickerapp.autoclickerforgames",
+ "name": "Auto Clicker (for Games)",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes ads locally without a purchase.",
+     "default": true,
+     "versions": [
+      "autoclicker.clicker.autoclickerapp.autoclickerforgames@1.4.9"
+     ]
+    },
+    {
+     "name": "Disable integrity check",
+     "description": "Prevents the splash-screen integrity dialog (\"corrupted file\") on patched builds.",
+     "default": true,
+     "versions": [
+      "autoclicker.clicker.autoclickerapp.autoclickerforgames@1.4.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

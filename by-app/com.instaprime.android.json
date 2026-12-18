@@ -1,0 +1,114 @@
+{
+ "package": "com.instaprime.android",
+ "name": "InstaPrime",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Disable update check",
+     "description": "Turns off InstaPrime's update check so no update dialog or forced update is ever shown.",
+     "default": true,
+     "versions": [
+      "com.instaprime.android@435.0.0.37.76"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Enables an unlimited local Premium subscription in the mod's features and removes the forced update.",
+     "default": true,
+     "versions": [
+      "com.instaprime.android@435.0.0.37.76"
+     ]
+    },
+    {
+     "name": "InstaPrime v8 full mod (beta 2)",
+     "description": "Full InstaPrime V8.1 mod (base 451.0.0.53.80, arm64): local Premium, ads/analytics/update off",
+     "default": true,
+     "versions": [
+      "com.instaprime.android@451.0.0.53.80"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "drappula/morphe-patches",
+   "url": "https://github.com/drappula/morphe-patches",
+   "stars": 4,
+   "updated": "2026-10-28",
+   "author": "drappula",
+   "description": "Morphe patches for InstaPrime (premium unlock)",
+   "changelogUrl": "https://raw.githubusercontent.com/drappula/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=drappula/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the premium subscription by making the subscription check always report an active subscription.",
+     "default": true,
+     "versions": [
+      "com.instaprime.android@435.0.0.37.76",
+      "com.instaprime.android@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "2738720/morphe-instaprime",
+   "url": "https://github.com/2738720/morphe-instaprime",
+   "stars": 3,
+   "updated": "2026-12-06",
+   "author": "2738720",
+   "description": "Morphe patches for InstaPrime (premium unlock)",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=2738720/morphe-instaprime",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks InstaPrime Premium locally (unlimited, shown as valid until 2099).",
+     "default": true,
+     "versions": [
+      "com.instaprime.android@451.0.0.53.80"
+     ]
+    },
+    {
+     "name": "Disable analytics and trackers",
+     "description": "Stops Instagram's analytics uploads and InstaPrime's crash reporting. Third-party SDK trackers are NOT covered yet.",
+     "default": true,
+     "versions": [
+      "com.instaprime.android@451.0.0.53.80"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Turns on InstaPrime's ad-free flag and skips the ad SDK initialiser. Third-party ad SDKs may still contact their servers.",
+     "default": true,
+     "versions": [
+      "com.instaprime.android@451.0.0.53.80"
+     ]
+    },
+    {
+     "name": "Disable update check",
+     "description": "Stops InstaPrime's update check, so no update dialog or forced update is shown.",
+     "default": true,
+     "versions": [
+      "com.instaprime.android@451.0.0.53.80"
+     ]
+    },
+    {
+     "name": "App name: Instagram",
+     "description": "Shows the app as \"Instagram\" in the launcher instead of \"InstaPrime\".",
+     "versions": [
+      "com.instaprime.android@451.0.0.53.80"
+     ]
+    }
+   ]
+  }
+ ]
+}

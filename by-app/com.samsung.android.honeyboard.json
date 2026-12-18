@@ -1,0 +1,1229 @@
+{
+ "package": "com.samsung.android.honeyboard",
+ "name": "Samsung Keyboard",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 459,
+   "updated": "2026-11-30",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Always incognito",
+     "description": "Never learns from what you type.",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Always use GIPHY",
+     "description": "Shows GIPHY GIFs in every language.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Bigger size range",
+     "description": "Lets the keyboard be resized smaller and taller.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Build SBoard",
+     "description": "Builds SBoard, its own keyboard app with its own name and icon.",
+     "category": "SBoard",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Must be a valid Android package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.sboard",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Shown in the keyboard list and App info.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "SBoard",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Renames Samsung Keyboard, so the two keyboards can be told apart.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Shown in the keyboard list and App info.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Private Keyboard",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs next to the system Samsung Keyboard under its own package name.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Must be a valid Android package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.honeyboard",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off Samsung Analytics, crash reports and typed-text collection.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Enable non-One UI ROM support",
+     "description": "Makes Samsung Keyboard usable on non-One UI ROMs.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Faster backspace",
+     "description": "Backspace deletes twice as fast at every speed.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Faster suggestion animations",
+     "description": "Halves the suggestion bar's animation time.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Frosted glass",
+     "description": "Makes the keyboard background see-through and blurred.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide Bitmoji and mojitok",
+     "description": "Removes the Bitmoji and mojitok sticker services.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide Galaxy AI",
+     "description": "Removes Galaxy AI from the toolbar, stickers and settings.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide Samsung Pass",
+     "description": "Removes the Samsung Pass button from the toolbar.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide Translate",
+     "description": "Removes the Translate button from the toolbar.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide new badges",
+     "description": "Removes the \"new\" dots from the toolbar and emoji tabs.",
+     "default": true,
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide predictive text download prompt",
+     "description": "Stops asking to download predictive text on phones other than Galaxy.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide store links",
+     "description": "Removes the Galaxy Store sticker button and Contact us.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide tips",
+     "description": "Stops the keyboard's pop-up tips.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Key vibration length",
+     "description": "Adds a key vibration length slider to Touch feedback (One UI).",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "More toolbar buttons",
+     "description": "Shows more buttons on the toolbar before the ... button.",
+     "category": "SBoard",
+     "options": [
+      {
+       "key": "count",
+       "title": "Buttons",
+       "description": "Samsung's: 7.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 9,
+       "values": {
+        "8": 8,
+        "9": 9,
+        "10": 10
+       }
+      }
+     ],
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "No GIF tracking",
+     "description": "Stops GIPHY and Tenor view and share pings.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "No contacts access",
+     "description": "Removes the contacts permission (names in suggestions).",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "One-handed keyboard on every phone",
+     "description": "Offers the one-handed keyboard mode on every phone.",
+     "default": true,
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Pure black theme",
+     "description": "Makes the Dark and Solid dark themes pure black.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Remove internet permission",
+     "description": "Keeps the keyboard offline. GIFs, stickers, translation, AI tools and language downloads stop working.",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Show GIFs in every region",
+     "description": "Shows the GIF board where the phone's region turns it off.",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Stop remote updates",
+     "description": "Ignores keyboard policies pushed from Samsung's servers.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Voice input without navigation bar button",
+     "description": "Starts voice input without asking for the keyboard button on the navigation bar.",
+     "category": "SBoard",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "AmpleReVanced/revanced-patches",
+   "url": "https://github.com/AmpleReVanced/revanced-patches",
+   "stars": 208,
+   "updated": "2026-12-11",
+   "author": "naijun0403",
+   "description": "Morphe patches for DCinside and other Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/AmpleReVanced/revanced-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AmpleReVanced/revanced-patches",
+   "patches": [
+    {
+     "name": "Enable non-One UI ROM support",
+     "description": "Makes Samsung Keyboard installable and usable on non-One UI ROMs.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.10"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Always incognito",
+     "description": "Never learns from what you type.",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Always use GIPHY",
+     "description": "Shows GIPHY GIFs in every language.",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Autofill in any field",
+     "description": "Shows password and autofill suggestions even when the field already has text.",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Bigger clipboard history",
+     "description": "Keeps more items in the clipboard history.",
+     "default": true,
+     "options": [
+      {
+       "key": "clipboardHistorySize",
+       "title": "Clipboard history size",
+       "description": "How many items the clipboard history keeps.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 200,
+       "values": {
+        "100": 100,
+        "200": 200,
+        "500": 500,
+        "1000": 1000
+       }
+      }
+     ],
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Renames Samsung Keyboard, so the two keyboards can be told apart.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Shown in the keyboard list and App info.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Samsung Keyboard (Heval)",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs next to the system Samsung Keyboard under its own package name.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Must be a valid Android package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.heval.honeyboard",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Clipboard columns",
+     "description": "Sets how many columns the clipboard panel has, and how many recent items its top row shows.",
+     "options": [
+      {
+       "key": "clipboardColumns",
+       "title": "Columns",
+       "description": "How many columns the clipboard panel has (1 to 6).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 3,
+       "values": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+       }
+      }
+     ],
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off Samsung Analytics, crash reports and typed-text collection.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Enable non-One UI ROM support",
+     "description": "Makes Samsung Keyboard usable on non-One UI ROMs.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "No GIF tracking",
+     "description": "Stops GIPHY view and share pings.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "One-handed keyboard",
+     "description": "Offers the one-handed keyboard, for non-Samsung phones.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Patch settings",
+     "description": "Adds a screen to turn supported features on or off.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Remove internet permission",
+     "description": "Keeps the keyboard offline. GIFs, stickers, translation, AI tools and language downloads stop working.",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Restore key vibration",
+     "description": "Brings back the vibration on key taps, for non-Samsung phones.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Show GIFs in every region",
+     "description": "Shows the GIF board where the phone's region turns it off.",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Stop remote updates",
+     "description": "Ignores keyboard policies pushed from Samsung's servers.",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Swipe cursor control",
+     "description": "Offers moving the cursor by swiping on the space bar, for non-Samsung phones.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Swipe down to dismiss",
+     "description": "Swipe down on the suggestion strip or toolbar to hide the keyboard.",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    },
+    {
+     "name": "Toolbar item count",
+     "description": "Lets you place more items in the toolbar's top row; rearrange them in the toolbar editor.",
+     "options": [
+      {
+       "key": "toolbarItems",
+       "title": "Items",
+       "description": "How many items the toolbar's top row holds (8 to 12).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 8,
+       "values": {
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12
+       }
+      }
+     ],
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Rocket-Space/rocket-morphe-patches",
+   "url": "https://github.com/Rocket-Space/rocket-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-14",
+   "author": "Rocket-Space",
+   "description": "Morphe patches: Samsung Keyboard on Honor (MagicOS) and other non-One UI ROMs",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Rocket-Space/rocket-morphe-patches",
+   "patches": [
+    {
+     "name": "Show GIFs in every region",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Always use GIPHY",
+     "description": "",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Enable non-One UI ROM support",
+     "description": "",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide predictive text download prompt",
+     "description": "",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Rocket: Honor (MagicOS) support",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Remove internet permission",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Stop remote updates",
+     "description": "",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Always incognito",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "No GIF tracking",
+     "description": "",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Build SBoard",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Key vibration length",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Faster backspace",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "No contacts access",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Bigger size range",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "More toolbar buttons",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide tips",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide new badges",
+     "description": "",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide store links",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Pure black theme",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Frosted glass",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide Galaxy AI",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide Translate",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Faster suggestion animations",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide Bitmoji and mojitok",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Hide Samsung Pass",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "One-handed keyboard on every phone",
+     "description": "",
+     "default": true,
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    },
+    {
+     "name": "Voice input without navigation bar button",
+     "description": "",
+     "versions": [
+      "com.samsung.android.honeyboard@5.9.50.48",
+      "com.samsung.android.honeyboard@5.9.40.75",
+      "com.samsung.android.honeyboard@5.9.40.48",
+      "com.samsung.android.honeyboard@5.9.40.12",
+      "com.samsung.android.honeyboard@5.9.40.11",
+      "com.samsung.android.honeyboard@5.9.40.6",
+      "com.samsung.android.honeyboard@5.9.30.97",
+      "com.samsung.android.honeyboard@5.9.30.95",
+      "com.samsung.android.honeyboard@5.9.30.90"
+     ]
+    }
+   ]
+  }
+ ]
+}

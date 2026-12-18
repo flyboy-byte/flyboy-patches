@@ -1,0 +1,38 @@
+{
+ "package": "com.candylink.openvpn",
+ "name": "CandyLink VPN",
+ "bundles": [
+  {
+   "repo": "shuhaibnc/morphe-patches",
+   "url": "https://github.com/shuhaibnc/morphe-patches",
+   "stars": 25,
+   "updated": "2026-12-05",
+   "author": "shuhaibnc",
+   "description": "🐈‍⬛ Patches for niche apps",
+   "changelogUrl": "https://raw.githubusercontent.com/shuhaibnc/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=shuhaibnc/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Tracking",
+     "description": "Disable tracking statistics for CandyLink VPN .",
+     "default": true,
+     "versions": [
+      "com.candylink.openvpn@any (experimental)",
+      "com.candylink.openvpn@4.0.2",
+      "com.candylink.openvpn@4.0.1"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Premium features are unlocked and ads are disabled.",
+     "default": true,
+     "versions": [
+      "com.candylink.openvpn@any (experimental)",
+      "com.candylink.openvpn@4.0.2",
+      "com.candylink.openvpn@4.0.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

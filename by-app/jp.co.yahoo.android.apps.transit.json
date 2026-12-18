@@ -1,0 +1,34 @@
+{
+ "package": "jp.co.yahoo.android.apps.transit",
+ "name": "Yahoo!乗換案内",
+ "bundles": [
+  {
+   "repo": "Ayufa/ayufa-patches",
+   "url": "https://github.com/Ayufa/ayufa-patches",
+   "stars": 4,
+   "updated": "2026-12-16",
+   "author": "Ayufa",
+   "description": "Ayufa の自作 Morphe パッチ",
+   "changelogUrl": "https://raw.githubusercontent.com/Ayufa/ayufa-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ayufa/ayufa-patches",
+   "patches": [
+    {
+     "name": "プロモーションを非表示",
+     "description": "Yahoo!乗換案内のLY連携プロモーションモーダルを表示しません。",
+     "default": true,
+     "versions": [
+      "jp.co.yahoo.android.apps.transit@8.5.8"
+     ]
+    },
+    {
+     "name": "広告を非表示",
+     "description": "Yahoo!乗換案内の広告（各画面のバナー・ネイティブ広告、全画面のオーバーレイ広告）を非表示にします。",
+     "default": true,
+     "versions": [
+      "jp.co.yahoo.android.apps.transit@8.5.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

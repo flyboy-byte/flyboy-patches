@@ -1,0 +1,46 @@
+{
+ "package": "com.naver.linewebtoon",
+ "name": "WEBTOON",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 294,
+   "updated": "2026-12-17",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes the ads WEBTOON shows while reading and browsing: the in-viewer top and end ads, the home feed ads, and the title-page banner. Locked episodes (Fast Pass, Daily Pass, coin-unlocked) are served by WEBTOON's servers and still need coins or a wait, so this does not unlock them.",
+     "default": true,
+     "versions": [
+      "com.naver.linewebtoon@3.9.5",
+      "com.naver.linewebtoon@26.102.1",
+      "com.naver.linewebtoon@26.121.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "NightKasumi/webtoon-migrog",
+   "url": "https://github.com/NightKasumi/webtoon-migrog",
+   "stars": 1,
+   "updated": "2026-12-05",
+   "author": "NightKasumi",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/NightKasumi/webtoon-migrog/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=NightKasumi/webtoon-migrog",
+   "patches": [
+    {
+     "name": "Webtoon: skip Play services signature check",
+     "description": "Lets Google sign-in continue to MicroG. Use with GmsCore support (MicroG).",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

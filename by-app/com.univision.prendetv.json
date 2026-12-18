@@ -1,0 +1,115 @@
+{
+ "package": "com.univision.prendetv",
+ "name": "ViX",
+ "bundles": [
+  {
+   "repo": "stivencop414-bot/PatchLab",
+   "url": "https://github.com/stivencop414-bot/PatchLab",
+   "stars": 8,
+   "updated": "2026-12-15",
+   "author": "stivencop414-bot",
+   "description": "Community patches for various apps, compatible with Morphe. Improve privacy, customize features, and reduce ads.",
+   "changelogUrl": "https://raw.githubusercontent.com/stivencop414-bot/PatchLab/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=stivencop414-bot/PatchLab",
+   "patches": [
+    {
+     "name": "Allow screenshots and screen recording",
+     "description": "Removes Window FLAG_SECURE and prevents LuraPlayer SurfaceView from forcing secure mode. Note: hardware-backed Widevine L1 DRM video surfaces may still be blanked by Android.",
+     "default": true,
+     "category": "Interaction",
+     "versions": [
+      "com.univision.prendetv@4.53.0_mobile"
+     ]
+    },
+    {
+     "name": "Auto-skip server-side ads",
+     "description": "Automatically calls LuraPlayer.skipAd() when an ad starts on non-live VOD streams.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.univision.prendetv@4.53.0_mobile"
+     ]
+    },
+    {
+     "name": "Block player ads",
+     "description": "Disables Lura client-side prerolls, pause ads, GAM pod-serve DAI configurations, clip ad tags, and Google IMA ad tag resolution in ViX players.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.univision.prendetv@4.53.0_mobile"
+     ]
+    },
+    {
+     "name": "Bypass OneTrust consent delay",
+     "description": "Skips OneTrust CMP SDK initialization at startup and invokes the startup continuation immediately.",
+     "category": "Privacy",
+     "versions": [
+      "com.univision.prendetv@4.53.0_mobile"
+     ]
+    },
+    {
+     "name": "Bypass forced app update",
+     "description": "Prevents SplashScreenFragment and MainScreenFragment from displaying the blocking AppUpdateDialog.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.univision.prendetv@4.53.0_mobile"
+     ]
+    },
+    {
+     "name": "Disable telemetry and tracking",
+     "description": "Disables NewRelic, Permutive, AppsFlyer attribution, Segment analytics, Conviva/PAL player telemetry, advertising ID collection, and strips advertising permissions.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.univision.prendetv@4.53.0_mobile"
+     ]
+    },
+    {
+     "name": "Hide Cast button",
+     "description": "Hides the Chromecast button and its toolbar container across navigation bars and video player controls.",
+     "category": "Layout",
+     "versions": [
+      "com.univision.prendetv@4.53.0_mobile"
+     ]
+    },
+    {
+     "name": "Hide player upgrade button",
+     "description": "Hides the Watch with ViX Premium promotional button inside video player controls.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.univision.prendetv@4.53.0_mobile"
+     ]
+    },
+    {
+     "name": "Hide promotional popups",
+     "description": "Suppresses Braze in-app promotional dialogs, upgrade banners, and Play Store in-app review prompts.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.univision.prendetv@4.53.0_mobile"
+     ]
+    },
+    {
+     "name": "Skip startup splash video",
+     "description": "Skips the animated splash intro video at app launch so ViX opens directly into the main UI.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.univision.prendetv@4.53.0_mobile"
+     ]
+    },
+    {
+     "name": "Unlock Developer Tools",
+     "description": "Bypasses the passcode gate for ViX's hidden Developer Tools menu. Tap the app version 6 times in Settings to open it.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.univision.prendetv@4.53.0_mobile"
+     ]
+    }
+   ]
+  }
+ ]
+}

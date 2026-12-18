@@ -1,0 +1,34 @@
+{
+ "package": "net.noople.autotransfer.lite",
+ "name": "Auto Transfer",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Enable premium",
+     "description": "Unlocks premium features such as date conditions, multiple rules, and backups.",
+     "default": true,
+     "versions": [
+      "net.noople.autotransfer.lite@4.11.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the banner ads and stops the ad services from starting.",
+     "default": true,
+     "versions": [
+      "net.noople.autotransfer.lite@4.11.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

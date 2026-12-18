@@ -1,0 +1,90 @@
+{
+ "package": "com.dataon.sunfishgo",
+ "name": "GreatDay HR",
+ "bundles": [
+  {
+   "repo": "ravhirizaldi/navhi-morphe-patches",
+   "url": "https://github.com/ravhirizaldi/navhi-morphe-patches",
+   "stars": 4,
+   "updated": "2026-11-05",
+   "author": "ravhirizaldi",
+   "description": "Morphe patches for apps I use",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=ravhirizaldi/navhi-morphe-patches",
+   "patches": [
+    {
+     "name": "Hide developer options and emulator",
+     "description": "Developer options and emulators no longer block attendance.",
+     "default": true,
+     "versions": [
+      "com.dataon.sunfishgo@7.54.0",
+      "com.dataon.sunfishgo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide fake GPS apps",
+     "description": "The app stops listing the fake-GPS apps on the phone and reports location as not mocked.",
+     "default": true,
+     "versions": [
+      "com.dataon.sunfishgo@7.54.0",
+      "com.dataon.sunfishgo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide root",
+     "description": "Attendance no longer fails on a rooted phone.",
+     "default": true,
+     "versions": [
+      "com.dataon.sunfishgo@7.54.0",
+      "com.dataon.sunfishgo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep the saved point in the app",
+     "description": "The map, the attendance form and the background service all get your saved point instead of the real fix.",
+     "default": true,
+     "versions": [
+      "com.dataon.sunfishgo@7.54.0",
+      "com.dataon.sunfishgo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Morphe Settings screen",
+     "description": "Declares the Morphe Settings screen that the menu entry opens.",
+     "default": true,
+     "versions": [
+      "com.dataon.sunfishgo@7.54.0",
+      "com.dataon.sunfishgo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Show Morphe Settings in the menu",
+     "description": "Adds the pin map, the detection switches and the about section behind a menu entry.",
+     "default": true,
+     "versions": [
+      "com.dataon.sunfishgo@7.54.0",
+      "com.dataon.sunfishgo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip signature check",
+     "description": "The modified app starts normally instead of quitting with a \"changed by another party\" warning.",
+     "default": true,
+     "versions": [
+      "com.dataon.sunfishgo@7.54.0",
+      "com.dataon.sunfishgo@any (experimental)"
+     ]
+    },
+    {
+     "name": "Use your own location",
+     "description": "Makes the app read your saved point for every location request and turns the background tracker off.",
+     "default": true,
+     "versions": [
+      "com.dataon.sunfishgo@7.54.0",
+      "com.dataon.sunfishgo@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

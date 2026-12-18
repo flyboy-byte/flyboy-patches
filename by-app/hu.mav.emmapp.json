@@ -1,0 +1,126 @@
+{
+ "package": "hu.mav.emmapp",
+ "name": "MÁVPlusz",
+ "bundles": [
+  {
+   "repo": "hu-liberator/patches",
+   "url": "https://github.com/hu-liberator/patches",
+   "stars": 10,
+   "updated": "2026-11-21",
+   "author": "hu-liberator",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hu-liberator/patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hu-liberator/patches",
+   "patches": [
+    {
+     "name": "Disable Firebase Crashlytics",
+     "description": "Adds the official firebase_crashlytics_collection_enabled=false manifest flag, disabling all crash/log reporting to Firebase Crashlytics at SDK init.",
+     "default": true,
+     "versions": [
+      "hu.mav.emmapp@2.4.19-prod",
+      "hu.mav.emmapp@2.5.16-prod",
+      "hu.mav.emmapp@2.6.13-prod",
+      "hu.mav.emmapp@2.7.6-prod"
+     ]
+    },
+    {
+     "name": "Disable Pairip license check",
+     "description": "Prevents the Pairip-injected Application class from binding to the Play Store licensing service, which would otherwise redirect to / force-close for a side-loaded APK.",
+     "default": true,
+     "versions": [
+      "hu.mav.emmapp@2.4.19-prod",
+      "hu.mav.emmapp@2.5.16-prod",
+      "hu.mav.emmapp@2.6.13-prod",
+      "hu.mav.emmapp@2.7.6-prod"
+     ]
+    },
+    {
+     "name": "Disable Play Integrity failure crash",
+     "description": "Prevents SecurityException when the Play Integrity API call itself fails (APP_NOT_INSTALLED / APP_UID_MISMATCH), as happens for side-loaded APKs.",
+     "default": true,
+     "versions": [
+      "hu.mav.emmapp@2.4.19-prod",
+      "hu.mav.emmapp@2.5.16-prod",
+      "hu.mav.emmapp@2.6.13-prod",
+      "hu.mav.emmapp@2.7.6-prod"
+     ]
+    },
+    {
+     "name": "Disable Play Integrity gating flag wait",
+     "description": "Stops the startup coroutine from waiting forever on a Remote-Config-backed flag to decide whether to run the Play Integrity flow, by always treating it as disabled.",
+     "default": true,
+     "versions": [
+      "hu.mav.emmapp@2.4.19-prod",
+      "hu.mav.emmapp@2.5.16-prod",
+      "hu.mav.emmapp@2.6.13-prod",
+      "hu.mav.emmapp@2.7.6-prod"
+     ]
+    },
+    {
+     "name": "Disable Play Integrity token request",
+     "description": "Makes the Play Integrity token request always fail immediately with an unclassified exception, so the app treats it as gracefully unavailable and continues initialization instead of getting stuck on a Play-Store-required gate.",
+     "default": true,
+     "versions": [
+      "hu.mav.emmapp@2.4.19-prod",
+      "hu.mav.emmapp@2.5.16-prod",
+      "hu.mav.emmapp@2.6.13-prod",
+      "hu.mav.emmapp@2.7.6-prod"
+     ]
+    },
+    {
+     "name": "Disable Play Integrity verdict validation",
+     "description": "Removes client-side SecurityException throws that reject unlicensed/unattested/unrecognized Play Integrity verdicts, without touching unrelated code sharing the same method.",
+     "default": true,
+     "versions": [
+      "hu.mav.emmapp@2.4.19-prod",
+      "hu.mav.emmapp@2.5.16-prod",
+      "hu.mav.emmapp@2.6.13-prod",
+      "hu.mav.emmapp@2.7.6-prod"
+     ]
+    },
+    {
+     "name": "Disable StoreLogs telemetry",
+     "description": "Prevents the app from uploading queued client-side log entries to its own backend telemetry endpoint (.../Log/StoreLogs).",
+     "default": true,
+     "versions": [
+      "hu.mav.emmapp@2.4.19-prod",
+      "hu.mav.emmapp@2.5.16-prod",
+      "hu.mav.emmapp@2.6.13-prod",
+      "hu.mav.emmapp@2.7.6-prod"
+     ]
+    },
+    {
+     "name": "Disable broadcast receiver security check",
+     "description": "Removes SecurityException throws gating a BroadcastReceiver's onReceive, which fail when the broadcast sender isn't verified as the real Play Store.",
+     "default": true,
+     "versions": [
+      "hu.mav.emmapp@2.4.19-prod",
+      "hu.mav.emmapp@2.5.16-prod",
+      "hu.mav.emmapp@2.6.13-prod",
+      "hu.mav.emmapp@2.7.6-prod"
+     ]
+    },
+    {
+     "name": "Disable certificate pinning",
+     "description": "Prevents the app's OkHttp CertificatePinner from ever being installed, allowing HTTPS traffic to be intercepted (e.g. by a proxy) for analysis.",
+     "versions": [
+      "hu.mav.emmapp@2.4.19-prod",
+      "hu.mav.emmapp@2.5.16-prod",
+      "hu.mav.emmapp@2.6.13-prod",
+      "hu.mav.emmapp@2.7.6-prod"
+     ]
+    },
+    {
+     "name": "Trust user-installed certificates",
+     "description": "Adds a user certificate trust anchor to the network security config, so a MITM proxy's installed CA is accepted (this is separate from and in addition to disabling OkHttp's code-level certificate pinning).",
+     "versions": [
+      "hu.mav.emmapp@2.4.19-prod",
+      "hu.mav.emmapp@2.5.16-prod",
+      "hu.mav.emmapp@2.6.13-prod",
+      "hu.mav.emmapp@2.7.6-prod"
+     ]
+    }
+   ]
+  }
+ ]
+}

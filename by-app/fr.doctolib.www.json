@@ -1,0 +1,84 @@
+{
+ "package": "fr.doctolib.www",
+ "name": "Doctolib",
+ "bundles": [
+  {
+   "repo": "smtgpm/morphe-patches-smtgpm",
+   "url": "https://github.com/smtgpm/morphe-patches-smtgpm",
+   "stars": 4,
+   "updated": "2026-12-14",
+   "author": "smtgpm",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/smtgpm/morphe-patches-smtgpm/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=smtgpm/morphe-patches-smtgpm",
+   "patches": [
+    {
+     "name": "Allow Doctolib assistant",
+     "description": "Lets the Doctolib assistant app (https://github.com/smtgpm/doctolib-alerts) search for appointments and watch for free slots through Doctolib, even while Doctolib is closed, and notify you when one opens up. Does nothing until that app is installed. Its requests use your Doctolib session: unknown whether this can affect your account, use at your own risk.",
+     "default": true,
+     "options": [
+      {
+       "key": "allowedCertificates",
+       "title": "Companion app certificates",
+       "description": "Which apps may use the service, by signing certificate. Keep the default for the Doctolib assistant app from https://github.com/smtgpm/doctolib-alerts/releases. Only if you build that app yourself: the SHA-256 digests (hex, comma separated) of your certificates.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "1632e84510592bb7d404ad26305d7c1529477b7d2a2e91b6538785720dc4dcfe",
+       "values": {
+        "Doctolib assistant, from its GitHub releases": "1632e84510592bb7d404ad26305d7c1529477b7d2a2e91b6538785720dc4dcfe"
+       }
+      }
+     ],
+     "versions": [
+      "fr.doctolib.www@5.21.0",
+      "fr.doctolib.www@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable AI features",
+     "description": "Hides the AI assistant chat, its suggestions and its consent screen.",
+     "default": true,
+     "versions": [
+      "fr.doctolib.www@5.21.0",
+      "fr.doctolib.www@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics and tracking",
+     "description": "Turns off Adjust, Datadog, Sentry, Screeb and Doctolib's own analytics, and hides the advertising ID.",
+     "default": true,
+     "versions": [
+      "fr.doctolib.www@5.21.0",
+      "fr.doctolib.www@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable over-the-air updates",
+     "description": "Keeps the app's built-in interface code instead of downloading newer code from Doctolib, so the patched app does not change behind your back.",
+     "default": true,
+     "versions": [
+      "fr.doctolib.www@5.21.0",
+      "fr.doctolib.www@any (experimental)"
+     ]
+    },
+    {
+     "name": "Log network requests",
+     "description": "For development: writes the app's requests and responses, which contain your personal and health data, to the system log (tag DoctolibNetwork).",
+     "versions": [
+      "fr.doctolib.www@5.21.0",
+      "fr.doctolib.www@any (experimental)"
+     ]
+    },
+    {
+     "name": "Refuse cookies and consent",
+     "description": "Refuses all cookies and data sharing purposes automatically, without showing the consent notice.",
+     "default": true,
+     "versions": [
+      "fr.doctolib.www@5.21.0",
+      "fr.doctolib.www@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "package": "com.inwepo.apkinstaller",
+ "name": "APKS Installer",
+ "bundles": [
+  {
+   "repo": "sabbirdj/viper-patches",
+   "url": "https://github.com/sabbirdj/viper-patches",
+   "stars": 3,
+   "updated": "2026-11-22",
+   "author": "sabbirdj",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sabbirdj/viper-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabbirdj/viper-patches",
+   "patches": [
+    {
+     "name": "Remove ads (APKS Installer)",
+     "description": "Disables all ads by forcing the master ads flag MyApplication.m to false and making the ad initializer a no-op. Verified on APKS Installer 2.8-Google.",
+     "default": true,
+     "versions": [
+      "com.inwepo.apkinstaller@2.8-Google"
+     ]
+    }
+   ]
+  }
+ ]
+}

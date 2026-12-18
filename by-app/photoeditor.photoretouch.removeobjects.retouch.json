@@ -1,0 +1,42 @@
+{
+ "package": "photoeditor.photoretouch.removeobjects.retouch",
+ "name": "Photo Retouch",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Bypass signature check",
+     "description": "Stops the app showing the file corrupted reinstall dialog and failing to download its AI models when the patched build is re-signed.",
+     "default": true,
+     "versions": [
+      "photoeditor.photoretouch.removeobjects.retouch@1.40.101"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops the app sending usage reports: the Firebase and Google background upload services are turned off in the app's settings file. Editing, exporting and all other features still work.",
+     "default": true,
+     "versions": [
+      "photoeditor.photoretouch.removeobjects.retouch@1.40.101"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Premium in the app: the premium tools and export options open and the upgrade prompts go away. No account or purchase is created. The editing itself runs on your phone; features that need the maker's servers, if any, still need an account.",
+     "default": true,
+     "versions": [
+      "photoeditor.photoretouch.removeobjects.retouch@1.40.101"
+     ]
+    }
+   ]
+  }
+ ]
+}

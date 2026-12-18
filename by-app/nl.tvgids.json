@@ -1,0 +1,42 @@
+{
+ "package": "nl.tvgids",
+ "name": "TVgids.nl",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Disables OSB, Comscore, Sentry and optional Facebook/Firebase measurement, tracking identifiers and queued telemetry. Includes Hide ads. Keeps manual privacy choices and functional account, guide and messaging paths.",
+     "default": true,
+     "versions": [
+      "nl.tvgids@7.0.16"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes ad placements, their reserved space and explicitly branded promotions. Stops ad-only configuration requests and native ad startup/loading while preserving guide and editorial content.",
+     "default": true,
+     "versions": [
+      "nl.tvgids@7.0.16"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Skips automatic privacy-consent screens after disabling ads and tracking. Records no consent choice and preserves manual cookie settings and existing choices.",
+     "default": true,
+     "versions": [
+      "nl.tvgids@7.0.16"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "package": "com.bambuna.podcastaddict",
+ "name": "Podcast Addict",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.bambuna.podcastaddict@2026.10.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "way-lo/waylo-patches",
+   "url": "https://github.com/way-lo/waylo-patches",
+   "stars": 3,
+   "updated": "2026-12-12",
+   "author": "way-lo",
+   "description": "Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/way-lo/waylo-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=way-lo/waylo-patches",
+   "patches": [
+    {
+     "name": "New episodes notification opens recent episodes",
+     "description": "Tapping the notification for newly found episodes opens the Recent episodes list instead of the New episodes list, where reviewing an episode removes it.",
+     "default": true,
+     "versions": [
+      "com.bambuna.podcastaddict@2026.17.1",
+      "com.bambuna.podcastaddict@2026.16",
+      "com.bambuna.podcastaddict@2026.15",
+      "com.bambuna.podcastaddict@2026.14.1",
+      "com.bambuna.podcastaddict@2026.14",
+      "com.bambuna.podcastaddict@2026.7",
+      "com.bambuna.podcastaddict@any (experimental)"
+     ]
+    },
+    {
+     "name": "Swipe to add/remove on new episodes",
+     "description": "On the New episodes screen, swipe an episode left or right to add it to the playlist, or to remove it if it is already there.",
+     "default": true,
+     "versions": [
+      "com.bambuna.podcastaddict@2026.17.1",
+      "com.bambuna.podcastaddict@2026.16",
+      "com.bambuna.podcastaddict@2026.15",
+      "com.bambuna.podcastaddict@2026.14.1",
+      "com.bambuna.podcastaddict@2026.14",
+      "com.bambuna.podcastaddict@2026.7",
+      "com.bambuna.podcastaddict@any (experimental)"
+     ]
+    },
+    {
+     "name": "Swipe to add/remove on recent episodes",
+     "description": "On the Recent episodes screen, swipe an episode left or right to add it to the playlist, or to remove it if it is already there.",
+     "default": true,
+     "versions": [
+      "com.bambuna.podcastaddict@2026.17.1",
+      "com.bambuna.podcastaddict@2026.16",
+      "com.bambuna.podcastaddict@2026.15",
+      "com.bambuna.podcastaddict@2026.14.1",
+      "com.bambuna.podcastaddict@2026.14",
+      "com.bambuna.podcastaddict@2026.7",
+      "com.bambuna.podcastaddict@any (experimental)"
+     ]
+    },
+    {
+     "name": "Swipe to remove from playlist",
+     "description": "Swipe an episode left or right in the Playlist to remove it from the playlist. Swiping between the Playlist tabs no longer works, tapping the tab titles does.",
+     "default": true,
+     "versions": [
+      "com.bambuna.podcastaddict@2026.17.1",
+      "com.bambuna.podcastaddict@2026.16",
+      "com.bambuna.podcastaddict@2026.15",
+      "com.bambuna.podcastaddict@2026.14.1",
+      "com.bambuna.podcastaddict@2026.14",
+      "com.bambuna.podcastaddict@2026.7",
+      "com.bambuna.podcastaddict@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

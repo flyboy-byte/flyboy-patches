@@ -1,0 +1,83 @@
+{
+ "package": "com.piyush.island",
+ "name": "Shima",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 8,
+   "updated": "2026-12-05",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Bypass PairIP",
+     "description": "Disables Shima+'s PairIP licence/trial verification, restores the real Application class and removes the licence activity.",
+     "default": true,
+     "category": "Compatibility",
+     "versions": [
+      "com.piyush.island@0.5.1"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Adds the official analytics/Crashlytics collection opt-out flags, disables any Google measurement component and removes the install-referrer permission. Shima+ itself ships no telemetry SDK.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.piyush.island@0.5.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Shima+ ships no ad SDK or ad placement; this additionally disables any ad-SDK auto-init provider and removes the advertising-ID / ad-services / install-referrer permissions so no advertising ID is exposed.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.piyush.island@0.5.1"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Forces every \"pro_unlock\" entitlement check to true, unlocking the client-side Pro features without touching the signed purchase store.",
+     "default": true,
+     "category": "Premium",
+     "options": [
+      {
+       "key": "shimaUnlockPro",
+       "title": "Unlock Pro",
+       "description": "Force all pro_unlock entitlement checks to true.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.piyush.island@0.5.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "AsrOfficialDev/Saiyan007",
+   "url": "https://github.com/AsrOfficialDev/Saiyan007",
+   "stars": 7,
+   "updated": "2026-12-16",
+   "author": "AsrOfficialDev",
+   "description": "Custom Android app patch collection for Morphe.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=AsrOfficialDev/Saiyan007",
+   "patches": [
+    {
+     "name": "Saiyan007",
+     "description": "Unlock Shima Pro features and report Google Play as the installer source.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "package": "com.nfo.me.android",
+ "name": "Me",
+ "bundles": [
+  {
+   "repo": "ReemX/morphe-me-patches",
+   "url": "https://github.com/ReemX/morphe-me-patches",
+   "stars": 6,
+   "updated": "2026-11-16",
+   "author": "ReemX",
+   "description": "Morphe patches for the Me caller-ID app (com.nfo.me.android): hide ads + disable interstitials",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=ReemX/morphe-me-patches",
+   "patches": [
+    {
+     "name": "Disable interstitial ads",
+     "description": "Skips full-screen interstitial ads (including the one on launch). Calls the app's own \"no ad, continue\" callback so navigation is unaffected.",
+     "default": true,
+     "versions": [
+      "com.nfo.me.android@7.17.47",
+      "com.nfo.me.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes all inline banner and native ads (call log, contacts, dialer, caller pop-up, profiles, menu, etc.) by neutering the ad host views.",
+     "default": true,
+     "versions": [
+      "com.nfo.me.android@7.17.47",
+      "com.nfo.me.android@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

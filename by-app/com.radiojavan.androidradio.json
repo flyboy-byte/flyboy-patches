@@ -1,0 +1,51 @@
+{
+ "package": "com.radiojavan.androidradio",
+ "name": "Radio Javan",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics and Firebase Sessions from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.radiojavan.androidradio@11.20.1",
+      "com.radiojavan.androidradio@11.23.0",
+      "com.radiojavan.androidradio@11.24.0",
+      "com.radiojavan.androidradio@11.27.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes banner, interstitial, app open and podcast audio ads, the launch promo video and the ad consent form.",
+     "default": true,
+     "versions": [
+      "com.radiojavan.androidradio@11.20.1",
+      "com.radiojavan.androidradio@11.23.0",
+      "com.radiojavan.androidradio@11.24.0",
+      "com.radiojavan.androidradio@11.27.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks RJ Premium downloads, high quality audio, lyrics, unlimited skips and song selection, and hides ads. Requires a signed-in account.",
+     "default": true,
+     "versions": [
+      "com.radiojavan.androidradio@11.20.1",
+      "com.radiojavan.androidradio@11.23.0",
+      "com.radiojavan.androidradio@11.24.0",
+      "com.radiojavan.androidradio@11.27.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

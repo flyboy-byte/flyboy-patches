@@ -1,0 +1,81 @@
+{
+ "package": "net.mbc.shahid",
+ "name": "MBC Shahid",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Android TV support",
+     "description": "Opens the app on Android TV in the phone layout.",
+     "default": true,
+     "versions": [
+      "net.mbc.shahid@8.13.1",
+      "net.mbc.shahid@8.14.0"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Stops AppsFlyer, mParticle, CleverTap, NPAW, Bugsnag, Firebase Analytics and Facebook from collecting usage data.",
+     "default": true,
+     "versions": [
+      "net.mbc.shahid@8.13.1",
+      "net.mbc.shahid@8.14.0"
+     ]
+    },
+    {
+     "name": "Fix sign-in",
+     "description": "Fixes signing in with an email, phone number or social account.",
+     "default": true,
+     "versions": [
+      "net.mbc.shahid@8.13.1",
+      "net.mbc.shahid@8.14.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "net.mbc.shahid@8.13.1",
+      "net.mbc.shahid@8.14.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes video ads, pause ads and sponsored cards on the home, show and Shorts pages.",
+     "default": true,
+     "versions": [
+      "net.mbc.shahid@8.13.1",
+      "net.mbc.shahid@8.14.0"
+     ]
+    },
+    {
+     "name": "Remove root detection",
+     "description": "Opens the app and plays videos on rooted devices.",
+     "default": true,
+     "versions": [
+      "net.mbc.shahid@8.13.1",
+      "net.mbc.shahid@8.14.0"
+     ]
+    },
+    {
+     "name": "Unlock Full HD",
+     "description": "Unlocks Full HD playback. VIP titles require a subscription.",
+     "default": true,
+     "versions": [
+      "net.mbc.shahid@8.13.1",
+      "net.mbc.shahid@8.14.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

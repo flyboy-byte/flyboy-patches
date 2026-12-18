@@ -1,0 +1,42 @@
+{
+ "package": "com.dinoster.flipside",
+ "name": "FlipSide",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 34,
+   "updated": "2026-12-17",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Premium unlock",
+     "description": "Unlocks premium (every locked feature, no trial limit) and stops the Play license check from closing the app.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "com.dinoster.flipside@1.6",
+      "com.dinoster.flipside@1.7.1",
+      "com.dinoster.flipside@2.0",
+      "com.dinoster.flipside@2.1.1"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.dinoster.flipside@1.6",
+      "com.dinoster.flipside@1.7.1",
+      "com.dinoster.flipside@2.0",
+      "com.dinoster.flipside@2.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

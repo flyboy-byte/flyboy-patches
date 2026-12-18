@@ -1,0 +1,38 @@
+{
+ "package": "com.telug.keyboard.for.android",
+ "name": "Desh Telugu Keyboard",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops the keyboard sending typed text, voice input, usage events, device details, install attribution and crash reports to Desh Keyboard, Meta and Firebase.",
+     "default": true,
+     "versions": [
+      "com.telug.keyboard.for.android@17.7.3",
+      "com.telug.keyboard.for.android@17.7.5",
+      "com.telug.keyboard.for.android@17.7.6"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Premium, which removes promoted app suggestions and the Desh Keyboard signature added to messages and shared stickers.",
+     "default": true,
+     "versions": [
+      "com.telug.keyboard.for.android@17.7.3",
+      "com.telug.keyboard.for.android@17.7.5",
+      "com.telug.keyboard.for.android@17.7.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

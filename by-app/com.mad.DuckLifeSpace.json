@@ -1,0 +1,30 @@
+{
+ "package": "com.mad.DuckLifeSpace",
+ "name": "Duck Life 6: Space",
+ "bundles": [
+  {
+   "repo": "MiguelNinja19/miguel-morphe-patches",
+   "url": "https://github.com/MiguelNinja19/miguel-morphe-patches",
+   "stars": 38,
+   "updated": "2026-12-05",
+   "author": "MiguelNinja19",
+   "description": "🧩Patches for Morphe, made with AI",
+   "changelogUrl": "https://raw.githubusercontent.com/MiguelNinja19/miguel-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MiguelNinja19/miguel-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock full game (IAP entitlements)",
+     "description": "Unlocks everything the paid/legacy version and the in-app purchases give in Duck Life 6: Space: injects the three store product ids (ad_block_dl6, super_ad_block_dl6, upgrade_ad_block_dl6) as already-purchased into the Google Play Billing queryPurchases response, so the game's own entitlement pipeline marks ads as blocked (adBlock + superAdBlock) without contacting Google Play. Receipts are accepted because the game performs no signature validation and ships no license check. Note: this game does NOT use PairIP (verified against the manifest and all split APKs).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.mad.DuckLifeSpace@2026.729.2",
+      "com.mad.DuckLifeSpace@2025.11.30",
+      "com.mad.DuckLifeSpace@2024.5.27",
+      "com.mad.DuckLifeSpace@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

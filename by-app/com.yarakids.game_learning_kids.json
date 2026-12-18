@@ -1,0 +1,42 @@
+{
+ "package": "com.yarakids.game_learning_kids",
+ "name": "Yara Kids",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes the banner and the ads between screens.",
+     "default": true,
+     "versions": [
+      "com.yarakids.game_learning_kids@47"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.yarakids.game_learning_kids@47"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks the locked content and removes the ads.",
+     "default": true,
+     "versions": [
+      "com.yarakids.game_learning_kids@47"
+     ]
+    }
+   ]
+  }
+ ]
+}

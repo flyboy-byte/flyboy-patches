@@ -1,0 +1,58 @@
+{
+ "package": "com.nhncorp.skundeadgr",
+ "name": "Undead Slayer",
+ "bundles": [
+  {
+   "repo": "REP-Julian/Morphe-Patches",
+   "url": "https://github.com/REP-Julian/Morphe-Patches",
+   "stars": 4,
+   "updated": "2026-12-15",
+   "author": "REP-Julian",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/REP-Julian/Morphe-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=REP-Julian/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Undead Slayer | 10x EXP Boost",
+     "description": "Multiplies combat EXP gained via Cha_Control.GainExp by 10x.",
+     "default": true,
+     "versions": [
+      "com.nhncorp.skundeadgr@2.0.0"
+     ]
+    },
+    {
+     "name": "Undead Slayer | Always 6-Star Hero Search",
+     "description": "Forces UI_map.GetGeneral to always summon a 6-star hero (g_grade = 5, Lv 120 cap) on both Gold and Jade searches.",
+     "default": true,
+     "versions": [
+      "com.nhncorp.skundeadgr@2.0.0"
+     ]
+    },
+    {
+     "name": "Undead Slayer | Free Shop ($0 Jade Packs)",
+     "description": "Sets all real-money Jade bundle prices in UI_cashshop to 0 and grants Jade via Test_CashBuy without faking currency balances.",
+     "default": true,
+     "versions": [
+      "com.nhncorp.skundeadgr@2.0.0"
+     ]
+    },
+    {
+     "name": "Undead Slayer | Max +4 Forge Upgrade & Free Gems",
+     "description": "Sets Forge hammer gauge to max (208f / +4) on first hit and allows upgrading without consuming gems.",
+     "default": true,
+     "versions": [
+      "com.nhncorp.skundeadgr@2.0.0"
+     ]
+    },
+    {
+     "name": "Undead Slayer | Unlock All Menus & Search",
+     "description": "Unlocks SKILL, RECORD, TRAINING, FORGE, PET, and SEARCH in Story Mode from Stage 1.",
+     "default": true,
+     "versions": [
+      "com.nhncorp.skundeadgr@2.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

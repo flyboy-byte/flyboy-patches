@@ -1,0 +1,45 @@
+{
+ "package": "com.slowlyapp",
+ "name": "Slowly",
+ "bundles": [
+  {
+   "repo": "homelander11/beetle-patches",
+   "url": "https://github.com/homelander11/beetle-patches",
+   "stars": 4,
+   "updated": "2026-10-29",
+   "author": "homelander11",
+   "description": "Custom Morphe patches for multiple Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/homelander11/beetle-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=homelander11/beetle-patches",
+   "patches": [
+    {
+     "name": "Slowly Pairip license check bypass",
+     "description": "Disables Pairip's client-side installer and license enforcement.",
+     "default": true,
+     "versions": [
+      "com.slowlyapp@9.5.6",
+      "com.slowlyapp@9.5.8"
+     ]
+    },
+    {
+     "name": "Slowly avatar builder items",
+     "description": "Enables Avatar Builder items marked as subscription-only without changing coin-priced item checks.",
+     "default": true,
+     "versions": [
+      "com.slowlyapp@9.5.6",
+      "com.slowlyapp@9.5.8"
+     ]
+    },
+    {
+     "name": "Slowly extended Explore filters",
+     "description": "Enables verified client-side Explore filters, including Last online within 48 hours and New Members Only, and raises excluded-country and excluded-topic selection limits.",
+     "default": true,
+     "versions": [
+      "com.slowlyapp@9.5.6",
+      "com.slowlyapp@9.5.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

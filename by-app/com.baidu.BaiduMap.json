@@ -1,0 +1,549 @@
+{
+ "package": "com.baidu.BaiduMap",
+ "name": "百度地图",
+ "bundles": [
+  {
+   "repo": "sjshb57/Morphe-Patches",
+   "url": "https://github.com/sjshb57/Morphe-Patches",
+   "stars": 29,
+   "updated": "2026-12-17",
+   "author": "sjshb57",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sjshb57/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sjshb57/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Fix Signature Compatibility",
+     "description": "Uses the original APK certificate for local signature queries after re-signing.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide AI Tab",
+     "description": "Hides the changeable third navigation entry and its AI overlay.",
+     "default": true,
+     "category": "Home",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Bus Detail Banner Ad",
+     "description": "Hides rotating banner advertisements on bus route detail pages while retaining route alerts.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Bus Feedback Animation",
+     "description": "Keeps the default feedback icon on bus route detail maps instead of promotional animated icons.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Bus Floating Ad",
+     "description": "Hides the floating carbon energy and promotional entries on bus route detail maps.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Bus Taxi Animation",
+     "description": "Hides the animated taxi shortcut icon on bus route detail pages while retaining the taxi button.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Bus Taxi Corner Badge",
+     "description": "Hides the promotional corner badge on the taxi combination filter in bus route results.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Cycling Floating Ad",
+     "description": "Hides the floating promotional entry on cycling route result maps.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Hitchhike Security Center Icon",
+     "description": "Hides the security center shortcut on the hitchhike route result map before booking.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Home Event Entry",
+     "description": "Hides the floating promotional event entry on the home map.",
+     "default": true,
+     "category": "Home",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Home Feed",
+     "description": "Hides the home recommendation feed while preserving the route shortcuts and address controls.",
+     "default": true,
+     "category": "Home",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Home Search Hot Words",
+     "description": "Restores the default search hint instead of rotating or static recommended queries.",
+     "default": true,
+     "category": "Home",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Home Taxi Corner Badge",
+     "description": "Hides the promotional badge on the taxi tab of the home bottom bar.",
+     "default": true,
+     "category": "Home",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Home Yellow Banner",
+     "description": "Hides the horizontal banner on the home map, including rotating banners and notices.",
+     "default": true,
+     "category": "Home",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Message Center Banner",
+     "description": "Hides the top promotional banner ad in the Message Center.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Banner",
+     "description": "Hides the activity banner card on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Campaigns",
+     "description": "Hides the campaigns card on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Car",
+     "description": "Hides the My Car card on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Car Logos",
+     "description": "Hides the navigation car logo recommendation card on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Contribution",
+     "description": "Hides the public contribution card on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Customer Service",
+     "description": "Hides the customer service card on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Daily Rewards",
+     "description": "Hides the daily rewards card on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Finance",
+     "description": "Hides the finance and vehicle recommendation card on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Footprint",
+     "description": "Hides the check-in button on the Mine page footprint card.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Level",
+     "description": "Hides all LV level badges on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Promotional Badges",
+     "description": "Hides promotional corner badges on common Mine page entries.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Promotions",
+     "description": "Hides the promotional operation card on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Sign-in",
+     "description": "Hides the sign-in button and cash reward prompt on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Sports",
+     "description": "Hides the Baidu Sports card on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Mine Voice Recommendations",
+     "description": "Hides the voice pack recommendation cards on the Mine page.",
+     "default": true,
+     "category": "Mine",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Navigation Floating Ad",
+     "description": "Hides floating promotions on the driving route result page.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Nearby Corner Badges",
+     "description": "Hides promotional corner badges on Nearby page grid items.",
+     "default": true,
+     "category": "Nearby",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Nearby Floating Ad",
+     "description": "Hides the bottom-right floating ad widget on the Nearby page.",
+     "default": true,
+     "category": "Nearby",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Place Detail Feed",
+     "description": "Hides the recommendation feed on place detail pages.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Place Detail Hotel Recommendations",
+     "description": "Hides nearby hotel recommendations on place detail pages.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Search AI Tab",
+     "description": "Hides the AI recommendation tab on the search results page.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Search Corner Badges",
+     "description": "Hides promotional corner badges on the search page shortcuts.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Search Detail AI Tab",
+     "description": "Hides the AI assistant tab on the place detail page.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Search Detail Taxi Promotions",
+     "description": "Hides the taxi button promotional badge, banner and animation on the place detail page.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Search Detail Toolbar Buttons",
+     "description": "Hides the write review and report buttons on the place detail toolbar.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Search Trending Rank",
+     "description": "Hides the ranking card on the search page while retaining search history.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Search Voice Bar",
+     "description": "Hides the floating voice prompt on the search page while retaining the keyboard.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Splash Ads",
+     "description": "Skips the home map startup and resume advertisement display paths.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Start Navigation Tag",
+     "description": "Hides promotional tags above the start navigation button.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Substitute Driving Security Center Icon",
+     "description": "Hides the security center shortcut on the designated driving booking map.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Taxi Corner Badges",
+     "description": "Hides dynamic text badges on taxi home function shortcuts.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Taxi Feed",
+     "description": "Hides promotional banners and the recommendation feed on the taxi home page.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Taxi Floating Ad",
+     "description": "Hides the floating promotion on the phone taxi map page.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Taxi Hot Pickup Label",
+     "description": "Hides the popular pickup location label while preserving the address and other status hints.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Taxi My Promotions",
+     "description": "Hides coupon and badge entries and the promotional banner in the taxi user center.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Taxi Notice Banner",
+     "description": "Hides the promotional notice banner on the taxi home page.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Taxi Promotion Popup",
+     "description": "Hides promotional popups on the taxi home page.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Taxi Pull-down Promotion",
+     "description": "Hides promotional pull-down banners on taxi home and route result pages while retaining order notices.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Taxi Result My Entry",
+     "description": "Hides the My shortcut on the taxi route result page while retaining it on the taxi home page.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Taxi Security Center Icon",
+     "description": "Hides the security center shortcut on the taxi home and route result maps.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Taxi VIP Avatar Frame",
+     "description": "Uses the normal avatar layout instead of the VIP avatar decoration on taxi pages.",
+     "default": true,
+     "category": "Taxi",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Version Update Dialog",
+     "description": "Hides the optional application update dialog without changing the update-check flow.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Walk Bike Taxi Promotions",
+     "description": "Hides the animated taxi shortcut icon and promotional badge on walking and cycling route result pages.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    },
+    {
+     "name": "Hide Walking Floating Ad",
+     "description": "Hides the floating promotional entry on walking route result maps.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.BaiduMap@22.3.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

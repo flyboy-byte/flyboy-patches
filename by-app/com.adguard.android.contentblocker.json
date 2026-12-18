@@ -1,0 +1,53 @@
+{
+ "package": "com.adguard.android.contentblocker",
+ "name": "AdGuard Mini",
+ "bundles": [
+  {
+   "repo": "ginDoki19/GinArena-patch",
+   "url": "https://github.com/ginDoki19/GinArena-patch",
+   "stars": 41,
+   "updated": "2026-12-17",
+   "author": "ginDoki19",
+   "description": "Clean, ad-free Morphe patches for popular Android apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/ginDoki19/GinArena-patch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ginDoki19/GinArena-patch",
+   "patches": [
+    {
+     "name": "Disable AdGuard Mini analytics",
+     "description": "Disables crash-reporting and telemetry settings and Sentry entry points. Optional.",
+     "versions": [
+      "com.adguard.android.contentblocker@3.1.1"
+     ]
+    },
+    {
+     "name": "Unlock AdGuard Mini Premium",
+     "description": "Unlocks local Premium features and suppresses license and upgrade prompts.",
+     "default": true,
+     "versions": [
+      "com.adguard.android.contentblocker@3.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 18,
+   "updated": "2026-12-16",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "Unlock lifetime premium",
+     "description": "Unlocks the features behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.adguard.android.contentblocker@3.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

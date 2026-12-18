@@ -1,0 +1,49 @@
+{
+ "package": "com.feelingtouch.crossx",
+ "name": "Dead Crossing",
+ "bundles": [
+  {
+   "repo": "ComoEstaisAmigos/morphe-patches",
+   "url": "https://github.com/ComoEstaisAmigos/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-14",
+   "author": "ComoEstaisAmigos",
+   "description": " Morphe patches for Contract Killer: Zombies (NR) v3.1.0, Contract Killer: Zombies 2: Origins v2.0.1 and Dead Crossing v1.06 ",
+   "changelogUrl": "https://raw.githubusercontent.com/ComoEstaisAmigos/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ComoEstaisAmigos/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Stops the game from sending usage data to analytics and ad services.",
+     "default": true,
+     "versions": [
+      "com.feelingtouch.crossx@1.06"
+     ]
+    },
+    {
+     "name": "Modern Android compatibility",
+     "description": "Fixes the crash at launch on current Android and targets API 25 so that Android 14 and later install the game normally.",
+     "default": true,
+     "versions": [
+      "com.feelingtouch.crossx@1.06"
+     ]
+    },
+    {
+     "name": "Remove unused permissions",
+     "description": "Removes permissions the game no longer needs, such as phone and accounts, along with the dead services that needed them.",
+     "default": true,
+     "versions": [
+      "com.feelingtouch.crossx@1.06"
+     ]
+    },
+    {
+     "name": "Unlimited currency",
+     "description": "A fresh install starts with 99,999,999 Glory and 99,999,999 Gold. If you install the patched app as an update, your current balance stays as it is.",
+     "versions": [
+      "com.feelingtouch.crossx@1.06"
+     ]
+    }
+   ]
+  }
+ ]
+}

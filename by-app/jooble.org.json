@@ -1,0 +1,48 @@
+{
+ "package": "jooble.org",
+ "name": "Jooble",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 8,
+   "updated": "2026-12-05",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Disable AppsFlyer",
+     "description": "No-ops AppsFlyer's start() and logEvent() entry points, so no install attribution or analytics events are sent.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "jooble.org@1.49.0",
+      "jooble.org@1.47.0"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Disables AppsFlyer/Facebook/Google measurement components, switches Facebook app events and Firebase/Crashlytics/Google-Analytics collection off, and removes the install-referrer permission. Push notifications are kept.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "jooble.org@1.49.0",
+      "jooble.org@1.47.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops Google Mobile Ads from initialising (removes the AdMob app id) and strips the advertising-ID, ad-services and install-referrer permissions. Ad slots in the Flutter UI cannot be removed, but they no longer fill.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "jooble.org@1.49.0",
+      "jooble.org@1.47.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

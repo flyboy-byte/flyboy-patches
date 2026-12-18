@@ -1,0 +1,36 @@
+{
+ "package": "apps.ijp.coverscreenos",
+ "name": "CoverScreen OS",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 34,
+   "updated": "2026-12-17",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "apps.ijp.coverscreenos@CSOS_9.0.3_BETA"
+     ]
+    },
+    {
+     "name": "Premium unlock",
+     "description": "Unlocks Pro and removes ads. Also keeps the trial from expiring and the license check from closing the app.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "apps.ijp.coverscreenos@CSOS_9.0.3_BETA"
+     ]
+    }
+   ]
+  }
+ ]
+}

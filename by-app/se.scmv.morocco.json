@@ -1,0 +1,133 @@
+{
+ "package": "se.scmv.morocco",
+ "name": "Avito",
+ "bundles": [
+  {
+   "repo": "Nizarberyan/Avito-Patches",
+   "url": "https://github.com/Nizarberyan/Avito-Patches",
+   "stars": 2,
+   "updated": "2026-11-12",
+   "author": "Nizarberyan",
+   "description": "Morphe patches for the Avito Morocco app",
+   "changelogUrl": "https://raw.githubusercontent.com/Nizarberyan/Avito-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Nizarberyan/Avito-Patches",
+   "patches": [
+    {
+     "name": "Change installer source",
+     "description": "Spoofs the installer source so the app appears to be installed from an app store.",
+     "options": [
+      {
+       "key": "packageInstallerName",
+       "title": "Spoofed package installer name",
+       "description": null,
+       "required": false,
+       "type": "kotlin.String",
+       "default": "com.android.vending",
+       "values": {
+        "Google Play": "com.android.vending",
+        "Samsung Galaxy Store": "com.sec.android.app.samsungapps",
+        "Amazon Appstore": "com.amazon.venezia",
+        "Huawei AppGallery": "com.huawei.appmarket",
+        "Xiaomi GetApps": "com.xiaomi.mipicks"
+       }
+      }
+     ],
+     "versions": [
+      "se.scmv.morocco@10.8.1",
+      "se.scmv.morocco@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Changes the app package name to allow installing the same app multiple times. By default \".morphe\" is appended to the package name. Each cloned install must use a unique package name. Cloning does not work with all apps and using this patch may cause app crashes or other unexpected behavior.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name to use for the cloned app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Default",
+       "values": {
+        "Default": "Default"
+       }
+      },
+      {
+       "key": "updatePermissions",
+       "title": "Update permissions",
+       "description": "Update custom permissions declared by the app. Fixes installation conflicts, but can break features in certain apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "updateProviders",
+       "title": "Update providers",
+       "description": "Update provider names declared by the app. Fixes installation conflicts, but can break features in certain apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "se.scmv.morocco@10.8.1",
+      "se.scmv.morocco@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Play Store updates",
+     "description": "Disables Play Store updates by setting the version code to the maximum allowed. This patch may cause unexpected issues with some apps and does not work if the app is installed by root mounting",
+     "versions": [
+      "se.scmv.morocco@10.8.1",
+      "se.scmv.morocco@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the ad network banners from the search results and from the listing pages, and stops the app from requesting ads.",
+     "default": true,
+     "versions": [
+      "se.scmv.morocco@10.8.1",
+      "se.scmv.morocco@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide shop listings",
+     "description": "Hides listings posted by shops (boutiques) from the home feed and from search results. Search results show shop listings again when a seller type is selected in the search filters.",
+     "default": true,
+     "versions": [
+      "se.scmv.morocco@10.8.1",
+      "se.scmv.morocco@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide sponsored campaigns",
+     "description": "Removes the sponsored campaigns Avito serves itself on every screen: the sticky banner, notification ads, swipe-up ads and touching points.",
+     "default": true,
+     "versions": [
+      "se.scmv.morocco@10.8.1",
+      "se.scmv.morocco@any (experimental)"
+     ]
+    },
+    {
+     "name": "Override certificate pinning",
+     "description": "Overrides certificate pinning, allowing to inspect traffic via a proxy.",
+     "versions": [
+      "se.scmv.morocco@10.8.1",
+      "se.scmv.morocco@any (experimental)"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Spoofs the package signature of the original APK.",
+     "versions": [
+      "se.scmv.morocco@10.8.1",
+      "se.scmv.morocco@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

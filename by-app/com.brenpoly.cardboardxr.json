@@ -1,0 +1,25 @@
+{
+ "package": "com.brenpoly.cardboardxr",
+ "name": "CardboardXR",
+ "bundles": [
+  {
+   "repo": "hinatara/morphe-arcore-patches",
+   "url": "https://github.com/hinatara/morphe-arcore-patches",
+   "stars": 2,
+   "updated": "2026-11-11",
+   "author": "hinatara",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hinatara/morphe-arcore-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hinatara/morphe-arcore-patches",
+   "patches": [
+    {
+     "name": "Force ARCore availability: SUPPORTED_INSTALLED (CardboardXR)",
+     "description": "Experimental: force the real checkAvailability() in CardboardXR (com.google.ar.core.k) to return SUPPORTED_INSTALLED. Fingerprint VERIFIED from the CardboardXR 1.0.0 dex. Does NOT supply a device profile, so AR session creation may still fail.",
+     "versions": [
+      "com.brenpoly.cardboardxr@1.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

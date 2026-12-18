@@ -1,0 +1,108 @@
+{
+ "package": "org.detikcom.rss",
+ "name": "detikcom",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 34,
+   "updated": "2026-12-17",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "org.detikcom.rss@7.15.0",
+      "org.detikcom.rss@7.15.1"
+     ]
+    },
+    {
+     "name": "Fix push notifications",
+     "description": "Makes breaking news notifications arrive in the patched app.",
+     "default": true,
+     "category": "Fix",
+     "versions": [
+      "org.detikcom.rss@7.15.0",
+      "org.detikcom.rss@7.15.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the ad banners, native ads, full-screen ads and video ads, and the ads on detik.com pages opened in the app.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "org.detikcom.rss@7.15.0",
+      "org.detikcom.rss@7.15.1"
+     ]
+    },
+    {
+     "name": "Hide rating prompt",
+     "description": "Removes the \"Suka membaca detikcom?\" sheet that asks to rate the app.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "org.detikcom.rss@7.15.0",
+      "org.detikcom.rss@7.15.1"
+     ]
+    },
+    {
+     "name": "Hide related products",
+     "description": "Removes the related product cards and buttons from vertical videos.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "org.detikcom.rss@7.15.0",
+      "org.detikcom.rss@7.15.1"
+     ]
+    },
+    {
+     "name": "Merge article pages",
+     "description": "Shows every page of a multi-page article in one continuous article, without the page numbers.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "org.detikcom.rss@7.15.0",
+      "org.detikcom.rss@7.15.1"
+     ]
+    },
+    {
+     "name": "Static Milidetik icon",
+     "description": "Replaces the animated Milidetik navigation bar icon with a static monochrome icon.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "org.detikcom.rss@7.15.0",
+      "org.detikcom.rss@7.15.1"
+     ]
+    },
+    {
+     "name": "Stop autoplay",
+     "description": "Stops the videos and live streams embedded in articles from playing on their own. They play when tapped.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "org.detikcom.rss@7.15.0",
+      "org.detikcom.rss@7.15.1"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "org.detikcom.rss@7.15.0",
+      "org.detikcom.rss@7.15.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "package": "sun.way2sms.hyd.com",
+ "name": "Way2News",
+ "bundles": [
+  {
+   "repo": "pardhu23/morphe-patches",
+   "url": "https://github.com/pardhu23/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-15",
+   "author": "pardhu23",
+   "description": "Morphe patches - https://morphe.software/",
+   "changelogUrl": "https://raw.githubusercontent.com/pardhu23/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pardhu23/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Blocks all Google Mobile Ads and Facebook Audience Network ad requests.",
+     "default": true,
+     "versions": [
+      "sun.way2sms.hyd.com@9.58",
+      "sun.way2sms.hyd.com@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Disables Singular attribution and Firebase Analytics tracking.",
+     "default": true,
+     "versions": [
+      "sun.way2sms.hyd.com@9.58",
+      "sun.way2sms.hyd.com@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove feed ads",
+     "description": "Stops the app from inserting its own ad cards (image, video, banner, webview) into the news feed.",
+     "default": true,
+     "versions": [
+      "sun.way2sms.hyd.com@9.58",
+      "sun.way2sms.hyd.com@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

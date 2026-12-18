@@ -1,0 +1,36 @@
+{
+ "package": "com.rubygames.assassin",
+ "name": "Hunter Assassin",
+ "bundles": [
+  {
+   "repo": "MiguelNinja19/miguel-morphe-patches",
+   "url": "https://github.com/MiguelNinja19/miguel-morphe-patches",
+   "stars": 38,
+   "updated": "2026-12-05",
+   "author": "MiguelNinja19",
+   "description": "🧩Patches for Morphe, made with AI",
+   "changelogUrl": "https://raw.githubusercontent.com/MiguelNinja19/miguel-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MiguelNinja19/miguel-morphe-patches",
+   "patches": [
+    {
+     "name": "Auto reward ads",
+     "description": "When a rewarded ad is closed, the game always thinks you watched the entire ad. You get the reward even if you skip or close the ad immediately.",
+     "default": true,
+     "versions": [
+      "com.rubygames.assassin@2.041",
+      "com.rubygames.assassin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlimited gems, rubies & unlock all",
+     "description": "Sets gems, rubies (diamonds), keys and tickets to 9999999. Unlocks VIP (removes ads + VIP rewards + Ninja Assassin VIP character), all assassin characters (2-44), including all Legendary characters (Scarecrow, Dracula, Thor, Wolverine, Myers, Santa, Grinch, Nutcracker, Cricket Player), and all special knives.",
+     "default": true,
+     "versions": [
+      "com.rubygames.assassin@2.041",
+      "com.rubygames.assassin@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

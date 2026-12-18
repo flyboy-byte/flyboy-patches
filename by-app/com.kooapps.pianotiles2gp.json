@@ -1,0 +1,58 @@
+{
+ "package": "com.kooapps.pianotiles2gp",
+ "name": "Piano Tiles 2",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Free ad rewards",
+     "description": "Rewarded videos are granted instantly — tap \"watch ad\" for a revive, boost or bonus and the reward is paid out without playing a video. The reward button is always available.",
+     "default": true,
+     "versions": [
+      "com.kooapps.pianotiles2gp@1.13.8"
+     ]
+    },
+    {
+     "name": "Free in-app purchases",
+     "description": "Real-money store products (diamond packs, bundles, album, resurrection boxes, remove-ads) are granted instantly and locally instead of opening Play Billing, so no payment sheet and no server receipt check is involved.",
+     "default": true,
+     "versions": [
+      "com.kooapps.pianotiles2gp@1.13.8"
+     ]
+    },
+    {
+     "name": "Free store items",
+     "description": "Revives and the speed/miss/exp boosts cost 0 coins or diamonds in the store. Real-money products keep their price.",
+     "default": true,
+     "versions": [
+      "com.kooapps.pianotiles2gp@1.13.8"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Interstitial ads never load, request or show; gameplay resumes through the game's own ad-hidden callback. Banner/preload traffic stops as well.",
+     "default": true,
+     "versions": [
+      "com.kooapps.pianotiles2gp@1.13.8"
+     ]
+    },
+    {
+     "name": "Unlock VIP",
+     "description": "Forces the native PianoIapManager to report an active VIP subscription (isVip = true, subscriber type = 3), unlocking VIP albums, benefits and badges without a server check.",
+     "default": true,
+     "versions": [
+      "com.kooapps.pianotiles2gp@1.13.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

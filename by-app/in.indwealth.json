@@ -1,0 +1,36 @@
+{
+ "package": "in.indwealth",
+ "name": "INDmoney",
+ "bundles": [
+  {
+   "repo": "WZSE/aapam-patches",
+   "url": "https://github.com/WZSE/aapam-patches",
+   "stars": 11,
+   "updated": "2026-12-17",
+   "author": "WZSE",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WZSE/aapam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WZSE/aapam-patches",
+   "patches": [
+    {
+     "name": "Disable App Inventory Tracking",
+     "description": "Prevents INDmoney from querying installed applications, competitor apps, and UPI handlers.",
+     "default": true,
+     "versions": [
+      "in.indwealth@9.9.92",
+      "in.indwealth@any (experimental)"
+     ]
+    },
+    {
+     "name": "Suppress App Blocked Screen",
+     "description": "Neutralizes Talsec RASP callbacks, threat dispatchers, memory map checks, and AppExitTracker to prevent access blocked screens and premature process termination.",
+     "default": true,
+     "versions": [
+      "in.indwealth@9.9.92",
+      "in.indwealth@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

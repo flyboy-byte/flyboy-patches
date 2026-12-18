@@ -1,0 +1,122 @@
+{
+ "package": "pl.solidexplorer2",
+ "name": "Solid Explorer",
+ "bundles": [
+  {
+   "repo": "BholeyKaBhakt/android-patches-xtra",
+   "url": "https://github.com/BholeyKaBhakt/android-patches-xtra",
+   "stars": 100,
+   "updated": "2026-11-30",
+   "author": "BholeyKaBhakt",
+   "description": "Some android app patches (morphe)",
+   "changelogUrl": "https://raw.githubusercontent.com/BholeyKaBhakt/android-patches-xtra/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=BholeyKaBhakt/android-patches-xtra",
+   "patches": [
+    {
+     "name": "Disable Telemetry",
+     "default": true,
+     "versions": [
+      "pl.solidexplorer2@any (experimental)",
+      "pl.solidexplorer2@3.6.6",
+      "pl.solidexplorer2@3.6.5",
+      "pl.solidexplorer2@3.6.4"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "default": true,
+     "versions": [
+      "pl.solidexplorer2@any (experimental)",
+      "pl.solidexplorer2@3.6.6",
+      "pl.solidexplorer2@3.6.5",
+      "pl.solidexplorer2@3.6.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "pl.solidexplorer2@3.6.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 16,
+   "updated": "2026-12-12",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Stops Solid Explorer's Firebase Analytics and Crashlytics collection, both at the app's own analytics switch and through the SDK manifest flags.",
+     "default": true,
+     "versions": [
+      "pl.solidexplorer2@3.7.0b"
+     ]
+    },
+    {
+     "name": "Enable Pro",
+     "description": "Enables the features locked behind the Pro subscription.",
+     "default": true,
+     "versions": [
+      "pl.solidexplorer2@3.7.0b"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ShreeyansB/morphe-patches",
+   "url": "https://github.com/ShreeyansB/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-05",
+   "author": "ShreeyansB",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/ShreeyansB/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ShreeyansB/morphe-patches",
+   "patches": [
+    {
+     "name": "Bottom toolbar",
+     "description": "Adds a setting to move the toolbar, or the toolbar and the path bar, to the bottom of the screen. The floating action button is moved above them.",
+     "default": true,
+     "versions": [
+      "pl.solidexplorer2@3.6.6"
+     ]
+    },
+    {
+     "name": "Fast archive copy",
+     "description": "Copies files out of an archive with a single extraction, instead of extracting the archive again for every file, which can take hours for 7z and RAR archives. Adds a setting to turn this off.",
+     "default": true,
+     "versions": [
+      "pl.solidexplorer2@3.6.6"
+     ]
+    },
+    {
+     "name": "Fix archive extract button",
+     "description": "Fixes the extract button shown inside an opened archive, which fails with an error for any chosen folder.",
+     "default": true,
+     "versions": [
+      "pl.solidexplorer2@3.6.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

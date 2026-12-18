@@ -1,0 +1,54 @@
+{
+ "package": "com.eup.todaiisuper",
+ "name": "Todaii Super",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 34,
+   "updated": "2026-12-17",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and crash reporting.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.eup.todaiisuper@1.1.6"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes Google sign-in work by signing in through microG RE (GmsCore) instead of Google Play services. Needs microG RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.eup.todaiisuper@1.1.6"
+     ]
+    },
+    {
+     "name": "Premium unlock",
+     "description": "Unlocks the client-side Premium checks.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "com.eup.todaiisuper@1.1.6"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.eup.todaiisuper@1.1.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

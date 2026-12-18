@@ -1,0 +1,34 @@
+{
+ "package": "se.perigee.android.seven",
+ "name": "Seven",
+ "bundles": [
+  {
+   "repo": "kanup4m/morphe-patches",
+   "url": "https://github.com/kanup4m/morphe-patches",
+   "stars": 3,
+   "updated": "2026-09-11",
+   "author": "kanup4m",
+   "description": "Custom Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/kanup4m/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kanup4m/morphe-patches",
+   "patches": [
+    {
+     "name": "Seven PairIP Bypass",
+     "description": "Disables PairIP license paywall and error shutdown so the app runs sideloaded. No root required.",
+     "default": true,
+     "versions": [
+      "se.perigee.android.seven@9.25.15-handheld"
+     ]
+    },
+    {
+     "name": "Seven Premium",
+     "description": "Unlocks 7 Club premium by forcing the membership check to true. No root required.",
+     "default": true,
+     "versions": [
+      "se.perigee.android.seven@9.25.15-handheld"
+     ]
+    }
+   ]
+  }
+ ]
+}

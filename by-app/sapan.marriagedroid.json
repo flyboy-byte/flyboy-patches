@@ -1,0 +1,34 @@
+{
+ "package": "sapan.marriagedroid",
+ "name": "Marriage Card Game",
+ "bundles": [
+  {
+   "repo": "franticg33k/morphe-patches",
+   "url": "https://github.com/franticg33k/morphe-patches",
+   "stars": 30,
+   "updated": "2026-12-01",
+   "author": "franticg33k",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/franticg33k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=franticg33k/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove Interstitial Ads",
+     "description": "Stops the between-games Unity LevelPlay/IronSource interstitial from being loaded or shown. The app's own `mm_noads_new` purchase sets `Settings.playWithJokerOld` to suppress it, so this also gives that paid behaviour to builds without the purchase.",
+     "default": true,
+     "versions": [
+      "sapan.marriagedroid@15.6"
+     ]
+    },
+    {
+     "name": "Skip Public Zone Rewarded Ad",
+     "description": "Skips the rewarded Unity LevelPlay video that gates the Public Zone matchmaker and reports it as watched immediately, so the room search starts at once. The app's `mm_noads_new` purchase does not cover this ad.",
+     "default": true,
+     "versions": [
+      "sapan.marriagedroid@15.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

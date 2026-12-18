@@ -1,0 +1,58 @@
+{
+ "package": "com.jamworks.dynamicspot",
+ "name": "dynamicSpot",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED theme",
+     "description": "True black dark mode for AMOLED screens.",
+     "default": true,
+     "versions": [
+      "com.jamworks.dynamicspot@3.02"
+     ]
+    },
+    {
+     "name": "Fix PairIP startup",
+     "description": "Restores the captured PairIP startup data (string constants and lifecycle dispatch) and disables the integrity, license and VM startup checks, so a re-signed patched dynamicSpot starts normally.",
+     "default": true,
+     "versions": [
+      "com.jamworks.dynamicspot@3.02"
+     ]
+    },
+    {
+     "name": "Remove promotions",
+     "description": "Removes the BLYTZA home promotion, rating row and nags, special offers and promotional notifications.",
+     "default": true,
+     "versions": [
+      "com.jamworks.dynamicspot@3.02"
+     ]
+    },
+    {
+     "name": "Stop automatic app selection",
+     "description": "Newly installed apps are no longer added to the notification apps list in the background; every app is only shown after you enable it yourself.",
+     "default": true,
+     "versions": [
+      "com.jamworks.dynamicspot@3.02"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks locally enforced Pro settings, animations, colors and music controls, removes ads and skips the onboarding paywall without creating a Play purchase.",
+     "default": true,
+     "versions": [
+      "com.jamworks.dynamicspot@3.02"
+     ]
+    }
+   ]
+  }
+ ]
+}

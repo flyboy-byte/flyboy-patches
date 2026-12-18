@@ -1,0 +1,81 @@
+{
+ "package": "com.urbandroid.sleep",
+ "name": "Sleep as Android",
+ "bundles": [
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-15",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Sleep as Android Premium. Tap Wait I already Paid when Prompted",
+     "default": true,
+     "versions": [
+      "com.urbandroid.sleep@20260616"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.urbandroid.sleep@20260526"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 16,
+   "updated": "2026-12-12",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Google Analytics for Firebase and the Facebook Audience Network opt-ins, and removes the advertising-ID and Play install-referrer permissions. Ads, Sleep Cloud sync and crash-email reporting keep working.",
+     "default": true,
+     "versions": [
+      "com.urbandroid.sleep@20261206"
+     ]
+    },
+    {
+     "name": "Enable Cloud Premium",
+     "description": "Reports the Sleep Cloud subscription as active. Client side only; the backend may still refuse.",
+     "versions": [
+      "com.urbandroid.sleep@20261206"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Sleep as Android Premium. Tap Wait I already Paid when Prompted",
+     "default": true,
+     "versions": [
+      "com.urbandroid.sleep@20261206"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "package": "com.sygic.truck",
+ "name": "Sygic GPS Truck & Caravan",
+ "bundles": [
+  {
+   "repo": "georgewoodall82/sygic-patches",
+   "url": "https://gitlab.com/georgewoodall82/sygic-patches",
+   "stars": 0,
+   "updated": "",
+   "author": "georgewoodall82",
+   "description": "Community Morphe patches for Sygic GPS Truck & Caravan (com.sygic.truck): experimental store/billing unlock. Tested against 26.1.9.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=georgewoodall82/sygic-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Experimental: forces Sygic Truck store/billing checks to true (isBillingSupported, buyDone, StoreIsEnabled/Supported, sidebar license).",
+     "default": true,
+     "versions": [
+      "com.sygic.truck@26.1.9",
+      "com.sygic.truck@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Trial Expiry (native)",
+     "description": "Patches libAura.so CLicenseInterface::CheckLicenses so licence records never expire, and strips the 'Premium: N days left' countdown from all language files.",
+     "default": true,
+     "versions": [
+      "com.sygic.truck@26.1.9",
+      "com.sygic.truck@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

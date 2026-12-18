@@ -1,0 +1,34 @@
+{
+ "package": "customstickermaker.whatsappstickers.personalstickersforwhatsapp",
+ "name": "StickerMaker - WASticker",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "StickerMaker Remove Ads",
+     "description": "Stops the app from requesting and showing any ad (interstitial, app open, native and banner).",
+     "default": true,
+     "versions": [
+      "customstickermaker.whatsappstickers.personalstickersforwhatsapp@1.30.80"
+     ]
+    },
+    {
+     "name": "StickerMaker Unlock Pro",
+     "description": "Marks the app as Pro: no ads, no Pro paywalls or offer pop-ups, and the Pro-only editor tools unlocked.",
+     "default": true,
+     "versions": [
+      "customstickermaker.whatsappstickers.personalstickersforwhatsapp@1.30.80"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "package": "vomic.v1",
+ "name": "vomic漫",
+ "bundles": [
+  {
+   "repo": "sjshb57/Morphe-Patches",
+   "url": "https://github.com/sjshb57/Morphe-Patches",
+   "stars": 29,
+   "updated": "2026-12-17",
+   "author": "sjshb57",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sjshb57/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sjshb57/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Clean APK Files",
+     "description": "Removes selected auxiliary files from the APK root. May affect some features.",
+     "default": true,
+     "category": "Cleanup",
+     "versions": [
+      "com.miui.player@4.41.1.23-R",
+      "com.weico.international@7.0.0",
+      "com.gzhi.neatreader.r2.main@8.3.5",
+      "com.paget96.batteryguru@2.5.1.3",
+      "vomic.v1@1.3.0",
+      "com.PixelStudio@5.57",
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Clean Manifest",
+     "description": "Removes selected advertising, analytics, advertising ID and Weibo declarations. May affect related integrations.",
+     "default": true,
+     "category": "Cleanup",
+     "versions": [
+      "vomic.v1@1.3.0"
+     ]
+    },
+    {
+     "name": "Disable Ads",
+     "description": "Disables the Pangle Flutter advertising plugin.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "vomic.v1@1.3.0"
+     ]
+    },
+    {
+     "name": "Disable Advertising ID",
+     "description": "Disables Huawei and Honor advertising ID access while preserving the original error callbacks.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "vomic.v1@1.3.0"
+     ]
+    },
+    {
+     "name": "Disable Analytics",
+     "description": "Disables the Umeng Flutter plugin.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "vomic.v1@1.3.0"
+     ]
+    },
+    {
+     "name": "Disable Reading Ad Dialog",
+     "description": "Disables the automatic reading ad promotion dialog without changing membership status.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "vomic.v1@1.3.0"
+     ]
+    },
+    {
+     "name": "Disable Weibo Integration",
+     "description": "Disables the Weibo Flutter plugin. Weibo login and sharing may be unavailable.",
+     "default": true,
+     "category": "Cleanup",
+     "versions": [
+      "vomic.v1@1.3.0"
+     ]
+    },
+    {
+     "name": "Hide Profile Ad Entry",
+     "description": "Hides the advertising entry in the profile toolbar.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "vomic.v1@1.3.0"
+     ]
+    },
+    {
+     "name": "Hide Reading Ads",
+     "description": "Hides chapter advertising areas and the reward-ad promotion entry without changing membership status.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "vomic.v1@1.3.0"
+     ]
+    },
+    {
+     "name": "Hide Screenshot Feedback",
+     "description": "Hides the feedback overlay shown after taking a screenshot.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "vomic.v1@1.3.0"
+     ]
+    },
+    {
+     "name": "Remove Unused Languages",
+     "description": "Removes translations except the selected languages, keeping default resources.",
+     "default": true,
+     "category": "Cleanup",
+     "options": [
+      {
+       "key": "keptLocales",
+       "title": "Languages to keep",
+       "description": "Android language qualifiers to keep, e.g. zh-rCN, en-rUS, ja or b+zh+Hans. Default resources are always kept.",
+       "required": true,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [
+        "zh",
+        "zh-rCN",
+        "zh-rTW",
+        "b+zh",
+        "b+zh+CN",
+        "b+zh+TW",
+        "b+zh+Hans",
+        "b+zh+Hans+CN",
+        "b+zh+Hans+TW",
+        "b+zh+Hant",
+        "b+zh+Hant+CN",
+        "b+zh+Hant+TW"
+       ],
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.miui.player@4.41.1.23-R",
+      "com.weico.international@7.0.0",
+      "com.gzhi.neatreader.r2.main@8.3.5",
+      "com.paget96.batteryguru@2.5.1.3",
+      "vomic.v1@1.3.0",
+      "com.PixelStudio@5.57",
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Remove Unused SDKs",
+     "description": "Removes the disabled advertising, analytics, advertising ID and Weibo SDK classes and selected files. May affect related integrations.",
+     "default": true,
+     "category": "Cleanup",
+     "versions": [
+      "vomic.v1@1.3.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

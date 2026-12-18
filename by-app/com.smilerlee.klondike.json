@@ -1,0 +1,42 @@
+{
+ "package": "com.smilerlee.klondike",
+ "name": "Solitaire",
+ "bundles": [
+  {
+   "repo": "dieroboter/morphe-patches",
+   "url": "https://github.com/dieroboter/morphe-patches",
+   "stars": 11,
+   "updated": "2026-12-15",
+   "author": "dieroboter",
+   "description": "Personal patch bundle for Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/dieroboter/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dieroboter/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable all ads and ad components",
+     "description": "Disables the game's entire ad stack: AdMob mediation initialization and the banner, interstitial, rewarded and app-open load entry points; Meta Audience Network initialization and loads; and Amazon APS (DTB) ad requests. No ads of any format are fetched or shown.",
+     "default": true,
+     "versions": [
+      "com.smilerlee.klondike@6.0"
+     ]
+    },
+    {
+     "name": "Disable analytics and tracking",
+     "description": "Disables AppsFlyer (session start and event logging), Facebook AppEvents (activation, events, purchases, user data) and DoodleBI, the game's own reporting layer. No usage or ad-revenue events leave the device through these channels.",
+     "default": true,
+     "versions": [
+      "com.smilerlee.klondike@6.0"
+     ]
+    },
+    {
+     "name": "Remove ad and tracking components",
+     "description": "Removes from the manifest: the ad networks' and Facebook's auto-init providers (AdMob, Audience Network x2, Facebook) and Firebase's init provider, so none of those SDKs initialize at app start; and the ad-tracking permissions (AD_ID, the Ad Services permissions and the install referrer permission).",
+     "default": true,
+     "versions": [
+      "com.smilerlee.klondike@6.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1526 @@
+{
+ "package": "com.brave.browser",
+ "name": "Brave Browser",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "AMOLED black theme",
+     "description": "Turns the dark theme's grey backgrounds pure black.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Block motion sensors",
+     "description": "Stops websites from reading the motion and orientation sensors.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Bookmark speed dial",
+     "description": "Shows your mobile bookmarks as a grid of tiles on the new tab page.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Brave Origin",
+     "description": "Unlocks Brave Origin.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.101.63"
+     ]
+    },
+    {
+     "name": "DNS filter",
+     "description": "Forces a family-safe DNS filter and locks the browser's Secure DNS setting.",
+     "options": [
+      {
+       "key": "dohUrl",
+       "title": "DNS-over-HTTPS resolver",
+       "description": "The https address of the DNS-over-HTTPS resolver the browser must use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "https://doh.cleanbrowsing.org/doh/family-filter/",
+       "values": {
+        "CleanBrowsing Family": "https://doh.cleanbrowsing.org/doh/family-filter/",
+        "CleanBrowsing Adult": "https://doh.cleanbrowsing.org/doh/adult-filter/",
+        "Cloudflare for Families": "https://family.cloudflare-dns.com/dns-query",
+        "AdGuard Family": "https://family.adguard-dns.com/dns-query"
+       }
+      },
+      {
+       "key": "customDohUrl",
+       "title": "Custom DNS-over-HTTPS resolver",
+       "description": "Optional. Your own https address, for example a NextDNS address (https://dns.nextdns.io/<id>). When filled in it replaces the resolver chosen above; leave it empty to use that one.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "dohMode",
+       "title": "Mode",
+       "description": "Strict never uses the normal DNS, so nothing loads while the resolver is unreachable. Fallback is easier to get around.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "strict",
+       "values": {
+        "Strict (no browsing when the resolver is down)": "strict",
+        "Fallback (use the normal DNS when the resolver is down)": "fallback"
+       }
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.101.63"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Hides sponsored new tab images and the Brave Rewards ads popup.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables usage analytics and crash reports.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Force copy and paste",
+     "description": "Lets you select, copy and paste text on pages that block it.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Force max refresh rate",
+     "description": "Runs Brave at your screen's highest refresh rate.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Force picture-in-picture",
+     "description": "Allows picture-in-picture on videos that disable it.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide promotional prompts",
+     "description": "Hides the recurring default browser, rating and promo prompts.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Keep toolbar visible",
+     "description": "Stops the toolbars from hiding while you scroll.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Preserve last active tab",
+     "description": "Keeps your last open tab on start instead of opening a new tab page after a break.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Stop background sync wakeups",
+     "description": "Stops websites from waking Brave to sync in the background, so offline sync waits until you open them.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Stop promo notifications",
+     "description": "Stops Brave's reminder notifications and the notification opt-in prompt.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Strip menu and settings bloat",
+     "description": "Hides Wallet, Leo, News and VPN from the menu and settings, and Rewards from the menu.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Strip tracking parameters",
+     "description": "Removes tracking parameters from links you copy or share.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Turn off Brave News",
+     "description": "Removes the Brave News feed from the new tab page.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Userscripts",
+     "description": "Adds a userscript manager to the Brave menu that runs scripts on the pages you visit.",
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Fullscreen mode",
+     "description": "Adds a menu switch that hides the toolbars and system bars while you browse.",
+     "preRelease": true,
+     "versions": [
+      "com.brave.browser@1.101.63 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bufferk/morphe-patches",
+   "url": "https://github.com/bufferk/morphe-patches",
+   "stars": 143,
+   "updated": "2026-10-25",
+   "author": "bufferk",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/bufferk/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bufferk/morphe-patches",
+   "patches": [
+    {
+     "name": "Brave Origin",
+     "description": "Unlocks Brave Origin and enables feature toggle controls.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.92.140"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dh6k/morphe-patches",
+   "url": "https://github.com/dh6k/morphe-patches",
+   "stars": 91,
+   "updated": "2026-12-17",
+   "author": "dh6k",
+   "description": "Open-source Morphe patch source for Android browsers (Brave, Quetta, Titanium): privacy, performance, and user-control patches. ~28k release downloads.",
+   "changelogUrl": "https://raw.githubusercontent.com/dh6k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dh6k/morphe-patches",
+   "patches": [
+    {
+     "name": "Brave AMOLED theme",
+     "description": "Patch-time AMOLED dark theme (issue #21): rewrites Brave dark chrome surfaces to pure black (or a custom opaque hex). Raised surfaces — buttons, cards, sheets and the Material You container ladder — can take their own surface color instead of one flat black, so the UI keeps an elevation step like Material 3. Optional text and accent colors (defaults keep Brave's #f0f2ff / #737ade). Forces Material You dynamic colors off in bytecode (the pref is non-persistent) and overrides system neutral night roles on Android 12+; leaving that force off keeps the Material You roles and low-lStar selectors untouched. Apply Dark theme in Brave to see it. Does not change web content force-dark, NTP theme collections, or add a runtime color picker. Default off.",
+     "options": [
+      {
+       "key": "backgroundColor",
+       "title": "AMOLED background",
+       "description": "Opaque hex for window backgrounds and the rest of dark chrome. Use #000000 for pure black OLED. Example elevated near-black: #0a0a0a.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "textColor",
+       "title": "Text color",
+       "description": "Opaque hex for text and icon ink (primary/secondary/muted). Brave dark default: #f0f2ff.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#f0f2ff",
+       "values": null
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "Opaque hex for Brave accent (toggles, links, highlights). Default: #737ade. Status coral/orange is left alone.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#737ade",
+       "values": null
+      },
+      {
+       "key": "disableDynamicColors",
+       "title": "Disable Material You dynamic colors",
+       "description": "Force Brave's wallpaper dynamic colors off so AMOLED surfaces are not replaced by system palette roles. The settings switch stays clickable but readers always return off. Turning this off also stops the Material You role rewrite, so the wallpaper palette survives.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "surfaceUsesBackground",
+       "title": "Surfaces use the background color",
+       "description": "ON: buttons, cards and sheets share the AMOLED background — one flat black, the original behaviour. OFF: raised surfaces take the surface color below instead, keeping the brighter elevation step Material 3 uses.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "surfaceColor",
+       "title": "Surface / button color",
+       "description": "Opaque hex for raised surfaces — buttons, cards, sheets and the Material You container ladder. Only applied when 'Surfaces use the background color' is off. #1e2029 is Brave's own dark container tone.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#1e2029",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave AMOLED theme",
+     "description": "Patch-time AMOLED dark theme (issue #21): rewrites Brave dark chrome surfaces to pure black (or a custom opaque hex). Raised surfaces — buttons, cards, sheets and the Material You container ladder — can take their own surface color instead of one flat black, so the UI keeps an elevation step like Material 3. Optional text and accent colors (defaults keep Brave's #f0f2ff / #737ade). Forces Material You dynamic colors off in bytecode (the pref is non-persistent) and overrides system neutral night roles on Android 12+; leaving that force off keeps the Material You roles and low-lStar selectors untouched. Apply Dark theme in Brave to see it. Does not change web content force-dark, NTP theme collections, or add a runtime color picker. Default off.",
+     "options": [
+      {
+       "key": "backgroundColor",
+       "title": "AMOLED background",
+       "description": "Opaque hex for window backgrounds and the rest of dark chrome. Use #000000 for pure black OLED. Example elevated near-black: #0a0a0a.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "textColor",
+       "title": "Text color",
+       "description": "Opaque hex for text and icon ink (primary/secondary/muted). Brave dark default: #f0f2ff.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#f0f2ff",
+       "values": null
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "Opaque hex for Brave accent (toggles, links, highlights). Default: #737ade. Status coral/orange is left alone.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#737ade",
+       "values": null
+      },
+      {
+       "key": "disableDynamicColors",
+       "title": "Disable Material You dynamic colors",
+       "description": "Force Brave's wallpaper dynamic colors off so AMOLED surfaces are not replaced by system palette roles. The settings switch stays clickable but readers always return off. Turning this off also stops the Material You role rewrite, so the wallpaper palette survives.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "surfaceUsesBackground",
+       "title": "Surfaces use the background color",
+       "description": "ON: buttons, cards and sheets share the AMOLED background — one flat black, the original behaviour. OFF: raised surfaces take the surface color below instead, keeping the brighter elevation step Material 3 uses.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "surfaceColor",
+       "title": "Surface / button color",
+       "description": "Opaque hex for raised surfaces — buttons, cards, sheets and the Material You container ladder. Only applied when 'Surfaces use the background color' is off. #1e2029 is Brave's own dark container tone.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#1e2029",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave NTP four-column tiles",
+     "description": "Experimental version-unpinned patch (issue #24): keeps the new-tab pinned and most-visited tiles in a four-column grid that extends downwards, the same layout Brave uses with no background image, and keeps that layout when a background image is enabled. Neutralizes the \"brave.new_tab_page.show_background_image\" gate in the NTP builder that otherwise forces the tiles into a single horizontally scrolling row. Default off.",
+     "versions": [
+      "com.brave.browser@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave Origin",
+     "description": "Unlocks Brave Origin and enables feature toggle controls.",
+     "default": true,
+     "versions": [
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave Startup Performance Optimization",
+     "description": "Optimizes startup time and eliminates background CPU/disk overhead by disabling unused OEM carrier partner customizations. Marks PartnerBrowserCustomizations initialized without SharedPreferences/ContentResolver/ThreadPool/timeout work, drains init callbacks immediately, and forces partner homepage and incognito lockdown gates closed.",
+     "default": true,
+     "versions": [
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave Startup Performance Optimization",
+     "description": "Optimizes startup time and eliminates background CPU/disk overhead by disabling unused OEM carrier partner customizations. Marks PartnerBrowserCustomizations initialized without SharedPreferences/ContentResolver/ThreadPool/timeout work, drains init callbacks immediately, and forces partner homepage and incognito lockdown gates closed.",
+     "default": true,
+     "versions": [
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom NTP wallpaper",
+     "description": "Alpha experimental version-unpinned patch (issue #13): forces the Brave new-tab background to a custom PNG chosen at patch time. Rewrites the Java ambient wallpaper catalog (BackgroundImage drawable resource id) and makes wallpaper callbacks use it instead of native branded/URL images. IMPORTANT: crop the image to your current screen resolution first, then select that file in the patch options. Brave's New tab page settings only toggle \"Show background images\". Default off.",
+     "options": [
+      {
+       "key": "customWallpaper",
+       "title": "Custom NTP wallpaper",
+       "description": "PNG wallpaper used as the Brave new-tab background. Crop it to your current screen resolution first, then select that file here. 480-8192 px on each side, maximum 8 MiB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 38,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Block Motion Sensors",
+     "description": "Attempts to disable Chromium's Android sensor provider; may also block ambient sensors. Requires device validation.",
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Block Popups & Ratings",
+     "description": "Disables the identified rating and Brave Ads signup eligibility checks; other dialogs can still appear.",
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Block Telemetry",
+     "description": "Blocks usage analytics, crash uploads and experiment downloads.",
+     "options": [
+      {
+       "key": "blockOffersHost",
+       "title": "Block offers server",
+       "description": "Also blocks the shopping offers server. Turn off to keep it.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Brave Origin",
+     "description": "Unlocks Brave Origin feature switches across Rewards, News, Wallet, and VPN.",
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Clean New Tab",
+     "description": "Removes sponsored wallpapers, news feed and promo cards.",
+     "options": [
+      {
+       "key": "hideTopSites",
+       "title": "Hide shortcut tiles",
+       "description": "Removes most-visited tiles for a blank start page.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Close Tab In Group Order",
+     "description": "Selects the previous tab in the tab group when closing a tab.",
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Custom Brave theme",
+     "description": "Applies custom colors to Brave dark mode chrome, defaulting to pure OLED black for battery saving on OLED screens.",
+     "options": [
+      {
+       "key": "backgroundColor",
+       "title": "Background color",
+       "description": "Opaque hexadecimal color for primary backgrounds and base window chrome. Defaults to pure OLED black (#000000).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "surfaceUsesBackground",
+       "title": "Surfaces use background color",
+       "description": "When enabled, cards, sheets, and dialogs share the primary background color. When disabled, elevated surfaces use the dedicated surface color below.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "surfaceColor",
+       "title": "Surface / container color",
+       "description": "Opaque hexadecimal color for elevated surfaces such as cards, sheets, and dialogs. Defaults to OLED black (#000000); use #1e2029 for visible depth between tiers.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "textColor",
+       "title": "Text ink color",
+       "description": "Opaque hexadecimal color applied to primary text labels. Defaults to Brave light slate ink (#f0f2ff).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#f0f2ff",
+       "values": null
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent highlight color",
+       "description": "Opaque hexadecimal color for interactive highlights, active switches, and links. Defaults to Brave purple-blue accent (#737ade).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#737ade",
+       "values": null
+      },
+      {
+       "key": "disableDynamicColors",
+       "title": "Disable Material You dynamic colors",
+       "description": "Prevents Android 12+ wallpaper palette extraction from replacing dark surfaces. When disabled, dynamic system colors take precedence.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "windowBackgroundColor",
+       "title": "Window background color",
+       "description": "Opaque hexadecimal color for root window backgrounds in two-tier surface mode. Defaults to pure black (#000000).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "cardColor",
+       "title": "Preference card color",
+       "description": "Opaque hexadecimal color for preference item cards in Settings. Defaults to OLED black (#000000); use #1e2029 for visible depth between tiers.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "enablePreferenceCards",
+       "title": "Style preference rows as cards",
+       "description": "Wraps settings and preference rows in rounded card shapes when two-tier surfaces are enabled.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "modulateTextLuminance",
+       "title": "Modulate text tiers by luminance",
+       "description": "When enabled, scales text brightness across primary, secondary, and disabled tiers using luminance ratios. When disabled, applies the text ink color uniformly.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "patchMaterialYouRoles",
+       "title": "Patch Material You system color roles",
+       "description": "Rewrites Android system neutral and surface container color roles in values-v31+ directories to theme colors.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "patchLStarSelectors",
+       "title": "Patch color state list lStar selectors",
+       "description": "Rewrites tonal luminance selectors in color resources to match custom background and container surfaces.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "patchVectorDrawables",
+       "title": "Patch vector drawable surface fills",
+       "description": "Rewrites hardcoded background and container fill colors inside vector drawables to match theme colors.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Preserve last active tab",
+     "description": "Disables the identified new-tab opening-screen override after inactivity. Does not prevent tab unloading under memory pressure.",
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Extra Languages",
+     "description": "Replaces larger unselected Chromium locale PAKs with the English fallback; gender variants and Android resources are not removed.",
+     "options": [
+      {
+       "key": "locales",
+       "title": "Languages to keep",
+       "description": "Comma-separated language codes such as en-US, fr, hi. English is always kept; choosing a language keeps all its regions.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "en-US",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Unused AI & VPN",
+     "description": "Deletes unused AR and XR files to shrink the app.",
+     "options": [
+      {
+       "key": "removeVpnLibrary",
+       "title": "Remove VPN library",
+       "description": "Also deletes the WireGuard library. Brave VPN stops working.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Skip Welcome Screens",
+     "description": "Reports the first-run flow complete; may skip essential consent, search or setup screens.",
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Stop Background Wakeups",
+     "description": "Disables the identified Chromium background-sync scheduler gate; other wakeups remain and site background sync can break.",
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Stop Promo Notifications",
+     "description": "Disables identified Chromium tips and retention notification entry points; other notifications may remain.",
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    },
+    {
+     "name": "Stop Text Sharing with System",
+     "description": "Disables Chromium's OnscreenContentProvider content-capture gate, not every possible text-sharing mechanism.",
+     "versions": [
+      "com.brave.browser@1.98.63 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kveld9/kveld-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-17",
+   "author": "kveld9",
+   "description": "Morphe patches for Brave, Gboard Lite and TikTok",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-morphe-patches",
+   "patches": [
+    {
+     "name": "Block Motion Sensors",
+     "description": "Stops sites from reading motion sensors to identify you.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Block Popups & Ratings",
+     "description": "Blocks rating popups, review requests and promo dialogs.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Block Telemetry",
+     "description": "Blocks usage analytics, crash uploads and experiment downloads.",
+     "default": true,
+     "options": [
+      {
+       "key": "blockOffersHost",
+       "title": "Block offers server",
+       "description": "Also blocks the shopping offers server. Turn off to keep it.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockAdsPayouts",
+       "title": "Block reward payouts",
+       "description": "Also blocks the endpoint used to claim earned Brave Rewards, so payouts stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockPublisherCdn",
+       "title": "Block publisher info CDN",
+       "description": "Also blocks the private CDN that loads publisher details in Brave Rewards, so publisher banners and tipping info stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Brave Origin",
+     "description": "Unlocks Brave Origin feature switches across Rewards, News, Wallet, and VPN.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Brave Privacy Permissions",
+     "description": "Removes the advertising, tracking and unused hardware permissions Brave does not need.",
+     "default": true,
+     "options": [
+      {
+       "key": "stripAdvertisingAttribution",
+       "title": "Strip advertising attribution",
+       "description": "Removes ACCESS_ADSERVICES_ATTRIBUTION (Android Privacy Sandbox attribution reporting).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripPromotedNotifications",
+       "title": "Strip promoted notifications",
+       "description": "Removes POST_PROMOTED_NOTIFICATIONS (Android 16 promoted ongoing notifications). Standard download and web push notifications remain active.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripXrHardware",
+       "title": "Strip XR and AR hardware tracking",
+       "description": "Removes HAND_TRACKING and SCENE_UNDERSTANDING_FINE permissions used only by unused XR/AR components.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripPartnerExtras",
+       "title": "Strip partner extras",
+       "description": "Removes com.chrome.permission.DEVICE_EXTRAS (unused Chrome OEM customization permission).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripAiCoreBinding",
+       "title": "Strip AICore on-device AI binding",
+       "description": "WARNING: Breaks on-device AI features that bind to Google AICore.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripLocation",
+       "title": "Strip location",
+       "description": "WARNING: Breaks website geolocation requests (maps, local search, and location-aware sites).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripBluetooth",
+       "title": "Strip Bluetooth",
+       "description": "WARNING: Breaks Web Bluetooth API, BLE FIDO2/passkey security keys, and Bluetooth headset audio routing in WebRTC calls.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripCamera",
+       "title": "Strip camera",
+       "description": "WARNING: Breaks QR code scanning, WebRTC video calls, and website camera access.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripMicrophone",
+       "title": "Strip microphone",
+       "description": "WARNING: Breaks voice search, WebRTC voice/video calls, and website microphone access.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripBiometric",
+       "title": "Strip biometric authentication",
+       "description": "WARNING: Breaks biometric Incognito tab lock, saved password unlock, and biometric WebAuthn/passkey prompts.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripPackageVisibility",
+       "title": "Strip installed package visibility",
+       "description": "WARNING: Breaks opening links in external apps, discovering third-party password managers, and external intent routing.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripStorage",
+       "title": "Strip legacy storage access",
+       "description": "WARNING: Breaks saving downloads and uploading local files on Android 12 and lower.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripInstallPackages",
+       "title": "Strip direct APK installation",
+       "description": "WARNING: Prevents Brave from launching the Android package installer directly when opening a downloaded APK.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripPeripheralInput",
+       "title": "Strip HID and keyboard capture",
+       "description": "WARNING: Breaks WebHID peripheral access (external hardware controllers or security keys) and fullscreen Keyboard Lock API.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Clean New Tab",
+     "description": "Removes sponsored wallpapers, the news feed, and promo cards.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideTopSites",
+       "title": "Hide shortcut tiles",
+       "description": "Removes most-visited tiles for a blank start page.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Close Tab In Group Order",
+     "description": "Selects the previous tab in the tab group when closing a tab.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Custom Brave theme",
+     "description": "Applies custom colors to Brave's dark theme; defaults to pure black.",
+     "options": [
+      {
+       "key": "backgroundColor",
+       "title": "Background color",
+       "description": "Opaque hexadecimal color for primary backgrounds and base window chrome. Defaults to pure OLED black (#000000).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "surfaceUsesBackground",
+       "title": "Surfaces use background color",
+       "description": "When enabled, cards, sheets, and dialogs share the primary background color. When disabled, elevated surfaces use the dedicated surface color below.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "surfaceColor",
+       "title": "Surface / container color",
+       "description": "Opaque hexadecimal color for elevated surfaces such as cards, sheets, and dialogs. Defaults to OLED black (#000000); use #1e2029 for visible depth between tiers.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "textColor",
+       "title": "Text ink color",
+       "description": "Opaque hexadecimal color applied to primary text labels. Defaults to Brave light slate ink (#f0f2ff).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#f0f2ff",
+       "values": null
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent highlight color",
+       "description": "Opaque hexadecimal color for interactive highlights, active switches, and links. Defaults to Brave purple-blue accent (#737ade).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#737ade",
+       "values": null
+      },
+      {
+       "key": "disableDynamicColors",
+       "title": "Disable Material You dynamic colors",
+       "description": "Prevents Android 12+ wallpaper palette extraction from replacing dark surfaces. When disabled, dynamic system colors take precedence.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "windowBackgroundColor",
+       "title": "Window background color",
+       "description": "Opaque hexadecimal color for root window backgrounds in two-tier surface mode. Defaults to pure black (#000000).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "cardColor",
+       "title": "Preference card color",
+       "description": "Opaque hexadecimal color for preference item cards in Settings. Defaults to OLED black (#000000); use #1e2029 for visible depth between tiers.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "enablePreferenceCards",
+       "title": "Style preference rows as cards",
+       "description": "Wraps settings and preference rows in rounded card shapes when two-tier surfaces are enabled.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "modulateTextLuminance",
+       "title": "Modulate text tiers by luminance",
+       "description": "When enabled, scales text brightness across primary, secondary, and disabled tiers using luminance ratios. When disabled, applies the text ink color uniformly.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "patchMaterialYouRoles",
+       "title": "Patch Material You system color roles",
+       "description": "Rewrites Android system neutral and surface container color roles in values-v31+ directories to theme colors.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "patchLStarSelectors",
+       "title": "Patch color state list lStar selectors",
+       "description": "Rewrites tonal luminance selectors in color resources to match custom background and container surfaces.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "patchVectorDrawables",
+       "title": "Patch vector drawable surface fills",
+       "description": "Rewrites hardcoded background and container fill colors inside vector drawables to match theme colors.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Custom NTP wallpaper",
+     "description": "Replaces the new tab page background with a custom wallpaper chosen at patch time. For best results, select an image matching your device screen resolution.",
+     "options": [
+      {
+       "key": "customWallpaper",
+       "title": "Custom NTP wallpaper",
+       "description": "Wallpaper image used as the Brave new tab page background. Crop to your screen resolution before selecting (PNG or JPG, 480-8192 px, up to 8 MiB).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Keep All Tabs Loaded",
+     "description": "Stops Brave from minimizing your tabs in the background.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Remove Extra Languages",
+     "description": "Replaces unselected language packs with the English pack.",
+     "options": [
+      {
+       "key": "locales",
+       "title": "Languages to keep",
+       "description": "Comma-separated language codes to keep (e.g. es, fr, de). English is always kept.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "en-US",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Remove Unused AI & VPN",
+     "description": "Zeroes unused AR and XR native libraries in place to shrink the app.",
+     "options": [
+      {
+       "key": "removeVpnLibrary",
+       "title": "Remove VPN library",
+       "description": "Also zeroes the WireGuard library. Brave VPN stops working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Skip Welcome Screens",
+     "description": "Skips welcome, search choice and onboarding on fresh installs.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Stop Background Wakeups",
+     "description": "Stops Brave's background sync and its wakeups.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Stop Promo Notifications",
+     "description": "Stops tips, reward promos and marketing notifications.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    },
+    {
+     "name": "Stop Text Sharing with System",
+     "description": "Stops sending page text to the Android capture service.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.62"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "iAmGodKiller/M3-Redesign",
+   "url": "https://github.com/iAmGodKiller/M3-Redesign",
+   "stars": 6,
+   "updated": "2026-12-17",
+   "author": "iAmGodKiller",
+   "description": "M3-Redesign",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=iAmGodKiller/M3-Redesign",
+   "patches": [
+    {
+     "name": "Hide status bar",
+     "description": "Hides the Android status bar in Brave Browser on phones and tablets (portrait and landscape) while keeping the navigation bar visible, stripping top status-bar/cutout/caption insets so Brave's tab strip, toolbar, and web pages extend all the way to the top edge with zero black bar or gap, and hides the minimal-ui top bar on Brave Home Screen shortcuts. Swipe down from the top edge anytime to temporarily reveal the status bar.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideStatusBarEnabled",
+       "title": "Hide status bar",
+       "description": "Hides the Android status bar across Brave Browser. Set to Disabled to leave status bar visibility unmodified.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "true",
+       "values": {
+        "Enabled": "true",
+        "Disabled": "false"
+       }
+      },
+      {
+       "key": "displayCutoutMode",
+       "title": "Display cutout mode",
+       "description": "Controls how Brave extends into the top edge and display cutout on phones and tablets (Always is recommended for tablets in landscape).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "always",
+       "values": {
+        "Always extend into cutout (Recommended)": "always",
+        "Short edges only": "short_edges",
+        "Keep system cutout behavior": "default"
+       }
+      },
+      {
+       "key": "reclaimTopSpace",
+       "title": "Reclaim top status bar space",
+       "description": "Strips top status-bar, cutout, and tablet caption insets from Chromium's Edge-to-Edge layout and root containers so zero black bar or blank gap remains at the top.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "true",
+       "values": {
+        "Enabled": "true",
+        "Disabled": "false"
+       }
+      },
+      {
+       "key": "hideShortcutTopBar",
+       "title": "Hide top bar on shortcuts",
+       "description": "Hides the top title/URL/Shields bar on Brave Home Screen shortcuts (web apps) by launching them in true standalone mode with zero top gap.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "true",
+       "values": {
+        "Enabled": "true",
+        "Disabled": "false"
+       }
+      },
+      {
+       "key": "hideInCustomTabs",
+       "title": "Hide in Custom Tabs",
+       "description": "Also hides the status bar when opening links inside Brave Custom Tabs.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "true",
+       "values": {
+        "Enabled": "true",
+        "Disabled": "false"
+       }
+      },
+      {
+       "key": "hideInSettings",
+       "title": "Hide in Brave Settings",
+       "description": "Also hides the status bar inside Brave Settings screens to avoid layout jumps when switching back to tabs.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "true",
+       "values": {
+        "Enabled": "true",
+        "Disabled": "false"
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "zimza1abim/kanye-morphe-patches",
+   "url": "https://github.com/zimza1abim/kanye-morphe-patches",
+   "stars": 6,
+   "updated": "2026-12-17",
+   "author": "zimza1abim",
+   "description": "Custom fonts and small fixes for Android browsers, note apps, OpenBot and Bitwarden, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/zimza1abim/kanye-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zimza1abim/kanye-morphe-patches",
+   "patches": [
+    {
+     "name": "Brave auto-hide toolbar with accessibility services",
+     "description": "Lets the address bar auto-hide while an accessibility service is on.",
+     "versions": [
+      "com.brave.browser@1.100.59",
+      "com.brave.browser@1.101.62",
+      "com.brave.browser@1.101.63"
+     ]
+    },
+    {
+     "name": "Brave custom webpage fonts",
+     "description": "Renders webpages in your chosen font. Icons and emoji keep theirs. Restart the browser after changing.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.59",
+      "com.brave.browser@1.101.62",
+      "com.brave.browser@1.101.63"
+     ]
+    },
+    {
+     "name": "Brave dark theme colors",
+     "description": "Adds Settings > Appearance > Dark theme colors: black or custom dark background and accent colors. Android 11 or later.",
+     "versions": [
+      "com.brave.browser@1.100.59",
+      "com.brave.browser@1.101.62",
+      "com.brave.browser@1.101.63"
+     ]
+    },
+    {
+     "name": "Brave font picker in settings",
+     "description": "Adds Settings > Appearance > Font. Use a font APK or a TTF, OTF or TTC file.",
+     "versions": [
+      "com.brave.browser@1.100.59",
+      "com.brave.browser@1.101.62",
+      "com.brave.browser@1.101.63"
+     ]
+    },
+    {
+     "name": "Brave search engine icons",
+     "description": "Shows site icons for search engines without one, such as Naver and Daum.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.59",
+      "com.brave.browser@1.101.62",
+      "com.brave.browser@1.101.63"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beepboopmachine/brave-patches",
+   "url": "https://github.com/beepboopmachine/brave-patches",
+   "stars": 4,
+   "updated": "2026-11-25",
+   "author": "beepboopmachine",
+   "description": "Morphe patches for Brave Browser Android (v1.100.58) featuring native Media & HLS downloader, AMOLED theme, debloating, and performance hardening.",
+   "changelogUrl": "https://raw.githubusercontent.com/beepboopmachine/brave-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=beepboopmachine/brave-patches",
+   "patches": [
+    {
+     "name": "AMOLED Black Theme",
+     "description": "Forces pure AMOLED black (#000000) backgrounds for dark mode surfaces, menus, omnibox, and settings.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Allow Incognito Screenshots",
+     "description": "Enables taking screenshots and viewing recents thumbnails inside Incognito mode.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Block Motion Sensors",
+     "description": "Disables Chromium's Android PlatformSensorProvider so web pages cannot read motion or orientation sensors.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Block Popups & Ratings",
+     "description": "Disables Brave's rating prompt and Brave Ads signup onboarding dialog eligibility checks.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Brave Core Infrastructure",
+     "description": "Provides unified active tab tracking and navigation lifecycle events for Brave patches.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Brave Origin",
+     "description": "Unlocks Brave Origin feature switches across Rewards, News, Wallet, Leo AI, and VPN.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Clean New Tab Page",
+     "description": "Enforces 4-column tile grid, removes sponsored NTP background ads, and disables Brave News feed.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Clone Package & Branding",
+     "description": "Modifies application package name, authorities, and permissions to allow side-by-side installation with official Brave.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package Name",
+       "description": "New package identifier for side-by-side cloned installation.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "com.brave.browser.clone",
+       "values": null
+      },
+      {
+       "key": "appLabel",
+       "title": "Application Label",
+       "description": "Custom application name shown on home screen and launcher.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Brave Mod",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Close Tab In Group Order",
+     "description": "Selects the previous tab in the tab group when closing a tab instead of jumping forward.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Force Copy / Paste",
+     "description": "Unblocks text selection, copy, cut, paste, and context menus on web pages where sites restrict them.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Force Max Refresh Rate",
+     "description": "Forces display mode to maximum available refresh rate (90Hz / 120Hz / 144Hz) matching physical panel resolution.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Force Picture-in-Picture",
+     "description": "Automatically removes disablePictureInPicture restrictions on all HTML5 videos so PiP is always allowed.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Media & HLS Downloader",
+     "description": "Adds a native toolbar button, HLS stream sniffer, and background MP4 remuxer to Brave Browser.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Preserve Last Active Tab",
+     "description": "Disables Brave's new-tab opening-screen override after inactivity so your last active tab stays open.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Remove Unused AR & XR",
+     "description": "Deletes unused ARCore native libraries from the APK to reduce install size.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Skip Welcome Screens",
+     "description": "Reports the first-run onboarding flow as complete to bypass welcome screens on fresh installs.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Startup Optimization",
+     "description": "Bypasses partner customizations during cold start and drains deferred startup listeners immediately.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Stop Background Wakeups",
+     "description": "Disables Chromium's background-sync task scheduler gate and cancels previously scheduled background-sync jobs.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Stop Promo Notifications",
+     "description": "Disables Brave retention notification alarms/receivers and Chromium tips notification opt-in promos.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Strip Menu & Settings Bloat",
+     "description": "Removes Brave Wallet, Leo AI, Brave News, Brave Rewards, and VPN from the app menu and settings.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Strip Tracking Parameters",
+     "description": "Removes marketing, analytics, and advertising tracking parameters from copied and shared URLs.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    },
+    {
+     "name": "Telemetry & Locale Trim",
+     "description": "Disables P3A telemetry serialization, metrics reporting consent, and prunes unused locale resources.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.100.58"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "RayBourn/medium",
+   "url": "https://github.com/RayBourn/medium",
+   "stars": 3,
+   "updated": "2026-11-02",
+   "author": "RayBourn",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/RayBourn/medium/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RayBourn/medium",
+   "patches": [
+    {
+     "name": "Brave Origin",
+     "description": "Unlocks Brave Origin and enables feature toggle controls.",
+     "default": true,
+     "versions": [
+      "com.brave.browser@1.92.140"
+     ]
+    }
+   ]
+  }
+ ]
+}

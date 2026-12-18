@@ -1,0 +1,1112 @@
+{
+ "package": "com.quora.android",
+ "name": "Quora",
+ "bundles": [
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 23,
+   "updated": "2026-12-09",
+   "author": "JoFSlash",
+   "description": "Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark mode",
+     "description": "Uses a pure black background when Quora's dark theme is on.",
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Answer font",
+     "description": "Sets answers in a serif or a sans-serif font of your phone.",
+     "category": "Reading",
+     "options": [
+      {
+       "key": "answerFont",
+       "title": "Font",
+       "description": "The kind of font answers are set in.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "serif",
+       "values": {
+        "Serif": "serif",
+        "Sans-serif": "sans"
+       }
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block Branch tracking",
+     "description": "Turns on Branch's \"disable tracking\" mode and turns off its debug mode. Branch tracks where installs come from. Quora's quora.app.link links may open with less detail.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block advertising ID",
+     "description": "Stops the app from sending your advertising ID and Android ID to Quora.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block app telemetry",
+     "description": "Stops the app from sending usage logs to Quora, such as reading time, tab presses, experiments, app speed and errors.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block authors and Spaces",
+     "description": "Hides everything by the people and Spaces you pick: their answers and posts, their comments with the replies under them, their rows in people search, and their profile pages behind a Show anyway note. Long-press a name in the feed, in comments or on a profile to add it. Patch settings lets you pick where it works.",
+     "default": true,
+     "category": "Feed",
+     "options": [
+      {
+       "key": "authors",
+       "title": "Authors and Spaces",
+       "description": "Names as Quora shows them, separated by commas. Example: Jane Doe, Cats of Quora",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block clipboard reading",
+     "description": "Stops Quora's pages from reading what you copied. Pasting with the keyboard still works.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block promotional notifications",
+     "description": "Drops digest and promotional push notifications. Replies, comments and other notifications about you still arrive.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block tracking logs",
+     "description": "Stops Quora's pages from passing performance and sign-up tracking events to the app.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block web trackers",
+     "description": "Blocks requests from Quora pages to third-party analytics and tracking services.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Bookmarks",
+     "description": "Adds a bookmark button next to Share under an open answer or post, to read it later. Saved items are listed under Bookmarks in Patch settings with their text and pictures, which you can read without internet. Everything stays on your phone.",
+     "default": true,
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clean shared links",
+     "description": "Removes tracking parameters from Quora links you copy or share.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Changes the package name, so the patched app installs next to the official Quora app instead of replacing it. Both apps keep their own login and data. Sharing to Facebook may not work in the clone.",
+     "category": "App",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of the cloned app. Each install needs its own package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.quora.android.clone",
+       "values": {
+        "Default": "com.quora.android.clone"
+       }
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown under the clone's launcher icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Quora Clone",
+       "values": {
+        "Default": "Quora Clone",
+        "Quora": "Quora"
+       }
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Comfortable reading",
+     "description": "More space between the lines and paragraphs of answers.",
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Copy answer text",
+     "description": "Adds a Copy button next to Share under answers and posts. It copies their text without formatting.",
+     "default": true,
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Data saver",
+     "description": "Images load only when you tap them. By default only on mobile data; on Wi-Fi they load as usual.",
+     "category": "Reading",
+     "options": [
+      {
+       "key": "loadOnWifi",
+       "title": "Load images on Wi-Fi",
+       "description": "Images load as usual on Wi-Fi and wait for a tap only on mobile data or a hotspot. Can also be switched in Patch settings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable WebView debugging",
+     "description": "Stops the app from letting a connected computer inspect its pages, which would show your account's cookies.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Turns off Firebase Analytics, Crashlytics, Firebase Performance and Facebook app events, and their advertising ID collection.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable notification prompt",
+     "description": "Stops the app from asking to show notifications, both its own prompt and Android's. You can still turn notifications on in Android's settings.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Stops the app from asking you to rate it on Google Play.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable sign-in prompts",
+     "description": "Stops Google's \"Save password?\" and automatic Google sign-in prompts. You can still sign in with the buttons on the login page.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable swipe gestures",
+     "description": "Turns off pulling down to refresh and swiping sideways between feeds, so a page doesn't reload or change while you read.",
+     "category": "App",
+     "options": [
+      {
+       "key": "disablePullToRefresh",
+       "title": "Disable pull to refresh",
+       "description": null,
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableSwipeBetweenFeeds",
+       "title": "Disable swiping between feeds",
+       "description": null,
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable tab prefetching",
+     "description": "Saves data by loading the other tabs only when you open them.",
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable tracking jobs",
+     "description": "Stops the background jobs that tell Quora every hour whether your phone is charging and every day whether notifications are on.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Stops the app from showing the Google Play update screen and the feed's update card.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable vibration",
+     "description": "Stops the app from vibrating when you tap buttons such as upvote.",
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable video autoplay",
+     "description": "Videos in the feed and in answers only play when you tap them.",
+     "default": true,
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Enable text selection",
+     "description": "Lets you select and copy text on every page.",
+     "default": true,
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Expand answers",
+     "description": "Opens shortened answers on question pages, and shows the whole answer preview in the feed.",
+     "default": true,
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Filter keywords",
+     "description": "Hides answers, posts, questions and comments that mention words you pick. A keyword starting with @ hides everything by that person or Space. Patch settings shows how many it hid in the last 24 hours and in all, and lets you pick where it works.",
+     "category": "Feed",
+     "options": [
+      {
+       "key": "keywords",
+       "title": "Keywords",
+       "description": "Words or phrases, separated by commas. Matching ignores case and finds whole words; end a word with * to also find longer ones; start with @ for a person or Space. Example: crypto, horoscope*, Elon Musk, @Jane Doe",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Filter updates",
+     "description": "When Quora renames what a patch hides, fixes come without a new release: once a day the app downloads a small list of selectors from this project's GitHub repository and uses it for the patches you have on. The list can only hide things. The download sends nothing but a normal web request.",
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix device theme",
+     "description": "On a new install, follows the device's dark or light theme everywhere. Without it, Quora shows dark bars around light pages until you pick a theme again.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix push notifications",
+     "description": "Makes push notifications work in the patched app. Quora's Firebase key only accepts the official app's package and signature, so a patched app never gets a push token.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fullscreen reading",
+     "description": "Hides the top bar and the tabs while you scroll down, and shows them again when you scroll up. On answer and question pages it hides their top bar.",
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes Google sign-in and push notifications work through MicroG-RE instead of Google Play services. A patched app can't sign in with Google through Play services, because it is no longer signed by Quora. Needs MicroG-RE installed, with your Google account added to it; without it the app works as before, and says so once.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide AI answers",
+     "description": "Hides answers written by Poe bots.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Ask button",
+     "description": "Hides the button for asking a question in the top bar and on pages.",
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Follow buttons",
+     "description": "Hides the small \"Follow\" next to author and Space names. Profiles and Space pages keep theirs.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide More Stories button",
+     "description": "Hides the red \"More Stories\" button that appears over the feed. Pull down to load new stories.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Poe",
+     "description": "Hides links and buttons that open Poe or Quora's AI assistant.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Quora+ answers",
+     "description": "Hides answers and posts that show only their start, with a Quora+ lock over the rest.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Quora+ promotions",
+     "description": "Hides buttons that ask you to try or join Quora+.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Spaces posts",
+     "description": "Hides posts from Spaces in the feed, so it shows answers to questions only.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Spaces suggestions",
+     "description": "Hides the Spaces you might like suggestions in the feed.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide anonymous answers",
+     "description": "Hides answers written as \"Anonymous\" in the feed and on question pages.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ask box",
+     "description": "Hides the \"What do you want to ask or share?\" box with Ask, Answer and Post at the top of the feed.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide badges",
+     "description": "Hides the red dots and counts on the bottom bar tabs.",
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide comment box",
+     "description": "Hides the \"Add a comment…\" field under answers and posts. Comments still open from the comment button.",
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide comment previews",
+     "description": "Hides the \"123 comments from … and more\" row under answers. Comments still open from the comment button.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide counts",
+     "description": "Hides upvote, view and share counts on answers and posts.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide credentials",
+     "description": "Hides the line under authors' names, such as \"Lives in Vienna\", and \"Upvoted by\" lines. The date stays.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide dismissed questions",
+     "description": "When you close a feed item with its × and pick \"Not interested in this question\", the feed doesn't show answers to that question again. Undo brings it back. The list stays on your phone, under Dismissed questions in Patch settings.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide downvote button",
+     "description": "Hides the downvote button on answers and posts.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide low-voted answers",
+     "description": "Hides answers and posts with fewer upvotes than the number you pick, in the feed and on question pages.",
+     "category": "Feed",
+     "options": [
+      {
+       "key": "minUpvotes",
+       "title": "Fewer upvotes than",
+       "description": "Answers and posts with fewer upvotes than this are hidden.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "5",
+       "values": {
+        "1": "1",
+        "5": "5",
+        "10": "10",
+        "50": "50",
+        "100": "100"
+       }
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide machine-translated answers",
+     "description": "Hides answers and posts that Quora marks as translated from another language.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide old answers",
+     "description": "Hides answers and posts older than the number of years you pick, in the feed and on question pages.",
+     "category": "Feed",
+     "options": [
+      {
+       "key": "maxAge",
+       "title": "Older than",
+       "description": "Answers and posts at least this many years old are hidden.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "3",
+       "values": {
+        "1 year": "1",
+        "2 years": "2",
+        "3 years": "3",
+        "5 years": "5",
+        "10 years": "10"
+       }
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide people suggestions",
+     "description": "Hides \"People you may know\" and other people to follow in the feed.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide picture and video posts",
+     "description": "Hides answers and posts in the feed that are only a picture or a video, with hardly any text.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide related questions",
+     "description": "Hides the related questions lists on question pages.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide reshares",
+     "description": "Hides answers and posts in the feed that someone only shared again.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide seen items",
+     "description": "Dims or hides feed items you already opened when the feed shows them again. The list of opened items stays on your phone.",
+     "category": "Feed",
+     "options": [
+      {
+       "key": "seenMode",
+       "title": "Seen items",
+       "description": "Whether items you already opened are dimmed or hidden.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "dim",
+       "values": {
+        "Dim": "dim",
+        "Hide": "hide"
+       }
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide suggested questions",
+     "description": "Hides the questions for you to answer in the feed.",
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide surveys",
+     "description": "Hides Quora's surveys in the feed, such as \"How satisfied are you with your home feed?\" and \"Was this worth your time?\" under answers.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide tabs",
+     "description": "Removes the tabs you pick from the bottom bar. Home always stays.",
+     "category": "App",
+     "options": [
+      {
+       "key": "hideFollowingTab",
+       "title": "Hide Following tab",
+       "description": null,
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideAnswerTab",
+       "title": "Hide Answer tab",
+       "description": null,
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSpacesTab",
+       "title": "Hide Spaces tab",
+       "description": null,
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideNotificationsTab",
+       "title": "Hide Notifications tab",
+       "description": null,
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide what you pick",
+     "description": "Patch settings > More > Pick something to hide: tap a box on the page to hide it and every box like it. Filters lists what you picked, to show it again.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep place on return",
+     "description": "Keeps open answers and your place in the feed when you come back to the app, instead of closing them and reloading the feed.",
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep screen on",
+     "description": "Keeps the screen from turning off while a page is open.",
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Open links in browser",
+     "description": "Opens links to other websites in your default browser instead of an in-app browser tab.",
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Patch settings",
+     "description": "Long-press the Home tab, or open Settings > Morphe > Quora patches, to switch the page patches on and off and edit the filters, without patching again. It also tells you when Quora changes its pages so that some patches stop working, and how many ads and other items the patches hid in the last 7 days (counted only on your phone).",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Read aloud",
+     "description": "Adds a Read aloud button next to Share under answers and posts. It reads their text with your phone's text-to-speech. Tap it again to stop.",
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Reader view",
+     "description": "Adds a Reader view button next to Share under answers and posts. It shows their text with the pictures in a plain page, without the rest of Quora's page.",
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Reading history",
+     "description": "Remembers the answers, posts and questions you open, so you can find them again under History in Patch settings. The list stays on your phone.",
+     "default": true,
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Reading time",
+     "description": "Shows how many minutes an open answer or post takes to read, when it takes at least two.",
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Hides promoted answers, sponsored posts and Google ads in the feed and on question pages, and blocks requests to ad servers.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Save images",
+     "description": "Long-press an image you opened full screen to save it to Pictures/Quora.",
+     "default": true,
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Share answer text",
+     "description": "Adds a Share text button next to Share under answers and posts. It shares their text without formatting, for example to a notes app.",
+     "default": true,
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Sort answers",
+     "description": "Opens questions with their answers sorted by the order you pick instead of Recommended. You can still change the order on the page.",
+     "category": "Reading",
+     "options": [
+      {
+       "key": "sortOrder",
+       "title": "Order",
+       "description": "Recent or Upvotes. Can be changed later in Patch settings.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Recent",
+       "values": {
+        "Recent": "Recent",
+        "Upvotes": "Upvotes"
+       }
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Spoof installer",
+     "description": "Reports Google Play as the app installer, so Quora does not treat the patched app as installed from an unknown source.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Start tab",
+     "description": "Opens the app on the tab you pick instead of Home.",
+     "category": "App",
+     "options": [
+      {
+       "key": "startTab",
+       "title": "Start tab",
+       "description": "The tab the app opens on. If that tab is hidden, the app opens on Home.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "FOLLOWING",
+       "values": {
+        "Following": "FOLLOWING",
+        "Answer": "ANSWER",
+        "Spaces": "SPACES",
+        "Notifications": "NOTIFS"
+       }
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Text size",
+     "description": "Makes the text on every page larger or smaller.",
+     "category": "Reading",
+     "options": [
+      {
+       "key": "textSize",
+       "title": "Text size",
+       "description": "Text size in percent of the default size.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 115,
+       "values": {
+        "85%": 85,
+        "90%": 90,
+        "110%": 110,
+        "115%": 115,
+        "125%": 125,
+        "150%": 150
+       }
+      }
+     ],
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Translate button",
+     "description": "Adds a Translate button next to Share under answers and posts. It shows their text translated by Google Translate inside the app, into your phone's language or the one you pick. The text is sent to Google only when you tap the button.",
+     "category": "Reading",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Update notice",
+     "description": "Shows in Patch settings when newer patches are out, since a patched app doesn't update from Google Play: once a day the app reads the newest version number from this project's GitHub repository. Nothing pops up. The check sends nothing but a normal web request.",
+     "category": "App",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Word count",
+     "description": "Shows how many words and characters you have written while you write an answer or a post.",
+     "category": "Writing",
+     "versions": [
+      "com.quora.android@3.2.47",
+      "com.quora.android@3.2.42",
+      "com.quora.android@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

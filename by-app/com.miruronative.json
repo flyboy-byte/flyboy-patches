@@ -1,0 +1,24 @@
+{
+ "package": "com.miruronative",
+ "name": "Anilili",
+ "bundles": [
+  {
+   "repo": "thegibbonn/morphe-patches-anilili",
+   "url": "https://github.com/thegibbonn/morphe-patches-anilili",
+   "stars": 2,
+   "updated": "2026-09-19",
+   "author": "thegibbonn",
+   "description": "Morphe Patches for Anilili (recycled bitmap crash fix)",
+   "changelogUrl": "https://raw.githubusercontent.com/thegibbonn/morphe-patches-anilili/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=thegibbonn/morphe-patches-anilili",
+   "patches": [
+    {
+     "name": "Fix Recycled Bitmap Crash",
+     "description": "Fixes recycled bitmap crashes on Android 14/15+ during media playback metadata updates and notification creation.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

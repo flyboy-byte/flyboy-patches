@@ -1,0 +1,111 @@
+{
+ "package": "com.ss.android.ugc.tiktok.lite",
+ "name": null,
+ "bundles": [
+  {
+   "repo": "kurageno8156-lgtm/tiktok-lite-patches",
+   "url": "https://github.com/kurageno8156-lgtm/tiktok-lite-patches",
+   "stars": 5,
+   "updated": "2026-11-29",
+   "author": "kurageno8156-lgtm",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/kurageno8156-lgtm/tiktok-lite-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kurageno8156-lgtm/tiktok-lite-patches",
+   "patches": [
+    {
+     "name": "Enable Auto Scroll",
+     "description": "TikTok Liteの自動スクロール機能を有効化します",
+     "default": true,
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    },
+    {
+     "name": "Feed Filter & Hide Ads",
+     "description": "広告・LIVE 判定抑制",
+     "default": true,
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    },
+    {
+     "name": "Force show Auto scroll",
+     "description": "TikTok Lite 43.5.3の自動スクロール機能ゲートと表示ゲートを強制的に有効化します",
+     "default": true,
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    },
+    {
+     "name": "Hide Shop / Promo UI",
+     "description": "ショップ入口抑制",
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    },
+    {
+     "name": "Playback Speed",
+     "description": "速度メニュー解放。speed_list 等を強制（8倍リスト自体は別途配列改変が必要）",
+     "default": true,
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    },
+    {
+     "name": "Remember Clear Display",
+     "description": "クリア表示の維持補助",
+     "default": true,
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    },
+    {
+     "name": "Remove Splash Ads",
+     "description": "TikTok Liteのスプラッシュ広告を削除します",
+     "default": true,
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    },
+    {
+     "name": "Remove Watermark",
+     "description": "without_watermark / with_watermark / add_watermark を 43.5.3 実文字列で強制",
+     "default": true,
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    },
+    {
+     "name": "SIM Spoof / Region Unlock",
+     "description": "リージョンゲート緩和",
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    },
+    {
+     "name": "Settings Hook Stub",
+     "description": "設定フック検出スタブ",
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    },
+    {
+     "name": "Show Seekbar",
+     "description": "シークバー常時表示（43.5.3 実文字列対応）",
+     "default": true,
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    },
+    {
+     "name": "Unlimited Downloads",
+     "description": "allow_download を強制 true（43.5.3 確認済み文字列）",
+     "default": true,
+     "versions": [
+      "com.ss.android.ugc.tiktok.lite@43.5.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

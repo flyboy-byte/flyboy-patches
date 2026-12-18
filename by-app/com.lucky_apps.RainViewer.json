@@ -1,0 +1,90 @@
+{
+ "package": "com.lucky_apps.RainViewer",
+ "name": "RainViewer",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Disables Firebase analytics, performance and crash uploads, Clarity recording, advertising identifiers and publisher session/paywall/open-notification events while retaining weather requests and notification delivery.",
+     "default": true,
+     "versions": [
+      "com.lucky_apps.RainViewer@8.4.1"
+     ]
+    },
+    {
+     "name": "Enable local Pro features",
+     "description": "Uses Pro client controls while keeping map and forecast requests within Free limits. Includes Disable tracking and Hide AI insights. Purchases and server entitlements remain unchanged; paid data may be unavailable.",
+     "default": true,
+     "versions": [
+      "com.lucky_apps.RainViewer@8.4.1"
+     ]
+    },
+    {
+     "name": "Fix Google services",
+     "description": "Reports RainViewer's original certificate digest to Firebase/Google API package restrictions after re-signing. Does not forge Google Play Integrity tokens or suppress publisher server rejection.",
+     "default": true,
+     "versions": [
+      "com.lucky_apps.RainViewer@8.4.1"
+     ]
+    },
+    {
+     "name": "Fix integrity",
+     "description": "Uses RainViewer's no-attestation fallback and renews its anonymous app session once, preserving settings and purchase records. Includes original-certificate compatibility for Google services. Does not forge signed Google verdicts or hide publisher errors.",
+     "default": true,
+     "versions": [
+      "com.lucky_apps.RainViewer@8.4.1"
+     ]
+    },
+    {
+     "name": "Hide AI insights",
+     "description": "Removes the forecast AI tab and summary panel, retaining the normal temperature forecast. Stops automatic assistant requests.",
+     "default": true,
+     "versions": [
+      "com.lucky_apps.RainViewer@8.4.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Disables map, forecast, sharing, post-play and post-premium advertising, in-house promotions and chart promo blocks, including cached and remotely enabled placements.",
+     "default": true,
+     "versions": [
+      "com.lucky_apps.RainViewer@8.4.1"
+     ]
+    },
+    {
+     "name": "Hide weather warnings overlay",
+     "description": "Removes the Weather Warnings map-layer control and stops its overlay downloads. Keeps weather warnings delivered as part of ordinary forecasts.",
+     "default": true,
+     "versions": [
+      "com.lucky_apps.RainViewer@8.4.1"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Skips the automatic Google UMP consent request and banner after disabling ads and tracking. Does not record or grant consent.",
+     "default": true,
+     "versions": [
+      "com.lucky_apps.RainViewer@8.4.1"
+     ]
+    },
+    {
+     "name": "Skip subscription screens",
+     "description": "Skips subscription onboarding, automatic startup/web promotions, recurring purchase offers and Settings offer cards. Hides the Settings plan Manage link while retaining the plan badge and premium access state.",
+     "default": true,
+     "versions": [
+      "com.lucky_apps.RainViewer@8.4.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

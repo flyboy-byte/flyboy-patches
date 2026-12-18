@@ -1,0 +1,42 @@
+{
+ "package": "com.douglas.upflix",
+ "name": "upflix",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Crashlytics reporter",
+     "description": "Stops Titanium's Crashlytics exception reporter. Required together with the ad/tracking patch: the reporter calls FirebaseCrashlytics after that component is removed, which otherwise crashes the app on any JavaScript exception.",
+     "default": true,
+     "versions": [
+      "com.douglas.upflix@5.12.10"
+     ]
+    },
+    {
+     "name": "Disable Play license check",
+     "description": "Required for a patched (re-signed) Upflix: skips the Google Play (PairIP) license check that would otherwise close the app.",
+     "default": true,
+     "versions": [
+      "com.douglas.upflix@5.12.10"
+     ]
+    },
+    {
+     "name": "Disable ads and tracking",
+     "description": "Removes all seven ad placements and the ad SDK bootstrap, the Google UMP consent flow, Firebase Analytics/Crashlytics collection, the advertising ID, Facebook SDK auto-init and third-party IP geolocation. The encrypted Titanium bundle is rewritten and re-encrypted with the app's own key, and the stable device identifier becomes a random per-install UUID.",
+     "default": true,
+     "versions": [
+      "com.douglas.upflix@5.12.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

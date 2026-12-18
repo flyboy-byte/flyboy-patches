@@ -1,0 +1,34 @@
+{
+ "package": "com.beeper.android",
+ "name": "Beeper",
+ "bundles": [
+  {
+   "repo": "CharlesAttend/beeper-morphe-patch",
+   "url": "https://github.com/CharlesAttend/beeper-morphe-patch",
+   "stars": 3,
+   "updated": "2026-11-06",
+   "author": "CharlesAttend",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/CharlesAttend/beeper-morphe-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CharlesAttend/beeper-morphe-patch",
+   "patches": [
+    {
+     "name": "Hide transcribe button",
+     "description": "Hides the transcribe button below voice messages in chats. Existing transcriptions and auto-transcribe are not changed.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.63.0"
+     ]
+    },
+    {
+     "name": "Inbox order option",
+     "description": "Adds an \"Oldest first\" item to the menu of the inbox title. When it is on, the main inbox shows the oldest chats first. Pinned chats and the other spaces keep their order.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.63.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

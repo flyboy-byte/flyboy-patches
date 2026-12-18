@@ -1,0 +1,313 @@
+{
+ "package": "com.openai.chatgpt",
+ "name": "ChatGPT",
+ "bundles": [
+  {
+   "repo": "lokesh-sparrow/loki-patches",
+   "url": "https://github.com/lokesh-sparrow/loki-patches",
+   "stars": 137,
+   "updated": "2026-12-17",
+   "author": "lokesh-sparrow",
+   "description": "Your apps. Your rules. Open-source Morphe patches for Android: less clutter, more privacy, and one Loki Patches menu in every app.",
+   "changelogUrl": "https://raw.githubusercontent.com/lokesh-sparrow/loki-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=lokesh-sparrow/loki-patches",
+   "patches": [
+    {
+     "name": "Copy answers as plain text (ChatGPT)",
+     "description": "Copying an answer gives clean text: no ** stars, # headings or [link](...) marks. Code is kept as is.",
+     "category": "Feature",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Export chats as Markdown (ChatGPT)",
+     "description": "Adds Export as Markdown to every chat's ⋮ menu: the chat is saved as a .md file in Downloads/ChatGPT, ready to share.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support (ChatGPT)",
+     "description": "Notifications through MicroG-RE (installed and signed in) instead of Google Play services. Google sign-in can't work in patched ChatGPT; use email.",
+     "category": "Privacy",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads (ChatGPT)",
+     "description": "Hides the sponsored cards ChatGPT shows below answers and in search on the Free and Go plans. Answers, chats and images are not changed.",
+     "default": true,
+     "category": "Declutter",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide follow-up suggestions (ChatGPT)",
+     "description": "Hides the suggested next questions under answers and the floating follow-up button.",
+     "category": "Declutter",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide upgrade prompts (ChatGPT)",
+     "description": "Hides the Try Plus and free-trial pop-ups, the upgrade banners and invite prompts. Your plan does not change.",
+     "default": true,
+     "category": "Declutter",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Open links in your browser (ChatGPT)",
+     "description": "Links open in your default browser app instead of ChatGPT's in-app browser tab.",
+     "category": "Feature",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove telemetry (ChatGPT)",
+     "description": "Stops crash reports, usage tracking and app events going to Sentry, Datadog, Segment and OpenAI. Chats and sign-in are not affected.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Temporary chats by default (ChatGPT)",
+     "description": "Every new chat starts as a temporary chat: not saved to history, not used for training.",
+     "category": "Privacy",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 38,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Privacy: block trackers & analytics",
+     "description": "Suppresses ChatGPT product analytics, Statsig events/exposures, Segment event dispatch and Bitdrift crash/session-replay startup; disables Datadog RUM and removes ad-ID/install-referrer access. Chat, login, files and push notifications are preserved. Core service requests and server-side logging cannot be disabled by an APK patch.",
+     "default": true,
+     "versions": [
+      "com.openai.chatgpt@1.2026.293"
+     ]
+    },
+    {
+     "name": "Privacy: no location, contacts or phone data",
+     "description": "Removes ChatGPT's location, contacts, phone-state and SMS-send permissions. Location-based answers, contact lookup, phone-state access and direct SMS sending are disabled. Call/voice-assistant framework permissions, chat, files and push notifications are preserved.",
+     "default": true,
+     "versions": [
+      "com.openai.chatgpt@1.2026.293"
+     ]
+    },
+    {
+     "name": "Privacy: no mic or camera",
+     "description": "Removes RECORD_AUDIO, CAMERA, FOREGROUND_SERVICE_MICROPHONE plus all camera/microphone uses-feature declarations from the manifest. Voice Mode and camera capture become impossible (not merely denied - the grant dialog itself is gone). File storage, notifications and everything else are untouched.",
+     "default": true,
+     "versions": [
+      "com.openai.chatgpt@1.2026.293"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ch3thanhs/stylus",
+   "url": "https://github.com/ch3thanhs/stylus",
+   "stars": 36,
+   "updated": "2026-12-14",
+   "author": "ch3thanhs",
+   "description": "A collection of font-related Morphe patches to improve readability/accessibility.",
+   "changelogUrl": "https://raw.githubusercontent.com/ch3thanhs/stylus/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ch3thanhs/stylus",
+   "patches": [
+    {
+     "name": "Custom font",
+     "description": "Replaces ChatGPT's UI fonts with your own font.",
+     "category": "Font",
+     "options": [
+      {
+       "key": "customFontFile",
+       "title": "Custom font",
+       "description": "The file path to your font. Tap the file picker and select it. The font must be in TTF or OTF format. A variable font is recommended so heading and body text keep their different weights.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "fontFeatureSettings",
+       "title": "Font feature settings",
+       "description": "Optional OpenType features for the custom font. For example, enter 'ss01' 1 to use Inter's open-style digits. You can also paste a CSS declaration such as font-feature-settings: \"ss01\" 1;. Android ignores features that the selected font does not support.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.openai.chatgpt@1.2026.342"
+     ]
+    },
+    {
+     "name": "Custom monospace font",
+     "description": "Replaces ChatGPT's monospace fonts with your own monospace font.",
+     "category": "Font",
+     "options": [
+      {
+       "key": "customMonospaceFontFile",
+       "title": "Custom monospace font",
+       "description": "The file path to your monospace font. Tap the file picker and select it. The font must be in TTF or OTF format.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.openai.chatgpt@1.2026.342"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "official-Arvind/Jigar-Morphe",
+   "url": "https://github.com/official-Arvind/Jigar-Morphe",
+   "stars": 0,
+   "updated": "2026-12-17",
+   "author": "official-Arvind",
+   "description": "Jigar Morphe — Free Android patches for Morphe (root & non-root): Google Photos Pixel XL unlimited backup & storage-aware Move to free queue, LinkedIn, Truecaller, Splitwise, Gboard & more · morphe-patches, ad-blocker, privacy",
+   "changelogUrl": "https://raw.githubusercontent.com/official-Arvind/Jigar-Morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=official-Arvind/Jigar-Morphe",
+   "patches": [
+    {
+     "name": "Copy answers as plain text (ChatGPT)",
+     "description": "Copying an answer gives clean text: no ** stars, # headings or [link](...) marks. Code is kept as is.",
+     "category": "Feature",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Export chats as Markdown (ChatGPT)",
+     "description": "Adds Export as Markdown to every chat's ⋮ menu: the chat is saved as a .md file in Downloads/ChatGPT, ready to share.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support (ChatGPT)",
+     "description": "Notifications through MicroG-RE (installed and signed in) instead of Google Play services. Google sign-in can't work in patched ChatGPT; use email.",
+     "category": "Privacy",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads (ChatGPT)",
+     "description": "Hides the sponsored cards ChatGPT shows below answers and in search on the Free and Go plans. Answers, chats and images are not changed.",
+     "default": true,
+     "category": "Declutter",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide follow-up suggestions (ChatGPT)",
+     "description": "Hides the suggested next questions under answers and the floating follow-up button.",
+     "category": "Declutter",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide upgrade prompts (ChatGPT)",
+     "description": "Hides the Try Plus and free-trial pop-ups, the upgrade banners and invite prompts. Your plan does not change.",
+     "default": true,
+     "category": "Declutter",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Open links in your browser (ChatGPT)",
+     "description": "Links open in your default browser app instead of ChatGPT's in-app browser tab.",
+     "category": "Feature",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove telemetry (ChatGPT)",
+     "description": "Stops crash reports, usage tracking and app events going to Sentry, Datadog, Segment and OpenAI. Chats and sign-in are not affected.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    },
+    {
+     "name": "Temporary chats by default (ChatGPT)",
+     "description": "Every new chat starts as a temporary chat: not saved to history, not used for training.",
+     "category": "Privacy",
+     "versions": [
+      "com.openai.chatgpt@1.2026.335",
+      "com.openai.chatgpt@1.2026.342",
+      "com.openai.chatgpt@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

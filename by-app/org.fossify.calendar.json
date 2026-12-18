@@ -1,0 +1,36 @@
+{
+ "package": "org.fossify.calendar",
+ "name": "Fossify Calendar",
+ "bundles": [
+  {
+   "repo": "pengusto/penguin-patches",
+   "url": "https://github.com/pengusto/penguin-patches",
+   "stars": 9,
+   "updated": "2026-12-12",
+   "author": "pengusto",
+   "description": "Infinity+ for Reddit with your own OAuth client, plus everyday fixes for Fossify, Feeder, Kvaesitso and Tasks.org. 13 Android patches for Morphe Manager.",
+   "changelogUrl": "https://raw.githubusercontent.com/pengusto/penguin-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pengusto/penguin-patches",
+   "patches": [
+    {
+     "name": "Readable Calendar descriptions",
+     "description": "Readable event descriptions in the editor, lists, widget and reminders; preserves the original editor text.",
+     "default": true,
+     "versions": [
+      "org.fossify.calendar@1.12.0",
+      "org.fossify.calendar@1.12.1",
+      "org.fossify.calendar@1.12.2"
+     ]
+    },
+    {
+     "name": "Separate all-day reminder defaults",
+     "description": "Choose three separate default reminders for new all-day events in Calendar settings. Keeps timed-event defaults, existing events and the use-last-reminders setting.",
+     "default": true,
+     "versions": [
+      "org.fossify.calendar@1.12.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

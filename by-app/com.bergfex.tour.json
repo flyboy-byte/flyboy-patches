@@ -1,0 +1,65 @@
+{
+ "package": "com.bergfex.tour",
+ "name": "Bergfex Tours",
+ "bundles": [
+  {
+   "repo": "mirbyte/morphe-patches",
+   "url": "https://github.com/mirbyte/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "mirbyte",
+   "description": "Patches for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/mirbyte/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mirbyte/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Firebase Analytics collection",
+     "description": "Sets firebase_analytics_collection_deactivated in AndroidManifest.xml so Firebase Analytics stops automatic data collection.",
+     "default": true,
+     "versions": [
+      "com.bergfex.tour@4.56.1"
+     ]
+    },
+    {
+     "name": "Disable advertising ID",
+     "description": "Disables the AD_ID and ACCESS_ADSERVICES permissions in AndroidManifest.xml so SDKs cannot read the advertising ID.",
+     "default": true,
+     "versions": [
+      "com.bergfex.tour@4.56.1"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Stops AppsFlyer, Amplitude, Sentry, and Firebase Analytics from starting or sending events. GPS tracking, push notifications, and feature flags are unaffected.",
+     "default": true,
+     "versions": [
+      "com.bergfex.tour@4.56.1"
+     ]
+    },
+    {
+     "name": "Force Pro status",
+     "description": "Forces the license status to Subscription (Pro) for all users.",
+     "default": true,
+     "versions": [
+      "com.bergfex.tour@4.56.1"
+     ]
+    },
+    {
+     "name": "Force live tracking",
+     "description": "Enables live tracking and the share link for all users.",
+     "default": true,
+     "versions": [
+      "com.bergfex.tour@4.56.1"
+     ]
+    },
+    {
+     "name": "Randomize Reteno device ID (currently no effect, kept for future reference)",
+     "description": "Replaces the ANDROID_ID read in the Reteno device ID with a random UUID generated on each launch, so the device ID cannot link sessions or accounts. Reteno does not initialize in the current build, so this has no effect as of now.",
+     "versions": [
+      "com.bergfex.tour@4.56.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

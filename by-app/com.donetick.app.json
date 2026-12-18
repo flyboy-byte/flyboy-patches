@@ -1,0 +1,27 @@
+{
+ "package": "com.donetick.app",
+ "name": "Donetick",
+ "bundles": [
+  {
+   "repo": "Wouter0100/Morphe-Patches",
+   "url": "https://github.com/Wouter0100/Morphe-Patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "Wouter0100",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Wouter0100/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Wouter0100/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Client certificate (mTLS)",
+     "description": "Lets the app present a client certificate from the Android credential storage when the server requires mutual TLS. Install the certificate as a 'VPN and app user certificate' and pick it when the app asks.",
+     "default": true,
+     "versions": [
+      "com.donetick.app@any (experimental)",
+      "com.donetick.app@1.2.81"
+     ]
+    }
+   ]
+  }
+ ]
+}

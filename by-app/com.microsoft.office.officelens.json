@@ -1,0 +1,34 @@
+{
+ "package": "com.microsoft.office.officelens",
+ "name": "Microsoft Lens",
+ "bundles": [
+  {
+   "repo": "RookieEnough/De-Vanced",
+   "url": "https://github.com/RookieEnough/De-Vanced",
+   "stars": 1399,
+   "updated": "2026-11-29",
+   "author": "RookieEnough",
+   "description": "ReVanced patches, migrated to Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/RookieEnough/De-Vanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RookieEnough/De-Vanced",
+   "patches": [
+    {
+     "name": "Hide OneDrive migration",
+     "description": "Hides the OneDrive migration prompt when opening Microsoft Office Lens.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.officelens@16.0.19628.20008"
+     ]
+    },
+    {
+     "name": "Prevent native JVM invalidation",
+     "description": "Prevents Microsoft Lens's native signature check from clearing the JavaVM pointer and causing delayed crashes after the APK is re-signed.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.officelens@16.0.19628.20008"
+     ]
+    }
+   ]
+  }
+ ]
+}

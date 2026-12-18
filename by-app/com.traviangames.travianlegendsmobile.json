@@ -1,0 +1,40 @@
+{
+ "package": "com.traviangames.travianlegendsmobile",
+ "name": "Travian: Legends",
+ "bundles": [
+  {
+   "repo": "Amitaisela/travian-morphe-patches",
+   "url": "https://github.com/Amitaisela/travian-morphe-patches",
+   "stars": 3,
+   "updated": "2026-09-27",
+   "author": "Amitaisela",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Amitaisela/travian-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Amitaisela/travian-morphe-patches",
+   "patches": [
+    {
+     "name": "Travian Tools",
+     "description": "Alerts for finished builds, incoming attacks, full storage and your hero, plus a Travian Tools app with a build queue, oasis finder, silver helper and home-screen widget. Uses your existing game login.",
+     "default": true,
+     "versions": [
+      "com.traviangames.travianlegendsmobile@4.0.0",
+      "com.traviangames.travianlegendsmobile@4.0.1",
+      "com.traviangames.travianlegendsmobile@4.0.2",
+      "com.traviangames.travianlegendsmobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Travian Tools setup",
+     "description": "Required by Travian Tools. Registers its screens and widget. Keep this on.",
+     "default": true,
+     "versions": [
+      "com.traviangames.travianlegendsmobile@4.0.0",
+      "com.traviangames.travianlegendsmobile@4.0.1",
+      "com.traviangames.travianlegendsmobile@4.0.2",
+      "com.traviangames.travianlegendsmobile@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

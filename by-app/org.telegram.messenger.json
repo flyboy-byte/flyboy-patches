@@ -1,0 +1,1231 @@
+{
+ "package": "org.telegram.messenger",
+ "name": "Telegram",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Anti-delete messages",
+     "description": "Prevents messages deleted by other users from being removed locally.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Anti-disappearing media",
+     "description": "Keeps view-once photos, videos and voice messages viewable indefinitely.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Anti-screenshot notification",
+     "description": "Blocks screenshot notifications from being sent to the other user.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Bypass channel restrictions",
+     "description": "Allows opening, viewing, saving and forwarding content from restricted, sensitive, and copyright-restricted channels.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Bypass content restrictions",
+     "description": "Allows saving and forwarding content from restricted channels, chats, and users.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Bypass integrity check",
+     "description": "Spoofs certificate fingerprint and SafetyNet results so login works on patched APK.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Disable auto-update",
+     "description": "Disables automatic app update checks, the blocking update screen, and the proxy sponsor channel insertion. On Telegram Plus also disables the Plus-specific updater and update settings flag.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Disable channel switching",
+     "description": "Disables the pull-down gesture that switches to the next unread channel.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Download speed boost",
+     "description": "Increases download chunk size to 1 MB and max concurrent requests to 12.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Hide typing indicator",
+     "description": "Hides your typing indicator from other users in all chats. On Telegram Plus also silences the controller-level sendTyping dispatcher.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes sponsored messages and video ads from all chats and channels. On Telegram Plus also blocks native banner and inline ads.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Telegram Premium features for the current account.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Use normal paste",
+     "description": "Skips Telegram's Rich HTML paste handler and falls back to the normal paste path.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Voice to music",
+     "description": "Plays voice notes in the full music player with seek bar and background playback.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 89,
+   "updated": "2026-12-15",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Fix login (Play Integrity / SafetyNet)",
+     "description": "Unsticks phone-number login after re-sign by softening SafetyNet / Play Integrity gates used for Firebase SMS (issue #80). Soft-success on 13.4.6.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger@13.4.5 (experimental)",
+      "org.telegram.messenger@13.4.4 (experimental)",
+      "org.telegram.messenger@13.3.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Telegram Premium",
+     "description": "Unlocks Telegram Premium features by forcing isPremium() to return true.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger@13.4.5 (experimental)",
+      "org.telegram.messenger@13.4.4 (experimental)",
+      "org.telegram.messenger@13.3.0 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 38,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Anti-delete messages",
+     "description": "Prevents messages deleted by other users from being removed locally.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Anti-disappearing media",
+     "description": "Keeps view-once photos, videos and voice messages viewable indefinitely.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Anti-screenshot notification",
+     "description": "Blocks screenshot notifications from being sent to the other user.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Bypass channel restrictions",
+     "description": "Allows opening, viewing, saving and forwarding content from restricted, sensitive, and copyright-restricted channels.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Bypass content restrictions",
+     "description": "Allows saving and forwarding content from restricted channels, chats, and users.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Bypass integrity check",
+     "description": "Spoofs certificate fingerprint and SafetyNet results so login works on patched APK.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Disable auto-update",
+     "description": "Disables automatic app update checks, the blocking update screen, and the proxy sponsor channel insertion. On Telegram Plus also disables the Plus-specific updater and update settings flag.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Disable channel switching",
+     "description": "Disables the pull-down gesture that switches to the next unread channel.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Download speed boost",
+     "description": "Increases download chunk size to 1 MB and max concurrent requests to 12.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Hide typing indicator",
+     "description": "Hides your typing indicator from other users in all chats. On Telegram Plus also silences the controller-level sendTyping dispatcher.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes sponsored messages and video ads from all chats and channels. On Telegram Plus also blocks native banner and inline ads.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Telegram Premium features for the current account.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Use normal paste",
+     "description": "Skips Telegram's Rich HTML paste handler and falls back to the normal paste path.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Voice to music",
+     "description": "Plays voice notes in the full music player with seek bar and background playback.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.1",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rahul9999xda/morphe-patches",
+   "url": "https://github.com/rahul9999xda/morphe-patches",
+   "stars": 20,
+   "updated": "2026-12-14",
+   "author": "rahul9999xda",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/rahul9999xda/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rahul9999xda/morphe-patches",
+   "patches": [
+    {
+     "name": "Anti-delete messages",
+     "description": "Ignores incoming remote deletion updates while leaving the local delete action path intact.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Anti-disappearing media",
+     "description": "Keeps timed and view-once media locally after viewer close; pair with Anti-delete to retain the message after Telegram's server-side TTL deletion update.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Anti-screenshot notification",
+     "description": "Blocks screenshot notifications from being sent to the other user.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Bypass channel restrictions",
+     "description": "Bypasses Telegram 13.4.6 sensitive-content and restricted-channel access gates.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Bypass content restrictions",
+     "description": "Allows saving and forwarding content from restricted channels, chats, and users.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Bypass integrity check",
+     "description": "Spoofs certificate fingerprint and SafetyNet results so login works on patched APK.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Disable auto-update",
+     "description": "Disables Telegram 13.4.6 update requests, update availability and proxy sponsor-channel insertion.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Disable channel switching",
+     "description": "Disables the pull-down gesture that switches to another unread channel.",
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Disable telemetry and analytics",
+     "description": "Writes Firebase Analytics and Crashlytics collection-disable metadata; Telegram 13.4.6 does not bundle either SDK.",
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Download speed boost",
+     "description": "Increases download chunk size to 1 MB and max concurrent requests to 12.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Hide Stories read status",
+     "description": "Prevents the client from processing and sending Stories read receipts.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Hide typing indicator",
+     "description": "Blocks Telegram's controller-level sendTyping dispatch.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Morphe Settings",
+     "description": "Adds the native Morphe Settings row and installs the Telegram 13.4.6 automation runtime.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Morphe background automation connection",
+     "description": "Keeps Telegram's own connection service alive with Android remote-messaging foreground-service support.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Prefer in-app login codes",
+     "description": "Disables Firebase SMS eligibility in the initial login request so Telegram can select another supported method, including a code in an existing Telegram session when its servers permit it. Does not force server-side delivery or bypass email, 2-step verification, or other authentication requirements.",
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes sponsored messages and video ads in Telegram 13.4.6.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Telegram 13.4.6 local Premium entitlement gates and available Premium conveniences.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Use registered Telegram API credentials",
+     "description": "Uses the API ID and API hash of an app registered at my.telegram.org instead of Telegram's bundled credentials. This can help when Telegram rejects the bundled API ID during sign-in. Telegram still chooses the available login-code delivery methods.",
+     "options": [
+      {
+       "key": "apiId",
+       "title": "API ID",
+       "description": "App api_id from https://my.telegram.org/apps. Leave both fields empty to keep Telegram's bundled credentials.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "apiHash",
+       "title": "API hash",
+       "description": "App api_hash from https://my.telegram.org/apps. Keep this value private.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    },
+    {
+     "name": "Voice to music",
+     "description": "Plays voice notes through the music-player path while preserving Raise-to-Listen.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6",
+      "org.telegram.messenger.web@13.4.6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "newuser7171/telegram-morphe-patches-",
+   "url": "https://github.com/newuser7171/telegram-morphe-patches-",
+   "stars": 12,
+   "updated": "2026-09-25",
+   "author": "newuser7171",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/newuser7171/telegram-morphe-patches-/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=newuser7171/telegram-morphe-patches-",
+   "patches": [
+    {
+     "name": "Anti-delete messages",
+     "description": "Prevents messages deleted by other users from being removed locally.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Anti-disappearing media",
+     "description": "Keeps view-once photos, videos and voice messages viewable indefinitely.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Anti-screenshot notification",
+     "description": "Blocks screenshot notifications from being sent to the other user.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Bypass channel restrictions",
+     "description": "Allows opening, viewing, saving and forwarding content from restricted, sensitive, and copyright-restricted channels.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4"
+     ]
+    },
+    {
+     "name": "Bypass content restrictions",
+     "description": "Allows saving and forwarding content from restricted channels, chats, and users.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4"
+     ]
+    },
+    {
+     "name": "Bypass integrity check",
+     "description": "Spoofs certificate fingerprint and SafetyNet results so login works on patched APK.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Bypass translation restrictions",
+     "description": "Keeps the translation UI available when a chat or user has disabled translations.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Disable auto-update",
+     "description": "Disables Telegram update availability/state and the update-state refresh path for Telegram 12.10.4 without replacing the update UI method wholesale.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Disable channel switching",
+     "description": "Disables the pull-down gesture that switches to the next unread channel.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4"
+     ]
+    },
+    {
+     "name": "Download speed boost",
+     "description": "Increases download chunk size to 1 MB and max concurrent requests to 12.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Hide typing indicator",
+     "description": "Hides your typing indicator from other users in all chats. On Telegram Plus also silences the controller-level sendTyping dispatcher.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes sponsored messages and video ads from all chats and channels. On Telegram Plus also blocks native banner and inline ads.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Telegram Premium features for the current account.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Use normal paste",
+     "description": "Skips Telegram 12.10.4's Rich HTML branch while preserving normal clipboard handling.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    },
+    {
+     "name": "Voice to music",
+     "description": "Plays voice notes in the full music player with seek bar and background playback.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@12.10.4",
+      "org.telegram.messenger.web@12.10.1",
+      "org.telegram.plus@12.10.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mormislaw/zeekr-adapt-morphe-patches",
+   "url": "https://github.com/mormislaw/zeekr-adapt-morphe-patches",
+   "stars": 5,
+   "updated": "2026-10-28",
+   "author": "mormislaw",
+   "description": "Morphe patches porting zeekr-adapt: adapt phone apps to Zeekr DHU head units (Waze, Apple Music, Spotify, YouTube Music, Telegram, any app)",
+   "changelogUrl": "https://raw.githubusercontent.com/mormislaw/zeekr-adapt-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mormislaw/zeekr-adapt-morphe-patches",
+   "patches": [
+    {
+     "name": "DHU adapter",
+     "description": "Adapts the app to an automotive head unit (Zeekr DHU) with a high resolution screen that reports a low density: readable single-DPI scaling, floating back/settings button and the opt-in compatibility fixes of zeekr-adapt. Uses Pine framework hooks installed from android:appComponentFactory before Application.onCreate. Preset: Display / UI only.",
+     "options": [
+      {
+       "key": "display",
+       "title": "Display / UI",
+       "description": "Category 1. Raises the density the app perceives, recomputes screen dp from the real usable pixels, unlocks orientation, adds the floating back/settings button, rounded corners, WebView text zoom and user agent. Disable for a bare shell (--no-display).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "metricsDpi",
+       "title": "Rendering DPI",
+       "description": "Density used for DisplayMetrics (rendering). Bigger means a larger UI. Keep it equal to the layout DPI. Can also be changed at runtime in the settings panel.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 280,
+       "values": {
+        "200 dpi (x1.25)": 200,
+        "240 dpi (x1.5)": 240,
+        "280 dpi (x1.75, default)": 280,
+        "320 dpi (x2.0)": 320,
+        "360 dpi (x2.25)": 360
+       }
+      },
+      {
+       "key": "configDpi",
+       "title": "Layout DPI",
+       "description": "Density written into Configuration (resource and layout selection). zeekr-adapt keeps it equal to the rendering DPI, a split density breaks fixed-size views.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 280,
+       "values": {
+        "200 dpi (x1.25)": 200,
+        "240 dpi (x1.5)": 240,
+        "280 dpi (x1.75, default)": 280,
+        "320 dpi (x2.0)": 320,
+        "360 dpi (x2.25)": 360
+       }
+      },
+      {
+       "key": "forceOrientation",
+       "title": "Unlock orientation",
+       "description": "Turns every Activity.setRequestedOrientation call into UNSPECIFIED, so portrait-locked apps follow the landscape head unit (--no-orientation disables it).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "fullscreen",
+       "title": "Fullscreen",
+       "description": "Hides the system bars in every activity. Off by default, the dp recompute accounts for the visible bars.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backButton",
+       "title": "Floating button",
+       "description": "Draggable floating button in every activity. Tap: back, long press: settings panel (DPI, button size, alpha, color, restart).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "backButtonOnlySettings",
+       "title": "Floating button opens settings only",
+       "description": "The button shows the current DPI and a tap opens the settings panel instead of going back.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backButtonSize",
+       "title": "Floating button size (dp)",
+       "description": "Size of the floating button, 24 to 96 dp.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 48,
+       "values": null
+      },
+      {
+       "key": "backButtonAlpha",
+       "title": "Floating button opacity",
+       "description": "Opacity of the floating button, 0.05 to 1.0.",
+       "required": true,
+       "type": "kotlin.Float",
+       "default": 0.5,
+       "values": null
+      },
+      {
+       "key": "backButtonColor",
+       "title": "Floating button color",
+       "description": "Color of the floating button as #RRGGBB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#4CAF50",
+       "values": null
+      },
+      {
+       "key": "roundedCorners",
+       "title": "Rounded corners",
+       "description": "Clips the activity content to rounded corners.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "roundedCornersRadius",
+       "title": "Corner radius (dp)",
+       "description": "Radius of the rounded corners.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 16,
+       "values": null
+      },
+      {
+       "key": "fontOverride",
+       "title": "Font override",
+       "description": "File name of a font inside the app's assets/fonts/ to apply to every TextView. Empty: off.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "userAgentOverride",
+       "title": "WebView user agent",
+       "description": "Returned by WebSettings.getDefaultUserAgent. Fixes web-rendered maps rejected by tile servers. Empty: keep the system user agent.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Mozilla/5.0 (Linux; Android 13; Pixel 5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+       "values": null
+      },
+      {
+       "key": "rootBypass",
+       "title": "Root bypass",
+       "description": "Category 2. Hides root and su from the app: Build.TAGS, File.exists, Runtime.exec, ProcessBuilder, PackageManager and root SystemProperties. For apps that refuse to run on rooted or userdebug head units.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "emulatorBypass",
+       "title": "Emulator bypass",
+       "description": "Category 3. De-genericises Build.* and qemu/goldfish SystemProperties.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "automotiveFix",
+       "title": "Automotive de-mask",
+       "description": "Category 4. isAutomotiveOS() and hasSystemFeature(automotive) return false, UiModeManager reports NORMAL, Configuration.uiMode loses CAR and the Android Auto connection query is blocked. Fixes the blank/white screen of car-aware apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "networkBypass",
+       "title": "Network bypass",
+       "description": "Category 5a. NetworkCapabilities.hasCapability/hasTransport and NetworkInfo.isConnected report connected (head unit internet over Ethernet/TBOX without Android validation).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "simReady",
+       "title": "SIM ready",
+       "description": "Category 5b. getSimState returns READY and key_use_cellular_data reads true. Harmful to SIM-aware apps such as phone number registration.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "mediaBridge",
+       "title": "Zeekr MediaCenter bridge",
+       "description": "Category 6. Registers the app's MediaSession with ZeekrMediaCenterService: steering wheel control, cover art, metadata and reboot resume. Adds CoverProvider, RecoveryReceiver and the com.zeekr.mediacenter package query. Media apps only.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "allowCapture",
+       "title": "Allow screen capture",
+       "description": "Category 7. Strips FLAG_SECURE so the screen can be captured or mirrored.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "debug",
+       "title": "Debug logging",
+       "description": "Category 8. Verbose logs, read with adb logcat -s DhuAdapter.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "copySign",
+       "title": "Copy original signature",
+       "description": "Category 9. Stores the genuine signer certificate of the original APK and returns it to the app's own signature self-check. Requires the original, store-signed APK.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "10kx/lustx-patches",
+   "url": "https://codeberg.org/10kx/lustx-patches",
+   "stars": 1,
+   "updated": "2026-12-16",
+   "author": "10kx",
+   "description": "mirror for github since my account [sqzass] got banned lol",
+   "changelogUrl": "https://codeberg.org/10kx/lustx-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=10kx/lustx-patches",
+   "patches": [
+    {
+     "name": "Anti-delete",
+     "description": "Ignores deletion updates.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Anti-disappearing media",
+     "description": "Keeps timed and view-once media after viewing.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Anti-screenshot notification",
+     "description": "Blocks screenshot notifications from being sent to the other user.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Bypass content restrictions",
+     "description": "Save and forward from restricted chats, and open restricted channels.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Bypass integrity check",
+     "description": "Required for login on the patched app.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Disables analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Disable auto-update",
+     "description": "Disables Telegram update prompts.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Download speed boost",
+     "description": "Faster downloads.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Exact message times",
+     "description": "Shows message times with seconds.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Ghost mode",
+     "description": "Hides typing, read receipts, and Stories views. Not 100% yet.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Lustgram",
+     "description": "Renames the app to Lustgram so it installs alongside Telegram.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Lystx theme",
+     "description": "Replaces the built-in Night theme with Lystx.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes sponsored messages and video ads.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Premium features. Server-checked perks still need a real subscription.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    },
+    {
+     "name": "lustx Settings",
+     "description": "Adds a native \"lustx\" row to Telegram Settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "lustx_icon",
+       "title": "Settings icon",
+       "description": "Icon for the lustx row in Telegram Settings.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "hades",
+       "values": {
+        "hades": "Hades",
+        "los-illuminados": "Los Illuminados",
+        "eye-of-horus": "Eye of Horus",
+        "hok": "Hok",
+        "kors": "Kors"
+       }
+      }
+     ],
+     "versions": [
+      "org.telegram.messenger@13.4.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "umo84/umo84-patches",
+   "url": "https://github.com/umo84/umo84-patches",
+   "stars": 1,
+   "updated": "2026-12-11",
+   "author": "umo84",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/umo84/umo84-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=umo84/umo84-patches",
+   "patches": [
+    {
+     "name": "Anti-delete messages",
+     "description": "Ignores incoming remote deletion updates while leaving the local delete action path intact.",
+     "default": true,
+     "options": [
+      {
+       "key": "antiDeleteParts",
+       "title": "Parts to apply",
+       "description": "Telegram 13.4.x only. Live updates block deletions that arrive while the app is open; push covers deletions delivered by a notification while it is closed.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "all",
+       "values": {
+        "Everything (recommended)": "all",
+        "Only live updates (app open)": "updates",
+        "Only push notifications (app closed)": "push"
+       }
+      }
+     ],
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Anti-disappearing media",
+     "description": "Keeps secret media in local storage after viewing without disabling Telegram's media viewer or read-state setup.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Anti-screenshot notification",
+     "description": "Blocks screenshot notifications from being sent to the other user.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Bypass channel restrictions",
+     "description": "Allows opening and viewing content from restricted, sensitive, and copyright-restricted channels.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Bypass content restrictions",
+     "description": "Allows saving and forwarding content from restricted channels, chats, and users.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Bypass integrity check",
+     "description": "Spoofs certificate fingerprint and SafetyNet results so login works on patched APK.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Disable auto-update",
+     "description": "Disables Telegram update availability, update-version storage and proxy sponsor-channel insertion.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Disable channel switching",
+     "description": "Currently a compatibility-safe no-op: the channel-switch gesture target still needs a verified implementation.",
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Disable telemetry and analytics",
+     "description": "Disables Firebase Analytics and Crashlytics collection where bundled and blocks app telemetry logging entry points.",
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Download speed boost",
+     "description": "Increases download chunk size to 1 MB and max concurrent requests to 12.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Hide Stories read status",
+     "description": "Prevents the client from processing and sending Stories read receipts.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Hide typing indicator",
+     "description": "Blocks Telegram's controller-level sendTyping dispatch on audited Telegram/Web 13.2.2 and Plus 13.2.2.1 builds.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes sponsored messages and video ads. On Telegram Plus also blocks current and legacy Plus ad-loader entry points.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks the local Premium entitlement gates and supported legacy Premium conveniences.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    },
+    {
+     "name": "Voice to music",
+     "description": "Plays voice notes through the music-player path while preserving Raise-to-Listen.",
+     "default": true,
+     "versions": [
+      "org.telegram.messenger@13.4.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

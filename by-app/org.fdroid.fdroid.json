@@ -1,0 +1,80 @@
+{
+ "package": "org.fdroid.fdroid",
+ "name": "F-Droid",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "AMOLED theme",
+     "description": "Adds a \"Black (AMOLED)\" option to the Theme setting: pure black backgrounds on every screen, with slightly lifted cards, bars and dialogs so layers stay readable. Works with Material You colors. Pick it in Settings > Theme.",
+     "default": true,
+     "versions": [
+      "org.fdroid.fdroid@2.0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "better-patched/enhanced-morphe-patches",
+   "url": "https://github.com/better-patched/enhanced-morphe-patches",
+   "stars": 4,
+   "updated": "2026-12-17",
+   "author": "better-patched",
+   "description": "Adding functionality to apps that I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/better-patched/enhanced-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=better-patched/enhanced-morphe-patches",
+   "patches": [
+    {
+     "name": "Selectable install backends & Material 3 UI",
+     "description": "Adds Session, Legacy (with manual installer picker), Shizuku/Sui, Dhizuku (Device Owner), and Root install backends, auto-install on updates, Material 3 settings UI, and Dark (AMOLED) theme.",
+     "default": true,
+     "versions": [
+      "org.fdroid.fdroid@2.0.3",
+      "org.fdroid.fdroid@2.0.2",
+      "org.fdroid.fdroid@2.0.1",
+      "org.fdroid.fdroid@2.0.0"
+     ]
+    },
+    {
+     "name": "Droid-ify repositories",
+     "description": "Syncs and adds repositories from Droid-ify (enabling default-enabled repos like IzzyOnDroid while adding additional repos disabled by default).",
+     "default": true,
+     "versions": [
+      "org.fdroid.fdroid@2.0.3",
+      "org.fdroid.fdroid@2.0.2",
+      "org.fdroid.fdroid@2.0.1",
+      "org.fdroid.fdroid@2.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ispacecase/patchweaver",
+   "url": "https://github.com/ispacecase/patchweaver",
+   "stars": 3,
+   "updated": "2026-10-20",
+   "author": "ispacecase",
+   "description": "Personal Morphe patches (F-Droid selectable install backend)",
+   "changelogUrl": "https://raw.githubusercontent.com/ispacecase/patchweaver/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ispacecase/patchweaver",
+   "patches": [
+    {
+     "name": "Selectable install backend",
+     "description": "Adds a setting to choose how F-Droid installs APKs: system default, Shizuku, InstallerX, or a custom installer package.",
+     "default": true,
+     "versions": [
+      "org.fdroid.fdroid@1.23.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

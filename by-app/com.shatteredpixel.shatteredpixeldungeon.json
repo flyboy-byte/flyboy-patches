@@ -1,0 +1,155 @@
+{
+ "package": "com.shatteredpixel.shatteredpixeldungeon",
+ "name": "Shattered Pixel Dungeon",
+ "bundles": [
+  {
+   "repo": "erobertsme/shatteredpixel-morphe-patches",
+   "url": "https://github.com/erobertsme/shatteredpixel-morphe-patches",
+   "stars": 2,
+   "updated": "2026-11-29",
+   "author": "erobertsme",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/erobertsme/shatteredpixel-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=erobertsme/shatteredpixel-morphe-patches",
+   "patches": [
+    {
+     "name": "Character editor",
+     "description": "Edit your hero's stats, talents, subclass, armor ability, modifiers, resistances and status effects.",
+     "default": true,
+     "versions": [
+      "com.shatteredpixel.shatteredpixeldungeon@4.0.3",
+      "com.shatteredpixel.shatteredpixeldungeon@any (experimental)"
+     ]
+    },
+    {
+     "name": "Enemy editor",
+     "description": "Edit any creature's health, side, behavior and status effects.",
+     "default": true,
+     "versions": [
+      "com.shatteredpixel.shatteredpixeldungeon@4.0.3",
+      "com.shatteredpixel.shatteredpixeldungeon@any (experimental)"
+     ]
+    },
+    {
+     "name": "Floor editor",
+     "description": "Edit the tiles, traps, plants, area effects, items and creatures on the current floor, and draw the floor by dragging.",
+     "default": true,
+     "versions": [
+      "com.shatteredpixel.shatteredpixeldungeon@4.0.3",
+      "com.shatteredpixel.shatteredpixeldungeon@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fun",
+     "description": "Just for fun: change your hero's sprite to another hero, an enemy or an NPC.",
+     "default": true,
+     "versions": [
+      "com.shatteredpixel.shatteredpixeldungeon@4.0.3",
+      "com.shatteredpixel.shatteredpixeldungeon@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hunger editor",
+     "description": "Change how long each hunger stage lasts and how starving hurts, or switch hunger off.",
+     "default": true,
+     "versions": [
+      "com.shatteredpixel.shatteredpixeldungeon@4.0.3",
+      "com.shatteredpixel.shatteredpixeldungeon@any (experimental)"
+     ]
+    },
+    {
+     "name": "Inventory editor",
+     "description": "Edit gold, energy and every item, add any item, and identify or uncurse everything. Adds unlimited inventory space and Equipment and Rings backpack tabs.",
+     "default": true,
+     "versions": [
+      "com.shatteredpixel.shatteredpixeldungeon@4.0.3",
+      "com.shatteredpixel.shatteredpixeldungeon@any (experimental)"
+     ]
+    },
+    {
+     "name": "QoL enhancements",
+     "description": "Confirm risky taps, a calmer shopkeeper, a Quantum Chest on boss floors, bigger bags, extra toolbar item slots, an Attack Tile button, an Enhanced Bestiary, a hero stats button, experience and loot rules, more items to energize, catalyst rerolls, walking through allies, item tags, display margins, a stronger Mageroyal, safe gardens, improved torches, a preview of each game in progress and new games from any game's seed.",
+     "default": true,
+     "versions": [
+      "com.shatteredpixel.shatteredpixeldungeon@4.0.3",
+      "com.shatteredpixel.shatteredpixeldungeon@any (experimental)"
+     ]
+    },
+    {
+     "name": "Save management",
+     "description": "Export and import all saves as a zip, keep up to 10 saves of each game, and Undo / Redo. Optional public, uncompressed save files.",
+     "default": true,
+     "options": [
+      {
+       "key": "publicSaveFolder",
+       "title": "Public save folder",
+       "description": "Stores save files in a public folder on the device so they can be opened with any file manager. Asks for storage access on first launch and copies existing saves over.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "folderName",
+       "title": "Save folder",
+       "description": "Folder for the public save folder, relative to the root of the device storage.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Documents/ShatteredPixelDungeon",
+       "values": null
+      },
+      {
+       "key": "uncompressedSaves",
+       "title": "Uncompressed saves",
+       "description": "Writes save files as plain JSON instead of GZIP so they can be edited in any text editor. Existing compressed saves still load and are converted the next time the game saves.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "saveFileAccess",
+       "title": "Save file access",
+       "description": "Shows the game's private save folder in the system file picker and Files app.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.shatteredpixel.shatteredpixeldungeon@4.0.3",
+      "com.shatteredpixel.shatteredpixeldungeon@any (experimental)"
+     ]
+    },
+    {
+     "name": "Supporter options",
+     "description": "NOTICE: This patch is not intended to gain these bonus extras for free. It is meant to ensure supporters are able to keep the benefits they paid for. Don't be a scumbag. Please support the developer!\n\nKeep your supporter rewards and hide the Support button. Google Play version only.",
+     "default": true,
+     "versions": [
+      "com.shatteredpixel.shatteredpixeldungeon@4.0.3",
+      "com.shatteredpixel.shatteredpixeldungeon@any (experimental)"
+     ]
+    },
+    {
+     "name": "Teleport",
+     "description": "Teleport to any floor, and teleport your hero or other creatures to any tile.",
+     "default": true,
+     "versions": [
+      "com.shatteredpixel.shatteredpixeldungeon@4.0.3",
+      "com.shatteredpixel.shatteredpixeldungeon@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock all",
+     "description": "Show all heroes, guides, lore, catalog items and bestiary entries as unlocked without changing your save.",
+     "default": true,
+     "versions": [
+      "com.shatteredpixel.shatteredpixeldungeon@4.0.3",
+      "com.shatteredpixel.shatteredpixeldungeon@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

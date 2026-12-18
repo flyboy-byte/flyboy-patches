@@ -1,0 +1,27 @@
+{
+ "package": "xyz.blueskyweb.app",
+ "name": "Bluesky",
+ "bundles": [
+  {
+   "repo": "ffejhog/ffejhog_morphe_patches",
+   "url": "https://github.com/ffejhog/ffejhog_morphe_patches",
+   "stars": 2,
+   "updated": "2026-11-04",
+   "author": "ffejhog",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/ffejhog/ffejhog_morphe_patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ffejhog/ffejhog_morphe_patches",
+   "patches": [
+    {
+     "name": "Bypass age verification gate",
+     "description": "Removes the full-screen age verification wall that blocks the app in regions requiring age assurance. Content restrictions for unverified users are unchanged.",
+     "default": true,
+     "versions": [
+      "xyz.blueskyweb.app@1.137.0",
+      "xyz.blueskyweb.app@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

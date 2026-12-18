@@ -1,0 +1,34 @@
+{
+ "package": "com.bilingify.readest",
+ "name": "Readest",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Bypasses the PairIP license check so the patched APK can launch normally.",
+     "default": true,
+     "versions": [
+      "com.bilingify.readest@0.12.26"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium features gated by the account plan, including cloud sync providers, Anki, and custom translators and voices.",
+     "default": true,
+     "versions": [
+      "com.bilingify.readest@0.12.26"
+     ]
+    }
+   ]
+  }
+ ]
+}

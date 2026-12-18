@@ -1,0 +1,37 @@
+{
+ "package": "ai.regainapp",
+ "name": "Regain",
+ "bundles": [
+  {
+   "repo": "AWTMODS/AWT-Morphe",
+   "url": "https://github.com/AWTMODS/AWT-Morphe",
+   "stars": 5,
+   "updated": "2026-12-06",
+   "author": "AWTMODS",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/AWTMODS/AWT-Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AWTMODS/AWT-Morphe",
+   "patches": [
+    {
+     "name": "MicroG-RE support",
+     "description": "Routes Regain Google ID Credential Manager, supported GMS service actions, and Firebase C2DM names to MicroG-RE; configures Regain package/signature metadata.",
+     "versions": [
+      "ai.regainapp@76.3.2156",
+      "ai.regainapp@76.2.2151",
+      "ai.regainapp@76.1.2139"
+     ]
+    },
+    {
+     "name": "Pro user unlock",
+     "description": "Always returns true for isProUser() to enable Pro features during testing.",
+     "default": true,
+     "versions": [
+      "ai.regainapp@76.3.2156",
+      "ai.regainapp@76.2.2151",
+      "ai.regainapp@76.1.2139"
+     ]
+    }
+   ]
+  }
+ ]
+}

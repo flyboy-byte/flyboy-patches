@@ -1,0 +1,72 @@
+{
+ "package": "id.anon.android",
+ "name": "FOMO Indonesia",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 34,
+   "updated": "2026-12-17",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Turns off Firebase Analytics.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "id.anon.android@9.0.64"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides the FOMO+ upsell cards and banners.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "id.anon.android@9.0.64"
+     ]
+    },
+    {
+     "name": "Hide post divider",
+     "description": "Removes the gray band between two posts in the feed.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "id.anon.android@9.0.64"
+     ]
+    },
+    {
+     "name": "Material You",
+     "description": "Colors the dark theme with your wallpaper colors: tinted background, cards and borders, and the accent for links, buttons and labels.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "id.anon.android@9.0.64"
+     ]
+    },
+    {
+     "name": "Pitch black",
+     "description": "Keeps the dark mode background black, with slightly lighter black cards, instead of tinting it with the wallpaper. Includes Material You.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "id.anon.android@9.0.64"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "id.anon.android@9.0.64"
+     ]
+    }
+   ]
+  }
+ ]
+}

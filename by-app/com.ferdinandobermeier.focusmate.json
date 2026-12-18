@@ -1,0 +1,44 @@
+{
+ "package": "com.ferdinandobermeier.focusmate",
+ "name": "FocusNow",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics and Crashlytics from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.ferdinandobermeier.focusmate@3.8.0",
+      "com.ferdinandobermeier.focusmate@4.0.1"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "versions": [
+      "com.ferdinandobermeier.focusmate@3.8.0",
+      "com.ferdinandobermeier.focusmate@4.0.1"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks FocusNow Pro.",
+     "default": true,
+     "versions": [
+      "com.ferdinandobermeier.focusmate@3.8.0",
+      "com.ferdinandobermeier.focusmate@4.0.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

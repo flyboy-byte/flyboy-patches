@@ -1,0 +1,209 @@
+{
+ "package": "com.l",
+ "name": "Listonic",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.l@9.27.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics, crash reporting and tracking.",
+     "default": true,
+     "versions": [
+      "com.l@9.27.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 23,
+   "updated": "2026-12-09",
+   "author": "JoFSlash",
+   "description": "Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Stops the trackers: AdShift install attribution, TikTok event reporting, Gemius audience measurement, Microsoft Clarity session recording, Firebase Analytics, Crashlytics and Performance, and Facebook's automatic app events. Your lists, sync and sign-in aren't touched.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable in-app messages",
+     "description": "Stops the pop-ups and banners that Listonic sends to the app as marketing campaigns (Firebase In-App Messaging). Push notifications and the app's own messages stay.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes signing in with Google and push notifications work through MicroG-RE instead of Google Play services. A patched app can't sign in with Google through Play services, because it is no longer signed by its maker. Needs MicroG-RE installed, with your Google account added to it; without it, the lists work without an account or with an email sign-in, and the app says once that MicroG-RE is missing.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Assistant suggestions",
+     "description": "Hides the Assistant's suggestions (such as \"Suggest missing products\" and \"Quick dinner idea\") below your lists. The Assistant itself stays.",
+     "category": "App",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Broccoli coins",
+     "description": "Hides the Broccoli coins button in the top bars and the Broccoli coins card on the profile screen, for when you don't collect coins for ads. Coins you have stay in your account.",
+     "category": "App",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Food facts",
+     "description": "Hides the Food facts tab that shows up in the bottom bar.",
+     "category": "App",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Premium buttons",
+     "description": "Hides the \"Buy premium\" button in the lists screen's top bar, the \"Remove ads, Upgrade now!\" card and the \"Discover Premium benefits\" section on the profile screen, and the PREMIUM section of the settings. A subscription is managed in Google Play.",
+     "category": "App",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Premium offers",
+     "description": "Hides the Premium offers that show up by themselves: the sale campaigns (such as \"Black Friday sale! -50%\") on the lists screen and the Premium offer that opens after the first start. Premium itself, its features and the offers you open yourself stay.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides the banners, ads between list items and full-screen ads, and doesn't start the ad networks (AppLovin, Google, AdAdapted, Smart and their partners) when the app opens, or ask for ad consent. The ads you choose to watch for Broccoli coins still work. Premium and your subscription aren't touched.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide partner offers",
+     "description": "Hides the shop leaflets and partner offers (Offerista) shown on the lists screen and inside your lists. The offers and leaflets you open yourself stay.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide rating prompts",
+     "description": "Hides what asks you to rate the app on Google Play: the prompt after a while of use, the \"Love Listonic?\" card on the profile screen and the \"Enjoying the app?\" row below it.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide update prompts",
+     "description": "Stops the Google Play update-available and forced-update screens. Google Play can't update a patched app; update it by patching the new version.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove location access",
+     "description": "Removes the location permissions. Listonic uses your location only for shops and offers near you; without them it can't ask for your location.",
+     "category": "Privacy",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve advertising and tracking: the advertising ID, Android's ad services, the Google Play install referrer, phone state, the advertising IDs of some phone makers and Amazon's ad attestation. With the ad and tracking patches on, nothing in the app uses them.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.l@9.26.1",
+      "com.l@9.25.2",
+      "com.l@9.25.1",
+      "com.l@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "package": "com.adrienmaciel.bramskeyboard",
+ "name": "Brams Keyboard",
+ "bundles": [
+  {
+   "repo": "XBadFellaX/BadFella-Patches",
+   "url": "https://github.com/XBadFellaX/BadFella-Patches",
+   "stars": 8,
+   "updated": "2026-12-17",
+   "author": "XBadFellaX",
+   "description": "Community app patches by BadFella.",
+   "changelogUrl": "https://raw.githubusercontent.com/XBadFellaX/BadFella-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=XBadFellaX/BadFella-Patches",
+   "patches": [
+    {
+     "name": "Brams Keyboard GmsCore support",
+     "description": "Routes Google sign-in and Firebase Auth through microG RE instead of Google Play services. Requires microG RE installed.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Brams Keyboard Pro and points",
+     "description": "Unlocks local Brams Pass (Pro) features and max Brams Points, and neutralizes PairIP license checks. Server-side Firebase wallet/sync remains server-controlled.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,477 @@
+{
+ "package": "com.booking",
+ "name": "Booking.com",
+ "bundles": [
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 103,
+   "updated": "2026-12-18",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Booking All-Inclusive & Per-Night Rate Engine",
+     "description": "Hooks HotelPriceDetails and BPriceBreakdownComposite so all-inclusive totals (with taxes and excluded fees) and native per-night rate breakdowns surface automatically.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Chronological Reviews & Trust Inspector",
+     "description": "Adds Bayesian sample-size review reliability auditing, recent rating trend checks, and chronological newest-first review inspection tools inside the Property Inspector.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Cold-Start Promo & Update Nag Blocker",
+     "description": "Blocks full-screen startup promotional sheets, push-consent onboarding screens, and Booking's in-app / web update dialogs directly at the activity delegate and Compose sheet layer.",
+     "default": true,
+     "category": "01 · Ad-Free & Declutter",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Command Hub & Declutter Suite",
+     "description": "Adds the flush native 'k4z3x0r Setting' entry inside Booking Settings (floating pill default OFF), launcher shortcut, and live declutter controls to hide promoted cards, upsells, and algorithmic clutter.",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Custom App Label & Update Lock",
+     "description": "Customizes the home screen display name and locks android:versionCode to 2147483647 so Google Play Store does not overwrite your patched build.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Deal Audit, Price Compare & Rate Watch",
+     "description": "Captures live property price models into the Aurora Property Inspector for crossed-out discount authenticity audits, local price-watch delta tracking, 1-tap Google Hotels/Agoda/Trivago comparison, and direct hotel contact lookup.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Deep Model Ad, Urgency & Insurance Filter",
+     "description": "Filters sponsored listings, artificial scarcity/urgency messages, and checkout insurance upsell cards directly at the Hotel model and Compose provider layer, with an opt-in Preferred Partner Transparency tag.",
+     "default": true,
+     "category": "01 · Ad-Free & Declutter",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Deep Share Sanitizer & Survey Popup Shield",
+     "description": "Sanitizes MinimalistShareActivity links (stripping aid, label, sid, srpvid, chal_t, force_referer, and utm_*), auto-cleans tracked Booking URLs on clipboard, blocks Embrace telemetry spans, and dismisses GizmoWebViewActivity & SurveyActivity popups without touching checkout or 3DS payment screens.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking External Browser & System Theme Sync",
+     "description": "Routes non-payment Custom Tabs links to your default external browser after stripping trackers, and syncs Booking's Dark/Light mode directly with Android's system theme via DarkModeUtils.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Geo-Pricing & Country Privacy Shield",
+     "description": "Hooks UserLocation.getUsersCountryCode and PriceModeUserLocationUtility.isUserFromUS so you can spoof your internal country code live inside the Aurora Control Hub to mitigate regional price markups.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Media, Browser & Power Tools",
+     "description": "Hooks in-app browser/media helpers and unlocks live power-user workflows inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking MicroG & GmsCore Compatibility Bridge",
+     "description": "Rewrites Google Play Services / GSF manifest references to MicroG-RE or Morphe GmsCore for de-Googled Android and Huawei devices.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Microphone Permission Revoker",
+     "description": "Strips android.permission.RECORD_AUDIO from AndroidManifest.xml so Booking cannot request or access the device microphone.",
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking OLED Display & Hardware Studio",
+     "description": "Enables live OLED Pure Black Canvas, Bedtime Warm Dimmer, 120Hz High Refresh Rate, Keep Screen Awake, and Double-Back Exit controls inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Persistent Search Sort & Stays Focus",
+     "description": "Automatically remembers and restores your preferred search result sort order via SortType hooks, and adds a live Stays-Only toggle that hides Flights, Cars, Taxis, and Attractions from the home vertical bar.",
+     "default": true,
+     "category": "01 · Ad-Free & Declutter",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Privacy, Telemetry & Ad Shield",
+     "description": "Hooks native telemetry/ad SDKs and privacy guards, plus live switches in k4z3x0r Setting for link sanitization, anti-phishing, biometric app lock, Recents FLAG_SECURE veil, and flip-to-hide panic shield.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Side-by-Side Clone Package",
+     "description": "Renames the package and authorities so you can install a second independent Booking instance beside the stock app.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Travel Price, Tax & Show-Taxi Studio",
+     "description": "Adds an offline 35-currency & VAT/city-tax/resort-fee total-stay calculator, m²/sq ft & km/mi unit converter, Check-In Reception Screen-Awake & Brightness Boost, and a Full-Screen Local-Script 'Show Taxi Driver' Address Card.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Unnecessary Permissions Sanitizer",
+     "description": "Removes ad-services, screen-recording detection, promoted notification, phone state, calendar, NFC, and boot permissions from AndroidManifest.xml while preserving core booking functionality.",
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    },
+    {
+     "name": "Booking Unrestricted Screenshot Capture",
+     "description": "Silences Booking's ScreenshotDetector and clears FLAG_SECURE restrictions so you can capture hotel rates and confirmations freely (automatically yields when Privacy Veil or Biometric Lock is enabled).",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.booking@71.8.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 23,
+   "updated": "2026-12-09",
+   "author": "JoFSlash",
+   "description": "Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Allow screenshots",
+     "description": "Lets you take screenshots and record the screen on booking, trip and payment screens, which the app normally shows as a black image. Useful for keeping your own copy of a booking or a price.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block tracking",
+     "description": "Stops analytics and marketing trackers: AppsFlyer, Firebase and Google Analytics, Firebase Crashlytics, Sessions, Installations and logging, Google Tag Manager, Embrace, the ID5 advertising ID, and Booking's own C360 and \"squeaks\" usage reports. Also removes the advertising ID permissions. Security, payment and sign-in checks are left alone.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Check crossed-out prices",
+     "description": "When a hotel's page shows a crossed-out \"original\" price, adds a line under the price that compares it with the prices saved on your phone for the same dates and guests: whether you ever saw that price, or only lower ones. Says so when there aren't enough saved prices yet, and when the discount is your Genius or app-only price.",
+     "default": true,
+     "category": "Prices",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Compare prices",
+     "description": "Adds a Compare prices button to the property page. It shows the price on the hotel's own website from Google Hotels next to the Booking.com price, for the same dates and guests, and links to the hotel's website.",
+     "default": true,
+     "category": "Prices",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable start-up promotions",
+     "description": "Stops the sheets that pop up on the home screen when the app starts, such as campaign deals (\"Black Friday Deals are now live\"), Genius and sign-in offers, the co-branded credit card and wallet offers, and the full-screen sign-in page the app opens on its first start. The same deals and sign in stay reachable from the app itself.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable update and rating prompts",
+     "description": "Stops the \"update available\" and \"this version is no longer supported\" prompts, which a patched app can't act on, and the Google Play \"rate this app\" card after a booking.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Follow system theme",
+     "description": "Makes the app light or dark to match your phone, instead of always light. A theme you picked in the app's Settings still wins.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes \"Continue with Google\" work through MicroG-RE instead of Google Play services. A patched app can't sign in with Google through Play services, because it is no longer signed by Booking.com. Needs MicroG-RE installed, with your Google account added to it; without it the app works as before, and says so once. Also keeps the maps, which then come from MicroG-RE, from crashing.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide insurance offers",
+     "description": "Hides the offers to add room cancellation or travel insurance in the booking form, and its extra \"Protect your trip\" page. Off by default: turn it on if you never want insurance offered. It only hides offers: insurance you have added still shows, with its price and the option to remove it, and nothing is added or removed for you.",
+     "category": "App",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide sponsored listings",
+     "description": "Removes the properties marked \"Ad\" (sponsored listings) and Google's display ads from search results. On the map, sponsored properties are shown like any other property, without the ad megaphone.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide upsells",
+     "description": "Hides marketing that sells you something besides your stay: campaign banners, the \"Offers\" row, attraction carousels and the AI trip planner card on the home screen; Booking's promotional areas on the hotel page, in the booking form, on the confirmation and in My account; offers to add a taxi, car, flight or attraction (\"Plan ahead\", \"Add to your stay\"); the Booking.com credit card banners and sign-up sheet; the Genius VIP price match banner on hotel pages, the \"book 1 more stay to reach Genius Level 2\" nudge and the \"Year in travel\" sheet. Prices, Genius discounts and the rewards you have earned stay. Insurance offers are a separate patch.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide urgency messages",
+     "description": "Hides messages that push you to book quickly, such as \"We have 2 left at this price\", \"Only 1 room left\", \"Rare find\" and \"Last booked 2 hours ago\". Useful facts, such as free cancellation or sold out, stay.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hotel contact",
+     "description": "Adds a Contact button to the property page with the property's address, Open in Maps and Copy address, and the phone number and email the property gives Booking.com for EU consumer law (shown when Booking.com sends them).",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Label Preferred properties",
+     "description": "Adds \"pays higher commission\" next to the Preferred and Preferred Plus badges in search results, on property cards and on the property page. Properties get the badge by paying Booking.com a higher commission; it isn't a quality rating.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Newest reviews first",
+     "description": "Opens a hotel's reviews sorted newest first instead of \"Most relevant\". You can still pick another sort on the reviews screen.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Open links in browser",
+     "description": "Opens links to other websites in your browser (a Custom Tab where the browser has them) instead of the app's own web view, from help, terms and privacy pages, chats, trips, wishlists and settings. Booking.com's own pages, sign-in, payment, 3-D Secure and the booking form stay in the app.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Price watch",
+     "description": "Adds a Price watch tab to the property page with a \"Watch this price\" button. Once a day, on Wi-Fi, the app checks the price of each stay you watch (at most 20), charts it on the tab and notifies you when it drops. Nothing is checked until you watch a stay.",
+     "default": true,
+     "category": "Prices",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Recent rating",
+     "description": "Shows the average score of a hotel's reviews from the last 6 months under its name on the property page and on the reviews screen, so a hotel whose recent guests score it lower than its overall score stands out. Booking.com sends no recent score, so the patch loads the newest 50 reviews once per hotel through the app. It needs at least 10 recent reviews.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remember result sort",
+     "description": "Keeps the sort you last picked for search results (such as price or review score) for new searches, instead of going back to \"Our top picks\", which Booking.com ranks partly by commission. Until you pick a sort, Booking.com's default stays.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove microphone access",
+     "description": "Removes the microphone permission. Voice input in messages (the microphone button when you write to a property) stops working.",
+     "category": "Privacy",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the screen recording detection permission (used only by an anti-fraud fingerprinting library) and calendar access (used only to add a flight to your calendar).",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Review check",
+     "description": "Scans the reviews already shown on a hotel's reviews screen for scam, money and booking red flags (extra charges, pay-outside-platform, not as described, bookings not honoured, fraud) and shows a small banner above the booking button. Tap it to read the flagged reviews. It's keyword matching on your phone, a heads-up and not a verdict — not AI, not fake-review detection. Keywords cover English, Slovak, Czech, German, Polish, Hungarian, Italian, French and Spanish.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Show full price up front",
+     "description": "Shows the total price including the taxes and charges Booking.com adds on top, such as a city tax or cleaning fee, in search results, on the map, on the property page and in the room list, instead of a lower price followed by \"+ € 12 taxes and charges\".",
+     "default": true,
+     "category": "Prices",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Show price per night",
+     "description": "Adds the price per night (\"€ 45 per night\") under the total price of each search result for stays of 2 or more nights. It's the total the card shows divided by the nights, including taxes and charges when Show full price up front added them.",
+     "default": true,
+     "category": "Prices",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    },
+    {
+     "name": "Stays only",
+     "description": "Hides the Flights, Car rental, Taxi, Attractions and Flight + Hotel tabs on the home screen, for when you only book places to stay. A link to one of them shows its tab next to Stays; the bookings you have of them still show.",
+     "category": "App",
+     "versions": [
+      "com.booking@71.6",
+      "com.booking@71.1",
+      "com.booking@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

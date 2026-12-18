@@ -1,0 +1,308 @@
+{
+ "package": "com.tradingview.tradingviewapp",
+ "name": "TradingView",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Disables Firebase Analytics and Sessions, Snowplow, network telemetry and the advertising ID.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Fix Google sign-in",
+     "description": "Signs in with Google through a web page.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Floating navigation bar",
+     "description": "Shows the bottom tabs in a floating bar over the page, as Liquid glass or Material 3. Glass blur requires Android 12 or later, and the glass lens requires Android 13 or later.",
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Hide Community tab",
+     "description": "Hides the Community tab from the bottom bar.",
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Hide Minds and Ideas tabs",
+     "description": "Hides the Minds and Ideas tabs on symbol pages.",
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides the ads and upgrade cards in the Ideas and Community feeds.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Hide broker UI",
+     "description": "Hides Trade actions, broker entry points and connect prompts across Explore, symbol pages and the chart.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Hide referral and rating rows",
+     "description": "Hides Refer a friend and Rate us in the Menu tab.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Hide upgrade promotions",
+     "description": "Hides the Upgrade button, plan banners, subscription card, full-screen sale offers and paywalls. Extra indicators, watchlists, flag colors, alerts, second and tick intervals, and intraday replay are not unlocked.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Hide watchlist bar",
+     "description": "Hides Add list on free and signed-out accounts, and the watchlist bar when only one watchlist exists. Paid plans keep the bar.",
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Skip chart tour",
+     "description": "Skips the toolbar tour that covers the chart on first use and after app updates.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Skip sign-up screen",
+     "description": "Opens the app without signing in. Sign in later from the menu.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Enables push notifications for alerts.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    },
+    {
+     "name": "Unlock chart features",
+     "description": "Unlocks layouts with up to 8 charts, more than 3 indicators per chart, bar replay on intraday timeframes and the Renko, Kagi, Point & Figure, Line break, Range, Volume candles and HLC area chart types. Alerts, watchlists, profile indicators and second or tick intervals follow your plan.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565",
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mirbyte/morphe-patches",
+   "url": "https://github.com/mirbyte/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "mirbyte",
+   "description": "Patches for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/mirbyte/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mirbyte/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable AdMob",
+     "description": "Makes the AdMob availability check return false.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565"
+     ]
+    },
+    {
+     "name": "Disable GoPro ad fallback",
+     "description": "Disables the GoPro promo fallback triggered by AdMob load failures.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Drops analytics, tracking, and funnel events.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565"
+     ]
+    },
+    {
+     "name": "Disable brokers feature",
+     "description": "Turns off the brokers feature toggle, which broker trading entry points on charts, watchlist, and alerts check.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565"
+     ]
+    },
+    {
+     "name": "Force local Pro plan",
+     "description": "Forces the local plan lookup and plan state to report Pro. Also hides the profile upsell banner.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565"
+     ]
+    },
+    {
+     "name": "Hide broker UI",
+     "description": "Hides broker entry points: the Explore Brokers block, the brokers banner and have-account prompt, the More menu's Trade with your broker button, and the trading and up/down arrows buttons below the chart.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565"
+     ]
+    },
+    {
+     "name": "Hide profile upsell banner",
+     "description": "Hides the subscription upsell banner below the profile on the Menu tab. Also hidden by Force local Pro plan.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565"
+     ]
+    },
+    {
+     "name": "Holy larp",
+     "description": "Forces the Ultimate badge on the current user. Visual only.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565"
+     ]
+    },
+    {
+     "name": "Strip permissions",
+     "description": "Removes the selected permission groups from AndroidManifest.xml.",
+     "default": true,
+     "options": [
+      {
+       "key": "stripStorage",
+       "title": "Storage",
+       "description": "Removes READ/WRITE_EXTERNAL_STORAGE.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripCalendar",
+       "title": "Calendar",
+       "description": "Removes READ/WRITE_CALENDAR. Breaks calendar access.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripForegroundService",
+       "title": "Foreground service",
+       "description": "Removes FOREGROUND_SERVICE and FOREGROUND_SERVICE_DATA_SYNC. May break features that run as foreground services.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripBoot",
+       "title": "Boot start",
+       "description": "Removes RECEIVE_BOOT_COMPLETED. Background work will not restart after a reboot.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripAdId",
+       "title": "Ad ID",
+       "description": "Removes AD_ID and the ACCESS_ADSERVICES_* permissions. Blocks advertising ID access.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripBilling",
+       "title": "Billing",
+       "description": "Removes com.android.vending.BILLING. Breaks in-app purchases and subscriptions.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.86.0.1002565"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "zhou13/morphe-tradingview",
+   "url": "https://github.com/zhou13/morphe-tradingview",
+   "stars": 1,
+   "updated": "2026-12-04",
+   "author": "zhou13",
+   "description": "An on-device watchlist for TradingView on Android, distributed as a Morphe patch.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=zhou13/morphe-tradingview",
+   "patches": [
+    {
+     "name": "Local watchlist",
+     "description": "Keep additional symbols on this device. Open Local in Watchlist or hold the + in symbol search.",
+     "default": true,
+     "versions": [
+      "com.tradingview.tradingviewapp@1.20.87.2.1002610"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "package": "com.lemonde.androidapp",
+ "name": "Le Monde",
+ "bundles": [
+  {
+   "repo": "smtgpm/morphe-patches-smtgpm",
+   "url": "https://github.com/smtgpm/morphe-patches-smtgpm",
+   "stars": 4,
+   "updated": "2026-12-14",
+   "author": "smtgpm",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/smtgpm/morphe-patches-smtgpm/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=smtgpm/morphe-patches-smtgpm",
+   "patches": [
+    {
+     "name": "Add link to read full article under paywalls",
+     "description": "Adds a button under the paywall of articles for subscribers that opens the article on archive.is.",
+     "default": true,
+     "versions": [
+      "com.lemonde.androidapp@9.30",
+      "com.lemonde.androidapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics and tracking",
+     "description": "Turns off Amplitude, AppsFlyer, Piano, Firebase Analytics and Le Monde's own tracking, in the app and in the articles, and hides the advertising ID.",
+     "default": true,
+     "versions": [
+      "com.lemonde.androidapp@9.30",
+      "com.lemonde.androidapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable cookie notice",
+     "description": "Never shows the cookie and consent notice.",
+     "default": true,
+     "versions": [
+      "com.lemonde.androidapp@9.30",
+      "com.lemonde.androidapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the ads and sponsored content from the home page, the sections and the articles, and the full screen ad at launch.",
+     "default": true,
+     "versions": [
+      "com.lemonde.androidapp@9.30",
+      "com.lemonde.androidapp@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

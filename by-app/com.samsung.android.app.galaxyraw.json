@@ -1,0 +1,61 @@
+{
+ "package": "com.samsung.android.app.galaxyraw",
+ "name": "Expert RAW",
+ "bundles": [
+  {
+   "repo": "ShortEnigma0/expertraw-morphe-patches",
+   "url": "https://github.com/ShortEnigma0/expertraw-morphe-patches",
+   "stars": 6,
+   "updated": "2026-12-04",
+   "author": "ShortEnigma0",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/ShortEnigma0/expertraw-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ShortEnigma0/expertraw-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable post-processing",
+     "description": "Adds Settings > Pictures > \"Disable post-processing\". When on, each shot is a single frame instead of a multi-frame burst (no multi-frame merge or HDR stacking for RAW and JPEG), saved right away without the \"Refining image\" notification. Lab modes are unchanged.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.app.galaxyraw@6.0.02.8"
+     ]
+    },
+    {
+     "name": "Enable Astro portrait",
+     "description": "Turns on the Astro portrait lab mode on devices that ship without it, such as the Galaxy S23. Experimental.",
+     "versions": [
+      "com.samsung.android.app.galaxyraw@6.0.02.8"
+     ]
+    },
+    {
+     "name": "Samsung signature compatibility",
+     "description": "Lets a re-signed Expert RAW run on a stock Galaxy: calls that need Samsung's platform signature are made safe, private storage under /data/sec is moved to app storage and Samsung's private media provider is emulated with MediaStore. Voice shutter and volume-key shutter stop working.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.app.galaxyraw@6.0.02.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "FoxxoOwO/foxxo-patches",
+   "url": "https://github.com/FoxxoOwO/foxxo-patches",
+   "stars": 4,
+   "updated": "2026-12-15",
+   "author": "FoxxoOwO",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/FoxxoOwO/foxxo-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=FoxxoOwO/foxxo-patches",
+   "patches": [
+    {
+     "name": "Unlock 200 MP and high resolution",
+     "description": "Unlocks the 200 MP and high resolution picture sizes. The feature lookups always answer \"supported\" and the resolutions are forced, so the picture size menu offers them; the 24 MP mode stays limited to the devices that support it. The build also starts as a normal installed app, without the signature permissions of the store build.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.app.galaxyraw@6.0.02.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

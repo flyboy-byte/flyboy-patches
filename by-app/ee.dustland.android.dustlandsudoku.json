@@ -1,0 +1,46 @@
+{
+ "package": "ee.dustland.android.dustlandsudoku",
+ "name": "Sudoku The Clean One",
+ "bundles": [
+  {
+   "repo": "cesbar/zpatches",
+   "url": "https://github.com/cesbar/zpatches",
+   "stars": 21,
+   "updated": "2026-12-14",
+   "author": "cesbar",
+   "description": "morphe patches by cesbar",
+   "changelogUrl": "https://raw.githubusercontent.com/cesbar/zpatches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=cesbar/zpatches",
+   "patches": [
+    {
+     "name": "Bypass PairIp",
+     "description": "Bypass the PairIp license check preventing app modification",
+     "default": true,
+     "versions": [
+      "ee.dustland.android.dustlandsudoku@2.18.3"
+     ]
+    },
+    {
+     "name": "Disable Internet and Telemetry",
+     "description": "Disable Internet and Telemetry by removing all non-necessary permissions from the manifest",
+     "default": true,
+     "versions": [
+      "ee.dustland.android.dustlandsudoku@2.18.3",
+      "ee.dustland.android.minesweeper@1.21.3",
+      "ee.dustland.android.solitaire@1.20.4"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlock all purchasables options",
+     "default": true,
+     "versions": [
+      "ee.dustland.android.dustlandsudoku@2.18.3",
+      "ee.dustland.android.minesweeper@1.21.3",
+      "ee.dustland.android.solitaire@1.20.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

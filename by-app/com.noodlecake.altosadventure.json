@@ -1,0 +1,34 @@
+{
+ "package": "com.noodlecake.altosadventure",
+ "name": "Alto's Adventure",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "IAP Unlock",
+     "description": "Unlocks all in-app purchases by faking Google Play billing query results.",
+     "default": true,
+     "versions": [
+      "com.noodlecake.altosadventure@1.8.34"
+     ]
+    },
+    {
+     "name": "Unlimited Coins",
+     "description": "Sets your coin balance to 999,999,999 every time your profile loads or updates. Coins effectively never run out, so every character and upgrade is affordable. Applied to libil2cpp.so at the code level, so clearing app data does not reset it.",
+     "default": true,
+     "versions": [
+      "com.noodlecake.altosadventure@1.8.34"
+     ]
+    }
+   ]
+  }
+ ]
+}

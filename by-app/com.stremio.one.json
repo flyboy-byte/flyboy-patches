@@ -1,0 +1,463 @@
+{
+ "package": "com.stremio.one",
+ "name": "Stremio",
+ "bundles": [
+  {
+   "repo": "azksama/aniskip-stremio",
+   "url": "https://github.com/azksama/aniskip-stremio",
+   "stars": 6,
+   "updated": "2026-08-26",
+   "author": "azksama",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/azksama/aniskip-stremio/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=azksama/aniskip-stremio",
+   "patches": [
+    {
+     "name": "Stremio AniSkip",
+     "description": "Adds intro, outro and recap skip controls for anime playback in Stremio.\n\nAniSkip v1.1.1\nRepository: https://github.com/AzukiSensei/aniskip-stremio",
+     "default": true,
+     "options": [
+      {
+       "key": "debug",
+       "title": "Activer le mode debug",
+       "description": "Ouvre le journal AniSkip au démarrage du lecteur pour diagnostiquer le titre, la saison, l’épisode et les requêtes API.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "AzukiSensei/aniskip-stremio",
+   "url": "https://github.com/AzukiSensei/aniskip-stremio",
+   "stars": 6,
+   "updated": "2026-08-26",
+   "author": "AzukiSensei",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/AzukiSensei/aniskip-stremio/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AzukiSensei/aniskip-stremio",
+   "patches": [
+    {
+     "name": "Stremio AniSkip",
+     "description": "Adds intro, outro and recap skip controls for anime playback in Stremio.\n\nAniSkip v1.1.1\nRepository: https://github.com/AzukiSensei/aniskip-stremio",
+     "default": true,
+     "options": [
+      {
+       "key": "debug",
+       "title": "Activer le mode debug",
+       "description": "Ouvre le journal AniSkip au démarrage du lecteur pour diagnostiquer le titre, la saison, l’épisode et les requêtes API.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "tikkamasalla/stremio-morphe-patches",
+   "url": "https://github.com/tikkamasalla/stremio-morphe-patches",
+   "stars": 6,
+   "updated": "2026-11-12",
+   "author": "tikkamasalla",
+   "description": "Patches for Stremio and Vimu, for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/tikkamasalla/stremio-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=tikkamasalla/stremio-morphe-patches",
+   "patches": [
+    {
+     "name": "Auto-pick best stream",
+     "description": "Skips the stream list and plays the top ranked stream. Enable Always show stream list to see every stream.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Avoid SDH subtitles",
+     "description": "Prefers full dialogue subtitles over SDH/CC tracks and strips sound notes when none remain.\n\nAvoid SDH v1.0.0\nRepository: https://github.com/tikkamasalla/stremio-morphe-patches",
+     "default": true,
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Binge with external players",
+     "description": "Auto-plays the next episode in the same external player when an episode finishes in Vimu, MX Player, VLC or mpv.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "External player progress",
+     "description": "Saves watch progress in Stremio when playing in an external player, and starts the player at the saved position.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "External player progress manifest",
+     "description": "Declares the keep-alive service for External player progress. Runs with that patch.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide spoilers",
+     "description": "Hides thumbnails and synopses for unwatched episodes in Stremio.\n\nHide spoilers v1.0.0\nRepository: https://github.com/tikkamasalla/stremio-morphe-patches",
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Intro Skip",
+     "description": "Adds intro and recap skip controls for TV shows, movies and anime in Stremio.\n\nIntro Skip v1.0.0\nRepository: https://github.com/tikkamasalla/stremio-morphe-patches",
+     "default": true,
+     "options": [
+      {
+       "key": "debug",
+       "title": "Enable debug mode",
+       "description": "Opens the Intro Skip log when playback starts, to check the title, season, episode and API calls.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Mod settings",
+     "description": "Adds one Mod settings screen with every setting of these patches: from Stremio Settings on TV 1.10.4/1.12.0, from the launcher shortcut or App info on phone 2.x.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Mod settings manifest",
+     "description": "Declares the Mod settings screen in the manifest. Runs with Mod settings.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remember tracks per show",
+     "description": "Remembers the last audio and subtitle choice for each series and applies it to other episodes.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Side-by-side install",
+     "description": "Installs the patched app separately as Stremio Morphe (package com.stremio.one.morphe) so it can sit next to the normal Stremio instead of replacing it. Off by default.",
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Smoother playback",
+     "description": "Frame-rate matching (Seamless only / Always / Off), a larger, debrid-friendly playback buffer, and no stream re-open freeze when arriving addon subtitles would not change what is on screen, for Stremio's own player.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "liongalahad/morphe-patches",
+   "url": "https://github.com/liongalahad/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-02",
+   "author": "liongalahad",
+   "description": "One Morphe Manager patch source for NuvioTV and Stremio on Android TV.",
+   "changelogUrl": "https://raw.githubusercontent.com/liongalahad/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=liongalahad/morphe-patches",
+   "patches": [
+    {
+     "name": "Addon reordering",
+     "description": "Adds remote-friendly hold-OK reordering to Stremio's installed-addon list.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@1.10.4",
+      "com.stremio.one@1.13.1"
+     ]
+    },
+    {
+     "name": "Multi-account",
+     "description": "Adds an Android TV account chooser with isolated login, library, addons, watch state, names, colors, and PINs.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@1.10.4",
+      "com.stremio.one@1.13.1"
+     ]
+    },
+    {
+     "name": "Stremio side-by-side installation",
+     "description": "Installs the patched app separately as Stremio Morphe instead of replacing official Stremio.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@1.10.4",
+      "com.stremio.one@1.13.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "OsamuDazai666/stremio-skip-intro",
+   "url": "https://github.com/OsamuDazai666/stremio-skip-intro",
+   "stars": 1,
+   "updated": "2026-11-27",
+   "author": "OsamuDazai666",
+   "description": "Netflix-style Skip Intro / Next Episode buttons for the Stremio desktop app. Anime-first (AniSkip + TheIntroDB). One-line Windows installer.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=OsamuDazai666/stremio-skip-intro",
+   "patches": [
+    {
+     "name": "Skip Intro",
+     "description": "Netflix-style Skip Intro and Next Episode buttons in Stremio's player, using AniSkip (anime) and TheIntroDB (series, movies, anime) timestamps. Works without Stremio Premium; Stremio's own premium timestamps stay premium-only.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.6.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ZuricZ/streamio-cast",
+   "url": "https://github.com/ZuricZ/streamio-cast",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "ZuricZ",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/ZuricZ/streamio-cast/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ZuricZ/streamio-cast",
+   "patches": [
+    {
+     "name": "Cast to Chromecast",
+     "description": "Adds a cast button to Stremio's player that plays the video, with its subtitles, on a Chromecast or a DLNA TV, and a remote control screen. If the button cannot be added (another Stremio version), casting opens in place of the external player instead, with \"Play in external player\" on.",
+     "default": true,
+     "options": [
+      {
+       "key": "receiverId",
+       "title": "Receiver app ID",
+       "description": "The Cast receiver app that plays the video on the Chromecast: Stremio's own receiver, or Google's generic Default Media Receiver if Stremio's no longer works.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "C0CAF481",
+       "values": {
+        "Stremio receiver": "C0CAF481",
+        "Default Media Receiver": "CC1AD845"
+       }
+      }
+     ],
+     "versions": [
+      "com.stremio.one@2.7.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "KW1J/stremio-morphe-patches",
+   "url": "https://github.com/KW1J/stremio-morphe-patches",
+   "stars": 0,
+   "updated": "2026-12-18",
+   "author": "KW1J",
+   "description": "Patches for Stremio and Vimu, for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/KW1J/stremio-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=KW1J/stremio-morphe-patches",
+   "patches": [
+    {
+     "name": "Auto-pick best stream",
+     "description": "Skips the stream list and plays the top ranked stream. Enable Always show stream list to see every stream.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Avoid SDH subtitles",
+     "description": "Prefers full dialogue subtitles over SDH/CC tracks and strips sound notes when none remain.\n\nAvoid SDH v1.0.0\nRepository: https://github.com/tikkamasalla/stremio-morphe-patches",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Binge with external players",
+     "description": "Auto-plays the next episode in the same external player when an episode finishes in Vimu, MX Player, VLC or mpv.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "External player progress",
+     "description": "Saves watch progress in Stremio when playing in an external player, and starts the player at the saved position.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "External player progress manifest",
+     "description": "Declares the keep-alive service for External player progress. Runs with that patch.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix ExoPlayer audio with ASS subtitles",
+     "description": "Keeps the FFmpeg audio/video decoders in ExoPlayer when the experimental \"SSA / ASS Subtitles\" option is on, so DTS / TrueHD audio is no longer silent.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide spoilers",
+     "description": "Hides thumbnails and synopses for unwatched episodes in Stremio.\n\nHide spoilers v1.0.0\nRepository: https://github.com/tikkamasalla/stremio-morphe-patches",
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Intro Skip",
+     "description": "Adds intro and recap skip controls for TV shows, movies and anime in Stremio.\n\nIntro Skip v1.0.0\nRepository: https://github.com/tikkamasalla/stremio-morphe-patches",
+     "default": true,
+     "options": [
+      {
+       "key": "debug",
+       "title": "Enable debug mode",
+       "description": "Opens the Intro Skip log when playback starts, to check the title, season, episode and API calls.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Load subtitles from device",
+     "description": "Adds \"Load from device\" to the player's Subtitles panel: pick an .srt, .smi, .ass, .ssa or .vtt file from phone storage (any encoding) and it plays with the video.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Load subtitles from device manifest",
+     "description": "Declares the file-picker screen for Load subtitles from device. Runs with that patch.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Mod settings",
+     "description": "Adds one Mod settings screen with every setting of these patches: from Stremio Settings on TV 1.10.4/1.12.0, from the launcher shortcut or App info on phone 2.x.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Mod settings manifest",
+     "description": "Declares the Mod settings screen in the manifest. Runs with Mod settings.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remember tracks per show",
+     "description": "Remembers the last audio and subtitle choice for each series and applies it to other episodes.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Side-by-side install",
+     "description": "Installs the patched app separately as Stremio Morphe (package com.stremio.one.morphe) so it can sit next to the normal Stremio instead of replacing it. Off by default.",
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Smoother playback",
+     "description": "Frame-rate matching (Seamless only / Always / Off), a larger, debrid-friendly playback buffer, and no stream re-open freeze when arriving addon subtitles would not change what is on screen, for Stremio's own player.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Subtitle font folder",
+     "description": "Lets ASS/SSA subtitles use .ttf/.otf/.ttc fonts from a folder you choose (mpv, ExoPlayer ASS, VLC). Set it from the player's Subtitles panel, Settings > Subtitles or Mod settings; needs all-files access.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Subtitle font folder manifest",
+     "description": "Declares the Subtitle font folder screen and the all-files access permission. Runs with that patch.",
+     "default": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix local ASS subtitles in ExoPlayer",
+     "description": "Makes ExoPlayer's libass render each ASS subtitle track with its own track, so an .ass file loaded from device (with \"SSA / ASS Subtitles\" on) is no longer parsed before its track is selected and shows its cues reliably.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.stremio.one@2.7.1",
+      "com.stremio.one@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

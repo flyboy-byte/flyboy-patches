@@ -1,0 +1,58 @@
+{
+ "package": "hu.dorsum.clavis.kincstar.mobile",
+ "name": "MobilKincstár",
+ "bundles": [
+  {
+   "repo": "csagataj2/morphe-patches",
+   "url": "https://github.com/csagataj2/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "csagataj2",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/csagataj2/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=csagataj2/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Keyboard Discrimination",
+     "description": "Prevents the app from detecting specific keyboards.",
+     "default": true,
+     "versions": [
+      "hu.dorsum.clavis.kincstar.mobile@8.10.1-1"
+     ]
+    },
+    {
+     "name": "Disable Root Detection",
+     "description": "Disables all root detection checks in MobilKincstár.",
+     "default": true,
+     "versions": [
+      "hu.dorsum.clavis.kincstar.mobile@8.10.1-1"
+     ]
+    },
+    {
+     "name": "Disable SSL Pinning",
+     "description": "Disables SSL certificate pinning in MobilKincstár, allowing traffic interception.",
+     "default": true,
+     "versions": [
+      "hu.dorsum.clavis.kincstar.mobile@8.10.1-1"
+     ]
+    },
+    {
+     "name": "Disable Screenshot Protection",
+     "description": "Allows taking screenshots and screen recording in MobilKincstár.",
+     "default": true,
+     "versions": [
+      "hu.dorsum.clavis.kincstar.mobile@8.10.1-1"
+     ]
+    },
+    {
+     "name": "Disable Tamper Protection",
+     "description": "Aggressively bypasses the protector's monitoring services and initialization.",
+     "default": true,
+     "versions": [
+      "hu.dorsum.clavis.kincstar.mobile@8.10.1-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

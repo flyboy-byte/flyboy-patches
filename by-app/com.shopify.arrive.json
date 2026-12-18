@@ -1,0 +1,34 @@
+{
+ "package": "com.shopify.arrive",
+ "name": "Shop",
+ "bundles": [
+  {
+   "repo": "Fyrhtu/morphe-shop-patches",
+   "url": "https://github.com/Fyrhtu/morphe-shop-patches",
+   "stars": 1,
+   "updated": "2026-12-02",
+   "author": "Fyrhtu",
+   "description": "Morphe patches for the Shop app (com.shopify.arrive): default to Orders tab, hide suggested deals.",
+   "changelogUrl": "https://raw.githubusercontent.com/Fyrhtu/morphe-shop-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Fyrhtu/morphe-shop-patches",
+   "patches": [
+    {
+     "name": "Default to Orders tab",
+     "description": "Opens Shop on the Orders tab instead of Home.",
+     "default": true,
+     "versions": [
+      "com.shopify.arrive@3.21.0"
+     ]
+    },
+    {
+     "name": "Hide suggested deals on Orders tab",
+     "description": "Removes the Buy again rail and the \"Deals based on your orders\" section from the Orders tab. The order list itself is left in place.",
+     "default": true,
+     "versions": [
+      "com.shopify.arrive@3.21.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

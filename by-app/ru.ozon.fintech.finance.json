@@ -1,0 +1,303 @@
+{
+ "package": "ru.ozon.fintech.finance",
+ "name": "Ozon Bank",
+ "bundles": [
+  {
+   "repo": "Basil-AS/ru-apps-patches",
+   "url": "https://github.com/Basil-AS/ru-apps-patches",
+   "stars": 12,
+   "updated": "2026-12-02",
+   "author": "Basil-AS",
+   "description": "Патчи Morphe для российских Android-приложений",
+   "changelogUrl": "https://raw.githubusercontent.com/Basil-AS/ru-apps-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Basil-AS/ru-apps-patches",
+   "patches": [
+    {
+     "name": "Disable Ozon Bank advertising ID",
+     "description": "Removes the advertising ID permission so AdMob and other ad SDKs cannot read the device's real advertising identifier.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Ozon Bank VPN warning",
+     "description": "Removes the warning shown when Ozon Bank detects an active VPN connection.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Ozon Bank benefit sections",
+     "description": "Adds options to hide selected non-advertising sections from the Benefit page.",
+     "options": [
+      {
+       "key": "hideBuyForOneRuble",
+       "title": "Hide Buy for 1 ruble",
+       "description": "Hides the Buy for 1 ruble product carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hidePartnerBenefits",
+       "title": "Hide Partner benefits",
+       "description": "Hides the Partner benefits section.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideOzonShoppingBenefits",
+       "title": "Hide For shopping on Ozon",
+       "description": "Hides the For shopping on Ozon section.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideOzonPremium",
+       "title": "Hide Ozon Premium",
+       "description": "Hides the Ozon Premium benefits section.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Ozon Bank promotions",
+     "description": "Uses the classic home design and removes promotional cards, sections, shortcuts, and the startup installment offer from Ozon Bank pages.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Bypass RootBeer root detection",
+     "description": "Stubs calls into the scottyab/rootbeer native root-checking library so it always reports a clean (non-rooted) result.",
+     "versions": []
+    },
+    {
+     "name": "Disable analytics libraries",
+     "description": "Disables analytics event submission while preserving AppMetrica initialization and callback APIs. Experimental; app behaviour requires device verification.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)",
+      "com.vk.vkvideo@1.165 (experimental)",
+      "com.vk.vkvideo@1.163 (experimental)",
+      "com.vk.vkvideo@2.0 (experimental)",
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)",
+      "ru.vk.store@1.111.0.3 (experimental)",
+      "ru.vk.store@1.108.0.2 (experimental)",
+      "ru.yandex.music@2026.09.5 #167.1rur (experimental)",
+      "ru.yandex.yandexmaps@31.1.3 (experimental)",
+      "ru.yandex.taxi@5.98.0 (experimental)",
+      "ru.yandex.rasp@3.73.0 (experimental)",
+      "ru.yandex.weatherplugin@26.10.10 (experimental)",
+      "com.yandex.bank@0.243.0 (experimental)",
+      "com.yandex.bank@0.248.2 (experimental)",
+      "ru.sberbankmobile@17.13.0 (experimental)",
+      "ru.alfabank.mobile.android@12.60.07 (experimental)",
+      "ru.alfabank.mobile.android@12.63.37 (experimental)",
+      "ru.vtb24.mobilebanking.android@20.18.1.3 (experimental)",
+      "ru.nspk.mirpay@1.64.5.350 (experimental)",
+      "ru.dublgis.dgismobile@7.29.1.632.4 (experimental)",
+      "com.zvooq.openplay@4.117.0rs (experimental)",
+      "com.zvooq.openplay@4.121.0rs (experimental)",
+      "ru.oneme.app@26.35.0 (experimental)",
+      "ru.rostel@27.1.0.9876-rustore (experimental)",
+      "ru.ozon.app.android@19.38.0 (experimental)",
+      "com.wildberries.ru@7.8.3002-rustore (experimental)",
+      "com.wildberries.ru@7.9.1000-rustore (experimental)",
+      "com.avito.android@234.5 (experimental)",
+      "com.avito.android@238.5 (experimental)",
+      "ru.aliexpress.buyer@8.89.1.3597464 (experimental)",
+      "ru.aliexpress.buyer@8.93.5.3726643 (experimental)",
+      "ru.perekrestok.app@3.99.0 (experimental)",
+      "com.punicapp.whoosh@4.0.0 (experimental)",
+      "com.punicapp.whoosh@4.3.0 (experimental)",
+      "com.idamob.tinkoff.android@8.4.2 (experimental)",
+      "com.idamob.tinkoff.android@8.7.1 (experimental)",
+      "ru.yandex.mail@9.30.1 (experimental)",
+      "ru.beeline.services@5.48.5 (experimental)",
+      "ru.beeline.services@5.52.5 (experimental)",
+      "ru.mts.mymts@6.77 (experimental)",
+      "ru.megafon.mlk@4.69.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics manifest components",
+     "description": "Optional removal of tracking entry points. Preserves AppMetrica lifecycle components needed by SDK initialization.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)",
+      "com.vk.vkvideo@1.165 (experimental)",
+      "com.vk.vkvideo@1.163 (experimental)",
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)",
+      "ru.vk.store@1.111.0.3 (experimental)",
+      "ru.vk.store@1.108.0.2 (experimental)",
+      "ru.yandex.music@2026.09.5 #167.1rur (experimental)",
+      "ru.yandex.yandexmaps@31.1.3 (experimental)",
+      "ru.yandex.taxi@5.98.0 (experimental)",
+      "ru.yandex.rasp@3.73.0 (experimental)",
+      "ru.yandex.weatherplugin@26.10.10 (experimental)",
+      "com.yandex.bank@0.243.0 (experimental)",
+      "ru.sberbankmobile@17.13.0 (experimental)",
+      "ru.alfabank.mobile.android@12.60.07 (experimental)",
+      "ru.vtb24.mobilebanking.android@20.18.1.3 (experimental)",
+      "ru.nspk.mirpay@1.64.5.350 (experimental)",
+      "ru.dublgis.dgismobile@7.29.1.632.4 (experimental)",
+      "com.zvooq.openplay@4.117.0rs (experimental)",
+      "ru.oneme.app@26.35.0 (experimental)",
+      "ru.rostel@27.1.0.9876-rustore (experimental)",
+      "ru.ozon.app.android@19.38.0 (experimental)",
+      "com.wildberries.ru@7.8.3002-rustore (experimental)",
+      "com.avito.android@234.5 (experimental)",
+      "ru.aliexpress.buyer@8.89.1.3597464 (experimental)",
+      "ru.perekrestok.app@3.99.0 (experimental)",
+      "com.punicapp.whoosh@4.0.0 (experimental)",
+      "com.idamob.tinkoff.android@8.4.2 (experimental)",
+      "ru.yandex.mail@9.30.1 (experimental)",
+      "ru.beeline.services@5.48.5 (experimental)",
+      "ru.mts.mymts@6.77 (experimental)",
+      "ru.megafon.mlk@4.69.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable AppsFlyer",
+     "description": "Disables AppsFlyer attribution/tracking: no-ops its SDK implementation's start() choke point (the actual activation entry point, called directly from app code — not manifest-gated in the v6+ SDK) and disables its install-referrer manifest entries.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)",
+      "com.vk.vkvideo@1.165 (experimental)",
+      "com.vk.vkvideo@1.163 (experimental)",
+      "com.vk.vkvideo@2.0 (experimental)",
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)",
+      "ru.vk.store@1.111.0.3 (experimental)",
+      "ru.vk.store@1.108.0.2 (experimental)",
+      "ru.yandex.music@2026.09.5 #167.1rur (experimental)",
+      "ru.yandex.yandexmaps@31.1.3 (experimental)",
+      "ru.yandex.taxi@5.98.0 (experimental)",
+      "ru.yandex.rasp@3.73.0 (experimental)",
+      "ru.yandex.weatherplugin@26.10.10 (experimental)",
+      "com.yandex.bank@0.243.0 (experimental)",
+      "com.yandex.bank@0.248.2 (experimental)",
+      "ru.sberbankmobile@17.13.0 (experimental)",
+      "ru.alfabank.mobile.android@12.60.07 (experimental)",
+      "ru.alfabank.mobile.android@12.63.37 (experimental)",
+      "ru.vtb24.mobilebanking.android@20.18.1.3 (experimental)",
+      "ru.nspk.mirpay@1.64.5.350 (experimental)",
+      "ru.dublgis.dgismobile@7.29.1.632.4 (experimental)",
+      "com.zvooq.openplay@4.117.0rs (experimental)",
+      "com.zvooq.openplay@4.121.0rs (experimental)",
+      "ru.oneme.app@26.35.0 (experimental)",
+      "ru.rostel@27.1.0.9876-rustore (experimental)",
+      "ru.ozon.app.android@19.38.0 (experimental)",
+      "com.wildberries.ru@7.8.3002-rustore (experimental)",
+      "com.wildberries.ru@7.9.1000-rustore (experimental)",
+      "com.avito.android@234.5 (experimental)",
+      "com.avito.android@238.5 (experimental)",
+      "ru.aliexpress.buyer@8.89.1.3597464 (experimental)",
+      "ru.aliexpress.buyer@8.93.5.3726643 (experimental)",
+      "ru.perekrestok.app@3.99.0 (experimental)",
+      "com.punicapp.whoosh@4.0.0 (experimental)",
+      "com.punicapp.whoosh@4.3.0 (experimental)",
+      "com.idamob.tinkoff.android@8.4.2 (experimental)",
+      "com.idamob.tinkoff.android@8.7.1 (experimental)",
+      "ru.yandex.mail@9.30.1 (experimental)",
+      "ru.beeline.services@5.48.5 (experimental)",
+      "ru.beeline.services@5.52.5 (experimental)",
+      "ru.mts.mymts@6.77 (experimental)",
+      "ru.megafon.mlk@4.69.0 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Jl4cTuk/morphe-patches",
+   "url": "https://github.com/Jl4cTuk/morphe-patches",
+   "stars": 4,
+   "updated": "2026-08-26",
+   "author": "Jl4cTuk",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Jl4cTuk/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Jl4cTuk/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Ozon Bank VPN warning",
+     "description": "Removes the warning shown when Ozon Bank detects an active VPN connection.",
+     "default": true,
+     "versions": [
+      "ru.ozon.fintech.finance@19.31.0"
+     ]
+    },
+    {
+     "name": "Hide Ozon Bank benefit sections",
+     "description": "Adds options to hide selected non-advertising sections from the Benefit page.",
+     "options": [
+      {
+       "key": "hideBuyForOneRuble",
+       "title": "Hide Buy for 1 ruble",
+       "description": "Hides the Buy for 1 ruble product carousel.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hidePartnerBenefits",
+       "title": "Hide Partner benefits",
+       "description": "Hides the Partner benefits section.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideOzonShoppingBenefits",
+       "title": "Hide For shopping on Ozon",
+       "description": "Hides the For shopping on Ozon section.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideOzonPremium",
+       "title": "Hide Ozon Premium",
+       "description": "Hides the Ozon Premium benefits section.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "ru.ozon.fintech.finance@19.31.0"
+     ]
+    },
+    {
+     "name": "Hide Ozon Bank promotions",
+     "description": "Uses the classic home design and removes promotional cards, sections, shortcuts, and the startup installment offer from Ozon Bank pages.",
+     "default": true,
+     "versions": [
+      "ru.ozon.fintech.finance@19.31.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

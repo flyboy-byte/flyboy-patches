@@ -1,0 +1,34 @@
+{
+ "package": "com.naturalmotion.csrracing",
+ "name": "CSR Racing",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlimited Cash",
+     "description": "Cash reads as 2,147,483,647 everywhere and cash purchases never deduct it. The game's OBB data file (462.6 MiB main.20251202.com.naturalmotion.csrracing.obb) must still be installed for the game to boot.",
+     "default": true,
+     "versions": [
+      "com.naturalmotion.csrracing@5.1.5"
+     ]
+    },
+    {
+     "name": "Unlimited Gold",
+     "description": "Gold reads as 268,435,455 everywhere and gold purchases never deduct it. The game's OBB data file (462.6 MiB main.20251202.com.naturalmotion.csrracing.obb) must still be installed for the game to boot.",
+     "default": true,
+     "versions": [
+      "com.naturalmotion.csrracing@5.1.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

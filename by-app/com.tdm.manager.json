@@ -1,0 +1,62 @@
+{
+ "package": "com.tdm.manager",
+ "name": "TDM",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Stops the app sending usage data and ad-tracking identifiers to its servers.",
+     "default": true,
+     "versions": [
+      "com.tdm.manager@2.2.4"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes all ad types and the consent form, and stops the ad service from starting.",
+     "default": true,
+     "versions": [
+      "com.tdm.manager@2.2.4"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Marks you as Premium — no ads, no purchase prompts, and you never have to pay.",
+     "default": true,
+     "versions": [
+      "com.tdm.manager@2.2.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the local premium state (permanent ad-free, no subscription required).",
+     "default": true,
+     "versions": [
+      "com.tdm.manager@2.2.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "package": "com.bootiq2.gtsisic",
+ "name": "Alive App",
+ "bundles": [
+  {
+   "repo": "jancerny2001/morphe-patches",
+   "url": "https://github.com/jancerny2001/morphe-patches",
+   "stars": 2,
+   "updated": "2026-08-22",
+   "author": "jancerny2001",
+   "description": "Morphe patch for ISIC Alive App",
+   "changelogUrl": "https://raw.githubusercontent.com/jancerny2001/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jancerny2001/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable card screenshot",
+     "description": "Allows screenshots of cards by clearing the FLAG_SECURE flag.",
+     "default": true,
+     "versions": [
+      "com.bootiq2.gtsisic@3.5.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

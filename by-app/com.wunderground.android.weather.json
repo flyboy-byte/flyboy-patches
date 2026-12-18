@@ -1,0 +1,35 @@
+{
+ "package": "com.wunderground.android.weather",
+ "name": "Weather Underground",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.wunderground.android.weather@6.20.1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics, crash reporting and tracking.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.wunderground.android.weather@6.20.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

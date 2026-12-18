@@ -1,0 +1,29 @@
+{
+ "package": "de.prosiebensat1digital.seventv",
+ "name": "Joyn",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide ads",
+     "description": "Removes ads before and during videos. Live TV is unavailable from outside Joyn's supported countries.",
+     "default": true,
+     "versions": [
+      "de.prosiebensat1digital.seventv@6.9.2-AOS-609282180",
+      "de.prosiebensat1digital.seventv@6.10.0-AOS-610020444",
+      "at.zappn@6.9.0-AOS-JOYN_AT-2212264",
+      "at.zappn@6.9.2-AOS-JOYN_AT-2282180"
+     ]
+    }
+   ]
+  }
+ ]
+}

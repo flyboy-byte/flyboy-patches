@@ -1,0 +1,50 @@
+{
+ "package": "be.tweedehands.m",
+ "name": "2dehands",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ThreatMetrix",
+     "description": "Stops device/security profiling and its session headers.",
+     "default": true,
+     "versions": [
+      "be.tweedehands.m@16.19.0"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Stops optional analytics, marketing, Gemius/CIM and device profiling.",
+     "default": true,
+     "versions": [
+      "be.tweedehands.m@16.19.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes display/native ads, paid seller placements, promotional search cards and advertising measurements.",
+     "default": true,
+     "versions": [
+      "be.tweedehands.m@16.19.0"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Hides startup and manual privacy forms and requests genuine reject-all consent.",
+     "default": true,
+     "versions": [
+      "be.tweedehands.m@16.19.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

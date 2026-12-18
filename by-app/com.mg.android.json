@@ -1,0 +1,54 @@
+{
+ "package": "com.mg.android",
+ "name": "WeatherPro",
+ "bundles": [
+  {
+   "repo": "smtgpm/morphe-patches-smtgpm",
+   "url": "https://github.com/smtgpm/morphe-patches-smtgpm",
+   "stars": 4,
+   "updated": "2026-12-14",
+   "author": "smtgpm",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/smtgpm/morphe-patches-smtgpm/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=smtgpm/morphe-patches-smtgpm",
+   "patches": [
+    {
+     "name": "Disable analytics and tracking",
+     "description": "Turns off Microsoft Clarity, Firebase Analytics, Crashlytics, Teragence and hides the advertising ID.",
+     "default": true,
+     "versions": [
+      "com.mg.android@5.6.14",
+      "com.mg.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Go Premium promotions",
+     "description": "Removes the Go Premium page at the end of the welcome pages and the promotion cards of the home screen.",
+     "default": true,
+     "versions": [
+      "com.mg.android@5.6.14",
+      "com.mg.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the banner and the ad cards, and the consent form that comes with them.",
+     "default": true,
+     "versions": [
+      "com.mg.android@5.6.14",
+      "com.mg.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip welcome pages",
+     "description": "Skips the \"Welcome to the brand-new WeatherPro app!\" and \"Fresh Interface and Modern Maps\" pages of the first launch.",
+     "default": true,
+     "versions": [
+      "com.mg.android@5.6.14",
+      "com.mg.android@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

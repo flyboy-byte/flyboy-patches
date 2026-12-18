@@ -1,0 +1,42 @@
+{
+ "package": "app.pinya.mango",
+ "name": "Mango Launcher",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable license check",
+     "description": "Disables the Play Store license check so the app starts.",
+     "default": true,
+     "versions": [
+      "app.pinya.mango@1.75"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "app.pinya.mango@1.75"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Mango Pro.",
+     "default": true,
+     "versions": [
+      "app.pinya.mango@1.75"
+     ]
+    }
+   ]
+  }
+ ]
+}

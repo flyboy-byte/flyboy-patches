@@ -1,0 +1,33 @@
+{
+ "package": "com.byv.TheCatapult",
+ "name": "The Catapult",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Free coins",
+     "description": "Makes the real-money coin packs (1,000 / 5,000 / 15,000 / 100,000) free: tapping a pack credits the coins locally without opening the Play billing flow. Pinned to the analyzed v1.4.1 build.",
+     "versions": [
+      "com.byv.TheCatapult@1.4.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes interstitial and banner ads by blocking their load/show calls in the MAX plugin bridge, granting the local effect of the paid remove-ads purchase. Rewarded ads are untouched.",
+     "default": true,
+     "versions": [
+      "com.byv.TheCatapult@1.4.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

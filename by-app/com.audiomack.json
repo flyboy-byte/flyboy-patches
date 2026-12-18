@@ -1,0 +1,116 @@
+{
+ "package": "com.audiomack",
+ "name": "Audiomack",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Export downloaded songs",
+     "description": "Adds Save to device and Share file to the menu of downloaded songs. Saves songs to Music/Audiomack as Artist - Title, with their tags and cover art. Requires Android 10 or later.",
+     "default": true,
+     "versions": [
+      "com.audiomack@8.11.4",
+      "com.audiomack@8.12.1",
+      "com.audiomack@8.13.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "com.audiomack@8.11.4",
+      "com.audiomack@8.12.1",
+      "com.audiomack@8.13.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Plus features. Region-limited songs are still restricted.",
+     "default": true,
+     "versions": [
+      "com.audiomack@8.11.4",
+      "com.audiomack@8.12.1",
+      "com.audiomack@8.13.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "10kx/lustx-patches",
+   "url": "https://codeberg.org/10kx/lustx-patches",
+   "stars": 1,
+   "updated": "2026-12-16",
+   "author": "10kx",
+   "description": "mirror for github since my account [sqzass] got banned lol",
+   "changelogUrl": "https://codeberg.org/10kx/lustx-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=10kx/lustx-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "True black dark theme for AMOLED screens.",
+     "versions": [
+      "com.audiomack@8.12.1"
+     ]
+    },
+    {
+     "name": "Change accent color",
+     "description": "Changes the Audiomack accent color.",
+     "options": [
+      {
+       "key": "accent_color",
+       "title": "Accent color",
+       "description": "Choose a preset accent color, or enter a custom hex value.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#670000",
+       "values": {
+        "#670000": "Dark red",
+        "#ffa200": "Audiomack orange",
+        "#1e90ff": "Blue",
+        "#32cd32": "Green",
+        "#8a2be2": "Purple",
+        "#ff69b4": "Pink"
+       }
+      }
+     ],
+     "versions": [
+      "com.audiomack@8.12.1"
+     ]
+    },
+    {
+     "name": "Export downloaded songs",
+     "description": "Save or share downloaded songs to Music/Audiomack. Android 10+.",
+     "default": true,
+     "versions": [
+      "com.audiomack@8.12.1"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "com.audiomack@8.12.1"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Plus. Region-limited songs stay restricted.",
+     "default": true,
+     "versions": [
+      "com.audiomack@8.12.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

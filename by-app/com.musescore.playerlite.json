@@ -1,0 +1,34 @@
+{
+ "package": "com.musescore.playerlite",
+ "name": "MuseScore: sheet music",
+ "bundles": [
+  {
+   "repo": "Okazakee/musescore-morphe-patches",
+   "url": "https://github.com/Okazakee/musescore-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-14",
+   "author": "Okazakee",
+   "description": "Morphe patches for MuseScore: sheet music (com.musescore.playerlite) - local Pro/PRO+ unlock and PairIP bypass",
+   "changelogUrl": "https://raw.githubusercontent.com/Okazakee/musescore-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Okazakee/musescore-morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP",
+     "description": "Skips the PairIP app-signature and Play licensing checks so a re-signed APK can start.",
+     "default": true,
+     "versions": [
+      "com.musescore.playerlite@2.14.61"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Grants Pro/PRO+ locally at launch through the app's own devSubscription launch argument.",
+     "default": true,
+     "versions": [
+      "com.musescore.playerlite@2.14.61"
+     ]
+    }
+   ]
+  }
+ ]
+}

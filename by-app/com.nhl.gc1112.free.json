@@ -1,0 +1,232 @@
+{
+ "package": "com.nhl.gc1112.free",
+ "name": "NHL",
+ "bundles": [
+  {
+   "repo": "ihatenodejs/aidans-patches",
+   "url": "https://github.com/ihatenodejs/aidans-patches",
+   "stars": 16,
+   "updated": "2026-11-25",
+   "author": "ihatenodejs",
+   "description": "My Morphe patches and APK decompilation suite",
+   "changelogUrl": "https://raw.githubusercontent.com/ihatenodejs/aidans-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ihatenodejs/aidans-patches",
+   "patches": [
+    {
+     "name": "Enable Notifications and Live Activities",
+     "description": "Enables Firebase Cloud Messaging (FCM) push notifications and Live Activities (live game score lockscreen and notification drawer updates) by spoofing the release certificate SHA-1, bypassing Play Services signature checks for MicroG, and activating the live score tracker gate.",
+     "default": true,
+     "category": "Notifications",
+     "options": [
+      {
+       "key": "spoofCertificateHash",
+       "title": "Spoof Certificate SHA-1",
+       "description": "Spoofs the release signing certificate SHA-1 in Firebase Installations requests so FCM registration succeeds on re-signed APKs.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "supportMicroG",
+       "title": "Support MicroG & Unverified Play Services",
+       "description": "Bypasses GoogleSignatureVerifier checks to allow push registration with MicroG and unverified Play Services.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "forceLiveActivitiesEnabled",
+       "title": "Force Live Activities Enabled",
+       "description": "Forces the Live Activity game score tracker toggle to be available on all live and upcoming games.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.nhl.gc1112.free@17.2.0"
+     ]
+    },
+    {
+     "name": "Remove Ads",
+     "description": "Removes Google Ad Manager banner and native advertisements, disables Blaze story/moment sponsored placements, blocks Google Interactive Media Ads (IMA) video ad requests, and neutralizes Brightcove IMA mid-roll and pre-roll ad playback.",
+     "default": true,
+     "category": "Ads",
+     "options": [
+      {
+       "key": "removePromotionsCarousel",
+       "title": "Remove Promotions Carousel",
+       "description": "Removes the promotions carousel from the Home screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.nhl.gc1112.free@17.2.0"
+     ]
+    },
+    {
+     "name": "Remove Tracking",
+     "description": "Removes the OneTrust CMP tracking consent popup, zeros Google Play Advertising ID (AAID), blocks host application analytics, disables Firebase Analytics, AppMeasurement, Firebase Performance Monitoring, Crashlytics, and Sessions telemetry, neutralizes UrbanAirship and Blaze tracking, user activity, and logging, suppresses Brightcove video metrics reporting and backlog processing, and blocks Ticketmaster telemetry.",
+     "default": true,
+     "category": "Privacy",
+     "options": [
+      {
+       "key": "disableOneTrustCmp",
+       "title": "Disable OneTrust CMP",
+       "description": "Neutralizes OneTrust CMP tracking consent popups, network calls, and routes consent checks so push notification SDKs remain consented while advertising and tracking remain denied.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeBrokenPrivacySettings",
+       "title": "Remove Broken Privacy Settings",
+       "description": "Removes the broken Privacy Settings entry from the Settings screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "zeroAdvertisingId",
+       "title": "Zero Advertising ID",
+       "description": "Spoofs the Google Play Advertising ID (AAID) to return an all-zero identifier and limit ad tracking.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableHostAnalytics",
+       "title": "Disable Host App Analytics",
+       "description": "Blocks host application screen tracking and interaction event logging.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableFirebaseAnalytics",
+       "title": "Disable Firebase Analytics",
+       "description": "Blocks Firebase Analytics, AppMeasurement, and the WebView JavaScript analytics bridge.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableFirebasePerformance",
+       "title": "Disable Firebase Performance Monitoring",
+       "description": "Neutralizes Firebase Performance Monitoring traces, metrics, and gauge collection.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableUrbanAirshipTelemetry",
+       "title": "Disable UrbanAirship Telemetry",
+       "description": "Neutralizes UrbanAirship install referrer capture, event queueing, session tracking, and metered usage telemetry.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableBlazeTracking",
+       "title": "Disable Blaze Tracking & Logging",
+       "description": "Blocks Blaze SDK bulk event analytics, user viewing activity history, and remote diagnostic logging.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableBrightcoveAnalytics",
+       "title": "Disable Brightcove Video Analytics",
+       "description": "Suppresses Brightcove video playback metrics, interactivity tracking, and backlog processing.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableTicketmasterTelemetry",
+       "title": "Disable Ticketmaster Telemetry",
+       "description": "Neutralizes Ticketmaster authentication analytics, event reporting queues, and presence analytics.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableCrashlyticsAndSessions",
+       "title": "Disable Crashlytics & Sessions",
+       "description": "Neutralizes Firebase Crashlytics logging, exception capture, Sessions lifecycle monitoring, and DataTransport uploads.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.nhl.gc1112.free@17.2.0"
+     ]
+    },
+    {
+     "name": "Unlock Hidden Features",
+     "description": "Unlocks the internal Developer Settings menu, Draft Mini Tracker, and NHL GameZone on the Home surface, with independent options for each feature.",
+     "category": "Features",
+     "options": [
+      {
+       "key": "enableDeveloperSettings",
+       "title": "Enable Developer Tools & Settings",
+       "description": "Unlocks the internal Developer Settings screen inside Settings (Environment switcher, Analytics Debugger, String Key Overlay, Mock Localization, Invalidate Cache, and Ad Inspector), and activates the nhl://setAPI deep link.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "enableDraftMiniTracker",
+       "title": "Enable Draft Mini Tracker",
+       "description": "Forces the shipped Draft Mini Tracker visibility gate on; tracker content still depends on NHL draft data.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "showGameZoneOnHome",
+       "title": "Show GameZone on Home",
+       "description": "Forces the shipped NHL GameZone Home visibility gate on; web content and authentication remain server-controlled.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.nhl.gc1112.free@17.2.0"
+     ]
+    },
+    {
+     "name": "Web Ad Blocker",
+     "description": "Blocks advertisements, sponsored banners, and analytics tracking in NHL article views and embedded web content using bundled NHL rules and optional downloadable filter list subscriptions (EasyList, EasyPrivacy).",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.nhl.gc1112.free@17.2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

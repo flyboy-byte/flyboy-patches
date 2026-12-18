@@ -1,0 +1,38 @@
+{
+ "package": "net.mangatime.app",
+ "name": "MangaTime",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "net.mangatime.app@1.26.4",
+      "net.mangatime.app@1.27.0",
+      "net.mangatime.app@1.27.2"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Removes ads and chapter limits, and unlocks reading history, binge mode and section settings. AI recommendation refresh and custom explore views are not unlocked.",
+     "default": true,
+     "versions": [
+      "net.mangatime.app@1.26.4",
+      "net.mangatime.app@1.27.0",
+      "net.mangatime.app@1.27.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

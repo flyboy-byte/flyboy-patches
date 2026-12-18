@@ -1,0 +1,63 @@
+{
+ "package": "com.abi.colony.flow",
+ "name": "Colony Flow",
+ "bundles": [
+  {
+   "repo": "totto357/mini-games-patches",
+   "url": "https://github.com/totto357/mini-games-patches",
+   "stars": 4,
+   "updated": "2026-10-15",
+   "author": "totto357",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/totto357/mini-games-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=totto357/mini-games-patches",
+   "patches": [
+    {
+     "name": "Bypass License Check & Auto-Restore Save Data",
+     "description": "Bypasses pairip license check and automatically restores backup save data from external storage.",
+     "default": true,
+     "versions": [
+      "com.abi.colony.flow@1.0.76",
+      "com.abi.colony.flow@1.0.78"
+     ]
+    },
+    {
+     "name": "Disable Interstitial, App Open & Banner Ads",
+     "description": "Bypasses interstitial, app-open and banner ads by intercepting readiness and show calls.",
+     "default": true,
+     "versions": [
+      "com.abi.colony.flow@1.0.76",
+      "com.abi.colony.flow@1.0.78"
+     ]
+    },
+    {
+     "name": "Fix Native Libs & Disable Analytics",
+     "description": "Sets extractNativeLibs to true and adds metadata to disable Firebase/Google analytics.",
+     "default": true,
+     "versions": [
+      "com.abi.colony.flow@1.0.76",
+      "com.abi.colony.flow@1.0.78"
+     ]
+    },
+    {
+     "name": "Free In-App Purchases (IAP Bypass)",
+     "description": "Bypasses Google Play billing dialog and immediately simulates a successful purchase.",
+     "default": true,
+     "versions": [
+      "com.abi.colony.flow@1.0.76",
+      "com.abi.colony.flow@1.0.78"
+     ]
+    },
+    {
+     "name": "Instant Rewarded Ads",
+     "description": "Bypasses rewarded video ads and immediately grants the reward.",
+     "default": true,
+     "versions": [
+      "com.abi.colony.flow@1.0.76",
+      "com.abi.colony.flow@1.0.78"
+     ]
+    }
+   ]
+  }
+ ]
+}

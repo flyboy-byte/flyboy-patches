@@ -1,0 +1,72 @@
+{
+ "package": "com.ion.tv",
+ "name": "Ion TV",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 34,
+   "updated": "2026-12-17",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Channel keys",
+     "description": "Makes the CH+ and CH- keys on the remote change the channel.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.ion.tv@1.1.11"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Turns off Firebase Analytics, Crashlytics, Performance and Sessions.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.ion.tv@1.1.11"
+     ]
+    },
+    {
+     "name": "Fix playlist loading",
+     "description": "Lets the channel list load in the patched app, instead of \"Connection Lost\".",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.ion.tv@1.1.11"
+     ]
+    },
+    {
+     "name": "Hide community and donation bar",
+     "description": "Removes the Gabung and Saweria buttons and the promo banner under the channel list.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.ion.tv@1.1.11"
+     ]
+    },
+    {
+     "name": "Hide popups",
+     "description": "Removes the announcement and promo dialogs shown on startup.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.ion.tv@1.1.11"
+     ]
+    },
+    {
+     "name": "Hide update popup",
+     "description": "Removes the update dialog, so the app never offers to replace a patched build.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.ion.tv@1.1.11"
+     ]
+    }
+   ]
+  }
+ ]
+}

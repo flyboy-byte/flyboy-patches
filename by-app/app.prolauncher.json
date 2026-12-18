@@ -1,0 +1,55 @@
+{
+ "package": "app.prolauncher",
+ "name": "Pro Launcher",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Pro features.",
+     "default": true,
+     "versions": [
+      "app.prolauncher@v2.4.5"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off crash reporting.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "app.prolauncher@v2.4.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "theol-git/morphe-patches",
+   "url": "https://github.com/theol-git/morphe-patches",
+   "stars": 2,
+   "updated": "2026-10-26",
+   "author": "theol-git",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/theol-git/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=theol-git/morphe-patches",
+   "patches": [
+    {
+     "name": "Pro unlock",
+     "description": "Makes x9.v0.h() always return true and hides the trial sheet that this causes.",
+     "default": true,
+     "versions": [
+      "app.prolauncher@v2.4.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

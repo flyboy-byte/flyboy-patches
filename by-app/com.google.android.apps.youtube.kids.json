@@ -1,0 +1,214 @@
+{
+ "package": "com.google.android.apps.youtube.kids",
+ "name": "YouTube Kids",
+ "bundles": [
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 23,
+   "updated": "2026-12-09",
+   "author": "JoFSlash",
+   "description": "Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Stops the playback quality reports, error reports, ad tracking and remarketing pings, and the interaction events (what is tapped and shown). The watch statistics are kept, because Watch it again is filled from them. Analytics in the Google services library is off in the app already, and its Clearcut logs go to MicroG-RE, which drops them.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.47.542",
+      "com.google.android.apps.youtube.kids@11.47.541",
+      "com.google.android.apps.youtube.kids@any (experimental)"
+     ]
+    },
+    {
+     "name": "Filter keywords",
+     "description": "Hides the videos whose title has one of the words set in the patch's options, on the home screen, in search, on channels and under the player. Blocking a single video or channel is in the app already: More options > Block.",
+     "default": true,
+     "category": "Parents",
+     "options": [
+      {
+       "key": "keywords",
+       "title": "Words",
+       "description": "Words or parts of titles to hide, separated by commas, for example: prank, challenge. Upper and lower case don't matter. Empty: nothing is hidden.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.47.542",
+      "com.google.android.apps.youtube.kids@11.47.541",
+      "com.google.android.apps.youtube.kids@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes videos play through MicroG-RE instead of Google Play services. A patched app can't use Play services, because it is no longer signed by Google, and Play services stops the player. Needs MicroG-RE (app.revanced.android.gms) installed; without it the app says once that MicroG-RE is missing.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.47.542",
+      "com.google.android.apps.youtube.kids@11.47.541",
+      "com.google.android.apps.youtube.kids@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Cast button",
+     "description": "Hides the Cast button on the home screen, the player and in search.",
+     "category": "Parents",
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.47.542",
+      "com.google.android.apps.youtube.kids@11.47.541",
+      "com.google.android.apps.youtube.kids@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Sign in tab",
+     "description": "Hides the Sign in tab at the bottom while signed out. Off by default: after the setup it is the only way to sign in (Settings has no sign-in button), so with it on you can only sign in by clearing the app's data and choosing Sign in during the setup.",
+     "category": "App",
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.47.542",
+      "com.google.android.apps.youtube.kids@11.47.541",
+      "com.google.android.apps.youtube.kids@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide categories",
+     "description": "Hides categories at the top of the home screen, such as Explore, Music and Shows. Which ones is set in the patch's options, by the names the app shows.",
+     "category": "Parents",
+     "options": [
+      {
+       "key": "categories",
+       "title": "Categories",
+       "description": "Names of the categories to hide, as the app shows them, separated by commas. In another language, use the names in that language.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Explore, Music, Shows",
+       "values": {
+        "Explore": "Explore",
+        "Music": "Music",
+        "Shows": "Shows",
+        "Explore, Music and Shows": "Explore, Music, Shows"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.47.542",
+      "com.google.android.apps.youtube.kids@11.47.541",
+      "com.google.android.apps.youtube.kids@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide review prompt",
+     "description": "Stops the card that asks to rate YouTube Kids from popping up, as if the app was rated already.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.47.542",
+      "com.google.android.apps.youtube.kids@11.47.541",
+      "com.google.android.apps.youtube.kids@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide suggested videos",
+     "description": "Hides \"Watch next\" and the row of suggested videos under the player, so a video doesn't lead to the next one. The parental controls button stays.",
+     "category": "Parents",
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.47.542",
+      "com.google.android.apps.youtube.kids@11.47.541",
+      "com.google.android.apps.youtube.kids@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide video ads",
+     "description": "Stops the ads YouTube Kids plays before and during videos: no ad slot is entered and no player ad is built.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.47.542",
+      "com.google.android.apps.youtube.kids@11.47.541",
+      "com.google.android.apps.youtube.kids@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the microphone permission (voice search), storage access, reading app sizes, starting at boot and reading Google services settings. The voice search button is hidden, as it can't listen any more; typing a search works as before.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.47.542",
+      "com.google.android.apps.youtube.kids@11.47.541",
+      "com.google.android.apps.youtube.kids@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip parent feature tour",
+     "description": "Skips the \"Parent feature tour\" slides in the setup, as if Done was pressed at once.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.47.542",
+      "com.google.android.apps.youtube.kids@11.47.541",
+      "com.google.android.apps.youtube.kids@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "titaniumgui/yt-kids-morphe-patches",
+   "url": "https://github.com/titaniumgui/yt-kids-morphe-patches",
+   "stars": 4,
+   "updated": "2026-11-29",
+   "author": "titaniumgui",
+   "description": "Morphe patches for YouTube Kids: channel allow-list (only parent-approved channels) and side-by-side install",
+   "changelogUrl": "https://raw.githubusercontent.com/titaniumgui/yt-kids-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=titaniumgui/yt-kids-morphe-patches",
+   "patches": [
+    {
+     "name": "Change package name",
+     "description": "Installs the patched app under its own package name and launcher name, so it can be installed next to the official YouTube Kids app and is never replaced by its updates.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of the patched app. Must differ from the official app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.titaniumgui.android.apps.youtube.kids",
+       "values": {
+        "Default": "app.titaniumgui.android.apps.youtube.kids"
+       }
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name of the patched app in the launcher. Leave empty to keep the original name.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "YT Kids",
+       "values": {
+        "Default": "YT Kids"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.46.543"
+     ]
+    },
+    {
+     "name": "Channel allow-list",
+     "description": "Only shows and plays videos from channels a parent has allowed. Adds an \"Allow this channel\" button and an \"Allowed channels\" settings entry, both protected by the app's parental gate.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.youtube.kids@11.46.543"
+     ]
+    }
+   ]
+  }
+ ]
+}

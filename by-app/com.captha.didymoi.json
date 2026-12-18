@@ -1,0 +1,36 @@
+{
+ "package": "com.captha.didymoi",
+ "name": "HiTV",
+ "bundles": [
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 18,
+   "updated": "2026-12-16",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "Hide VIP upsells",
+     "description": "Hides the VIP pills on the home header and in the video player.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.captha.didymoi@2.1.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the splash, interstitial, banner and rewarded video ads.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.captha.didymoi@2.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

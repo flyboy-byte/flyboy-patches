@@ -1,0 +1,34 @@
+{
+ "package": "scadica.aq",
+ "name": "App Finder",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Enable Professional",
+     "description": "Turns on the app's Professional plan state (all Advance and Ultimate features, CSV export of up to 20,000 results) as if the lifetime Professional plan were bought.",
+     "default": true,
+     "versions": [
+      "scadica.aq@1.5.1"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops the app reporting usage to the developer's backend: the persistent install ID is never attached to searches, the settings-change log built into every search query is emptied, and the unused Google datatransport upload services are disabled. Search and all other features are unaffected.",
+     "default": true,
+     "versions": [
+      "scadica.aq@1.5.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

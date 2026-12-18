@@ -1,0 +1,39 @@
+{
+ "package": "com.ht.news",
+ "name": "Hindustan Times",
+ "bundles": [
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 38,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Hindustan Times: Block analytics & tracking SDKs",
+     "description": "Blocks Hindustan Times' analytics & tracking SDKs (Firebase Analytics,\nAppsFlyer, Adjust, WebEngage, CleverTap and similar) using the same universal\nheuristic as 'Block analytics & tracking SDKs'.\n\nApplies to com.ht.news only. Heuristic; obfuscated or reflection-based\nreporting is not covered. Unverified on device.",
+     "versions": [
+      "com.ht.news@4.9.16"
+     ]
+    },
+    {
+     "name": "Hindustan Times: Disable video autoplay (ExoPlayer)",
+     "description": "Stops video autoplay in the Hindustan Times feed/article bodies\n(ExoPlayer/Media3) using the same heuristic as 'Disable video autoplay\n(ExoPlayer/Media3)'.\n\nApplies to com.ht.news only. Heuristic; see the universal entry for\nlimitations. Unverified on device.",
+     "versions": [
+      "com.ht.news@4.9.16"
+     ]
+    },
+    {
+     "name": "Hindustan Times: Prefer external browser over Custom Tabs",
+     "description": "Opens links in the default external browser instead of an in-app Custom\nTab, using the same rewrite as the universal 'Prefer external browser\nover Custom Tabs' patch.\n\nApplies to com.ht.news only. Some article WebViews are not affected —\nthis covers Custom Tabs / CustomTabsIntent call sites only.\nUnverified on device.",
+     "versions": [
+      "com.ht.news@4.9.16"
+     ]
+    }
+   ]
+  }
+ ]
+}

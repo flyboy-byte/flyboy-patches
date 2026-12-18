@@ -1,0 +1,34 @@
+{
+ "package": "com.sixtostart.zombiesrunclient",
+ "name": "Zombies, Run!",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove pre-roll adverts",
+     "description": "Stops the first-party pre-roll audio advert from being attached to the next runnable episode, so runs start without the promo clip. Post-run advert cards and the in-app promotional banners are not touched. Unlocking the membership already suppresses pre-rolls for members; this patch also works on its own.",
+     "default": true,
+     "versions": [
+      "com.sixtostart.zombiesrunclient@12.5.4"
+     ]
+    },
+    {
+     "name": "Unlock Membership",
+     "description": "Reports the top Zombies, Run! membership tier (Vip) and the top Marvel Move tier (Founder) to every tier check in the app, and grants the memberships content check unconditionally. Episodes, virtual races, supply-drop rarity, the upsell state and the pre-roll advert gate then behave as for a full member. The Play purchase flow is left untouched (purchases and restore still fail on a re-signed build) and the server keeps its own entitlement data.",
+     "default": true,
+     "versions": [
+      "com.sixtostart.zombiesrunclient@12.5.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

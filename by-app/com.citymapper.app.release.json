@@ -1,0 +1,86 @@
+{
+ "package": "com.citymapper.app.release",
+ "name": "Citymapper",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Club",
+     "description": "Unlocks Citymapper Club Membership. Note: requires a manual purchase attempt inside the app.",
+     "default": true,
+     "versions": [
+      "com.citymapper.app.release@11.60"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "cesbar/zpatches",
+   "url": "https://github.com/cesbar/zpatches",
+   "stars": 21,
+   "updated": "2026-12-14",
+   "author": "cesbar",
+   "description": "morphe patches by cesbar",
+   "changelogUrl": "https://raw.githubusercontent.com/cesbar/zpatches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=cesbar/zpatches",
+   "patches": [
+    {
+     "name": "Enable Club",
+     "description": "Enable Citymapper Club subscription",
+     "default": true,
+     "versions": [
+      "com.citymapper.app.release@11.63"
+     ]
+    },
+    {
+     "name": "Google Maps API key",
+     "description": "Use a different Google Maps API key to fix modified apps",
+     "default": true,
+     "options": [
+      {
+       "key": "mapApiKey",
+       "title": "Google Maps API key",
+       "description": "Google Maps API key",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.citymapper.app.release@11.63",
+      "com.jcdecaux.vls.lyon@3.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shini-cell/shini-morphe",
+   "url": "https://github.com/shini-cell/shini-morphe",
+   "stars": 4,
+   "updated": "2026-11-30",
+   "author": "shini-cell",
+   "description": "Morphe patches made by shini",
+   "changelogUrl": "https://raw.githubusercontent.com/shini-cell/shini-morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=shini-cell/shini-morphe",
+   "patches": [
+    {
+     "name": "Enable Live Updates",
+     "description": "Forces Citymapper's familiar GO trip notification to use Android 16 Live Updates and formats status bar chip text across all travel modes.",
+     "default": true,
+     "versions": [
+      "com.citymapper.app.release@11.63"
+     ]
+    }
+   ]
+  }
+ ]
+}

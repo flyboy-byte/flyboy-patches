@@ -1,0 +1,111 @@
+{
+ "package": "com.nokoprint",
+ "name": "NokoPrint - WiFi, Bluetooth, USB",
+ "bundles": [
+  {
+   "repo": "kveld9/kveld-extra-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-extra-morphe-patches",
+   "stars": 6,
+   "updated": "2026-12-17",
+   "author": "kveld9",
+   "description": "Android patches for extra apps",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-extra-morphe-patches/raw/branch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-extra-morphe-patches",
+   "patches": [
+    {
+     "name": "Allow LAN Printer Connections",
+     "description": "Allows cleartext HTTP for LAN printers and trusts user certificates.",
+     "default": true,
+     "versions": [
+      "com.nokoprint@5.30.10"
+     ]
+    },
+    {
+     "name": "Block Ads",
+     "description": "Blocks ad loaders and unlocks ad-free status.",
+     "default": true,
+     "versions": [
+      "com.nokoprint@5.30.10"
+     ]
+    },
+    {
+     "name": "Block Trackers",
+     "description": "Blocks analytics and ad tracking.",
+     "default": true,
+     "versions": [
+      "com.nokoprint@5.30.10"
+     ]
+    },
+    {
+     "name": "Disable Other Store Billing",
+     "description": "Disables billing components for app stores you do not use.",
+     "default": true,
+     "versions": [
+      "com.nokoprint@5.30.10"
+     ]
+    },
+    {
+     "name": "Remove Extra Files",
+     "description": "Deletes hidden ad files and trackers to shrink the app.",
+     "default": true,
+     "versions": [
+      "com.nokoprint@5.30.10"
+     ]
+    },
+    {
+     "name": "Skip Welcome Screen",
+     "description": "Skips the first-launch popup (the About menu still works).",
+     "default": true,
+     "versions": [
+      "com.nokoprint@5.30.10"
+     ]
+    },
+    {
+     "name": "Stop Background Sync",
+     "description": "Stops background tasks that drain the battery.",
+     "default": true,
+     "versions": [
+      "com.nokoprint@5.30.10"
+     ]
+    },
+    {
+     "name": "Strip Unused Permissions",
+     "description": "Removes vendor device-management and ad permission declarations the app never uses.",
+     "default": true,
+     "options": [
+      {
+       "key": "stripVendorSignals",
+       "title": "Vendor permission signals",
+       "description": "Removes Huawei/Honor device-management, fold-screen, UDID and ad-service permission declarations that only matter on those devices.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripNotifications",
+       "title": "Notification permission",
+       "description": "WARNING: Removes android.permission.POST_NOTIFICATIONS, so print-job and foreground-service notifications stop being displayed on Android 13+.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripLocation",
+       "title": "Location permission",
+       "description": "WARNING: Removes android.permission.ACCESS_FINE_LOCATION, which Wi-Fi printer discovery may require on Android versions that gate network-name access behind location.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.nokoprint@5.30.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

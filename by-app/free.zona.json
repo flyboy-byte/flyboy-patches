@@ -1,0 +1,215 @@
+{
+ "package": "free.zona",
+ "name": "FreeZona World",
+ "bundles": [
+  {
+   "repo": "PerfLite/morphe-patches-zona",
+   "url": "https://github.com/PerfLite/morphe-patches-zona",
+   "stars": 4,
+   "updated": "2026-12-17",
+   "author": "PerfLite",
+   "description": "Morphe patches for FreeZona",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=PerfLite/morphe-patches-zona",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Disables internal event tracking, ClickHouse telemetry, crash reporting, and AppMetrica SDK to enhance privacy and battery life.",
+     "default": true,
+     "versions": [
+      "free.zona@3.0.75",
+      "free.zona@3.0.76",
+      "free.zona@3.0.77",
+      "free.zona@3.0.78",
+      "free.zona@3.0.79",
+      "free.zona@3.0.80"
+     ]
+    },
+    {
+     "name": "Disable updates",
+     "description": "Disables in-app auto-update checks, APK downloads, and update install prompts.",
+     "default": true,
+     "versions": [
+      "free.zona@3.0.75",
+      "free.zona@3.0.76",
+      "free.zona@3.0.77",
+      "free.zona@3.0.78",
+      "free.zona@3.0.79",
+      "free.zona@3.0.80"
+     ]
+    },
+    {
+     "name": "Force landscape player",
+     "description": "Switches to landscape orientation when movie or series playback starts.",
+     "default": true,
+     "versions": [
+      "free.zona@3.0.75",
+      "free.zona@3.0.76",
+      "free.zona@3.0.77",
+      "free.zona@3.0.78",
+      "free.zona@3.0.79",
+      "free.zona@3.0.80"
+     ]
+    },
+    {
+     "name": "Install as a separate app",
+     "description": "Installs the patched app beside the original one under its own package name and app name, so the original keeps updating on its own.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of the separate install. Must be unique among the installed copies.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "free.zona.morphe",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name to tell the separate install apart from the original one.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "FreeZona Morphe",
+       "values": null
+      },
+      {
+       "key": "iconColor",
+       "title": "Icon mark color",
+       "description": "ARGB color of the 'Z' launcher icon mark, e.g. #FFA855F7. Leave empty to keep the original blue color.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#FFA855F7",
+       "values": null
+      },
+      {
+       "key": "iconBackgroundColor",
+       "title": "Icon background color",
+       "description": "ARGB color of the launcher icon background, e.g. #FF2B1E3F. Leave empty to keep the original dark background.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "free.zona@3.0.75",
+      "free.zona@3.0.76",
+      "free.zona@3.0.77",
+      "free.zona@3.0.78",
+      "free.zona@3.0.79",
+      "free.zona@3.0.80"
+     ]
+    },
+    {
+     "name": "Preferred quality priority",
+     "description": "Plays at the quality from \"Preferred quality\" instead of the last quality chosen by hand, and waits for preferred quality sources before falling back.",
+     "default": true,
+     "options": [
+      {
+       "key": "waitTimeoutSeconds",
+       "title": "Wait timeout for preferred quality (1-30 sec)",
+       "description": "Time to wait for slow 1080p stream providers (torrents/mirrors) before falling back to lower quality. If 1080p is found earlier, playback starts immediately. Allowed range: 1 to 30 seconds.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 5,
+       "values": null
+      }
+     ],
+     "versions": [
+      "free.zona@3.0.75",
+      "free.zona@3.0.76",
+      "free.zona@3.0.77",
+      "free.zona@3.0.78",
+      "free.zona@3.0.79",
+      "free.zona@3.0.80"
+     ]
+    },
+    {
+     "name": "Video buffer",
+     "description": "Increases ExoPlayer video buffer duration to eliminate stutter and rebuffering on slow connections.",
+     "default": true,
+     "options": [
+      {
+       "key": "maxBufferMinutes",
+       "title": "Max buffer duration (minutes)",
+       "description": "Maximum duration of video ahead to buffer (default 20 min, original was 6 min).",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 20,
+       "values": null
+      },
+      {
+       "key": "minBufferMinutes",
+       "title": "Min buffer duration (minutes)",
+       "description": "Minimum duration of video to buffer before playback considers itself adequately buffered (default 10 min, original was 5 min).",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 10,
+       "values": null
+      },
+      {
+       "key": "bufferForPlaybackSeconds",
+       "title": "Buffer for playback (seconds)",
+       "description": "Duration of media to buffer before initial playback starts (default 3 s, original was 2.5 s).",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 3,
+       "values": null
+      },
+      {
+       "key": "bufferForPlaybackAfterRebufferSeconds",
+       "title": "Buffer after rebuffer (seconds)",
+       "description": "Duration of media to buffer before playback resumes after rebuffering (default 5 s, original was 5 s).",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 5,
+       "values": null
+      }
+     ],
+     "versions": [
+      "free.zona@3.0.75",
+      "free.zona@3.0.76",
+      "free.zona@3.0.77",
+      "free.zona@3.0.78",
+      "free.zona@3.0.79",
+      "free.zona@3.0.80"
+     ]
+    },
+    {
+     "name": "Voiceover filter",
+     "description": "Filters audio tracks/voiceovers by preferred and excluded keywords during autoplay.",
+     "default": true,
+     "options": [
+      {
+       "key": "preferredVoiceovers",
+       "title": "Preferred voiceovers",
+       "description": "Comma-separated keywords for preferred voiceovers/translations in priority order (case-insensitive, e.g. \"LostFilm, HDRezka, Дубляж\").",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "excludedVoiceovers",
+       "title": "Excluded voiceovers",
+       "description": "Comma-separated keywords for voiceovers/translations to exclude from autoplay (case-insensitive, e.g. \"казино, 1xbet\").",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "free.zona@3.0.75",
+      "free.zona@3.0.76",
+      "free.zona@3.0.77",
+      "free.zona@3.0.78",
+      "free.zona@3.0.79",
+      "free.zona@3.0.80"
+     ]
+    }
+   ]
+  }
+ ]
+}

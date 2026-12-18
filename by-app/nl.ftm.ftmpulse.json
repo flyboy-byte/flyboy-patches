@@ -1,0 +1,58 @@
+{
+ "package": "nl.ftm.ftmpulse",
+ "name": "FTM",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Blocks identified web collectors and notification analytics exports; cleans five Eventor keys after page load while preserving account, history and push.",
+     "default": true,
+     "versions": [
+      "nl.ftm.ftmpulse@2.6.8"
+     ]
+    },
+    {
+     "name": "Hide Premium banner",
+     "description": "Suppresses article decision modals and evidenced automatic trial promotions and stickybar while preserving manual membership links and editorial content.",
+     "default": true,
+     "versions": [
+      "nl.ftm.ftmpulse@2.6.8"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Closes evidenced automatic shop-product announcements while preserving service notices, manual forms and editorial content.",
+     "default": true,
+     "versions": [
+      "nl.ftm.ftmpulse@2.6.8"
+     ]
+    },
+    {
+     "name": "Read full articles",
+     "description": "Uses the supported empty HTML article decision to retain already received article bodies; cannot provide text absent from the server response.",
+     "default": true,
+     "versions": [
+      "nl.ftm.ftmpulse@2.6.8"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Skips the post-edition account offer as a guest and hides the cookie notice while blocking known collectors; keeps edition selection, manual login and existing consent values.",
+     "default": true,
+     "versions": [
+      "nl.ftm.ftmpulse@2.6.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

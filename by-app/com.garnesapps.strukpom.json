@@ -1,0 +1,45 @@
+{
+ "package": "com.garnesapps.strukpom",
+ "name": "Struk POM",
+ "bundles": [
+  {
+   "repo": "Plyrs1/morphe-patches",
+   "url": "https://github.com/Plyrs1/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-08",
+   "author": "Plyrs1",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Plyrs1/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Plyrs1/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Startup Permissions",
+     "description": "Suppresses indiscriminate startup requests for camera and storage permissions, and configures manifest for direct system camera capture.",
+     "default": true,
+     "versions": [
+      "com.garnesapps.strukpom@1.17.057",
+      "com.garnesapps.strukpom@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Gift Button",
+     "description": "Hides the gift / donation button in the top action bar of the main menu.",
+     "default": true,
+     "versions": [
+      "com.garnesapps.strukpom@1.17.057",
+      "com.garnesapps.strukpom@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove All Ads",
+     "description": "Disables all AdMob preloading, bypasses interstitial ads, and auto-removes the watermark on receipt screens without user interaction.",
+     "default": true,
+     "versions": [
+      "com.garnesapps.strukpom@1.17.057",
+      "com.garnesapps.strukpom@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

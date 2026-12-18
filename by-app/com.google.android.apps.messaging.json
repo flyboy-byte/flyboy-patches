@@ -1,0 +1,117 @@
+{
+ "package": "com.google.android.apps.messaging",
+ "name": "Google Messages",
+ "bundles": [
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 18,
+   "updated": "2026-12-16",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "Enable One UI Conversation Design",
+     "description": "Unlocks Samsung's exclusive One UI conversation design and one-handed layout on any Android phone.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "coloradude/morphe-google-messages-patch",
+   "url": "https://github.com/coloradude/morphe-google-messages-patch",
+   "stars": 4,
+   "updated": "2026-11-04",
+   "author": "coloradude",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/coloradude/morphe-google-messages-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=coloradude/morphe-google-messages-patch",
+   "patches": [
+    {
+     "name": "Keyword message filter",
+     "description": "Silently drops incoming SMS and RCS messages containing keywords set in the \"Keyword Filter\" screen (no notification, never stored). Cannot be recovered.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.messaging@messages.android_20261020_00_RC01.phone_dynamic"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BryceKrispy9/messages-patches",
+   "url": "https://github.com/BryceKrispy9/messages-patches",
+   "stars": 1,
+   "updated": "2026-11-29",
+   "author": "BryceKrispy9",
+   "description": "Custom quick reaction emojis and snooze banner controls for Google Messages via Morphe",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=BryceKrispy9/messages-patches",
+   "patches": [
+    {
+     "name": "Customize quick reactions",
+     "description": "Choose five emojis for the long-press reaction row in individual and group chats.",
+     "options": [
+      {
+       "key": "slot1",
+       "title": "Emoji 1",
+       "description": "Paste one emoji to use in position 1, counting from the left.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "👍",
+       "values": null
+      },
+      {
+       "key": "slot2",
+       "title": "Emoji 2",
+       "description": "Paste one emoji to use in position 2, counting from the left.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "❤️",
+       "values": null
+      },
+      {
+       "key": "slot3",
+       "title": "Emoji 3",
+       "description": "Paste one emoji to use in position 3, counting from the left.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "😂",
+       "values": null
+      },
+      {
+       "key": "slot4",
+       "title": "Emoji 4",
+       "description": "Paste one emoji to use in position 4, counting from the left.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "😮",
+       "values": null
+      },
+      {
+       "key": "slot5",
+       "title": "Emoji 5",
+       "description": "Paste one emoji to use in position 5, counting from the left.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "😢",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.messaging@messages.android_20261113_00_RC00.phone_samsung_dynamic"
+     ]
+    },
+    {
+     "name": "Hide Always snoozed banner",
+     "description": "Hides the in-chat banner for indefinitely snoozed conversations.",
+     "versions": [
+      "com.google.android.apps.messaging@messages.android_20261113_00_RC00.phone_samsung_dynamic"
+     ]
+    }
+   ]
+  }
+ ]
+}

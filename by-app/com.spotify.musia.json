@@ -1,0 +1,49 @@
+{
+ "package": "com.spotify.musia",
+ "name": "Spotify (BYD Multi Patcher)",
+ "bundles": [
+  {
+   "repo": "darkfakinaway69/byd-app-morphe-patches",
+   "url": "https://github.com/darkfakinaway69/byd-app-morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "darkfakinaway69",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/darkfakinaway69/byd-app-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=darkfakinaway69/byd-app-morphe-patches",
+   "patches": [
+    {
+     "name": "Assistant autoplay",
+     "description": "Lets the BYD Destroyer Assistant play songs in the background, like Google Assistant (no YouTube Music or Spotify screen). In YouTube Music it also plays the top result for its (or, optionally, any app's) play-from-search requests instead of only showing the search results.",
+     "default": true,
+     "options": [
+      {
+       "key": "everyRequest",
+       "title": "Every request",
+       "description": "YouTube Music: play the top result for every \"play from search\" request, not only the BYD Destroyer Assistant's (which asks for it with its AUTOPLAY extra).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.youtube.music@9.35.54",
+      "com.spotify.musia@9.1.82.2161",
+      "com.spotify.musia@8.9.76.538"
+     ]
+    },
+    {
+     "name": "Live card: Now playing support",
+     "description": "Lets Google Maps Automotive show the song of YouTube Music or Spotify on its \"Live card: Now playing\". Nothing else changes in the music app.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.youtube.music@9.35.54",
+      "com.spotify.musia@9.1.82.2161",
+      "com.spotify.musia@8.9.76.538"
+     ]
+    }
+   ]
+  }
+ ]
+}

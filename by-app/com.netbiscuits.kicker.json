@@ -1,0 +1,108 @@
+{
+ "package": "com.netbiscuits.kicker",
+ "name": "kicker",
+ "bundles": [
+  {
+   "repo": "PyFlat-JR/Morphe-Patches",
+   "url": "https://github.com/PyFlat-JR/Morphe-Patches",
+   "stars": 5,
+   "updated": "2026-12-06",
+   "author": "PyFlat-JR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/PyFlat-JR/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=PyFlat-JR/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Unlock Plus",
+     "description": "Unlocks the Plus subscription.",
+     "default": true,
+     "versions": [
+      "com.netbiscuits.kicker@any (experimental)",
+      "com.netbiscuits.kicker@7.15.2"
+     ]
+    },
+    {
+     "name": "Unlock Pur",
+     "description": "Unlocks the Pur subscription.",
+     "default": true,
+     "versions": [
+      "com.netbiscuits.kicker@any (experimental)",
+      "com.netbiscuits.kicker@7.15.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Arkert/arkert-patches",
+   "url": "https://github.com/Arkert/arkert-patches",
+   "stars": 2,
+   "updated": "2026-11-28",
+   "author": "Arkert",
+   "description": "Personal android patches compatible with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/Arkert/arkert-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Arkert/arkert-patches",
+   "patches": [
+    {
+     "name": "Hide Kicker In-Feed Ads",
+     "description": "Suppresses native advertisement rendering in article and feed lists.",
+     "default": true,
+     "versions": [
+      "com.netbiscuits.kicker@7.15.2"
+     ]
+    },
+    {
+     "name": "Hide Kicker Interstitial Ads",
+     "description": "Prevents kicker interstitials from loading and interrupting navigation.",
+     "default": true,
+     "versions": [
+      "com.netbiscuits.kicker@7.15.2"
+     ]
+    },
+    {
+     "name": "Hide Kicker Sticky Ads",
+     "description": "Stops sticky bottom advertisements from being added to the screen.",
+     "default": true,
+     "versions": [
+      "com.netbiscuits.kicker@7.15.2"
+     ]
+    },
+    {
+     "name": "Skip Kicker Media Prerolls",
+     "description": "Skips video and audio ad tags for kicker 7.15.2.",
+     "default": true,
+     "versions": [
+      "com.netbiscuits.kicker@7.15.2"
+     ]
+    },
+    {
+     "name": "Auto-Reject Kicker Optional Tracking",
+     "description": "Experimental: refuses optional Usercentrics services only on a fresh first run. Skips existing SDK consent history; may not remove separate PUR onboarding.",
+     "preRelease": true,
+     "versions": [
+      "com.netbiscuits.kicker@7.15.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "RebuildXoxo/kicker-patches",
+   "url": "https://github.com/RebuildXoxo/kicker-patches",
+   "stars": 2,
+   "updated": "2026-11-16",
+   "author": "RebuildXoxo",
+   "description": "Community patch bundle that hides ads in the kicker app.",
+   "changelogUrl": "https://raw.githubusercontent.com/RebuildXoxo/kicker-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RebuildXoxo/kicker-patches",
+   "patches": [
+    {
+     "name": "Hide ads",
+     "description": "Stops kicker from treating banners, interstitials, and the splash placement as eligible ads.",
+     "default": true,
+     "versions": [
+      "com.netbiscuits.kicker@7.15.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

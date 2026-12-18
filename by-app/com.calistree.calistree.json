@@ -1,0 +1,44 @@
+{
+ "package": "com.calistree.calistree",
+ "name": "Calistree",
+ "bundles": [
+  {
+   "repo": "logm1lo/logm1lo-patches",
+   "url": "https://github.com/logm1lo/logm1lo-patches",
+   "stars": 11,
+   "updated": "2026-12-17",
+   "author": "logm1lo",
+   "description": "Morphe patches I actually use. Please report bugs and request more apps or patches via GitHub.",
+   "changelogUrl": "https://raw.githubusercontent.com/logm1lo/logm1lo-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=logm1lo/logm1lo-patches",
+   "patches": [
+    {
+     "name": "Dart Pro gates (libapp.so)",
+     "description": "Applies the Dart AOT hex patches to libapp.so that unlock the native Pro gates.",
+     "default": true,
+     "versions": [
+      "com.calistree.calistree@5.8.5",
+      "com.calistree.calistree@5.9.1",
+      "com.calistree.calistree@5.10.3",
+      "com.calistree.calistree@6.1.5",
+      "com.calistree.calistree@6.1.6",
+      "com.calistree.calistree@6.1.7"
+     ]
+    },
+    {
+     "name": "Premium Unlock",
+     "description": "Unlocks all Calistree PRO features.",
+     "default": true,
+     "versions": [
+      "com.calistree.calistree@5.8.5",
+      "com.calistree.calistree@5.9.1",
+      "com.calistree.calistree@5.10.3",
+      "com.calistree.calistree@6.1.5",
+      "com.calistree.calistree@6.1.6",
+      "com.calistree.calistree@6.1.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

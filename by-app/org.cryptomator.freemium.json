@@ -1,0 +1,26 @@
+{
+ "package": "org.cryptomator.freemium",
+ "name": "Cryptomator",
+ "bundles": [
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 18,
+   "updated": "2026-12-16",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks full version behind the paywall without in-app purchase.",
+     "default": true,
+     "versions": [
+      "org.cryptomator.freemium@3.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

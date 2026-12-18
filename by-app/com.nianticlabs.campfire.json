@@ -1,0 +1,81 @@
+{
+ "package": "com.nianticlabs.campfire",
+ "name": "Campfire",
+ "bundles": [
+  {
+   "repo": "Dan1elTheMan1el/Morphe-Patches",
+   "url": "https://github.com/Dan1elTheMan1el/Morphe-Patches",
+   "stars": 9,
+   "updated": "2026-12-15",
+   "author": "Dan1elTheMan1el",
+   "description": "Pokémon GO related and other patches for apps I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/Dan1elTheMan1el/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Dan1elTheMan1el/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Account switcher",
+     "description": "Keeps multiple accounts signed in. Long-press your profile picture in the tab bar, or use the button under Add Friends, to switch accounts or add another.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "Live chat reconnect",
+     "description": "Keeps chats updating live: reconnects the real-time message connection when it drops (e.g. after the app was in the background) and restores the chat's subscriptions.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "Map post age filter",
+     "description": "Adds a filter button on the map to only show posts from the past 24 hours, 12 hours, hour or 10 minutes.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "Material You Theme",
+     "description": "Uses Android 12+ wallpaper-derived Material You colors throughout Campfire, with a dark theme that follows the system. Keeps success/warning/danger and game-brand colors.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "Open game links directly",
+     "description": "Opens Pokémon GO (and other game) links straight in the game instead of going through the AppsFlyer OneLink redirect page.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip external link dialog",
+     "description": "Opens external links right away instead of asking for confirmation first.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "microG-RE support (Google sign-in)",
+     "description": "Routes Google Play Services to MicroG-RE (app.revanced.android.gms) so Google sign-in and push notifications work on the re-signed app. Install MicroG-RE, add your account there and enable Cloud Messaging.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

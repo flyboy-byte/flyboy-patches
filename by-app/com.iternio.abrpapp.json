@@ -1,0 +1,129 @@
+{
+ "package": "com.iternio.abrpapp",
+ "name": "ABRP",
+ "bundles": [
+  {
+   "repo": "V4n1X/morphe-patches",
+   "url": "https://github.com/V4n1X/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-18",
+   "author": "V4n1X",
+   "description": "🍃 SoundCloud patches for Morphe (Enable Go, AMOLED theme, Disable analytics & consent popup)",
+   "changelogUrl": "https://raw.githubusercontent.com/V4n1X/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=V4n1X/morphe-patches",
+   "patches": [
+    {
+     "name": "Allow custom Android Auto hosts",
+     "description": "Lets any car app host complete the Android Auto handshake instead of only Google's allow-listed hosts, so ABRP also runs on third-party head units and projection bridges. This relaxes a host-certificate check; enable it only when you use such a host.",
+     "versions": [
+      "com.iternio.abrpapp@8.0.3"
+     ]
+    },
+    {
+     "name": "Developer role selector",
+     "description": "Keeps the Developer options entry visible in Settings and adds a new Developer/Role text row to the Developer options screen (devel, tester, a5, auto, referral, premium; comma-separated for multiple; empty = devel). Allows testing role-gated ABRP UI without overwriting any existing developer setting.",
+     "versions": [
+      "com.iternio.abrpapp@8.0.3 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics collection",
+     "description": "Turns off Firebase/Google Analytics manifest collection, ad-ID/SSAID and ad-personalization flags, replaces the JS analytics event/update wrappers with no-ops in the Hermes bundle, and disables Sentry initialization (crash/error/performance telemetry). Push messaging stays enabled.",
+     "default": true,
+     "versions": [
+      "com.iternio.abrpapp@8.0.3"
+     ]
+    },
+    {
+     "name": "Disable expo-updates",
+     "description": "Stops ABRP from downloading OTA JavaScript bundles over the embedded one. Required for patches that change assets/index.android.bundle.",
+     "default": true,
+     "versions": [
+      "com.iternio.abrpapp@8.0.3"
+     ]
+    },
+    {
+     "name": "Force dark theme",
+     "description": "Forces ABRP's isDarkModeSelector to true in the embedded Hermes bundle so the app uses its dark UI palette and dark map styling regardless of the Appearance setting. Cosmetic and optional.",
+     "versions": [
+      "com.iternio.abrpapp@8.0.3"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Forces ABRP's isPremiumUserSelector result and the isPremiumUser option reads to true in the embedded Hermes bundle, unlocking local Premium features and removing paywalls. Server-authorized per-account data (live telemetry, traffic, weather) stays subject to ABRP's servers.",
+     "default": true,
+     "versions": [
+      "com.iternio.abrpapp@8.0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Allow custom Android Auto hosts",
+     "description": "Lets any car app host complete the Android Auto handshake instead of only the hosts the bundled library already trusts, so the app also runs on third-party head units and projection bridges.",
+     "default": true,
+     "versions": [
+      "com.iternio.abrpapp@8.0.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Makes the app treat itself as the Android Automotive template build, which unlocks the in-app Premium features without a subscription. That decision does not read the account roles. Fixes phone GPS and Android Auto location access while Premium is enabled. Anything the ABRP server authorizes per account stays as it is.",
+     "default": true,
+     "versions": [
+      "com.iternio.abrpapp@8.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nullroute3/morphe-patches",
+   "url": "https://github.com/nullroute3/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-04",
+   "author": "nullroute3",
+   "description": "Morphe patches by nullroute3",
+   "changelogUrl": "https://raw.githubusercontent.com/nullroute3/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=nullroute3/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable analytics collection",
+     "description": "Sets the Firebase Analytics collection flags to false in the manifest",
+     "versions": [
+      "com.iternio.abrpapp@7.1.13",
+      "com.iternio.abrpapp@8.0.1"
+     ]
+    },
+    {
+     "name": "Disable expo-updates",
+     "description": "Stops the app from downloading OTA JS bundles over the embedded one. Required for patches that change the JS bundle.",
+     "default": true,
+     "versions": [
+      "com.iternio.abrpapp@7.1.13",
+      "com.iternio.abrpapp@8.0.1"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Forces isPremiumUserSelector and the isPremiumUser state reads to true, which unlocks the Premium features and removes the paywalls.",
+     "default": true,
+     "versions": [
+      "com.iternio.abrpapp@7.1.13",
+      "com.iternio.abrpapp@8.0.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

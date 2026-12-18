@@ -1,0 +1,42 @@
+{
+ "package": "com.harwin.prismatica",
+ "name": "Prismatica Pro",
+ "bundles": [
+  {
+   "repo": "franticg33k/morphe-patches",
+   "url": "https://github.com/franticg33k/morphe-patches",
+   "stars": 30,
+   "updated": "2026-12-01",
+   "author": "franticg33k",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/franticg33k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=franticg33k/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove License Activity",
+     "description": "Removes the PairIP LicenseActivity from AndroidManifest.xml.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove License Check",
+     "description": "Bypasses the PairIP Google Play Licensing check so the app runs without a valid Play Store license.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove Watermark",
+     "description": "Removes the \"PRISMATICA\" watermark from the live preview and GPU exports by retargeting the free-tier gate of the procedural GLSL fragment shader embedded in libharwin_native.so: `if (uIsPro == 0)` becomes `if (uIsPro == 2)`, a value the renderer can never pass because the uniform is filled from one native field that only holds 0 or 1. Builds that already gate on `uIsPro == 2` (1.5.8 and later) have the branch unreachable and are reported as already watermark-free instead of failing.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Prismatica Pro by pinning PurchaseService._pro at its single startup writer in the Dart AOT snapshot (libapp.so). The pro flag is a plain bool with no receipt or signature check; `initialize` restores it from one SharedPreferences bool and every paywall reads one bit of it. The patch retargets the null-coalesce branch and rewrites the false literal to the exact value a real purchase writes (NULL+0x20), and does the same in the async catch handler, so no Pro feature can fall back to the paywall. Covered: Batch Export, cross-project grade copy/paste. Grading tools are free and unchanged. Statically and packaging verified on 1.5.8; not yet exercised on a device.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

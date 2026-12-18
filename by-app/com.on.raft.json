@@ -1,0 +1,58 @@
+{
+ "package": "com.on.raft",
+ "name": "On Raft",
+ "bundles": [
+  {
+   "repo": "alaeddinefaouzi/morphe-patches",
+   "url": "https://github.com/alaeddinefaouzi/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "alaeddinefaouzi",
+   "description": "Custom Morphe patch suite for Android apps and games featuring ad removal, in-app unlocks, and native engine bypasses",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=alaeddinefaouzi/morphe-patches",
+   "patches": [
+    {
+     "name": "On Raft Free Store",
+     "description": "Unlocks in-game purchases without Google Play billing sheets. Tapping purchase instantly delivers entitlements and items offline.",
+     "default": true,
+     "versions": [
+      "com.on.raft@1.0.2"
+     ]
+    },
+    {
+     "name": "On Raft Instant Ad Rewards",
+     "description": "Instantly grants rewards for rewarded advert offers without playing video adverts or waiting. Repeatable with zero cooldown.",
+     "default": true,
+     "versions": [
+      "com.on.raft@1.0.2"
+     ]
+    },
+    {
+     "name": "On Raft Native IAP Verification Bypass",
+     "description": "Bypasses client-side receipt and signature verification in On Raft's native engine, allowing free store purchases to validate and confirm immediately.",
+     "default": true,
+     "versions": [
+      "com.on.raft@1.0.2"
+     ]
+    },
+    {
+     "name": "On Raft No Ads",
+     "description": "Removes full-screen interstitial adverts and banners. The game is notified that the advert displayed and closed immediately, keeping gameplay uninterrupted.",
+     "default": true,
+     "versions": [
+      "com.on.raft@1.0.2"
+     ]
+    },
+    {
+     "name": "On Raft PairIP Anti-Tamper Bypass",
+     "description": "Disables Google Play Automatic Integrity Protection (PairIP) installer and licensing verification that blocks modified or sideloaded APKs. Neutralizes the 'Get this app from Play' dialog and background termination.",
+     "default": true,
+     "versions": [
+      "com.on.raft@1.0.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

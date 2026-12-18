@@ -1,0 +1,46 @@
+{
+ "package": "com.parkmobile",
+ "name": "EasyPark NL",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Add microG-RE support",
+     "description": "Enables Google sign-in to EasyPark NL through installed MicroG-RE, required for the third-party Android Auto patch. Phone and email sign-in do not work in the patched app.",
+     "default": true,
+     "versions": [
+      "com.parkmobile@26.42.4"
+     ]
+    },
+    {
+     "name": "Allow custom Android Auto hosts",
+     "description": "Enables EasyPark on third-party Android Auto systems such as DriveDeck. Only install this patch if you use a third-party system. Optionally restrict access to listed host packages. EasyPark NL sign-in requires MicroG-RE; phone and email sign-in do not work.",
+     "default": true,
+     "options": [
+      {
+       "key": "allowedHostPackages",
+       "title": "Allowed host packages",
+       "description": "Leave empty to allow all compatible hosts. Otherwise enter comma-separated host app package names; every other host is denied, including Android Auto unless listed. Repatch to change this list.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "net.easypark.android@26.40.1",
+      "com.parkmobile@26.42.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

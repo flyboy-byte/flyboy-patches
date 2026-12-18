@@ -1,0 +1,34 @@
+{
+ "package": "com.greenstone.pocketwhip",
+ "name": "Pocket Whip",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide ads",
+     "description": "Hides the banner and stops ads from loading.",
+     "default": true,
+     "versions": [
+      "com.greenstone.pocketwhip@2.3"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks all whips.",
+     "default": true,
+     "versions": [
+      "com.greenstone.pocketwhip@2.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

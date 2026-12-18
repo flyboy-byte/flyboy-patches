@@ -1,0 +1,26 @@
+{
+ "package": "com.sdev.mtproxy",
+ "name": "MTProxy",
+ "bundles": [
+  {
+   "repo": "totsiaw/proxma-patches",
+   "url": "https://github.com/totsiaw/proxma-patches",
+   "stars": 31,
+   "updated": "2026-12-16",
+   "author": "totsiaw",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/totsiaw/proxma-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=totsiaw/proxma-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes every AdMob ad — the interstitial (rerouted to its onAdFailedToLoad branch so the proxy-apply action still runs, but no ad loads or shows) and the on-screen banner (load skipped). No feature is lost.",
+     "default": true,
+     "versions": [
+      "com.sdev.mtproxy@2.1.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

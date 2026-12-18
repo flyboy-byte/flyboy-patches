@@ -1,0 +1,74 @@
+{
+ "package": "me.pokeraid",
+ "name": "PokeRaid - for Pokémon GO Raid",
+ "bundles": [
+  {
+   "repo": "Dan1elTheMan1el/Morphe-Patches",
+   "url": "https://github.com/Dan1elTheMan1el/Morphe-Patches",
+   "stars": 9,
+   "updated": "2026-12-15",
+   "author": "Dan1elTheMan1el",
+   "description": "Pokémon GO related and other patches for apps I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/Dan1elTheMan1el/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Dan1elTheMan1el/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Bounty Daily Reward Shortcut",
+     "description": "Tap Bounty to open Daily Reward; long press it to open Bounty.",
+     "default": true,
+     "versions": [
+      "me.pokeraid@0.48.9"
+     ]
+    },
+    {
+     "name": "Daily Reward Background Auto-Claim",
+     "description": "Checks daily reward eligibility and automatically claims it (bypassing ads) if available. Invoke by sending intent as broadcast, with action app.danielthemaniel.pokeraid.CHECK_DAILY_REWARD, and package me.pokeraid.",
+     "default": true,
+     "versions": [
+      "me.pokeraid@0.48.9"
+     ]
+    },
+    {
+     "name": "Disable Ads",
+     "description": "Disables ads locally using PokeRaid's built-in Disabled ad strategy.",
+     "default": true,
+     "versions": [
+      "me.pokeraid@0.48.9"
+     ]
+    },
+    {
+     "name": "Disable Analytics",
+     "description": "Disables Firebase Analytics, Crashlytics, Performance Monitoring, and Advertising ID collection while preserving app functionality.",
+     "default": true,
+     "versions": [
+      "me.pokeraid@0.48.9"
+     ]
+    },
+    {
+     "name": "Hide News Banners",
+     "description": "Hides PokeRaid announcement carousels without breaking Data Binding.",
+     "default": true,
+     "versions": [
+      "me.pokeraid@0.48.9"
+     ]
+    },
+    {
+     "name": "Material You Theme",
+     "description": "Uses Android 12+ wallpaper-derived Material You colors throughout PokeRaid while preserving semantic status and raid-type colors.",
+     "default": true,
+     "versions": [
+      "me.pokeraid@0.48.9"
+     ]
+    },
+    {
+     "name": "Quick Join Button",
+     "description": "Adds an optimistic JOIN button to room cards using PokeRaid's stock authenticated join request.",
+     "default": true,
+     "versions": [
+      "me.pokeraid@0.48.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "package": "io.github.artcraftandroid.lightcraft",
+ "name": "LightCraft",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Custom branding",
+     "description": "Renames LightCraft to Adobe Lightroom and gives it the Adobe Lightroom launcher icon. Choose another name or LightCraft's original icon.",
+     "default": true,
+     "options": [
+      {
+       "key": "customName",
+       "title": "App name",
+       "description": "Name shown in the launcher and Android app information. Leave empty to keep LightCraft.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Adobe Lightroom",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Launcher icon applied when patching.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "lightroom",
+       "values": {
+        "Original LightCraft": "original",
+        "Adobe Lightroom (default)": "lightroom"
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

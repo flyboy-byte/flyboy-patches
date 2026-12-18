@@ -1,0 +1,28 @@
+{
+ "package": "com.urbandroid.lux",
+ "name": "Twilight",
+ "bundles": [
+  {
+   "repo": "sircoderin/morphe-patches",
+   "url": "https://github.com/sircoderin/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-17",
+   "author": "sircoderin",
+   "description": "Morphe patches by sircoderin (Kvaesitso search overlay tweaks, more to come)",
+   "changelogUrl": "https://raw.githubusercontent.com/sircoderin/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sircoderin/morphe-patches",
+   "patches": [
+    {
+     "name": "Untint screenshots",
+     "description": "Removes Twilight's screen tint from screenshots taken with the system shortcut (power + volume). Needs \"All files access\" granted to Twilight.",
+     "default": true,
+     "versions": [
+      "com.urbandroid.lux@15.4",
+      "com.urbandroid.lux@14.32",
+      "com.urbandroid.lux@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

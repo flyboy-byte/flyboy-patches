@@ -1,0 +1,34 @@
+{
+ "package": "br.com.lardev.android.rastreiocorreios",
+ "name": "Rastreio Correios (Lardev)",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes the banner ad and stops the ad service from starting at boot. Requires \"Unlock premium\".",
+     "default": true,
+     "versions": [
+      "br.com.lardev.android.rastreiocorreios@3.0.1"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Marks the app as the PRO build: removes the banner and hides the PRO offer. Also hides the postal-code (CEP) and shipping options, whose screens are missing from this build.",
+     "default": true,
+     "versions": [
+      "br.com.lardev.android.rastreiocorreios@3.0.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

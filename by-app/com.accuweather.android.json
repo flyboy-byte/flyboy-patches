@@ -1,0 +1,65 @@
+{
+ "package": "com.accuweather.android",
+ "name": "AccuWeather",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium+",
+     "description": "Unlocks AccuWeather's Premium+ subscription tier without a Play Store purchase. Enables the full 15-day and hourly forecast detail, MinuteCast extended precision, air quality and health indexes, real-feel temperature, severe weather notifications, and widget customisation.",
+     "default": true,
+     "versions": [
+      "com.accuweather.android@21.1.15-3-rc"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "NotknownnA/KnownnPatches",
+   "url": "https://github.com/NotknownnA/KnownnPatches",
+   "stars": 2,
+   "updated": "2026-12-11",
+   "author": "NotknownnA",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/NotknownnA/KnownnPatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=NotknownnA/KnownnPatches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes ads.",
+     "default": true,
+     "versions": [
+      "com.accuweather.android@21.2.2-1-rc",
+      "com.accuweather.android@21.2.1-1-rc"
+     ]
+    },
+    {
+     "name": "Enable Premium+",
+     "description": "Enables the Premium+ features locally.",
+     "default": true,
+     "versions": [
+      "com.accuweather.android@21.2.2-1-rc",
+      "com.accuweather.android@21.2.1-1-rc"
+     ]
+    },
+    {
+     "name": "Reduce telemetry",
+     "description": "Reduces analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.accuweather.android@21.2.2-1-rc",
+      "com.accuweather.android@21.2.1-1-rc"
+     ]
+    }
+   ]
+  }
+ ]
+}

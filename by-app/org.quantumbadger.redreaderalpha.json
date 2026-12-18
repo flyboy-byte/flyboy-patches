@@ -1,0 +1,36 @@
+{
+ "package": "org.quantumbadger.redreaderalpha",
+ "name": "RedReader Alpha",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Filter posts",
+     "description": "Filters posts by title keyword, subreddit name or post flair, with regular expression support.",
+     "default": true,
+     "versions": [
+      "org.quantumbadger.redreader@1.27",
+      "org.quantumbadger.redreaderalpha@Alpha 375"
+     ]
+    },
+    {
+     "name": "Fix login",
+     "description": "Enables Reddit login without entering a client ID.",
+     "default": true,
+     "versions": [
+      "org.quantumbadger.redreader@1.27",
+      "org.quantumbadger.redreaderalpha@Alpha 375"
+     ]
+    }
+   ]
+  }
+ ]
+}

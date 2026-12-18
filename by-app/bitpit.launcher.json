@@ -1,0 +1,255 @@
+{
+ "package": "bitpit.launcher",
+ "name": "Niagara Launcher",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "bitpit.launcher@1.16.40"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Niagara Pro and skips the 7-day trial prompt.",
+     "default": true,
+     "versions": [
+      "bitpit.launcher@1.16.40"
+     ]
+    },
+    {
+     "name": "Fix home screen numbers tile",
+     "description": "Hides the Channels diagnostic tip that shows up as a tile of giant numbers.",
+     "default": true,
+     "versions": [
+      "bitpit.launcher@1.16.40"
+     ]
+    },
+    {
+     "name": "Raise widget stack limit",
+     "description": "Allows up to 20 widgets in the widget stack.",
+     "versions": [
+      "bitpit.launcher@1.16.40"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-15",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Enable Niagara Pro",
+     "description": "Unlocks Pro",
+     "default": true,
+     "versions": [
+      "bitpit.launcher@1.16.7",
+      "bitpit.launcher@1.16.15"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Niagara Pro",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "bitpit.launcher@1.16.31"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "d0nj/morphe-patches",
+   "url": "https://github.com/d0nj/morphe-patches",
+   "stars": 20,
+   "updated": "2026-12-15",
+   "author": "d0nj",
+   "description": "my personal morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/d0nj/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=d0nj/morphe-patches",
+   "patches": [
+    {
+     "name": "Custom weather provider",
+     "description": "Serves the at-a-glance weather tile without a Niagara account, using Open-Meteo, MET Norway or Breezy Weather. Breezy Weather needs version 6.1.0 or newer with at least one location, and Niagara must be granted the \"Read Breezy Weather data\" permission from Niagara's app info → Permissions screen. Niagara uses the nearest saved Breezy Weather location to your selection. If none is nearby, it uses Breezy Weather’s current location when available.",
+     "default": true,
+     "options": [
+      {
+       "key": "weatherProvider",
+       "title": "Weather provider",
+       "description": "Source for the at-a-glance tile's forecast. Open-Meteo and MET Norway work out of the box. Breezy Weather reads your installed Breezy Weather app (6.1.0+, at least one location) — grant Niagara the Breezy Weather read permission from Niagara's app info → Permissions.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "open-meteo",
+       "values": {
+        "Open-Meteo": "open-meteo",
+        "MET Norway": "met-norway",
+        "Breezy Weather": "breezy-weather"
+       }
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Fix home screen numbers tile",
+     "description": "Hides the Channels diagnostic tip that shows up as a tile of giant numbers.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Open Breezy Weather",
+     "description": "Opens Breezy Weather instead of OpenWeather when long-pressing the hourly weather strip. Breezy Weather must be installed.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove analytics",
+     "description": "Stops usage reports, retention events and analytics sessions.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Pro features and skips the trial prompt. Account sync and Stripe checkout still need a real purchase.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "HaiGH-Space/morphe-patches",
+   "url": "https://github.com/HaiGH-Space/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-17",
+   "author": "HaiGH-Space",
+   "description": "Custom patches for apps. Have an app you want patched? Open an issue! If you find these patches useful, consider giving the repo a star ⭐.",
+   "changelogUrl": "https://raw.githubusercontent.com/HaiGH-Space/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HaiGH-Space/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Niagara Launcher Pro features and premium options by forcing JWT session Pro claims to active.",
+     "default": true,
+     "versions": [
+      "bitpit.launcher@1.16.41"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Mlkem/Morphe",
+   "url": "https://github.com/Mlkem/Morphe",
+   "stars": 5,
+   "updated": "2026-12-16",
+   "author": "Mlkem",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Mlkem/Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mlkem/Morphe",
+   "patches": [
+    {
+     "name": "Automatic app folders",
+     "description": "Automatically sorts newly installed apps into native Niagara folders in Favorites, then hides their separate app-list icons after saving. Ten local categories with live switches in Settings > Productivity > Auto folders. Includes sort-existing and restore controls. Unknown apps go to Other Apps. Preserves pinned favorites, manually hidden apps and other profiles. Niagara 1.16.37 through 1.16.41; phone testing pending.",
+     "versions": [
+      "bitpit.launcher@1.16.41 (experimental)",
+      "bitpit.launcher@1.16.40 (experimental)",
+      "bitpit.launcher@1.16.39 (experimental)",
+      "bitpit.launcher@1.16.38 (experimental)",
+      "bitpit.launcher@1.16.37 (experimental)"
+     ]
+    },
+    {
+     "name": "Enable Niagara Pro",
+     "description": "Enables local Pro features in Niagara Launcher 1.16.37. Works independently of Automatic app folders. Online services still require their normal account authorization. Phone testing pending.",
+     "versions": [
+      "bitpit.launcher@1.16.37 (experimental)"
+     ]
+    },
+    {
+     "name": "Restore Niagara Pro membership",
+     "description": "Adds Restore Niagara Pro to Android’s Share menu for membership email links. Niagara verifies the original purchase. Supports Niagara 1.16.41 (1647 and 1648), 1.16.40 (1646), 1.16.39 (1645) or 1.16.38 (1644).",
+     "versions": [
+      "bitpit.launcher@1.16.41 (experimental)",
+      "bitpit.launcher@1.16.40 (experimental)",
+      "bitpit.launcher@1.16.39 (experimental)",
+      "bitpit.launcher@1.16.38 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "theodotdot/niagara-left-patches",
+   "url": "https://github.com/theodotdot/niagara-left-patches",
+   "stars": 2,
+   "updated": "2026-11-12",
+   "author": "theodotdot",
+   "description": "Morphe patch: moves the Niagara Button to the left edge",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=theodotdot/niagara-left-patches",
+   "patches": [
+    {
+     "name": "Niagara Button on the left",
+     "description": "Anchors the Niagara Button to the left edge of the home screen instead of the right edge.",
+     "default": true,
+     "versions": [
+      "bitpit.launcher@1.16.36",
+      "bitpit.launcher@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rokuOP/personal-niagara-weather",
+   "url": "https://gitlab.com/rokuOP/personal-niagara-weather",
+   "stars": 0,
+   "updated": "2026-10-31",
+   "author": "rokuOP",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/rokuOP/personal-niagara-weather/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=rokuOP/personal-niagara-weather",
+   "patches": [
+    {
+     "name": "Install alongside Niagara",
+     "description": "Give the patched app a separate name and package. Keep the original installation and its settings.",
+     "versions": [
+      "bitpit.launcher@1.16.28"
+     ]
+    },
+    {
+     "name": "Personal OpenWeather",
+     "description": "Use your own API key in Niagara's weather display, with modern private key settings. Supports 1.16.28 / 1634.",
+     "default": true,
+     "versions": [
+      "bitpit.launcher@1.16.28"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "package": "com.sankakucomplex.channel.black",
+ "name": "Sankaku App",
+ "bundles": [
+  {
+   "repo": "HellveticaStandard/HellveticaPatches",
+   "url": "https://github.com/HellveticaStandard/HellveticaPatches",
+   "stars": 15,
+   "updated": "2026-12-09",
+   "author": "HellveticaStandard",
+   "description": "I'm as normal as they come and this is a contest of freaks! What do you want me to do, shoot my slingshot at him? ",
+   "changelogUrl": "https://raw.githubusercontent.com/HellveticaStandard/HellveticaPatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HellveticaStandard/HellveticaPatches",
+   "patches": [
+    {
+     "name": "Disable Infinite Upgrade Popup",
+     "description": "Disables the \"Want unlimited access? Get Sankaku Infinite!\" upsell popup that periodically appears while browsing the app.",
+     "default": true,
+     "versions": [
+      "com.sankakucomplex.channel.black@4.23",
+      "com.sankakucomplex.channel.black@4.24",
+      "com.sankakucomplex.channel.black@4.25",
+      "com.sankakucomplex.channel.black@4.26",
+      "com.sankakucomplex.channel.black@4.28",
+      "com.sankakucomplex.channel.black@4.29",
+      "com.sankakucomplex.channel.black@4.30"
+     ]
+    },
+    {
+     "name": "Hide Trending Tags Section",
+     "description": "Hides the \"Trending tags\" carousel section from the browse feed.",
+     "default": true,
+     "versions": [
+      "com.sankakucomplex.channel.black@4.23",
+      "com.sankakucomplex.channel.black@4.24",
+      "com.sankakucomplex.channel.black@4.25",
+      "com.sankakucomplex.channel.black@4.26",
+      "com.sankakucomplex.channel.black@4.28",
+      "com.sankakucomplex.channel.black@4.29",
+      "com.sankakucomplex.channel.black@4.30"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sabopura/sabopura-morphe-patches",
+   "url": "https://github.com/sabopura/sabopura-morphe-patches",
+   "stars": 8,
+   "updated": "2026-11-28",
+   "author": "sabopura",
+   "description": "Patches for use with Morphe: danmaku comments for YouTube and Twitch, Twitch chat and player enhancements, and cleanup for Reddit, SmartNews, Pinterest, pixiv, Google News and Sankaku.",
+   "changelogUrl": "https://raw.githubusercontent.com/sabopura/sabopura-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabopura/sabopura-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Infinite Upgrade Popup",
+     "description": "Disables the \"Want unlimited access? Get Sankaku Infinite!\" upsell popup that periodically appears while browsing the app.",
+     "default": true,
+     "versions": [
+      "com.sankakucomplex.channel.black@4.29",
+      "com.sankakucomplex.channel.black@4.28"
+     ]
+    },
+    {
+     "name": "Disable OTA bundle updates",
+     "description": "Always runs the JavaScript bundle shipped in the APK and stops HotUpdater from checking for updates, so over-the-air bundles cannot undo the other patches.",
+     "default": true,
+     "versions": [
+      "com.sankakucomplex.channel.black@4.29",
+      "com.sankakucomplex.channel.black@4.28"
+     ]
+    }
+   ]
+  }
+ ]
+}

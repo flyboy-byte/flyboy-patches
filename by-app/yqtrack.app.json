@@ -1,0 +1,34 @@
+{
+ "package": "yqtrack.app",
+ "name": "17TRACK",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads and tracking",
+     "description": "Blocks all ads, hides the Deals tab and promos, and disables analytics, crash reporting, and advertising ID access.",
+     "default": true,
+     "versions": [
+      "yqtrack.app@3.1.6988"
+     ]
+    },
+    {
+     "name": "Fix Firebase after re-signing",
+     "description": "Restores the original certificate SHA-1 so Firebase Auth (Google login) and push notifications keep working after the APK is re-signed.",
+     "default": true,
+     "versions": [
+      "yqtrack.app@3.1.6988"
+     ]
+    }
+   ]
+  }
+ ]
+}

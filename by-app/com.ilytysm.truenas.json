@@ -1,0 +1,42 @@
+{
+ "package": "com.ilytysm.truenas",
+ "name": "TrueNAS Companion",
+ "bundles": [
+  {
+   "repo": "Nachtalb/morphe-patches",
+   "url": "https://github.com/Nachtalb/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-12",
+   "author": "Nachtalb",
+   "description": "Nick's Morphe patches for various apps",
+   "changelogUrl": "https://raw.githubusercontent.com/Nachtalb/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Nachtalb/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Play license check",
+     "description": "Removes the Google Play license check, which blocks the app with a \"Get this app from Play\" screen when the patched app is not installed by the Play Store.",
+     "default": true,
+     "versions": [
+      "com.ilytysm.truenas@1.0"
+     ]
+    },
+    {
+     "name": "Disable backup",
+     "description": "Keeps the app data, including the saved API key, out of cloud backups, device-to-device transfers and adb backups.",
+     "default": true,
+     "versions": [
+      "com.ilytysm.truenas@1.0"
+     ]
+    },
+    {
+     "name": "Encrypt API key",
+     "description": "Stores the TrueNAS API key encrypted with an Android Keystore key instead of as plain text. A key that is already saved is encrypted on the next start.",
+     "default": true,
+     "versions": [
+      "com.ilytysm.truenas@1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

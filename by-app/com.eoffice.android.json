@@ -1,0 +1,34 @@
+{
+ "package": "com.eoffice.android",
+ "name": "NOS Teletekst",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Prevents NOS/NPO analytics initialization, audience events, queued measurement uploads and tracking identifier creation. Uses the app's native empty tracker while preserving content, favourites, sharing and refresh.",
+     "default": true,
+     "versions": [
+      "com.eoffice.android@2.8.10"
+     ]
+    },
+    {
+     "name": "Hide promotions",
+     "description": "Stops the recurring NOS-app promotion on the scoreboard page. Preserves Teletekst pages, favourites, sharing and refresh.",
+     "default": true,
+     "versions": [
+      "com.eoffice.android@2.8.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "package": "io.unorderly.structured",
+ "name": "Structured",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable license check",
+     "description": "Disables the Play Store license check so the app starts.",
+     "default": true,
+     "versions": [
+      "io.unorderly.structured@4.1.1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "io.unorderly.structured@4.1.1"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Structured Pro.",
+     "default": true,
+     "versions": [
+      "io.unorderly.structured@4.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Stops the app checking its Play Store licence, so the patched app can open. It does not unlock premium by itself.",
+     "default": true,
+     "versions": [
+      "io.unorderly.structured@4.1.0"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops the app sending usage reports: the Sentry auto-start providers, the Firebase measurement services and the background upload services are turned off in the app's settings file. Planning, reminders, widgets and all other features still work.",
+     "default": true,
+     "versions": [
+      "io.unorderly.structured@4.1.0"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Structured Pro: repeating tasks, Structured AI planning and the extra notification and customisation options. The parts that run on Structured's own servers (account sync and the AI service itself) still need their servers; everything stored and checked in the app is unlocked. No account or purchase is created.",
+     "default": true,
+     "versions": [
+      "io.unorderly.structured@4.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

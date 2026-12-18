@@ -1,0 +1,78 @@
+{
+ "package": "com.sbs.diet",
+ "name": "MacroFactor",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Premium (ROOT)",
+     "description": "Enables app features locked behind the subscription paywall. Requirements: root mount",
+     "default": true,
+     "versions": [
+      "com.sbs.diet@5.7.9",
+      "com.sbs.train@1.2.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-17",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Stub App Check tokens",
+     "description": "Makes Firebase App Check's Play Integrity token fetch succeed with a throwaway token, so the app no longer reports \"Device integrity can't be verified\". The server still rejects the token, so AI features keep failing there. Client-side check only.",
+     "versions": [
+      "com.sbs.diet@5.8.13",
+      "com.sbs.train@1.5.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium (Root)",
+     "description": "Unlocks all premium features. Requires root: the patched build must be mounted over the genuine Play-signed install — a re-signed sideload will not work.",
+     "default": true,
+     "versions": [
+      "com.sbs.diet@5.8.11",
+      "com.sbs.diet@5.8.13"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Parideboy/macrofactor-patches",
+   "url": "https://github.com/Parideboy/macrofactor-patches",
+   "stars": 4,
+   "updated": "2026-12-17",
+   "author": "Parideboy",
+   "description": "Morphe patch bundle: Tovo Pro unlock with device-computed Statistiche, MacroFactor, MacroFactor Workouts, Hevy, Targapp",
+   "changelogUrl": "https://raw.githubusercontent.com/Parideboy/macrofactor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Parideboy/macrofactor-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium (Root)",
+     "description": "Unlocks all premium features. Requires root: the patched build must be mounted over the genuine Play-signed install — a re-signed sideload will not work.",
+     "default": true,
+     "versions": [
+      "com.sbs.diet@5.8.11",
+      "com.sbs.diet@5.8.13",
+      "com.sbs.train@1.4.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

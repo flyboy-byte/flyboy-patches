@@ -1,0 +1,54 @@
+{
+ "package": "com.hinnka.mycamera",
+ "name": "Photon Camera",
+ "bundles": [
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-15",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Photon Camera Pro",
+     "default": true,
+     "versions": [
+      "com.hinnka.mycamera@1.26.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "danieleavolio/lovaion-patches",
+   "url": "https://github.com/danieleavolio/lovaion-patches",
+   "stars": 5,
+   "updated": "2026-11-06",
+   "author": "danieleavolio",
+   "description": "Morphe patches for Cinemaniac and Column",
+   "changelogUrl": "https://raw.githubusercontent.com/danieleavolio/lovaion-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=danieleavolio/lovaion-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables the PairIP license check so a re-signed build of Photon Camera starts instead of being refused. Required by every other patch.",
+     "default": true,
+     "versions": [
+      "com.hinnka.mycamera@1.28.3.1"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Forces the premium entitlement to always resolve as active, unlocking the VIP LUT packs, the AI photo review and the LUT Creator, with or without a Play purchase and with or without a network connection.",
+     "default": true,
+     "versions": [
+      "com.hinnka.mycamera@1.28.3.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "package": "com.patreon.android",
+ "name": "Patreon",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Quips and autoplay",
+     "description": "Removes Quip cards and the Quip button, and stops feed videos from autoplaying or preloading.",
+     "default": true,
+     "versions": [
+      "com.patreon.android@126.48.0.15",
+      "com.patreon.android@126.49.0.14"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Disables Amplitude, AppsFlyer, Sentry, Sift and Mux data collection.",
+     "default": true,
+     "versions": [
+      "com.patreon.android@126.48.0.15",
+      "com.patreon.android@126.49.0.14"
+     ]
+    },
+    {
+     "name": "Hide Home tab",
+     "description": "Removes the Home tab and starts on Memberships. Accounts without memberships keep the tab.",
+     "default": true,
+     "versions": [
+      "com.patreon.android@126.48.0.15",
+      "com.patreon.android@126.49.0.14"
+     ]
+    },
+    {
+     "name": "Hide navigation buttons",
+     "description": "Removes chosen tabs from the bottom bar.",
+     "options": [
+      {
+       "key": "hideFeed",
+       "title": "Hide Feed",
+       "description": "Removes Feed from the bottom bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideLibrary",
+       "title": "Hide Library",
+       "description": "Removes Library from the bottom bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideQuip",
+       "title": "Hide Quip",
+       "description": "Removes Quip from the bottom bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCommunity",
+       "title": "Hide Community",
+       "description": "Removes Community from the bottom bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideNotifications",
+       "title": "Hide Notifications",
+       "description": "Removes Notifications from the bottom bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.patreon.android@126.48.0.15",
+      "com.patreon.android@126.49.0.14"
+     ]
+    },
+    {
+     "name": "Hide recommended creators",
+     "description": "Limits Home and the posts under a post to creators you're a member of.",
+     "default": true,
+     "versions": [
+      "com.patreon.android@126.48.0.15",
+      "com.patreon.android@126.49.0.14"
+     ]
+    },
+    {
+     "name": "Hide search suggestions",
+     "description": "Removes suggested creators and topics from Explore.",
+     "default": true,
+     "versions": [
+      "com.patreon.android@126.48.0.15",
+      "com.patreon.android@126.49.0.14"
+     ]
+    },
+    {
+     "name": "Hide upgrade promotions",
+     "description": "Removes upgrade, rejoin and gift banners, upsell sheets, social proof and the in-feed survey.",
+     "default": true,
+     "versions": [
+      "com.patreon.android@126.48.0.15",
+      "com.patreon.android@126.49.0.14"
+     ]
+    },
+    {
+     "name": "Remove app prompts",
+     "description": "Removes the rating prompt and the in-app update prompt.",
+     "default": true,
+     "versions": [
+      "com.patreon.android@126.48.0.15",
+      "com.patreon.android@126.49.0.14"
+     ]
+    }
+   ]
+  }
+ ]
+}

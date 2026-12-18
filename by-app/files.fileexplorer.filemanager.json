@@ -1,0 +1,42 @@
+{
+ "package": "files.fileexplorer.filemanager",
+ "name": "File Manager - XFolder",
+ "bundles": [
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 9,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Change Cleaner & Media Tab Defaults",
+     "description": "Changes first-run defaults: hides the Image, Video, Audio and Cleaner tabs, and shows hidden files by default. Only affects users who have never changed the setting themselves - the preference override still takes priority.",
+     "default": true,
+     "versions": [
+      "files.fileexplorer.filemanager@1.5.5.7"
+     ]
+    },
+    {
+     "name": "Disable Rate Us Dialog",
+     "description": "Prevents the in-app rate-us dialog from ever being shown.",
+     "default": true,
+     "versions": [
+      "files.fileexplorer.filemanager@1.5.5.7"
+     ]
+    },
+    {
+     "name": "Unlock Pro & Skip Splash Screen",
+     "description": "Forces the ad-removed/Pro check to always return true, and renames the launcher activity from SplashActivity to MainActivity so the splash screen is skipped.",
+     "default": true,
+     "versions": [
+      "files.fileexplorer.filemanager@1.5.5.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

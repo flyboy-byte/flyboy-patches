@@ -1,0 +1,26 @@
+{
+ "package": "com.foxdebug.acode",
+ "name": "Acode",
+ "bundles": [
+  {
+   "repo": "ZevroGD/ZevroPatches",
+   "url": "https://github.com/ZevroGD/ZevroPatches",
+   "stars": 2,
+   "updated": "2026-12-07",
+   "author": "ZevroGD",
+   "description": "Morphe patches for Android apps, focused on customization and quality-of-life improvements.",
+   "changelogUrl": "https://raw.githubusercontent.com/ZevroGD/ZevroPatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ZevroGD/ZevroPatches",
+   "patches": [
+    {
+     "name": "Acode storage improvements",
+     "description": "Adds all-files access permission, opens Android's access settings when permission is missing, and enables recursive deletion of non-empty folders.",
+     "default": true,
+     "versions": [
+      "com.foxdebug.acode@1.13.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

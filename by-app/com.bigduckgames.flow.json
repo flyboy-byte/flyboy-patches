@@ -1,0 +1,72 @@
+{
+ "package": "com.bigduckgames.flow",
+ "name": "Flow Free",
+ "bundles": [
+  {
+   "repo": "ihatenodejs/aidans-patches",
+   "url": "https://github.com/ihatenodejs/aidans-patches",
+   "stars": 16,
+   "updated": "2026-11-25",
+   "author": "ihatenodejs",
+   "description": "My Morphe patches and APK decompilation suite",
+   "changelogUrl": "https://raw.githubusercontent.com/ihatenodejs/aidans-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ihatenodejs/aidans-patches",
+   "patches": [
+    {
+     "name": "Remove Ads",
+     "description": "Blocks banner, interstitial, and rewarded video ads, prevents the AppLovin MAX, Google Mobile Ads, Amazon, Facebook Audience Network, Vungle, BidMachine, and Mintegral advertising runtimes from initializing, and hides the in-app Remove Ads purchase prompts.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.bigduckgames.flow@6.0"
+     ]
+    },
+    {
+     "name": "Remove Google Play",
+     "description": "Disables Google Play Games sign-in, cloud-sync prompts, achievements, review requests, and Play Store update and cross-promo launches.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.bigduckgames.flow@6.0"
+     ]
+    },
+    {
+     "name": "Remove Tracking",
+     "description": "Disables Firebase Analytics and Crashlytics collection and neutralizes Flow Free's event, user-property, and crash-reporting bridges.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.bigduckgames.flow@6.0"
+     ]
+    },
+    {
+     "name": "Unlimited Hints",
+     "description": "Makes the hint balance display 999 and allows hints to be used without consuming hints or watching rewarded videos.",
+     "default": true,
+     "category": "Features",
+     "versions": [
+      "com.bigduckgames.flow@6.0"
+     ]
+    },
+    {
+     "name": "Unlock All Levels",
+     "description": "Unlocks every level pack and every level, including premium and individually purchased packs, without changing saved progress or purchase state.",
+     "default": true,
+     "category": "Features",
+     "versions": [
+      "com.bigduckgames.flow@6.0"
+     ]
+    },
+    {
+     "name": "Unlock All Themes",
+     "description": "Unlocks every premium theme and the Complete Package theme bundle in the store without changing saved progress or purchase state.",
+     "default": true,
+     "category": "Customization",
+     "versions": [
+      "com.bigduckgames.flow@6.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

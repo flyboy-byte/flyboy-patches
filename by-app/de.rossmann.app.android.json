@@ -1,0 +1,46 @@
+{
+ "package": "de.rossmann.app.android",
+ "name": "Rossmann",
+ "bundles": [
+  {
+   "repo": "deconta/deconta-patches",
+   "url": "https://github.com/deconta/deconta-patches",
+   "stars": 3,
+   "updated": "2026-11-24",
+   "author": "deconta",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/deconta/deconta-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=deconta/deconta-patches",
+   "patches": [
+    {
+     "name": "Auto claim coupons",
+     "description": "Aktiviert automatisch alle verfuegbaren Coupons beim Laden der Coupon-Liste.",
+     "default": true,
+     "versions": [
+      "de.rossmann.app.android@5.11.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "gogamid/morphed",
+   "url": "https://github.com/gogamid/morphed",
+   "stars": 1,
+   "updated": "2026-11-28",
+   "author": "gogamid",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/gogamid/morphed/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=gogamid/morphed",
+   "patches": [
+    {
+     "name": "Auto claim coupons",
+     "description": "Activates eligible coupons as they load, including in the Coupons tab, and notifies you when Rossmann confirms activation.",
+     "default": true,
+     "versions": [
+      "de.rossmann.app.android@5.11.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

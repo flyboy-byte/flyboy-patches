@@ -1,0 +1,146 @@
+{
+ "package": "com.sidelineswap.android",
+ "name": "SidelineSwap",
+ "bundles": [
+  {
+   "repo": "ihatenodejs/aidans-patches",
+   "url": "https://github.com/ihatenodejs/aidans-patches",
+   "stars": 16,
+   "updated": "2026-11-25",
+   "author": "ihatenodejs",
+   "description": "My Morphe patches and APK decompilation suite",
+   "changelogUrl": "https://raw.githubusercontent.com/ihatenodejs/aidans-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ihatenodejs/aidans-patches",
+   "patches": [
+    {
+     "name": "AMOLED Theme",
+     "description": "Applies a pure-black AMOLED palette to SidelineSwap's Compose theme: black surfaces and container tokens, readable light text and icons, a black launch window, light system-bar icons, and force-dark embedded WebViews.",
+     "category": "Customization",
+     "versions": [
+      "com.sidelineswap.android@2.3.2"
+     ]
+    },
+    {
+     "name": "Block Tracking and Telemetry",
+     "description": "Neutralizes first-party analytics (SidelineSwap backend), behavioral tracking (Amplitude, Firebase Analytics, Iterable), diagnostic telemetry (Firebase Crashlytics), payment gateway telemetry (Braintree FPTI), Google Play Install Referrer, and zeros the Google Play Advertising ID (AAID).",
+     "default": true,
+     "category": "Privacy",
+     "options": [
+      {
+       "key": "disableFirstParty",
+       "title": "Disable First-Party Analytics",
+       "description": "Neutralizes SidelineSwap's first-party HTTP event client. The fan-out multiplexer stays intact so the remaining clients stay independently controllable.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableAmplitude",
+       "title": "Disable Amplitude Analytics",
+       "description": "Neutralizes the Amplitude client wrapper's event, identification, and reset entry points.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableFirebase",
+       "title": "Disable Firebase & GMS Analytics",
+       "description": "Neutralizes the Google Play Services measurement event entry point and removes background AppMeasurement services and sessions.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableCrashlytics",
+       "title": "Disable Crashlytics & Diagnostic Logging",
+       "description": "Neutralizes the Crashlytics user-id wrapper and stops the crash handler from recording exceptions, while the default handler still terminates crashed processes.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableIterable",
+       "title": "Disable Iterable Telemetry",
+       "description": "Neutralizes the Iterable client wrapper and SDK identity/FCM registration entry points, and removes Iterable push services and receivers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableBraintreeTelemetry",
+       "title": "Disable Braintree Gateway Telemetry",
+       "description": "Stubs Braintree FPTI background upload and database workers with immediate success.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "zeroAdvertisingId",
+       "title": "Zero Google Play Advertising ID",
+       "description": "Spoofs the Google Play AdvertisingIdClient entry points to return an all-zero UUID and forces limit-ad-tracking to true.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableInstallReferrer",
+       "title": "Disable Install Referrer Tracking",
+       "description": "Neutralizes the Google Play Services install-referrer reporter.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sidelineswap.android@2.3.2"
+     ]
+    },
+    {
+     "name": "Change Brand Color",
+     "description": "Customizes the primary brand accent color across SidelineSwap buttons, navigation highlights, badges, and accents.",
+     "category": "Customization",
+     "options": [
+      {
+       "key": "primaryColor",
+       "title": "Primary Brand Color",
+       "description": "Hex color string (e.g. #1E88E5 for Material Blue, #9C27B0 for Purple, #FF5722 for Orange, #000000 for Monochrome).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#1E88E5",
+       "values": null
+      },
+      {
+       "key": "primaryDarkColor",
+       "title": "Primary Dark Color",
+       "description": "Hex color string for the secondary accent and dark accents (defaults to #1565C0).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#1565C0",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sidelineswap.android@2.3.2"
+     ]
+    },
+    {
+     "name": "Remove Invite Friends",
+     "description": "Removes the Invite Friends entry from the Account screen and blocks direct and deep-link navigation to the referral screen.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.sidelineswap.android@2.3.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

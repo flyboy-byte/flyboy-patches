@@ -1,0 +1,27 @@
+{
+ "package": "com.mycompany.app.soulbrowser",
+ "name": "Soul Browser",
+ "bundles": [
+  {
+   "repo": "AWTMODS/AWT-Morphe",
+   "url": "https://github.com/AWTMODS/AWT-Morphe",
+   "stars": 5,
+   "updated": "2026-12-06",
+   "author": "AWTMODS",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/AWTMODS/AWT-Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AWTMODS/AWT-Morphe",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Forces the PayHelper initialization to state 2 (Premium/Unlocked).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.mycompany.app.soulbrowser@1.4.86"
+     ]
+    }
+   ]
+  }
+ ]
+}

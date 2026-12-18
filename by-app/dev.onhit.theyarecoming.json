@@ -1,0 +1,66 @@
+{
+ "package": "dev.onhit.theyarecoming",
+ "name": "They Are Coming",
+ "bundles": [
+  {
+   "repo": "REP-Julian/Morphe-Patches",
+   "url": "https://github.com/REP-Julian/Morphe-Patches",
+   "stars": 4,
+   "updated": "2026-12-15",
+   "author": "REP-Julian",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/REP-Julian/Morphe-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=REP-Julian/Morphe-Patches",
+   "patches": [
+    {
+     "name": "They Are Coming | Day Adder (Experimental)",
+     "description": "Experimental (bannable on leaderboards): adds a configurable number of days (1-9999) when finishing the shop in CampaignShop.Finish.",
+     "options": [
+      {
+       "key": "daysToAdd",
+       "title": "Days to Add",
+       "description": "Number of days added per completed shop (1 - 9999).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 1,
+       "values": null
+      }
+     ],
+     "versions": [
+      "dev.onhit.theyarecoming@1.30.1"
+     ]
+    },
+    {
+     "name": "They Are Coming | Force Unlock Campaign Shop (Experimental)",
+     "description": "Experimental: unlocks day-locked (buyableAfterDay / unbuyableAfterDay), prerequisite-locked (requireItem), and gold-locked items in CampaignShop.Start.",
+     "versions": [
+      "dev.onhit.theyarecoming@1.30.1"
+     ]
+    },
+    {
+     "name": "They Are Coming | Free Campaign Shop",
+     "description": "Bypasses CampaignModel.balance checks and skips subtracting balance when buying non-gold items in CampaignShop.Choose.",
+     "default": true,
+     "versions": [
+      "dev.onhit.theyarecoming@1.30.1"
+     ]
+    },
+    {
+     "name": "They Are Coming | Free Gold Shop (Experimental)",
+     "description": "Experimental: bypasses PlayerModel.gold checks and skips subtracting gold when buying gold items in CampaignShop.Choose.",
+     "versions": [
+      "dev.onhit.theyarecoming@1.30.1"
+     ]
+    },
+    {
+     "name": "They Are Coming | No Ads & Instant Rewards",
+     "description": "Enables PlayerModel.adFree, disables AdMob/Unity interstitial ads, and auto-grants rewarded ad bonuses without watching ads.",
+     "default": true,
+     "versions": [
+      "dev.onhit.theyarecoming@1.30.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "package": "com.olx.pk",
+ "name": "OLX",
+ "bundles": [
+  {
+   "repo": "totsiaw/proxma-patches",
+   "url": "https://github.com/totsiaw/proxma-patches",
+   "stars": 31,
+   "updated": "2026-12-16",
+   "author": "totsiaw",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/totsiaw/proxma-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=totsiaw/proxma-patches",
+   "patches": [
+    {
+     "name": "Force dark mode",
+     "description": "Forces OLX into dark (night) mode regardless of the system theme, using the app's built-in -night resources via UiModeManager.setApplicationNightMode at startup.",
+     "default": true,
+     "versions": [
+      "com.olx.pk@18.8.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes native feed ads (Google GMA), the full-height ad slot, the \"Buy with Delivery\" promo section (bar, cards and View all), the three item-page banner slots, and the home-screen banner slots from OLX. Pinned to the 18.8.0 build (matches that build's obfuscated feed, item-page and home classes).",
+     "default": true,
+     "versions": [
+      "com.olx.pk@18.8.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

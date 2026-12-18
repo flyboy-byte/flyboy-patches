@@ -1,0 +1,103 @@
+{
+ "package": "org.videolan.vlc",
+ "name": "VLC",
+ "bundles": [
+  {
+   "repo": "sabbirexist/kodex-patches",
+   "url": "https://github.com/sabbirexist/kodex-patches",
+   "stars": 11,
+   "updated": "2026-11-22",
+   "author": "sabbirexist",
+   "description": "Morphe patch bundles maintained by Kodex!",
+   "changelogUrl": "https://raw.githubusercontent.com/sabbirexist/kodex-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabbirexist/kodex-patches",
+   "patches": [
+    {
+     "name": "AMOLED black theme",
+     "description": "Repaints every dark surface — background, cards, dialogs, popups, header and the navigation bar — to true black.",
+     "default": true,
+     "versions": [
+      "org.videolan.vlc@any (experimental)",
+      "org.videolan.vlc@3.7.1"
+     ]
+    },
+    {
+     "name": "Disable audio time-stretch",
+     "description": "Forces time-stretching off for artifact-free playback at 1x speed.",
+     "versions": [
+      "org.videolan.vlc@any (experimental)",
+      "org.videolan.vlc@3.7.1"
+     ]
+    },
+    {
+     "name": "Force AAudio output",
+     "description": "Locks the audio output to AAudio (low latency), overriding the device preference.",
+     "versions": [
+      "org.videolan.vlc@any (experimental)",
+      "org.videolan.vlc@3.7.1"
+     ]
+    },
+    {
+     "name": "Force ReplayGain",
+     "description": "Normalizes loudness across tracks using track mode with peak protection.",
+     "versions": [
+      "org.videolan.vlc@any (experimental)",
+      "org.videolan.vlc@3.7.1"
+     ]
+    },
+    {
+     "name": "Force audio passthrough",
+     "description": "Enables bitstream audio passthrough (digital output) to an external DAC or receiver.",
+     "versions": [
+      "org.videolan.vlc@any (experimental)",
+      "org.videolan.vlc@3.7.1"
+     ]
+    },
+    {
+     "name": "Raise network cache",
+     "description": "Buffers 3 seconds of stream ahead to reduce stalls on flaky networks.",
+     "versions": [
+      "org.videolan.vlc@any (experimental)",
+      "org.videolan.vlc@3.7.1"
+     ]
+    },
+    {
+     "name": "Skip \"What's New\" dialog",
+     "description": "Suppresses the What's New changelog dialog shown after app updates.",
+     "default": true,
+     "versions": [
+      "org.videolan.vlc@any (experimental)",
+      "org.videolan.vlc@3.7.1"
+     ]
+    },
+    {
+     "name": "Unlock experimental features",
+     "description": "Enables every experimental feature flag regardless of its stored value.",
+     "versions": [
+      "org.videolan.vlc@any (experimental)",
+      "org.videolan.vlc@3.7.1"
+     ]
+    },
+    {
+     "name": "Verbose libVLC logging",
+     "description": "Sets libVLC to maximum verbosity (-vvv) for troubleshooting playback.",
+     "versions": [
+      "org.videolan.vlc@any (experimental)",
+      "org.videolan.vlc@3.7.1"
+     ]
+    },
+    {
+     "name": "Seek & gesture controls",
+     "description": "Enables forward/backward skip buttons and Netflix-style double-tap seeking in fullscreen, PiP, and floating popup modes.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "org.videolan.vlc@any (experimental)",
+      "org.videolan.vlc@3.7.1",
+      "org.videolan.vlc@3.7.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

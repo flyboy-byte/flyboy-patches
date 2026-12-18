@@ -1,0 +1,26 @@
+{
+ "package": "com.mi.android.globallauncher",
+ "name": "POCO Launcher",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable non-Xiaomi device compatibility",
+     "description": "Enables rootless POCO Launcher on non-Xiaomi Android 14+ devices with native widgets, badges, hidden apps, gestures, icon/label customization, double-tap to lock, and battery optimization.",
+     "default": true,
+     "versions": [
+      "com.mi.android.globallauncher@RELEASE-7.50.06.2599-10091027"
+     ]
+    }
+   ]
+  }
+ ]
+}

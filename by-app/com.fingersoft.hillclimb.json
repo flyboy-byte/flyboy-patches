@@ -1,0 +1,144 @@
+{
+ "package": "com.fingersoft.hillclimb",
+ "name": "Hill Climb Racing",
+ "bundles": [
+  {
+   "repo": "Zanuaimi/UniPatches",
+   "url": "https://github.com/Zanuaimi/UniPatches",
+   "stars": 110,
+   "updated": "2026-10-28",
+   "author": "Zanuaimi",
+   "description": "UniPatches is a curated collection of universal Morphe patches, combining community-contributed patches, maintained adaptations, enhancements, and original patches.",
+   "changelogUrl": "https://raw.githubusercontent.com/Zanuaimi/UniPatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Zanuaimi/UniPatches",
+   "patches": [
+    {
+     "name": "Hill Climb Racing Example Overlay Addon",
+     "description": "Example-only Hill Climb Racing (com.fingersoft.hillclimb) addon for UniPatches Universal Overlay.\n        Adds six mock-only preview modules: Add Coins, Add Gems, Add Paints, Vehicle Selection, Stage Selection, and Garage Selection.\n\n        Options are disabled by default.\n        \n        Settings and previews are session-only and never change game state or bytecode.",
+     "category": "Hill Climb Racing Example Overlay",
+     "options": [
+      {
+       "key": "hcrDemoAddCoins",
+       "title": "App-specific modules > Add Coins preview",
+       "description": "Expose the mock Add Coins preview module in the shared Universal Overlay.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hcrDemoAddGems",
+       "title": "App-specific modules > Add Gems preview",
+       "description": "Expose the mock Add Gems preview module in the shared Universal Overlay.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hcrDemoAddPaints",
+       "title": "App-specific modules > Add Paints preview",
+       "description": "Expose the mock Add Paints preview module in the shared Universal Overlay.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hcrDemoVehicles",
+       "title": "App-specific modules > Vehicle selection preview",
+       "description": "Expose the mock vehicle selection preview module in the shared Universal Overlay.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hcrDemoStages",
+       "title": "App-specific modules > Stage selection preview",
+       "description": "Expose the mock stage selection preview module in the shared Universal Overlay.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hcrDemoGarage",
+       "title": "App-specific modules > Garage selection preview",
+       "description": "Expose the mock garage selection preview module in the shared Universal Overlay.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Hill Climb Racing Ad Removal",
+     "description": "Removes all ads — banner and pop-up ads never show, and the game treats you as ad-free from the start without any repeat purchase pop-ups.",
+     "default": true,
+     "versions": [
+      "com.fingersoft.hillclimb@1.75.0"
+     ]
+    },
+    {
+     "name": "Hill Climb Racing Free Store",
+     "description": "Everything in the store is free — coins, gems, paints and bundles are added instantly with no Google Play payment.",
+     "default": true,
+     "versions": [
+      "com.fingersoft.hillclimb@1.75.0"
+     ]
+    },
+    {
+     "name": "Hill Climb Racing Instant Rewarded Video Rewards",
+     "description": "Rewarded ads pay out instantly — no video plays; the game gives you the reward as if you had watched the whole ad.",
+     "default": true,
+     "versions": [
+      "com.fingersoft.hillclimb@1.75.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "legendsciber/morphe-patches",
+   "url": "https://github.com/legendsciber/morphe-patches",
+   "stars": 22,
+   "updated": "2026-11-27",
+   "author": "legendsciber",
+   "description": "legendsciber's Patches - Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/legendsciber/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=legendsciber/morphe-patches",
+   "patches": [
+    {
+     "name": "Hill Climb Racing Free Store",
+     "description": "Every store item is granted instantly and free: coins, gems, paints, ad-skips, ad-free and bundles, without launching Google Play billing.",
+     "default": true,
+     "versions": [
+      "com.fingersoft.hillclimb@1.73.3"
+     ]
+    },
+    {
+     "name": "Hill Climb Racing Instant Rewarded Video Rewards",
+     "description": "Rewarded ads pay out instantly: the engine is told a rewarded video is available and receives the started and completed callbacks straight away, so no video plays and every reward is granted offline.",
+     "default": true,
+     "versions": [
+      "com.fingersoft.hillclimb@1.73.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "package": "com.motioncam",
+ "name": "MotionCam Pro Trial",
+ "bundles": [
+  {
+   "repo": "XTapped/morphe-patches",
+   "url": "https://github.com/XTapped/morphe-patches",
+   "stars": 12,
+   "updated": "2026-08-30",
+   "author": "XTapped",
+   "description": "A collection of my patches",
+   "changelogUrl": "https://raw.githubusercontent.com/XTapped/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=XTapped/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Enable unlimited photo exports from captured RAW frames, remove the 5-second video recording limit, enable pro tools, apply patched MotionCam branding, and spoof the installer source as Google Play. Installer source spoofing adapted from Morphe.",
+     "default": true,
+     "versions": [
+      "com.motioncam@5.0.8-trial"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1045 @@
+{
+ "package": "com.google.android.youtube",
+ "name": "YouTube",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Auto-hide navigation bar on car displays",
+     "description": "On a car display, hides the bottom navigation bar after a few seconds, giving its room to the content. Swipe up from the bottom edge to show it again.",
+     "default": true,
+     "options": [
+      {
+       "key": "detection",
+       "title": "Car display detection",
+       "description": "Car displays: Android Auto, DriveDeck and hosts that use the car UI mode, and on Android 15 and later phone mirroring by DriveDeck, Gearslip, graphene-auto or MyCar. Any external display: also other car hosts, but also a TV or a monitor.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "car",
+       "values": {
+        "Car displays": "car",
+        "Any external display": "any"
+       }
+      },
+      {
+       "key": "hideDelay",
+       "title": "Hide after (seconds)",
+       "description": "How long the navigation bar stays after it is shown or touched.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 5,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube@21.30.216"
+     ]
+    },
+    {
+     "name": "Automotive layout on car displays",
+     "description": "Uses the automotive layout on a car display, such as a parked app on Android Auto or DriveDeck, and the original layout on the phone. Works with Morphe's Change form factor: on a car display this patch decides.",
+     "default": true,
+     "options": [
+      {
+       "key": "detection",
+       "title": "Car display detection",
+       "description": "Car displays: Android Auto, DriveDeck and hosts that use the car UI mode, and on Android 15 and later phone mirroring by DriveDeck, Gearslip, graphene-auto or MyCar. Any external display: also other car hosts, but also a TV or a monitor.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "car",
+       "values": {
+        "Car displays": "car",
+        "Any external display": "any"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube@21.30.216"
+     ]
+    },
+    {
+     "name": "Parked app for Android Auto",
+     "description": "Declares YouTube a parked video app, so Android Auto and DriveDeck list it on the car screen by themselves. Android Auto still needs Unknown sources in its developer settings for a patched app.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "Dan1elTheMan1el/Morphe-Patches",
+   "url": "https://github.com/Dan1elTheMan1el/Morphe-Patches",
+   "stars": 9,
+   "updated": "2026-12-15",
+   "author": "Dan1elTheMan1el",
+   "description": "Pokémon GO related and other patches for apps I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/Dan1elTheMan1el/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Dan1elTheMan1el/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Current Frame Media Artwork",
+     "description": "Adds an in-player control that updates the media artwork from the current video frame, including while the screen is off. Long press the button to open the settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube@21.30.216",
+      "com.google.android.youtube@21.20.405"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sabopura/sabopura-morphe-patches",
+   "url": "https://github.com/sabopura/sabopura-morphe-patches",
+   "stars": 8,
+   "updated": "2026-11-28",
+   "author": "sabopura",
+   "description": "Patches for use with Morphe: danmaku comments for YouTube and Twitch, Twitch chat and player enhancements, and cleanup for Reddit, SmartNews, Pinterest, pixiv, Google News and Sankaku.",
+   "changelogUrl": "https://raw.githubusercontent.com/sabopura/sabopura-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabopura/sabopura-morphe-patches",
+   "patches": [
+    {
+     "name": "Ambient light",
+     "description": "Official Morphe Patches now has this as Enhanced Ambient mode (in its Ambient mode patch). Fills the black bars around the video with a soft glow of the picture's colours, like Ambient light for YouTube. Configurable in Settings > Video and audio > Ambient light.",
+     "default": true,
+     "options": [
+      {
+       "key": "ambient_enabled_by_default",
+       "title": "Enabled by default",
+       "description": "Whether the ambient light is on before it is changed in the app.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "ambient_blur",
+       "title": "Blur",
+       "description": "Initial blur strength in percent (0-100).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 60,
+       "values": null
+      },
+      {
+       "key": "ambient_spread",
+       "title": "Spread",
+       "description": "Initial spread of the picture into the bars in percent (0-100).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 30,
+       "values": null
+      },
+      {
+       "key": "ambient_brightness",
+       "title": "Brightness",
+       "description": "Initial glow brightness in percent (30-200).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 100,
+       "values": null
+      },
+      {
+       "key": "ambient_saturation",
+       "title": "Saturation",
+       "description": "Initial glow saturation in percent (0-250).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 120,
+       "values": null
+      },
+      {
+       "key": "ambient_frame_rate",
+       "title": "Frame rate",
+       "description": "Initial glow updates per second (5-60).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 30,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube@21.30.216",
+      "com.google.android.youtube@21.45.82",
+      "com.google.android.youtube@21.45.90"
+     ]
+    },
+    {
+     "name": "Danmaku comments",
+     "description": "Flows regular comments, live chat, and chat replays over videos like NicoNico/bilibili, with native in-app settings, NG words, and no API key.",
+     "default": true,
+     "options": [
+      {
+       "key": "danmaku_font_size",
+       "title": "Font size",
+       "description": "Danmaku text size in sp (12-48).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 22,
+       "values": null
+      },
+      {
+       "key": "danmaku_opacity",
+       "title": "Opacity",
+       "description": "Danmaku opacity percentage (20-100).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 90,
+       "values": null
+      },
+      {
+       "key": "danmaku_duration",
+       "title": "Travel duration",
+       "description": "Seconds for a comment to cross the player (3-20).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 8,
+       "values": null
+      },
+      {
+       "key": "danmaku_lane_coverage",
+       "title": "Vertical coverage",
+       "description": "Percentage of player height available to comments (20-100).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 65,
+       "values": null
+      },
+      {
+       "key": "danmaku_max_comments",
+       "title": "Maximum comments",
+       "description": "Maximum comments retained in memory for the current video (20-500).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 200,
+       "values": null
+      },
+      {
+       "key": "danmaku_max_length",
+       "title": "Maximum characters",
+       "description": "First-run limit for excluding long comments (20-300).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 100,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube@21.30.216",
+      "com.google.android.youtube@21.45.82",
+      "com.google.android.youtube@21.45.90"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "stivencop414-bot/PatchLab",
+   "url": "https://github.com/stivencop414-bot/PatchLab",
+   "stars": 8,
+   "updated": "2026-12-15",
+   "author": "stivencop414-bot",
+   "description": "Community patches for various apps, compatible with Morphe. Improve privacy, customize features, and reduce ads.",
+   "changelogUrl": "https://raw.githubusercontent.com/stivencop414-bot/PatchLab/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=stivencop414-bot/PatchLab",
+   "patches": [
+    {
+     "name": "Allow screenshots and screen recording",
+     "description": "Disables the secure flag on the player's `SurfaceView` so screenshots and screen recording work. DRM-protected streams may still be blanked by Android codecs.",
+     "default": true,
+     "category": "Interaction",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Background playback and PiP",
+     "description": "Enables background audio playback when the screen is turned off or switching apps, enables floating Picture-in-Picture (PiP) mini-window playback over other apps by default, and unlocks YouTube's built-in Background play settings.",
+     "default": true,
+     "category": "Player",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "CPU and battery optimization",
+     "description": "Adjusts Cronet network thread priority based on the active PatchLab performance profile (Battery Saver / Balanced / Performance), skips Cronet per-request telemetry listeners, and skips spawning the high-priority Primes native-crash sidecar thread at startup to reduce CPU wakeups.",
+     "default": true,
+     "category": "Performance",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs the patched YouTube under a different package name, next to the original app (the original cannot be replaced by an app with another signature). Renames the app's own permissions, content providers and launcher shortcuts so both apps can be installed together. Signing in with a Google account needs the \"GmsCore support\" patch and microG RE.",
+     "default": true,
+     "category": "Misc",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name of the patched app. It must differ from com.google.android.youtube.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.patchlab.android.youtube",
+       "values": {
+        "PatchLab": "app.patchlab.android.youtube"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Custom filter",
+     "description": "Hides the components whose path contains a text entered in PatchLab settings, under Custom filters (one text a line). Hides nothing until a text is entered.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Customize navigation bar",
+     "description": "Adds PatchLab settings toggles to hide the Shorts tab or the Create (+) button in the bottom navigation bar.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Disable analytics and telemetry",
+     "description": "Stops YouTube from enabling Firebase Analytics collection, disables server-configured native log sampling and coordinated telemetry triggers, disables AppMeasurement/Primes/Phenotype background receivers and HTTP telemetry metadata, strips Advertising ID permissions from `AndroidManifest.xml`, removes tracking parameters (`si`, `pp`, `feature`, `utm_*`) from shared links, and bypasses `youtube.com/redirect` warnings.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Download videos & music",
+     "description": "Adds in-app downloads: the Download button opens a native PatchLab quality sheet with muxed video + audio (MP4 H.264/AV1 + AAC, WebM VP9 + Opus up to 4K) and audio-only (M4A/Opus) options with codec and size info. Files save to Download/PatchLab with live progress notifications, Wi-Fi-only gate, and default quality setting.",
+     "default": true,
+     "category": "Downloads",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Lets YouTube use MicroG-RE (GmsCore, package `app.revanced.android.gms`) instead of Google Play services, so you can sign in with a Google account. Required for non-root installs; MicroG-RE must be installed (https://github.com/MorpheApp/MicroG-RE/releases/latest). If it cannot be reached on launch, the app says so and opens that page. Works with or without \"Change package name\"; without it, the app keeps the original package name.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Hide Cast buttons",
+     "description": "Hides the Cast device picker button (`MdxMediaRouteButton`) and the player overlay Cast entry point (`MdxEntryPointButton`).",
+     "category": "Cast",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Hide Shorts components",
+     "description": "Hides the Subscribe button overlay inside Shorts and removes Shorts shelves and cards from feeds.",
+     "category": "Shorts",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Hide cinematic ambient backdrop",
+     "description": "Hides the blurred `CinematicImageView` backdrop behind watch pages to reduce GPU/battery usage.",
+     "category": "Layout",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Hide live chat components",
+     "description": "Hides the live chat message list (`LiveChatRecyclerView`), banners, and swipeable container. Choosing this removes the in-chat UI for live streams.",
+     "category": "Live",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Hide promos and popups",
+     "description": "Hides all YouTube Premium upsells, free-trial banners, 'Background play is on' Premium dialogs, YPC offers sheets, Settings Premium/Experimental/Promotions rows, Mealbar banners, tutorial coach marks, and HATS survey prompts.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Memory optimization",
+     "description": "Scales YouTube's Glide image memory cache and bitmap pool budgets according to the active PatchLab performance profile (Balanced default) and trims PatchLab runtime caches on Android onTrimMemory events.",
+     "default": true,
+     "category": "Performance",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Network optimization",
+     "description": "Adds configurable QUIC control on YouTube's CronetEngine, skips ad/telemetry QUIC preconnect hints cleanly without passing empty hosts to Cronet, and monitors connectivity transitions.",
+     "default": true,
+     "category": "Performance",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "PatchLab Advanced Audio Engine",
+     "description": "Integrates native Android 5-to-10 band Equalizer, BassBoost, LoudnessEnhancer normalization with anti-clipping protection, live hardware stereo balance, audio profiles, and Bluetooth awareness directly onto YouTube's ExoPlayer AudioTrack/AudioSessionId. Performs zero processing when disabled.",
+     "default": true,
+     "category": "Audio",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "PatchLab Advanced Player",
+     "description": "Adds Wi-Fi/Mobile quality memory, custom playback speeds, brightness/volume gestures, configurable seek steps, A-B segment loop, touch lock, timestamped bookmarks, resume position, configurable miniplayer, sleep timer, skip silence toggle, and advanced technical stats HUD.",
+     "default": true,
+     "category": "Player",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "PatchLab Smart Feed",
+     "description": "Filters YouTube home and browse feeds by blocked keywords, local channel blocks, watched videos, repeated items, mixes/community/live categories, advanced Shorts shelves, and custom feed profiles without affecting navigation or playback controls.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "PatchLab Theme and Personalization",
+     "description": "Adds AMOLED true-black (#000000) theme support, accent color personalization, miniplayer modes, preference profiles, and JSON backup export/import (excluding credentials and API keys by default).",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "PatchLab settings",
+     "description": "Adds an in-app PatchLab settings menu inside YouTube Settings to toggle SponsorBlock, Shorts hiding, ad blocking, downloads, RYD, audio, and player/privacy enhancements.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Player enhancements",
+     "description": "Adds PatchLab settings toggles to hide creator endscreen cards, hide channel watermarks, and disable autoplay countdowns.",
+     "default": true,
+     "category": "Player",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Premium header logo",
+     "description": "Replaces the top YouTube header wordmark with the YouTube Premium logo (toggleable in PatchLab settings).",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Blocks video ads, Shorts/feed sponsored cards, shopping panels, fullscreen ad dialogs, ad WebViews, brand/CTA overlays, and in-player app install promos while keeping all normal player and miniplayer controls intact.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Return YouTube Dislike — Advanced Counters",
+     "description": "Displays full or abbreviated like counts and estimated dislike counts directly inside YouTube's native Like/Dislike buttons, powered by Return YouTube Dislike (https://returnyoutubedislikeapi.com). Updates automatically on video change with local caching, rate-limit backoff, and zero Google account telemetry.",
+     "default": true,
+     "category": "Ratings",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Smart Buffer",
+     "description": "Configures adaptive ExoPlayer LoadControl buffer budgets independently for Wi-Fi and Mobile Data to reduce rebuffering on unstable connections while bounding memory usage.",
+     "default": true,
+     "category": "Performance",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "SponsorBlock",
+     "description": "Automatically skips sponsored segments, self-promotions, and optional intro/outro sections using SponsorBlock, configurable in PatchLab settings.",
+     "default": true,
+     "category": "Player",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Spoof video streams",
+     "description": "Spoofs player streaming requests via ANDROID_VR / IOS / VISIONOS clients and disables SABR/Onesie enforcement so non-root playback works reliably without Play Integrity tokens.",
+     "default": true,
+     "category": "Player",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    },
+    {
+     "name": "Stability and startup fixes",
+     "description": "Fixes ContentProvider null-map startup crashes, prevents Litho layout-loop crashes (2026 Recap and animated Shorts), skips the launch splash animation, bypasses forced app updates, and fixes empty Elements video quality sheets.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.google.android.youtube@21.49.128",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.46.524",
+      "com.google.android.youtube@21.46.523"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bryceaspringfield/morphe-reddit-keyword-filter",
+   "url": "https://github.com/bryceaspringfield/morphe-reddit-keyword-filter",
+   "stars": 6,
+   "updated": "2026-12-11",
+   "author": "bryceaspringfield",
+   "description": "Morphe patch bundle for Reddit and YouTube: keyword, community, and channel filters, YouTube Extras, and fixes",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=bryceaspringfield/morphe-reddit-keyword-filter",
+   "patches": [
+    {
+     "name": "YouTube Extras",
+     "description": "Adds channel filters, video length, category, and topic filters, playlists on Home, live chat on all messages, and the other options of Settings > Morphe > YouTube Extras.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube@21.49.124 (experimental)",
+      "com.google.android.youtube@21.47.483"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "iAmGodKiller/M3-Redesign",
+   "url": "https://github.com/iAmGodKiller/M3-Redesign",
+   "stars": 6,
+   "updated": "2026-12-17",
+   "author": "iAmGodKiller",
+   "description": "M3-Redesign",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=iAmGodKiller/M3-Redesign",
+   "patches": [
+    {
+     "name": "Fullscreen player layout",
+     "description": "Interactive 7-zone visual designer allowing every fullscreen control (Title, Channel name, Play/Pause, Prev/Next, Action Bar, More Videos, Timestamp, Chapter, 4K/Top Addons, Cast, Autoplay, Captions, Settings, and Bottom Addons) to be moved, reordered, or hidden.",
+     "versions": [
+      "com.google.android.youtube@21.49.127-SECONDARY",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.49.128 (experimental)",
+      "com.google.android.youtube@21.47.485 (experimental)",
+      "com.google.android.youtube@21.46.524 (experimental)",
+      "com.google.android.youtube@21.35.448",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492",
+      "com.google.android.youtube@20.26.46"
+     ]
+    },
+    {
+     "name": "Glass navigation bar blur",
+     "description": "Adds an adjustable blur strength slider and clean-edge toggle inside Morphe's Glass navigation bar settings to customize or disable the blur of YouTube's glass navigation bar.",
+     "versions": [
+      "com.google.android.youtube@21.49.127-SECONDARY",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.49.128 (experimental)",
+      "com.google.android.youtube@21.47.485 (experimental)",
+      "com.google.android.youtube@21.46.524 (experimental)",
+      "com.google.android.youtube@21.35.448",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492",
+      "com.google.android.youtube@20.26.46"
+     ]
+    },
+    {
+     "name": "Navigation bar icon outline shadow",
+     "description": "Adds a customizable outline shadow or soft drop shadow around all icons in YouTube's navigation bar (and optionally tab labels) for sharper contrast over glass and video thumbnails.",
+     "versions": [
+      "com.google.android.youtube@21.49.127-SECONDARY",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.49.128 (experimental)",
+      "com.google.android.youtube@21.47.485 (experimental)",
+      "com.google.android.youtube@21.46.524 (experimental)",
+      "com.google.android.youtube@21.35.448",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492",
+      "com.google.android.youtube@20.26.46"
+     ]
+    },
+    {
+     "name": "Portrait player aspect ratio",
+     "description": "Restructures YouTube's inline player window aspect ratio in portrait (phones and tablets) to eliminate black letterbox bars above and below non-16:9 videos, with auto-matching or custom aspect ratio presets and configurable max height.",
+     "versions": [
+      "com.google.android.youtube@21.49.127-SECONDARY",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.49.128 (experimental)",
+      "com.google.android.youtube@21.47.485 (experimental)",
+      "com.google.android.youtube@21.46.524 (experimental)",
+      "com.google.android.youtube@21.35.448",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492",
+      "com.google.android.youtube@20.26.46"
+     ]
+    },
+    {
+     "name": "Remove top black bar",
+     "description": "Removes the black status-bar gap above YouTube videos on tablets and phones (portrait and landscape) across stable and experimental versions including 21.49.127-SECONDARY, allowing true edge-to-edge playback.",
+     "versions": [
+      "com.google.android.youtube@21.49.127-SECONDARY",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.49.128 (experimental)",
+      "com.google.android.youtube@21.47.485 (experimental)",
+      "com.google.android.youtube@21.46.524 (experimental)",
+      "com.google.android.youtube@21.35.448",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492",
+      "com.google.android.youtube@20.26.46"
+     ]
+    },
+    {
+     "name": "Scroll away home toolbar",
+     "description": "Makes YouTube's top toolbar act like the top of the page everywhere across the app (Home, Subscriptions, Library, Channels, and more) so it scrolls away cleanly with the feed instead of staying persistent or popping back mid-page.",
+     "versions": [
+      "com.google.android.youtube@21.49.127-SECONDARY",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.49.128 (experimental)",
+      "com.google.android.youtube@21.47.485 (experimental)",
+      "com.google.android.youtube@21.46.524 (experimental)",
+      "com.google.android.youtube@21.35.448",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492",
+      "com.google.android.youtube@20.26.46"
+     ]
+    },
+    {
+     "name": "Swap profile photo with Library icon",
+     "description": "Replaces the channel profile photo on the You tab in YouTube's navigation bar with a clean vector icon (outlined when unselected, solid filled when selected) that adapts to dark and light themes.",
+     "versions": [
+      "com.google.android.youtube@21.49.127-SECONDARY",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.49.128 (experimental)",
+      "com.google.android.youtube@21.47.485 (experimental)",
+      "com.google.android.youtube@21.46.524 (experimental)",
+      "com.google.android.youtube@21.35.448",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492",
+      "com.google.android.youtube@20.26.46"
+     ]
+    },
+    {
+     "name": "Tablet landscape watch layout",
+     "description": "In tablet landscape mode only, merges the channel row, subscribe/bell button, action buttons, and a new Comment button into one horizontally scrollable row under the video title, keeps comments open by default below it, and scrolls the entire column from title to comments together.",
+     "versions": [
+      "com.google.android.youtube@21.49.127-SECONDARY",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.49.128 (experimental)",
+      "com.google.android.youtube@21.47.485 (experimental)",
+      "com.google.android.youtube@21.46.524 (experimental)",
+      "com.google.android.youtube@21.35.448",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492",
+      "com.google.android.youtube@20.26.46"
+     ]
+    },
+    {
+     "name": "Tablet video action bar layout",
+     "description": "Allows Morphe's Video action bar layout setting (including the single-row Minimal icon style and Classic one-row) to work on tablets natively without altering the tablet Up Next / More videos layout.",
+     "versions": [
+      "com.google.android.youtube@21.49.127-SECONDARY",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.49.128 (experimental)",
+      "com.google.android.youtube@21.47.485 (experimental)",
+      "com.google.android.youtube@21.46.524 (experimental)",
+      "com.google.android.youtube@21.35.448",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492",
+      "com.google.android.youtube@20.26.46"
+     ]
+    },
+    {
+     "name": "Transparent status bar (YouTube)",
+     "description": "Makes the status bar completely transparent with true edge-to-edge scrolling across all YouTube tabs (Home, Shorts, Subscriptions, You/Library, and sub-pages) while keeping the status bar clock and icons visible.",
+     "versions": [
+      "com.google.android.youtube@21.49.127-SECONDARY",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.49.128 (experimental)",
+      "com.google.android.youtube@21.47.485 (experimental)",
+      "com.google.android.youtube@21.46.524 (experimental)",
+      "com.google.android.youtube@21.35.448",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492",
+      "com.google.android.youtube@20.26.46"
+     ]
+    },
+    {
+     "name": "Unified menus",
+     "description": "Unifies YouTube's watch action-bar three-dot menu (Save, Report, etc.), player overlay settings (Quality, Playback speed, Captions, Lock screen, etc.), and the nested 'More' submenu (Loop video, Ambient mode, Stable volume, Sleep timer) into one clean menu under the three-dot button.",
+     "versions": [
+      "com.google.android.youtube@21.49.127-SECONDARY",
+      "com.google.android.youtube@21.49.124",
+      "com.google.android.youtube@21.49.128 (experimental)",
+      "com.google.android.youtube@21.47.485 (experimental)",
+      "com.google.android.youtube@21.46.524 (experimental)",
+      "com.google.android.youtube@21.35.448",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492",
+      "com.google.android.youtube@20.26.46"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "jagjordi/morphe-patches",
+   "url": "https://github.com/jagjordi/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-02",
+   "author": "jagjordi",
+   "description": "Jordi's Morphe patches: Flightradar24 Business unlock that also works without an account",
+   "changelogUrl": "https://raw.githubusercontent.com/jagjordi/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jagjordi/morphe-patches",
+   "patches": [
+    {
+     "name": "Home audio Cast",
+     "description": "Adds a yt-fifo server to the Cast button. yt-fifo plays the audio of a video on Snapcast speakers. With the URL of the server set, tapping the Cast button while a video is open offers to play the video on home audio, or with a long press to add it to the queue, next to the usual Cast dialog. A long press on the Cast button asks for the URL.",
+     "options": [
+      {
+       "key": "serverUrl",
+       "title": "yt-fifo server URL",
+       "description": "Optional. URL of the yt-fifo server, for example http://192.168.1.10:8888. Left empty, the URL is typed in the app with a long press on the Cast button. A URL typed in the app takes the place of this one.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube@21.23.492"
+     ]
+    },
+    {
+     "name": "TubeBeam Cast",
+     "description": "Adds TubeBeam to the Cast button. With the TubeBeam app installed, tapping the Cast button while a video is open offers to send the video to SmartTube on an Android TV, or with a long press to add it to the queue of the TV, next to the usual Cast dialog. The Cast button is also shown when no Cast device is on the network.",
+     "versions": [
+      "com.google.android.youtube@21.23.492"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "RizkLee/morphe-bilibili-danmaku",
+   "url": "https://github.com/RizkLee/morphe-bilibili-danmaku",
+   "stars": 4,
+   "updated": "2026-11-26",
+   "author": "RizkLee",
+   "description": "Bilibili danmaku for YouTube Morphe: standalone Android patch with player controls, video matching, and time sync. 哔哩哔哩弹幕补丁。",
+   "changelogUrl": "https://raw.githubusercontent.com/RizkLee/morphe-bilibili-danmaku/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RizkLee/morphe-bilibili-danmaku",
+   "patches": [
+    {
+     "name": "Bilibili danmaku",
+     "description": "Bilibili danmaku add-on; requires the official Morphe YouTube patches.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube@21.30.216"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "vaas1k/morphe-patches-gemini-ask",
+   "url": "https://github.com/vaas1k/morphe-patches-gemini-ask",
+   "stars": 4,
+   "updated": "2026-11-03",
+   "author": "vaas1k",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/vaas1k/morphe-patches-gemini-ask/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vaas1k/morphe-patches-gemini-ask",
+   "patches": [
+    {
+     "name": "Gemini Ask",
+     "description": "Adds a Gemini button to the player that sends the video link to the Gemini app. Apply together with the official Morphe patches.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "JacksonJones2003/origin-island-patches",
+   "url": "https://github.com/JacksonJones2003/origin-island-patches",
+   "stars": 3,
+   "updated": "2026-12-09",
+   "author": "JacksonJones2003",
+   "description": "Patches for use with Morphe that make YouTube Music work with the OriginOS music card (Origin Island and lock screen player) on vivo and iQOO phones",
+   "changelogUrl": "https://raw.githubusercontent.com/JacksonJones2003/origin-island-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JacksonJones2003/origin-island-patches",
+   "patches": [
+    {
+     "name": "Comments under the video",
+     "description": "Shows the comments under the video in the wide layout, as on an opened foldable phone held sideways, instead of over the suggested videos.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube@any (experimental)",
+      "com.google.android.youtube@21.38.123"
+     ]
+    },
+    {
+     "name": "Origin Island music card",
+     "description": "Lets the OriginOS music card on the lock screen and Origin Island like videos, show the captions of a video as its lyrics, and show what plays next as the playlist.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube@any (experimental)",
+      "com.google.android.youtube@21.38.123"
+     ]
+    },
+    {
+     "name": "Pause on fold",
+     "description": "Pauses what plays when a foldable phone is closed.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube@any (experimental)",
+      "com.google.android.youtube@21.38.123",
+      "com.google.android.apps.youtube.music@any (experimental)",
+      "com.google.android.apps.youtube.music@9.40.51",
+      "com.lastwave.app@any (experimental)",
+      "com.lastwave.app@4.3.1",
+      "com.lastwave.app@5.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sharklatan/AirPlayTY",
+   "url": "https://github.com/sharklatan/AirPlayTY",
+   "stars": 3,
+   "updated": "2026-11-20",
+   "author": "sharklatan",
+   "description": "AirPlay for YouTube 21.30.216 patched with Morphe: stream video and audio to your TV with native controls, volume adjustment, and autoplay.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=sharklatan/AirPlayTY",
+   "patches": [
+    {
+     "name": "SharkLatan AirPlay",
+     "description": "Native AirPlay integration for the original YouTube 21.30.216 APK, applied together with Morphe YouTube patches. Native playback controls, receiver volume, thumbnail display and autoplay. Additional versions will be supported after adaptation and testing.",
+     "versions": [
+      "com.google.android.youtube@21.30.216"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "1-Felix/jimaku-patches",
+   "url": "https://github.com/1-Felix/jimaku-patches",
+   "stars": 1,
+   "updated": "2026-12-06",
+   "author": "1-Felix",
+   "description": "Jimaku subtitles in the YouTube Android app, as a patch bundle for Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/1-Felix/jimaku-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=1-Felix/jimaku-patches",
+   "patches": [
+    {
+     "name": "Jimaku",
+     "description": "Shows Jimaku subtitles over the player. Apply together with Morphe's YouTube patches.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube@21.30.216",
+      "com.google.android.youtube@21.28.208",
+      "com.google.android.youtube@21.23.492"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "DynamicKeepAlive/dka-kizzy-bridge-patches",
+   "url": "https://github.com/DynamicKeepAlive/dka-kizzy-bridge-patches",
+   "stars": 1,
+   "updated": "2026-12-07",
+   "author": "DynamicKeepAlive",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/DynamicKeepAlive/dka-kizzy-bridge-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=DynamicKeepAlive/dka-kizzy-bridge-patches",
+   "patches": [
+    {
+     "name": "DKA-Kizzy bridge for YouTube",
+     "description": "Tells the DKA-Kizzy app which video is playing, so its Rich Presence can show the original thumbnail and the video link. Needs the Morphe YouTube patches that use video information (for example SponsorBlock or Return YouTube Dislike) to be applied too.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "otonieru/youtube-density-omoda",
+   "url": "https://github.com/otonieru/youtube-density-omoda",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "otonieru",
+   "description": "Custom Density to be pair with My Launcher in Chery Omoda",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=otonieru/youtube-density-omoda",
+   "patches": [
+    {
+     "name": "UI density from MyLauncher",
+     "description": "Lets MyLauncher (Settings › Apps › Display size) choose this app's screen density (System, 200, 213 or 240 dpi) while the rest of the head unit keeps its own. Without MyLauncher the app keeps the system's density.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube@21.35.448"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Vasconcelos39/InstaTube",
+   "url": "https://github.com/Vasconcelos39/InstaTube",
+   "stars": 1,
+   "updated": "2026-12-01",
+   "author": "Vasconcelos39",
+   "description": "Switch between Instagram and Youtube by clicking 3 times in Youtube Shorts button. (Now my lil Brother can finally DoomScroll Peak)",
+   "changelogUrl": "https://raw.githubusercontent.com/Vasconcelos39/InstaTube/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Vasconcelos39/InstaTube",
+   "patches": [
+    {
+     "name": "InstaTube: Reels no lugar do Shorts",
+     "description": "Toque 3 vezes na aba Shorts para trocar Shorts por Instagram Reels e Inscrições por Conversas do Instagram. Toque 3 vezes de novo para voltar.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube@21.30.216"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "xD33m/watchtime-tracker-patches",
+   "url": "https://github.com/xD33m/watchtime-tracker-patches",
+   "stars": 1,
+   "updated": "2026-11-26",
+   "author": "xD33m",
+   "description": "Reports YouTube Shorts to the Watchtime Tracker Android app. For use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/xD33m/watchtime-tracker-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=xD33m/watchtime-tracker-patches",
+   "patches": [
+    {
+     "name": "Report Shorts to Watchtime Tracker",
+     "description": "Lets the Watchtime Tracker app count the Shorts you watch. Needs the official Morphe patches and the Watchtime Tracker app.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "package": "com.glassdoor.app",
+ "name": "Glassdoor",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 8,
+   "updated": "2026-12-05",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Bypass PairIP",
+     "description": "Disables Glassdoor's PairIP integrity/licence verification (full VM + native check), restores the real Application class, removes the licence activity, and restores the runtime strings the VM would have provided.",
+     "default": true,
+     "category": "Compatibility",
+     "versions": [
+      "com.glassdoor.app@13.16.0",
+      "com.glassdoor.app@13.15.1"
+     ]
+    },
+    {
+     "name": "Disable AppsFlyer",
+     "description": "No-ops AppsFlyer's start() and logEvent() entry points, so no install attribution or analytics events are sent.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.glassdoor.app@13.16.0",
+      "com.glassdoor.app@13.15.1"
+     ]
+    },
+    {
+     "name": "Disable tracker components",
+     "description": "Disables the AppsFlyer install-referrer receiver/provider and any Google measurement component, turns Crashlytics and Firebase/Google-Analytics collection off, and removes the install-referrer permission. FCM push is kept.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.glassdoor.app@13.16.0",
+      "com.glassdoor.app@13.15.1"
+     ]
+    },
+    {
+     "name": "Fix launcher theme (PairIP VM)",
+     "description": "Points the launcher activity at the AppCompat @style/AppTheme instead of the splash theme, whose runtime theme-swap lives in the removed PairIP VM.",
+     "category": "Compatibility",
+     "versions": [
+      "com.glassdoor.app@13.16.0",
+      "com.glassdoor.app@13.15.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the advertising-ID, ad-services and install-referrer permissions (and disables any ad-SDK init provider). Glassdoor ships no third-party ad SDK.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.glassdoor.app@13.16.0",
+      "com.glassdoor.app@13.15.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

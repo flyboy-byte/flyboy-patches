@@ -1,0 +1,42 @@
+{
+ "package": "com.devmarques.gcambrasil",
+ "name": "GB Clube",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off Firebase Analytics, Google Analytics, advertising ID collection and Crashlytics through the manifest.",
+     "default": true,
+     "versions": [
+      "com.devmarques.gcambrasil@4.2.18"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops the app from loading AdMob banner, interstitial, rewarded and native ads.",
+     "default": true,
+     "versions": [
+      "com.devmarques.gcambrasil@4.2.18"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks VIP/VIP+ in the app through the native RevenueCat layer (no server check, no Play Billing purchase).",
+     "default": true,
+     "versions": [
+      "com.devmarques.gcambrasil@4.2.18"
+     ]
+    }
+   ]
+  }
+ ]
+}

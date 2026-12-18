@@ -1,0 +1,74 @@
+{
+ "package": "com.michaldrabik.showly2",
+ "name": "Showly",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces the dark theme background with pure black.",
+     "default": true,
+     "versions": [
+      "com.michaldrabik.showly2@3.72.0",
+      "com.michaldrabik.showly2@3.73.0"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Stops Firebase Analytics, Crashlytics and Sessions, Play Billing diagnostics, Qonversion crash reports and Facebook attribution, advertising ID and install referrer collection, and Play Store update checks. Drops the permission to change network state.",
+     "default": true,
+     "versions": [
+      "com.michaldrabik.showly2@3.72.0",
+      "com.michaldrabik.showly2@3.73.0"
+     ]
+    },
+    {
+     "name": "Floating navigation bar",
+     "description": "Shows the bottom tabs in a floating glass bar over the page, with an option for a glass search bar. Blur requires Android 12 or later, and the glass lens requires Android 13 or later.",
+     "default": true,
+     "versions": [
+      "com.michaldrabik.showly2@3.72.0",
+      "com.michaldrabik.showly2@3.73.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks ad removal, light theme, custom images, list view types, quick ratings, transparent widgets, and the News feed.",
+     "default": true,
+     "versions": [
+      "com.michaldrabik.showly2@3.72.0",
+      "com.michaldrabik.showly2@3.73.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.michaldrabik.showly2@3.70.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

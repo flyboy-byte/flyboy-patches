@@ -1,0 +1,41 @@
+{
+ "package": "com.ezviz",
+ "name": "EZVIZ",
+ "bundles": [
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 22,
+   "updated": "2026-12-18",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Bypass SSL pinning",
+     "description": "Bypasses certificate pinning and trusts user-installed certificates for TLS inspection.",
+     "versions": [
+      "com.ezviz@7.6.11.1125"
+     ]
+    },
+    {
+     "name": "Bypass signature check",
+     "description": "Skips the signature check that closes the repacked app on startup.",
+     "default": true,
+     "versions": [
+      "com.ezviz@7.6.11.1125"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner, splash and app-open ads.",
+     "default": true,
+     "versions": [
+      "com.ezviz@7.6.11.1125"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "package": "fr.chargeprice.app",
+ "name": "Chargeprice",
+ "bundles": [
+  {
+   "repo": "brosssh/morphe-patches",
+   "url": "https://github.com/brosssh/morphe-patches",
+   "stars": 358,
+   "updated": "2026-10-06",
+   "author": "brosssh",
+   "description": "🧩 Distraction free Instagram + few patches for apps I care about",
+   "changelogUrl": "https://raw.githubusercontent.com/brosssh/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=brosssh/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium features",
+     "description": "Unlock Premium features. You have to be logged in with an account.",
+     "default": true,
+     "versions": [
+      "fr.chargeprice.app@3.9.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "TorbenStriegel/morphe-patches-custom",
+   "url": "https://github.com/TorbenStriegel/morphe-patches-custom",
+   "stars": 9,
+   "updated": "2026-11-22",
+   "author": "TorbenStriegel",
+   "description": "Custom Morphe patches (Weather&Radar, Skat). Built from the official Morphe patches template.",
+   "changelogUrl": "https://raw.githubusercontent.com/TorbenStriegel/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TorbenStriegel/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Unlock Premium features",
+     "description": "Unlocks Chargeprice premium features (ad-free, price filters, route planner, favourites, ...) without needing to log in or purchase a subscription.",
+     "default": true,
+     "versions": [
+      "fr.chargeprice.app@4.4.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

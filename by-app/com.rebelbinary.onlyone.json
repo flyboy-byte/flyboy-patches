@@ -1,0 +1,42 @@
+{
+ "package": "com.rebelbinary.onlyone",
+ "name": "Only One",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 81,
+   "updated": "2026-12-18",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Only One Free Store",
+     "description": "Makes 'Restore Purchases' grant every store item for free (Ultimate Power, all classes, bundles and powers) — also removes ads.",
+     "default": true,
+     "versions": [
+      "com.rebelbinary.onlyone@1.3053"
+     ]
+    },
+    {
+     "name": "Only One IAP billing bypass",
+     "description": "Buy any item in the shop for free. When you tap Buy, the item is added to your game right away — no Google Play payment window ever opens.",
+     "default": true,
+     "versions": [
+      "com.rebelbinary.onlyone@1.3053"
+     ]
+    },
+    {
+     "name": "Only One PairIP removal",
+     "description": "Disables the PairIP license check so the game starts without Google Play licensing, error dialogs or forced exits.",
+     "default": true,
+     "versions": [
+      "com.rebelbinary.onlyone@1.3053"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "package": "com.happymod.apk",
+ "name": "HappyMod",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 13,
+   "updated": "2026-12-18",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "HappyMod Privacy Hardening",
+     "description": "Disables adb backup of app data, un-exports the services and receiver that other apps could start, and drops a legacy launcher-settings permission.",
+     "default": true,
+     "versions": [
+      "com.happymod.apk@3.4.5"
+     ]
+    },
+    {
+     "name": "HappyMod Remove Ads",
+     "description": "Blocks the ad networks the app talks to (AdMob, Unity Ads, Mintegral, OpenMediation and others), so interstitial, rewarded and banner ads can't load.",
+     "default": true,
+     "versions": [
+      "com.happymod.apk@3.4.5"
+     ]
+    },
+    {
+     "name": "HappyMod Remove Trackers",
+     "description": "Disables Firebase Analytics and Crashlytics collection, drops the advertising-ID permissions and blocks the telemetry hosts the app contacts (Umeng, Firebase, torrent-library stats).",
+     "default": true,
+     "versions": [
+      "com.happymod.apk@3.4.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "NotRin7/sadmod-patches",
+   "url": "https://github.com/NotRin7/sadmod-patches",
+   "stars": 1,
+   "updated": "2026-11-25",
+   "author": "NotRin7",
+   "description": "Open-source Material 3 Expressive UI, privacy routing & local APK security scanner patches compatible with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/NotRin7/sadmod-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=NotRin7/sadmod-patches",
+   "patches": [
+    {
+     "name": "SadMod Material 3 overhaul",
+     "description": "Replaces the ad-supported UI and packer runtime with a clean Material 3 Expressive client featuring Quad9 DoH, Tor/SOCKS5 proxy routing, a pre-install APK security scanner, and an on-device permission editor.",
+     "default": true,
+     "category": "UI, Privacy & Security",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Launcher display name for the patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "SadMod",
+       "values": {
+        "SadMod (Default)": "SadMod",
+        "HappyMod": "HappyMod"
+       }
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name for the patched app. Default 'app.sadmod.patched' allows side-by-side installation and avoids legacy package blocks.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.sadmod.patched",
+       "values": {
+        "SadMod (Default)": "app.sadmod.patched",
+        "Original": "com.happymod.apk"
+       }
+      }
+     ],
+     "versions": [
+      "com.happymod.apk@3.4.5",
+      "com.happymod.apk@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

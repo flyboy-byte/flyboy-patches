@@ -1,0 +1,35 @@
+{
+ "package": "org.thunderdog.challegram",
+ "name": "Telegram X",
+ "bundles": [
+  {
+   "repo": "Shahriar-0/Telegram-X-Morphe",
+   "url": "https://github.com/Shahriar-0/Telegram-X-Morphe",
+   "stars": 4,
+   "updated": "2026-11-30",
+   "author": "Shahriar-0",
+   "description": "morphe patch for telegram x, fuck ads",
+   "changelogUrl": "https://raw.githubusercontent.com/Shahriar-0/Telegram-X-Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Shahriar-0/Telegram-X-Morphe",
+   "patches": [
+    {
+     "name": "Monet accent theme",
+     "description": "Adds Android’s wallpaper-based Monet palette to Telegram X surfaces, text, and controls.",
+     "versions": [
+      "org.thunderdog.challegram@0.29.2.1834-arm64-v8a",
+      "org.thunderdog.challegram@0.29.1.1817-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Remove Telegram X sponsored messages",
+     "description": "Blocks Telegram X sponsored-message requests.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.2.1834-arm64-v8a",
+      "org.thunderdog.challegram@0.29.1.1817-arm64-v8a"
+     ]
+    }
+   ]
+  }
+ ]
+}

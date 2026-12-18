@@ -1,0 +1,3753 @@
+{
+ "package": "com.waze",
+ "name": "Waze",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 459,
+   "updated": "2026-11-30",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Alert distances",
+     "description": "How early each alert is announced.",
+     "default": true,
+     "options": [
+      {
+       "key": "police",
+       "title": "Police",
+       "description": "Waze: 600 to 900 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1000,
+       "values": null
+      },
+      {
+       "key": "cameras",
+       "title": "Speed cameras",
+       "description": "Every kind of camera. Waze: 400 to 900 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1000,
+       "values": null
+      },
+      {
+       "key": "hazard",
+       "title": "Hazards",
+       "description": "Waze: 600 to 900 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 500,
+       "values": null
+      },
+      {
+       "key": "accident",
+       "title": "Crashes",
+       "description": "Waze: 600 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 2000,
+       "values": null
+      },
+      {
+       "key": "traffic",
+       "title": "Traffic jams",
+       "description": "Waze: 600 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 3000,
+       "values": null
+      },
+      {
+       "key": "streets",
+       "title": "Enforcement zones on streets",
+       "description": "Where Waze shows zones, not cameras. Waze: 500 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 700,
+       "values": null
+      },
+      {
+       "key": "highways",
+       "title": "Enforcement zones on highways",
+       "description": "Where Waze shows zones, not cameras. Waze: 1000 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 900,
+       "values": null
+      },
+      {
+       "key": "freeways",
+       "title": "Enforcement zones on freeways",
+       "description": "Where Waze shows zones, not cameras. Waze: 2000 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1200,
+       "values": null
+      },
+      {
+       "key": "blockedLane",
+       "title": "Blocked lanes",
+       "description": "Waze: 400 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1000,
+       "values": null
+      },
+      {
+       "key": "between",
+       "title": "Least distance between two alerts",
+       "description": "Waze: 300 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 200,
+       "values": null
+      },
+      {
+       "key": "speedDecrease",
+       "title": "Reduced speed ahead",
+       "description": "Waze: 1000 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1000,
+       "values": null
+      },
+      {
+       "key": "averageSpeedZones",
+       "title": "Average speed zones",
+       "description": "Waze: 600 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 600,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "All moods",
+     "description": "Unlocks every mood, beta ones too.",
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Any media app",
+     "description": "Lets Waze's audio player use any music app that works with Android Auto, and Spotify.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Average speed zone bar",
+     "description": "Bar with progress and your average speed in an average speed zone, Android Auto too. Off until switched on.",
+     "default": true,
+     "options": [
+      {
+       "key": "position",
+       "title": "Position",
+       "description": "On the phone's screen. Android Auto shows it in Waze's bottom pill.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "left",
+       "values": {
+        "Left edge": "left",
+        "Above the speed limit": "speedometer",
+        "Right edge": "right"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Bigger alert pins",
+     "description": "Bigger alert pins on the map.",
+     "options": [
+      {
+       "key": "size",
+       "title": "Pin size (%)",
+       "description": "50–300. Waze: 100.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 150,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Bigger speedometer",
+     "description": "Bigger speedometer and speed limit digits.",
+     "default": true,
+     "options": [
+      {
+       "key": "speed",
+       "title": "Speed digits (dp)",
+       "description": "Waze: 26.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 32,
+       "values": null
+      },
+      {
+       "key": "units",
+       "title": "Unit label (dp)",
+       "description": "The mph or km/h label. Waze: 12.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 14,
+       "values": null
+      },
+      {
+       "key": "limit",
+       "title": "Speed limit sign digits (sp)",
+       "description": "Limits under 100. Waze: 20.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 24,
+       "values": null
+      },
+      {
+       "key": "limitThreeDigits",
+       "title": "Speed limit sign digits, 100 and over (sp)",
+       "description": "Waze: 13.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 16,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Renames Waze.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Shown on the home screen and Android Auto.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "De-Waze",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Flock cameras",
+     "description": "Chime when a Flock camera is ahead, from OpenStreetMap. No map pins or routing. Off until switched on.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Full black",
+     "description": "True black dark mode for AMOLED screens.",
+     "default": true,
+     "options": [
+      {
+       "key": "blackMap",
+       "title": "Black night map",
+       "description": "The night map in black too.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Hide Work shortcut",
+     "description": "Removes the Work button when choosing a destination.",
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes sponsored pins, stop ads and ad tracking.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Map skin",
+     "description": "Bigger map labels, a wider arrow and a warm day background.",
+     "default": true,
+     "options": [
+      {
+       "key": "fontHuge",
+       "title": "Map labels: huge",
+       "description": "Waze: 14.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 18,
+       "values": null
+      },
+      {
+       "key": "fontBig",
+       "title": "Map labels: big",
+       "description": "Waze: 12.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 14,
+       "values": null
+      },
+      {
+       "key": "fontMedium",
+       "title": "Map labels: medium",
+       "description": "Waze: 10.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 12,
+       "values": null
+      },
+      {
+       "key": "fontSmall",
+       "title": "Map labels: small",
+       "description": "Waze: 8.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 10,
+       "values": null
+      },
+      {
+       "key": "arrowHead",
+       "title": "Navigation arrow head width",
+       "description": "Times the tail width. Waze: 3.0.",
+       "required": true,
+       "type": "kotlin.Float",
+       "default": 10,
+       "values": null
+      },
+      {
+       "key": "dayBackground",
+       "title": "Day map background (hex)",
+       "description": "Waze: fafcfa.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "ebe7dd",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Map theme",
+     "description": "Black or dark grey map by day and night. Menus keep their colours.",
+     "options": [
+      {
+       "key": "day",
+       "title": "Day map",
+       "description": "Black and dark grey use Waze's night colours.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "black",
+       "values": {
+        "Stock": "stock",
+        "Black": "black",
+        "Dark grey": "grey"
+       }
+      },
+      {
+       "key": "night",
+       "title": "Night map",
+       "description": "Stock leaves it to Waze, or to Full black's Black night map.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "black",
+       "values": {
+        "Stock": "stock",
+        "Black": "black",
+        "Dark grey": "grey"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Navigation distances",
+     "description": "Android Auto heads-up distances and the traffic bar threshold.",
+     "options": [
+      {
+       "key": "headsUp",
+       "title": "Android Auto heads-up, normal roads (m)",
+       "description": "Waze: 200 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1200,
+       "values": null
+      },
+      {
+       "key": "headsUpFreeway",
+       "title": "Android Auto heads-up, freeways (m)",
+       "description": "Waze: 500 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1300,
+       "values": null
+      },
+      {
+       "key": "trafficBar",
+       "title": "Traffic bar: time in traffic (s)",
+       "description": "Waze: 360 s.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 180,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "No AI reporting",
+     "description": "Turns off Gemini voice reporting.",
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "No Google Assistant",
+     "description": "Removes Google Assistant from Waze.",
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Open without device location",
+     "description": "Opens Waze with location off and uses it once it is on. Still needs the location permission.",
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Patched YouTube Music",
+     "description": "Lets Waze's audio player use YouTube Music patched with Morphe or ReVanced.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Remove permissions",
+     "description": "Removes contacts, calendar, phone, camera and advertising ID access.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Remove sign-in prompts",
+     "description": "Stops Waze's own reminder to register your account.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "No crash reports, usage stats or performance data. Traffic reporting stays.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Report speed limit",
+     "description": "Lets you correct speed limits from the speedometer (unverified).",
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Share alerts with Maps",
+     "description": "Shows Waze alerts in Ungoogled Maps on this phone, which can start Waze for them. Waze must be signed in.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Speed camera alerts",
+     "description": "Chime when a speed camera is ahead, from OpenStreetMap, in any country. No map pins or routing. Off until switched on.",
+     "default": true,
+     "options": [
+      {
+       "key": "chime",
+       "title": "Chime",
+       "description": "How loud the camera chime is.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "normal",
+       "values": {
+        "Normal": "normal",
+        "Loud": "loud",
+        "Loud, at alarm volume": "alarm"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Speed camera sound at any speed",
+     "description": "Plays the camera sound even when you are not speeding.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Speed cameras everywhere",
+     "description": "Camera and police alerts in every country. Camera warnings are illegal in some.",
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Speed limit sign",
+     "description": "One speed limit sign style in every country.",
+     "options": [
+      {
+       "key": "style",
+       "title": "Sign style",
+       "description": "Waze picks by country.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "us",
+       "values": {
+        "US (white rectangle)": "us",
+        "World (red circle)": "world"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Stay awake in the background",
+     "description": "Keeps Waze running without a route so its alerts keep reaching Maps. Uses more battery.",
+     "options": [
+      {
+       "key": "minutes",
+       "title": "Minutes in the background",
+       "description": "Waze: 10.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 180,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@5.27.0.1",
+      "com.waze@5.26.90.901",
+      "com.waze@5.26.5.0",
+      "com.waze@5.24.5.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 103,
+   "updated": "2026-12-18",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Waze Android Auto Host, Cluster & Reconnect Suite",
+     "description": "Hooks WazeCarAppService.createHostValidator to allow AARE, DHU, and any Android Auto host, while unlocking Instrument Cluster telemetry, smoother car map rendering, and reconnect keep-alive.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Android System TTS & Voice Studio",
+     "description": "Routes turn-by-turn navigation speech through Android's native TextToSpeech engine with navigation audio-focus ducking, bypassing cloud voice download limits.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Command Hub & Declutter Suite",
+     "description": "Adds the flush native 'k4z3x0r Setting' entry inside Waze Settings (floating pill default OFF), launcher shortcut, and live declutter controls to hide promoted cards, upsells, and algorithmic clutter.",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Custom App Label & Update Lock",
+     "description": "Customizes the home screen display name and locks android:versionCode to 2147483647 so Google Play Store does not overwrite your patched build.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Driver Moods & Exclusive Rank Unlocker",
+     "description": "Hooks MoodManager so all hidden, beta, newbie-locked, and exclusive driver moods and rank badges are selectable live from k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Map Skin, Traffic Meter & Search Bar Studio",
+     "description": "Hooks MapSkinNativeManager and map view chrome to allow custom map skin overrides, minimized search bar, route balloon decluttering, and an extra live telemetry/traffic meter strip.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Media, Browser & Power Tools",
+     "description": "Hooks in-app browser/media helpers and unlocks live power-user workflows inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Mirrored Windshield HUD, Thermal & Burn-In Studio",
+     "description": "Adds a mirrored (scaleX = -1f) #000000 OLED Night Windshield HUD projector with 4 cockpit palettes, >= 43.0°C dashboard battery overheat guard, OLED burn-in pixel-shift dimmer, and smooth voice audio-ducking clarity.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Native Config, Alert Distance & Enforcement Studio",
+     "description": "Hooks Waze's central ConfigValues engine to unlock live switches for extended police/hazard alert distances, speed camera sound below the speed limit, average speed zone bar, enforcement/Flock cameras, early lane guidance, native FPS counter, brief voice guidance, and reroute/AI silencing.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Native Takeover Ad Shield & Geo-URI Bridge",
+     "description": "Blocks zero-speed red-light takeover banners at the native JNI boundary (AdsNativeManagerBase.showAdvertisementTakeoverJNI), sanitizes SimpleWebActivity webviews post-super, and converts waze.com/ul?ll=lat,lon links into universal RFC 5870 geo: URIs.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Navigation Data & Alert Broadcaster",
+     "description": "Broadcasts real-time turn guidance, street names, and speed/alert telemetry via local Android intents (app.zaxor.waze.NAVIGATION_UPDATE) for external HUDs, Tasker, and companion apps.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze OLED Display & Hardware Studio",
+     "description": "Enables live OLED Pure Black Canvas, Bedtime Warm Dimmer, 120Hz High Refresh Rate, Keep Screen Awake, and Double-Back Exit controls inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Picture-in-Picture & Background Keep-Alive",
+     "description": "Enters compact Picture-in-Picture (PiP) navigation mode when leaving Waze on Android 8+ and reinforces background keep-alive behavior.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Privacy, Telemetry & Ad Shield",
+     "description": "Hooks native telemetry/ad SDKs and privacy guards, plus live switches in k4z3x0r Setting for link sanitization, anti-phishing, biometric app lock, Recents FLAG_SECURE veil, and flip-to-hide panic shield.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Resume Drive, Sign-In & Consent Skipper",
+     "description": "Hooks ResumeDriveNativeManager and onboarding config flags to silence repetitive Resume Drive, sign-in, and consent popups.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Side-by-Side Clone Package",
+     "description": "Renames the package and authorities so you can install a second independent Waze instance beside the stock app.",
+     "category": "04 · Setup & Coexistence",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Speedometer Pro, Alert Pins & Gearslip Guard",
+     "description": "Unlocks enhanced speedometer & speed-limit controls, Gearslip passenger interaction without driving-speed lockouts, and high-visibility alert pin ergonomics.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    },
+    {
+     "name": "Waze Universal Audio Partner Bridge",
+     "description": "Hooks Waze's Audio SDK partner gate so YouTube Music (including patched/Morphe builds), SoundCloud, Spotify, and any custom installed media app can connect as an authorized Waze audio partner.",
+     "default": true,
+     "category": "03 · Appearance & Hardware UX",
+     "versions": [
+      "com.waze@5.30.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Forsigh/waze-patches",
+   "url": "https://github.com/Forsigh/waze-patches",
+   "stars": 24,
+   "updated": "2026-12-17",
+   "author": "Forsigh",
+   "description": "Morphe patches for Waze, with an in-app settings panel, themes, speed cameras, Driving assistant and Android Auto tweaks",
+   "changelogUrl": "https://raw.githubusercontent.com/Forsigh/waze-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Forsigh/waze-patches",
+   "patches": [
+    {
+     "name": "Accept AARE as car host",
+     "description": "Allows non-Google car hosts like AARE to show Waze's car screen.",
+     "category": "Android Auto",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Alert distances",
+     "description": "Choose how early alerts sound. Also has a speed-bump switch.",
+     "default": true,
+     "category": "Map & Alerts",
+     "options": [
+      {
+       "key": "level",
+       "title": "Alert distance level",
+       "description": "Starting level, changeable inside Waze on 5.29. Moderate warns about 1.5x earlier, Heavier about 2.5x. Standard keeps Waze's own numbers.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Moderate",
+       "values": {
+        "Standard (1x)": "Standard",
+        "Moderate (about 1.5x)": "Moderate",
+        "Heavier (about 2.5x)": "Heavier"
+       }
+      },
+      {
+       "key": "bumps",
+       "title": "Speed bump (ramp) warnings",
+       "description": "Waze nags about speed bumps ahead. Off silences them; stock is on.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "police",
+       "title": "Police",
+       "description": "0 = keep the preset, Standard 600 m.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "hazard",
+       "title": "Hazards",
+       "description": "0 = keep the preset, Standard 600 m.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "accident",
+       "title": "Crashes",
+       "description": "0 = keep the preset, Standard 600 m.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "traffic",
+       "title": "Traffic jams",
+       "description": "0 = keep the preset, Standard 600 m.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "streets",
+       "title": "Speed cams - streets",
+       "description": "0 = keep the preset, Standard 500 m.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "highways",
+       "title": "Speed cams - highways",
+       "description": "0 = keep the preset, Standard 1000 m.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "freeways",
+       "title": "Speed cams - freeways",
+       "description": "0 = keep the preset, Standard 2000 m.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "blocked",
+       "title": "Blocked lanes",
+       "description": "0 = keep the preset, Standard 400 m.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "between",
+       "title": "Gap between alerts",
+       "description": "0 = keep the preset, Standard 300 m.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "cameras",
+       "title": "Speed cameras - all types",
+       "description": "0 = keep the preset. In most countries Waze uses this one distance for every camera type; set it if camera alerts do not move.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "zones",
+       "title": "Enforcement zones",
+       "description": "5.29 only. 0 = keep the preset. Where Waze announces a zone instead of a camera (France and similar countries), how far ahead the zone is announced. Waze's own is about 600 m.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Allow high refresh rate",
+     "description": "Runs above 60 Hz, up to your screen's limit.",
+     "category": "UI Customization",
+     "options": [
+      {
+       "key": "targetRefreshRate",
+       "title": "Target refresh rate (Hz)",
+       "description": "Refresh rate ceiling. 120 suits most phones; lower it if the phone gets hot.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 120,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Any audio app as a Waze audio partner",
+     "description": "Add almost any music app to Waze's audio player from inside Waze.",
+     "category": "Audio & Partners",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0"
+     ]
+    },
+    {
+     "name": "Auto zoom",
+     "description": "Keeps your auto-zoom choice from being reset.",
+     "default": true,
+     "category": "Map & Alerts",
+     "options": [
+      {
+       "key": "mode",
+       "title": "Auto-zoom mode",
+       "description": "speed = zoom out progressively with speed, yes = always on, no = off.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "speed",
+       "values": {
+        "no": "no",
+        "yes": "yes",
+        "speed": "speed"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Bigger alert pins",
+     "description": "Makes alert pins bigger on the phone, car and map.",
+     "category": "Map & Alerts",
+     "options": [
+      {
+       "key": "size",
+       "title": "Pin size",
+       "description": "Stock keeps Waze's own size.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "1.5",
+       "values": {
+        "2": "2x",
+        "3": "3x",
+        "stock": "Stock",
+        "1.25": "1.25x",
+        "1.5": "1.5x"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Brief voice guidance",
+     "description": "Shorter spoken directions.",
+     "default": true,
+     "category": "Driving & Voice",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Cameras & hazards",
+     "description": "Shows every camera and road hazard, with switches for the extra kinds.",
+     "default": true,
+     "category": "Map & Alerts",
+     "options": [
+      {
+       "key": "average",
+       "title": "Average-speed zones",
+       "description": "Average-speed zone feature and recommended speed. Stock: on.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "radarSound",
+       "title": "Camera chime below the limit",
+       "description": "Plays the camera sound even when you are under the limit. Stock: on.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "extraTypes",
+       "title": "The other camera types",
+       "description": "Phone, bus, carpool, HOV and noise cameras. Experimental.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "crosswalks",
+       "title": "Crosswalk hazards",
+       "description": "Highway and raised crosswalks drawn on the map and announced. Stock: off.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Car alerts as notifications",
+     "description": "Shows car alerts as notifications.",
+     "category": "Android Auto",
+     "versions": [
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Car map zoom",
+     "description": "Zooms the map on the car screen.",
+     "category": "Experimental",
+     "options": [
+      {
+       "key": "zoom",
+       "title": "Car map zoom",
+       "description": "Map scale on the car screen.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "1.5x",
+       "values": {
+        "1.0x (stock)": "1.0x",
+        "1.25x": "1.25x",
+        "1.5x": "1.5x",
+        "2.0x": "2.0x"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Car trip screen text",
+     "description": "Adds arrival time and time left to the car trip bar.",
+     "category": "Experimental",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Change Waze icon",
+     "description": "Swap the Waze icon for the Reaper, a recoloured ghost or your own picture.",
+     "category": "UI Customization",
+     "options": [
+      {
+       "key": "style",
+       "title": "Icon",
+       "description": "Forsigh Reaper, the stock Waze ghost, or your own picture.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "reaper",
+       "values": {
+        "reaper": "Forsigh Reaper",
+        "ghost": "Waze ghost (any colour)",
+        "custom": "Custom image"
+       }
+      },
+      {
+       "key": "background",
+       "title": "Ghost background",
+       "description": "Only used by the Waze ghost option. Stock is #FF33CCFF.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#FF33CCFF",
+       "values": null
+      },
+      {
+       "key": "icon",
+       "title": "Custom image",
+       "description": "Square, 432x432 recommended, 192x192 minimum. PNG, JPG or WebP. Fills the icon.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Disable Play Store updates",
+     "description": "Stops the Play Store updating Waze.",
+     "category": "Privacy & Updates",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Driving assistant",
+     "description": "Extra driving info in one place: cameras, speed limits, weather, police and stops.",
+     "default": true,
+     "category": "Driving & Voice",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0"
+     ]
+    },
+    {
+     "name": "Enable police & enforcement alerts",
+     "description": "Turns police and enforcement alerts on.",
+     "default": true,
+     "category": "Map & Alerts",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Extra map info",
+     "description": "Keeps the compass visible and shows toll prices on routes.",
+     "category": "Privacy & Updates",
+     "options": [
+      {
+       "key": "compass",
+       "title": "Always show compass",
+       "description": "Keeps the compass on the phone map (Waze has no compass on Android Auto). Stock: hidden.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tolls",
+       "title": "Toll price on route",
+       "description": "Shows what the toll costs on each route. Stock: hidden.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Forsigh Waze Settings",
+     "description": "Adds the Forsigh Patches menu to Waze's own Settings.",
+     "default": true,
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Hide recent destinations",
+     "description": "Hides your recent destinations. Waze still stores them.",
+     "category": "Privacy & Updates",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Instrument cluster support",
+     "description": "Shows the map and alerts on the car's cluster screen.",
+     "category": "Experimental",
+     "options": [
+      {
+       "key": "large",
+       "title": "Light-commercial-vehicle mode (LCV)",
+       "description": "Forces AAOS_LCV_SUPPORT_ENABLED. It is Waze's large-commercial-vehicle support (dimension bounds in millimetres), not a cluster layout size - off by default.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Keep Waze alive",
+     "description": "Stops Waze closing when you leave it.",
+     "category": "Experimental",
+     "options": [
+      {
+       "key": "where",
+       "title": "Where",
+       "description": "Which surface stays alive.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "everywhere",
+       "values": {
+        "Everywhere": "everywhere",
+        "Phone only": "phone",
+        "Android Auto only": "auto",
+        "Car unit only": "car"
+       }
+      },
+      {
+       "key": "minutes",
+       "title": "Minutes alive",
+       "description": "Phone background timeout and the Android Auto shutdown delay. Waze's own cap is 10.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 10,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Lane guidance",
+     "description": "Shows lane guidance, including straight-ahead hints.",
+     "default": true,
+     "category": "Map & Alerts",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Launch screen background colour",
+     "description": "Changes the background colour behind the Waze logo while it starts.",
+     "category": "UI Customization",
+     "options": [
+      {
+       "key": "splashPreset",
+       "title": "Background colour",
+       "description": "Pick a colour, or choose Custom colour and type your own hex.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "AMOLED black",
+       "values": {
+        "AMOLED black": "AMOLED black",
+        "Waze blue": "Waze blue",
+        "Green": "Green",
+        "Transparent": "Transparent",
+        "Custom colour": "Custom colour"
+       }
+      },
+      {
+       "key": "splashColor",
+       "title": "Custom colour",
+       "description": "Only used when Launch screen is set to Custom colour.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#FF000000",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Live drive sharing",
+     "description": "Adds the hidden share-your-drive link.",
+     "category": "Driving & Voice",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "New alert icons",
+     "description": "Uses Waze's newer alert icons.",
+     "category": "Experimental",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "No duplicate car alerts",
+     "description": "Keeps alerts on the map only, without the extra car alert card.",
+     "category": "Android Auto",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0"
+     ]
+    },
+    {
+     "name": "No usage stats",
+     "description": "Stops Waze collecting and uploading usage stats.",
+     "category": "Privacy & Updates",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Picture-in-picture",
+     "description": "Floats Waze in a small window when you leave the app. Touch doesn't work yet.",
+     "category": "Experimental",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ads.",
+     "default": true,
+     "category": "Privacy & Updates",
+     "options": [
+      {
+       "key": "beacons",
+       "title": "Block beacon popups",
+       "description": "Waze's promotional beacon popups. Stock: shown.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops crash reports and analytics leaving the app. Traffic and alerts still work.",
+     "category": "Privacy & Updates",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Rename app",
+     "description": "Changes the app's name in your launcher. The package stays com.waze.",
+     "category": "UI Customization",
+     "options": [
+      {
+       "key": "name",
+       "title": "App name",
+       "description": "Leave Waze for the stock name, or type your own (40 characters max).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Waze",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Resume drive prompt",
+     "description": "Stops Waze asking to resume the last trip.",
+     "category": "Driving & Voice",
+     "options": [
+      {
+       "key": "mode",
+       "title": "When Waze offers to resume the last trip",
+       "description": "Hide: the resume card never appears. Stock: Waze behaves as shipped.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "hide",
+       "values": {
+        "Never ask (hide the prompt)": "hide",
+        "Leave it alone (stock)": "stock"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Show FPS counter",
+     "description": "Shows the map's frame rate in a small box at the top of the screen.",
+     "category": "Experimental",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Skip sign-in",
+     "description": "Starts as a guest, straight to the map.",
+     "category": "Privacy & Updates",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Smoother Android Auto map",
+     "description": "Smooths map movement on Android Auto.",
+     "category": "Android Auto",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Speed cameras",
+     "description": "Shows fixed speed cameras from Radarbot, on the phone and Android Auto.",
+     "default": true,
+     "category": "Map & Alerts",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0"
+     ]
+    },
+    {
+     "name": "Speed limits",
+     "description": "Keeps the limit sign on screen, warns when the limit drops and lets you report it.",
+     "default": true,
+     "category": "Map & Alerts",
+     "options": [
+      {
+       "key": "alwaysOn",
+       "title": "Sign always shown",
+       "description": "Keeps the limit sign on screen when you are under the limit. Stock: hides.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "decrease",
+       "title": "Limit-drop warnings",
+       "description": "Warns when the limit falls, 1000 m ahead. Stock: on.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "report",
+       "title": "Report the speed limit",
+       "description": "Adds the report-limit option. Stock: off.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "style",
+       "title": "Sign style",
+       "description": "Waze picks one by country; this forces it.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "stock",
+       "values": {
+        "Stock (by country)": "stock",
+        "US (white rectangle)": "us",
+        "World (red circle)": "world"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Speedometer & limit sign",
+     "description": "Changes the size of the speedometer and limit sign, and keeps them visible.",
+     "category": "UI Customization",
+     "options": [
+      {
+       "key": "always",
+       "title": "Always show speedometer",
+       "description": "Keeps the speedometer on screen from the first drive. Stock: appears after a few sessions.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "dial",
+       "title": "Speedometer size",
+       "description": "Ring, speed number and unit.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "1.0x",
+       "values": {
+        "1.0 (stock)": "1.0x",
+        "1.15x": "1.15x",
+        "1.3x": "1.3x",
+        "1.5x": "1.5x",
+        "2.0x": "2.0x"
+       }
+      },
+      {
+       "key": "sign",
+       "title": "Speed limit sign size",
+       "description": "The limit sign next to the speedometer.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "1.0x",
+       "values": {
+        "1.0 (stock)": "1.0x",
+        "1.15x": "1.15x",
+        "1.3x": "1.3x",
+        "1.5x": "1.5x",
+        "2.0x": "2.0x"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Theme",
+     "description": "Picks the map theme for day and night.",
+     "default": true,
+     "category": "UI Customization",
+     "options": [
+      {
+       "key": "dayTheme",
+       "title": "Day theme",
+       "description": "The day map's theme. Stock leaves it untouched.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Stock",
+       "values": {
+        "Stock": "Stock",
+        "AMOLED": "AMOLED",
+        "AMOLED Pop": "AMOLED Pop",
+        "AMOLED Carbon": "AMOLED Carbon",
+        "AMOLED Purple": "AMOLED Purple",
+        "AMOLED Emerald": "AMOLED Emerald",
+        "AMOLED Blue": "AMOLED Blue",
+        "AMOLED Amber": "AMOLED Amber",
+        "AMOLED Lilac": "AMOLED Lilac",
+        "AMOLED Mint": "AMOLED Mint",
+        "AMOLED Ice": "AMOLED Ice",
+        "AMOLED Peach": "AMOLED Peach",
+        "AMOLED Rose": "AMOLED Rose",
+        "AMOLED Copper": "AMOLED Copper",
+        "AMOLED Lime": "AMOLED Lime",
+        "AMOLED Sand": "AMOLED Sand",
+        "AMOLED Steel": "AMOLED Steel",
+        "Dark Purple": "Dark Purple",
+        "Dark Emerald": "Dark Emerald",
+        "Dark Blue": "Dark Blue",
+        "Dark Amber": "Dark Amber",
+        "Paper": "Paper",
+        "Lavender": "Lavender",
+        "Mint": "Mint",
+        "Coastal": "Coastal",
+        "In-app (pick inside Waze)": "In-app"
+       }
+      },
+      {
+       "key": "nightTheme",
+       "title": "Night theme",
+       "description": "The night map's theme. Stock leaves it untouched.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "AMOLED",
+       "values": {
+        "Stock": "Stock",
+        "AMOLED": "AMOLED",
+        "AMOLED Pop": "AMOLED Pop",
+        "AMOLED Carbon": "AMOLED Carbon",
+        "AMOLED Purple": "AMOLED Purple",
+        "AMOLED Emerald": "AMOLED Emerald",
+        "AMOLED Blue": "AMOLED Blue",
+        "AMOLED Amber": "AMOLED Amber",
+        "AMOLED Lilac": "AMOLED Lilac",
+        "AMOLED Mint": "AMOLED Mint",
+        "AMOLED Ice": "AMOLED Ice",
+        "AMOLED Peach": "AMOLED Peach",
+        "AMOLED Rose": "AMOLED Rose",
+        "AMOLED Copper": "AMOLED Copper",
+        "AMOLED Lime": "AMOLED Lime",
+        "AMOLED Sand": "AMOLED Sand",
+        "AMOLED Steel": "AMOLED Steel",
+        "Dark Purple": "Dark Purple",
+        "Dark Emerald": "Dark Emerald",
+        "Dark Blue": "Dark Blue",
+        "Dark Amber": "Dark Amber",
+        "Paper": "Paper",
+        "Lavender": "Lavender",
+        "Mint": "Mint",
+        "Coastal": "Coastal",
+        "In-app (pick inside Waze)": "In-app"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Traffic meter",
+     "description": "Shows the traffic meter on the car screen.",
+     "category": "Android Auto",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "UI Themes",
+     "description": "Changes Waze's colours, separately for light and dark mode.",
+     "category": "UI Customization",
+     "options": [
+      {
+       "key": "lightTheme",
+       "title": "Light theme",
+       "description": "Applies in light mode: window, sheets, chips, text. Stock leaves light mode as Waze built it.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Stock",
+       "values": {
+        "Stock": "Stock",
+        "Pure White": "Pure White",
+        "Paper": "Paper",
+        "Porcelain": "Porcelain",
+        "Linen": "Linen"
+       }
+      },
+      {
+       "key": "darkTheme",
+       "title": "Dark theme",
+       "description": "Applies in light-off mode. Pure Black is the original AMOLED row; Stock leaves dark mode untouched.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "AMOLED Pure Black",
+       "values": {
+        "Stock": "Stock",
+        "AMOLED Pure Black": "AMOLED Pure Black",
+        "AMOLED Ink": "AMOLED Ink",
+        "AMOLED Slate": "AMOLED Slate",
+        "Dark Graphite": "Dark Graphite",
+        "Dark Navy": "Dark Navy"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Unlock driver moods",
+     "description": "Unlocks all moods on the device.",
+     "default": true,
+     "category": "UI Customization",
+     "options": [
+      {
+       "key": "keepMood",
+       "title": "Keep my mood after a restart",
+       "description": "Puts the mood you picked back when Waze starts again.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "YouTube Music as a Waze audio partner",
+     "description": "Lets Morphe and stock YouTube Music play through Waze's audio player.",
+     "default": true,
+     "category": "Audio & Partners",
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0",
+      "com.waze@5.28.4.900"
+     ]
+    },
+    {
+     "name": "Stop signs on the map",
+     "description": "Shows OpenStreetMap stop signs on the map, offline.",
+     "category": "Map & Alerts",
+     "preRelease": true,
+     "versions": [
+      "com.waze@5.29.5.0",
+      "com.waze@5.29.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Alert distances",
+     "description": "How early each alert is announced.",
+     "default": true,
+     "options": [
+      {
+       "key": "police",
+       "title": "Police",
+       "description": "Waze: 600 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1000,
+       "values": null
+      },
+      {
+       "key": "hazard",
+       "title": "Hazards",
+       "description": "Waze: 600 to 900 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 500,
+       "values": null
+      },
+      {
+       "key": "accident",
+       "title": "Crashes",
+       "description": "Waze: 600 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 2000,
+       "values": null
+      },
+      {
+       "key": "traffic",
+       "title": "Traffic jams",
+       "description": "Waze: 600 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 3000,
+       "values": null
+      },
+      {
+       "key": "streets",
+       "title": "Speed cameras on streets",
+       "description": "Waze: 500 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 700,
+       "values": null
+      },
+      {
+       "key": "highways",
+       "title": "Speed cameras on highways",
+       "description": "Waze: 1000 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 900,
+       "values": null
+      },
+      {
+       "key": "freeways",
+       "title": "Speed cameras on freeways",
+       "description": "Waze: 2000 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1200,
+       "values": null
+      },
+      {
+       "key": "blockedLane",
+       "title": "Blocked lanes",
+       "description": "Waze: 400 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1000,
+       "values": null
+      },
+      {
+       "key": "between",
+       "title": "Least distance between two alerts",
+       "description": "Waze: 300 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 200,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "All moods",
+     "description": "Unlocks every mood, beta ones too.",
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Allow any Android Auto host",
+     "description": "Lets any Android Auto compatible host connect to Waze's car screens, including DriveDeck, Gearslip, MyCar, Flywheel, BetterAuto, AndroidAuto and AARE, whatever its package name or signing key. Google's Android Auto keeps working.",
+     "default": true,
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Allow high refresh rate",
+     "description": "Lets Waze select supported phone display modes up to an adjustable ceiling. Does not guarantee rendering FPS.",
+     "options": [
+      {
+       "key": "targetRefreshRate",
+       "title": "Refresh rate ceiling (Hz)",
+       "description": "60 to 120 Hz. Editable in Customization. Restart Waze after changing it; higher rates may use more power.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 90,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Auto zoom",
+     "description": "Keeps your auto-zoom choice after settings sync. Choose off, on or by speed.",
+     "options": [
+      {
+       "key": "mode",
+       "title": "Auto-zoom mode",
+       "description": "Also editable in Customization after patching.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "speed",
+       "values": {
+        "Off": "no",
+        "On": "yes",
+        "By speed": "speed"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Average speed zone bar",
+     "description": "Bar with progress and your average speed in an average speed zone. Off until switched on.",
+     "default": true,
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Bigger alert pins",
+     "description": "Bigger alert pins on the map.",
+     "options": [
+      {
+       "key": "size",
+       "title": "Pin size (%)",
+       "description": "50–300. Waze: 100.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 150,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Bigger speedometer",
+     "description": "Bigger speedometer and speed limit digits.",
+     "default": true,
+     "options": [
+      {
+       "key": "speed",
+       "title": "Speed digits (dp)",
+       "description": "Waze: 26.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 32,
+       "values": null
+      },
+      {
+       "key": "units",
+       "title": "Unit label (dp)",
+       "description": "The mph or km/h label. Waze: 12.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 14,
+       "values": null
+      },
+      {
+       "key": "limit",
+       "title": "Speed limit sign digits (sp)",
+       "description": "Limits under 100. Waze: 20.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 24,
+       "values": null
+      },
+      {
+       "key": "limitThreeDigits",
+       "title": "Speed limit sign digits, 100 and over (sp)",
+       "description": "Waze: 13.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 16,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Broadcast navigation data",
+     "description": "Broadcasts current speed, road limits, road alerts and approaching/active average-speed zones locally, including in the background. Includes a silent startup and health API for patched Maps/Vela; no overlay required.",
+     "default": true,
+     "options": [
+      {
+       "key": "receiverPackage",
+       "title": "Receiver package",
+       "description": "Optional target app package. Blank broadcasts to running compatible local receivers.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Car alerts as notifications",
+     "description": "Uses car notifications for supported Waze alerts. Availability depends on the car host.",
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Car reconnect grace period",
+     "description": "Defers Android Auto projection shutdown for brief disconnections. Leaves the phone background timeout unchanged.",
+     "options": [
+      {
+       "key": "minutes",
+       "title": "Reconnect grace period (minutes)",
+       "description": "1 to 10 minutes. Also editable in Customization; restart Waze/reconnect to apply.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 2,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Car traffic meter",
+     "description": "Enables the traffic meter on supported car navigation screens.",
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Change app name and icon",
+     "description": "Sets the launcher and app-switcher name, with a choice of launcher icon styles on light or dark backgrounds.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Shown on the home screen and Android Auto.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "De-Waze",
+       "values": null
+      },
+      {
+       "key": "launcherIcon",
+       "title": "Launcher icon",
+       "description": "Waze's own icon, or one of five mascot styles on a light or dark background.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "stock",
+       "values": {
+        "Waze (original)": "stock",
+        "Waze logo": "logo",
+        "Bold blue mascot": "bold",
+        "Mascot over folded map": "map",
+        "Cyan mascot on black": "black",
+        "Cyan long shadow": "shadow"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Extra map info",
+     "description": "Separate switches for an always-visible compass and available toll prices.",
+     "options": [
+      {
+       "key": "compass",
+       "title": "Always show compass",
+       "description": "Adds a compass switch in Customization.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tolls",
+       "title": "Toll prices",
+       "description": "Shows prices when supplied with route data. Adds a separate switch in Customization.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Flock cameras",
+     "description": "Chime when a Flock camera is ahead, from OpenStreetMap. No map pins or routing. Off until switched on.",
+     "default": true,
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Full black",
+     "description": "True black dark mode for AMOLED screens.",
+     "default": true,
+     "options": [
+      {
+       "key": "blackMap",
+       "title": "Black night map",
+       "description": "The night map in black too.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes sponsored pins, stop ads and ad tracking.",
+     "default": true,
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Hide recent destinations",
+     "description": "Hides the native recent-destination list. Waze still stores the history; favorites and future events stay available.",
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Lane guidance",
+     "description": "Enables lane guidance and optional straight-ahead hints. Keeps your Waze lane-guidance preference.",
+     "options": [
+      {
+       "key": "straightAhead",
+       "title": "Straight-ahead hints",
+       "description": "Adds a separate switch in Customization. Lane data must be available for the road.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Map skin",
+     "description": "Bigger map labels, a wider arrow and a warm day background.",
+     "default": true,
+     "options": [
+      {
+       "key": "fontHuge",
+       "title": "Map labels: huge",
+       "description": "Waze: 14.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 18,
+       "values": null
+      },
+      {
+       "key": "fontBig",
+       "title": "Map labels: big",
+       "description": "Waze: 12.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 14,
+       "values": null
+      },
+      {
+       "key": "fontMedium",
+       "title": "Map labels: medium",
+       "description": "Waze: 10.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 12,
+       "values": null
+      },
+      {
+       "key": "fontSmall",
+       "title": "Map labels: small",
+       "description": "Waze: 8.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 10,
+       "values": null
+      },
+      {
+       "key": "arrowHead",
+       "title": "Navigation arrow head width",
+       "description": "Times the tail width. Waze: 3.0.",
+       "required": true,
+       "type": "kotlin.Float",
+       "default": 10,
+       "values": null
+      },
+      {
+       "key": "dayBackground",
+       "title": "Day map background (hex)",
+       "description": "Waze: fafcfa.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "ebe7dd",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Native camera and hazard controls",
+     "description": "Keeps selected Waze camera and crosswalk alerts enabled, including map and notification gates. Needs Waze data.",
+     "options": [
+      {
+       "key": "phone",
+       "title": "Phone-use cameras",
+       "description": "Adds a separate Customization switch.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bus",
+       "title": "Bus-lane cameras",
+       "description": "Adds a separate Customization switch.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "carpool",
+       "title": "Carpool-lane cameras",
+       "description": "Adds a separate Customization switch.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hov",
+       "title": "HOV-lane cameras",
+       "description": "Adds a separate Customization switch.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "noise",
+       "title": "Noise cameras",
+       "description": "Adds a separate Customization switch.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "raisedCrosswalks",
+       "title": "Raised crosswalks",
+       "description": "Adds a separate Customization switch.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "highwayCrosswalks",
+       "title": "Highway crosswalks",
+       "description": "Adds a separate Customization switch.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Navigation distances",
+     "description": "Android Auto heads-up distances and the traffic bar threshold.",
+     "options": [
+      {
+       "key": "headsUp",
+       "title": "Android Auto heads-up, normal roads (m)",
+       "description": "Waze: 200 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1200,
+       "values": null
+      },
+      {
+       "key": "headsUpFreeway",
+       "title": "Android Auto heads-up, freeways (m)",
+       "description": "Waze: 500 m.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1300,
+       "values": null
+      },
+      {
+       "key": "trafficBar",
+       "title": "Traffic bar: time in traffic (s)",
+       "description": "Waze: 360 s.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 180,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "No AI reporting",
+     "description": "Turns off Gemini voice reporting.",
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "No Google Assistant",
+     "description": "Removes Google Assistant from Waze.",
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Open without device location",
+     "description": "Opens Waze with location off and uses it once it is on. Still needs the location permission.",
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Remove permissions",
+     "description": "Removes contacts, calendar, phone, camera and advertising ID access.",
+     "default": true,
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Remove sign-in prompts",
+     "description": "Stops Waze's own reminder to register your account.",
+     "default": true,
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "No crash reports, usage stats or performance data. Traffic reporting stays.",
+     "default": true,
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Report speed limit",
+     "description": "Lets you correct speed limits from the speedometer (unverified).",
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Share Waze Alerts with external applications",
+     "description": "Shares Waze's road alerts with patched apps on this phone, such as Ungoogled Maps and Vela Maps. Waze must be signed in and open.",
+     "default": true,
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Answers privacy and terms consent silently and declines ad personalization without showing a screen.",
+     "default": true,
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "SoundCloud in Waze",
+     "description": "Adds SoundCloud to Waze's built-in audio player. Show list displays the signed-in Feed and playable mixes, not the personal Library. SoundCloud Home recommendations are not included.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Speed bump controls",
+     "description": "Independent controls to show speed bumps on the map and silence their on-route warnings.",
+     "options": [
+      {
+       "key": "map",
+       "title": "Map markers",
+       "description": "Adds Show speed bumps on map in Customization.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "silence",
+       "title": "Silence warnings",
+       "description": "Adds a separate suppression switch; does not hide map markers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Speed camera alerts",
+     "description": "Chime when a speed camera is ahead, from OpenStreetMap, in any country. No map pins or routing. Off until switched on.",
+     "default": true,
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Speed camera sound at any speed",
+     "description": "Plays the camera sound even when you are not speeding.",
+     "default": true,
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Speed cameras everywhere",
+     "description": "Camera and police alerts in every country. Camera warnings are illegal in some.",
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Speed limit controls",
+     "description": "Keeps the speed limit visible and enables limit-drop warnings with an editable distance.",
+     "options": [
+      {
+       "key": "alwaysShow",
+       "title": "Always show speed limit",
+       "description": "Adds a separate visibility switch. Reporting and sign style stay independent.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "limitDrops",
+       "title": "Limit-drop warnings",
+       "description": "Adds a separate warning switch in Customization.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "distance",
+       "title": "Limit-drop warning distance (m)",
+       "description": "0 to 20000 metres. Also editable in Customization after patching.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 1000,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Speed limit sign",
+     "description": "One speed limit sign style in every country.",
+     "options": [
+      {
+       "key": "style",
+       "title": "Sign style",
+       "description": "Waze picks by country.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "us",
+       "values": {
+        "US (white rectangle)": "us",
+        "World (red circle)": "world"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Stay awake in the background",
+     "description": "Keeps Waze running without a route so its alerts keep reaching Maps. Uses more battery.",
+     "options": [
+      {
+       "key": "minutes",
+       "title": "Minutes in the background",
+       "description": "Waze: 10.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 180,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.26.90.901",
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "Use the system voice for navigation",
+     "description": "Speaks Waze navigation chunks through the phone's selected text-to-speech engine instead of Waze's downloaded voice recordings. Waze already supplies the chunk text, so no speech recognition is needed. Select DriveDeck as the system engine to hear the local DriveDeck voice; otherwise the original voice remains the fallback.",
+     "versions": [
+      "com.waze@5.27.0.1"
+     ]
+    },
+    {
+     "name": "YT Music Morphe in Waze",
+     "description": "Adds YT Music Morphe to Waze's built-in audio player. Show list displays supported Home recommendations and mixes, not your personal Library. Available shelves depend on the installed client.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageNames",
+       "title": "Package names",
+       "description": "Comma separated package names of patched YouTube Music apps. Installed repackaged YouTube Music apps are also detected automatically.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.youtube.music",
+       "values": null
+      },
+      {
+       "key": "homeShelfTitles",
+       "title": "Home shelf titles",
+       "description": "Home section titles separated by |, matching the language used in YT Music. Speed dial is always included. Only sections returned by the installed Morphe client are shown.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Mixed for you|Covers and remixes|Long listens",
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "ShindouAris/morphe-patches",
+   "url": "https://github.com/ShindouAris/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-17",
+   "author": "ShindouAris",
+   "description": "Various patches for driving apps that i made ;)",
+   "changelogUrl": "https://raw.githubusercontent.com/ShindouAris/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ShindouAris/morphe-patches",
+   "patches": [
+    {
+     "name": "Add microG-RE support for Waze",
+     "description": "Signs in to your Google account through microG-RE (MicroG-RE or ReVanced GmsCore) instead of Google Play services. Not for root installs; for original microG, use Add original microG support for Waze.",
+     "category": "microG-RE",
+     "versions": [
+      "com.waze@5.27.90.900"
+     ]
+    },
+    {
+     "name": "Add original microG support for Waze",
+     "description": "Signs in through original microG on ROMs with signature spoofing. Keeps Waze's own package name; allow signature spoofing for it.",
+     "category": "microG",
+     "versions": [
+      "com.waze@5.27.90.900"
+     ]
+    },
+    {
+     "name": "Waze Mod",
+     "description": "Adds the Waze Mod to Waze: its alert lists, speed signs, HUD link, settings and more.",
+     "versions": [
+      "com.waze@5.27.90.900"
+     ]
+    },
+    {
+     "name": "Patched YouTube Music",
+     "description": "Adds installed Morphe or ReVanced YouTube Music builds that expose the Waze audio SDK.",
+     "preRelease": true,
+     "versions": [
+      "com.waze@5.27.90.900"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "VoltoxderEchte/waze-gearslip-morphe-patch",
+   "url": "https://github.com/VoltoxderEchte/waze-gearslip-morphe-patch",
+   "stars": 6,
+   "updated": "2026-10-16",
+   "author": "VoltoxderEchte",
+   "description": "Morphe patch to use Waze with Gearslip",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=VoltoxderEchte/waze-gearslip-morphe-patch",
+   "patches": [
+    {
+     "name": "Allow Gearslip",
+     "description": "Lets Gearslip, the Android Auto alternative, show Waze on the car screen. Waze's car library accepts only Android Auto itself on a phone; this adds Gearslip (and any other host you list) to the hosts it accepts. Android Auto keeps working as before.",
+     "default": true,
+     "options": [
+      {
+       "key": "hosts",
+       "title": "Accepted hosts",
+       "description": "digest,package entries separated by ';'. The digest is the SHA-256 of the host's signing certificate, 64 lowercase hex characters (apksigner verify --print-certs), or * for any certificate.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "4cc56ebdd13a54d260eca9b7e2b2ae6b30e2f225bfda8f508f0709edf084948b,app.seb3thehacker.gearslip",
+       "values": {
+        "Gearslip (release builds)": "4cc56ebdd13a54d260eca9b7e2b2ae6b30e2f225bfda8f508f0709edf084948b,app.seb3thehacker.gearslip",
+        "Gearslip (any build, also self-built)": "*,app.seb3thehacker.gearslip"
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@any (experimental)",
+      "com.waze@5.24.5.0"
+     ]
+    },
+    {
+     "name": "Fix speed drops",
+     "description": "Stops Waze from showing 0 km/h for a moment while driving on phones without Google Play services. A location without a speed gets one from the distance travelled, or keeps the last speed briefly, and short gaps between locations can be bridged. Real stops are not affected.",
+     "default": true,
+     "options": [
+      {
+       "key": "holdSeconds",
+       "title": "Hold speed (seconds)",
+       "description": "How long the last speed is kept when a location comes without one and its position is too coarse to compute one. After that the speed falls as if braking.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 2,
+       "values": null
+      },
+      {
+       "key": "braking",
+       "title": "Braking (m/s²)",
+       "description": "How fast a held speed may fall after the hold time. 4 is firm braking.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 4,
+       "values": null
+      },
+      {
+       "key": "bridgeSeconds",
+       "title": "Bridge gaps (seconds)",
+       "description": "When no location arrives while driving, continue along the last heading for at most this many seconds. 0 turns this off.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 2,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@any (experimental)",
+      "com.waze@5.24.5.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mormislaw/zeekr-adapt-morphe-patches",
+   "url": "https://github.com/mormislaw/zeekr-adapt-morphe-patches",
+   "stars": 5,
+   "updated": "2026-10-28",
+   "author": "mormislaw",
+   "description": "Morphe patches porting zeekr-adapt: adapt phone apps to Zeekr DHU head units (Waze, Apple Music, Spotify, YouTube Music, Telegram, any app)",
+   "changelogUrl": "https://raw.githubusercontent.com/mormislaw/zeekr-adapt-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mormislaw/zeekr-adapt-morphe-patches",
+   "patches": [
+    {
+     "name": "DHU adapter",
+     "description": "Adapts the app to an automotive head unit (Zeekr DHU) with a high resolution screen that reports a low density: readable single-DPI scaling, floating back/settings button and the opt-in compatibility fixes of zeekr-adapt. Uses Pine framework hooks installed from android:appComponentFactory before Application.onCreate. Preset: automotive de-mask (isAutomotiveOS → false, blank screen fix).",
+     "options": [
+      {
+       "key": "display",
+       "title": "Display / UI",
+       "description": "Category 1. Raises the density the app perceives, recomputes screen dp from the real usable pixels, unlocks orientation, adds the floating back/settings button, rounded corners, WebView text zoom and user agent. Disable for a bare shell (--no-display).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "metricsDpi",
+       "title": "Rendering DPI",
+       "description": "Density used for DisplayMetrics (rendering). Bigger means a larger UI. Keep it equal to the layout DPI. Can also be changed at runtime in the settings panel.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 280,
+       "values": {
+        "200 dpi (x1.25)": 200,
+        "240 dpi (x1.5)": 240,
+        "280 dpi (x1.75, default)": 280,
+        "320 dpi (x2.0)": 320,
+        "360 dpi (x2.25)": 360
+       }
+      },
+      {
+       "key": "configDpi",
+       "title": "Layout DPI",
+       "description": "Density written into Configuration (resource and layout selection). zeekr-adapt keeps it equal to the rendering DPI, a split density breaks fixed-size views.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 280,
+       "values": {
+        "200 dpi (x1.25)": 200,
+        "240 dpi (x1.5)": 240,
+        "280 dpi (x1.75, default)": 280,
+        "320 dpi (x2.0)": 320,
+        "360 dpi (x2.25)": 360
+       }
+      },
+      {
+       "key": "forceOrientation",
+       "title": "Unlock orientation",
+       "description": "Turns every Activity.setRequestedOrientation call into UNSPECIFIED, so portrait-locked apps follow the landscape head unit (--no-orientation disables it).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "fullscreen",
+       "title": "Fullscreen",
+       "description": "Hides the system bars in every activity. Off by default, the dp recompute accounts for the visible bars.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backButton",
+       "title": "Floating button",
+       "description": "Draggable floating button in every activity. Tap: back, long press: settings panel (DPI, button size, alpha, color, restart).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "backButtonOnlySettings",
+       "title": "Floating button opens settings only",
+       "description": "The button shows the current DPI and a tap opens the settings panel instead of going back.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backButtonSize",
+       "title": "Floating button size (dp)",
+       "description": "Size of the floating button, 24 to 96 dp.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 48,
+       "values": null
+      },
+      {
+       "key": "backButtonAlpha",
+       "title": "Floating button opacity",
+       "description": "Opacity of the floating button, 0.05 to 1.0.",
+       "required": true,
+       "type": "kotlin.Float",
+       "default": 0.5,
+       "values": null
+      },
+      {
+       "key": "backButtonColor",
+       "title": "Floating button color",
+       "description": "Color of the floating button as #RRGGBB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#4CAF50",
+       "values": null
+      },
+      {
+       "key": "roundedCorners",
+       "title": "Rounded corners",
+       "description": "Clips the activity content to rounded corners.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "roundedCornersRadius",
+       "title": "Corner radius (dp)",
+       "description": "Radius of the rounded corners.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 16,
+       "values": null
+      },
+      {
+       "key": "fontOverride",
+       "title": "Font override",
+       "description": "File name of a font inside the app's assets/fonts/ to apply to every TextView. Empty: off.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "userAgentOverride",
+       "title": "WebView user agent",
+       "description": "Returned by WebSettings.getDefaultUserAgent. Fixes web-rendered maps rejected by tile servers. Empty: keep the system user agent.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Mozilla/5.0 (Linux; Android 13; Pixel 5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+       "values": null
+      },
+      {
+       "key": "rootBypass",
+       "title": "Root bypass",
+       "description": "Category 2. Hides root and su from the app: Build.TAGS, File.exists, Runtime.exec, ProcessBuilder, PackageManager and root SystemProperties. For apps that refuse to run on rooted or userdebug head units.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "emulatorBypass",
+       "title": "Emulator bypass",
+       "description": "Category 3. De-genericises Build.* and qemu/goldfish SystemProperties.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "automotiveFix",
+       "title": "Automotive de-mask",
+       "description": "Category 4. isAutomotiveOS() and hasSystemFeature(automotive) return false, UiModeManager reports NORMAL, Configuration.uiMode loses CAR and the Android Auto connection query is blocked. Fixes the blank/white screen of car-aware apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "networkBypass",
+       "title": "Network bypass",
+       "description": "Category 5a. NetworkCapabilities.hasCapability/hasTransport and NetworkInfo.isConnected report connected (head unit internet over Ethernet/TBOX without Android validation).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "simReady",
+       "title": "SIM ready",
+       "description": "Category 5b. getSimState returns READY and key_use_cellular_data reads true. Harmful to SIM-aware apps such as phone number registration.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "mediaBridge",
+       "title": "Zeekr MediaCenter bridge",
+       "description": "Category 6. Registers the app's MediaSession with ZeekrMediaCenterService: steering wheel control, cover art, metadata and reboot resume. Adds CoverProvider, RecoveryReceiver and the com.zeekr.mediacenter package query. Media apps only.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "allowCapture",
+       "title": "Allow screen capture",
+       "description": "Category 7. Strips FLAG_SECURE so the screen can be captured or mirrored.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "debug",
+       "title": "Debug logging",
+       "description": "Category 8. Verbose logs, read with adb logcat -s DhuAdapter.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "copySign",
+       "title": "Copy original signature",
+       "description": "Category 9. Stores the genuine signer certificate of the original APK and returns it to the app's own signature self-check. Requires the original, store-signed APK.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "ak800i/morphe-patches",
+   "url": "https://github.com/ak800i/morphe-patches",
+   "stars": 4,
+   "updated": "2026-11-16",
+   "author": "ak800i",
+   "description": "Morphe patches for Waze: import and export custom voices as zipped MP3 voice packs",
+   "changelogUrl": "https://raw.githubusercontent.com/ak800i/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ak800i/morphe-patches",
+   "patches": [
+    {
+     "name": "Voice pack import and export",
+     "description": "Adds Import and Export buttons to the custom voice screen, so custom voices can be shared as zip files of MP3 prompts.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.5.0",
+      "com.waze@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "aaayd/waze-custom-patches",
+   "url": "https://github.com/aaayd/waze-custom-patches",
+   "stars": 3,
+   "updated": "2026-12-11",
+   "author": "aaayd",
+   "description": "Custom Waze themes, report icon sizing, badge selector and moods; nightly releases for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/aaayd/waze-custom-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=aaayd/waze-custom-patches",
+   "patches": [
+    {
+     "name": "Android Auto police alert distance",
+     "description": "Add a saved 50 to 10000 metre police/enforcement heads-up distance in Map display. Defaults to 1200 metres. Applies and verifies Waze's three native distance settings, with an original-distance restore option.",
+     "default": true,
+     "versions": [
+      "com.waze@5.29.4.900",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0",
+      "com.waze@5.28.90.901"
+     ]
+    },
+    {
+     "name": "Android Auto setup",
+     "description": "Bundle Waze AA Installer and add setup to Map display, with an offer after login. Requires Shizuku for the visibility repair.",
+     "default": true,
+     "versions": [
+      "com.waze@5.29.4.900",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0",
+      "com.waze@5.28.90.901"
+     ]
+    },
+    {
+     "name": "Detailed report icons at normal sizes",
+     "description": "Keep specific hazard icons when zooming out, using Waze's original small and tiny sizes. ARM64 only. Use alone or together with Selectable report icon packs from this bundle.",
+     "default": true,
+     "versions": [
+      "com.waze@5.29.4.900",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0",
+      "com.waze@5.28.90.901"
+     ]
+    },
+    {
+     "name": "Patched YouTube Music support",
+     "description": "Offer a repackaged YouTube Music (patched with Morphe or ReVanced) in Waze's audio player. The original YouTube Music keeps working. Requires Waze's server list to include YouTube Music.",
+     "default": true,
+     "versions": [
+      "com.waze@5.29.4.900",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0",
+      "com.waze@5.28.90.901"
+     ]
+    },
+    {
+     "name": "Rank badge selector",
+     "description": "Add a persistent badge appearance selector to the Mood screen: crown, sword, shield, editor, wings, none or automatic. Local display only; account rank and what other users receive are unchanged.",
+     "default": true,
+     "versions": [
+      "com.waze@5.29.4.900",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0",
+      "com.waze@5.28.90.901"
+     ]
+    },
+    {
+     "name": "Selectable map themes",
+     "description": "Add a Themes selector below Dark mode with separate original, Google Maps and OLED choices for light and dark mode.",
+     "default": true,
+     "versions": [
+      "com.waze@5.29.4.900",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0",
+      "com.waze@5.28.90.901"
+     ]
+    },
+    {
+     "name": "Selectable report icon packs",
+     "description": "Add an Icon pack selector for original or Google Maps report icons. Defaults to Google Maps unless a choice is saved. Works independently of map themes and icon sizing.",
+     "default": true,
+     "versions": [
+      "com.waze@5.29.4.900",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0",
+      "com.waze@5.28.90.901"
+     ]
+    },
+    {
+     "name": "Speed camera sound below speed limit",
+     "description": "Enable Waze's speed camera sound below the speed limit. Reapplies after configuration updates. Camera alerts and audible sound must remain enabled in Waze.",
+     "default": true,
+     "versions": [
+      "com.waze@5.29.4.900",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0",
+      "com.waze@5.28.90.901"
+     ]
+    },
+    {
+     "name": "Unlock driver moods",
+     "description": "Unlock the mood picker, including Robot, 8-bit, Dino and beta moods, and expose special/hidden moods present in the local catalogue. Does not grant editor permissions or download unavailable campaigns.",
+     "default": true,
+     "versions": [
+      "com.waze@5.29.4.900",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0",
+      "com.waze@5.28.90.901"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "CasketPizza/morphe-waze-system-tts",
+   "url": "https://github.com/CasketPizza/morphe-waze-system-tts",
+   "stars": 3,
+   "updated": "2026-09-29",
+   "author": "CasketPizza",
+   "description": "Enables Androids default TTS engine",
+   "changelogUrl": "https://raw.githubusercontent.com/CasketPizza/morphe-waze-system-tts/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CasketPizza/morphe-waze-system-tts",
+   "patches": [
+    {
+     "name": "Use Android system TTS for navigation",
+     "description": "Adds a system TTS control to Settings and replaces online navigation chunks using Android's default engine.",
+     "default": true,
+     "versions": [
+      "com.waze@5.24.5.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Pilotkosinus/morphe-waze-patches",
+   "url": "https://github.com/Pilotkosinus/morphe-waze-patches",
+   "stars": 3,
+   "updated": "2026-10-15",
+   "author": "Pilotkosinus",
+   "description": "Morphe patches for Waze: Patched YouTube Music support, customizable patch settings, speed camera sounds, and Google Assistant integration.",
+   "changelogUrl": "https://raw.githubusercontent.com/Pilotkosinus/morphe-waze-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Pilotkosinus/morphe-waze-patches",
+   "patches": [
+    {
+     "name": "Always Play Speed Camera Sound",
+     "description": "Waze shows speed camera alerts on screen, but plays the alert sound only when you drive above the speed limit. This patch plays the sound for every speed camera. Can be turned off in the Morphe patch settings.",
+     "default": true,
+     "versions": [
+      "com.waze@any (experimental)",
+      "com.waze@5.25.0.1"
+     ]
+    },
+    {
+     "name": "Google Assistant Button",
+     "description": "Adds a button below the audio and sound buttons of the map. It opens the voice assistant of the device on top of Waze, so the map stays visible.",
+     "default": true,
+     "versions": [
+      "com.waze@any (experimental)",
+      "com.waze@5.25.0.1"
+     ]
+    },
+    {
+     "name": "Morphe Patch Settings",
+     "description": "Adds \"Morphe Patch Einstellungen\" at the bottom of the Waze settings. It shows all applied Morphe patches with a switch to turn each of them on or off.",
+     "default": true,
+     "versions": [
+      "com.waze@any (experimental)",
+      "com.waze@5.25.0.1"
+     ]
+    },
+    {
+     "name": "Waze – Patched YouTube Music Support",
+     "description": "Adds a repackaged YouTube Music app (for example patched with Morphe) to the audio partners of Waze, so it can be selected and controlled from the Waze music player. The original YouTube Music app keeps working.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageNames",
+       "title": "Package names",
+       "description": "Comma separated package names of patched YouTube Music apps. Installed repackaged YouTube Music apps are also detected automatically.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.youtube.music",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@any (experimental)",
+      "com.waze@5.25.0.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "avano/morphe-patches",
+   "url": "https://github.com/avano/morphe-patches",
+   "stars": 2,
+   "updated": "2026-11-11",
+   "author": "avano",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/avano/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=avano/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Android Auto turn-by-turn",
+     "description": "Stops Waze from turn-by-turn updates to the car's instrument cluster.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.0.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "DutchPharaoh/DutchPharaoh-Patches",
+   "url": "https://github.com/DutchPharaoh/DutchPharaoh-Patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "DutchPharaoh",
+   "description": "A collection of Morphe patches by DutchPharaoh, in one source.",
+   "changelogUrl": "https://raw.githubusercontent.com/DutchPharaoh/DutchPharaoh-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=DutchPharaoh/DutchPharaoh-Patches",
+   "patches": [
+    {
+     "name": "Alerts bar in Android Auto",
+     "description": "Shows a vertical bar on the right of the Android Auto map with the reports on your route in the next 10 km: speed cameras, police, accidents, jams, hazards and closures. In a section control zone it also shows your average speed, the speed limit and the distance left.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.4.900"
+     ]
+    },
+    {
+     "name": "Favorites on map",
+     "description": "Always shows your favorites as stars with their name on the map, on the phone and in Android Auto, also when not navigating.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.4.900"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Johnnycyan/waze-morphe-patches",
+   "url": "https://github.com/Johnnycyan/waze-morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-01",
+   "author": "Johnnycyan",
+   "description": "Waze patches from nl-morphe-patches + system TTS, auto-synced and verified",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Johnnycyan/waze-morphe-patches",
+   "patches": [
+    {
+     "name": "ElevenLabs voice for navigation",
+     "description": "Speaks navigation instructions and alerts with an ElevenLabs voice. Adds an \"ElevenLabs voice\" entry to Waze settings for the API key, voice and model. Waze's own voice plays whenever ElevenLabs is off, not configured or unreachable.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.0.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pomee4/waze-audio-patches",
+   "url": "https://github.com/pomee4/waze-audio-patches",
+   "stars": 2,
+   "updated": "2026-11-24",
+   "author": "pomee4",
+   "description": "Morphe patch: add a custom music app (e.g. myspoti) to the Waze audio player",
+   "changelogUrl": "https://raw.githubusercontent.com/pomee4/waze-audio-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pomee4/waze-audio-patches",
+   "patches": [
+    {
+     "name": "Add custom audio app",
+     "description": "Adds music apps of your choice (default: myspoti) to the Waze audio player. Waze controls them through their standard Android media service, without the apps needing the Waze SDK.",
+     "default": true,
+     "preRelease": true,
+     "options": [
+      {
+       "key": "audioAppPackageName",
+       "title": "Audio app package names",
+       "description": "Package name of the music app to add to the Waze audio player, or several package names separated by commas. Each app must have a MediaBrowserService, as used by Android Auto.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.myspoti.stable",
+       "values": null
+      },
+      {
+       "key": "audioAppName",
+       "title": "Audio app names",
+       "description": "Name shown for each app in the Waze audio player, separated by commas, in the same order as the package names.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "myspoti",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.28.0.0",
+      "com.waze@5.27.5.0",
+      "com.waze@5.26.5.0",
+      "com.waze@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Uses GmsCore (app.revanced.android.gms) instead of Google Play Services, so Google sign-in and other Google services work in the re-signed app. GmsCore must be installed.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.waze@5.28.0.0",
+      "com.waze@5.27.5.0",
+      "com.waze@5.26.5.0",
+      "com.waze@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "quangmach/waze-minimize-search-bar",
+   "url": "https://github.com/quangmach/waze-minimize-search-bar",
+   "stars": 2,
+   "updated": "2026-11-29",
+   "author": "quangmach",
+   "description": "Morphe patch to minimize the Waze Mod search bar",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=quangmach/waze-minimize-search-bar",
+   "patches": [
+    {
+     "name": "Add navigation and alert widget",
+     "description": "Adds a horizontal widget for the next turn, speed, posted limit and upcoming Waze alerts.",
+     "versions": [
+      "com.waze@5.28.5.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Advanced Speedometer",
+     "description": "Move and resize the in-app speedometer. Double-tap to swap the speedometer and speed limit. Keep the indicator visible while panning the map.",
+     "versions": [
+      "com.waze@5.28.5.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Car mode when Waze inactive on Android Auto",
+     "description": "Keep the phone map available while Waze is off the Android Auto screen, open shared destinations on Waze’s current display, and center the landscape phone map.",
+     "versions": [
+      "com.waze@5.28.5.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Waze Minimize Search Bar",
+     "description": "Tap the map to hide or reveal the search bar; hide it after 10 seconds of inactivity.",
+     "default": true,
+     "versions": [
+      "com.waze@5.28.5.0 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "SledgeSune/morphe-patches",
+   "url": "https://github.com/SledgeSune/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-06",
+   "author": "SledgeSune",
+   "description": "Personal Morphe patches. Made by AI (Claude), not me. Personal use only.",
+   "changelogUrl": "https://raw.githubusercontent.com/SledgeSune/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=SledgeSune/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable reroute auto-accept",
+     "description": "Removes the countdown from the \"faster route found\" prompt while driving, so the route only changes when you tap the button yourself.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.0.1",
+      "com.waze@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep Waze alive",
+     "description": "Lets Waze stay open in the background longer before it closes itself (Waze's \"background timeout\", normally set by Waze's servers).",
+     "default": true,
+     "options": [
+      {
+       "key": "minutes",
+       "title": "Time in the background",
+       "description": "How long Waze may stay in the background before it closes itself. Longer uses more battery if you leave Waze open.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 60,
+       "values": {
+        "30 minutes": 30,
+        "1 hour": 60,
+        "2 hours": 120,
+        "12 hours": 720
+       }
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.0.1",
+      "com.waze@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes sponsored pins on the map, sponsored search results, the full-screen ad when stopped and promotional launch screens.",
+     "default": true,
+     "versions": [
+      "com.waze@5.27.0.1",
+      "com.waze@any (experimental)"
+     ]
+    },
+    {
+     "name": "Trip history",
+     "description": "Records how long each drive took and how far you drove. Shows it next to each place under Recent in \"Where to?\", and lists all drives under \"Trip history\" in the side menu. With \"Stop the timer myself\" on, the drive's timer keeps running when Waze says you've arrived, and a button lets you stop it when you've actually finished.",
+     "default": true,
+     "options": [
+      {
+       "key": "manualStop",
+       "title": "Stop the timer myself",
+       "description": "Waze often decides you've arrived before you've really stopped, which cuts the drive's recorded time short. With this on, the timer keeps running past that point and a button appears so you can stop it when you've actually finished. With it off, arriving ends the drive as before.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.waze@5.27.0.1",
+      "com.waze@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "heltonricardo/morphe-patches",
+   "url": "https://github.com/heltonricardo/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-02",
+   "author": "heltonricardo",
+   "description": "🧩 Custom Morphe patches for Android apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/heltonricardo/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heltonricardo/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide route balloons",
+     "description": "Removes the street name balloons shown along the route on the Waze map.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Speed camera sound at any speed",
+     "description": "Plays Waze's own speed camera sound at any speed, only for cameras from Waze's own database. Does not use OpenStreetMap or any other external camera data.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "svenit/duoauto-patches",
+   "url": "https://github.com/svenit/duoauto-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "svenit",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/svenit/duoauto-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=svenit/duoauto-patches",
+   "patches": [
+    {
+     "name": "Add microG-RE support for Waze",
+     "description": "Signs in to your Google account through microG-RE (MicroG-RE or ReVanced GmsCore) instead of Google Play services. Not for root installs; for original microG, use Add original microG support for Waze.",
+     "category": "microG-RE",
+     "versions": [
+      "com.waze@5.27.90.900"
+     ]
+    },
+    {
+     "name": "Add original microG support for Waze",
+     "description": "Signs in through original microG on ROMs with signature spoofing. Keeps Waze's own package name; allow signature spoofing for it.",
+     "category": "microG",
+     "versions": [
+      "com.waze@5.27.90.900"
+     ]
+    },
+    {
+     "name": "Waze Mod",
+     "description": "Adds the Waze Mod to Waze: its alert lists, speed signs, HUD link, settings and more.",
+     "versions": [
+      "com.waze@5.27.90.900"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "spartan-lab/morphe/waze-custom-patches",
+   "url": "https://gitlab.com/spartan-lab/morphe/waze-custom-patches",
+   "stars": 0,
+   "updated": "2026-11-30",
+   "author": "spartan-lab",
+   "description": "Custom Waze themes, report icon sizing, badge selector and moods; nightly releases for use with Morphe | Read-only mirror; development happens on a self-hosted GitLab. Changes pushed here are not kept.",
+   "changelogUrl": "https://gitlab.com/spartan-lab/morphe/waze-custom-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=spartan-lab/morphe/waze-custom-patches",
+   "patches": [
+    {
+     "name": "Android Auto police alert distance",
+     "description": "Add a saved 50 to 10000 metre police/enforcement heads-up distance in Map display. Defaults to 1200 metres. Applies and verifies Waze's three native distance settings, with an original-distance restore option.",
+     "default": true,
+     "versions": [
+      "com.waze@5.28.90.901",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0"
+     ]
+    },
+    {
+     "name": "Android Auto setup",
+     "description": "Bundle Waze AA Installer and add setup to Map display, with an offer after login. Requires Shizuku for the visibility repair.",
+     "default": true,
+     "versions": [
+      "com.waze@5.28.90.901",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0"
+     ]
+    },
+    {
+     "name": "Detailed report icons at normal sizes",
+     "description": "Keep specific hazard icons when zooming out, using Waze's original small and tiny sizes. ARM64 only. Use alone or together with Selectable report icon packs from this bundle.",
+     "default": true,
+     "versions": [
+      "com.waze@5.28.90.901",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0"
+     ]
+    },
+    {
+     "name": "Rank badge selector",
+     "description": "Add a persistent badge appearance selector to the Mood screen: crown, sword, shield, editor, wings, none or automatic. Local display only; account rank and what other users receive are unchanged.",
+     "default": true,
+     "versions": [
+      "com.waze@5.28.90.901",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0"
+     ]
+    },
+    {
+     "name": "Selectable map themes",
+     "description": "Add a Themes selector below Dark mode with separate original, Google Maps and OLED choices for light and dark mode.",
+     "default": true,
+     "versions": [
+      "com.waze@5.28.90.901",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0"
+     ]
+    },
+    {
+     "name": "Selectable report icon packs",
+     "description": "Add an Icon pack selector for original or Google Maps report icons. Defaults to Google Maps unless a choice is saved. Works independently of map themes and icon sizing.",
+     "default": true,
+     "versions": [
+      "com.waze@5.28.90.901",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0"
+     ]
+    },
+    {
+     "name": "Speed camera sound below speed limit",
+     "description": "Enable Waze's speed camera sound below the speed limit. Reapplies after configuration updates. Camera alerts and audible sound must remain enabled in Waze.",
+     "default": true,
+     "versions": [
+      "com.waze@5.28.90.901",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0"
+     ]
+    },
+    {
+     "name": "Unlock driver moods",
+     "description": "Unlock the mood picker, including Robot, 8-bit, Dino and beta moods, and expose special/hidden moods present in the local catalogue. Does not grant editor permissions or download unavailable campaigns.",
+     "default": true,
+     "versions": [
+      "com.waze@5.28.90.901",
+      "com.waze@5.24.5.0",
+      "com.waze@5.24.0.2",
+      "com.waze@5.18.5.0",
+      "com.waze@5.21.0.0",
+      "com.waze@5.26.0.0",
+      "com.waze@5.28.5.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

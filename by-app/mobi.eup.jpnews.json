@@ -1,0 +1,78 @@
+{
+ "package": "mobi.eup.jpnews",
+ "name": "Todaii: Learn Japanese N5-N1",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 34,
+   "updated": "2026-12-17",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "mobi.eup.jpnews@5.6.1",
+      "mobi.eup.jpnews@5.6.2"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes Google sign-in work by signing in through microG RE (GmsCore) instead of Google Play services. Needs microG RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "mobi.eup.jpnews@5.6.1",
+      "mobi.eup.jpnews@5.6.2"
+     ]
+    },
+    {
+     "name": "Premium unlock",
+     "description": "Unlocks the client-side Premium and Premium AI checks and removes ads, the Premium upsell sheet and the marketing popup.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "mobi.eup.jpnews@5.6.1",
+      "mobi.eup.jpnews@5.6.2"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "mobi.eup.jpnews@5.6.1",
+      "mobi.eup.jpnews@5.6.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "epxec/android-patches",
+   "url": "https://github.com/epxec/android-patches",
+   "stars": 25,
+   "updated": "2026-10-02",
+   "author": "epxec",
+   "description": "Patches for \"useful\" apps",
+   "changelogUrl": "https://raw.githubusercontent.com/epxec/android-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=epxec/android-patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Enables premium",
+     "default": true,
+     "versions": [
+      "mobi.eup.jpnews@5.5.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

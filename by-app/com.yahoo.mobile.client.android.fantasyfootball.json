@@ -1,0 +1,107 @@
+{
+ "package": "com.yahoo.mobile.client.android.fantasyfootball",
+ "name": "Yahoo Fantasy Sports",
+ "bundles": [
+  {
+   "repo": "btraas/btraas-morphe-patches",
+   "url": "https://github.com/btraas/btraas-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-01",
+   "author": "btraas",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/btraas/btraas-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=btraas/btraas-morphe-patches",
+   "patches": [
+    {
+     "name": "Classic players list",
+     "description": "Adds a switch to bring back the league's Players tab from before May 2026, with Top Available Players and its full list and filters.",
+     "default": true,
+     "versions": [
+      "com.yahoo.mobile.client.android.fantasyfootball@12.13.1"
+     ]
+    },
+    {
+     "name": "Custom app name",
+     "description": "Changes the app name shown on the home screen and in the app drawer.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name of the app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Yahoo Fantasy Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.yahoo.mobile.client.android.fantasyfootball@12.13.1"
+     ]
+    },
+    {
+     "name": "Customize home screen",
+     "description": "Adds switches to hide parts of the home screen, such as the promo banners and the shop button.",
+     "default": true,
+     "versions": [
+      "com.yahoo.mobile.client.android.fantasyfootball@12.13.1"
+     ]
+    },
+    {
+     "name": "Disable league tab swiping",
+     "description": "Adds a switch to stop swiping from moving between the Team, Standings, Players and League tabs, so wide tables scroll sideways instead.",
+     "default": true,
+     "versions": [
+      "com.yahoo.mobile.client.android.fantasyfootball@12.13.1"
+     ]
+    },
+    {
+     "name": "Game start reminder",
+     "description": "Adds a notification 30 minutes before the first game of the day that your players play in, if you have not opened one of your teams yet that day. Game times come from ESPN's public scoreboard, which is sent only the sport and the date.",
+     "default": true,
+     "versions": [
+      "com.yahoo.mobile.client.android.fantasyfootball@12.13.1"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Uses GmsCore (microG) instead of Google Play services, so Sign in with Google works in the patched app. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "com.yahoo.mobile.client.android.fantasyfootball@12.13.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides ads, including video ads. Can be turned off.",
+     "default": true,
+     "versions": [
+      "com.yahoo.mobile.client.android.fantasyfootball@12.13.1"
+     ]
+    },
+    {
+     "name": "Hide sports",
+     "description": "Adds switches to hide a sport from the app.",
+     "default": true,
+     "versions": [
+      "com.yahoo.mobile.client.android.fantasyfootball@12.13.1"
+     ]
+    },
+    {
+     "name": "Remember Players filters",
+     "description": "Opens the Players tab with the filters last used for each sport, such as the stats period and position, instead of the defaults. Also works with the Classic players list.",
+     "default": true,
+     "versions": [
+      "com.yahoo.mobile.client.android.fantasyfootball@12.13.1"
+     ]
+    },
+    {
+     "name": "Support cloned app sign-in",
+     "description": "Lets an app cloned with \"Clone app\" sign in: Yahoo's sign-in code is given the original package name, and accounts get a type of their own.",
+     "versions": [
+      "com.yahoo.mobile.client.android.fantasyfootball@12.13.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

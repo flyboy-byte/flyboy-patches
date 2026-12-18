@@ -1,0 +1,57 @@
+{
+ "package": "com.termux",
+ "name": "Termux",
+ "bundles": [
+  {
+   "repo": "huni-ee/hayul-patches",
+   "url": "https://github.com/huni-ee/hayul-patches",
+   "stars": 1,
+   "updated": "2026-12-13",
+   "author": "huni-ee",
+   "description": "Hayul 기반 카카오톡·Termux용 Morphe 패치",
+   "changelogUrl": "https://raw.githubusercontent.com/huni-ee/hayul-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=huni-ee/hayul-patches",
+   "patches": [
+    {
+     "name": "Add shared user ID",
+     "description": "Sets the same shared user ID for KakaoTalk and Termux so they can access each other's data. Both apps must be signed with the same key.",
+     "default": true,
+     "versions": [
+      "com.termux@googleplay.2025.01.18",
+      "com.termux@googleplay.2025.10.05",
+      "com.termux@googleplay.2026.01.07",
+      "com.termux@googleplay.2026.02.11",
+      "com.termux@googleplay.2026.06.21",
+      "com.termux@googleplay.2026.10.09"
+     ]
+    },
+    {
+     "name": "Provide Original app certificate",
+     "description": "Automatically saves the app's original signing certificate in the patched APK for Hayul to use.",
+     "default": true,
+     "versions": [
+      "com.termux@googleplay.2025.01.18",
+      "com.termux@googleplay.2025.10.05",
+      "com.termux@googleplay.2026.01.07",
+      "com.termux@googleplay.2026.02.11",
+      "com.termux@googleplay.2026.06.21",
+      "com.termux@googleplay.2026.10.09"
+     ]
+    },
+    {
+     "name": "Spoof app signature",
+     "description": "Returns the original signing certificate when the app checks its own signature after Morphe re-signs the APK.",
+     "default": true,
+     "versions": [
+      "com.termux@googleplay.2025.01.18",
+      "com.termux@googleplay.2025.10.05",
+      "com.termux@googleplay.2026.01.07",
+      "com.termux@googleplay.2026.02.11",
+      "com.termux@googleplay.2026.06.21",
+      "com.termux@googleplay.2026.10.09"
+     ]
+    }
+   ]
+  }
+ ]
+}

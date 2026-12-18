@@ -1,0 +1,53 @@
+{
+ "package": "com.aurora.store",
+ "name": "Aurora Store",
+ "bundles": [
+  {
+   "repo": "better-patched/enhanced-morphe-patches",
+   "url": "https://github.com/better-patched/enhanced-morphe-patches",
+   "stars": 4,
+   "updated": "2026-12-17",
+   "author": "better-patched",
+   "description": "Adding functionality to apps that I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/better-patched/enhanced-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=better-patched/enhanced-morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED theme",
+     "description": "Adds Dark (AMOLED) option to Aurora Store theme settings with pure #000000 black surfaces (supports Dynamic Colors and English/Russian).",
+     "default": true,
+     "versions": [
+      "com.aurora.store@4.8.6",
+      "com.aurora.store@4.8.5"
+     ]
+    },
+    {
+     "name": "Custom accent color",
+     "description": "Adds a LocalSend-style custom accent color picker (15 presets + custom HEX code) to Aurora Store appearance settings (English/Russian).",
+     "default": true,
+     "versions": [
+      "com.aurora.store@4.8.6",
+      "com.aurora.store@4.8.5"
+     ]
+    },
+    {
+     "name": "Dhizuku & native installer picker",
+     "description": "Adds direct Dhizuku (Device Owner) installer with split APK & shared library support, silent background updates, and manual system installer picker (4.8.5 only — Dhizuku is built into Aurora Store 4.8.6+).",
+     "default": true,
+     "versions": [
+      "com.aurora.store@4.8.5"
+     ]
+    },
+    {
+     "name": "MicroG-RE & GmsCore support",
+     "description": "Allows signing in via Morphe MicroG-RE & GmsCore with a native MicroG-RE account picker alongside vanilla microG.",
+     "default": true,
+     "versions": [
+      "com.aurora.store@4.8.6",
+      "com.aurora.store@4.8.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

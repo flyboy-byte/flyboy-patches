@@ -1,0 +1,62 @@
+{
+ "package": "com.qbis.guessthecountry",
+ "name": "World Map Quiz",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.qbis.guessthecountry@3.34.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shuhaibnc/morphe-patches",
+   "url": "https://github.com/shuhaibnc/morphe-patches",
+   "stars": 25,
+   "updated": "2026-12-05",
+   "author": "shuhaibnc",
+   "description": "🐈‍⬛ Patches for niche apps",
+   "changelogUrl": "https://raw.githubusercontent.com/shuhaibnc/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=shuhaibnc/morphe-patches",
+   "patches": [
+    {
+     "name": "Amoled Dark Theme",
+     "description": "Adds amoled dark graphics to the app.",
+     "default": true,
+     "versions": [
+      "com.qbis.guessthecountry@3.38"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Premium mode, map themes, rivers, mountains, deserts, oceanic trenches, oceanic currents, lakes, islands and winds",
+     "default": true,
+     "versions": [
+      "com.qbis.guessthecountry@3.38"
+     ]
+    },
+    {
+     "name": "Remove Unwanted Promotional Icons and Ads",
+     "description": "Removes bloated promotional icons and ads from the home screen.",
+     "default": true,
+     "versions": [
+      "com.qbis.guessthecountry@3.38"
+     ]
+    }
+   ]
+  }
+ ]
+}

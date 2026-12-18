@@ -1,0 +1,1707 @@
+{
+ "package": "com.spotify.music",
+ "name": "Spotify",
+ "bundles": [
+  {
+   "repo": "spicetify/morphe-patches",
+   "url": "https://github.com/spicetify/morphe-patches",
+   "stars": 211,
+   "updated": "2026-12-07",
+   "author": "spicetify",
+   "description": "Spicetify Android patches for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/spicetify/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=spicetify/morphe-patches",
+   "patches": [
+    {
+     "name": "Clean sharing links",
+     "description": "Removes sharing identifiers and marketing parameters from open.spotify.com links. Keeps playback timestamps, context, and other parameters.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Hide Home and Browse ads",
+     "description": "Hides image and video brand-ad sections on Home and Browse. Does not suppress audio ads, player ads, or upgrade prompts. Experimental.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Hide Premium tab",
+     "description": "Hides the Premium navigation tab. Change this in Spicetify settings, then restart Spotify. Does not change your subscription or remove other ads.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Hide player ad cards",
+     "description": "Hides image brand-ad cards and embedded ad pages in Now Playing. Does not suppress audio ads or other player overlays. Experimental.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Local files from a server",
+     "description": "Streams audio from an HTTPS WebDAV folder or Jellyfin music library into Local Files and Your Library. Configure the server in Spicetify settings; playback needs Spotify's Local audio files setting. Experimental; requires byte-range support. Not available for root mount installs.",
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Pin shortcuts on Home",
+     "description": "Pick playlists, albums or Liked Songs to pin first on Home, or turn on Show only my pins to hide Spotify's other shortcuts. Pins are saved on this device; restart Spotify after changing them.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Spicetify extensions",
+     "description": "Adds Android versions of Spicetify extensions to the Spicetify Marketplace's Extensions tab, in Spicetify settings, each off until you turn it on. Trash Bin skips the songs and artists you throw away, Play a random song adds a Random pill on Home, Shuffle+ plays in a truly random order from a long press on Now Playing's shuffle button or a playlist's menu, and Hide podcasts hides podcasts and episodes, and audiobooks unless you turn that off. Also: WikiFy, What It Means, YT Video, Extended copy, Image opener, Display full Album date, What's That Genre?, WhoAdded, Find Duplicates, Auto Skip, Skip by duration, Skip after timestamp, AI Band Blocker, Basify, SkipStats, Session Stats, Star Ratings, Writeify, Playlists with this song, Playlist intersection, Find duplicate tracks, All of Artist, Play without Context, Context Switcher, LuckyLP, Autoplay, Weighted Playlists, Bookmark, Loopy Loop, Skip song part, Play Next and Queue Time.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Theme colors",
+     "description": "Choose a theme, such as OLED, or your own colors in Spicetify settings. Requires Android 11 or later. Some screens and hardcoded colors keep Spotify's colors.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 103,
+   "updated": "2026-12-18",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Android Auto & Car Head Unit Bridge",
+     "description": "Expands SpotifyMediaBrowserService caller verification so patched and cloned Spotify builds work seamlessly on Android Auto, DHU, and Headunit Reloaded.",
+     "default": true,
+     "category": "07 · Setup & Coexistence",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Audio Clarity EQ, Sub-Bass Boost & Stereo Balance",
+     "description": "Combines 5-Band Audio Clarity EQ, dedicated Sub-Bass Boost DSP (0–100%), and Stereo Balance / Single-Ear Mono downmix inside Aurora Hub.",
+     "default": true,
+     "category": "02 · Playback & Audio DSP",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Audiophile DAC, A-B Loop, Shuffle+ & Auto-Skipper",
+     "description": "Bundles Audiophile DAC/BT kHz telemetry, Track A-B Section Repeater, Fisher-Yates Queue Shuffler, Smart Track Auto-Skipper, and 1-tap Instant Blacklist inside Aurora Hub.",
+     "default": true,
+     "category": "02 · Playback & Audio DSP",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Auto-Pause Shield, Multipoint Guard & Focus Recovery",
+     "description": "Pauses on headphone disconnect, suppresses Bluetooth Multipoint pause/resume loops, and recovers playback after transient audio-focus interruptions.",
+     "default": true,
+     "category": "02 · Playback & Audio DSP",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Biometric PIN Lock, Recents Shield & Per-App Proxy",
+     "description": "Combines PBKDF2-HMAC-SHA256 PIN app lock, Recents FLAG_SECURE thumbnail privacy shield, and per-app HTTP/SOCKS5 proxy router — each toggleable inside Aurora Hub.",
+     "default": true,
+     "category": "06 · Privacy & Security",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block playlist display ads & ad telemetry",
+     "description": "Disables 19 verified Spotify flags for playlist display/HTML/sponsored-video ads, Premium upsell dialogs, and ComScore ad telemetry (live-toggleable in Aurora Hub).",
+     "default": true,
+     "category": "01 · Ads & Upsell Blocker",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Chat, AI DJ, Jam & Social Hidden Lab",
+     "description": "Bundles 5 independent hidden social/AI labs (AI DJ v2 & Car Lossless, Free Jam Hosting & Listen-Along, Direct Chat & AI MiniChat, DJ Mixing & AI Playlist, Curator Stats/Listening Party/Comments) — each toggleable individually inside Aurora Hub. [Off by default]",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clean Spotify tracking share URLs",
+     "description": "Removes tracking parameters (si, utm_*, context) from Spotify links you share or copy.",
+     "default": true,
+     "category": "06 · Privacy & Security",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom Accent Studio, Vinyl DSP & RoundyUI",
+     "description": "Bundles live Custom Accent Color Studio, Vinyl Pitch & Slowed+Reverb DSP, and RoundyUI soft-corner outline polish — each toggleable inside Aurora Hub.",
+     "default": true,
+     "category": "05 · Appearance & OLED",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom Spotify app name",
+     "description": "Changes Spotify's launcher display label (e.g. Spotify Aurora) so patched or cloned installs stand out cleanly.",
+     "category": "07 · Setup & Coexistence",
+     "options": [
+      {
+       "key": "appName",
+       "title": "Custom app display name",
+       "description": "Launcher display name for the patched Spotify app.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Spotify Aurora",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Canvas video loops",
+     "description": "Disables Spotify's Canvas background video loops to keep static album art, save battery and cut mobile data usage (live-toggleable in Aurora Hub).",
+     "default": true,
+     "category": "05 · Appearance & OLED",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Smart Shuffle defaults & upsells",
+     "description": "Prevents Smart Shuffle from being forced as default on Liked Songs and playlists and suppresses shuffle upsells (live-toggleable in Aurora Hub).",
+     "default": true,
+     "category": "03 · Home & Navigation",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Driving HUD & Compact Now-Playing Ticker",
+     "description": "Provides a floating big-button high-contrast Driving/Desk HUD with landscape lock plus an optional compact Now-Playing status ticker.",
+     "default": true,
+     "category": "04 · Lyrics, Car & Vault",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Ear Health Guard & Low-Battery Eco Mode",
+     "description": "Enforces a configurable safe headphone volume ceiling and activates Low-Battery Eco playback mode below 15% battery.",
+     "default": true,
+     "category": "02 · Playback & Audio DSP",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Enable third-party & MIUI launcher widgets",
+     "description": "Forces media-provider widget access and MIUI dynamic widget flags on to fix blank or unresponsive widgets on custom launchers.",
+     "default": true,
+     "category": "07 · Setup & Coexistence",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Force internal audio capture policy (DSP / EQ)",
+     "description": "Clamps Spotify's AudioAttributes capture policy to ALLOW_CAPTURE_BY_ALL so RootlessJamesDSP and external EQ apps can process playback non-root.",
+     "default": true,
+     "category": "02 · Playback & Audio DSP",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Create (+) navigation entry",
+     "description": "Turns off Spotify's Create (+) navigation entry flags for a cleaner bottom navigation bar (live-toggleable in Aurora Hub).",
+     "default": true,
+     "category": "03 · Home & Navigation",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Home/Browse Brand Ads, Promos & Watch Feed",
+     "description": "Filters BrandAds, PromotionV1/V3, Banners, CTAs, WatchFeed, Stories & video carousels out of Home and Browse via zero-reflection ProtobufList filter.",
+     "default": true,
+     "category": "01 · Ads & Upsell Blocker",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide audiobooks upsell & podcast hero shelves",
+     "description": "Hides locked audiobook prompt strings and oversized Podcast Hero carousels from the Home feed (live-toggleable in Aurora Hub).",
+     "default": true,
+     "category": "03 · Home & Navigation",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide concerts, merch & live-event clutter",
+     "description": "Hides concert campaigns, live-event shelves and merch prompts on Home and artist context menus (live-toggleable in Aurora Hub).",
+     "default": true,
+     "category": "03 · Home & Navigation",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep Screen Awake on Lyrics & LRCLIB Fetcher",
+     "description": "Keeps screen awake on Lyrics, enables multi-language/car-player lyrics flags, and adds an open LRCLIB.net synced lyrics fetcher inside Aurora Hub.",
+     "default": true,
+     "category": "04 · Lyrics, Car & Vault",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "LAN Streamer, Songlink, Pomodoro & HD Saver",
+     "description": "Bundles LAN/NAS personal audio server streaming, Cross-Platform Songlink/YouTube Music converter, Focus Pomodoro timer, and HD track metadata snapshot saver inside Aurora Hub.",
+     "default": true,
+     "category": "04 · Lyrics, Car & Vault",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Listening Stats, Mini Wrapped & Session M3U Backup",
+     "description": "Tracks offline listening time, bedtime curfew, live Top-Artists Mini Wrapped, and 1-tap session .M3U queue backup (zero telemetry).",
+     "default": true,
+     "category": "04 · Lyrics, Car & Vault",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Local Quick-Pins Dock & Double-Back Exit Guard",
+     "description": "Combines the on-device Quick-Pins launcher dock with Double-Back accidental exit guard — each toggleable inside Aurora Hub.",
+     "default": true,
+     "category": "03 · Home & Navigation",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Lyrics .LRC Exporter & Custom Speed Studio",
+     "description": "Combines 1-tap full lyrics copy & timed .lrc file export with live 0.5x–3.0x Music & Podcast Speed Studio inside Aurora Hub. [Off by default]",
+     "default": true,
+     "category": "04 · Lyrics, Car & Vault",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Mute heart & UI touch haptics",
+     "description": "Turns off Spotify's heart-button haptic vibration flag for quieter tactile operation (live-toggleable in Aurora Hub).",
+     "default": true,
+     "category": "05 · Appearance & OLED",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Native Home feed pull-to-refresh",
+     "description": "Turns on Spotify's built-in pull-to-refresh on the Home feed (live-toggleable in Aurora Hub).",
+     "default": true,
+     "category": "03 · Home & Navigation",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Now Playing Touch Lock, Scroll Lock & Shake Gestures",
+     "description": "Combines Now Playing Touch Lock & volume-key skip, Vertical Scroll Lock, and pocket-safe Shake-to-Skip accelerometer gestures — each toggleable inside Aurora Hub.",
+     "default": true,
+     "category": "02 · Playback & Audio DSP",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "OLED Bedtime Veil & 120Hz Smooth Scroll Lock",
+     "description": "Combines hardware warm blue-light bedtime veil / extra-dim overlay with 90Hz/120Hz smooth refresh-rate lock — each toggleable inside Aurora Hub.",
+     "default": true,
+     "category": "05 · Appearance & OLED",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Per-Device Audio & Day/Night Profile Scheduler",
+     "description": "Saves per-device Bluetooth/wired volume profiles and runs automatic Day/Night audio & bedtime veil scheduling (22:00–06:00).",
+     "default": true,
+     "category": "02 · Playback & Audio DSP",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Playback, Karaoke & AutoMix Hidden Lab",
+     "description": "Bundles 4 independent hidden audio labs (Karaoke Vocal Removal, Speed v2/Queue/Fade/EQ, AI AutoMix/Crossfade/Remote EQ, Beat-Matched Repeat & Pro Queue) — each toggleable individually inside Aurora Hub. [Off by default]",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Podcast Sponsor Chapters",
+     "description": "Opt in to skip sponsored sections of matching Spotify podcast episodes via SponsorBlock. Off by default.",
+     "default": true,
+     "category": "02 · Playback & Audio DSP",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Restore Spotify APK Signature & Update Guard",
+     "description": "Restores Spotify's official signing certificate for self-package signature checks on re-signed builds (fixing blank Home & auth errors) and adds update nag guard.",
+     "default": true,
+     "category": "07 · Setup & Coexistence",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Smart Sleep Timer Pro & Fade-In Morning Alarm",
+     "description": "Combines countdown Sleep Timer Pro (20s fade-out + shake extend) with a Gentle Fade-In Morning Wake Alarm — each toggleable inside Aurora Hub.",
+     "default": true,
+     "category": "02 · Playback & Audio DSP",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Smart audio-ad automatic volume mute",
+     "description": "Automatically mutes media volume whenever a server-injected audio ad plays and restores volume immediately when real music resumes (live-toggleable in Aurora Hub).",
+     "default": true,
+     "category": "01 · Ads & Upsell Blocker",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Spotify Aurora Settings Hub",
+     "description": "Installs the in-app Aurora v6.0 Spatial Glass Control Hub, 1-tap Restart Spotify button, draggable floating Aurora pill, CrashGuard Safe Mode, redacted diagnostics, .kxprof backup, and live isApplied feature registry for Spotify.",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "options": [
+      {
+       "key": "defaultLanguage",
+       "title": "Default settings language",
+       "description": "Initial language for the Spotify Aurora in-app Aurora v6.0 control hub (switchable live anytime).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "auto",
+       "values": {
+        "Auto (Follow System)": "auto",
+        "Tiếng Việt": "vi",
+        "English": "en"
+       }
+      }
+     ],
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Spotify Remote Config & Flag Explorer",
+     "description": "Adds a live privacy-guarded Remote Config / Properties in-memory hook bridge, flag scanner, override studio, curated client experiment presets, and internal Activity launcher inside Spotify X0R Hub. [Off by default, toggle live in Aurora X0R]",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Spotify clone package",
+     "description": "Installs the patched Spotify beside the stock app under a different package name.",
+     "category": "07 · Setup & Coexistence",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Strip Premium tab & upgrade banners",
+     "description": "Turns off Spotify's Premium bottom-navigation tab and Premium marketing entry flags (live-toggleable in Aurora Hub).",
+     "default": true,
+     "category": "01 · Ads & Upsell Blocker",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Suppress Player Upsells & Block Video Ad Pre-Cache",
+     "description": "Turns off Now Playing promo badges, membership/paid-podcast banners, contextual upsells, and background video ad pre-caching — each toggleable inside Aurora Hub.",
+     "default": true,
+     "category": "01 · Ads & Upsell Blocker",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Suppress Spotify in-app promo modals",
+     "description": "Stops Spotify's in-app message platform (upsell/promo popups, banners, bottom sheets) from showing.",
+     "default": true,
+     "category": "01 · Ads & Upsell Blocker",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Track Notes, Podcast Bookmarks & Anki Flashcards",
+     "description": "100% offline vault inside Aurora Hub for track notes, timestamped podcast/audiobook bookmarks, and Anki-ready language study flashcards (.CSV).",
+     "default": true,
+     "category": "04 · Lyrics, Car & Vault",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "True Black OLED Audio Surface",
+     "description": "Replaces Spotify's #121212 dark backgrounds with true black.",
+     "category": "05 · Appearance & OLED",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Ultra-Lite Image Blocker & Safe Cache Cleaner",
+     "description": "Combines Coil3 Data Saver image blocking with a 1-tap safe offline cache cleaner (keeps downloaded Premium music intact) — each toggleable inside Aurora Hub.",
+     "default": true,
+     "category": "06 · Privacy & Security",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Library 20-pin capacity",
+     "description": "Lets Your Library show and accept more pinned items than Spotify's default limit.",
+     "default": true,
+     "category": "03 · Home & Navigation",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Video, Lyrics & Transcripts Hidden Lab",
+     "description": "Bundles 3 independent hidden media labs (Podcast Transcripts & Video PiP, Music Videos & Full-Length Switch, Multi-Language Lyrics/Stickers/Car Player) — each toggleable individually inside Aurora Hub. [Off by default]",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Visual, Snake Game, Import & Debug Hidden Lab",
+     "description": "Bundles 5 independent hidden power labs (Cover Art Snake & Gestures, Custom Icons/Dynamic Colors/Widget, Import Music/Group Blends/Filters, Smart Glasses & WearOS, Internal Developer & Debug Tools) — each toggleable individually inside Aurora Hub. [Off by default]",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Zero Advertising ID & telemetry hygiene",
+     "description": "Returns a zeroed UUID and limit-ad-tracking=true from AdvertisingIdClient$Info when toggled on in Aurora Hub.",
+     "default": true,
+     "category": "06 · Privacy & Security",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Zero-wait Esperanto ad slot interceptor",
+     "description": "Intercepts all 4 Spotify Esperanto ad-slot RPCs (GetAds, CreateSlot, PrepareSlot, TriggerSlot) with clean empty responses (live-toggleable in Aurora Hub).",
+     "default": true,
+     "category": "01 · Ads & Upsell Blocker",
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 38,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Pure-black AMOLED theme for Spotify: dark surfaces, the player bar and the bottom navigation render as #000000 instead of dark gray. Only compiled resources are rewritten; surfaces the app draws from code colors stay dark gray.",
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Block popup ads",
+     "description": "Blocks fullscreen promotions (\"Pendragon\" messages) shown when opening the app.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the package name and app name so the patched app can be installed alongside the original Spotify app.",
+     "options": [
+      {
+       "key": "spotifyPackageName",
+       "title": "Package name",
+       "description": "The package name of the patched app. It must differ from the original one.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.spotify.music.morphe",
+       "values": {
+        "Default": "com.spotify.music.morphe"
+       }
+      },
+      {
+       "key": "spotifyAppName",
+       "title": "App name",
+       "description": "The name shown in the launcher.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Spotify Morphe",
+       "values": {
+        "Default": "Spotify Morphe"
+       }
+      }
+     ],
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Diagnose Spotify client",
+     "description": "Logs signing-certificate queries and integrity-request outcomes without changing them. Does not log authentication tokens or account data. Experimental diagnostic, not a playback fix.",
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Disable ad breaks",
+     "description": "Disables the ad slots that play ads between songs. Experimental.",
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Fix third party launchers widgets",
+     "description": "Allows the Spotify widgets to be added to third party launchers.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide Premium tab",
+     "description": "Removes the \"Premium\" tab from the bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide ad sections",
+     "description": "Removes brand ad sections from the home and search page.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide ad views",
+     "description": "Hides ad banners, ad labels, ad overlay controls, the ad player and the audio and embedded ad layouts of the now playing view.",
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide context menu upsells",
+     "description": "Removes \"Premium\" entries from the context menus of songs, albums and playlists.",
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide playlist ads",
+     "description": "Removes ads embedded into playlists.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide video ads",
+     "description": "Disables the video ad plugin of the now playing view.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Mute audio ads",
+     "description": "Mutes the music stream while an audio ad plays and restores the volume afterwards. Enabling \"Device broadcast status\" in the Spotify settings improves the ad detection.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Sanitize sharing links",
+     "description": "Removes the tracking parameters (si, utm_source) from shared and copied links.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dunecache/oyasumi-patches",
+   "url": "https://github.com/dunecache/oyasumi-patches",
+   "stars": 22,
+   "updated": "2026-11-14",
+   "author": "dunecache",
+   "description": "Morphe patches for ADM (com.dv.adm): ad suppression, rating prompt removal, and download/torrent limit tweaks.",
+   "changelogUrl": "https://raw.githubusercontent.com/dunecache/oyasumi-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dunecache/oyasumi-patches",
+   "patches": [
+    {
+     "name": "Disable Smart Shuffle default",
+     "description": "Make Smart Shuffle not the default for playlists and liked songs, so playback follows the normal queue order.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.spotify.music@9.1.90.2270"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Return Spotify's default empty ad response from GetAds, so no server-provided audio ad is used.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.spotify.music@9.1.90.2270"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pablobaro/pablobaro-morphe-patches",
+   "url": "https://github.com/pablobaro/pablobaro-morphe-patches",
+   "stars": 22,
+   "updated": "2026-11-23",
+   "author": "pablobaro",
+   "description": "Spotify patches for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/pablobaro/pablobaro-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pablobaro/pablobaro-morphe-patches",
+   "patches": [
+    {
+     "name": "Block popup ads",
+     "description": "Blocks fullscreen promotions (\"Pendragon\" messages) shown when opening the app.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the package name and app name so the patched app can be installed alongside the original Spotify app.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name of the patched app. It must differ from the original one.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.spotify.music.morphe",
+       "values": {
+        "Default": "com.spotify.music.morphe"
+       }
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown in the launcher.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Spotify Morphe",
+       "values": {
+        "Default": "Spotify Morphe"
+       }
+      }
+     ],
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Custom theme",
+     "description": "Applies a custom theme. Defaults to an AMOLED theme with a pure black background.",
+     "options": [
+      {
+       "key": "backgroundColor",
+       "title": "Background color",
+       "description": "The main background color, as #RRGGBB or #AARRGGBB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#FF000000",
+       "values": {
+        "AMOLED black": "#FF000000",
+        "Stock": "#FF121212"
+       }
+      },
+      {
+       "key": "backgroundColorSecondary",
+       "title": "Secondary background color",
+       "description": "The color of cards, sheets and other elevated surfaces, as #RRGGBB or #AARRGGBB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#FF121212",
+       "values": {
+        "Dark gray": "#FF121212",
+        "Stock": "#FF1F1F1F"
+       }
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "The accent color of buttons and highlights, as #RRGGBB or #AARRGGBB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#FF1ED760",
+       "values": {
+        "Stock": "#FF1ED760"
+       }
+      },
+      {
+       "key": "accentColorPressed",
+       "title": "Pressed accent color",
+       "description": "The accent color of pressed buttons, as #RRGGBB or #AARRGGBB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#FF1ABC54",
+       "values": {
+        "Stock": "#FF1ABC54"
+       }
+      },
+      {
+       "key": "darkPlayer",
+       "title": "Dark player",
+       "description": "Uses the background color in the full screen player and the secondary background color in the mini player, instead of the color of the cover art.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Diagnose Spotify client",
+     "description": "Logs signing-certificate queries and integrity-request outcomes without changing them. Does not log authentication tokens or account data. Experimental diagnostic, not a playback fix.",
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Disable ad breaks",
+     "description": "Disables the ad slots that play ads between songs. Experimental.",
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Fix third party launchers widgets",
+     "description": "Allows the Spotify widgets to be added to third party launchers.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide Premium tab",
+     "description": "Removes the \"Premium\" tab from the bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide ad sections",
+     "description": "Removes brand ad sections from the home and search page.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide ad views",
+     "description": "Hides ad banners, ad labels, ad overlay controls, the ad player and the audio and embedded ad layouts of the now playing view.",
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide context menu upsells",
+     "description": "Removes \"Premium\" entries from the context menus of songs, albums and playlists.",
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide playlist ads",
+     "description": "Removes ads embedded into playlists.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Hide video ads",
+     "description": "Disables the video ad plugin of the now playing view.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Mute audio ads",
+     "description": "Mutes the music stream while an audio ad plays and restores the volume afterwards. Enabling \"Device broadcast status\" in the Spotify settings improves the ad detection.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    },
+    {
+     "name": "Sanitize sharing links",
+     "description": "Removes the tracking parameters (si, utm_source) from shared and copied links.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.94.1929"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Android Auto support",
+     "description": "Allows compatible Android Auto hosts to connect to Spotify's native car screen and browse Home, Recently played and Library.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.0.2053"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "2eno/morphe-patches",
+   "url": "https://github.com/2eno/morphe-patches",
+   "stars": 12,
+   "updated": "2026-10-10",
+   "author": "2eno",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/2eno/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=2eno/morphe-patches",
+   "patches": [
+    {
+     "name": "Block popup ads",
+     "description": "Blocks fullscreen promotions (\"Pendragon\" messages) shown when opening the app.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Fix third party launchers widgets",
+     "description": "Allows the Spotify widgets to be added to third party launchers.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide Premium tab",
+     "description": "Removes the \"Premium\" tab from the bottom navigation bar.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide ad sections",
+     "description": "Removes brand ad sections from the home and search page.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide ad views",
+     "description": "Hides ad banners, display ads and the ad player.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide context menu upsells",
+     "description": "Removes \"Premium\" entries from the context menus of songs, albums and playlists.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide playlist ads",
+     "description": "Removes ads embedded into playlists.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide video ads",
+     "description": "Disables the video ad plugin of the now playing view.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Mute audio ads",
+     "description": "Mutes the music stream while an audio ad plays and restores the volume afterwards. Enabling \"Device broadcast status\" in the Spotify settings improves the ad detection.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Sanitize sharing links",
+     "description": "Removes the tracking parameters (si, utm_source) from shared and copied links.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "mormislaw/zeekr-adapt-morphe-patches",
+   "url": "https://github.com/mormislaw/zeekr-adapt-morphe-patches",
+   "stars": 5,
+   "updated": "2026-10-28",
+   "author": "mormislaw",
+   "description": "Morphe patches porting zeekr-adapt: adapt phone apps to Zeekr DHU head units (Waze, Apple Music, Spotify, YouTube Music, Telegram, any app)",
+   "changelogUrl": "https://raw.githubusercontent.com/mormislaw/zeekr-adapt-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mormislaw/zeekr-adapt-morphe-patches",
+   "patches": [
+    {
+     "name": "DHU adapter",
+     "description": "Adapts the app to an automotive head unit (Zeekr DHU) with a high resolution screen that reports a low density: readable single-DPI scaling, floating back/settings button and the opt-in compatibility fixes of zeekr-adapt. Uses Pine framework hooks installed from android:appComponentFactory before Application.onCreate. Preset: Zeekr MediaCenter, original signature for the app's self-check.",
+     "options": [
+      {
+       "key": "display",
+       "title": "Display / UI",
+       "description": "Category 1. Raises the density the app perceives, recomputes screen dp from the real usable pixels, unlocks orientation, adds the floating back/settings button, rounded corners, WebView text zoom and user agent. Disable for a bare shell (--no-display).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "metricsDpi",
+       "title": "Rendering DPI",
+       "description": "Density used for DisplayMetrics (rendering). Bigger means a larger UI. Keep it equal to the layout DPI. Can also be changed at runtime in the settings panel.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 280,
+       "values": {
+        "200 dpi (x1.25)": 200,
+        "240 dpi (x1.5)": 240,
+        "280 dpi (x1.75, default)": 280,
+        "320 dpi (x2.0)": 320,
+        "360 dpi (x2.25)": 360
+       }
+      },
+      {
+       "key": "configDpi",
+       "title": "Layout DPI",
+       "description": "Density written into Configuration (resource and layout selection). zeekr-adapt keeps it equal to the rendering DPI, a split density breaks fixed-size views.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 280,
+       "values": {
+        "200 dpi (x1.25)": 200,
+        "240 dpi (x1.5)": 240,
+        "280 dpi (x1.75, default)": 280,
+        "320 dpi (x2.0)": 320,
+        "360 dpi (x2.25)": 360
+       }
+      },
+      {
+       "key": "forceOrientation",
+       "title": "Unlock orientation",
+       "description": "Turns every Activity.setRequestedOrientation call into UNSPECIFIED, so portrait-locked apps follow the landscape head unit (--no-orientation disables it).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "fullscreen",
+       "title": "Fullscreen",
+       "description": "Hides the system bars in every activity. Off by default, the dp recompute accounts for the visible bars.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backButton",
+       "title": "Floating button",
+       "description": "Draggable floating button in every activity. Tap: back, long press: settings panel (DPI, button size, alpha, color, restart).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "backButtonOnlySettings",
+       "title": "Floating button opens settings only",
+       "description": "The button shows the current DPI and a tap opens the settings panel instead of going back.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backButtonSize",
+       "title": "Floating button size (dp)",
+       "description": "Size of the floating button, 24 to 96 dp.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 48,
+       "values": null
+      },
+      {
+       "key": "backButtonAlpha",
+       "title": "Floating button opacity",
+       "description": "Opacity of the floating button, 0.05 to 1.0.",
+       "required": true,
+       "type": "kotlin.Float",
+       "default": 0.5,
+       "values": null
+      },
+      {
+       "key": "backButtonColor",
+       "title": "Floating button color",
+       "description": "Color of the floating button as #RRGGBB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#4CAF50",
+       "values": null
+      },
+      {
+       "key": "roundedCorners",
+       "title": "Rounded corners",
+       "description": "Clips the activity content to rounded corners.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "roundedCornersRadius",
+       "title": "Corner radius (dp)",
+       "description": "Radius of the rounded corners.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 16,
+       "values": null
+      },
+      {
+       "key": "fontOverride",
+       "title": "Font override",
+       "description": "File name of a font inside the app's assets/fonts/ to apply to every TextView. Empty: off.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "userAgentOverride",
+       "title": "WebView user agent",
+       "description": "Returned by WebSettings.getDefaultUserAgent. Fixes web-rendered maps rejected by tile servers. Empty: keep the system user agent.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Mozilla/5.0 (Linux; Android 13; Pixel 5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+       "values": null
+      },
+      {
+       "key": "rootBypass",
+       "title": "Root bypass",
+       "description": "Category 2. Hides root and su from the app: Build.TAGS, File.exists, Runtime.exec, ProcessBuilder, PackageManager and root SystemProperties. For apps that refuse to run on rooted or userdebug head units.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "emulatorBypass",
+       "title": "Emulator bypass",
+       "description": "Category 3. De-genericises Build.* and qemu/goldfish SystemProperties.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "automotiveFix",
+       "title": "Automotive de-mask",
+       "description": "Category 4. isAutomotiveOS() and hasSystemFeature(automotive) return false, UiModeManager reports NORMAL, Configuration.uiMode loses CAR and the Android Auto connection query is blocked. Fixes the blank/white screen of car-aware apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "networkBypass",
+       "title": "Network bypass",
+       "description": "Category 5a. NetworkCapabilities.hasCapability/hasTransport and NetworkInfo.isConnected report connected (head unit internet over Ethernet/TBOX without Android validation).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "simReady",
+       "title": "SIM ready",
+       "description": "Category 5b. getSimState returns READY and key_use_cellular_data reads true. Harmful to SIM-aware apps such as phone number registration.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "mediaBridge",
+       "title": "Zeekr MediaCenter bridge",
+       "description": "Category 6. Registers the app's MediaSession with ZeekrMediaCenterService: steering wheel control, cover art, metadata and reboot resume. Adds CoverProvider, RecoveryReceiver and the com.zeekr.mediacenter package query. Media apps only.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "allowCapture",
+       "title": "Allow screen capture",
+       "description": "Category 7. Strips FLAG_SECURE so the screen can be captured or mirrored.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "debug",
+       "title": "Debug logging",
+       "description": "Category 8. Verbose logs, read with adb logcat -s DhuAdapter.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "copySign",
+       "title": "Copy original signature",
+       "description": "Category 9. Stores the genuine signer certificate of the original APK and returns it to the app's own signature self-check. Requires the original, store-signed APK.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "aioue/morphe-spotify-capture-patches",
+   "url": "https://github.com/aioue/morphe-spotify-capture-patches",
+   "stars": 4,
+   "updated": "2026-10-09",
+   "author": "aioue",
+   "description": "Spotify capture-restriction patches for Morphe (RootlessJamesDSP). Applies cleanly; does not fix AAudio-only playback — see README before use.",
+   "changelogUrl": "https://raw.githubusercontent.com/aioue/morphe-spotify-capture-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=aioue/morphe-spotify-capture-patches",
+   "patches": [
+    {
+     "name": "Allow internal audio capture (RootlessJamesDSP)",
+     "description": "Sets allowAudioPlaybackCapture and ALLOW_CAPTURE_BY_ALL so RootlessJamesDSP can capture Spotify playback. Does not unlock Premium or remove ads. See https://github.com/timschneeb/RootlessJamesDSP#spotify-support-patch",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.1.88.2204",
+      "com.spotify.music@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sircoderin/morphe-patches",
+   "url": "https://github.com/sircoderin/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-17",
+   "author": "sircoderin",
+   "description": "Morphe patches by sircoderin (Kvaesitso search overlay tweaks, more to come)",
+   "changelogUrl": "https://raw.githubusercontent.com/sircoderin/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sircoderin/morphe-patches",
+   "patches": [
+    {
+     "name": "Home pull to refresh",
+     "description": "Enables Spotify's built-in pull-to-refresh on the Home feed, which is normally turned off by a server flag.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@9.2.8.2982",
+      "com.spotify.music@9.2.8.2978",
+      "com.spotify.music@9.2.4.2659",
+      "com.spotify.music@9.2.4.2644",
+      "com.spotify.music@9.2.0.2053",
+      "com.spotify.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Restore Home scroll position",
+     "description": "Fixes the Home feed staying blank when you go back to it after scrolling down and opening an album, and restores the vertical and carousel scroll positions. On Back, Home is shown from cache instead of being reloaded a few seconds later; use \"Home pull to refresh\" to refresh it. Also keeps the row you are looking at in place when Spotify swaps in fresh Home content while you scroll.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.8.2987",
+      "com.spotify.music@9.2.8.2982",
+      "com.spotify.music@9.2.8.2978",
+      "com.spotify.music@9.2.4.2659",
+      "com.spotify.music@9.2.4.2644",
+      "com.spotify.music@9.2.0.2053",
+      "com.spotify.music@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "DesmondNdunda/Nightwave",
+   "url": "https://github.com/DesmondNdunda/Nightwave",
+   "stars": 2,
+   "updated": "2026-11-29",
+   "author": "DesmondNdunda",
+   "description": "Nightwave Spotify customizations for Android",
+   "changelogUrl": "https://raw.githubusercontent.com/DesmondNdunda/Nightwave/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=DesmondNdunda/Nightwave",
+   "patches": [
+    {
+     "name": "Clean sharing links",
+     "description": "Removes sharing identifiers and marketing parameters from open.spotify.com links. Keeps playback timestamps, context, and other parameters.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Home and Browse ads",
+     "description": "Hides image and video brand-ad sections on Home and Browse. Does not suppress audio ads, player ads, or upgrade prompts. Experimental.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Premium tab",
+     "description": "Hides the Premium navigation tab. Change this in Nightwave settings, then restart Spotify. Does not change your subscription or remove other ads.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide player ad cards",
+     "description": "Hides image brand-ad cards and embedded ad pages in Now Playing. Does not suppress audio ads or other player overlays. Experimental.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644 (experimental)"
+     ]
+    },
+    {
+     "name": "Local files from a server",
+     "description": "Streams audio from an HTTPS WebDAV folder or Jellyfin music library into Local Files and Your Library. Configure the server in Nightwave settings; playback needs Spotify's Local audio files setting. Experimental; requires byte-range support. Not available for root mount installs.",
+     "versions": [
+      "com.spotify.music@9.2.4.2644 (experimental)"
+     ]
+    },
+    {
+     "name": "Nightwave extensions and Marketplace",
+     "description": "Adds Android extensions to the Nightwave Marketplace's Extensions tab, in Nightwave settings, each off until you turn it on. Trash Bin skips the songs and artists you throw away from their menus. Play a random song plays one from all of Spotify or your library, from a Random pill on Home. Shuffle+ plays a playlist, album or Liked Songs in a truly random order when you long-press the shuffle button in Now Playing, choose Shuffle+ this playlist in a playlist's menu, or use its sheet. Hide podcasts hides podcasts and episodes on Home and in Search, and their filters there and in Your Library, and audiobooks unless you turn that off. Auto Skip Videos skips music videos when they start playing. Auto Skip Explicit skips explicit tracks.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644 (experimental)"
+     ]
+    },
+    {
+     "name": "Pin shortcuts on Home",
+     "description": "Pick playlists, albums or Liked Songs to pin first on Home, or turn on Show only my pins to hide Spotify's other shortcuts. Pins are saved on this device; restart Spotify after changing them.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644 (experimental)"
+     ]
+    },
+    {
+     "name": "Theme colors",
+     "description": "Choose a theme, such as OLED, or your own colors in Nightwave settings. Requires Android 11 or later. Some screens and hardcoded colors keep Spotify's colors.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "farbener/shuffle-plus-spotify",
+   "url": "https://github.com/farbener/shuffle-plus-spotify",
+   "stars": 2,
+   "updated": "2026-12-11",
+   "author": "farbener",
+   "description": "True random shuffle for Spotify Android (Morphe patch, based on spicetify/morphe-patches)",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=farbener/shuffle-plus-spotify",
+   "patches": [
+    {
+     "name": "Shuffle+",
+     "description": "Long-press Now Playing's shuffle button to play the current playlist, album or Liked Songs in a truly random (Fisher-Yates, SecureRandom) order, with Spotify's own shuffle off.",
+     "default": true,
+     "options": [
+      {
+       "key": "tapShuffles",
+       "title": "Tap shuffles",
+       "description": "A tap on the shuffle button runs Shuffle+ too, instead of Spotify's own shuffle.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "commandShuffles",
+       "title": "Shuffle from car screens and other controls",
+       "description": "Turning shuffle on from Android Auto or any other control runs Shuffle+ instead of Spotify's own shuffle.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "recentHours",
+       "title": "Played-song window (hours)",
+       "description": "Songs played in the last N hours go to the end of a shuffle. 0 turns this off.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 24,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.spotify.music@9.2.8.2982 (experimental)",
+      "com.spotify.music@9.2.4.2644 (experimental)",
+      "com.spotify.music@9.2.0.2053 (experimental)",
+      "com.spotify.music@9.1.94.1929 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "GiulioFreitaS/aura-vinland-mobile",
+   "url": "https://github.com/GiulioFreitaS/aura-vinland-mobile",
+   "stars": 2,
+   "updated": "2026-11-29",
+   "author": "GiulioFreitaS",
+   "description": "Tema AURA Vinland para o Spotify no Android com Spicetify e Morphe.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=GiulioFreitaS/aura-vinland-mobile",
+   "patches": [
+    {
+     "name": "AURA launch motion",
+     "description": "Reveals Spotify with a warm reflection and a short mini-player entrance.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "jaydenluuuu-sys/line-font-patches",
+   "url": "https://github.com/jaydenluuuu-sys/line-font-patches",
+   "stars": 2,
+   "updated": "2026-12-11",
+   "author": "jaydenluuuu-sys",
+   "description": "Custom font patch for LINE. Compatible with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/jaydenluuuu-sys/line-font-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jaydenluuuu-sys/line-font-patches",
+   "patches": [
+    {
+     "name": "Clean sharing links",
+     "description": "Removes sharing identifiers and marketing parameters from open.spotify.com links. Keeps playback timestamps, context, and other parameters.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Hide Home and Browse ads",
+     "description": "Hides image and video brand-ad sections on Home and Browse. Does not suppress audio ads, player ads, or upgrade prompts. Experimental.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Hide Premium tab",
+     "description": "Hides the Premium navigation tab. Change this in Spicetify settings, then restart Spotify. Does not change your subscription or remove other ads.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Hide player ad cards",
+     "description": "Hides image brand-ad cards and embedded ad pages in Now Playing. Does not suppress audio ads or other player overlays. Experimental.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Local files from a server",
+     "description": "Streams audio from an HTTPS WebDAV folder or Jellyfin music library into Local Files and Your Library. Configure the server in Spicetify settings; playback needs Spotify's Local audio files setting. Experimental; requires byte-range support. Not available for root mount installs.",
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Pin shortcuts on Home",
+     "description": "Pick playlists, albums or Liked Songs to pin first on Home, or turn on Show only my pins to hide Spotify's other shortcuts. Pins are saved on this device; restart Spotify after changing them.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Spicetify extensions",
+     "description": "Adds Android versions of Spicetify extensions to the Spicetify Marketplace's Extensions tab, in Spicetify settings, each off until you turn it on. Trash Bin skips the songs and artists you throw away from their menus. Play a random song plays one from all of Spotify or your library, from a Random pill on Home. Shuffle+ plays a playlist, album or Liked Songs in a truly random order when you long-press the shuffle button in Now Playing, choose Shuffle+ this playlist in a playlist's menu, or use its sheet. Hide podcasts hides podcasts and episodes on Home and in Search, and their filters there and in Your Library, and audiobooks unless you turn that off. Keep repeat one turns repeat one back on when you switch songs while it's on.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    },
+    {
+     "name": "Theme colors",
+     "description": "Choose a theme, such as OLED, or your own colors in Spicetify settings. Requires Android 11 or later. Some screens and hardcoded colors keep Spotify's colors.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2644"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "menipdf-svg/Spotify-patch",
+   "url": "https://github.com/menipdf-svg/Spotify-patch",
+   "stars": 2,
+   "updated": "2026-11-29",
+   "author": "menipdf-svg",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=menipdf-svg/Spotify-patch",
+   "patches": [
+    {
+     "name": "Block images",
+     "description": "Blocks every image in Spotify (album covers, artists, podcasts, profiles, ads, notification and lock screen art) and all video (Canvas, video clips, video podcasts), as if the app had no access to them. Audio is not affected.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "sujaan13/spotify-scroll-lock-patches",
+   "url": "https://github.com/sujaan13/spotify-scroll-lock-patches",
+   "stars": 2,
+   "updated": "2026-11-21",
+   "author": "sujaan13",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sujaan13/spotify-scroll-lock-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sujaan13/spotify-scroll-lock-patches",
+   "patches": [
+    {
+     "name": "Now Playing scroll lock",
+     "description": "Adds a lock button to the Now Playing screen that stops it from scrolling up to the song info cards. Swiping left and right to change songs still works.",
+     "default": true,
+     "options": [
+      {
+       "key": "scrollViewClass",
+       "title": "Now Playing scroll view class",
+       "description": "Full class name of the view that scrolls the Now Playing screen, for example com.spotify.foo.NowPlayingScrollView. Leave empty to auto-detect.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "com.spotify.nowplaying.scroll.view.PeekScrollView",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.spotify.music@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "miercolesv/miercolesv-patches",
+   "url": "https://github.com/miercolesv/miercolesv-patches",
+   "stars": 1,
+   "updated": "2026-12-01",
+   "author": "miercolesv",
+   "description": "Spotify with speed and pitch controls",
+   "changelogUrl": "https://raw.githubusercontent.com/miercolesv/miercolesv-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=miercolesv/miercolesv-patches",
+   "patches": [
+    {
+     "name": "Vinyl speed and vocals",
+     "description": "Song speed changes pitch like a turntable. \"Change song speed\" on every song and \"Song speed\" in Settings > Playback open a speed sheet with per-song and all-songs speeds, and Vocals: remove (instrumental) or only vocals.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.4.2659",
+      "com.spotify.music@9.2.2.2593",
+      "com.spotify.music@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "otonieru/youtube-density-omoda",
+   "url": "https://github.com/otonieru/youtube-density-omoda",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "otonieru",
+   "description": "Custom Density to be pair with My Launcher in Chery Omoda",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=otonieru/youtube-density-omoda",
+   "patches": [
+    {
+     "name": "Disable Canvas",
+     "description": "Turns off Spotify's Canvas (looping videos instead of the cover art) for good. Saves CPU and battery on head units and keeps the cover art steady.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.0.2053"
+     ]
+    },
+    {
+     "name": "UI density from MyLauncher",
+     "description": "Lets MyLauncher (Settings › Apps › Display size) choose this app's screen density (System, 200, 213 or 240 dpi) while the rest of the head unit keeps its own. Without MyLauncher the app keeps the system's density.",
+     "default": true,
+     "versions": [
+      "com.spotify.music@9.2.0.2053"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "tomi38/quackify-morphe-patches",
+   "url": "https://github.com/tomi38/quackify-morphe-patches",
+   "stars": 1,
+   "updated": "2026-11-18",
+   "author": "tomi38",
+   "description": "Morphe patches for Quackify",
+   "changelogUrl": "https://raw.githubusercontent.com/tomi38/quackify-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=tomi38/quackify-morphe-patches",
+   "patches": [
+    {
+     "name": "Spotify branding",
+     "description": "Renames Quackify to Spotify and replaces the launcher (both icon choices, plus the Android 13+ themed icon), splash, widget and notification icons with the Spotify mark.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

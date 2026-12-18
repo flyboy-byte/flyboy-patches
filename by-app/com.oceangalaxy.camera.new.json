@@ -1,0 +1,79 @@
+{
+ "package": "com.oceangalaxy.camera.new",
+ "name": "Timemark",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Enable Business",
+     "description": "Turns on the app's Business plan state locally (everything in Enable Plus, plus the business-plan flag the team-space and paywall gates read). Team storage, team billing, admin control and other server-side business features cannot be created by a local patch.",
+     "default": true,
+     "versions": [
+      "com.oceangalaxy.camera.new@v10.0.316"
+     ]
+    },
+    {
+     "name": "Enable Plus",
+     "description": "Turns on the app's Plus premium state: edit and remove watermarks, ultra quality, custom file names, unlimited annotations and saves, exports and the other personal Plus features, as if the Plus plan were bought.",
+     "default": true,
+     "versions": [
+      "com.oceangalaxy.camera.new@v10.0.316"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops the app reporting usage to SensorsData: both analytics event funnels (the SensorAnalyzeUtil sinks and the framework logger's LogService sinks) are cut, so no clicks, watermark edits, purchase steps or location-page events leave the device. Camera, backup, weather and all other features are unaffected.",
+     "default": true,
+     "versions": [
+      "com.oceangalaxy.camera.new@v10.0.316"
+     ]
+    },
+    {
+     "name": "Spoof watermark location",
+     "description": "Stamps photos with a location you pick on an OpenStreetMap pin-drop map (Timemark settings → Timemark patches) instead of your real GPS location. Off or unpicked means real GPS; change it any time without re-patching.",
+     "default": true,
+     "versions": [
+      "com.oceangalaxy.camera.new@v10.0.316"
+     ]
+    },
+    {
+     "name": "Use device date & time",
+     "description": "Uses Android's current device time instead of Timemark's network-synchronized timestamp for the watermark clock.",
+     "versions": [
+      "com.oceangalaxy.camera.new@v10.0.316"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Plyrs1/morphe-patches",
+   "url": "https://github.com/Plyrs1/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-08",
+   "author": "Plyrs1",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Plyrs1/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Plyrs1/morphe-patches",
+   "patches": [
+    {
+     "name": "Pro Unlock",
+     "description": "Enables local Pro membership checks; server-validated features may still require a subscription.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.oceangalaxy.camera.new@v10.0.346",
+      "com.oceangalaxy.camera.new@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

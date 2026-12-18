@@ -1,0 +1,44 @@
+{
+ "package": "com.merriamwebster",
+ "name": "Merriam-Webster",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 26,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "Mhs11294/educational-morphe-patches",
+   "url": "https://github.com/Mhs11294/educational-morphe-patches",
+   "stars": 3,
+   "updated": "2026-11-03",
+   "author": "Mhs11294",
+   "description": "Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Mhs11294/educational-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mhs11294/educational-morphe-patches",
+   "patches": [
+    {
+     "name": "Add to Anki",
+     "description": "Adds a button next to share on each definition that sends the word and its definitions to AnkiDroid as a new card.",
+     "default": true,
+     "versions": [
+      "com.merriamwebster@5.6.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

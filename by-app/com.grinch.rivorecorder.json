@@ -1,0 +1,27 @@
+{
+ "package": "com.grinch.rivorecorder",
+ "name": "Rivo Recorder",
+ "bundles": [
+  {
+   "repo": "csagataj2/morphe-patches",
+   "url": "https://github.com/csagataj2/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "csagataj2",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/csagataj2/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=csagataj2/morphe-patches",
+   "patches": [
+    {
+     "name": "Rivo Recorder signer compatibility",
+     "description": "Re-signs Rivo Recorder with the same Morphe key as Rivo so its signature-protected service remains accessible.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.grinch.rivorecorder@1.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

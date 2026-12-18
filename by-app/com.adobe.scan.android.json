@@ -1,0 +1,361 @@
+{
+ "package": "com.adobe.scan.android",
+ "name": "Adobe Scan",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all premium scanning and PDF tools in Adobe Scan.",
+     "default": true,
+     "versions": [
+      "com.adobe.scan.android@26.08.01"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ihatenodejs/aidans-patches",
+   "url": "https://github.com/ihatenodejs/aidans-patches",
+   "stars": 16,
+   "updated": "2026-11-25",
+   "author": "ihatenodejs",
+   "description": "My Morphe patches and APK decompilation suite",
+   "changelogUrl": "https://raw.githubusercontent.com/ihatenodejs/aidans-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ihatenodejs/aidans-patches",
+   "patches": [
+    {
+     "name": "Local Premium",
+     "description": "Enables locally executable premium OCR, editing, compression, and password protection tools without cloud or GenAI access.",
+     "default": true,
+     "category": "Features",
+     "options": [
+      {
+       "key": "enableLocalPdfCompression",
+       "title": "Local PDF Compression",
+       "description": "Replaces Adobe Document Cloud post-save compression with on-device JPEG stream re-compression. Overrides Compress PDF removal when enabled.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "enableLocalPdfProtection",
+       "title": "Local PDF Password Protection",
+       "description": "Replaces Adobe Document Cloud password encryption with AES-256 on-device PDF protection and offline removal.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "enableLocalPdfExport",
+       "title": "Local PDF Export",
+       "description": "Replaces Adobe Document Cloud export with on-device editable Word, Excel, and PowerPoint conversion. Layout reconstruction is best-effort.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "enableLocalPdfCombine",
+       "title": "Local PDF Combine",
+       "description": "Combines local Adobe Scan documents into a new PDF on device without changing the originals.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.adobe.scan.android@26.09.25"
+     ]
+    },
+    {
+     "name": "Remove Ads and Tracking",
+     "description": "Disables Adobe Experience Platform MobileCore, EventHub, Adobe Growth SDK (DGP/MAU and Dunamis), Adobe Journey Optimizer (AJO), Creative SDK, Branch attribution, Facebook App Events and Audience Network, Firebase Performance, Firebase Sessions, and Crashlytics telemetry; suppresses Google Mobile Ads (AdMob), interstitials, banner preloaders, and in-app reviews; removes telemetry preferences; zeroes the Google Play Advertising ID; and blocks hardware android_id collection.",
+     "default": true,
+     "category": "Ads",
+     "options": [
+      {
+       "key": "removeAds",
+       "title": "Disable In-App Ads",
+       "description": "Disables banner and interstitial ads, banner preloading, ad analytics, and InMobi SDK initialization.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeAdobeTracking",
+       "title": "Disable Adobe Telemetry & Growth",
+       "description": "Disables Adobe Experience Platform MobileCore, EventHub dispatch, Adobe Growth SDK (DGP/MAU and Dunamis), Adobe Journey Optimizer (AJO), Creative SDK, and AEP NetworkService.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeFirebaseTracking",
+       "title": "Disable Firebase Telemetry",
+       "description": "Disables Firebase Performance Monitoring (AppStartTrace and network timing), Firebase Sessions, Firebase Installations, and Crashlytics collection.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeFacebookTracking",
+       "title": "Disable Facebook Tracking",
+       "description": "Disables Facebook SDK initialization (FacebookInitProvider), Audience Network ContentProvider, App Events logging, and remote settings fetch.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeDeviceIdentifiers",
+       "title": "Zero Device Identifiers",
+       "description": "Zeroes the Google Play Advertising ID, blocks Install Referrer, and neutralizes hardware android_id collection in AccountManager and Creative SDK.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeReviewPrompts",
+       "title": "Disable Review Prompts",
+       "description": "Suppresses in-app rating and review dialogs.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeSettings",
+       "title": "Remove Settings",
+       "description": "Removes the Send usage info and Send crash info preferences and suppresses the crash reports dialog, whose telemetry backends are disabled by this patch.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.adobe.scan.android@26.09.25"
+     ]
+    },
+    {
+     "name": "Remove Attribution",
+     "description": "Names new scans 'Scan on [date]' instead of 'Adobe Scan [date]' and removes the attribution text from shared files.",
+     "default": true,
+     "category": "Customization",
+     "options": [
+      {
+       "key": "removeScanAttribution",
+       "title": "Remove Scan Name Attribution",
+       "description": "Names new scans 'Scan on [date]' instead of 'Adobe Scan [date]'.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeShareAttribution",
+       "title": "Remove Share Attribution Text",
+       "description": "Removes the promotional 'Created and shared using Adobe Scan.' text from shared files.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.adobe.scan.android@26.09.25"
+     ]
+    },
+    {
+     "name": "Remove Login",
+     "description": "Starts Adobe Scan in its existing account-free local workspace and removes account sign-in gates; Adobe cloud features are unavailable.",
+     "default": true,
+     "category": "Security",
+     "options": [
+      {
+       "key": "cleanUpAuthComponents",
+       "title": "Clean Up Auth Components",
+       "description": "Removes the profile icon, sign-out, and sign-in options from the Settings menu.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeLinkSharing",
+       "title": "Remove Link Sharing",
+       "description": "Removes cloud link sharing options from the Share sheet, preserving local PDF sharing.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeEditText",
+       "title": "Remove Edit Text",
+       "description": "Removes the non-functional Edit text option from file option menus and the preview screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeMove",
+       "title": "Remove Move",
+       "description": "Removes the non-functional Move file option from file option menus.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeSaveAsWord",
+       "title": "Remove Save as Word Doc",
+       "description": "Removes the cloud-dependent Save as Word doc option from scan cards.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.adobe.scan.android@26.09.25"
+     ]
+    },
+    {
+     "name": "Remove Useless/Promotional Items",
+     "description": "Removes promotional, feedback, and broken cloud items from Settings and file menus.",
+     "category": "Interface",
+     "options": [
+      {
+       "key": "removeAbout",
+       "title": "About Adobe Scan",
+       "description": "Removes the About Adobe Scan item from the Settings menu.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeHelp",
+       "title": "Help",
+       "description": "Removes the Help item from the Settings menu.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeRateApp",
+       "title": "Rate App",
+       "description": "Removes the Rate app item from the Settings menu.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeSupportForum",
+       "title": "Online Support Forum",
+       "description": "Removes the Online support forum item from the Settings menu.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeShareApp",
+       "title": "Share This App",
+       "description": "Removes the Share this app item from the Settings menu.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeFillAndSign",
+       "title": "Fill & Sign",
+       "description": "Removes the Fill & Sign item from file option menus and Recent scan cards.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeOpenInAcrobat",
+       "title": "Open in Adobe Acrobat",
+       "description": "Removes the Open in Adobe Acrobat option from file option menus, the preview screen, and Recent scan cards.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "removeGenerativeSummary",
+       "title": "Generative Summary",
+       "description": "Removes Generative summary actions from the File Options bottom sheet.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeEditText",
+       "title": "Edit Text",
+       "description": "Removes Edit text from file option menus, the preview bottom toolbar, and scan cards.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeMove",
+       "title": "Move",
+       "description": "Removes Move file from file option menus across all surfaces.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeCompressPdf",
+       "title": "Compress PDF",
+       "description": "Removes Compress PDF from file option menus and Send compressed from the Share sheet. Automatically skipped if Local PDF Compression is enabled.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.adobe.scan.android@26.09.25"
+     ]
+    },
+    {
+     "name": "Use System Font",
+     "description": "Overrides Adobe Clean fonts across XML layouts, dialogs, and Jetpack Compose screens with the device's system font.",
+     "category": "Customization",
+     "versions": [
+      "com.adobe.scan.android@26.09.25"
+     ]
+    }
+   ]
+  }
+ ]
+}

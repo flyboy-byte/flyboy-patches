@@ -1,0 +1,86 @@
+{
+ "package": "it.mirko.beta",
+ "name": "Beta Maniac",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1153,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium in Beta by Mirko by disabling the ads gate and PairIP license checks.",
+     "default": true,
+     "versions": [
+      "it.mirko.beta@0.11.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 37,
+   "updated": "2026-12-17",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Disable Pairip license check",
+     "description": "Lets the re-signed app start by passing Pairip's license check and skipping its error dialog.",
+     "default": true,
+     "category": "Setup",
+     "versions": [
+      "it.mirko.beta@0.17.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in with Google through GmsCore instead of Google Play services.",
+     "category": "Setup",
+     "options": [
+      {
+       "key": "cloneApp",
+       "title": "Clone app",
+       "description": "Installs the patched app beside the stock app. When off, the patched app keeps Beta Maniac's package name, and the stock app has to be uninstalled first.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name to install the patched app under when Clone app is on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.mobilestream.betamaniac",
+       "values": {
+        "Default": "app.mobilestream.betamaniac"
+       }
+      }
+     ],
+     "versions": [
+      "it.mirko.beta@0.17.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium in Beta Maniac by forcing the pro-plan flag true and neutralizing PairIP license checks.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "it.mirko.beta@0.17.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

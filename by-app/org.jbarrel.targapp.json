@@ -1,0 +1,28 @@
+{
+ "package": "org.jbarrel.targapp",
+ "name": "Targapp",
+ "bundles": [
+  {
+   "repo": "Parideboy/macrofactor-patches",
+   "url": "https://github.com/Parideboy/macrofactor-patches",
+   "stars": 4,
+   "updated": "2026-12-17",
+   "author": "Parideboy",
+   "description": "Morphe patch bundle: Tovo Pro unlock with device-computed Statistiche, MacroFactor, MacroFactor Workouts, Hevy, Targapp",
+   "changelogUrl": "https://raw.githubusercontent.com/Parideboy/macrofactor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Parideboy/macrofactor-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Reports an active RevenueCat entitlement to the Flutter layer, unlocking the Pro surfaces the app computes on-device (Pro badge, paywall bypass, report customization). Pro work executed by Targapp's backend (AI report compilation, revision requests) still requires a real subscription.",
+     "default": true,
+     "versions": [
+      "org.jbarrel.targapp@4.10.0",
+      "org.jbarrel.targapp@4.10.1",
+      "org.jbarrel.targapp@4.10.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

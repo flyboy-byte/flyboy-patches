@@ -1,0 +1,45 @@
+{
+ "package": "org.fossify.clock",
+ "name": "Fossify Clock",
+ "bundles": [
+  {
+   "repo": "pengusto/penguin-patches",
+   "url": "https://github.com/pengusto/penguin-patches",
+   "stars": 9,
+   "updated": "2026-12-12",
+   "author": "pengusto",
+   "description": "Infinity+ for Reddit with your own OAuth client, plus everyday fixes for Fossify, Feeder, Kvaesitso and Tasks.org. 13 Android patches for Morphe Manager.",
+   "changelogUrl": "https://raw.githubusercontent.com/pengusto/penguin-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pengusto/penguin-patches",
+   "patches": [
+    {
+     "name": "Choose upcoming alarm notification time",
+     "description": "Choose the advance notice in Morphe, with separate notifications and skip actions for each alarm occurrence. Keeps native ringing times and alarm definitions.",
+     "default": true,
+     "options": [
+      {
+       "key": "leadMinutes",
+       "title": "Upcoming alarm notice (minutes)",
+       "description": "Minutes before each alarm, from 1 to 1440. Chosen when patching; patch the original APK again to change it.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 120,
+       "values": {
+        "10 minutes": 10,
+        "30 minutes": 30,
+        "1 hour": 60,
+        "2 hours": 120,
+        "6 hours": 360,
+        "12 hours": 720,
+        "24 hours": 1440
+       }
+      }
+     ],
+     "versions": [
+      "org.fossify.clock@1.6.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

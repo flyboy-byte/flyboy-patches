@@ -1,0 +1,50 @@
+{
+ "package": "com.easybrain.nonogram",
+ "name": "Nonogram.com",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Hide cross-promo pop-ups",
+     "description": "Stops the full-screen pop-ups that advertise other Easybrain games from appearing. These house ads for the maker's other apps pop up over the game on their own screen; with this on, they are never shown — both the regular promo and the rewarded promo offer are blocked at the point where the game asks for them to open. Pop-ups that are part of the game itself, like results and event screens, are not affected.",
+     "default": true,
+     "versions": [
+      "com.easybrain.nonogram@5.35.0"
+     ]
+    },
+    {
+     "name": "Hide rate pop-up",
+     "description": "Stops the pop-up that asks you to rate the game from appearing. Nonogram.com sometimes shows a 'rate this game' pop-up after puzzles; with this on, that pop-up is never shown — both the game's own rating dialog and the Google Play rating sheet are blocked at the point where the game asks for them to open. Nothing else changes: the game plays exactly the same, and you can still rate the game yourself from its Play Store page whenever you want.",
+     "default": true,
+     "versions": [
+      "com.easybrain.nonogram@5.35.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops the full-screen and banner ads without buying anything: the game is put in the same no-ads state as the Remove Ads purchase, so it also looks bought — the Remove Ads offer is gone from the Me tab like it is for a buyer. Hints take the same no-ads path a buyer gets instead of asking you to watch an ad. The NBO premium product is not included.",
+     "default": true,
+     "versions": [
+      "com.easybrain.nonogram@5.35.0"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Turns off advertising ID collection and the Firebase measurement and upload services, and stops Adjust from starting. Some trackers start from the game code itself and cannot all be stopped; this removes the collection and upload paths listed here. Push notifications and the help center still work.",
+     "default": true,
+     "versions": [
+      "com.easybrain.nonogram@5.35.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

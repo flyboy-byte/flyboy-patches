@@ -1,0 +1,440 @@
+{
+ "package": "com.yahoo.mobile.client.android.yahoo",
+ "name": "Yahoo News",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 37,
+   "updated": "2026-12-17",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Block analytics & tracking",
+     "description": "Stops the app's analytics, ad measurement, and marketing services.",
+     "category": "Privacy",
+     "versions": [
+      "com.yahoo.mobile.client.android.yahoo@100.1.1",
+      "com.yahoo.mobile.client.android.yahoo@101.0.0"
+     ]
+    },
+    {
+     "name": "Customize bottom bar",
+     "description": "Hides the bottom tabs you choose in the options. Home always stays.",
+     "category": "Interface",
+     "options": [
+      {
+       "key": "hideTrending",
+       "title": "Hide Trending",
+       "description": "Removes this tab from the bottom bar.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideGames",
+       "title": "Hide Games",
+       "description": "Removes this tab from the bottom bar.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideNotifications",
+       "title": "Hide Notifications",
+       "description": "Removes this tab from the bottom bar.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSearch",
+       "title": "Hide Search",
+       "description": "Removes this tab from the bottom bar.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.yahoo.mobile.client.android.yahoo@100.1.1",
+      "com.yahoo.mobile.client.android.yahoo@101.0.0"
+     ]
+    },
+    {
+     "name": "Disable AI",
+     "description": "Removes Ask Scout and its announcement, the AI key takeaways on stories, and the AI comment summaries.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.yahoo.mobile.client.android.yahoo@100.1.1",
+      "com.yahoo.mobile.client.android.yahoo@101.0.0"
+     ]
+    },
+    {
+     "name": "Disable video autoplay",
+     "description": "Videos play only when you tap them, and video rails and image carousels do not move on their own.",
+     "default": true,
+     "category": "Playback",
+     "versions": [
+      "com.yahoo.mobile.client.android.yahoo@100.1.1",
+      "com.yahoo.mobile.client.android.yahoo@101.0.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in with Google through GmsCore instead of Google Play services.",
+     "category": "Setup",
+     "options": [
+      {
+       "key": "cloneApp",
+       "title": "Clone app",
+       "description": "Installs the patched app beside the stock app. When off, the patched app keeps Yahoo News's package name, and the stock app has to be uninstalled first.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name to install the patched app under when Clone app is on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.mobilestream.yahoonews",
+       "values": {
+        "Default": "app.mobilestream.yahoonews"
+       }
+      }
+     ],
+     "versions": [
+      "com.yahoo.mobile.client.android.yahoo@100.1.1",
+      "com.yahoo.mobile.client.android.yahoo@101.0.0"
+     ]
+    },
+    {
+     "name": "Hide prompts and pop-ups",
+     "description": "Hides the prompts and pop-ups you choose in the patch options.",
+     "default": true,
+     "category": "Interface",
+     "options": [
+      {
+       "key": "popUps",
+       "title": "Pop-ups",
+       "description": "Removes the rating request, the notification prompts, and the feature tooltips.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.yahoo.mobile.client.android.yahoo@100.1.1",
+      "com.yahoo.mobile.client.android.yahoo@101.0.0"
+     ]
+    },
+    {
+     "name": "Hide reading streaks",
+     "description": "Removes the reading streak and level from Home and Profile, and the pop-ups that celebrate them.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.yahoo.mobile.client.android.yahoo@100.1.1",
+      "com.yahoo.mobile.client.android.yahoo@101.0.0"
+     ]
+    },
+    {
+     "name": "Route traffic through a proxy",
+     "description": "Sends the app's network traffic through a proxy you choose, such as Orbot or a VPN service's SOCKS5 server.",
+     "category": "Privacy",
+     "options": [
+      {
+       "key": "proxy",
+       "title": "Proxy",
+       "description": "The proxy address, as socks5://host:port or http://host:port. A SOCKS5 proxy that needs a login is written socks5://user:password@host:port; the login is stored in the patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "socks5://127.0.0.1:9050",
+       "values": {
+        "Orbot (Tor), SOCKS": "socks5://127.0.0.1:9050",
+        "Orbot (Tor), HTTP": "http://127.0.0.1:8118"
+       }
+      }
+     ],
+     "versions": [
+      "com.abc.abcnews@8.100.0",
+      "com.abc.abcnews@8.101.0",
+      "com.abc.abcnews@8.98.2",
+      "com.aljazeera.mobile@12.2.0 (experimental)",
+      "com.aljazeera.mobile@12.3.0",
+      "mnn.Android@6.32.1 PROD",
+      "mnn.Android@6.32 PROD",
+      "mnn.Android@6.31.2 PROD",
+      "bbc.mobile.news.ww@2026.11.0",
+      "com.treemolabs.apps.cbsnews@5.20",
+      "com.channelnewsasia@4.5.2 (experimental)",
+      "com.cnbc.client@8.8.2",
+      "com.cnn.mobile.android.phone@26.21.0",
+      "com.cnn.mobile.android.phone@26.23.0",
+      "com.cnn.mobile.android.phone@26.24.0",
+      "org.cspan.app@1.25.0",
+      "com.fox.fts.android@7.22.0",
+      "com.foxnews.android@5.50.0",
+      "com.foxnews.android@5.51.0",
+      "com.foxnews.android@5.52.0",
+      "com.foxnews.android@5.49.2",
+      "com.nbcnews.msnbc.mobile@14.6.0",
+      "com.nbcnews.msnbc.mobile@14.7.1",
+      "com.zumobi.msnbc@15.0.1",
+      "com.particlenews.newsbreak@26.46.0",
+      "com.particlenews.newsbreak@26.46.1",
+      "com.particlenews.newsbreak@26.46.2",
+      "com.particlenews.newsbreak@26.49.0",
+      "com.particlenews.newsbreak@26.45.1",
+      "com.particlenews.newsbreak@26.44.1",
+      "com.nexstar.newsnation@510.3.0",
+      "jp.or.nhk.nhkworld.tv@9.0.2 (experimental)",
+      "com.nikkei.asia@8a14774d3a9cb8f25eaae58f4c4e4f3e (experimental)",
+      "org.npr.android.news@7.10.0",
+      "org.npr.android.news@7.11.0",
+      "com.thomsonreuters.reuters@8.0.0",
+      "com.thomsonreuters.reuters@8.1.0",
+      "com.thomsonreuters.reuters@7.51.0",
+      "com.scmp.newspulse@7.2.9 (experimental)",
+      "com.scmp.newspulse@7.2.10",
+      "com.buuuk.st@11.11.0 (experimental)",
+      "com.substack.app@3.14.0",
+      "com.substack.app@3.15.0",
+      "com.substack.app@3.15.1",
+      "com.substack.app@3.16.0",
+      "com.substack.app@3.13.1",
+      "com.substack.app@3.12.0",
+      "com.dailywire.thedailywire@3.5.22",
+      "com.dailywire.thedailywire@3.5.23",
+      "com.dailywire.thedailywire@3.5.24",
+      "com.dailywire.thedailywire@3.5.21",
+      "com.nytimes.android@11.99.0",
+      "com.nytimes.android@12.0.0",
+      "com.nytimes.android@12.1.0",
+      "com.nytimes.android@12.2.0",
+      "com.nytimes.android@11.98.2",
+      "com.nytimes.android@11.98.0",
+      "com.fivemobile.thescore@26.16.1",
+      "com.fivemobile.thescore@26.16.0",
+      "wsj.reader_sp@15.12.0.42675",
+      "wsj.reader_sp@15.13.0.44249",
+      "com.washingtonpost.android@7.19.0 (3221)",
+      "com.washingtonpost.android@7.18.4",
+      "com.washingtonpost.android@7.18.3",
+      "com.washingtonpost.android@7.18.1",
+      "com.usatoday.android.news@8.15.0",
+      "com.yahoo.mobile.client.android.finance@26.23.0",
+      "com.yahoo.mobile.client.android.finance@26.22.2",
+      "com.yahoo.mobile.client.android.yahoo@100.1.1",
+      "com.yahoo.mobile.client.android.yahoo@101.0.0",
+      "kr.co.yna.YonhapNewsEnglish@1.1.01 (experimental)",
+      "gov.whitehouse.app@47.7.11",
+      "gov.whitehouse.app@47.7.8",
+      "com.truthsocial.android.app@1.28.3",
+      "com.truthsocial.android.app@1.28.4"
+     ]
+    },
+    {
+     "name": "Show unreleased features",
+     "description": "Turns on features Yahoo has not released to everyone. Choose them in the options.",
+     "category": "Interface",
+     "options": [
+      {
+       "key": "follow",
+       "title": "Follow",
+       "description": "Follow buttons on stories and publishers, and a Following feed among the top tabs.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "local",
+       "title": "Local tab",
+       "description": "The Local news tab. It shows only after you allow the app to use your location.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "videoTab",
+       "title": "Video tab",
+       "description": "A Video tab in the bottom bar.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "continuousPip",
+       "title": "Continuous picture-in-picture",
+       "description": "A video in picture-in-picture keeps playing while you move around the app.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "listen",
+       "title": "Listen to articles",
+       "description": "Reads articles aloud with an AI voice. Cannot be used with Disable AI.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.yahoo.mobile.client.android.yahoo@100.1.1",
+      "com.yahoo.mobile.client.android.yahoo@101.0.0"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Removes the ads in the news feeds, in articles, and before videos.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.yahoo.mobile.client.android.yahoo@100.1.1",
+      "com.yahoo.mobile.client.android.yahoo@101.0.0"
+     ]
+    },
+    {
+     "name": "Route traffic through a proxy",
+     "description": "Sends the app's network traffic through a proxy you choose, such as Orbot or a VPN service's SOCKS5 server.",
+     "category": "Privacy",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "proxy",
+       "title": "Proxy",
+       "description": "The proxy address, as socks5://host:port or http://host:port. A SOCKS5 proxy that needs a login is written socks5://user:password@host:port; the login is stored in the patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "socks5://127.0.0.1:9050",
+       "values": {
+        "Orbot (Tor), SOCKS": "socks5://127.0.0.1:9050",
+        "Orbot (Tor), HTTP": "http://127.0.0.1:8118"
+       }
+      }
+     ],
+     "versions": [
+      "com.abc.abcnews@8.102.0",
+      "com.abc.abcnews@8.100.0",
+      "com.abc.abcnews@8.101.0",
+      "com.abc.abcnews@8.98.2",
+      "com.aljazeera.mobile@12.2.0 (experimental)",
+      "com.aljazeera.mobile@12.3.0",
+      "mnn.Android@6.32.1 PROD",
+      "mnn.Android@6.33 PROD",
+      "mnn.Android@6.32 PROD",
+      "mnn.Android@6.31.2 PROD",
+      "bbc.mobile.news.ww@2026.11.0",
+      "com.ps.bt@8.29.0 (experimental)",
+      "com.ps.bt@8.27.0 (experimental)",
+      "com.treemolabs.apps.cbsnews@5.20",
+      "com.channelnewsasia@4.5.2 (experimental)",
+      "com.cnn.mobile.android.phone@26.23.0",
+      "com.cnn.mobile.android.phone@26.24.0",
+      "com.cnn.mobile.android.phone@26.25.0",
+      "org.cspan.app@1.25.0",
+      "com.economist.lamarr@4.114.0",
+      "com.economist.lamarr@4.116.0",
+      "com.fox.fts.android@7.24.0",
+      "com.fox.fts.android@7.22.0",
+      "com.foxnews.android@5.50.0",
+      "com.foxnews.android@5.51.0",
+      "com.foxnews.android@5.52.0",
+      "com.foxnews.android@5.53.0",
+      "com.foxnews.android@5.49.2",
+      "com.medscape.android@13.5.0.17056396 (experimental)",
+      "com.nbcnews.msnbc.mobile@14.8.0",
+      "com.nbcnews.msnbc.mobile@14.6.0",
+      "com.nbcnews.msnbc.mobile@14.7.1",
+      "com.zumobi.msnbc@15.0.1",
+      "com.zumobi.msnbc@15.1.1",
+      "com.particlenews.newsbreak@26.46.0",
+      "com.particlenews.newsbreak@26.46.1",
+      "com.particlenews.newsbreak@26.46.2",
+      "com.particlenews.newsbreak@26.49.0",
+      "com.particlenews.newsbreak@26.50.0",
+      "com.particlenews.newsbreak@26.45.1",
+      "com.particlenews.newsbreak@26.44.1",
+      "com.nexstar.newsnation@510.3.0",
+      "jp.or.nhk.nhkworld.tv@9.0.2 (experimental)",
+      "com.nikkei.asia@8a14774d3a9cb8f25eaae58f4c4e4f3e (experimental)",
+      "org.npr.android.news@7.10.0",
+      "org.npr.android.news@7.11.0",
+      "com.thomsonreuters.reuters@8.0.0",
+      "com.thomsonreuters.reuters@8.1.0",
+      "com.thomsonreuters.reuters@7.51.0",
+      "com.scmp.newspulse@7.2.9 (experimental)",
+      "com.scmp.newspulse@7.2.10",
+      "com.buuuk.st@11.12.0 (experimental)",
+      "com.buuuk.st@11.11.0 (experimental)",
+      "com.substack.app@3.14.0",
+      "com.substack.app@3.15.0",
+      "com.substack.app@3.15.1",
+      "com.substack.app@3.16.0",
+      "com.substack.app@3.17.0",
+      "com.substack.app@3.13.1",
+      "com.substack.app@3.12.0",
+      "com.dailywire.thedailywire@3.5.22",
+      "com.dailywire.thedailywire@3.5.23",
+      "com.dailywire.thedailywire@3.5.24",
+      "com.dailywire.thedailywire@3.5.25",
+      "com.dailywire.thedailywire@3.5.26",
+      "com.dailywire.thedailywire@3.5.21",
+      "com.nytimes.android@11.99.0",
+      "com.nytimes.android@12.0.0",
+      "com.nytimes.android@12.1.0",
+      "com.nytimes.android@12.2.0",
+      "com.nytimes.android@12.3.0",
+      "com.nytimes.android@11.98.2",
+      "com.nytimes.android@11.98.0",
+      "com.fivemobile.thescore@26.16.1",
+      "com.fivemobile.thescore@26.17.0",
+      "com.fivemobile.thescore@26.16.0",
+      "wsj.reader_sp@15.12.0.42675",
+      "wsj.reader_sp@15.13.0.44249",
+      "wsj.reader_sp@15.14.0.44975",
+      "com.washingtonpost.android@7.21.1",
+      "com.washingtonpost.android@7.19.0 (3221)",
+      "com.washingtonpost.android@7.18.4",
+      "com.washingtonpost.android@7.18.3",
+      "com.washingtonpost.android@7.18.1",
+      "com.usatoday.android.news@8.15.0",
+      "com.webmd.android@11.37.1.17194737 (experimental)",
+      "com.webmd.android@11.38.0.17448597",
+      "com.yahoo.mobile.client.android.finance@26.23.0",
+      "com.yahoo.mobile.client.android.finance@26.24.0",
+      "com.yahoo.mobile.client.android.finance@26.22.2",
+      "com.yahoo.mobile.client.android.yahoo@101.0.1",
+      "com.yahoo.mobile.client.android.yahoo@100.1.1",
+      "com.yahoo.mobile.client.android.yahoo@101.0.0",
+      "kr.co.yna.YonhapNewsEnglish@1.1.01 (experimental)",
+      "gov.whitehouse.app@47.7.11",
+      "gov.whitehouse.app@47.7.13",
+      "gov.whitehouse.app@47.7.8",
+      "com.truthsocial.android.app@1.29.0",
+      "com.truthsocial.android.app@1.28.3",
+      "com.truthsocial.android.app@1.28.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "package": "com.chesspatterns.app",
+ "name": "Chess Patterns",
+ "bundles": [
+  {
+   "repo": "HaiGH-Space/morphe-patches",
+   "url": "https://github.com/HaiGH-Space/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-17",
+   "author": "HaiGH-Space",
+   "description": "Custom patches for apps. Have an app you want patched? Open an issue! If you find these patches useful, consider giving the repo a star ⭐.",
+   "changelogUrl": "https://raw.githubusercontent.com/HaiGH-Space/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HaiGH-Space/morphe-patches",
+   "patches": [
+    {
+     "name": "MicroG Auth & Play Services Bypass",
+     "description": "Bypasses Google Play Services availability checks and routes GMS calls to MicroG RE for Google Sign-In.",
+     "default": true,
+     "versions": [
+      "com.chineseskill@6.6.84",
+      "com.mapswithme.maps.pro@v18.0.72060-googleRelease",
+      "com.eartraining.pitchtrainer@6.7.2",
+      "com.joytunes.simplypiano@7.33.11",
+      "com.inverseai.video_converter@20.19.0",
+      "com.chesspatterns.app@1.6.0",
+      "cn.wps.moffice_eng@26.11.2"
+     ]
+    },
+    {
+     "name": "Remove PairIP Protection",
+     "description": "Removes Google PairIP license verification checks and prevents startup paywall/error triggers.",
+     "default": true,
+     "versions": [
+      "com.chineseskill@6.6.84",
+      "com.eartraining.pitchtrainer@6.7.2",
+      "com.tap_to_translate.snap_translate@1.127",
+      "app.playlingo.android@6.44",
+      "com.chilllive.chillwallpaperproject@1.2.7.6",
+      "com.chesspatterns.app@1.6.0"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Chess Patterns Pro features by injecting active subscription data into RevenueCat CustomerInfoFactory and removing PairIP protection.",
+     "default": true,
+     "versions": [
+      "com.chesspatterns.app@1.6.0"
+     ]
+    },
+    {
+     "name": "Remove PairIP Protection",
+     "description": "Removes Google PairIP license verification checks and prevents startup paywall/error triggers.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.chineseskill@6.6.84",
+      "com.eartraining.pitchtrainer@6.7.2",
+      "com.tap_to_translate.snap_translate@1.127",
+      "app.playlingo.android@6.44",
+      "com.chilllive.chillwallpaperproject@1.2.7.6",
+      "com.chesspatterns.app@1.6.0",
+      "app.expressiveisland@0.1.29"
+     ]
+    }
+   ]
+  }
+ ]
+}

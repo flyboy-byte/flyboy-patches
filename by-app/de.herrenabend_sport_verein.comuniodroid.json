@@ -1,0 +1,64 @@
+{
+ "package": "de.herrenabend_sport_verein.comuniodroid",
+ "name": "Comunio",
+ "bundles": [
+  {
+   "repo": "Arkert/arkert-patches",
+   "url": "https://github.com/Arkert/arkert-patches",
+   "stars": 2,
+   "updated": "2026-11-28",
+   "author": "Arkert",
+   "description": "Personal android patches compatible with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/Arkert/arkert-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Arkert/arkert-patches",
+   "patches": [
+    {
+     "name": "Collapse Bottom Ad Slot",
+     "description": "Collapses Comunio's bottom ad-only layout container to reclaim space.",
+     "versions": [
+      "de.herrenabend_sport_verein.comuniodroid@1.12.86"
+     ]
+    },
+    {
+     "name": "Disable Interstitial Prefetch",
+     "description": "Prevents Comunio from preloading AdMob, Ad Manager/Prebid and Ogury fullscreen ads.",
+     "default": true,
+     "versions": [
+      "de.herrenabend_sport_verein.comuniodroid@1.12.86"
+     ]
+    },
+    {
+     "name": "Hide Ad-Free Upsell",
+     "description": "Hides the in-app purchase announcement for ad-free packages.",
+     "default": true,
+     "versions": [
+      "de.herrenabend_sport_verein.comuniodroid@1.12.86"
+     ]
+    },
+    {
+     "name": "Hide Banner Ads",
+     "description": "Prevents banner advertisements from loading in Comunio.",
+     "default": true,
+     "versions": [
+      "de.herrenabend_sport_verein.comuniodroid@1.12.86"
+     ]
+    },
+    {
+     "name": "Hide Fullscreen Ads",
+     "description": "Prevents interstitial ads from interrupting Comunio.",
+     "default": true,
+     "versions": [
+      "de.herrenabend_sport_verein.comuniodroid@1.12.86"
+     ]
+    },
+    {
+     "name": "Hide Top Announcements",
+     "description": "Hides top announcements, including possible Plus promotions; may also hide important notices.",
+     "versions": [
+      "de.herrenabend_sport_verein.comuniodroid@1.12.86"
+     ]
+    }
+   ]
+  }
+ ]
+}

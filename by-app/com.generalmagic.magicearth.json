@@ -1,0 +1,76 @@
+{
+ "package": "com.generalmagic.magicearth",
+ "name": "Magic Earth",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks offline maps, real-time traffic and weather, elevation maps, activity recording, vehicle profiles, personalized voices and Android Auto.",
+     "default": true,
+     "versions": [
+      "com.generalmagic.magicearth@7.1.26.42.F9918E5E.7B9203C7B",
+      "com.generalmagic.magicearth@7.1.26.47.015A35DD.EB1E568B5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 16,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Allow custom Android Auto hosts",
+     "description": "Removes Magic Earth's service binding permission so compatible custom HUD hosts can reach its existing allow-all host validator. Keeps navigation discovery and caller-UID validation.",
+     "default": true,
+     "versions": [
+      "com.generalmagic.magicearth@7.1.26.38.B4684D03.6207A61BA"
+     ]
+    },
+    {
+     "name": "Disable GEM telemetry dispatch",
+     "description": "ARM64 only: prevents the traced GEM storage and usage telemetry jobs from being queued. Keeps SDK initialization intact. Local statistics storage may remain; runtime validation pending.",
+     "versions": [
+      "com.generalmagic.magicearth@7.1.26.38.B4684D03.6207A61BA"
+     ]
+    },
+    {
+     "name": "Disable Google telemetry transport",
+     "description": "Drops new Google DataTransport events and completes queued CCT uploads locally. Does not disable GEM engine telemetry. Runtime validation pending.",
+     "versions": [
+      "com.generalmagic.magicearth@7.1.26.38.B4684D03.6207A61BA"
+     ]
+    },
+    {
+     "name": "Enable TV launcher",
+     "description": "Lists Magic Earth in Android TV launchers and makes touch input optional. Remote navigation and rendering depend on the device.",
+     "default": true,
+     "versions": [
+      "com.generalmagic.magicearth@7.1.26.38.B4684D03.6207A61BA"
+     ]
+    },
+    {
+     "name": "Enable local feature controls",
+     "description": "ARM64 only: skips local premium prompts for recording, map downloads and map styles, preserves traffic/elevation selections, and hides four premium promotion widgets. Online services still require server authorization. Runtime validation pending.",
+     "versions": [
+      "com.generalmagic.magicearth@7.1.26.38.B4684D03.6207A61BA"
+     ]
+    }
+   ]
+  }
+ ]
+}

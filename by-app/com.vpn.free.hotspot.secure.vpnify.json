@@ -1,0 +1,57 @@
+{
+ "package": "com.vpn.free.hotspot.secure.vpnify",
+ "name": "vpnify",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 692,
+   "updated": "2026-12-17",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable rating prompt",
+     "description": "Stops the Google Play rating prompt from appearing.",
+     "default": true,
+     "versions": [
+      "com.vpn.free.hotspot.secure.vpnify@2.3.0",
+      "com.vpn.free.hotspot.secure.vpnify@2.3.1",
+      "com.vpn.free.hotspot.secure.vpnify@2.3.2"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium, removes ads and the free session time limit.",
+     "default": true,
+     "versions": [
+      "com.vpn.free.hotspot.secure.vpnify@2.3.0",
+      "com.vpn.free.hotspot.secure.vpnify@2.3.1",
+      "com.vpn.free.hotspot.secure.vpnify@2.3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BholeyKaBhakt/android-patches-xtra",
+   "url": "https://github.com/BholeyKaBhakt/android-patches-xtra",
+   "stars": 100,
+   "updated": "2026-11-30",
+   "author": "BholeyKaBhakt",
+   "description": "Some android app patches (morphe)",
+   "changelogUrl": "https://raw.githubusercontent.com/BholeyKaBhakt/android-patches-xtra/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=BholeyKaBhakt/android-patches-xtra",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "default": true,
+     "versions": [
+      "com.vpn.free.hotspot.secure.vpnify@2.2.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

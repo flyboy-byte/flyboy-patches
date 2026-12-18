@@ -1,0 +1,42 @@
+{
+ "package": "com.educate.pdfconverter",
+ "name": "Digital To Printable",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Stops the app checking its Play Store licence and showing the modified-version warning, so the patched app can open and convert notes. It does not unlock Premium by itself.",
+     "default": true,
+     "versions": [
+      "com.educate.pdfconverter@4.0.2"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops the app sending usage reports and install tracking. Converting notes and all other features still work.",
+     "default": true,
+     "versions": [
+      "com.educate.pdfconverter@4.0.2"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Premium: unlimited note conversions and all page layouts and quick notes, with no free-use limit.",
+     "default": true,
+     "versions": [
+      "com.educate.pdfconverter@4.0.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

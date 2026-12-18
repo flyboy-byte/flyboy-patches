@@ -1,0 +1,63 @@
+{
+ "package": "com.dev47apps.obsdroidcam",
+ "name": "DroidCam",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 155,
+   "updated": "2026-12-18",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.dev47apps.obsdroidcam@10.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 20,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Disables PairIP license verification, VM checks, and repeated background checks.",
+     "default": true,
+     "versions": [
+      "com.dev47apps.obsdroidcam@10.0"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks DroidCam Pro (HD/4K, no watermark, all options): the license verdict is forced to Pro and renews itself at every silent re-check. Requires 'Disable PairIP license check'. DroidCam 10.0 only.",
+     "default": true,
+     "versions": [
+      "com.dev47apps.obsdroidcam@10.0"
+     ]
+    },
+    {
+     "name": "Disable PairIP protection",
+     "description": "Lets the patched app run: replaces PairIP's VM startup with harvested vault/handle data, removes the signature check and license dialog, installs the decrypted native libraries and runtime classes, and fixes camera streaming. DroidCam 10.0 only.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.dev47apps.obsdroidcam@10.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

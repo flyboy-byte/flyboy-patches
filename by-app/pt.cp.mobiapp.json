@@ -1,0 +1,51 @@
+{
+ "package": "pt.cp.mobiapp",
+ "name": "CP",
+ "bundles": [
+  {
+   "repo": "SledgeSune/morphe-patches",
+   "url": "https://github.com/SledgeSune/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-06",
+   "author": "SledgeSune",
+   "description": "Personal Morphe patches. Made by AI (Claude), not me. Personal use only.",
+   "changelogUrl": "https://raw.githubusercontent.com/SledgeSune/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=SledgeSune/morphe-patches",
+   "patches": [
+    {
+     "name": "Allow sideloading",
+     "description": "Stops the app sending you to the Play Store on startup because it wasn't installed from Play. Needed for any patched build to open.",
+     "default": true,
+     "versions": [
+      "pt.cp.mobiapp@2.3.0",
+      "pt.cp.mobiapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Dark mode",
+     "description": "Darkens the app by inverting its colours (hues are kept). Choose Auto (follow the phone), Always dark, or Off. Note: brand colours look lighter, and photos and QR codes are inverted too.",
+     "default": true,
+     "options": [
+      {
+       "key": "mode",
+       "title": "Mode",
+       "description": "Auto follows your phone's light/dark setting (so you can switch to light quickly, e.g. to show a ticket QR code). Always dark ignores the phone; Off disables dark mode.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "auto",
+       "values": {
+        "Auto (follow phone)": "auto",
+        "Always dark": "dark",
+        "Off (always light)": "light"
+       }
+      }
+     ],
+     "versions": [
+      "pt.cp.mobiapp@2.3.0",
+      "pt.cp.mobiapp@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

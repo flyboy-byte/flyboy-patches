@@ -1,0 +1,110 @@
+{
+ "package": "com.amazon.mp3",
+ "name": "Amazon Music",
+ "bundles": [
+  {
+   "repo": "RookieEnough/De-Vanced",
+   "url": "https://github.com/RookieEnough/De-Vanced",
+   "stars": 1399,
+   "updated": "2026-11-29",
+   "author": "RookieEnough",
+   "description": "ReVanced patches, migrated to Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/RookieEnough/De-Vanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RookieEnough/De-Vanced",
+   "patches": [
+    {
+     "name": "Prevent log upload",
+     "description": "Avoid uploading logs when the application crashes.",
+     "default": true,
+     "versions": [
+      "com.amazon.mp3@26.36.1"
+     ]
+    },
+    {
+     "name": "Rename shared permissions",
+     "description": "Rename certain permissions shared across Amazon apps. Applying this patch can fix installation errors, but can also break features in certain apps.",
+     "default": true,
+     "versions": [
+      "com.amazon.mp3@26.36.1"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Skip ads between the tracks.",
+     "default": true,
+     "versions": [
+      "com.amazon.mp3@26.36.1"
+     ]
+    },
+    {
+     "name": "Unlimited track skipping",
+     "description": "Unlocks the ability to skip tracks without restriction.",
+     "default": true,
+     "versions": [
+      "com.amazon.mp3@26.36.1"
+     ]
+    },
+    {
+     "name": "Unlock Unlimited",
+     "description": "Unlock Music Unlimited features.",
+     "default": true,
+     "versions": [
+      "com.amazon.mp3@26.36.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 103,
+   "updated": "2026-12-18",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Amazon Music Audio DSP & Power Tools",
+     "description": "Unlocks non-root 5-band Equalizer, BassBoost, LoudnessEnhancer, Ear Health Volume Ceiling, and Logarithmic Sleep Fade-Out Timer inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Audio DSP & Hardware UX",
+     "versions": []
+    },
+    {
+     "name": "Amazon Music Command Hub & Declutter Suite",
+     "description": "Installs the flush native 'k4z3x0r Setting' entry inside Amazon Music Settings (floating pill default OFF), Android 16 safe launcher shortcut, and live declutter controls.",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": []
+    },
+    {
+     "name": "Amazon Music Custom App Label & Update Lock",
+     "description": "Sets a custom launcher name and bumps versionCode to block accidental Play Store auto-updates over your patched Amazon Music build.",
+     "category": "04 · Setup & Coexistence",
+     "versions": []
+    },
+    {
+     "name": "Amazon Music OLED Display & Hardware Studio",
+     "description": "Enables live OLED Pure Black Canvas, Bedtime Warm Dimmer, 120Hz High Refresh Rate lock, Keep Screen Awake, and Double-Back Exit guard inside k4z3x0r Setting.",
+     "default": true,
+     "category": "03 · Audio DSP & Hardware UX",
+     "versions": []
+    },
+    {
+     "name": "Amazon Music Privacy, Telemetry & Ad Shield",
+     "description": "Hooks native ad/telemetry SDKs and enables live toggles in k4z3x0r Setting for Clean Amazon Share URLs, offline anti-phishing guard, and Recents FLAG_SECURE veil.",
+     "default": true,
+     "category": "02 · Privacy & Stealth",
+     "versions": []
+    },
+    {
+     "name": "Amazon Music Side-by-Side Clone Package",
+     "description": "Renames the package and authorities so you can install a second independent Amazon Music X0R instance beside the stock Play Store app.",
+     "category": "04 · Setup & Coexistence",
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

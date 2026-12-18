@@ -1,0 +1,42 @@
+{
+ "package": "com.caltopo.android",
+ "name": "CalTopo",
+ "bundles": [
+  {
+   "repo": "jagjordi/morphe-patches",
+   "url": "https://github.com/jagjordi/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-02",
+   "author": "jagjordi",
+   "description": "Jordi's Morphe patches: Flightradar24 Business unlock that also works without an account",
+   "changelogUrl": "https://raw.githubusercontent.com/jagjordi/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jagjordi/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Desktop features",
+     "description": "Resolves the CalTopo account to the Desktop feature tier on the device, which enables the client gated features: offline layer downloads for every tier, the 3D view, travel plan statistics, custom icons, parcel measurement and elevation in exports. Works with or without a signed in account. Restricted layer tiles and packaged offline downloads are still produced by the CalTopo server, which applies its own account check.",
+     "default": true,
+     "options": [
+      {
+       "key": "featureGroupId",
+       "title": "Feature tier",
+       "description": "CalTopo feature group id to resolve the account to. Desktop is the highest personal tier.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "desktop",
+       "values": {
+        "Desktop": "desktop",
+        "Pro": "pro",
+        "Mobile": "mobile",
+        "Small team": "team-small"
+       }
+      }
+     ],
+     "versions": [
+      "com.caltopo.android@1.30.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

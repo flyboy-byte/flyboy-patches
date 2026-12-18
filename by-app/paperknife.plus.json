@@ -1,0 +1,34 @@
+{
+ "package": "paperknife.plus",
+ "name": "PaperKnife Plus",
+ "bundles": [
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 18,
+   "updated": "2026-12-16",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP License check",
+     "description": "Skips the PairIP license check that blocks the app after it is re-signed.",
+     "default": true,
+     "versions": [
+      "paperknife.plus@1.4.7"
+     ]
+    },
+    {
+     "name": "Enable Pro",
+     "description": "Unlocks all Pro features and removes the paywall and upsell banners.",
+     "default": true,
+     "versions": [
+      "paperknife.plus@1.4.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

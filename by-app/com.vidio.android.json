@@ -1,0 +1,66 @@
+{
+ "package": "com.vidio.android",
+ "name": "Vidio",
+ "bundles": [
+  {
+   "repo": "fyfixCOM/vidio-morphe-patches",
+   "url": "https://github.com/fyfixCOM/vidio-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-04",
+   "author": "fyfixCOM",
+   "description": "Morphe patch bundle for Vidio (com.vidio.android) — skip video/banner/native ads, remove rating popup",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=fyfixCOM/vidio-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable analytics & tracking",
+     "description": "Blocks Whisper ad telemetry, Firebase Analytics events and GMS measurement uploads so no usage data leaves the device. Original APK: https://www.vidio.com/",
+     "default": true,
+     "versions": [
+      "com.vidio.android@2611.2.14-defed03b03"
+     ]
+    },
+    {
+     "name": "Disable banner ads",
+     "description": "Prevents AdMob and Ad Manager banner ads from loading anywhere in the app (home, side and overlay banners stay empty). Original APK: https://www.vidio.com/",
+     "default": true,
+     "versions": [
+      "com.vidio.android@2611.2.14-defed03b03"
+     ]
+    },
+    {
+     "name": "Disable in-stream video ads",
+     "description": "Skips pre-roll, mid-roll and live ad breaks: the ad tag is never attached to the media item, so playback starts directly. Original APK: https://www.vidio.com/",
+     "default": true,
+     "versions": [
+      "com.vidio.android@2611.2.14-defed03b03"
+     ]
+    },
+    {
+     "name": "Disable native ads",
+     "description": "Prevents the native ad slot below the player (and any other native ad request) from loading, so it stays hidden. Original APK: https://www.vidio.com/",
+     "default": true,
+     "versions": [
+      "com.vidio.android@2611.2.14-defed03b03"
+     ]
+    },
+    {
+     "name": "Remove rating popup",
+     "description": "Removes the \"Rate us\" bottom sheet shown on the home screen and after payments. Original APK: https://www.vidio.com/",
+     "default": true,
+     "versions": [
+      "com.vidio.android@2611.2.14-defed03b03"
+     ]
+    },
+    {
+     "name": "Remove Vidio Shopping",
+     "description": "Hides the player shopping button, the watch-page shopping banner (with its promos and ads) and the shopping deep-link route. Original APK: https://www.vidio.com/",
+     "default": true,
+     "versions": [
+      "com.vidio.android@2611.2.14-defed03b03"
+     ]
+    }
+   ]
+  }
+ ]
+}

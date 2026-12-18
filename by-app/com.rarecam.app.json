@@ -1,0 +1,34 @@
+{
+ "package": "com.rarecam.app",
+ "name": "Rare",
+ "bundles": [
+  {
+   "repo": "danieleavolio/lovaion-patches",
+   "url": "https://github.com/danieleavolio/lovaion-patches",
+   "stars": 5,
+   "updated": "2026-11-06",
+   "author": "danieleavolio",
+   "description": "Morphe patches for Cinemaniac and Column",
+   "changelogUrl": "https://raw.githubusercontent.com/danieleavolio/lovaion-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=danieleavolio/lovaion-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables the PairIP license check so a re-signed build of Rare starts instead of being refused. Required by every other patch.",
+     "default": true,
+     "versions": [
+      "com.rarecam.app@1.0.95"
+     ]
+    },
+    {
+     "name": "Unlock Rarecam Pro",
+     "description": "Forces the Rarecam Pro entitlement to always resolve as active, unlocking the Pro looks, the custom 3D LUT import, the S-Log3 and 16-bit TIFF export, unlimited Mist, Bayer RAW (DNG) saving and multi-frame RAW Stack capture, with or without a Play purchase and with or without a network connection.",
+     "default": true,
+     "versions": [
+      "com.rarecam.app@1.0.95"
+     ]
+    }
+   ]
+  }
+ ]
+}
