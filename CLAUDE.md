@@ -12,6 +12,9 @@ flyboy-byte. Target phone: Pixel 9.
 - **Per app:** `docs/<APP>_RESEARCH.md`, `_DECISIONS.md`, `_PROVENANCE.md`, `_RESUME.md`. Read the
   app's docs before touching its patches, and update them when you change something.
 
+- **Cloud build tooling:** `tools/cloud/morphe-setup.sh` (needs open network access).
+- **Libre 3 watch work:** start at `docs/LIBRE3_RESUME.md`.
+
 ## Rules that bite
 - Every push to `main` builds and publishes a GitHub release (`build.yml`). Work on a
   `claude/<topic>` branch (built by `branch-build.yml`, no release) and merge with a PR.
