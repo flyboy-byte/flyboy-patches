@@ -129,6 +129,35 @@ What that means in practice:
 - Keep deleted messages needs a check: if the stub stops WhatsApp acknowledging the revoke, the
   server may keep resending it, which would look unusual.
 
+## Login in practice (checked 2026-12-21)
+
+Read from MightyMichs-Patches' issue tracker, which covers the patches this port started from. Nothing
+here was tested by Flyboy.
+
+- [#79](https://github.com/mich111discord/MightyMichs-Patches/issues/79): patched 2.26.46.82 and
+  2.26.47.82 show "Something is wrong with your version of WhatsApp" at the SMS code step, and no
+  code arrives. Upstream's bypass patch (which Flyboy dropped) did not fix it.
+- [#94](https://github.com/mich111discord/MightyMichs-Patches/issues/94): one user was told to
+  install the Play Store version. Another got the same, logged in as a linked device instead, and
+  the account was flagged a day or two later, after which verification codes stopped arriving.
+
+So expect a patched WhatsApp not to log in. No report of a lasting login was found on those pages.
+
+Also checked: upstream v1.24.0 changes only its typing indicator (still matched by method name) and
+settings strings, so nothing was taken. WaEnhancer 1.7.1 adds 2.26.49; our targets stop at
+2.26.48.72.
+
+## Trying it
+
+A patch run needs no account, and every anchored patch stops with an error if its anchor is
+missing, so it is a free check of the anchors:
+
+1. In Morphe Manager, pick a WhatsApp 2.26.48.72 APK and select the WhatsApp patches.
+2. Patch, and keep the log whether it passes or fails. "Usage data" and "Black AMOLED theme" only
+   warn or skip, so read their log lines too.
+3. Stop there unless you have a number you can lose. Installing means removing the Play Store
+   WhatsApp first (the signatures differ), which deletes chats that are not backed up.
+
 ## Next steps
 
 1. Get WhatsApp 2.26.48.72 and check which patches hit anything (androguard dump of strings,
