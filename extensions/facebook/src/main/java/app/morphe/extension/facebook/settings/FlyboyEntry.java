@@ -39,6 +39,8 @@ import android.widget.TextView;
 
 import androidx.annotation.Nullable;
 
+import app.morphe.extension.facebook.ads.MarketplaceAdFilter;
+
 import java.util.Collections;
 import java.util.Set;
 import java.util.WeakHashMap;
@@ -217,7 +219,7 @@ public final class FlyboyEntry {
     }
 
     /** Shown under the title. Changes with the bundle's version in gradle.properties. */
-    private static final String VERSION = "2.18.0";
+    private static final String VERSION = "2.21.2";
     private static final int ACCENT = 0xFF1877F2;
 
     private static void show(Activity activity) {
@@ -232,8 +234,8 @@ public final class FlyboyEntry {
 
             column.addView(section(activity, "Ads"));
             column.addView(row(activity, "Hide sponsored listings",
-                    "Asks Facebook to leave ads out of the Marketplace feed, skips the ad-only requests and "
-                            + "doesn't draw video ads.",
+                    "Asks Facebook to leave ads out of the Marketplace feed, takes out any that still come, "
+                            + "skips the ad-only requests and doesn't draw video ads.",
                     FlyboySettings.HIDE_SPONSORED, true));
             column.addView(row(activity, "Hide ads in search",
                     "Takes ads out of Marketplace search results before they are drawn.",
@@ -267,6 +269,14 @@ public final class FlyboyEntry {
                     "Facebook can't update a patched app, so its update prompts lead nowhere. "
                             + "Update through Morphe Manager instead.",
                     FlyboySettings.STOP_UPDATES, true));
+
+            column.addView(section(activity, "Since Facebook started"));
+            TextView counts = new TextView(activity);
+            counts.setText(MarketplaceAdFilter.activity());
+            counts.setTextSize(14);
+            counts.setLineSpacing(0, 1.2f);
+            counts.setPadding(0, (int) (6 * density), 0, 0);
+            column.addView(counts);
 
             TextView footer = new TextView(activity);
             footer.setText("Ad and title changes apply to the next thing Marketplace loads. Pull to refresh "
