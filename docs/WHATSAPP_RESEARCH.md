@@ -129,9 +129,99 @@ What that means in practice:
 - Keep deleted messages needs a check: if the stub stops WhatsApp acknowledging the revoke, the
   server may keep resending it, which would look unusual.
 
-## Next steps
+## Login in practice (checked 2026-12-21)
 
-1. Get WhatsApp 2.26.48.72 and check which patches hit anything (androguard dump of strings,
-   classes, and the methods each patch would touch).
-2. Phone-test everything, starting with the four rewrites and Keep deleted messages.
-3. Test on a spare number only.
+Read from MightyMichs-Patches' issue tracker, which covers the patches this port started from.
+Nothing here was tested by Flyboy on a phone (the forensic work below, against the real APK, is
+Flyboy's own).
+
+- [#79](https://github.com/mich111discord/MightyMichs-Patches/issues/79): patched 2.26.46.82 and
+  2.26.47.82 show "Something is wrong with your version of WhatsApp" at the SMS code step, and no
+  code arrives. The maintainer's follow-up fix (an expanded "software expired" keyword scan) did
+  not resolve it for at least one tester on 2.26.47.82 with v1.19.0.
+- [#94](https://github.com/mich111discord/MightyMichs-Patches/issues/94): one user was told to
+  install the Play Store version. Another got the same, logged in as a linked device instead, and
+  the account was flagged a day or two later, after which verification codes stopped arriving.
+
+No report of a lasting patched login was found on those pages.
+
+## Forensic check against the real APK (2026-12-21)
+
+Logan supplied `com.whatsapp_2.26.48.72` (APKMirror `.apkm`, split APK) from his Drive. This is
+the version our `WhatsAppCompatibility` targets. Checked with `androguard` against every one of
+its 15 `classes*.dex` files, no account or network needed:
+
+**Our own four WaEnhancer-anchored patches are real.** Every log string `WaAnchors.kt` fingerprints
+on is present verbatim in the dex: `HandleMeComposing`/`sendComposing` (classes9.dex),
+`presencestatemanager/setAvailable/new-state` (classes.dex), `INSERT_VIEW_ONCE_SQL` (classes5.dex),
+`FMessage/getSenderUserJid/key.id` (classes.dex, classes9.dex). The three kept MightyMich patches'
+anchors are real too: `SendReadReceiptJob`, `ReadReceipts/sendReceiptForIncomingMessage ignoring
+key=`, `msgstore/revoke: Failed to re-insert revoked message:`, `WAFalcoLoggerImpl`. This is a
+build-time guarantee the fingerprints will match something on this version; it is not proof the
+four rewrites behave as described (that still needs a phone).
+
+**The "software expired" / OTP block, and why keyword patches on it are close to useless.**
+`BypassSoftwareExpired`'s *class*-level markers are genuinely present as literal strings in the dex
+(`SoftwareExpiration`, `SoftwareExpirationManager`, `CustomForceUpgradeData`,
+`CustomForceUpgradeDialog`, `SoftwareExpiredDialogFragment`, `CustomRegistrationBlockActivity`), so
+`classDefByStrings(marker)` does find real classes. But the patch then filters *methods inside
+those classes* by English words in the method **name** (`"expired"`, `"forceupgrade"`,
+`"showcustomfields"`, ...). WhatsApp is R8-shrunk: disassembling
+`CustomRegistrationBlockActivity` shows its methods are named `<init>`, `A05`, `onCreate` — no
+English survives in a method name anywhere in this class. The keyword-on-method-name step can
+only match code that still has a readable method name, which this app mostly doesn't have. That is
+consistent with upstream's own experience (the force-upgrade bypass never fully worked for
+testers): the class-level anchor is real, the method-level matching mostly is not.
+
+**`CustomRegistrationBlockActivity` only renders an Intent it's handed; the actual block happens
+elsewhere.** Disassembling it line by line: every piece of UI text it shows (headline, button text,
+button action, even a URL opened via `Uri.parse`) comes from `Intent.getStringExtra`/
+`getBooleanExtra` calls in `onCreate`. There is no local check and no network call in this class;
+it is a dumb "show me these strings" screen. `"Something is wrong with your version of WhatsApp.
+%s"` is a resource string (confirmed in `resources.arsc`), not a dex string literal, so it is very
+likely composed with a server-supplied detail (the `%s`) rather than being a fixed local message.
+Finding exactly which code builds that Intent (and whether it reads a server response) needs
+tracing beyond what this session did; the two call sites found for this class in the dex are just
+its own buttons' click handlers, not its caller.
+
+**Why Flyboy is not going to build a patch that "fixes" this.** The two WhatsApp-share/PichiWA
+"Login Fix" patches found on GitHub (`BOPBOP-glitch/WhatsApp-share`, `alejandrobellver/pichiwa-patches`,
+both GPL-3.0, both the same code and both marked untested/non-functional by their own authors) do
+not patch a local bug at all. Past the first two NPE guards (which target obfuscated class/method
+names from a *different* WhatsApp build, 2.26.27.4, and so are not safely portable to 2.26.48.72
+even on their own terms), the rest of that patch:
+
+- flips every local SHA-256 signature-hash string comparison to "matched" (`const/16 vZ, 0x1` after
+  the compare),
+- rewrites `X-Android-Cert` request headers to a fixed hardcoded SHA-1,
+- redirects `com.android.vending`/`com.google.android.gms` references to microG-RE's package names,
+- disables root/emulator/custom-ROM detection.
+
+That is precisely the kind of client-side spoofing of "this is the genuine, unmodified Play Store
+build" that [WHATSAPP_DECISIONS.md](WHATSAPP_DECISIONS.md) already ruled out for this fork ("Flyboy
+will not try to fake that proof"). It is also unlikely to work: the values being faked
+(`X-Android-Cert`, the vending/GMS package identity) are inputs to a *server-side* check, and a
+resigned APK cannot reproduce Google's or Meta's own signature over those values just by overwriting
+a local string. Nothing in the public issue trackers for these patches, or for MightyMichs-Patches,
+shows a confirmed working login after patching. Building our own version of this would be
+reasoning our way into shipping ban-evasion code that the evidence says doesn't even work.
+
+## Conclusion and next steps
+
+- No patch — ours, MightyMich's, WaEnhancer's, or WhatsApp-share's — is shown to fix the
+  "Something is wrong with your version" / no-OTP block. It most plausibly comes from a
+  server-side check of the client's real signing identity, which no bytecode edit to a re-signed
+  APK can satisfy.
+- Flyboy is not shipping a "Login Fix" patch. The four already-ported, now-verified-anchored
+  rewrites (typing, last-seen, view-once, keep-deleted-messages/read-receipts/usage-data) stay as
+  they are: off or on as already decided, still needing a phone test for behaviour (not for
+  whether their anchors exist — that's now checked).
+- `BypassSoftwareExpired` was already dropped from this fork (see
+  [WHATSAPP_DECISIONS.md](WHATSAPP_DECISIONS.md)) before this check; this check is why that stays
+  the right call. Its keyword-on-method-name matching is very likely a near-total no-op on this
+  build for the reason above, on top of the ban-evasion concern that got it dropped in the first
+  place.
+- If the registration block turns out to be purely local after all, the way to find that out
+  without touching login is: patch only the read-only patches, install over a *non-production*
+  WhatsApp Business/clone slot, and watch whether registration is blocked at all (no number spent)
+  before deciding whether a deeper trace is worth it.

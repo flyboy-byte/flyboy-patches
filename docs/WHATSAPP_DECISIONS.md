@@ -100,13 +100,43 @@ compile-checked only.
   the icon patch embeds its images in `WhatsAppIconAssets.kt`.
 - Upstream built on morphe-patcher 1.14.1; the files compiled unchanged on this repo's 2.5.0.
 
+### 9. Checked anchors against a real APK; decided not to build a "Login Fix" (2026-12-21)
+
+Logan supplied the real `com.whatsapp 2.26.48.72` APK (from his Drive) and asked for our own
+verification, not just trust in other repos' patches, with the login patch as the main target to
+actually ship. Full detail in [WHATSAPP_RESEARCH.md](WHATSAPP_RESEARCH.md) ("Forensic check against
+the real APK"); the decisions:
+
+- **Kept:** all four WaEnhancer-anchored rewrites and the three kept MightyMich patches now have
+  their fingerprint strings confirmed present, verbatim, in this exact APK's dex. That was the
+  "Open items" step 1 below; it's done. This is a build-time guarantee only, not a phone-tested one.
+- **Confirmed right to have dropped `BypassSoftwareExpired`:** disassembling the class it would
+  target (`CustomRegistrationBlockActivity`) shows R8 has stripped every method name to things
+  like `A05`; a patch that matches methods by English words in their name has almost nothing to
+  match in this app. The class-level string anchors are real; the method-level keyword step
+  mostly is not.
+- **Not building a login-fix patch.** `CustomRegistrationBlockActivity` only renders an Intent's
+  extras (no local check, no network call in that class); the actual OTP/registration block it
+  displays comes from elsewhere, not found in this session. The two public "Login Fix" patches
+  that exist (WhatsApp-share, PichiWA — same code, both marked untested/non-functional by their
+  own authors) spend almost all of their logic spoofing the exact proof-of-authenticity decision 6
+  above already ruled out: forcing local signature-hash comparisons to "matched", rewriting the
+  `X-Android-Cert` header, and redirecting Play Services/Vending package references to microG-RE.
+  No issue tracker for any of these patches shows a confirmed working login. Building our own
+  version would mean shipping ban-evasion code against evidence that it doesn't even work.
+- This closes the question for now: no WhatsApp bundle here, ours or anyone's public one, is shown
+  to get a re-signed WhatsApp logged in. It most plausibly needs a server-side proof a resigned
+  APK can't produce.
+
 ## Open items for the next version
 
-1. Get a WhatsApp APK (it has to come from Logan; see the environment notes in
-   [UPSTREAM_SYNC.md](UPSTREAM_SYNC.md)) and check which anchors hit, e.g. an androguard dump of
-   strings, classes and the methods each patch touches.
+1. ~~Get a WhatsApp APK and check which anchors hit.~~ Done 2026-12-21 (decision 9).
 2. Phone-test on a spare number: the four rewrites first, then Keep deleted messages (check the
-   revoke is still acknowledged, so the server doesn't keep resending it).
+   revoke is still acknowledged, so the server doesn't keep resending it). Still blocked on whether
+   registration itself goes through at all on a non-production install — untested either way.
 3. Remove Meta AI: WaEnhancer also turns off the `bonsai_meta_ai_button_setting_enabled` pref;
    not done here yet. Flag ids can move between versions.
 4. Once something is confirmed working, consider turning it on by default (screen-only patches first).
+5. If anyone wants to chase the registration block further: find what calls
+   `CustomRegistrationBlockActivity` (not found in this session — its own dex only turned up its
+   two button click handlers) and whether that caller reads a server response.
