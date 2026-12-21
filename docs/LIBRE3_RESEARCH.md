@@ -25,6 +25,8 @@ checked against the unpatched app. Moving a sensor to another device can stop al
 - A re-signed (patched) APK may trip the app's integrity checks. Not inspected.
 
 ## Next
-1. Sideload the unpatched app on the watch with `adb install` and read `adb logcat`. This shows
-   whether it launches, whether NFC works and how far setup gets, before any patch is written.
-2. Get the APK (region and version Logan uses) and inspect manifest, UI toolkit and checks.
+Logan chose (2026-12-21) to patch without a device test first.
+1. Get the APK (APK sites are blocked from cloud sessions; Logan supplies it).
+2. Inspect manifest, UI toolkit, WebView and NFC use, and integrity checks.
+3. Write the first layout and compatibility patch. Whether the watch can scan a sensor stays
+   unverified until it runs on the watch.
