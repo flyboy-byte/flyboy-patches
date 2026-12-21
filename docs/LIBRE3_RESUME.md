@@ -16,8 +16,15 @@ Watch 2 or 3 or similar, with layouts that fit and debug builds. 32-bit.
 - Keep sensors away from the test watch, do not sign in, and uninstall afterwards.
 - Do not defeat integrity, sensor security, warning or alarm safeguards.
 
-## Not in this repository (it is public)
-The APK, the built test zip and the test signing key. To rebuild, you need the APK from the owner:
+## In this repository
+`tools/libre3-watch/artifacts/libre3-us-3.6.10-watch-test-patched.zip`: the `resigned`, `layout`
+and `debug` builds plus `watch-test.sh`, pushed 2026-12-21 with the owner's OK. It contains most of
+Abbott's app (re-signed, and for `layout`/`debug` also resource-edited); anyone with the repo can
+get it. The `stock` build (Abbott's own signed APK) and the test signing key are **not** here and
+should not be added: the owner asked for the APK to stay out, and this repo is public.
+
+## Not in this repository
+The original APK and the test signing key. To rebuild, you need the APK from the owner:
 `com.freestylelibre3.app.us_3.6.10-14202_..._apkmirror.com.apkm`. A new key is fine, because
 `watch-test.sh` uninstalls before every install:
 
@@ -27,7 +34,8 @@ keytool -genkeypair -keystore watch-test.keystore -alias watch -keyalg RSA -keys
 ```
 
 ## Rebuild the test installs
-Needs open network access, a JDK, `apt-get install -y apksigner zipalign`, and
+Or unzip the artifact above for the already-built `resigned`/`layout`/`debug` installs and
+`watch-test.sh`, and skip straight to running it. To rebuild from scratch, you need open network access, a JDK, `apt-get install -y apksigner zipalign`, and
 [apktool 2.12.1](https://github.com/iBotPeaches/Apktool/releases/download/v2.12.1/apktool_2.12.1.jar)
 (the Debian package is too old).
 
