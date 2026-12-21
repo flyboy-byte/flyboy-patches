@@ -173,16 +173,35 @@ only match code that still has a readable method name, which this app mostly doe
 consistent with upstream's own experience (the force-upgrade bypass never fully worked for
 testers): the class-level anchor is real, the method-level matching mostly is not.
 
-**`CustomRegistrationBlockActivity` only renders an Intent it's handed; the actual block happens
-elsewhere.** Disassembling it line by line: every piece of UI text it shows (headline, button text,
-button action, even a URL opened via `Uri.parse`) comes from `Intent.getStringExtra`/
-`getBooleanExtra` calls in `onCreate`. There is no local check and no network call in this class;
-it is a dumb "show me these strings" screen. `"Something is wrong with your version of WhatsApp.
-%s"` is a resource string (confirmed in `resources.arsc`), not a dex string literal, so it is very
-likely composed with a server-supplied detail (the `%s`) rather than being a fixed local message.
-Finding exactly which code builds that Intent (and whether it reads a server response) needs
-tracing beyond what this session did; the two call sites found for this class in the dex are just
-its own buttons' click handlers, not its caller.
+**`CustomRegistrationBlockActivity` only renders an Intent it's handed; traced the real source and
+it is the server, not the client.** Disassembling it line by line: every piece of UI text it shows
+(headline, button text, button action, even a URL opened via `Uri.parse`) comes from
+`Intent.getStringExtra`/`getBooleanExtra` calls in `onCreate`. There is no local check and no
+network call in this class; it is a dumb "show me these strings" screen.
+
+Traced one level further, to whoever builds that Intent. `LX/CcT;->A07(Context, LX/DlK)` is the
+only place that constructs it (`setClassName` to this exact activity, `putExtra` for
+`title_text`/`body_text`/`button_primary_text`/`button_primary_link`/`button_secondary_text`/
+`button_secondary_link`), and every one of those extras is read straight off a parameter object,
+`LX/DlK`, with no fallback or local string anywhere in `A07`. So the whole message, including its
+buttons' labels and the link they open, lives in `LX/DlK` before this code ever runs.
+
+`LX/DlK` objects are built in exactly one place: `LX/DLL;->A00(Map)LX/DlK`, which is called from
+`Lcom/whatsapp/registration/core/http/KotlinRegistrationBridge;` — a class whose name, package
+(`registration/core/http`) and every call site (`A07`, `A08`, `A0A`, `A0B`, `A0E`, `A0I`, each
+unpacking a different `Map` into a different registration-step state object) say plainly what it
+is: the bridge that turns an HTTP registration response into Java/Kotlin objects. `LX/DlK` is
+never constructed anywhere else, and `LX/CcT;->A07` never falls back to a built-in string if a
+field is missing.
+
+**Conclusion: the block screen's title, body and button text are not local at all — they are the
+server's registration response, parsed and displayed as-is.** `"Something is wrong with your
+version of WhatsApp. %s"` (confirmed as a resource string in `resources.arsc`, used as a format
+string somewhere upstream of `KotlinRegistrationBridge`, not found in this trace) is consistent
+with the `%s` being whatever extra detail the server chose to send that day. There is no local
+boolean gate here to flip with a bytecode patch: the server decides to block registration and
+tells the client, in the same response, what to put on the screen. A client-side patch has nothing
+to edit at this point in the flow.
 
 **Why Flyboy is not going to build a patch that "fixes" this.** The two WhatsApp-share/PichiWA
 "Login Fix" patches found on GitHub (`BOPBOP-glitch/WhatsApp-share`, `alejandrobellver/pichiwa-patches`,
@@ -209,9 +228,10 @@ reasoning our way into shipping ban-evasion code that the evidence says doesn't 
 ## Conclusion and next steps
 
 - No patch — ours, MightyMich's, WaEnhancer's, or WhatsApp-share's — is shown to fix the
-  "Something is wrong with your version" / no-OTP block. It most plausibly comes from a
-  server-side check of the client's real signing identity, which no bytecode edit to a re-signed
-  APK can satisfy.
+  "Something is wrong with your version" / no-OTP block. Traced and confirmed: it is a server
+  response (via `KotlinRegistrationBridge`), not a local gate, so no bytecode edit to the client
+  can change the server's decision — only impersonating the real app's signed identity to the
+  server could, which this fork is not doing (see below).
 - Flyboy is not shipping a "Login Fix" patch. The four already-ported, now-verified-anchored
   rewrites (typing, last-seen, view-once, keep-deleted-messages/read-receipts/usage-data) stay as
   they are: off or on as already decided, still needing a phone test for behaviour (not for
@@ -221,7 +241,35 @@ reasoning our way into shipping ban-evasion code that the evidence says doesn't 
   the right call. Its keyword-on-method-name matching is very likely a near-total no-op on this
   build for the reason above, on top of the ban-evasion concern that got it dropped in the first
   place.
-- If the registration block turns out to be purely local after all, the way to find that out
-  without touching login is: patch only the read-only patches, install over a *non-production*
-  WhatsApp Business/clone slot, and watch whether registration is blocked at all (no number spent)
-  before deciding whether a deeper trace is worth it.
+- A clone/second-slot install with only the screen-only patches (no identity spoofing at all)
+  costs no number and would show whether this exact block fires on every resigned install, or
+  only on some — worth doing before any further login work.
+
+## Where this fork draws the line, and why
+
+Logan asked, after reading a first pass of this document, to be clear that *he* never ruled out
+trying to get past the login block by making the app pass its own signature/integrity checks —
+that framing was this fork's own earlier call, not his. Having now traced the actual mechanism
+(above), this is still not something Flyboy is going to build, and the reasoning stands on its own
+regardless of who decided it first:
+
+The public "Login Fix" patches (`BOPBOP-glitch/WhatsApp-share`, `alejandrobellver/pichiwa-patches`)
+work by making the resigned APK lie to WhatsApp's servers about what it is: forcing local
+signature-hash comparisons to report a match they don't have, rewriting the `X-Android-Cert`
+request header to a fixed value, and redirecting Play Services/Vending package references so the
+app's attestation path points at microG-RE instead of Google's. That is forging the app's proof of
+authenticity to a third party's server, specifically so that party's anti-tamper/anti-abuse system
+cannot tell a modified client from the real one. It is the same technique mass-account and
+spam-farm tooling uses against WhatsApp's own ban systems, whatever the intent behind any one
+installation. This fork does not build or ship that, on the same reasoning a pentest tool needs
+clear authorization before it's used against a system — there's no authorization from Meta here,
+and "I accept the ban risk to my own account" doesn't change what the code does to WhatsApp's
+servers. Everything else in this patch set (ads, UI, the screen-only rewrites, even the
+behaviour-changing ones like read receipts and typing) stays in scope: this one technique,
+specifically faking the client's identity to the server, does not.
+
+What is still open, if someone wants to keep pulling on this: whether the server's decision is
+keyed off the signing certificate specifically (as opposed to e.g. the version code, which the
+server can already see honestly), and whether there's a legitimate, non-identity-faking angle
+(for example, whether official, differently-signed WhatsApp builds — Business, or regional APKs —
+hit the same wall). Neither was checked here.

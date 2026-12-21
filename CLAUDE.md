@@ -14,6 +14,7 @@ flyboy-byte. Target phone: Pixel 9.
 
 - **Cloud build tooling:** `tools/cloud/morphe-setup.sh` (needs open network access).
 - **Libre 3 watch work:** start at `docs/LIBRE3_RESUME.md`.
+- **WhatsApp work:** start at `docs/WHATSAPP_RESUME.md`.
 
 ## Rules that bite
 - Every push to `main` builds and publishes a GitHub release (`build.yml`). Work on a
