@@ -4,7 +4,8 @@
  *
  * Modified for Flyboy Patches, 2026: the settings, diagnostics, search syntax, filter button and
  * listing-date parts are left out; the switches come from FlyboySettings; a title word list
- * is read from answers that carry listings. The request side (ads-only queries held back, ad
+ * is read from answers that carry listings, and ads are taken out of the feed's answers as well as
+ * search's. The request side (ads-only queries held back, ad
  * variables set), the video-ad hook and the answer hooks follow Hushfacebook's.
  *
  * See the included NOTICE file for GPLv3 Section 7 terms that apply to this code.
@@ -63,6 +64,7 @@ public final class MarketplaceAdFilter {
             "shouldSkipBoostedListingAdRequest",
     };
 
+    static final String SEEN = "Marketplace request seen";
     static final String HELD_BACK = "ads-only query held back";
     static final String SKIPPED = "feed query asked to skip ads";
     static final String VIDEO_AD = "video ad";
@@ -89,6 +91,19 @@ public final class MarketplaceAdFilter {
     }
 
     /**
+     * What the hooks have done since Facebook started, for the settings dialog. A first line of zero
+     * after browsing Marketplace means the request hook isn't running in this build.
+     */
+    public static String activity() {
+        return "Marketplace requests checked: " + FeedFilterCounters.count(SEEN)
+                + "\nAd-only requests blocked: " + FeedFilterCounters.count(HELD_BACK)
+                + "\nFeed requests told to skip ads: " + FeedFilterCounters.count(SKIPPED)
+                + "\nAds removed from results: " + FeedFilterCounters.count(MarketplaceSearchAds.REMOVED)
+                + "\nVideo ads not drawn: " + FeedFilterCounters.count(NOT_DRAWN)
+                + "\nListings hidden by your words: " + FeedFilterCounters.count(MarketplaceSearchSyntax.REMOVED);
+    }
+
+    /**
      * Injection point, in Facebook's React Native Networking module right after it reads a POST
      * request's text body out of the request data. Answers the body to send, null to have the
      * module refuse the request. Never throws.
@@ -99,6 +114,7 @@ public final class MarketplaceAdFilter {
             if (body == null || data == null) return body;
             String query = marketplaceQuery(trackingName(data));
             if (query == null) return body;
+            FeedFilterCounters.removed(ROUTE, 1, SEEN);
             boolean on = FlyboySettings.get(FlyboySettings.HIDE_SPONSORED, true);
             String heldBack = heldBack(query);
             if (heldBack != null) {
@@ -200,7 +216,10 @@ public final class MarketplaceAdFilter {
     /** A new reading of an answer, or null when no switch asks for one. */
     @Nullable
     private static MarketplaceSearchAds.Answer newAnswer(String query) {
-        boolean ads = searchQuery(RELAY + query) != null && FlyboySettings.get(FlyboySettings.HIDE_SEARCH_ADS, true);
+        // The feed is asked to skip its ads on the way out (skipAds). Its answers are checked as well,
+        // for a build whose query no longer names those variables or a server that sends ads anyway.
+        boolean search = searchQuery(RELAY + query) != null;
+        boolean ads = FlyboySettings.get(search ? FlyboySettings.HIDE_SEARCH_ADS : FlyboySettings.HIDE_SPONSORED, true);
         MarketplaceSearchSyntax.Filter titles = MarketplaceSearchSyntax.active();
         if (!ads && titles == null) return null;
         return new MarketplaceSearchAds.Answer(query, ads, titles);
