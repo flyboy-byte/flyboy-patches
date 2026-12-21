@@ -29,10 +29,14 @@ the feed unreachable and block ads, with a listing title filter as a secondary n
 - **Ads**: ad prefetch and ad telemetry blocked (`ads/prefetch`, `ads/telemetry`); sponsored
   Marketplace listings, search ads and video ads hidden by request/response hooks
   (`ads/sponsoredmarketplace`, extension `ads/MarketplaceAdFilter.java`). Added in PR #16. A missing
-  anchor is logged and skipped rather than failing the build.
+  anchor is logged and skipped rather than failing the build. The three hooks (ad requests, answers,
+  video ads) are skipped one by one, and feed answers are checked for ads too (Flyboy addition,
+  checked with a JVM harness on made-up answers, not real Facebook ones).
 - **Listing title word list** (extension `MarketplaceSearchSyntax`): hides listings whose title holds
   a listed word, whole words only. Default list is in `FlyboySettings.DEFAULT_TITLE_WORDS`, editable
-  in the dialog.
+  in the dialog. The dialog's "Since Facebook started" section counts what the ad and title hooks
+  did (in memory, main process), so they can be checked on the phone without logs. The version under
+  its title is the `VERSION` constant in `FlyboyEntry.java`; bump it with the release.
 - **Quiet notifications**: stops push notifications for feed videos, memories, birthdays, group and
   event activity, suggestions, likes, live videos. Push only; the list inside the Notifications tab
   is not filtered (that needs a hook found in the 585 dex).
@@ -52,9 +56,11 @@ the feed unreachable and block ads, with a listing title filter as a secondary n
    Nothing is queued until he does; ask for them first.
 2. **Phone-verify the newer pieces.** Sponsored-listing and search-ad hiding, the title word list,
    quiet notifications, chat privacy and update-prompt hooks were compile-checked only. No 585 APK
-   exists in the build environment, so the anchors are untested against real code. Ask Logan whether
-   ads still show and whether anything misbehaves, then read the patch log (`patchLog`) for any
-   "anchor missing, skipped" lines.
+   exists in the build environment (APK hosts are blocked by its network settings), so the anchors
+   are untested against real code. Ask Logan whether ads still show and whether anything misbehaves,
+   then read the patch log (`patchLog`). A failed hook writes a warning with "skipped:" (or "goes on
+   with the N of M" for prefetch and telemetry). A working ad patch writes "Hide sponsored
+   Marketplace listings: hooked the ..." four times (requests, answers, two video drawers).
 3. **In-tab notification list** is not filtered (see above). Needs a hook found in the 585 dex.
 4. **Audience Network ads** were skipped on purpose; revisit only if ads still leak.
 5. **Not ported**: Hushfacebook's feed prefetch guard, FamilyLinkHandoff, install-beside, its other

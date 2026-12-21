@@ -2,7 +2,7 @@
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
  *
- * Modified for Flyboy Patches, 2026: settings and the search-rule syntax removed; always on; a failed anchor is logged and skipped instead of failing the build
+ * Modified for Flyboy Patches, 2026: settings and the search-rule syntax removed; always on; a failed anchor is logged and skipped instead of failing the build, and each of the three hooks is skipped on its own
  */
 package app.morphe.patches.facebook.ads.sponsoredmarketplace
 
@@ -44,68 +44,82 @@ internal val hideSponsoredMarketplaceListingsPatch = bytecodePatch {
     dependsOn(facebookExtensionPatch)
     compatibleWith(*AppCompatibilities.facebook())
 
+    // Three separate hooks, each tolerated on its own, so a build that lost the anchors of one still
+    // gets the other two, and the patch log says which one is missing and which went in.
     execute {
-      tolerate(PATCH) {
         val sends = classDefByStrings(NETWORKING_TAG, StringComparisonType.EQUALS)
             .filterNot { it.type.startsWith(EXTENSION_CLASSES) }
             .flatMap { owner -> owner.methods.filter(::isSendRequest) }
-        val send = sends.singleOrNull() ?: throw PatchException(
-            "$PATCH: expected one React Native $SEND_REQUEST holding \"$NETWORKING_TAG\" and \"$TRACKING_NAME\", " +
-                "found ${sends.size}",
-        )
-        val read = bodyRead(send) ?: throw PatchException(
-            "$PATCH: ${send.definingClass}->$SEND_REQUEST no longer reads its POST body from the request data's " +
-                "\"$BODY_KEY\" right before the one StringEntity it builds, from the data it reads \"$TRACKING_NAME\" from",
-        )
-        mutableClassDefBy(send.definingClass).findMutableMethodOf(send).askAboutTheBody(read)
 
-        val callbacks = classDefByOrNull(CALLBACKS) ?: throw PatchException("$PATCH: this build has no $CALLBACKS")
-        val inBuild = { reference: MethodReference -> method(classDefByOrNull(reference.definingClass)?.methods, reference) }
-        val handOffs = textHandOffs(callbacks, inBuild)
-        val pieces = handOffs.count { !it.whole }
-        val wholes = handOffs.count { it.whole }
-        if (pieces != 1 || wholes != 1) {
-            throw PatchException(
-                "$PATCH: expected $CALLBACKS to hand an answer's text to JavaScript once in pieces and once whole, " +
-                    "each from a toString() with the request's state at hand, found $pieces and $wholes",
+        tolerate("$PATCH (ad requests)") {
+            val send = sends.singleOrNull() ?: throw PatchException(
+                "$PATCH: expected one React Native $SEND_REQUEST holding \"$NETWORKING_TAG\" and \"$TRACKING_NAME\", " +
+                    "found ${sends.size}",
             )
+            val read = bodyRead(send) ?: throw PatchException(
+                "$PATCH: ${send.definingClass}->$SEND_REQUEST no longer reads its POST body from the request data's " +
+                    "\"$BODY_KEY\" right before the one StringEntity it builds, from the data it reads \"$TRACKING_NAME\" from",
+            )
+            mutableClassDefBy(send.definingClass).findMutableMethodOf(send).askAboutTheBody(read)
+            patchLog.info("$PATCH: hooked the ad requests.")
         }
-        val stateType = handOffs.map { it.stateType }.distinct().singleOrNull()
-            ?: throw PatchException("$PATCH: $CALLBACKS reads two request states: ${handOffs.map { it.stateType }}")
-        val tracking = trackingField(send, stateType, inBuild) ?: throw PatchException(
-            "$PATCH: ${send.definingClass}->$SEND_REQUEST no longer builds $stateType with the \"$TRACKING_NAME\" it " +
-                "reads, kept in one String field",
-        )
-        val ends = answerEnds(callbacks, stateType, inBuild)
-        val end = ends.singleOrNull() ?: throw PatchException(
-            "$PATCH: expected $CALLBACKS to report an answer complete once, with the request's state at hand, " +
-                "found ${ends.size}",
-        )
-        val piece = handOffs.single { !it.whole }
-        if (end.emitter.parameterTypes.first().toString() != piece.emitter.parameterTypes.first().toString()) {
-            throw PatchException("$PATCH: ${end.emitter} and ${piece.emitter} take different contexts")
+
+        tolerate("$PATCH (ads in answers)") {
+            val send = sends.singleOrNull() ?: throw PatchException(
+                "$PATCH: expected one React Native $SEND_REQUEST holding \"$NETWORKING_TAG\" and \"$TRACKING_NAME\", " +
+                    "found ${sends.size}",
+            )
+            val callbacks = classDefByOrNull(CALLBACKS) ?: throw PatchException("$PATCH: this build has no $CALLBACKS")
+            val inBuild = { reference: MethodReference -> method(classDefByOrNull(reference.definingClass)?.methods, reference) }
+            val handOffs = textHandOffs(callbacks, inBuild)
+            val pieces = handOffs.count { !it.whole }
+            val wholes = handOffs.count { it.whole }
+            if (pieces != 1 || wholes != 1) {
+                throw PatchException(
+                    "$PATCH: expected $CALLBACKS to hand an answer's text to JavaScript once in pieces and once whole, " +
+                        "each from a toString() with the request's state at hand, found $pieces and $wholes",
+                )
+            }
+            val stateType = handOffs.map { it.stateType }.distinct().singleOrNull()
+                ?: throw PatchException("$PATCH: $CALLBACKS reads two request states: ${handOffs.map { it.stateType }}")
+            val tracking = trackingField(send, stateType, inBuild) ?: throw PatchException(
+                "$PATCH: ${send.definingClass}->$SEND_REQUEST no longer builds $stateType with the \"$TRACKING_NAME\" it " +
+                    "reads, kept in one String field",
+            )
+            val ends = answerEnds(callbacks, stateType, inBuild)
+            val end = ends.singleOrNull() ?: throw PatchException(
+                "$PATCH: expected $CALLBACKS to report an answer complete once, with the request's state at hand, " +
+                    "found ${ends.size}",
+            )
+            val piece = handOffs.single { !it.whole }
+            if (end.emitter.parameterTypes.first().toString() != piece.emitter.parameterTypes.first().toString()) {
+                throw PatchException("$PATCH: ${end.emitter} and ${piece.emitter} take different contexts")
+            }
+            // The end goes in first. A hand-off after it in the same method would lose its place.
+            if (handOffs.any { it.method == end.method && it.landed >= end.call }) {
+                throw PatchException("$PATCH: ${end.method.name} hands text on after it reports the answer complete")
+            }
+            val mutableCallbacks = mutableClassDefBy(CALLBACKS)
+            mutableCallbacks.findMutableMethodOf(end.method).handTheRestOver(end, piece.emitter)
+            handOffs.forEach { mutableCallbacks.findMutableMethodOf(it.method).handTheTextOver(it, tracking) }
+            patchLog.info("$PATCH: hooked the answers.")
         }
-        // The end goes in first. A hand-off after it in the same method would lose its place.
-        if (handOffs.any { it.method == end.method && it.landed >= end.call }) {
-            throw PatchException("$PATCH: ${end.method.name} hands text on after it reports the answer complete")
-        }
-        val mutableCallbacks = mutableClassDefBy(CALLBACKS)
-        mutableCallbacks.findMutableMethodOf(end.method).handTheRestOver(end, piece.emitter)
-        handOffs.forEach { mutableCallbacks.findMutableMethodOf(it.method).handTheTextOver(it, tracking) }
 
         // A video ad that reaches the feed anyway isn't drawn. A build without one of its two drawers
-        // goes on without that one: the requests above are what keep the ads out.
+        // goes on without that one.
         VideoAdDrawer.entries.forEach { drawer ->
-            val found = classDefByStrings(drawer.strings.first(), StringComparisonType.EQUALS)
-                .filterNot { it.type.startsWith(EXTENSION_CLASSES) }
-                .flatMap { owner -> owner.methods.filter { draws(it, drawer) } }
-            val method = found.singleOrNull() ?: return@forEach patchLog.warning(
-                "$PATCH: found ${found.size} Marketplace video ad drawers holding ${drawer.strings}, not one, so " +
-                    "a video ad there is drawn.",
-            )
-            mutableClassDefBy(method.definingClass).findMutableMethodOf(method).drawNothingWhenHidden()
+            tolerate("$PATCH (video ads)") {
+                val found = classDefByStrings(drawer.strings.first(), StringComparisonType.EQUALS)
+                    .filterNot { it.type.startsWith(EXTENSION_CLASSES) }
+                    .flatMap { owner -> owner.methods.filter { draws(it, drawer) } }
+                val method = found.singleOrNull() ?: throw PatchException(
+                    "$PATCH: found ${found.size} Marketplace video ad drawers holding ${drawer.strings}, not one, so " +
+                        "a video ad there is drawn.",
+                )
+                mutableClassDefBy(method.definingClass).findMutableMethodOf(method).drawNothingWhenHidden()
+                patchLog.info("$PATCH: hooked the ${drawer.name.lowercase()} video ad drawer.")
+            }
         }
-      }
     }
 }
 
