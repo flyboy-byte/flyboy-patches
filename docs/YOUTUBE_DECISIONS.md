@@ -53,6 +53,12 @@ Morphe Manager; the repo is built by GitHub Actions.
 - The v2.5.0 sync (PR #21) also moved `morphe-patcher` 2.5.0 to 2.8.2 and `morphe-patches-library`
   2.3.0 to 2.3.3.
 
+## Status (2026-12-21): v2.6.0 sync
+- Synced to upstream `v2.6.0` (2026-12-14). Newest YouTube target is 21.49.128; 21.35.448 is still listed.
+- The fork's Shorts edits are unchanged. Upstream's new "disable Shorts vertical swiping" toggle
+  is left out with the rest of the feed category (it can't matter when Shorts never open).
+- Not yet tested on a phone. Check that Shorts are still blocked.
+
 ## Open items
 - When patching, select Flyboy patches only (see [PROCESS.md](PROCESS.md), section 4).
 - Decide on additional YouTube additions beyond Shorts (none yet).

@@ -78,7 +78,7 @@ internal val openVideosFullscreenHookPatch = patch {
 
         OpenVideosFullscreenPortraitFingerprint.let {
             it.method.apply {
-                val index = it.instructionMatches.first().index
+                val index = it.instructionMatches[1].index
                 val register = getInstruction<OneRegisterInstruction>(index).registerA
 
                 addInstructions(
