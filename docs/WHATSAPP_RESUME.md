@@ -3,6 +3,16 @@
 State on 2026-12-21. Read this, then [WHATSAPP_RESEARCH.md](WHATSAPP_RESEARCH.md) (full forensic
 detail) and [WHATSAPP_DECISIONS.md](WHATSAPP_DECISIONS.md) (decision log, including why).
 
+## Line this fork does not cross
+
+Won't do, in any form (code, docs, pseudo-code, a design, a GitHub comment): make a modified or
+re-signed WhatsApp defeat WhatsApp's server-side check that it's a genuine, unmodified, Play-signed
+client — forcing the local signature-hash comparison to pass, spoofing `X-Android-Cert`, or
+redirecting Play Services/Vending package identity. Doesn't matter whose account it's for. See
+"Where this fork draws the line, and why" in [WHATSAPP_RESEARCH.md](WHATSAPP_RESEARCH.md) for the
+reasoning. Everything else — the honest writeup, the clone-install test below, fixing patches that
+don't lie to the server (View Once, Keep Deleted Messages, Black AMOLED, ...) — is in scope.
+
 ## Goal
 
 A WhatsApp patch set for `com.whatsapp` that Logan can actually use: ads/UI/privacy patches that

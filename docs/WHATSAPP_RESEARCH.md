@@ -247,6 +247,19 @@ reasoning our way into shipping ban-evasion code that the evidence says doesn't 
 
 ## Where this fork draws the line, and why
 
+**Won't do**, in any form — code, docs, pseudo-code, a design, or a GitHub comment — whose purpose
+is to make a modified/re-signed WhatsApp defeat WhatsApp's server-side check that it's a genuine,
+unmodified, Play-signed client, so it registers or logs in as if it were. Concretely: forcing the
+local signature-hash comparison to report a match it doesn't have, spoofing the `X-Android-Cert`
+header, or redirecting Play Services/Vending package identity so the app's attestation path points
+somewhere else. Doesn't matter whose account it's for.
+
+**Will do**: the honest description already below (the block is server-side, the public patches
+get past it by spoofing identity, it carries ban risk and isn't shown to work); the clone-install
+test in [WHATSAPP_RESUME.md](WHATSAPP_RESUME.md); fixing the patches that don't lie to the server
+about the client's integrity (View Once, Keep Deleted Messages, Black AMOLED, and anything else in
+this set); and any future patch that stays on that side of the line.
+
 Logan asked, after reading a first pass of this document, to be clear that *he* never ruled out
 trying to get past the login block by making the app pass its own signature/integrity checks —
 that framing was this fork's own earlier call, not his. Having now traced the actual mechanism
