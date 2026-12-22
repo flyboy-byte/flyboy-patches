@@ -9,7 +9,6 @@ package app.morphe.patches.whatsapp
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructionsWithLabels
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.patch.PatchException
-import app.morphe.patcher.patch.booleanOption
 import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.util.smali.ExternalLabel
 import com.android.tools.smali.dexlib2.AccessFlags
@@ -50,13 +49,6 @@ val keepDeletedMessagesPatch = bytecodePatch(
     default = false,
 ) {
     compatibleWith(WhatsAppCompatibility.WHATSAPP)
-
-    val highlight by booleanOption(
-        key = "highlight",
-        default = true,
-        title = "Highlight deleted messages",
-        description = "Reserved for future UI tinting of kept-deleted rows.",
-    )
 
     execute {
         val log = Logger.getLogger("KeepDeletedMessages")

@@ -170,18 +170,5 @@ val changeAppIconPatch = resourcePatch(
             manifest.writeText(xml)
             log.info("Applied launcher icon style=$style res=$resName custom=${customFile != null}")
         }
-
-        get("assets/mightymich_icon.txt").writeText(
-            buildString {
-                appendLine("MightyMich icon style: $style")
-                if (customFile != null) {
-                    appendLine("Custom file: ${customFile.absolutePath}")
-                    appendLine("Bytes: ${customFile.length()}")
-                } else {
-                    appendLine("Bundled preset: $style (${iconBytes.size} bytes)")
-                }
-                appendLine("If the icon did not update, reboot the launcher or reinstall the app.")
-            },
-        )
     }
 }

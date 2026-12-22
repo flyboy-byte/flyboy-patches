@@ -51,11 +51,7 @@ val disableReadReceiptsPatch = bytecodePatch(
         var messageSends = 0
 
         for (def in classes) {
-            val clazz = try {
-                mutableClassDefBy(def)
-            } catch (_: Exception) {
-                continue
-            }
+            val clazz = mutableClassDefBy(def)
 
             for (method in clazz.methods) {
                 if (method.name == "<init>" || method.name == "<clinit>") continue

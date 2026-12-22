@@ -13,18 +13,25 @@ import app.morphe.patcher.util.addMethod
 import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
 import app.morphe.patcher.util.smali.ExternalLabel
 import com.android.tools.smali.dexlib2.AccessFlags
+import com.android.tools.smali.dexlib2.Opcode
+import com.android.tools.smali.dexlib2.iface.ClassDef
 import com.android.tools.smali.dexlib2.iface.Method
+import com.android.tools.smali.dexlib2.iface.instruction.NarrowLiteralInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
+import com.android.tools.smali.dexlib2.iface.reference.FieldReference
+import com.android.tools.smali.dexlib2.iface.reference.MethodReference
+import com.android.tools.smali.dexlib2.iface.reference.StringReference
+import com.android.tools.smali.dexlib2.iface.reference.TypeReference
 
 private const val SHARE = "Lapp/morphe/extension/whatsapp/SharePhotos;"
 private const val BRIDGE = "Lapp/morphe/extension/whatsapp/SharePhotos\$Bridge;"
-private const val ACTION = "LX/5vn;"
-private const val DISPATCH = "LX/606;"
-private const val SHARING = "LX/8tE;"
-private const val MESSAGE = "LX/17N;"
-private const val MEDIA = "LX/1zM;"
 private const val PROVIDER = "Lcom/whatsapp/media/contentprovider/MediaProvider;"
 private const val COLLECTION = "Ljava/util/Collection;"
+private const val ACTIVITY = "Landroid/app/Activity;"
+private const val URI = "Landroid/net/Uri;"
+private const val FILE = "Ljava/io/File;"
+private const val CANCEL_MEDIA_WA_TYPE_ANCHOR = "CancelTransferSelectionAction/execute mediaDataV2 is null media_wa_type:"
+private const val SHARE_ACTION_ID = 6
 private const val PATCH = "Share multiple photos"
 
 private object UserActionShareFingerprint : Fingerprint(
@@ -50,78 +57,321 @@ val shareMultiplePhotosPatch = bytecodePatch(
 
     execute {
         fun fail(message: String): Nothing = throw PatchException("$PATCH: $message")
-        fun method(owner: String, name: String, result: String, vararg parameters: String): Method =
+        fun Method.insns() = implementation?.instructions?.toList().orEmpty()
+        fun MethodReference.sig() = "$definingClass->$name(${parameterTypes.joinToString("")})$returnType"
+        fun FieldReference.sig() = "$definingClass->$name:$type"
+        fun ClassDef.requirePublicInstanceField(name: String, type: String) {
+            val f = fields.singleOrNull { it.name == name && it.type == type }
+                ?: fail("Expected field ${this.type}->$name:$type not found")
+            if (!AccessFlags.PUBLIC.isSet(f.accessFlags) || AccessFlags.STATIC.isSet(f.accessFlags)) {
+                fail("Expected public instance field ${this.type}->$name:$type")
+            }
+        }
+        fun requireMethod(owner: String, name: String, result: String, vararg parameters: String): Method =
             classDefByOrNull(owner)?.methods?.singleOrNull {
                 it.name == name && it.returnType == result &&
                     it.parameterTypes.map(CharSequence::toString) == parameters.toList()
             } ?: fail("Expected method $owner->$name not found or ambiguous")
-        fun mutableMethod(owner: String, name: String, result: String, vararg parameters: String): MutableMethod {
-            method(owner, name, result, *parameters)
-            return mutableClassDefBy(owner).methods.single {
-                it.name == name && it.returnType == result &&
-                    it.parameterTypes.map(CharSequence::toString) == parameters.toList()
+
+        // 1. Resolve sharing entry point and message/media types from stable log anchor.
+        val userActionShare = UserActionShareFingerprint.originalMethod
+        val sharingType = userActionShare.definingClass
+        val userShareParams = userActionShare.parameterTypes.map(CharSequence::toString)
+        if (userShareParams.size != 3 || userShareParams[0] != ACTIVITY) {
+            fail("Unexpected userActionShare signature: ${userActionShare.definingClass}->${userActionShare.name}$userShareParams")
+        }
+        val messageType = userShareParams[1]
+        val launcherType = userShareParams[2]
+        val mediaType = userActionShare.insns()
+            .filter { it.opcode == Opcode.INSTANCE_OF }
+            .mapNotNull { ((it as? ReferenceInstruction)?.reference as? TypeReference)?.type }
+            .distinct().singleOrNull() ?: fail("Could not resolve media message class from userActionShare")
+
+        // 2. Resolve MediaProvider URI builder and media data/file getters from unobfuscated MediaProvider.
+        val providerClass = classDefByOrNull(PROVIDER) ?: fail("$PROVIDER not found")
+        val buildUri = providerClass.methods.singleOrNull {
+            AccessFlags.STATIC.isSet(it.accessFlags) && it.returnType == URI && it.parameterTypes.size == 3
+        } ?: fail("Could not resolve unique static 3-arg $PROVIDER URI builder")
+        val buildUriParams = buildUri.parameterTypes.map(CharSequence::toString)
+        val ctxType = buildUriParams[0]
+        val mediaInterfaceType = buildUriParams[1]
+        val fw7Type = buildUriParams[2]
+        val mediaDataGetter = buildUri.insns()
+            .mapNotNull { (it as? ReferenceInstruction)?.reference as? MethodReference }
+            .filter { it.definingClass == mediaInterfaceType && it.parameterTypes.isEmpty() }
+            .distinctBy { it.sig() }.singleOrNull()
+            ?: fail("Could not resolve media-data getter called by ${buildUri.definingClass}->${buildUri.name}")
+        val mediaDataType = mediaDataGetter.returnType
+        val mediaFileMethod = classDefByOrNull(mediaDataType)?.methods?.singleOrNull {
+            !AccessFlags.STATIC.isSet(it.accessFlags) && it.parameterTypes.isEmpty() && it.returnType == FILE
+        } ?: fail("Could not resolve unique ()Ljava/io/File; method on $mediaDataType")
+        requireMethod(mediaType, mediaDataGetter.name, mediaDataType)
+
+        // 3. Resolve prepareShare helper (static, called by userActionShare) and lazy/context helpers.
+        val prepareShareRef = userActionShare.insns()
+            .mapNotNull { (it as? ReferenceInstruction)?.reference as? MethodReference }
+            .singleOrNull {
+                it.definingClass == sharingType &&
+                    it.returnType == "V" &&
+                    it.parameterTypes.map(CharSequence::toString) == listOf(ACTIVITY, mediaInterfaceType, launcherType, sharingType)
+            } ?: fail("Could not resolve prepareShare helper called from userActionShare")
+        val prepareShare = classDefByOrNull(sharingType)?.methods?.singleOrNull {
+            it.name == prepareShareRef.name &&
+                it.returnType == prepareShareRef.returnType &&
+                it.parameterTypes.map(CharSequence::toString) == prepareShareRef.parameterTypes.map(CharSequence::toString)
+        } ?: fail("Could not resolve prepareShare implementation")
+        val prepareInsns = prepareShare.insns()
+
+        var sharingFw7Field: FieldReference? = null
+        var lazyGetRef: MethodReference? = null
+        var lazyWrapperType: String? = null
+        var lazyProviderType: String? = null
+        for (i in 0 until prepareInsns.size - 3) {
+            val a = prepareInsns[i]
+            val b = prepareInsns[i + 1]
+            val mr = prepareInsns[i + 2]
+            val c = prepareInsns[i + 3]
+            if (a.opcode != Opcode.IGET_OBJECT || mr.opcode != Opcode.MOVE_RESULT_OBJECT || c.opcode != Opcode.CHECK_CAST) continue
+            val f = (a as? ReferenceInstruction)?.reference as? FieldReference ?: continue
+            val m = (b as? ReferenceInstruction)?.reference as? MethodReference ?: continue
+            val t = (c as? ReferenceInstruction)?.reference as? TypeReference ?: continue
+            if (f.definingClass == sharingType && t.type == fw7Type &&
+                b.opcode == Opcode.INVOKE_STATIC && m.parameterTypes.size == 1 && m.returnType == "Ljava/lang/Object;"
+            ) {
+                sharingFw7Field = f
+                lazyGetRef = m
+                lazyWrapperType = f.type
+                lazyProviderType = m.parameterTypes[0].toString()
             }
         }
-        fun field(owner: String, name: String, type: String) {
-            val f = classDefByOrNull(owner)?.fields?.singleOrNull { it.name == name && it.type == type }
-                ?: fail("Expected field $owner->$name:$type not found")
-            if (!AccessFlags.PUBLIC.isSet(f.accessFlags) || AccessFlags.STATIC.isSet(f.accessFlags)) {
-                fail("Expected public instance field $owner->$name")
+        val fw7Field = sharingFw7Field ?: fail("Could not resolve fw7 lazy field in prepareShare")
+        val lazyGet = lazyGetRef ?: fail("Could not resolve lazy getter in prepareShare")
+        val wrapperType = lazyWrapperType ?: fail("Could not resolve lazy wrapper type")
+        val providerType = lazyProviderType ?: fail("Could not resolve lazy provider type")
+
+        var sharingCtxField: FieldReference? = null
+        var getWorkRef: MethodReference? = null
+        var getCtxRef: MethodReference? = null
+        val ctxConverter = prepareInsns
+            .mapNotNull { (it as? ReferenceInstruction)?.reference as? MethodReference }
+            .distinctBy { it.sig() }
+            .singleOrNull {
+                it.parameterTypes.size == 1 && it.returnType == ctxType && it.definingClass != PROVIDER
+            } ?: fail("Could not resolve context converter returning $ctxType in prepareShare")
+        getCtxRef = ctxConverter
+        val workType = ctxConverter.parameterTypes[0].toString()
+        for (i in 0 until prepareInsns.size - 1) {
+            val a = prepareInsns[i]
+            val b = prepareInsns[i + 1]
+            if (a.opcode != Opcode.IGET_OBJECT || b.opcode != Opcode.INVOKE_STATIC) continue
+            val f = (a as? ReferenceInstruction)?.reference as? FieldReference ?: continue
+            val m = (b as? ReferenceInstruction)?.reference as? MethodReference ?: continue
+            if (f.definingClass == sharingType && f.type == wrapperType &&
+                m.parameterTypes.map(CharSequence::toString) == listOf(providerType) && m.returnType == workType
+            ) {
+                sharingCtxField = f
+                getWorkRef = m
             }
         }
-        fun requireReferences(m: Method, vararg references: String) {
-            val found = m.implementation?.instructions?.toList().orEmpty().mapNotNull {
-                (it as? ReferenceInstruction)?.reference?.toString()
-            }.toSet()
-            references.forEach { if (it !in found) fail("${m.definingClass}->${m.name} no longer uses $it") }
+        val ctxField = sharingCtxField ?: fail("Could not resolve context lazy field in prepareShare")
+        val getWork = getWorkRef ?: fail("Could not resolve work-holder getter returning $workType")
+        val getCtx = getCtxRef
+
+        // 4. Find the action dispatcher (I, Collection)Z calling userActionShare.
+        val userShareSig = "$sharingType->${userActionShare.name}($ACTIVITY$messageType$launcherType)V"
+        val dispatchMatches = mutableListOf<Pair<ClassDef, Method>>()
+        classDefForEach { c ->
+            c.methods.forEach { m ->
+                if (m.returnType == "Z" &&
+                    m.parameterTypes.map(CharSequence::toString) == listOf("I", COLLECTION) &&
+                    m.insns().any {
+                        val ref = (it as? ReferenceInstruction)?.reference as? MethodReference
+                        ref != null && ref.sig() == userShareSig
+                    }
+                ) {
+                    dispatchMatches += c to m
+                }
+            }
+        }
+        val (dispatchClassDef, dispatchMethodDef) = dispatchMatches.singleOrNull()
+            ?: fail("Expected single (I, Collection)Z dispatcher calling $userShareSig, found ${dispatchMatches.size}")
+        val dispatchType = dispatchClassDef.type
+        val dispatchInsns = dispatchMethodDef.insns()
+
+        // Resolve message.media_wa_type field right before the CancelTransferSelectionAction log string.
+        val cancelIdx = dispatchInsns.indexOfFirst {
+            ((it as? ReferenceInstruction)?.reference as? StringReference)?.string == CANCEL_MEDIA_WA_TYPE_ANCHOR
+        }
+        if (cancelIdx < 0) fail("Could not find '$CANCEL_MEDIA_WA_TYPE_ANCHOR' in dispatcher")
+        val mediaWaTypeField = dispatchInsns.take(cancelIdx).asReversed()
+            .filter { it.opcode == Opcode.IGET }
+            .mapNotNull { (it as? ReferenceInstruction)?.reference as? FieldReference }
+            .firstOrNull { it.definingClass == messageType && it.type == "I" }
+            ?: fail("Could not resolve media_wa_type int field on $messageType")
+
+        // 5. Resolve ordinary Share action (id 6) and its SingleAction base class from dispatcher case 6.
+        val userShareCallIdx = dispatchInsns.indexOfFirst {
+            val ref = (it as? ReferenceInstruction)?.reference as? MethodReference
+            ref != null && ref.sig() == userShareSig
+        }
+        if (userShareCallIdx < 0) fail("userActionShare call vanished in dispatcher")
+        var actionSharingField: FieldReference? = null
+        for (i in userShareCallIdx - 1 downTo 3) {
+            val a = dispatchInsns[i - 3]
+            val b = dispatchInsns[i - 2]
+            val mr = dispatchInsns[i - 1]
+            val c = dispatchInsns[i]
+            if (a.opcode != Opcode.IGET_OBJECT || b.opcode != Opcode.INVOKE_STATIC ||
+                mr.opcode != Opcode.MOVE_RESULT_OBJECT || c.opcode != Opcode.CHECK_CAST
+            ) continue
+            val f = (a as? ReferenceInstruction)?.reference as? FieldReference ?: continue
+            val m = (b as? ReferenceInstruction)?.reference as? MethodReference ?: continue
+            val t = (c as? ReferenceInstruction)?.reference as? TypeReference ?: continue
+            if (f.type == wrapperType && m.sig() == lazyGet.sig() && t.type == sharingType) {
+                actionSharingField = f
+                break
+            }
+        }
+        val sharingField = actionSharingField ?: fail("Could not resolve share action's sharing lazy field")
+        val actionType = sharingField.definingClass
+        val actionClassDef = classDefByOrNull(actionType) ?: fail("Share action class $actionType not found")
+        val baseActionType = actionClassDef.superclass ?: fail("$actionType has no superclass")
+        val baseActionDef = classDefByOrNull(baseActionType) ?: fail("Base action class $baseActionType not found")
+        if (BRIDGE in actionClassDef.interfaces) fail("Share action already implements Bridge")
+
+        val getIdMethod = requireMethod(actionType, "getId", "I")
+        val idLiteral = getIdMethod.insns().firstOrNull() as? NarrowLiteralInstruction
+        if (idLiteral?.narrowLiteral != SHARE_ACTION_ID) fail("Share action ID is not $SHARE_ACTION_ID")
+
+        // Confirm no sibling subclass of baseActionType shares ID 6.
+        val siblingIds = mutableListOf<String>()
+        classDefForEach { c ->
+            if (c.superclass == baseActionType) {
+                val idM = c.methods.singleOrNull { it.name == "getId" && it.returnType == "I" && it.parameterTypes.isEmpty() }
+                val lit = idM?.insns()?.firstOrNull() as? NarrowLiteralInstruction
+                if (lit?.narrowLiteral == SHARE_ACTION_ID) siblingIds += c.type
+            }
+        }
+        if (siblingIds != listOf(actionType)) {
+            fail("Expected $actionType to be the only $baseActionType subclass with ID $SHARE_ACTION_ID, found $siblingIds")
         }
 
-        // This first implementation deliberately pins the inspected APK's identifiers. The log
-        // anchor and all bridge boundaries must match before any app bytecode is changed.
-        if (UserActionShareFingerprint.originalMethod.definingClass != SHARING) fail("Sharing class changed")
-        val action = mutableClassDefBy(ACTION)
-        if (action.superclass != "LX/7FW;" || BRIDGE in action.interfaces) fail("Unexpected share action hierarchy")
-        val stockEligibility = method(ACTION, "A03", "Z", MESSAGE)
-        requireReferences(stockEligibility, "LX/7dQ;->BY4($MESSAGE)Z")
-        val getId = method(ACTION, "getId", "I")
-        val idLiteral = getId.implementation?.instructions?.firstOrNull()
-            as? com.android.tools.smali.dexlib2.iface.instruction.NarrowLiteralInstruction
-        if (idLiteral?.narrowLiteral != 6) fail("Ordinary share action ID changed")
-        val gates = listOf("Cx3", "CxZ").map { mutableMethod("LX/7FW;", it, "Z", COLLECTION) }
-        gates.forEachIndexed { index, gate ->
-            gate.requireWaLocals(PATCH, 3)
-            requireReferences(gate, "$COLLECTION->size()I", "LX/7FW;->${if (index == 0) "A03" else "A02"}($MESSAGE)Z")
+        // Resolve repo lazy field, repo class, repo action field, provider get(), and activity field from case 6.
+        var dispatchRepoField: FieldReference? = null
+        var repoType: String? = null
+        var repoActionField: FieldReference? = null
+        var repoGetRef: MethodReference? = null
+        for (i in userShareCallIdx - 1 downTo 7) {
+            val f0 = dispatchInsns[i - 7]
+            val m0 = dispatchInsns[i - 6]
+            val mr0 = dispatchInsns[i - 5]
+            val c0 = dispatchInsns[i - 4]
+            val f1 = dispatchInsns[i - 3]
+            val m1 = dispatchInsns[i - 2]
+            val mr1 = dispatchInsns[i - 1]
+            val c1 = dispatchInsns[i]
+            if (f0.opcode != Opcode.IGET_OBJECT || m0.opcode != Opcode.INVOKE_STATIC ||
+                mr0.opcode != Opcode.MOVE_RESULT_OBJECT || c0.opcode != Opcode.CHECK_CAST ||
+                f1.opcode != Opcode.IGET_OBJECT || m1.opcode != Opcode.INVOKE_INTERFACE ||
+                mr1.opcode != Opcode.MOVE_RESULT_OBJECT || c1.opcode != Opcode.CHECK_CAST
+            ) continue
+            val repoLazy = (f0 as? ReferenceInstruction)?.reference as? FieldReference ?: continue
+            val lazyCall = (m0 as? ReferenceInstruction)?.reference as? MethodReference ?: continue
+            val repoCast = (c0 as? ReferenceInstruction)?.reference as? TypeReference ?: continue
+            val repoField = (f1 as? ReferenceInstruction)?.reference as? FieldReference ?: continue
+            val getCall = (m1 as? ReferenceInstruction)?.reference as? MethodReference ?: continue
+            val actionCast = (c1 as? ReferenceInstruction)?.reference as? TypeReference ?: continue
+            if (repoLazy.definingClass == dispatchType && repoLazy.type == wrapperType &&
+                lazyCall.sig() == lazyGet.sig() &&
+                repoField.definingClass == repoCast.type && repoField.type == providerType &&
+                getCall.definingClass == providerType && getCall.parameterTypes.isEmpty() &&
+                getCall.returnType == "Ljava/lang/Object;" && actionCast.type == actionType
+            ) {
+                dispatchRepoField = repoLazy
+                repoType = repoCast.type
+                repoActionField = repoField
+                repoGetRef = getCall
+                break
+            }
         }
-        val dispatch = mutableMethod(DISPATCH, "AVH", "Z", "I", COLLECTION)
-        dispatch.requireWaLocals(PATCH, 1)
-        requireReferences(dispatch,
-            "$SHARING->A0A(Landroid/app/Activity;${MESSAGE}LX/0KR;)V",
-            "LX/5vb;->A0F:LX/00T;", "$DISPATCH->A02:LX/0IU;",
-        )
-        listOf(
-            Triple(ACTION, "A02", "LX/042;"), Triple(DISPATCH, "A00", "LX/042;"),
-            Triple(DISPATCH, "A02", "LX/0IU;"), Triple("LX/5vb;", "A0F", "LX/00T;"),
-            Triple(SHARING, "A0C", "LX/042;"), Triple(SHARING, "A0A", "LX/042;"),
-            Triple(MESSAGE, "A0i", "I"), Triple(MEDIA, "A01", "LX/Ehe;"),
-        ).forEach { (owner, name, type) -> field(owner, name, type) }
-        method(PROVIDER, "A03", "Landroid/net/Uri;", "LX/09v;", "LX/1zL;", "LX/Fw7;")
-        method("LX/Ehe;", "A09", "Ljava/io/File;")
-        method("LX/2Gp;", "A05", "LX/07d;", "LX/00T;")
-        method("LX/2Gp;", "A0G", "LX/09v;", "LX/07d;")
+        val repoLazyField = dispatchRepoField ?: fail("Could not resolve dispatcher's repository lazy field")
+        val resolvedRepoType = repoType ?: fail("Could not resolve action repository class")
+        val resolvedRepoActionField = repoActionField ?: fail("Could not resolve repository's share action field")
+        val repoGet = repoGetRef ?: fail("Could not resolve lazy provider get() method")
 
+        val dispatchActivityField = dispatchInsns.slice(0 until userShareCallIdx).asReversed()
+            .filter { it.opcode == Opcode.IGET_OBJECT }
+            .mapNotNull { (it as? ReferenceInstruction)?.reference as? FieldReference }
+            .firstOrNull { f ->
+                f.definingClass == dispatchType && extendsClass(f.type, ACTIVITY)
+            } ?: fail("Could not resolve dispatcher Activity field")
+
+        // 6. Validate action eligibility method and base collection gates without hardcoding obfuscated names.
+        val abstractEligibility = baseActionDef.methods.singleOrNull {
+            AccessFlags.ABSTRACT.isSet(it.accessFlags) &&
+                it.returnType == "Z" &&
+                it.parameterTypes.map(CharSequence::toString) == listOf(messageType)
+        } ?: fail("Could not resolve single abstract ($messageType)Z eligibility method on $baseActionType")
+        requireMethod(actionType, abstractEligibility.name, "Z", messageType)
+
+        val gateMethods = baseActionDef.methods.filter { m ->
+            AccessFlags.FINAL.isSet(m.accessFlags) &&
+                m.returnType == "Z" &&
+                m.parameterTypes.map(CharSequence::toString) == listOf(COLLECTION) &&
+                m.insns().any {
+                    ((it as? ReferenceInstruction)?.reference as? MethodReference)?.sig() == "$COLLECTION->size()I"
+                } &&
+                m.insns().any {
+                    val ref = (it as? ReferenceInstruction)?.reference as? MethodReference
+                    ref != null && ref.definingClass == baseActionType &&
+                        ref.returnType == "Z" &&
+                        ref.parameterTypes.map(CharSequence::toString) == listOf(messageType)
+                }
+        }
+        if (gateMethods.size != 2) {
+            fail("Expected 2 final ($COLLECTION)Z single-item gates on $baseActionType, found ${gateMethods.size}")
+        }
+
+        // Validate public instance field access before emitting bytecode.
+        actionClassDef.requirePublicInstanceField(sharingField.name, sharingField.type)
+        dispatchClassDef.requirePublicInstanceField(repoLazyField.name, repoLazyField.type)
+        dispatchClassDef.requirePublicInstanceField(dispatchActivityField.name, dispatchActivityField.type)
+        classDefByOrNull(resolvedRepoType)?.requirePublicInstanceField(resolvedRepoActionField.name, resolvedRepoActionField.type)
+            ?: fail("Repository class $resolvedRepoType not found")
+        classDefByOrNull(sharingType)?.apply {
+            requirePublicInstanceField(ctxField.name, ctxField.type)
+            requirePublicInstanceField(fw7Field.name, fw7Field.type)
+        } ?: fail("Sharing class $sharingType not found")
+        classDefByOrNull(messageType)?.requirePublicInstanceField(mediaWaTypeField.name, mediaWaTypeField.type)
+            ?: fail("Message class $messageType not found")
+
+        val action = mutableClassDefBy(actionType)
+        val baseAction = mutableClassDefBy(baseActionType)
+        val gates = gateMethods.map { gm ->
+            baseAction.methods.single {
+                it.name == gm.name && it.returnType == gm.returnType &&
+                    it.parameterTypes.map(CharSequence::toString) == listOf(COLLECTION)
+            }.also { it.requireWaLocals(PATCH, 3) }
+        }
+        val dispatch = mutableClassDefBy(dispatchType).methods.single {
+            it.name == dispatchMethodDef.name && it.returnType == "Z" &&
+                it.parameterTypes.map(CharSequence::toString) == listOf("I", COLLECTION)
+        }.also { it.requireWaLocals(PATCH, 1) }
+
+        // 7. Emit bridge methods, base collection gate branches, and dispatcher hook.
         action.interfaces.add(BRIDGE)
         action.addMethod(
             name = "flyboyCanSharePhoto", returnType = "Z",
             accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
             parameters = listOf("Ljava/lang/Object;"),
             smali = """
-                instance-of v0, p1, $MEDIA
+                instance-of v0, p1, $mediaType
                 if-eqz v0, :no
-                check-cast p1, $MESSAGE
-                iget v0, p1, $MESSAGE->A0i:I
+                check-cast p1, $messageType
+                iget v0, p1, ${mediaWaTypeField.sig()}
                 const/4 v1, 0x1
                 if-ne v0, v1, :no
-                invoke-virtual { p0, p1 }, $ACTION->A03($MESSAGE)Z
+                invoke-virtual { p0, p1 }, $actionType->${abstractEligibility.name}($messageType)Z
                 move-result v0
                 return v0
                 :no
@@ -130,34 +380,35 @@ val shareMultiplePhotosPatch = bytecodePatch(
             """,
         )
         action.addMethod(
-            name = "flyboyPhotoUri", returnType = "Landroid/net/Uri;",
+            name = "flyboyPhotoUri", returnType = URI,
             accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
             parameters = listOf("Ljava/lang/Object;"),
             smali = """
                 move-object v3, p1
-                check-cast v3, $MEDIA
-                iget-object v1, v3, $MEDIA->A01:LX/Ehe;
-                if-eqz v1, :missing
-                invoke-virtual { v1 }, LX/Ehe;->A09()Ljava/io/File;
+                check-cast v3, $mediaType
+                invoke-virtual { v3 }, $mediaType->${mediaDataGetter.name}()$mediaDataType
                 move-result-object v1
                 if-eqz v1, :missing
-                invoke-virtual { v1 }, Ljava/io/File;->exists()Z
+                invoke-virtual { v1 }, $mediaDataType->${mediaFileMethod.name}()$FILE
+                move-result-object v1
+                if-eqz v1, :missing
+                invoke-virtual { v1 }, $FILE->exists()Z
                 move-result v0
                 if-eqz v0, :missing
-                iget-object v0, p0, $ACTION->A02:LX/042;
-                invoke-static { v0 }, LX/00D;->A06(LX/00T;)Ljava/lang/Object;
+                iget-object v0, p0, ${sharingField.sig()}
+                invoke-static { v0 }, ${lazyGet.sig()}
                 move-result-object v0
-                check-cast v0, $SHARING
-                iget-object v1, v0, $SHARING->A0C:LX/042;
-                invoke-static { v1 }, LX/2Gp;->A05(LX/00T;)LX/07d;
+                check-cast v0, $sharingType
+                iget-object v1, v0, ${ctxField.sig()}
+                invoke-static { v1 }, ${getWork.sig()}
                 move-result-object v1
-                invoke-static { v1 }, LX/2Gp;->A0G(LX/07d;)LX/09v;
+                invoke-static { v1 }, ${getCtx.sig()}
                 move-result-object v1
-                iget-object v2, v0, $SHARING->A0A:LX/042;
-                invoke-static { v2 }, LX/00D;->A06(LX/00T;)Ljava/lang/Object;
+                iget-object v2, v0, ${fw7Field.sig()}
+                invoke-static { v2 }, ${lazyGet.sig()}
                 move-result-object v2
-                check-cast v2, LX/Fw7;
-                invoke-static { v1, v3, v2 }, $PROVIDER->A03(LX/09v;LX/1zL;LX/Fw7;)Landroid/net/Uri;
+                check-cast v2, $fw7Type
+                invoke-static { v1, v3, v2 }, ${buildUri.definingClass}->${buildUri.name}($ctxType$mediaInterfaceType$fw7Type)$URI
                 move-result-object v0
                 return-object v0
                 :missing
@@ -171,7 +422,7 @@ val shareMultiplePhotosPatch = bytecodePatch(
         gates.forEach { gate ->
             gate.addInstructionsWithLabels(0, """
                 move-object/from16 v0, p0
-                instance-of v1, v0, $ACTION
+                instance-of v1, v0, $actionType
                 if-eqz v1, :stock
                 invoke-interface/range { p1 .. p1 }, $COLLECTION->size()I
                 move-result v1
@@ -185,28 +436,29 @@ val shareMultiplePhotosPatch = bytecodePatch(
             """, ExternalLabel("stock", gate.getInstruction(0)))
         }
 
-        mutableClassDefBy(DISPATCH).addMethod(
+        mutableClassDefBy(dispatchType).addMethod(
             name = "flyboyShareMultiple", returnType = "Z",
             accessFlags = listOf(AccessFlags.PRIVATE, AccessFlags.FINAL),
             parameters = listOf("I", COLLECTION),
             smali = """
                 const/4 v0, 0x6
                 if-ne p1, v0, :stock
+                if-eqz p2, :stock
                 invoke-interface { p2 }, $COLLECTION->size()I
                 move-result v0
                 const/4 v1, 0x1
                 if-le v0, v1, :stock
-                iget-object v2, p0, $DISPATCH->A00:LX/042;
-                invoke-static { v2 }, LX/00D;->A06(LX/00T;)Ljava/lang/Object;
+                iget-object v2, p0, ${repoLazyField.sig()}
+                invoke-static { v2 }, ${lazyGet.sig()}
                 move-result-object v2
-                check-cast v2, LX/5vb;
-                iget-object v2, v2, LX/5vb;->A0F:LX/00T;
-                invoke-interface { v2 }, LX/00T;->get()Ljava/lang/Object;
+                check-cast v2, $resolvedRepoType
+                iget-object v2, v2, ${resolvedRepoActionField.sig()}
+                invoke-interface { v2 }, ${repoGet.sig()}
                 move-result-object v2
                 check-cast v2, $BRIDGE
-                iget-object v0, p0, $DISPATCH->A02:LX/0IU;
+                iget-object v0, p0, ${dispatchActivityField.sig()}
                 move-object v1, p2
-                invoke-static { v0, v1, v2 }, $SHARE->share(Landroid/app/Activity;$COLLECTION$BRIDGE)V
+                invoke-static { v0, v1, v2 }, $SHARE->share($ACTIVITY$COLLECTION$BRIDGE)V
                 const/4 v0, 0x1
                 return v0
                 :stock
@@ -215,7 +467,7 @@ val shareMultiplePhotosPatch = bytecodePatch(
             """,
         )
         dispatch.addInstructionsWithLabels(0, """
-            invoke-direct/range { p0 .. p2 }, $DISPATCH->flyboyShareMultiple(I$COLLECTION)Z
+            invoke-direct/range { p0 .. p2 }, $dispatchType->flyboyShareMultiple(I$COLLECTION)Z
             move-result v0
             if-eqz v0, :stock
             return v0
