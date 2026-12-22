@@ -44,6 +44,10 @@ public final class SharePhotos {
     /** Called on the UI thread. Copy the selection before the app clears its selection mode. */
     public static void share(Activity activity, Collection<?> selection, Bridge bridge) {
         if (activity == null || activity.isFinishing() || activity.isDestroyed()) return;
+        if (bridge == null || selection == null) {
+            Toast.makeText(activity, "This selection can't be shared as photos.", Toast.LENGTH_LONG).show();
+            return;
+        }
         ArrayList<?> snapshot = new ArrayList<>(selection);
         if (!canShare(bridge, snapshot)) {
             Toast.makeText(activity, "This selection can't be shared as photos.", Toast.LENGTH_LONG).show();
@@ -61,7 +65,7 @@ public final class SharePhotos {
                     Log.w(TAG, "Unable to prepare every selected photo", exception);
                 }
                 Intent target = prepared;
-                main.post(() -> {
+                if (!main.post(() -> {
                     try {
                         Activity current = owner.get();
                         if (current == null || current.isFinishing() || current.isDestroyed()) return;
@@ -79,7 +83,9 @@ public final class SharePhotos {
                     } finally {
                         busy.set(false);
                     }
-                });
+                })) {
+                    busy.set(false);
+                }
             }, "flyboy-share-photos").start();
         } catch (RuntimeException exception) {
             busy.set(false);

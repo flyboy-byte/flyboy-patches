@@ -44,4 +44,9 @@ public class SharePhotosTest {
         assertThrows(IllegalStateException.class,
                 () -> SharePhotos.prepare(missing, Arrays.asList(allowed, allowed)));
     }
+
+    @Test public void prepareRejectsIneligibleSelection() {
+        assertThrows(IllegalArgumentException.class,
+                () -> SharePhotos.prepare(bridge, Arrays.asList(allowed, denied)));
+    }
 }

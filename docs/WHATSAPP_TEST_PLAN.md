@@ -66,9 +66,12 @@ short observation period. Record actual dates, selected patches and outcomes in 
 
 ## Local verification outcome, 2026-12-22
 
-The bundle build, four unit tests and APK hook assertions pass. Full D8 verification is blocked
-by a compiler crash reproduced on **untouched** WhatsApp DEX with SDK build-tools 35, 36 and 37.
-This does not fulfill the strict full-D8 gate. An explicitly named diagnostic mode separately
+The bundle build, five unit tests and APK hook assertions pass. Full D8 verification is blocked
+by a compiler crash reproduced on **untouched** stock `classes.dex` only (SDK build-tools 34–37;
+15 of 16 stock DEX files pass D8 36). Root cause verified 2026-12-22: `com.android.tools.r8.dex.U`
+NPEs on a `DexDebugEvent.Default` (`O0$b`) line event because 14,586 methods in `classes.dex` have
+debug PCs past `insns_size`; zeroing `debug_info_off` on a temp copy makes D8 36 pass (`rc=0`).
+This does not fulfill the strict full-D8 gate on the unmodified APK. An explicitly named diagnostic mode separately
 passes D8 on the two new DEX files, dexdump on all 18 output DEX files, a check for lost/duplicate
 classes, and byte-for-byte retention of non-DEX APK data except signing/profile metadata.
 This was the host-only result. The reproducible commands are in
@@ -79,6 +82,11 @@ This was the host-only result. The reproducible commands are in
 Installation and pre-login startup pass on the supplied Pixel 7 (Android 17), with both stock
 and patched 2.26.49.97 reaching the welcome screen. Android's on-device ART `verify` compilation
 returns Success for both. The patched app stays installed at the welcome screen.
+Logcat audit (2026-12-22): both stock and patched invoke Play Integrity
+(`StandardIntegrity : warmUpIntegrityToken(293955441834)`) on launch. The patched install
+immediately gets Firebase Installations HTTP `403 PERMISSION_DENIED` and
+`FirebaseMessaging: FIS_AUTH_ERROR` (won't retry) from the re-signed certificate mismatch, so push
+notifications are expected to fail on a re-signed install.
 
 The actual Java sharing helper also passes an independent two-app test on that phone: two
 generated images are readable by a different UID with the expected URI grants; reading without

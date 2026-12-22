@@ -78,11 +78,45 @@ identified in that search.
   the chooser launches on the main thread. Any unavailable/ineligible item aborts the operation.
 - Only three pre-existing app classes are modified: `LX/5vn;`, `LX/7FW;`, `LX/606;`. The helper
   and its generated classes are merged separately. No version/login/transport patch is selected.
-- Four extension unit tests pass. The complete patch bundle builds, including the API-level
+- **Follow-up hardening (2026-12-22):**
+  - Replaced all hardcoded obfuscated `LX/...` identifiers in `ShareMultiplePhotos.kt` with unique
+    structural lookups anchored on `UserActionsSharing/userActionShare/app/share/message-is-not-media-message`,
+    `Lcom/whatsapp/media/contentprovider/MediaProvider;`, and
+    `CancelTransferSelectionAction/execute mediaDataV2 is null media_wa_type:` (verified it resolves
+    to the exact same 3 classes and hooks on 2.26.49.97).
+  - Hardened `SharePhotos.java` (null guards before copying `selection`; reset `busy` if
+    `main.post(...)` returns false) and added `prepareRejectsIneligibleSelection` (5 unit tests).
+  - Upgraded `SharePhotosApkBuild.kt` (`changed` mode) to run D8 across **all 18 DEX files**:
+    17 unmodified + 1 temp `debug_info_off`-cleared copy of `classes.dex` (37,256 refs cleared;
+    APK untouched). That full 18-DEX D8 pass succeeded on 2026-12-22.
+  - Audited all 10 existing WhatsApp patches against 2.26.49.97 (compatibility list unchanged):
+    - **`KeepDeletedMessages` would fail on 2.26.49.97**: `LX/1B1;->A01` now has 5 params
+      `(LX/1B1;LX/17N;IZZ)LX/Fzy;` (expects 4), and its first `sget-object` (`LX/OMf;->A00`) is
+      `None`, not `Ack` (`LX/OMd;->A00`). Removed the dead `highlight` option.
+    - **`ViewOnceUnlock`**: narrowed from all `(I)V` methods to the exact 2-method interface setter
+      name (`Cv8` on 2.26.49.97).
+    - **`DisableReadReceipts`**: `LX/0zu;->A0C` and all 4 `SendReadReceiptJob` `enqueue` calls match;
+      removed silent exception catch.
+    - **`DisableTelemetry`**: `WAFalcoLoggerImpl` methods match (note `logFalcoEventPayload` is not
+      hooked); removed silent catches and fail loudly when the class is missing.
+    - **`HideTyping`**, **`FreezeLastSeen`**, **`RemoveMetaAI`** (`LX/07P;->A0F`, flag IDs
+      `7413/8025/6251` present) match structurally.
+    - **`ChangeAppIcon`**: removed leftover `assets/mightymich_icon.txt`.
+    - **`EnableAmoledTheme`**: check file existence instead of swallowing XML parse errors.
+  - Refreshed `build/whatsapp-share-test/flyboy-whatsapp-multi-share-2.26.49.97-test.mpp`
+    (`78ca7a83...`). Note the APK currently installed on the Pixel 7 and its staged copy in
+    `Download/flyboy-whatsapp-test/` are from the earlier checkpoint build.
+- Five extension unit tests pass. The complete patch bundle builds, including the API-level
   check. Applying the patch to the supplied APK and asserting the hooks also passes.
 - Strict full-DEX verification is **blocked**: D8 crashes on untouched stock `classes.dex` with
-  SDK build-tools 35, 36 and 37. Changing the classpath or disabling desugaring did not fix that
-  baseline failure. Do not describe the result as a full D8 verification pass.
+  SDK build-tools 34, 35, 36 and 37 (R8 `8.2.2-dev` through `9.2.4-dev`). Changing the classpath or
+  disabling desugaring did not fix it. Root cause verified on 2026-12-22: **15 of 16 stock DEX
+  files pass D8 36 cleanly**; only `classes.dex` crashes in `com.android.tools.r8.dex.U` on a
+  `DexDebugEvent.Default` (`O0$b`) line event (`offsetToInstruction.get(pc)` returns `null`, then
+  `Np.u()` NPEs) because **14,586 methods** in `classes.dex` have debug PCs exceeding `insns_size`
+  (zero branch/switch/try-catch or `DBG_ADVANCE_PC` anomalies). Zeroing `debug_info_off` on a temp
+  copy of `classes.dex` (37,256 refs, bytecode unchanged) made D8 36 return `rc=0`. The shipped APK
+  keeps stock `classes.dex` untouched (`ShareMultiplePhotos.kt` only edits `classes5.dex`).
 - The explicit diagnostic mode `whatsappVerification=changed` checks the new DEX files with
   D8, every assembled DEX with dexdump, the class inventory, and retention of non-DEX APK data.
   This diagnostic run **passed** on 2026-12-22: both new DEX files passed D8, all 18 DEX files
@@ -144,6 +178,12 @@ request an SMS/call, link an account, or attempt login without a later explicit 
 - The same on-device ART verification command returned **Success** for the patched install.
   This is additional device evidence; it does not turn the host D8 crash into a passing D8 test
   or establish that every later code path works.
+- Logcat comparison (2026-12-22 audit) shows **platform checks running on launch before registration**:
+  both stock and patched run `PlayCore: StandardIntegrity : warmUpIntegrityToken(293955441834)`.
+  Patched additionally hits Firebase Installations HTTP `403 PERMISSION_DENIED` (`ACCESS_DENIED`)
+  and `FirebaseMessaging: FIS_AUTH_ERROR` (hard failure, won't retry) due to the re-signed APK
+  certificate mismatch against WhatsApp's restricted Google API key — so FCM push notifications
+  will likely fail on any re-signed build even if login succeeds.
 - An independent Android probe compiled the actual `SharePhotos.java` helper and used generated
   red/green images. It delivered both readable files, the MIME type, both ClipData entries and a
   read grant to a receiver with a different Android UID. After removing the grant, a read was
