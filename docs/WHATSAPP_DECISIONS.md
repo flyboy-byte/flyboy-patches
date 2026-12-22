@@ -79,8 +79,9 @@ ban evasion, and it is the clearest signal to WhatsApp that a client is modified
 
 ### 6. Ban risk: inform, don't evade
 
-Any re-signed WhatsApp can be detected (the client proves it is the genuine build at registration
-and login). Flyboy will **not** try to fake that proof. Instead: everything defaults to off, the
+Any re-signed WhatsApp carries modification-related enforcement risk. The exact current
+registration/authenticity checks have not been established here (clarified 2026-12-22).
+Flyboy will **not** forge authenticity proofs or bypass integrity protections. Everything defaults to off, the
 README and patch descriptions say to use a number you can lose, and the research doc separates
 patches that only change your own screen (lower extra risk) from ones that change what your client
 sends (read receipts, typing, presence: higher).
@@ -110,3 +111,11 @@ compile-checked only.
 3. Remove Meta AI: WaEnhancer also turns off the `bonsai_meta_ai_button_setting_enabled` pref;
    not done here yet. Flag ids can move between versions.
 4. Once something is confirmed working, consider turning it on by default (screen-only patches first).
+
+## Multi-photo sharing follow-up (2026-12-22)
+
+Work is on `claude/whatsapp-multi-share`, using the supplied 2.26.49.97 APK. The new patch has its
+own experimental compatibility entry and remains off by default. Logan's test order is
+installation, login with a separate number, multi-photo sharing, then validation of the existing
+Keep deleted messages patch. See [WHATSAPP_RESUME.md](WHATSAPP_RESUME.md) for implementation state
+and [WHATSAPP_TEST_PLAN.md](WHATSAPP_TEST_PLAN.md) for account-risk evidence and gates.

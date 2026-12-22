@@ -202,6 +202,24 @@ tasks {
         }
     }
 
+    register<JavaExec>("validateWhatsAppShare") {
+        description = "Applies Share multiple photos to a supplied WhatsApp APK and verifies its DEX"
+        group = "verification"
+        dependsOn("compileTestKotlin", ":extensions:whatsapp:syncExtension")
+        // Only this extension is needed for the probe. Avoid assembling unrelated extensions.
+        classpath = files(sourceSets["main"].output.classesDirs,
+            sourceSets["test"].output.classesDirs, configurations.testRuntimeClasspath,
+            rootProject.file("extensions/whatsapp/build/morphe"))
+        mainClass.set("app.morphe.patches.whatsapp.SharePhotosApkBuildKt")
+        maxHeapSize = "4g"
+        doFirst {
+            val apk = providers.gradleProperty("whatsappApk").orNull
+                ?: throw GradleException("validateWhatsAppShare requires -PwhatsappApk=/absolute/path/base.apk")
+            setArgs(listOf(apk, providers.gradleProperty("whatsappOutput").getOrElse("-"),
+                providers.gradleProperty("whatsappVerification").getOrElse("strict")))
+        }
+    }
+
     register<JavaExec>("validatePlaylistQueue") {
         description = "Applies Native playlist queue to a stock APK and verifies it with Android SDK tools"
         group = "verification"
