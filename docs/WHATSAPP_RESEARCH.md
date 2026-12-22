@@ -109,13 +109,14 @@ What is public:
   ([TechCabal, 2021](https://techcabal.com/2021/07/08/times-up-as-whatsapp-threatens-to-block-gb-whatsapp-users/),
   [WABetaInfo, 2021](https://wabetainfo.com/whatsapp-bans-the-reasons-how-to-protect-your-account-and-flaws-in-their-systems/)).
 
-Why a patched APK is visible to WhatsApp at all: Morphe has to re-sign the APK with a new key,
-and the code changes. The official client proves to the server, at registration and login, that
-it is the genuine build (open-source reimplementations such as yowsup documented that the
-registration token is derived from the official signature and app code). A re-signed build can't
-produce the genuine value on its own. GB-style mods stayed usable only by faking that proof, and
-WhatsApp kept closing the gap, which is why they died out. Flyboy is not going to try to fake
-it: that is an arms race against Meta's anti-abuse systems, and it breaks their terms outright.
+Correction, 2026-12-22: Morphe changes the APK and requires a different signing key for the
+modified install. Earlier text went further and described a current registration proof and the
+history of GB-style mods using old yowsup reports. Those reports do not establish the contemporary
+WhatsApp protocol or why a particular client was banned. No current server-acceptance or detection
+audit has been performed here. WhatsApp's own published guidance establishes that unofficial
+clients can lead to bans; it does not establish their probability or timing for this patch.
+Flyboy does not forge authenticity proofs or bypass integrity protections. See
+[WHATSAPP_TEST_PLAN.md](WHATSAPP_TEST_PLAN.md) for the evidence and test gates.
 
 What that means in practice:
 
