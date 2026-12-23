@@ -92,3 +92,4 @@ imported on its own (see its README).
 | 2026-12-21 | Synced to upstream v2.6.0 on a branch (`morphe-patcher` 2.9.0). Version 2.22.0. Not yet phone tested. |
 | 2026-12-23 | Added CI checks, upstream drift watch, `apk_xray.py`, `smoke_test.sh` (PR #35). Synced to upstream v2.7.0 (`morphe-patches-library` 2.5.0-dev.3) and added experimental standalone Instagram (459.0.0.47.68) and X/NewX (12.45.1–12.48.1) patches. Version 2.23.0. |
 | 2026-12-23 | Merged WhatsApp `Share multiple photos` (`2.26.49.97`, recommended target + real signing certs + `APKM` type) and hardened WhatsApp patches. Version 2.24.0. |
+| 2026-12-23 | Added `Clone WhatsApp` patch (`com.whatsapp.morphe`, rewrites manifest + hardcoded `com.whatsapp` Intent/ComponentName/provider/permission strings). Version 2.25.0. |
