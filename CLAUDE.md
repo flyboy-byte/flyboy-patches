@@ -19,6 +19,7 @@ flyboy-byte. Target phone: Pixel 9.
   `tools/check_upstreams.py` (checks `docs/UPSTREAM_SYNC.md` pins; run weekly by
   `upstream-watch.yml`).
 - **Libre 3 watch work:** start at `docs/LIBRE3_RESUME.md`.
+- **WhatsApp work:** start at `docs/WHATSAPP_RESUME.md`.
 
 ## Rules that bite
 - Every push to `main` builds and publishes a GitHub release (`build.yml`). Work on a
