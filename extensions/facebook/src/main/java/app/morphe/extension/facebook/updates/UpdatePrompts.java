@@ -7,6 +7,12 @@
  */
 package app.morphe.extension.facebook.updates;
 
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.Set;
+
+import androidx.annotation.Nullable;
+
 import app.morphe.extension.facebook.settings.FlyboySettings;
 import app.morphe.extension.facebook.shim.FamilyNames;
 import app.morphe.extension.facebook.shim.HookStatus;
@@ -30,6 +36,9 @@ public final class UpdatePrompts {
      */
     public static final String VERSION_CEILING_FILTER = "app_max_version";
 
+    private static final Set<String> UPDATE_FILTERS =
+            new HashSet<>(Arrays.asList("APP_MAX_VERSION", "NEW_VERSION_TO_INSTALL"));
+
     private UpdatePrompts() {
     }
 
@@ -51,6 +60,18 @@ public final class UpdatePrompts {
             return on();
         } catch (Throwable failure) {
             HookStatus.threw(FamilyNames.UPDATE_PROMPTS, "force-sync push", failure);
+            return false;
+        }
+    }
+
+    /** Fails APP_MAX_VERSION / NEW_VERSION_TO_INSTALL in the fallback unsupported-filter predicate. */
+    public static boolean blockUpdateFilter(@Nullable Object type) {
+        try {
+            if (!(type instanceof Enum) || !UPDATE_FILTERS.contains(((Enum<?>) type).name())) return false;
+            HookStatus.invoked(FamilyNames.UPDATE_PROMPTS);
+            return on();
+        } catch (Throwable failure) {
+            HookStatus.threw(FamilyNames.UPDATE_PROMPTS, "older version filter", failure);
             return false;
         }
     }

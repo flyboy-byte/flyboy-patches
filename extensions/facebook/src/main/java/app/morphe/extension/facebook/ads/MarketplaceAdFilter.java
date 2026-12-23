@@ -20,6 +20,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.WeakHashMap;
 import java.util.concurrent.atomic.AtomicInteger;
+import java.util.regex.Pattern;
 
 import app.morphe.extension.facebook.settings.FlyboySettings;
 import app.morphe.extension.facebook.shim.DiagnosticCategory;
@@ -50,6 +51,20 @@ public final class MarketplaceAdFilter {
             "MarketplaceHomeFeedBoostedListingAdsQuery",
             "MarketplaceHomeFeedBoostedListingAdsPaginationQuery",
     };
+
+    /** Home feed themed ad rows found by Hushfacebook v0.29.0 (not listed in Facebook's own array). */
+    static final String[] THEMED_ADS_QUERIES = {
+            "MarketplaceHomeFeedThemedAdsFetch",
+            "MarketplaceHomeFeedAdsThemedQuery",
+    };
+
+    /** "Ads" as a whole camel-case word (matches ...AdsQuery, not ...Loads or ...Uploads). */
+    private static final Pattern ADS_WORD = Pattern.compile("Ads(?![a-z])");
+
+    /** Extra feed/highlights/cache query markers found by Hushfacebook v0.29.0. */
+    static final String LOCAL_FEED = "LocalFeed";
+    static final String HIGHLIGHTS = "SurfaceHighlights";
+    static final String CACHE_CHECK = "MarketplaceClientCacheInvalidationQuery";
 
     /** The queries that fill a listing page's ad rows. Their names are only in Facebook's JavaScript bundle. */
     static final String[] LISTING_ADS_QUERIES = {
@@ -233,10 +248,11 @@ public final class MarketplaceAdFilter {
     @Nullable
     static String readQuery(@Nullable String trackingName) {
         String query = marketplaceQuery(trackingName);
-        if (query == null || query.contains(TYPEAHEAD) || query.endsWith(MUTATION) || query.contains("Ads")) return null;
+        if (query == null || query.contains(TYPEAHEAD) || query.endsWith(MUTATION) || ADS_WORD.matcher(query).find()) return null;
         if (searchQuery(trackingName) != null) return query;
         if (listingQuery(query)) return null;
-        return query.contains("Feed") || query.contains("Category") || query.contains("Browse") ? query : null;
+        return query.contains("Feed") || query.contains("Category") || query.contains("Browse")
+                || query.contains(LOCAL_FEED) || query.contains(HIGHLIGHTS) || CACHE_CHECK.equals(query) ? query : null;
     }
 
     @Nullable
@@ -264,8 +280,14 @@ public final class MarketplaceAdFilter {
         for (String ads : ADS_ONLY_QUERIES) {
             if (ads.equals(query)) return "one of the feed's ads-only queries";
         }
+        for (String ads : THEMED_ADS_QUERIES) {
+            if (ads.equals(query)) return "one of the home feed's themed ad queries";
+        }
         for (String ads : LISTING_ADS_QUERIES) {
             if (ads.equals(query)) return "one of the listing page's ad rows";
+        }
+        if (query.startsWith("MarketplaceHomeFeed") && ADS_WORD.matcher(query).find()) {
+            return "a home feed ads query";
         }
         return null;
     }

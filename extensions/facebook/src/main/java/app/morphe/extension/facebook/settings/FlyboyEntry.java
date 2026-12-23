@@ -219,7 +219,7 @@ public final class FlyboyEntry {
     }
 
     /** Shown under the title. Changes with the bundle's version in gradle.properties. */
-    private static final String VERSION = "2.22.0";
+    private static final String VERSION = "2.26.0";
     private static final int ACCENT = 0xFF1877F2;
 
     private static void show(Activity activity) {
@@ -298,7 +298,7 @@ public final class FlyboyEntry {
             title.setTypeface(null, Typeface.BOLD);
             header.addView(title);
             TextView version = new TextView(activity);
-            version.setText("Flyboy Patches " + VERSION + " \u00b7 Facebook 585");
+            version.setText("Flyboy Patches " + VERSION + " \u00b7 Facebook 585 / 589 / 591");
             version.setTextSize(13);
             version.setAlpha(0.6f);
             header.addView(version);
