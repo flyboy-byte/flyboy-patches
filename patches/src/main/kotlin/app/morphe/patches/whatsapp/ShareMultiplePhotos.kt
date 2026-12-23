@@ -4,6 +4,7 @@ package app.morphe.patches.whatsapp
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructionsWithLabels
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
+import app.morphe.patcher.patch.ApkFileType
 import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.PatchException
@@ -50,8 +51,15 @@ val shareMultiplePhotosPatch = bytecodePatch(
     compatibleWith(Compatibility(
         name = "WhatsApp",
         packageName = "com.whatsapp",
-        targets = listOf(AppTarget(version = "2.26.49.97", isExperimental = true)),
+        apkFileType = ApkFileType.APKM,
         appIconColor = 0x25D366,
+        signatures = setOf(
+            // WhatsApp LLC v3.1 rotated signer (Android 13+).
+            "fb920d381bee1b2093f27dc8f13d994da629dc91887d0529b35c9a2dc4f4a6c2",
+            // WhatsApp Inc. v3.0 signer (Android 7 to 12L).
+            "3987d043d10aefaf5a8710b3671418fe57e0e19b653c9df82558feb5ffce5d44",
+        ),
+        targets = listOf(AppTarget(version = "2.26.49.97", minSdk = 26)),
     ))
     extendWith("extensions/whatsapp.mpe")
 
