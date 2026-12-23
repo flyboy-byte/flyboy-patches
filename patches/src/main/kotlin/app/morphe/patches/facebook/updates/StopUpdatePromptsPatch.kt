@@ -16,15 +16,18 @@ import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
 import app.morphe.patcher.util.smali.ExternalLabel
 import app.morphe.patches.facebook.misc.extension.EXTENSION_PACKAGE
 import app.morphe.patches.facebook.misc.extension.facebookExtensionPatch
+import app.morphe.patches.facebook.misc.extension.freeLocalsAt
 import app.morphe.patches.facebook.misc.extension.tolerate
 import app.morphe.patches.facebook.misc.extension.parameterRegister
 import app.morphe.patches.facebook.misc.extension.requireLocals
 import app.morphe.patches.shared.compat.AppCompatibilities
+import app.morphe.util.classDefForEachReferencing
 import com.android.tools.smali.dexlib2.iface.Method
 
 private const val UPDATE_PROMPTS = "$EXTENSION_PACKAGE/updates/UpdatePrompts;"
 private const val BLOCK_PROMOTION = "$UPDATE_PROMPTS->blockPromotion()Z"
 private const val BLOCK_FORCE_SYNC = "$UPDATE_PROMPTS->blockForceSync()Z"
+private const val BLOCK_UPDATE_FILTER = "$UPDATE_PROMPTS->blockUpdateFilter(Ljava/lang/Object;)Z"
 private const val BLOCK_VERSION_CEILING = "$UPDATE_PROMPTS->blockVersionCeiling(Ljava/lang/String;)Z"
 
 /**
@@ -53,6 +56,10 @@ internal val stopUpdatePromptsPatch = bytecodePatch {
             "the update-ownership promotion filter",
             methodsHolding(OWNERSHIP_NEEDED) { isPromotionFilter(it, OWNERSHIP_NEEDED, OWNERSHIP_PROVIDER) },
         )
+        val unsupported = one(
+            "the promotion filter for types Facebook can't check",
+            unsupportedFilterPredicates(),
+        )
         val forceSync = one("the App Manager force-sync push handler", methodsHolding(FORCE_SYNC_SUCCESS, ::isForceSyncHandler))
         val evaluator = one(
             "the chat promotion filter evaluator",
@@ -66,6 +73,7 @@ internal val stopUpdatePromptsPatch = bytecodePatch {
         }
         mutable(cellular!!).failFilterWhenBlocked()
         mutable(ownership!!).failFilterWhenBlocked()
+        mutable(unsupported!!).failUpdateFilterWhenBlocked()
         mutable(forceSync!!).skipWhenBlocked()
         mutable(evaluator!!).failVersionCeilingWhenBlocked()
       }
@@ -75,6 +83,15 @@ internal val stopUpdatePromptsPatch = bytecodePatch {
 /** Every method of a class loading exactly [literal] that [wanted] takes. */
 private fun BytecodePatchContext.methodsHolding(literal: String, wanted: (Method) -> Boolean): List<Method> =
     classDefByStrings(literal, StringComparisonType.EQUALS).flatMap { classDef -> classDef.methods.filter(wanted) }
+
+/** Every predicate in the app for a filter type it has no check for. */
+private fun BytecodePatchContext.unsupportedFilterPredicates(): List<Method> {
+    val found = mutableListOf<Method>()
+    classDefForEachReferencing(types = listOf(CONTEXTUAL_FILTER)) { owner ->
+        found += owner.methods.filter(::isUnsupportedFilterPredicate)
+    }
+    return found
+}
 
 /** The mutable copy of [method], matched on its name and its parameters' descriptors. */
 private fun BytecodePatchContext.mutable(method: Method): MutableMethod =
@@ -93,6 +110,25 @@ internal fun MutableMethod.failFilterWhenBlocked() {
             if-eqz v0, :facebook
             const/4 v0, 0x0
             return v0
+        """,
+        ExternalLabel("facebook", getInstruction(0)),
+    )
+}
+
+/** Fails APP_MAX_VERSION / NEW_VERSION_TO_INSTALL in the fallback unsupported-filter predicate. */
+internal fun MutableMethod.failUpdateFilterWhenBlocked() {
+    val spare = "v" + freeLocalsAt(PATCH, 0, 1, parameters = true).single()
+    val filter = parameterRegister(0)
+    addInstructionsWithLabels(
+        0,
+        """
+            move-object/from16 $spare, $filter
+            iget-object $spare, $spare, $CONTEXTUAL_FILTER->$FILTER_TYPE_FIELD:$FILTER_TYPE
+            invoke-static { $spare }, $BLOCK_UPDATE_FILTER
+            move-result $spare
+            if-eqz $spare, :facebook
+            const/4 $spare, 0x0
+            return $spare
         """,
         ExternalLabel("facebook", getInstruction(0)),
     )

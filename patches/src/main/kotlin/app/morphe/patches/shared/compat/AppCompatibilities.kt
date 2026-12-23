@@ -42,29 +42,26 @@ internal object AppCompatibilities {
     const val META_ROTATED_SIGNER_SHA256 = "911d604446084ca7f4760b775bfc160fa8702441240a7258645d7a72c4312d27"
 
     /**
-     * The one Facebook build every patch here declares, was applied to and read against: the newest
-     * stable release. A newer stable build replaces it in the same release, and the one before
-     * goes.
+     * The newest stable Facebook release declared by Hushfacebook v0.29.0.
+     * Kept alongside 589 and 585 so existing installs still patch cleanly.
      */
-    const val FACEBOOK_TARGET_VERSION = "585.0.0.47.54"
+    const val FACEBOOK_TARGET_VERSION = "591.1.0.61.56"
 
-    /**
-     * The version code of the arm64-v8a build of [FACEBOOK_TARGET_VERSION] (APKMirror's
-     * 120-640dpi, Android 11+ bundle, the one 585 variant that serves every density; 585 has no
-     * 480-640dpi Android 11+ build the way 584 did). Each APKMirror variant of a Facebook release
-     * is its own build with different DEX, not a split of one bundle, so the code of the tested
-     * variant is pinned.
-     */
-    const val FACEBOOK_TARGET_VERSION_CODE = 476015655
+    /** arm64-v8a 160-640dpi Android 11+ bundle for 591.1.0.61.56. */
+    const val FACEBOOK_TARGET_VERSION_CODE = 708120120
 
-    /**
-     * The version code of the armeabi-v7a build of [FACEBOOK_TARGET_VERSION] (APKMirror's 320dpi,
-     * Android 11+ bundle). The 32-bit DEX is a separate rebuild whose obfuscated names share
-     * nothing with the arm64 build's apart from kept names, so it is a build of its own and every
-     * patch is applied to it in full by verify-all-patches, and its bundle is signed with the same
-     * two Meta certificates.
-     */
-    const val FACEBOOK_V7A_TARGET_VERSION_CODE = 476015543
+    /** armeabi-v7a 320dpi Android 11+ bundle for 591.1.0.61.56. */
+    const val FACEBOOK_V7A_TARGET_VERSION_CODE = 708120119
+
+    /** Previous stable release declared by Hushfacebook v0.29.0. */
+    const val FACEBOOK_PREVIOUS_VERSION = "589.0.0.103.55"
+    const val FACEBOOK_PREVIOUS_VERSION_CODE = 707827137
+    const val FACEBOOK_V7A_PREVIOUS_VERSION_CODE = 707827136
+
+    /** Legacy Flyboy-verified 585 build kept for phones that have not updated yet. */
+    const val FACEBOOK_LEGACY_VERSION = "585.0.0.47.54"
+    const val FACEBOOK_LEGACY_VERSION_CODE = 476015655
+    const val FACEBOOK_V7A_LEGACY_VERSION_CODE = 476015543
 
     /** Facebook's own floor on every declared build, Android 11. */
     const val FACEBOOK_TARGET_MIN_SDK = 30
@@ -82,6 +79,22 @@ internal object AppCompatibilities {
                     versionCodes = mapOf(
                         SupportedAbi.ARM64_V8A to FACEBOOK_TARGET_VERSION_CODE,
                         SupportedAbi.ARMEABI_V7A to FACEBOOK_V7A_TARGET_VERSION_CODE,
+                    ),
+                    minSdk = FACEBOOK_TARGET_MIN_SDK,
+                ),
+                AppTarget(
+                    version = FACEBOOK_PREVIOUS_VERSION,
+                    versionCodes = mapOf(
+                        SupportedAbi.ARM64_V8A to FACEBOOK_PREVIOUS_VERSION_CODE,
+                        SupportedAbi.ARMEABI_V7A to FACEBOOK_V7A_PREVIOUS_VERSION_CODE,
+                    ),
+                    minSdk = FACEBOOK_TARGET_MIN_SDK,
+                ),
+                AppTarget(
+                    version = FACEBOOK_LEGACY_VERSION,
+                    versionCodes = mapOf(
+                        SupportedAbi.ARM64_V8A to FACEBOOK_LEGACY_VERSION_CODE,
+                        SupportedAbi.ARMEABI_V7A to FACEBOOK_V7A_LEGACY_VERSION_CODE,
                     ),
                     minSdk = FACEBOOK_TARGET_MIN_SDK,
                 ),

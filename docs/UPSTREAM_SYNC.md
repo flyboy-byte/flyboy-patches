@@ -15,15 +15,15 @@ upstream work later.
 | X / NewX (12.45.1–12.48.1) | [crimera/piko](https://github.com/crimera/piko) (GPL-3.0) | `969c49f` (2026-12-23) | [X_PROVENANCE.md](X_PROVENANCE.md), [X_RESEARCH.md](X_RESEARCH.md) |
 | YouTube: Remove Shorts | written here | n/a | `patches/.../youtube/custom/removeshorts/`; hide-Shorts options default on; upstream's "Open Shorts in regular player" and "Skip live Shorts" patches removed; decisions in [YOUTUBE_DECISIONS.md](YOUTUBE_DECISIONS.md) |
 | Gboard: Typing capture (local) | written here (no upstream) | n/a | `patches/.../gboard/capture/`, `extensions/gboard/`; design notes in flyboy-byte/tokalot `tools/gboard-capture-mod/`; README section |
-| Facebook: Marketplace only (585.0.0.47.54) | [SysAdminDoc/Hushfacebook](https://github.com/SysAdminDoc/Hushfacebook) (GPL-3.0) | `0451ad4` (v0.20.0, 2026-11-01) | [FACEBOOK_PROVENANCE.md](FACEBOOK_PROVENANCE.md), file by file |
+| Facebook: Marketplace only (591.1.0.61.56, 589.0.0.103.55, 585.0.0.47.54) | [SysAdminDoc/Hushfacebook](https://github.com/SysAdminDoc/Hushfacebook) (GPL-3.0) | `86bb097cd` (v0.29.0, 2026-12-23) | [FACEBOOK_PROVENANCE.md](FACEBOOK_PROVENANCE.md), file by file |
 | WhatsApp (2.26.42 to 2.26.48.72) | [mich111discord/MightyMichs-Patches](https://github.com/mich111discord/MightyMichs-Patches) (GPL-3.0) | `3ec12a4` (v1.21.0, 2026-12-09) | [WHATSAPP_RESEARCH.md](WHATSAPP_RESEARCH.md), [WHATSAPP_DECISIONS.md](WHATSAPP_DECISIONS.md) |
 | Pixel Camera: gallery, Add Me | [Gamer92000/pixelcamera-patches](https://github.com/Gamer92000/pixelcamera-patches) (GPL-3.0-or-later) | `8d45074` (v1.0.4, 2026-07-26) | [PIXELCAMERA.md](PIXELCAMERA.md) |
 | Pixel Camera: 11.1 gallery gate, Looks, Quick Access, Creator Suite, Portrait, Photo saving, clone | [matteomorganti/pixel10pro-camera-patches](https://github.com/matteomorganti/pixel10pro-camera-patches) (GPL-3.0), originally [Akshayykadam/Pixel-Camera](https://github.com/Akshayykadam/Pixel-Camera) | `7c1dbf8` (v0.1.0, 2026-11-25) | [PIXELCAMERA.md](PIXELCAMERA.md) |
-| WhatsApp anchors | [Dev4Mod/WaEnhancer](https://github.com/Dev4Mod/WaEnhancer) (GPL-3.0) | `88f9e7d` (v1.7.0, 2026-12-09) | `patches/.../whatsapp/WaAnchors.kt` header |
+| WhatsApp anchors | [Dev4Mod/WaEnhancer](https://github.com/Dev4Mod/WaEnhancer) (GPL-3.0) | `63808526` (1.7.1-63808526, 2026-12-18) | `patches/.../whatsapp/WaAnchors.kt` header (anchors verified unchanged vs 1.7.0) |
 
 Build versions at the time of writing: `morphe-patcher` 2.9.0 and `morphe-patches-library` 2.5.0-dev.3
 (`gradle/libs.versions.toml`, now published under `io.github.morpheapp`), Gradle plugin
-`software.morphe.patches` 2.3.1 (`settings.gradle.kts`), bundle version 2.23.0 (`gradle.properties`).
+`software.morphe.patches` 2.3.1 (`settings.gradle.kts`), bundle version 2.26.0 (`gradle.properties`).
 
 When you sync, update the "Pinned at" column here and the commit in the relevant file header or
 provenance doc, in the same PR.

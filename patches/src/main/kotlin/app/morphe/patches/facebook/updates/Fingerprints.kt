@@ -8,7 +8,10 @@ package app.morphe.patches.facebook.updates
 
 import app.morphe.patches.facebook.feed.holdsString
 import com.android.tools.smali.dexlib2.AccessFlags
+import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.iface.Method
+import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
+import com.android.tools.smali.dexlib2.iface.reference.FieldReference
 
 /**
  * Where Facebook's own update prompts come from, on the 577 and 580 builds.
@@ -54,6 +57,9 @@ internal const val OWNERSHIP_NEEDED = "update_ownership_needed"
 internal const val FORCE_SYNC_UNSUPPORTED = "AppManager doesn't support forceSync"
 internal const val FORCE_SYNC_SUCCESS = "oxygen_preloads_force_sync_success"
 internal const val VERSION_CEILING = "app_max_version"
+internal const val PASS_IF_UNSUPPORTED = "_passIfNotSupported"
+internal const val FILTER_TYPE_FIELD = "type"
+internal const val FILTER_TYPE = "Lcom/facebook/quickpromotion/model/QuickPromotionDefinition\$ContextualFilter\$Type;"
 
 /** What the evaluator answers for a filter it evaluated and failed; 1 is a pass and 0 a filter it doesn't know. */
 internal const val FILTER_FAILED = 2
@@ -69,6 +75,13 @@ internal fun isPromotionFilter(method: Method, vararg literals: String): Boolean
         !AccessFlags.STATIC.isSet(method.accessFlags) &&
         method.parameters() == listOf(CONTEXTUAL_FILTER, PROMOTION_DEFINITION) &&
         literals.all { holdsString(method, it) }
+
+/** Predicate for a filter type Facebook has no check for (APP_MAX_VERSION / NEW_VERSION_TO_INSTALL land here). */
+internal fun isUnsupportedFilterPredicate(method: Method): Boolean =
+    isPromotionFilter(method) && method.implementation!!.instructions.any {
+        val field = (it as? ReferenceInstruction)?.reference as? FieldReference
+        it.opcode == Opcode.IGET_BOOLEAN && field?.definingClass == CONTEXTUAL_FILTER && field.name == PASS_IF_UNSUPPORTED
+    }
 
 /**
  * The `APPMANAGER_ACTION` push handler: void, six parameters of which the context, the user
