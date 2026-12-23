@@ -6,6 +6,7 @@ import app.morphe.patcher.patch.ApkFileType
 import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.PatchException
+import app.morphe.patcher.patch.classDefByOrNull
 import app.morphe.patcher.patch.classDefForEach
 import app.morphe.patcher.patch.mutableClassDefBy
 import app.morphe.patcher.patch.patch
@@ -167,16 +168,61 @@ val cloneWhatsAppPatch = patch(
             return null
         }
 
-        // 2. Rewrite safe hardcoded strings in DEX without touching class names or extras.
+        // 2. Locate WhatsApp's BuildConfig APPLICATION_ID getter via MediaProvider.<clinit>,
+        // which calls it (SecurePendingIntent, MediaProvider, StickerProvider, etc. all read it).
+        val mediaProviderClinit = classDefByOrNull("Lcom/whatsapp/media/contentprovider/MediaProvider;")
+            ?.methods?.singleOrNull { it.name == "<clinit>" }
+            ?: throw PatchException("$CLONE_PATCH_NAME: MediaProvider.<clinit> not found")
+        val appIdGetterCandidates = mediaProviderClinit.implementation?.instructions?.toList().orEmpty()
+            .mapNotNull { ins ->
+                if (ins.opcode != Opcode.INVOKE_STATIC) return@mapNotNull null
+                val ref = (ins as ReferenceInstruction).reference as? MethodReference ?: return@mapNotNull null
+                if (ref.parameterTypes.isNotEmpty() || ref.returnType != "Ljava/lang/String;") return@mapNotNull null
+                val m = classDefByOrNull(ref.definingClass)?.methods?.singleOrNull {
+                    it.name == ref.name && it.parameterTypes.isEmpty() && it.returnType == "Ljava/lang/String;"
+                } ?: return@mapNotNull null
+                val hasWaConst = m.implementation?.instructions?.toList().orEmpty().any {
+                    (it.opcode == Opcode.CONST_STRING || it.opcode == Opcode.CONST_STRING_JUMBO) &&
+                        ((it as ReferenceInstruction).reference as? StringReference)?.string == ORIGINAL_PKG
+                }
+                if (hasWaConst) m else null
+            }
+            .distinctBy { "${it.definingClass}->${it.name}" }
+        val appIdGetter = appIdGetterCandidates.singleOrNull()
+            ?: throw PatchException(
+                "$CLONE_PATCH_NAME: expected 1 APPLICATION_ID getter called by MediaProvider.<clinit>, " +
+                    "found ${appIdGetterCandidates.size}",
+            )
+
+        // 3. Rewrite safe hardcoded strings in DEX without touching class names or extras.
+        var appIdRewrites = 0
         var intentPkgRewrites = 0
         var providerPermRewrites = 0
         val pendingClassEdits = linkedMapOf<String, MutableList<Triple<String, Int, String>>>()
+
+        // Rewrite "com.whatsapp" inside the APPLICATION_ID getter (e.g. LX/00X;->A00).
+        appIdGetter.implementation!!.instructions.toList().forEachIndexed { idx, ins ->
+            if ((ins.opcode == Opcode.CONST_STRING || ins.opcode == Opcode.CONST_STRING_JUMBO) &&
+                ((ins as ReferenceInstruction).reference as? StringReference)?.string == ORIGINAL_PKG
+            ) {
+                val methodKey = "${appIdGetter.name}()Ljava/lang/String;"
+                pendingClassEdits.getOrPut(appIdGetter.definingClass) { mutableListOf() }
+                    .add(Triple(methodKey, idx, targetPkg))
+                appIdRewrites++
+            }
+        }
+        if (appIdRewrites == 0) {
+            throw PatchException("$CLONE_PATCH_NAME: APPLICATION_ID getter has no \"$ORIGINAL_PKG\" const-string")
+        }
 
         classDefForEach { classDef ->
             classDef.methods.forEach { method ->
                 val impl = method.implementation ?: return@forEach
                 val insns = impl.instructions.toList()
                 val methodKey = "${method.name}(${method.parameterTypes.joinToString("")})${method.returnType}"
+                if (classDef.type == appIdGetter.definingClass && methodKey == "${appIdGetter.name}()Ljava/lang/String;") {
+                    return@forEach
+                }
 
                 insns.forEachIndexed { idx, ins ->
                     if (ins.opcode != Opcode.CONST_STRING && ins.opcode != Opcode.CONST_STRING_JUMBO) {
@@ -288,8 +334,8 @@ val cloneWhatsAppPatch = patch(
 
         log.info(
             "$CLONE_PATCH_NAME: renamed ${renamedPermissions.size} permissions, " +
-                "${renamedAuthorities.size} authorities, $intentPkgRewrites self-target package calls, " +
-                "$providerPermRewrites provider/permission strings -> $targetPkg",
+                "${renamedAuthorities.size} authorities, $appIdRewrites APPLICATION_ID getter, " +
+                "$intentPkgRewrites self-target package calls, $providerPermRewrites provider/permission strings -> $targetPkg",
         )
     }
 }
