@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="patches-bundle.png" width="96" alt="Flyboy Patches penguin icon">
+</p>
+
 <h1 align="center">Flyboy Patches</h1>
 
 <p align="center">
@@ -56,11 +60,11 @@ What has actually been checked on a phone, versus what only builds:
 |---|---|---|---|
 | ✅ | **YouTube** | **Remove Shorts**: hidden everywhere, and Shorts links open in the normal player | Works on a Pixel 9, YouTube 21.35.448. [Decisions](docs/YOUTUBE_DECISIONS.md) |
 | ✅ | **Gboard** | **Typing capture (local)**: typing statistics on the phone only, no letters stored | Runs on a Pixel 9 (GrapheneOS). Off by default. [Details below](#gboard-typing-capture) |
-| ✅ | **Facebook** | **Marketplace only** for 585.0.0.47.54: Marketplace, notifications and profile tabs | Marketplace, login and chat work. Ad and notification hiding is untested. [Resume](docs/FACEBOOK_RESUME.md) |
+| ✅ | **Facebook** | **Marketplace only** for 591.1.0.61.56, 589.0.0.103.55 & 585.0.0.47.54: Marketplace, notifications and profile tabs; Hushfacebook `v0.29.0` ad & update-prompt fixes | Marketplace, login and chat work on 585; 589/591 & newer ad/notification hooks untested. [Resume](docs/FACEBOOK_RESUME.md) |
 | 🚧 | **Pixel Camera** | **Use third-party gallery** (thumbnail opens Ente or any default gallery), **Add Me without the EdgeTPU**, Pixel 11 Camera Looks, Quick Access, Creator Suite | Verified upstream on other Pixels; not yet on this Pixel 9. [Details](docs/PIXELCAMERA.md) |
-| 🚧 | **WhatsApp** | 12 patches: **Share multiple photos** + **Clone WhatsApp** (recommend `2.26.49.97`), plus typing, last seen, view once, Meta AI and more (`2.26.48.72`) | Share helper verified pre-login; clone & real chat/login untested. All off by default. [Resume](docs/WHATSAPP_RESUME.md) |
-| 🚧 | **Instagram** | 3 experimental patches for 459.0.0.47.68: Hide ads, Hide Meta AI, Disable Reels scrolling | Untested. All off by default. [Provenance](docs/INSTAGRAM_PROVENANCE.md) |
-| 🚧 | **X (NewX)** | 3 experimental patches for 12.45.1–12.48.1: Hide premium upsell, Disable video scrolling, Hide Spaces bar | Untested. All off by default. [Provenance](docs/X_PROVENANCE.md) |
+| 🚧 | **WhatsApp** | 12 patches: **Share multiple photos** + **Clone WhatsApp** (recommend `2.26.49.97`), plus typing, last seen, view once, Meta AI and more (`2.26.48.72`) | Share helper verified pre-login; SMS verification rejected on re-signed clone. All off by default. [Resume](docs/WHATSAPP_RESUME.md) |
+| 🚧 | **Instagram** | 8 experimental patches for 459.0.0.47.68: Hide ads, Hide Meta AI, Disable Reels scrolling, Hide Reels tab, Hide Reels & suggested slop in feed, Hide Explore grid, Hide Threads banner, Remove advertising ID | Untested. All off by default. [Provenance](docs/INSTAGRAM_PROVENANCE.md) |
+| 🚧 | **X (NewX)** | 6 experimental productivity patches for 12.45.1–12.48.1: Hide For You tab, Hide ads & timeline slop, Hide premium upsell, Disable video scrolling, Hide Spaces bar, Remove share tracking params | Untested. All off by default. [Provenance](docs/X_PROVENANCE.md) |
 | ✅ | **YouTube Music, Reddit** | Morphe's own patches, unchanged | As upstream. [Upstream list](docs/UPSTREAM_README.md) |
 
 > [!WARNING]
@@ -74,6 +78,8 @@ What has actually been checked on a phone, versus what only builds:
 | App | Ported from | Credit and changes |
 |---|---|---|
 | Facebook | [Hushfacebook](https://github.com/SysAdminDoC/Hushfacebook) | [FACEBOOK_PROVENANCE.md](docs/FACEBOOK_PROVENANCE.md) |
+| Instagram | [HushGram](https://github.com/SysAdminDoc/HushGram) | [INSTAGRAM_PROVENANCE.md](docs/INSTAGRAM_PROVENANCE.md) |
+| X (NewX) | [crimera/piko](https://github.com/crimera/piko) | [X_PROVENANCE.md](docs/X_PROVENANCE.md) |
 | WhatsApp | [MightyMichs-Patches](https://github.com/mich111discord/MightyMichs-Patches), lookups from [WaEnhancer](https://github.com/Dev4Mod/WaEnhancer) | [WHATSAPP_RESEARCH.md](docs/WHATSAPP_RESEARCH.md) |
 | Pixel Camera | [Gamer92000/pixelcamera-patches](https://github.com/Gamer92000/pixelcamera-patches), [matteomorganti/pixel10pro-camera-patches](https://github.com/matteomorganti/pixel10pro-camera-patches), [Akshayykadam/Pixel-Camera](https://github.com/Akshayykadam/Pixel-Camera) | [PIXELCAMERA.md](docs/PIXELCAMERA.md) |
 | YouTube, Gboard | Written here | [YOUTUBE_DECISIONS.md](docs/YOUTUBE_DECISIONS.md), [GBOARD_DECISIONS.md](docs/GBOARD_DECISIONS.md) |
