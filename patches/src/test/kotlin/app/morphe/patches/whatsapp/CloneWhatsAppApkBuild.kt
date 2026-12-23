@@ -37,6 +37,17 @@ fun main(arguments: Array<String>) {
             check("com.whatsapp" !in strings) {
                 "LX/CjE;->A06 still contains hardcoded com.whatsapp: $strings"
             }
+            val appId = classDefBy("LX/00X;").methods.single { it.name == "A00" }
+            val appIdStrings = appId.implementation!!.instructions.mapNotNull { ins ->
+                if (ins.opcode == Opcode.CONST_STRING || ins.opcode == Opcode.CONST_STRING_JUMBO) {
+                    ((ins as ReferenceInstruction).reference as? StringReference)?.string
+                } else {
+                    null
+                }
+            }
+            check("com.whatsapp.morphe" in appIdStrings && "com.whatsapp" !in appIdStrings) {
+                "Expected LX/00X;->A00 to return com.whatsapp.morphe, got: $appIdStrings"
+            }
             resourceXml("AndroidManifest.xml").use { manifest ->
                 check(manifest.root.attribute("package") == "com.whatsapp.morphe")
                 val badAuths = manifest.elements("provider")
