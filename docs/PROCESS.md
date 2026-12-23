@@ -90,3 +90,4 @@ imported on its own (see its README).
 | 2026-12-16 | Added CLAUDE.md, the morphe-patch-builder skill and the daily catalog mirror (`catalog` branch). |
 | 2026-12-16 | v2.21.0 Camera Looks failed on a Pixel 9 (Manager 2.11.0, patcher 2.9.0): `invoke-static {v25}` is invalid, the 35c form only reaches v0 to v15. Hooks whose register is picked at patch time now use `invoke-static/range`. Released v2.21.1. Expect more such fixes: the 11.1 patches had never run on a device. |
 | 2026-12-21 | Synced to upstream v2.6.0 on a branch (`morphe-patcher` 2.9.0). Version 2.22.0. Not yet phone tested. |
+| 2026-12-23 | Added CI checks, upstream drift watch, `apk_xray.py`, `smoke_test.sh` (PR #35). Synced to upstream v2.7.0 (`morphe-patches-library` 2.5.0-dev.3) and added experimental standalone Instagram (459.0.0.47.68) and X/NewX (12.45.1–12.48.1) patches. Version 2.23.0. |
