@@ -1,9 +1,11 @@
 # WhatsApp multiple-photo sharing: resume here
 
-Status: Patched app installs and reaches the welcome screen on a Pixel 7; on-device ART
-verification and a separate account-free sharing-helper test pass. No registration or login
-attempted. Real WhatsApp chat-selection/sharing remains untested (2026-12-22). Host-side full
-D8 verification remains blocked by a stock-DEX compiler crash.
+Status: Published on `main` through **`v2.25.1`**. On a Pixel 9 (GrapheneOS, `tokay`, Android 17),
+`Clone WhatsApp` (`com.whatsapp.morphe`) + `Share multiple photos` (`2.26.49.97`) now installs
+side by side, launches, passes EULA, passes `RegisterPhone`, and reaches SMS verification — where
+WhatsApp's server rejects registration with *"Something is wrong with your version of WhatsApp.
+Please download the latest version from Google Play."* Real chat/sharing remains untested
+(2026-12-23). Host-side full D8 verification remains blocked by a stock-DEX compiler crash.
 
 ## Recovered task
 
@@ -207,3 +209,82 @@ checkpoint, Logan may register the spare number later.
 Next owner-dependent gate: login with the separate number, only when Logan authorizes it.
 Then test the actual WhatsApp selection/Share flow. Keep deleted messages remains parked until
 those steps pass. Successful pre-login startup and helper tests do not establish ban safety.
+
+## 2026-12-23 releases & Pixel 9 checkpoint
+
+Everything below is on `main` and released via GitHub Actions (no phone numbers, APKs, or keys in
+git).
+
+### Shipped releases
+- **PR #35** (merged, `[skip ci]`): added `tools/check_repo.py` + `.github/workflows/checks.yml`,
+  `tools/check_upstreams.py` + `.github/workflows/upstream-watch.yml`, `tools/apk_xray.py`,
+  `tools/smoke_test.sh`, `.claude/skills/morphe-patch-builder/references/patterns.md`, and synced
+  `tools/cloud/morphe-setup.sh`.
+- **PR #36 → `v2.23.0`**: synced Morphe Patches `v2.6.0` → `v2.7.0` (`49148694a`,
+  `morphe-patches-library` `2.5.0-dev.3`; only `HideShortsComponentsPatch.kt` conflicted, resolved
+  keeping fork's removal of `morphe_hide_shorts_where`). Added standalone experimental patches
+  (all default off, untested on device):
+  - Instagram `459.0.0.47.68` (from `SysAdminDoc/HushGram` `v0.0.26` `b7498a4`): Hide ads (feed
+    injector), Hide Meta AI (4 search/inbox/home flags), Disable Reels scrolling.
+  - X / NewX `12.45.1`–`12.48.1` (from `crimera/piko` `969c49f`): Hide premium upsell, Disable
+    video player scrolling, Hide Spaces bar. *(Note: Logan already uses `crimera/piko` directly as
+    a separate Morphe Manager source for X.)*
+  - Bundle size audit: `patches-2.22.0.mpp` was 21.66 MB almost entirely from upstream Morphe
+    (`5.58 MB` `addresources-json/`, `5.64 MB` `app/`, `5.5 MB` upstream `extensions/*.mpe`,
+    `2.36 MB` `nekocap-ass/` `libass.so`). Custom patches are tiny.
+- **PR #37 → `v2.24.0`**: cherry-picked `claude/whatsapp-multi-share` onto `main` (`v2.7.0`).
+  Configured `ShareMultiplePhotos.kt` for Morphe Manager's recommended-version flow:
+  `ApkFileType.APKM`, `minSdk = 26`, non-experimental `AppTarget("2.26.49.97")`, and real WhatsApp
+  v3.0 (`3987d043...`) + v3.1 (`fb920d38...`) SHA-256 signing certs (also synced onto
+  `WhatsAppCompatibility.kt`, keeping the older 10 patches pinned at `2.26.48.72` so broken
+  `Keep deleted messages` is not offered on `2.26.49.97`).
+  Verified locally: `:extensions:whatsapp:testDebugUnitTest` + `:patches:validateWhatsAppShare`
+  (3 modified classes, 5 extension classes, 18-DEX D8 + dexdump pass).
+- **PR #38 → `v2.25.0`**: added standalone `CloneWhatsAppPatch.kt` (`com.whatsapp.morphe`,
+  default off, recommends `2.26.49.97`). Renames manifest `package`, 7 custom `com.whatsapp.*`
+  permissions (plus component refs), and 21 provider authorities; structurally rewrites exact
+  provider/permission/`content://` strings and `"com.whatsapp"` const-strings consumed by
+  `Intent.setClassName`, `Intent.setPackage`, `ComponentName.<init>`, or
+  `AccessibilityNodeInfo.setPackageName` (12 calls, including `LX/CjE;->A06`, which `EULA` called
+  after discarding `context.getPackageName()`).
+- **PR #39 → `v2.25.1`**: fixed `Clone WhatsApp` `SecurePendingIntent` crash in
+  `RegisterPhone.onCreate` by structurally locating WhatsApp's `APPLICATION_ID` getter
+  (`LX/00X;->A00` on `2.26.49.97`) via `MediaProvider.<clinit>` and rewriting `"com.whatsapp"` to
+  `targetPkg`. Fixes all 83 callers including `LX/Dr4` (`SecurePendingIntent`), `MediaProvider`,
+  and `WhitelistPackQueryContentProvider`. Verified locally on real `2.26.49.97` `base.apk`:
+  7 permissions, 21 authorities, 1 `APPLICATION_ID` getter, 12 self-target calls, 32
+  provider/permission strings; `dexdump` passed all 18 DEX files.
+
+### Pixel 9 test trail (GrapheneOS `tokay`, Android 17, `CP4A.261205.008.B2`)
+1. **Generic Morphe `Clone app` (`v2.24.0`):** crashed on EULA → `RegisterPhone` with
+   `SecurityException: starting Intent { cmp=com.whatsapp/.registration.app.phonenumberentry.RegisterPhone } ... not exported from uid 10232`.
+2. **Non-cloned `com.whatsapp` (`v2.24.0`) on Owner & secondary GrapheneOS user:** patched cleanly
+   in Morphe Manager (`2.24.0`, `v2.26.49.97`, 1 patch), but failed with
+   `INSTALL_FAILED_UPDATE_INCOMPATIBLE` because Android enforces package signatures globally across
+   all users while official `com.whatsapp` is installed on Owner.
+3. **`Clone WhatsApp` + `Share multiple photos` (`v2.25.0`):** installed side by side as
+   `com.whatsapp.morphe` and passed EULA → `com.whatsapp.morphe/.../RegisterPhone`, then crashed in
+   `RegisterPhone.onCreate` → `X.Phx.onCreate` → `X.Ckd.A0O` → `X.0r8.A03`:
+   `IllegalArgumentException: Please set reporter for SecurePendingIntent library`.
+   Logcat also confirmed expected re-sign errors on launch: `Firebase-Installations` HTTP `403`,
+   `FirebaseMessaging: FIS_AUTH_ERROR`, and `PlayCore: StandardIntegrity : warmUpIntegrityToken(293955441834)`.
+4. **`Clone WhatsApp` + `Share multiple photos` (`v2.25.1`):** passed `RegisterPhone.onCreate`,
+   accepted spare-number entry, and reached **"Verifying your number"** (SMS code screen).
+   WhatsApp's server returned: *"Something is wrong with your version of WhatsApp. Please download
+   the latest version from Google Play."*
+
+### Current position & open items
+- **WhatsApp (SMS registration):** blocked server-side on re-signed `com.whatsapp.morphe` (app
+  signature + Play Integrity + renamed package). Non-cloned `com.whatsapp` on a device without
+  official WhatsApp (e.g. Pixel 7) has not been tried with the spare number yet.
+  Do **not** ask again about generic `Clone app`, companion-device linking, or root/LSPosed
+  suggestions unless Logan brings them up.
+- **Unverified patches ready to test:**
+  - Instagram `459.0.0.47.68` (Hide ads, Hide Meta AI, Disable Reels scrolling)
+  - Pixel Camera `11.1.040` (gallery for Ente, Add Me, 11.1 backports)
+  - Facebook `585` ad/notification hiding (upstream `Hushfacebook` is at `v0.29.0` for FB `591`)
+- **Upstream pins still behind** (from `check_upstreams.py`):
+  - `SysAdminDoc/Hushfacebook`: `v0.20.0` → `v0.29.0` (FB `591`)
+  - `mich111discord/MightyMichs-Patches`: `v1.21.0` → `v1.24.0`
+  - `Dev4Mod/WaEnhancer`: `v1.7.0` → `1.7.1-63808526` (`2.26.49.93`)
+- **Libre 3 watch:** left as-is on `main`; Logan plans to move it private if taken further.
