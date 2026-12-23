@@ -59,12 +59,18 @@ val viewOnceUnlockPatch = bytecodePatch(
         classDefForEach { c -> if (iface.type in c.interfaces.map { it.toString() }) implementors += c }
         if (implementors.isEmpty()) fail("nothing implements ${iface.type}")
 
+        val setter = iface.methods.singleOrNull {
+            it.returnType == "V" && it.parameterTypes.map { p -> p.toString() } == listOf("I")
+        } ?: fail("${iface.type} has no single (I)V setter method")
+
         var patched = 0
         for (impl in implementors) {
             if (!extendsClass(impl.type, fMessage.type)) continue
             val mutable = mutableClassDefBy(impl)
             for (method in mutable.methods) {
-                if (method.returnType != "V" || method.parameterTypes.map { it.toString() } != listOf("I")) continue
+                if (method.name != setter.name || method.returnType != "V" ||
+                    method.parameterTypes.map { it.toString() } != listOf("I")
+                ) continue
                 if (method.implementation == null || AccessFlags.STATIC.isSet(method.accessFlags)) continue
                 method.requireWaLocals(PATCH, 2)
                 method.addInstructionsWithLabels(
@@ -85,6 +91,6 @@ val viewOnceUnlockPatch = bytecodePatch(
                 patched++
             }
         }
-        if (patched == 0) fail("no (I)V view-once setter on FMessage classes implementing ${iface.type}")
+        if (patched == 0) fail("no ${setter.name}(I)V view-once setter on FMessage classes implementing ${iface.type}")
     }
 }

@@ -37,12 +37,7 @@ val disableTelemetryPatch = bytecodePatch(
     execute {
         val logger = Logger.getLogger("DisableTelemetry")
         val clazz = classDefByOrNull(FALCO_LOGGER)
-
-        if (clazz == null) {
-            // Keep soft success for older builds where the class may be absent.
-            logger.warning("Usage data: $FALCO_LOGGER not found; patch is a no-op.")
-            return@execute
-        }
+            ?: throw PatchException("Usage data: $FALCO_LOGGER not found.")
 
         var hits = 0
         val mutable = mutableClassDefBy(clazz)
@@ -56,12 +51,8 @@ val disableTelemetryPatch = bytecodePatch(
             ) {
                 continue
             }
-            try {
-                method.addInstructions(0, "return-void")
-                hits++
-            } catch (_: Exception) {
-                // Ignore individual method failures; keep the session alive.
-            }
+            method.addInstructions(0, "return-void")
+            hits++
         }
 
         if (hits == 0) {

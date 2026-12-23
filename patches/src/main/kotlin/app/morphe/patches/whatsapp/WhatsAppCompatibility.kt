@@ -14,7 +14,13 @@ object WhatsAppCompatibility {
     val WHATSAPP = Compatibility(
         name = "WhatsApp",
         packageName = "com.whatsapp",
-        apkFileType = ApkFileType.APK,
+        apkFileType = ApkFileType.APKM,
+        signatures = setOf(
+            // WhatsApp LLC v3.1 rotated signer (Android 13+).
+            "fb920d381bee1b2093f27dc8f13d994da629dc91887d0529b35c9a2dc4f4a6c2",
+            // WhatsApp Inc. v3.0 signer (Android 7 to 12L).
+            "3987d043d10aefaf5a8710b3671418fe57e0e19b653c9df82558feb5ffce5d44",
+        ),
         targets = listOf(
             AppTarget(version = "2.26.48.72"),
             AppTarget(version = "2.26.47.82"),
