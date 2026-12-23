@@ -5,7 +5,7 @@
 # Commands added: morphe-build [repo dir], morphe-cli <args>.
 # Keep the versions below in step with flyboy-patches' gradle/libs.versions.toml and settings.gradle.kts.
 set -euo pipefail
-PLUGIN=2.1.2 PATCHER=2.8.2 LIBRARY=2.3.3 QUACKJS=0.1.4
+PLUGIN=2.3.1 PATCHER=2.9.0 LIBRARY=2.5.0-dev.2 QUACKJS=0.2.0
 DESKTOP=2.8.0 DESKTOP_PATCHER=2.9.1
 CMDTOOLS=17093898
 

@@ -1,0 +1,40 @@
+name: Upstream drift watch
+
+on:
+  schedule:
+    - cron: '23 15 * * 1'  # Mondays, 15:23 UTC
+  workflow_dispatch:
+
+concurrency:
+  group: upstream-watch
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Compare UPSTREAM_SYNC.md pins
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Check upstream repos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/check_upstreams.py --out /tmp/upstream-report.md
+
+      - name: Update tracking issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -e
+          TITLE="Upstream drift watch"
+          NUM=$(gh issue list -R "$REPO" --state open --search "in:title \"$TITLE\"" --json number --jq '.[0].number // empty')
+          if [ -n "$NUM" ]; then
+            gh issue edit "$NUM" -R "$REPO" --body-file /tmp/upstream-report.md
+          else
+            gh issue create -R "$REPO" --title "$TITLE" --body-file /tmp/upstream-report.md
+          fi

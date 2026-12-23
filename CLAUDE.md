@@ -13,6 +13,11 @@ flyboy-byte. Target phone: Pixel 9.
   app's docs before touching its patches, and update them when you change something.
 
 - **Cloud build tooling:** `tools/cloud/morphe-setup.sh` (needs open network access).
+- **Pipeline tools:** `tools/apk_xray.py` (pre-patch APK inspector, risk/D8/anchor scan),
+  `tools/smoke_test.sh` (post-install ADB ART verify + crash/push/integrity scan),
+  `tools/check_repo.py` (metadata + setup-script drift + patch lint),
+  `tools/check_upstreams.py` (checks `docs/UPSTREAM_SYNC.md` pins; run weekly by
+  `upstream-watch.yml`).
 - **Libre 3 watch work:** start at `docs/LIBRE3_RESUME.md`.
 
 ## Rules that bite
