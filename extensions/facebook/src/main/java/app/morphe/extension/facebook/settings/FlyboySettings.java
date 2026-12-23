@@ -45,6 +45,12 @@ public final class FlyboySettings {
             + "erotic, stripper, topless, busty";
     /** Stop Facebook's own update prompts, which a patched app can't follow. */
     public static final String STOP_UPDATES = "stop_updates";
+    /** Hide listings with made-up stand-in prices ($1, $123, $1234, $1111, $999999). */
+    public static final String HIDE_FAKE_PRICES = "hide_fake_prices";
+    /** Hide free ($0) listings unless the search explicitly asks for free. */
+    public static final String HIDE_FREE_LISTINGS = "hide_free_listings";
+    /** Comma or newline separated seller IDs (digits) to hide from Marketplace. */
+    public static final String BLOCKED_SELLERS = "blocked_sellers";
     /** Don't tell others you're typing. */
     public static final String HIDE_TYPING = "hide_typing";
     /** Don't tell people you read their chat messages. */

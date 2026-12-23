@@ -219,7 +219,7 @@ public final class FlyboyEntry {
     }
 
     /** Shown under the title. Changes with the bundle's version in gradle.properties. */
-    private static final String VERSION = "2.26.0";
+    private static final String VERSION = "2.27.0";
     private static final int ACCENT = 0xFF1877F2;
 
     private static void show(Activity activity) {
@@ -247,6 +247,13 @@ public final class FlyboyEntry {
                             + "Whole words only, so a word never matches the middle of another.",
                     FlyboySettings.HIDE_TITLES, true));
             column.addView(wordList(activity));
+            column.addView(row(activity, "Hide made-up prices",
+                    "Drops listings priced $1, $123, $1,234, $1,111, or $999,999 as placeholders.",
+                    FlyboySettings.HIDE_FAKE_PRICES, true));
+            column.addView(row(activity, "Hide free listings",
+                    "Drops $0 listings unless your search explicitly asks for free.",
+                    FlyboySettings.HIDE_FREE_LISTINGS, false));
+            column.addView(sellerList(activity));
 
             column.addView(section(activity, "Notifications"));
             column.addView(row(activity, "Quiet notifications",
@@ -390,6 +397,42 @@ public final class FlyboyEntry {
         reset.setPadding(0, (int) (8 * density), 0, (int) (4 * density));
         reset.setOnClickListener(v -> words.setText(FlyboySettings.DEFAULT_TITLE_WORDS));
         box.addView(reset);
+        return box;
+    }
+
+    /** Editable list of blocked Marketplace seller IDs (numeric profile IDs), saved as typed. */
+    private static View sellerList(Context context) {
+        float density = context.getResources().getDisplayMetrics().density;
+        LinearLayout box = new LinearLayout(context);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setPadding(0, (int) (6 * density), 0, (int) (6 * density));
+
+        TextView label = new TextView(context);
+        label.setText("Blocked seller IDs");
+        label.setTextSize(15);
+        box.addView(label);
+
+        TextView hint = new TextView(context);
+        hint.setText("Comma-separated numeric Facebook seller IDs to hide from Marketplace.");
+        hint.setTextSize(12);
+        hint.setAlpha(0.65f);
+        box.addView(hint);
+
+        EditText sellers = new EditText(context);
+        sellers.setText(FlyboySettings.getString(FlyboySettings.BLOCKED_SELLERS, ""));
+        sellers.setHint("e.g. 100001234567890, 61550123456789");
+        sellers.setTextSize(14);
+        sellers.setMinLines(1);
+        sellers.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE
+                | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
+        sellers.addTextChangedListener(new TextWatcher() {
+            @Override public void beforeTextChanged(CharSequence s, int start, int count, int after) { }
+            @Override public void onTextChanged(CharSequence s, int start, int before, int count) { }
+            @Override public void afterTextChanged(Editable s) {
+                FlyboySettings.setString(FlyboySettings.BLOCKED_SELLERS, s.toString());
+            }
+        });
+        box.addView(sellers);
         return box;
     }
 }

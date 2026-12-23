@@ -15,6 +15,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.WeakHashMap;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.regex.Pattern;
 
 /**
  * Hardcoded, patch-time productivity and anti-slop filters for Instagram.
@@ -24,6 +25,14 @@ import java.util.concurrent.ConcurrentHashMap;
 public final class ProductivityFilter {
     private static final String REELS_TAB = "CLIPS";
     private static final String HOME_TAB = "FEED";
+    private static final String FOLLOWING_FEED = "FOLLOWING";
+    private static final String FOR_YOU_FEED = "BLENDED_FOR_YOU";
+
+    private static final Pattern BLOCKED_WORDS_PATTERN = Pattern.compile(
+            "\\b(sexy|nude|naked|lingerie|thong|porn|hentai|ecchi|oppai|nsfw|escort|fetish|bdsm|"
+                    + "dildo|vibrator|sex\\s+toy|sex\\s+doll|adult\\s+toy|onlyfans|erotic|stripper|topless|busty)\\b",
+            Pattern.CASE_INSENSITIVE
+    );
 
     private static final Set<String> SLOP_FEED_UNITS = Collections.unmodifiableSet(new HashSet<>(Arrays.asList(
             // Reels carousels & immersive units
@@ -127,5 +136,47 @@ public final class ProductivityFilter {
     public static int hideExploreLoadMore(Object state, int show) {
         if (show == 0 || state == null || !EXPLORE_STATES.containsKey(state)) return show;
         return 0;
+    }
+
+    /** Defaults Home's saved feed selection to Following when unset or set to For You. */
+    public static String defaultFollowingFeed(String saved) {
+        try {
+            if (saved == null || saved.isEmpty() || FOR_YOU_FEED.equals(saved) || "FOR_YOU".equals(saved)) {
+                return FOLLOWING_FEED;
+            }
+            return saved;
+        } catch (Throwable ignored) {
+            return saved;
+        }
+    }
+
+    /** Removes For You options from Home's feed picker list in place so Following stays selected. */
+    public static void limitFeedPicker(List<?> items) {
+        if (items == null || items.size() <= 1) return;
+        try {
+            List<Object> drop = new ArrayList<>();
+            for (Object item : items) {
+                if (item == null) continue;
+                String label = item.toString();
+                if (label.contains(FOR_YOU_FEED) || "FOR_YOU".equals(label)) {
+                    drop.add(item);
+                }
+            }
+            if (!drop.isEmpty() && drop.size() < items.size()) {
+                items.removeAll(drop);
+            }
+        } catch (Throwable ignored) {
+            // Fail open: keep Instagram's original picker list.
+        }
+    }
+
+    /** Returns true when a caption or text contains a blocked adult/slop term as a whole word. */
+    public static boolean isBlockedText(String text) {
+        if (text == null || text.isEmpty()) return false;
+        try {
+            return BLOCKED_WORDS_PATTERN.matcher(text).find();
+        } catch (Throwable ignored) {
+            return false;
+        }
     }
 }

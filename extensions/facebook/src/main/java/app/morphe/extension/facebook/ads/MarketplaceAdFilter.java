@@ -115,7 +115,9 @@ public final class MarketplaceAdFilter {
                 + "\nFeed requests told to skip ads: " + FeedFilterCounters.count(SKIPPED)
                 + "\nAds removed from results: " + FeedFilterCounters.count(MarketplaceSearchAds.REMOVED)
                 + "\nVideo ads not drawn: " + FeedFilterCounters.count(NOT_DRAWN)
-                + "\nListings hidden by your words: " + FeedFilterCounters.count(MarketplaceSearchSyntax.REMOVED);
+                + "\nListings hidden by your words: " + FeedFilterCounters.count(MarketplaceSearchSyntax.REMOVED)
+                + "\nListings hidden by fake/free price: " + FeedFilterCounters.count(MarketplacePrices.REMOVED_PRICES)
+                + "\nListings hidden by blocked seller: " + FeedFilterCounters.count(MarketplaceSellers.REMOVED_SELLERS);
     }
 
     /**
@@ -131,6 +133,17 @@ public final class MarketplaceAdFilter {
             if (query == null) return body;
             FeedFilterCounters.removed(ROUTE, 1, SEEN);
             boolean on = FlyboySettings.get(FlyboySettings.HIDE_SPONSORED, true);
+            if (searchQuery(trackingName(data)) != null) {
+                int[] vars = variablesParameter(body);
+                if (vars != null) {
+                    Decoded decoded = Decoded.of(body, vars[0], vars[1]);
+                    if (decoded != null) {
+                        MarketplacePrices.searched(
+                                new String(decoded.bytes, 0, decoded.length, java.nio.charset.StandardCharsets.UTF_8),
+                                true);
+                    }
+                }
+            }
             String heldBack = heldBack(query);
             if (heldBack != null) {
                 if (!on) return body;
@@ -236,8 +249,11 @@ public final class MarketplaceAdFilter {
         boolean search = searchQuery(RELAY + query) != null;
         boolean ads = FlyboySettings.get(search ? FlyboySettings.HIDE_SEARCH_ADS : FlyboySettings.HIDE_SPONSORED, true);
         MarketplaceSearchSyntax.Filter titles = MarketplaceSearchSyntax.active();
-        if (!ads && titles == null) return null;
-        return new MarketplaceSearchAds.Answer(query, ads, titles);
+        boolean hideFakePrices = FlyboySettings.get(FlyboySettings.HIDE_FAKE_PRICES, true);
+        boolean hideFreeListings = FlyboySettings.get(FlyboySettings.HIDE_FREE_LISTINGS, false);
+        java.util.Set<String> blockedSellers = MarketplaceSellers.blockedIds();
+        if (!ads && titles == null && !hideFakePrices && !hideFreeListings && blockedSellers.isEmpty()) return null;
+        return new MarketplaceSearchAds.Answer(query, ads, titles, hideFakePrices, hideFreeListings, blockedSellers);
     }
 
     /**

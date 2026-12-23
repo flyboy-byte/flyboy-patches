@@ -111,29 +111,59 @@ final class MarketplaceSearchAds {
         private final boolean ads;
         /** The advanced search's title rules for this answer, or null. */
         @Nullable private final MarketplaceSearchSyntax.Filter filter;
+        /** Whether to drop stand-in fake prices ($1, $123, $1234, $1111, $999999). */
+        private final boolean hideFakePrices;
+        /** Whether to drop free ($0) listings unless the search asks for free. */
+        private final boolean hideFreeListings;
+        /** Blocked numeric seller IDs. */
+        private final java.util.Set<String> blockedSellers;
 
         Answer(String query, boolean reading) {
-            this(query, reading, null);
+            this(query, reading, null, false, false, java.util.Collections.emptySet());
         }
 
         Answer(String query, boolean ads, @Nullable MarketplaceSearchSyntax.Filter filter) {
+            this(query, ads, filter, false, false, java.util.Collections.emptySet());
+        }
+
+        Answer(
+                String query,
+                boolean ads,
+                @Nullable MarketplaceSearchSyntax.Filter filter,
+                boolean hideFakePrices,
+                boolean hideFreeListings,
+                java.util.Set<String> blockedSellers
+        ) {
             this.query = query;
             this.ads = ads;
             this.filter = filter;
-            this.reading = ads || filter != null;
+            this.hideFakePrices = hideFakePrices;
+            this.hideFreeListings = hideFreeListings;
+            this.blockedSellers = blockedSellers;
+            this.reading = ads || filter != null || hideFakePrices || hideFreeListings || !blockedSellers.isEmpty();
             if (!reading) log(query + " answer went on unread, the switch is off.");
             else if (filter != null) log(query + " answer: titles filtered by " + filter.describe() + (ads ? "" : ", ads left in") + ".");
         }
 
         /**
-         * Why [result] leaves its list: it's an ad and ads come out, or its title breaks a rule of
-         * the advanced search. Null when it stays.
+         * Why [result] leaves its list: it's an ad and ads come out, its seller is blocked,
+         * its price is fake/free, or its title breaks a rule. Null when it stays.
          */
         @Nullable
         private String why(String s, Value result) {
             if (ads) {
                 String ad = adReason(s, result);
                 if (ad != null) return ad;
+            }
+            if (!blockedSellers.isEmpty() && MarketplaceSellers.by(blockedSellers, s, result)) {
+                return MarketplaceSellers.BLOCKED_REASON;
+            }
+            if (hideFakePrices || (hideFreeListings && !MarketplacePrices.freeAsked())) {
+                MarketplacePrices.Kind kind = MarketplacePrices.kind(s, result);
+                if (hideFakePrices && kind == MarketplacePrices.Kind.STAND_IN) return MarketplacePrices.FAKE_REASON;
+                if (hideFreeListings && !MarketplacePrices.freeAsked() && kind == MarketplacePrices.Kind.FREE) {
+                    return MarketplacePrices.FREE_REASON;
+                }
             }
             if (filter == null) return null;
             String title = MarketplaceSearchSyntax.title(s, result);
@@ -143,7 +173,12 @@ final class MarketplaceSearchAds {
 
         /** What the counter says [why] took a result out for. */
         private String counted(String why) {
-            return why.startsWith(MarketplaceSearchSyntax.RULE) ? MarketplaceSearchSyntax.REMOVED : REMOVED;
+            if (why.startsWith(MarketplaceSearchSyntax.RULE)) return MarketplaceSearchSyntax.REMOVED;
+            if (MarketplaceSellers.BLOCKED_REASON.equals(why)) return MarketplaceSellers.REMOVED_SELLERS;
+            if (MarketplacePrices.FAKE_REASON.equals(why) || MarketplacePrices.FREE_REASON.equals(why)) {
+                return MarketplacePrices.REMOVED_PRICES;
+            }
+            return REMOVED;
         }
 
         /**
@@ -368,6 +403,8 @@ final class MarketplaceSearchAds {
                 int seen = 0;
                 int took = 0;
                 int titles = 0;
+                int prices = 0;
+                int sellers = 0;
                 for (int i = 0; i < value.items.size(); i++) {
                     Value item = value.items.get(i);
                     if (item.kind != '{') continue;
@@ -376,7 +413,10 @@ final class MarketplaceSearchAds {
                     if (why == null) continue;
                     item.remove();
                     if (list != null) list.add(i);
-                    if (REMOVED.equals(counted(why))) took++;
+                    String bucket = counted(why);
+                    if (REMOVED.equals(bucket)) took++;
+                    else if (MarketplacePrices.REMOVED_PRICES.equals(bucket)) prices++;
+                    else if (MarketplaceSellers.REMOVED_SELLERS.equals(bucket)) sellers++;
                     else titles++;
                     part.took(why);
                 }
@@ -384,6 +424,8 @@ final class MarketplaceSearchAds {
                 FeedFilterCounters.sawList(ROUTE, seen);
                 FeedFilterCounters.removed(ROUTE, took, REMOVED);
                 if (titles > 0) FeedFilterCounters.removed(ROUTE, titles, MarketplaceSearchSyntax.REMOVED);
+                if (prices > 0) FeedFilterCounters.removed(ROUTE, prices, MarketplacePrices.REMOVED_PRICES);
+                if (sellers > 0) FeedFilterCounters.removed(ROUTE, sellers, MarketplaceSellers.REMOVED_SELLERS);
             }
             for (int i = 0; i < value.items.size(); i++) {
                 Value item = value.items.get(i);
