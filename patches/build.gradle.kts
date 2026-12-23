@@ -202,6 +202,22 @@ tasks {
         }
     }
 
+    register<JavaExec>("validateWhatsAppClone") {
+        description = "Applies Clone WhatsApp + Share multiple photos to a supplied APK and verifies DEX/manifest"
+        group = "verification"
+        dependsOn("compileTestKotlin", ":extensions:whatsapp:syncExtension")
+        classpath = files(sourceSets["main"].output.classesDirs,
+            sourceSets["test"].output.classesDirs, configurations.testRuntimeClasspath,
+            rootProject.file("extensions/whatsapp/build/morphe"))
+        mainClass.set("app.morphe.patches.whatsapp.CloneWhatsAppApkBuildKt")
+        maxHeapSize = "4g"
+        doFirst {
+            val apk = providers.gradleProperty("whatsappApk").orNull
+                ?: throw GradleException("validateWhatsAppClone requires -PwhatsappApk=/absolute/path/base.apk")
+            setArgs(listOf(apk))
+        }
+    }
+
     register<JavaExec>("validateWhatsAppShare") {
         description = "Applies Share multiple photos to a supplied WhatsApp APK and verifies its DEX"
         group = "verification"
