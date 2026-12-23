@@ -6,7 +6,13 @@ package app.morphe.extension.newx;
 
 import java.net.URL;
 import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
+import java.util.Set;
 
 /**
  * Hardcoded, patch-time productivity filters for X (NewX) — same philosophy as YouTube Remove Shorts.
@@ -17,6 +23,8 @@ public final class ProductivityFilter {
     private static final String FOR_YOU = "ForYou";
     private static final String DISCOVER_MORE_ENTRY_ID = "tweetdetailrelatedtweets";
     private static final String VIDEOS_FOR_YOU_PREFIX = "video-carousel-";
+    private static final Set<String> HIDDEN_NAV_TABS = Collections.unmodifiableSet(
+            new HashSet<>(Arrays.asList("GROK", "SPACES", "COMMUNITIES")));
 
     private ProductivityFilter() {
     }
@@ -130,6 +138,7 @@ public final class ProductivityFilter {
         String text = item.toString();
         if (text.startsWith("UrtTimelineRtbImageAd(")) return true;
         if (hasNonNullField(text, "promotedMetadata=")) return true;
+        if (text.contains("hasAiGeneratedDisclosure=true")) return true;
         if (text.startsWith("UrtTimelineModule(")) {
             if (text.contains("entryId=" + DISCOVER_MORE_ENTRY_ID)) return true;
             if (text.contains("entryId=" + VIDEOS_FOR_YOU_PREFIX)) return true;
@@ -137,6 +146,30 @@ public final class ProductivityFilter {
             if (text.contains("component=suggest_who_to_follow")) return true;
         }
         return false;
+    }
+
+    /**
+     * Removes distraction navigation tabs (Grok, Spaces, Communities) from NewX's tab map
+     * while preserving insertion order and keeping at least one tab.
+     */
+    public static Map<Object, Object> filterNavTabs(Map<Object, Object> tabData) {
+        if (tabData == null || tabData.size() <= 1) return tabData;
+        try {
+            Map<Object, Object> filtered = new LinkedHashMap<>(tabData.size());
+            boolean changed = false;
+            for (Map.Entry<Object, Object> entry : tabData.entrySet()) {
+                Object key = entry.getKey();
+                if (key != null && HIDDEN_NAV_TABS.contains(key.toString())) {
+                    changed = true;
+                    continue;
+                }
+                filtered.put(key, entry.getValue());
+            }
+            if (!changed || filtered.isEmpty()) return tabData;
+            return filtered;
+        } catch (Throwable ignored) {
+            return tabData;
+        }
     }
 
     private static boolean hasNonNullField(String text, String label) {
