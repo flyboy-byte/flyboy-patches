@@ -101,3 +101,12 @@ See [references/morphe-basics.md](references/morphe-basics.md) for how a patch i
 Read `CLAUDE.md` and `docs/PROCESS.md` at the repo root first: they cover that fork's release
 rules (every push to `main` publishes a release), branch names, version bumps and per-app decision
 docs. The catalog there is also on the `catalog` branch (`git fetch origin catalog`).
+
+Helpful local tools in that repo (see [references/patterns.md](references/patterns.md) for
+hard-won lessons):
+- `python3 tools/apk_xray.py <base.apk> [--search <term>] [--check-d8]` — inspect stack,
+  re-sign/push risks (PairIP, Play Integrity, Firebase/FCM), anchor hits, and stock-DEX D8 health
+  before writing a patch.
+- `python3 tools/check_repo.py` — fast checks for `patches-bundle.json`, `morphe-setup.sh` drift,
+  and high-register `invoke-static` mistakes.
+- `python3 tools/check_upstreams.py` — compare `docs/UPSTREAM_SYNC.md` pins against GitHub.
