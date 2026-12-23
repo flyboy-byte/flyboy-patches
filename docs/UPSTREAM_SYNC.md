@@ -10,7 +10,9 @@ upstream work later.
 
 | App | Source | Pinned at | Local notes |
 |---|---|---|---|
-| Whole repo, YouTube, YouTube Music, Reddit, shared code, build | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) (GPL-3.0 + NOTICE terms) | `38d767448` (v2.6.0, 2026-12-14); first imported at `6cad6cf` (v2.4.0) as commit `dda7a1e` on 2026-12-01, synced to v2.5.0 on 2026-12-11 and to v2.6.0 on 2026-12-21 | [UPSTREAM_README.md](UPSTREAM_README.md) is upstream's patch list |
+| Whole repo, YouTube, YouTube Music, Reddit, shared code, build | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) (GPL-3.0 + NOTICE terms) | `49148694a` (v2.7.0, 2026-12-22); imported at `6cad6cf` (v2.4.0) on 2026-12-01, synced to v2.5.0 (12-11), v2.6.0 (12-21), v2.7.0 (12-23) | [UPSTREAM_README.md](UPSTREAM_README.md) is upstream's patch list |
+| Instagram (459.0.0.47.68) | [SysAdminDoc/HushGram](https://github.com/SysAdminDoc/HushGram) (GPL-3.0) | `b7498a4` (v0.0.26, 2026-12-15) | [INSTAGRAM_PROVENANCE.md](INSTAGRAM_PROVENANCE.md), [INSTAGRAM_RESEARCH.md](INSTAGRAM_RESEARCH.md) |
+| X / NewX (12.45.1–12.48.1) | [crimera/piko](https://github.com/crimera/piko) (GPL-3.0) | `969c49f` (2026-12-23) | [X_PROVENANCE.md](X_PROVENANCE.md), [X_RESEARCH.md](X_RESEARCH.md) |
 | YouTube: Remove Shorts | written here | n/a | `patches/.../youtube/custom/removeshorts/`; hide-Shorts options default on; upstream's "Open Shorts in regular player" and "Skip live Shorts" patches removed; decisions in [YOUTUBE_DECISIONS.md](YOUTUBE_DECISIONS.md) |
 | Gboard: Typing capture (local) | written here (no upstream) | n/a | `patches/.../gboard/capture/`, `extensions/gboard/`; design notes in flyboy-byte/tokalot `tools/gboard-capture-mod/`; README section |
 | Facebook: Marketplace only (585.0.0.47.54) | [SysAdminDoc/Hushfacebook](https://github.com/SysAdminDoc/Hushfacebook) (GPL-3.0) | `0451ad4` (v0.20.0, 2026-11-01) | [FACEBOOK_PROVENANCE.md](FACEBOOK_PROVENANCE.md), file by file |
@@ -19,9 +21,9 @@ upstream work later.
 | Pixel Camera: 11.1 gallery gate, Looks, Quick Access, Creator Suite, Portrait, Photo saving, clone | [matteomorganti/pixel10pro-camera-patches](https://github.com/matteomorganti/pixel10pro-camera-patches) (GPL-3.0), originally [Akshayykadam/Pixel-Camera](https://github.com/Akshayykadam/Pixel-Camera) | `7c1dbf8` (v0.1.0, 2026-11-25) | [PIXELCAMERA.md](PIXELCAMERA.md) |
 | WhatsApp anchors | [Dev4Mod/WaEnhancer](https://github.com/Dev4Mod/WaEnhancer) (GPL-3.0) | `88f9e7d` (v1.7.0, 2026-12-09) | `patches/.../whatsapp/WaAnchors.kt` header |
 
-Build versions at the time of writing: `morphe-patcher` 2.9.0 and `morphe-patches-library` 2.5.0-dev.2
+Build versions at the time of writing: `morphe-patcher` 2.9.0 and `morphe-patches-library` 2.5.0-dev.3
 (`gradle/libs.versions.toml`, now published under `io.github.morpheapp`), Gradle plugin
-`software.morphe.patches` 2.3.1 (`settings.gradle.kts`), bundle version 2.22.0 (`gradle.properties`).
+`software.morphe.patches` 2.3.1 (`settings.gradle.kts`), bundle version 2.23.0 (`gradle.properties`).
 
 When you sync, update the "Pinned at" column here and the commit in the relevant file header or
 provenance doc, in the same PR.
@@ -35,10 +37,10 @@ histories. Port upstream's *changes since our base* instead:
 git remote add morphe https://github.com/MorpheApp/morphe-patches
 git fetch morphe --tags
 # What changed upstream since our base:
-git diff --stat 38d767448 <new-upstream-tag>
+git diff --stat 49148694a <new-upstream-tag>
 # Apply those changes as a 3-way patch onto a new branch:
 git checkout -b claude/morphe-sync-<tag> origin/main
-git diff 38d767448 <new-upstream-tag> -- . ':!.github' ':!README.md' ':!patches-bundle.json' ':!patches-list.json' ':!gradle.properties' ':!CHANGELOG.md' ':!docs' ':!*.DS_Store' | git apply -3
+git diff 49148694a <new-upstream-tag> -- . ':!.github' ':!README.md' ':!patches-bundle.json' ':!patches-list.json' ':!gradle.properties' ':!CHANGELOG.md' ':!docs' ':!*.DS_Store' | git apply -3
 ```
 
 Notes from the v2.5.0 sync: the diff touched ~1650 files; `git apply` aborts on a file both sides deleted (`interaction/shorts/SkipLiveShortsPatch.kt`) and on `.DS_Store`, so exclude those paths. Only two files conflicted, `Settings.java` and `HideShortsComponentsPatch.kt`; re-take upstream's version and reapply the Shorts edits described in YOUTUBE_DECISIONS.md. On v2.6.0 (~1940 files) only `HideShortsComponentsPatch.kt` conflicted: upstream added a toggle to the Shorts feed category that the fork removes.

@@ -59,6 +59,8 @@ What has actually been checked on a phone, versus what only builds:
 | ✅ | **Facebook** | **Marketplace only** for 585.0.0.47.54: Marketplace, notifications and profile tabs | Marketplace, login and chat work. Ad and notification hiding is untested. [Resume](docs/FACEBOOK_RESUME.md) |
 | 🚧 | **Pixel Camera** | **Use third-party gallery** (thumbnail opens Ente or any default gallery), **Add Me without the EdgeTPU**, Pixel 11 Camera Looks, Quick Access, Creator Suite | Verified upstream on other Pixels; not yet on this Pixel 9. [Details](docs/PIXELCAMERA.md) |
 | 🚧 | **WhatsApp** | 10 patches: typing, last seen, view once, Meta AI and more | Never tested. All off by default. [Research](docs/WHATSAPP_RESEARCH.md) |
+| 🚧 | **Instagram** | 3 experimental patches for 459.0.0.47.68: Hide ads, Hide Meta AI, Disable Reels scrolling | Untested. All off by default. [Provenance](docs/INSTAGRAM_PROVENANCE.md) |
+| 🚧 | **X (NewX)** | 3 experimental patches for 12.45.1–12.48.1: Hide premium upsell, Disable video scrolling, Hide Spaces bar | Untested. All off by default. [Provenance](docs/X_PROVENANCE.md) |
 | ✅ | **YouTube Music, Reddit** | Morphe's own patches, unchanged | As upstream. [Upstream list](docs/UPSTREAM_README.md) |
 
 > [!WARNING]

@@ -59,6 +59,11 @@ Morphe Manager; the repo is built by GitHub Actions.
   is left out with the rest of the feed category (it can't matter when Shorts never open).
 - Not yet tested on a phone. Check that Shorts are still blocked.
 
+## Status (2026-12-23): v2.7.0 sync
+- Synced to upstream `v2.7.0` (2026-12-22). Newest YouTube target is 21.50.524; 21.35.448 and 21.49.128 remain listed.
+- Only `HideShortsComponentsPatch.kt` conflicted (`morphe_hide_shorts_where` dialog removed as before).
+- Not yet tested on a phone.
+
 ## Open items
 - When patching, select Flyboy patches only (see [PROCESS.md](PROCESS.md), section 4).
 - Decide on additional YouTube additions beyond Shorts (none yet).
