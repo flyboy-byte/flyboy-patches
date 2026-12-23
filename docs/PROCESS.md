@@ -94,3 +94,4 @@ imported on its own (see its README).
 | 2026-12-23 | Merged WhatsApp `Share multiple photos` (`2.26.49.97`, recommended target + real signing certs + `APKM` type) and hardened WhatsApp patches. Version 2.24.0. |
 | 2026-12-23 | Added `Clone WhatsApp` patch (`com.whatsapp.morphe`, rewrites manifest + hardcoded `com.whatsapp` Intent/ComponentName/provider/permission strings). Version 2.25.0. |
 | 2026-12-23 | Fixed `Clone WhatsApp` `SecurePendingIntent` crash in `RegisterPhone` (and `MediaProvider` authority) by rewriting the `APPLICATION_ID` getter (`LX/00X;->A00`). Version 2.25.1. |
+| 2026-12-23 | Pixel 9 test of `v2.25.1` (`Clone WhatsApp` + `Share multiple photos`) reached SMS verification; server rejected re-signed clone (*"Something is wrong with your version of WhatsApp"*). Logged full state in `WHATSAPP_RESUME.md`. |
