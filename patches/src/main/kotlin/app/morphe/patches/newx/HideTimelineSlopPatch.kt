@@ -51,13 +51,7 @@ private object ImmutableListConverterFingerprint : Fingerprint(
     },
 )
 
-@Suppress("unused")
-val newXHideTimelineSlopPatch = bytecodePatch(
-    name = "NewX: Hide ads and timeline slop",
-    description = "Removes promoted posts/ads, Who to follow, Discover more, and Videos for you " +
-        "carousels from NewX timelines.",
-    default = false,
-) {
+internal val newXTimelineHookPatch = bytecodePatch {
     extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
 
@@ -91,7 +85,7 @@ val newXHideTimelineSlopPatch = bytecodePatch(
             }
             if (fallbacks.size == 1) m else null
         }.singleOrNull()
-            ?: throw PatchException("NewX: Hide ads and timeline slop: expected 1 immutable-list converter")
+            ?: throw PatchException("NewX timeline hook: expected 1 immutable-list converter")
 
         val filterClass = mutableClassDefBy(PRODUCTIVITY_FILTER)
         val stub = filterClass.methods.single { it.name == "toImmutableList" && it.parameterTypes.size == 1 }
@@ -108,7 +102,7 @@ val newXHideTimelineSlopPatch = bytecodePatch(
         val successMatches = NewXTimelineSuccessFingerprint.matchAllOrNull().orEmpty()
         val success = successMatches.singleOrNull()
             ?: throw PatchException(
-                "NewX: Hide ads and timeline slop: expected 1 timeline Success constructor, found ${successMatches.size}",
+                "NewX timeline hook: expected 1 timeline Success constructor, found ${successMatches.size}",
             )
         val method = success.method
         val itemsReg = method.paramStartRegister() + 2
@@ -117,6 +111,32 @@ val newXHideTimelineSlopPatch = bytecodePatch(
             """
                 invoke-static/range { v$itemsReg .. v$itemsReg }, $FILTER_TIMELINE
                 move-result-object v$itemsReg
+            """,
+        )
+    }
+}
+
+@Suppress("unused")
+val newXHideTimelineSlopPatch = bytecodePatch(
+    name = "NewX: Hide ads and timeline slop",
+    description = "Removes promoted posts/ads, Who to follow, Discover more, Videos for you " +
+        "carousels, and AI-disclosed posts from NewX timelines.",
+    default = false,
+) {
+    extendWith("extensions/newx.mpe")
+    compatibleWith(NewXCompatibility.NEW_X)
+    dependsOn(newXTimelineHookPatch)
+
+    execute {
+        val filterClass = mutableClassDefBy(PRODUCTIVITY_FILTER)
+        val flagMethod = filterClass.methods.single {
+            it.name == "hideSlopEnabled" && it.parameterTypes.isEmpty()
+        }
+        flagMethod.addInstructions(
+            0,
+            """
+                const/4 v0, 0x1
+                return v0
             """,
         )
     }
