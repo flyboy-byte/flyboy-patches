@@ -12,8 +12,8 @@
 
 <p align="center">
   <a href="https://github.com/flyboy-byte/flyboy-patches/releases/latest"><img src="https://img.shields.io/github/v/release/flyboy-byte/flyboy-patches?label=bundle" alt="Latest bundle release"></a>
-  <img src="https://img.shields.io/badge/size-~17%20MB%20EN-1793d1" alt="Bundle size about 17 MB English-only">
-  <img src="https://img.shields.io/badge/apps-11-34a853" alt="11 apps">
+  <img src="https://img.shields.io/badge/mode-Morphe%20companion-1793d1" alt="Companion bundle for official Morphe Patches">
+  <img src="https://img.shields.io/badge/apps-9-34a853" alt="9 apps">
   <img src="https://img.shields.io/badge/tested%20on-Pixel%209-34a853" alt="Tested on Pixel 9">
   <img src="https://img.shields.io/badge/license-GPLv3-informational" alt="GPLv3">
 </p>
@@ -38,9 +38,10 @@ In **Morphe Manager → Sources → +**, paste:
 https://github.com/flyboy-byte/flyboy-patches
 ```
 
-> [!IMPORTANT]
-> **Select Flyboy Patches only.** It already includes every upstream Morphe patch — enabling
-> official Morphe too fails with `File already exists: MORPHE_BRANDING.TXT`.
+> [!TIP]
+> **Stacks cleanly alongside official Morphe Patches!**
+> Enable **Morphe Patches** for YouTube / YT Music / Reddit updates, **plus Flyboy Patches** for
+> standalone YouTube `Remove Shorts` and all custom apps below — zero `MORPHE_BRANDING.TXT` collisions.
 
 ---
 
@@ -50,17 +51,17 @@ What has actually been checked on a phone, versus what merely builds:
 
 | | App | Short summary | Status |
 |---|---|---|---|
-| ✅ | **YouTube** | Remove Shorts everywhere; Shorts links open in the normal player | Works on Pixel 9 (`21.35.448`). [Decisions](docs/YOUTUBE_DECISIONS.md) |
+| ✅ | **YouTube** | Standalone `Remove Shorts` (blocks Shorts playback) + `Hide Shorts shortcut & widget` — stacks cleanly with official Morphe | Works alongside official Morphe. [Decisions](docs/YOUTUBE_DECISIONS.md) |
 | ✅ | **Gboard** | Local-only typing stats on device (no letters stored) | Works on Pixel 9 (GrapheneOS). Off by default. [Details](#gboard-typing-capture) |
 | ✅ | **Facebook** | Marketplace only — strips Feed, Reels, Watch, fake prices, ads & blocked sellers | Works on `585`; `589`/`591` & newer filters added. [Resume](docs/FACEBOOK_RESUME.md) |
-| ✅ | **Reddit** | Morphe's patches with anti-slop defaults (no For You, AI Answers, or NSFW slop) | Configurable in-app. [Upstream list](docs/UPSTREAM_README.md) |
-| ✅ | **YouTube Music** | Upstream Morphe patches, unchanged | As upstream. [Upstream list](docs/UPSTREAM_README.md) |
 | 🚧 | **Pixel Camera** | Opens Ente / third-party gallery, Add Me without EdgeTPU, Pixel 11 Looks | Upstream-verified. [Details](docs/PIXELCAMERA.md) |
 | 🚧 | **WhatsApp** | Share multiple photos, Clone app, privacy & Meta AI toggles | Share helper checked pre-login; SMS rejected on clone. [Resume](docs/WHATSAPP_RESUME.md) |
 | 🚧 | **Instagram** | Start on Following, hide Reels tab/scrolling/Explore/Threads/AI & ads | `459.0.0.47.68`, off by default. [Provenance](docs/INSTAGRAM_PROVENANCE.md) |
-| 🚧 | **X (NewX)** | Hide For You, Grok/Spaces/Communities, ads & AI-disclosed posts, clean links | `12.45.1–12.48.1`, off by default. [Provenance](docs/X_PROVENANCE.md) |
+| 🚧 | **X (NewX)** | Live **Flyboy X Settings** menu — Grok (visible by default), Spaces, Communities, For You, ads, keywords, canonical URLs | `12.45.1–12.48.1`, off by default. [Provenance](docs/X_PROVENANCE.md) |
 | 🚧 | **Snapchat** | Chat-only — drops Discover, Spotlight, Map, Games & My AI; keeps friend stories in Chat | `14.37.0.56`, APKM required, off by default. |
 | 🚧 | **Pinterest** | Removes sponsored & AI-labeled Pins; kills AppsFlyer, Google Engage, trackers, ad views & tracking params | `14.39.0–14.47.0`, off by default. |
+
+<sub>For **Reddit** anti-slop setup on official Morphe, enable: keyword filter regex, hide For You tab, hide Communities shelf, hide Answers preview, hide Ask button, hide "People also search for", and disable home auto-refresh.</sub>
 
 > [!WARNING]
 > Modified **WhatsApp** and **Snapchat** clients can get your account banned. Only test them on a
