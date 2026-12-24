@@ -155,6 +155,10 @@ private fun method(methods: Iterable<Method>?, reference: MethodReference): Meth
 internal fun MutableMethod.handTheTextOver(handOff: TextHandOff, tracking: FieldReference) {
     val at = handOff.landed + 1
     val name = freeLocalsAt(PATCH, at, 1).single()
+    val regs = if (handOff.whole) listOf(handOff.text, name) else listOf(handOff.text, name, handOff.state)
+    if (regs.any { it > 15 }) {
+        throw PatchException("$PATCH: $definingClass->$name keeps response hand-off registers past v15: $regs")
+    }
     val call = if (handOff.whole) {
         "invoke-static { v${handOff.text}, v$name }, $RESPONSE_WHOLE"
     } else {
