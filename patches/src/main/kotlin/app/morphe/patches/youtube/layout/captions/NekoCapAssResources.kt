@@ -26,16 +26,24 @@ internal fun copyNekoCapAssResources(): Boolean {
         path.split('/').getOrNull(1)
     } intersect SUPPORTED_ABIS
 
+    var copied = false
     abis.forEach { abi ->
-        LIBRARIES.forEach { library ->
+        // Skip ABIs intentionally omitted from the bundle (e.g. arm64-only Flyboy builds).
+        val streams = LIBRARIES.map { library ->
             val path = "lib/$abi/$library"
+            path to inputStreamFromBundledResource(BUNDLE, path)
+        }
+        if (streams.any { it.second == null }) {
+            streams.forEach { it.second?.close() }
+            return@forEach
+        }
+        streams.forEach { (path, input) ->
             val file = resourceFile(path, copy = false)
             file.parentFile.mkdirs()
-            checkNotNull(inputStreamFromBundledResource(BUNDLE, path)) { "Missing $BUNDLE/$path" }.use { input ->
-                file.outputStream().use(input::copyTo)
-            }
+            input!!.use { file.outputStream().use(it::copyTo) }
         }
+        copied = true
     }
 
-    return abis.isNotEmpty()
+    return copied
 }
