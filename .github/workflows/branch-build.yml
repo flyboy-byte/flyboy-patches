@@ -61,6 +61,10 @@ jobs:
             extensions/newx/src/main/java/app/morphe/extension/newx/ProductivityFilter.java \
             extensions/newx/src/test/java/app/morphe/extension/newx/ProductivityFilterTest.java
           java -cp "/tmp/t/out-x:/tmp/t/lib/*" org.junit.runner.JUnitCore app.morphe.extension.newx.ProductivityFilterTest
+          javac -cp "/tmp/t/lib/*" -d /tmp/t/out-pin \
+            extensions/pinterest/src/main/java/app/morphe/extension/pinterest/UrlStripper.java \
+            extensions/pinterest/src/test/java/app/morphe/extension/pinterest/UrlStripperTest.java
+          java -cp "/tmp/t/out-pin:/tmp/t/lib/*" org.junit.runner.JUnitCore app.morphe.extension.pinterest.UrlStripperTest
 
       - name: Upload bundle
         uses: actions/upload-artifact@v4

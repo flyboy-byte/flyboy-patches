@@ -120,8 +120,7 @@ private object NewXHomeNavUpsellEnabledFingerprint : Fingerprint(
 @Suppress("unused")
 val newXHidePremiumUpsellPatch = bytecodePatch(
     name = "NewX: Hide premium upsell",
-    description = "Hides the Premium upsell chip from the NewX home top bar. " +
-        "Experimental and untested on device.",
+    description = "Hides the Premium upsell chip from the NewX home top bar.",
     default = false,
 ) {
     compatibleWith(NewXCompatibility.NEW_X)

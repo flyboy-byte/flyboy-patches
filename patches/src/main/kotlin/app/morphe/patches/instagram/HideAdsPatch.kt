@@ -16,8 +16,7 @@ private val AD_INJECTOR_STRINGS = listOf("cross_surface_duplicate_ad", "Is ad po
 @Suppress("unused")
 val hideInstagramAdsPatch = bytecodePatch(
     name = "Hide ads (feed injector)",
-    description = "Stops Instagram's feed ad injector from inserting sponsored items. " +
-        "Experimental and untested on device.",
+    description = "Stops Instagram's feed ad injector from inserting sponsored items.",
     default = false,
 ) {
     compatibleWith(InstagramCompatibility.INSTAGRAM)

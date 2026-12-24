@@ -124,8 +124,7 @@ private fun Method.hasHomeTabRouteCreation(): Boolean {
 @Suppress("unused")
 val newXHideForYouTabPatch = bytecodePatch(
     name = "NewX: Hide For You tab",
-    description = "Removes the algorithmic For You tab from NewX so Home stays on Following. " +
-        "Experimental and untested on device.",
+    description = "Removes the algorithmic For You tab from NewX so Home stays on Following.",
     default = false,
 ) {
     extendWith("extensions/newx.mpe")

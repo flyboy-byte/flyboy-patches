@@ -53,7 +53,7 @@ private fun List<Instruction>.branchTargetAt(index: Int): Int {
 val hideInstagramExploreGridPatch = bytecodePatch(
     name = "Hide the Explore grid",
     description = "Empties the algorithmic grid on Instagram's Search tab while keeping Search, " +
-        "recent searches, and results working. Experimental and untested on device.",
+        "recent searches, and results working.",
     default = false,
 ) {
     extendWith("extensions/instagram.mpe")

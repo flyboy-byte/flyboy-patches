@@ -47,7 +47,7 @@ private object FeedItemParserFingerprint : Fingerprint(
 val hideInstagramFeedSlopPatch = bytecodePatch(
     name = "Hide Reels and suggested slop in feed",
     description = "Removes Reels carousels, suggested posts/accounts, Threads units, surveys, " +
-        "story netego, and shopping rows from Home. Experimental and untested on device.",
+        "story netego, and shopping rows from Home.",
     default = false,
 ) {
     extendWith("extensions/instagram.mpe")

@@ -38,8 +38,7 @@ private object ShareAttributionUrlBuilderFingerprint : Fingerprint(
 @Suppress("unused")
 val newXRemoveShareTrackingPatch = bytecodePatch(
     name = "NewX: Remove share tracking parameters",
-    description = "Strips s= and a= attribution parameters from shared X URLs. " +
-        "Experimental and untested on device.",
+    description = "Strips s= and a= attribution parameters from shared X URLs.",
     default = false,
 ) {
     extendWith("extensions/newx.mpe")

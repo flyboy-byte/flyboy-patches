@@ -23,8 +23,7 @@ private const val LIST_ADD = "Ljava/util/List;->add(Ljava/lang/Object;)Z"
 @Suppress("unused")
 val hideInstagramThreadsBannerPatch = bytecodePatch(
     name = "Hide the Threads banner",
-    description = "Removes the Threads chip shown under Instagram profile bios. " +
-        "Experimental and untested on device.",
+    description = "Removes the Threads chip shown under Instagram profile bios.",
     default = false,
 ) {
     compatibleWith(InstagramCompatibility.INSTAGRAM)

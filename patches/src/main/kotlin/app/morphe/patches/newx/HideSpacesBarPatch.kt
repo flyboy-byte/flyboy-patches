@@ -33,8 +33,7 @@ private object SpacesBarRefreshFingerprint : Fingerprint(
 @Suppress("unused")
 val newXHideSpacesBarPatch = bytecodePatch(
     name = "NewX: Hide Spaces bar",
-    description = "Clears the Spaces bar above NewX timelines and skips refreshing it. " +
-        "Experimental and untested on device.",
+    description = "Clears the Spaces bar above NewX timelines and skips refreshing it.",
     default = false,
 ) {
     compatibleWith(NewXCompatibility.NEW_X)

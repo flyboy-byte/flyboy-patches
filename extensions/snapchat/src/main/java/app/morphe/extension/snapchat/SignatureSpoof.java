@@ -36,7 +36,9 @@ public final class SignatureSpoof {
                 @Override
                 public PackageInfo createFromParcel(Parcel source) {
                     PackageInfo info = originalCreator.createFromParcel(source);
-                    if (PACKAGE_NAME.equals(info.packageName)) {
+                    if (info.packageName != null
+                            && (PACKAGE_NAME.equals(info.packageName)
+                            || info.packageName.startsWith(PACKAGE_NAME + "."))) {
                         replace(info.signatures, original);
                         if (info.signingInfo != null) {
                             replace(info.signingInfo.getApkContentsSigners(), original);
