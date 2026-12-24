@@ -18,7 +18,7 @@ flyboy-byte. Target phone: Pixel 9.
   `tools/check_repo.py` (metadata + setup-script drift + patch lint),
   `tools/check_upstreams.py` (checks `docs/UPSTREAM_SYNC.md` pins; run weekly by
   `upstream-watch.yml`).
-- **Libre 3 watch work:** start at `docs/LIBRE3_RESUME.md`.
+- **Libre 3 watch work:** moved to private repo `flyboy-byte/extraction` (`docs/LIBRE3_RESUME.md`, `tools/libre3-watch/`).
 
 ## Rules that bite
 - Every push to `main` builds and publishes a GitHub release (`build.yml`). Work on a
