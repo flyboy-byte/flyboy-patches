@@ -16,8 +16,8 @@ indicates work on sharing multiple selected photos outside WhatsApp. Logan confi
 this patch on 2026-12-22. The first implementation handles ordinary downloaded photos; support
 for other message types has not been requested.
 
-The most recent committed Libre 3 work is a separate task. Its handoff is
-[LIBRE3_RESUME.md](LIBRE3_RESUME.md).
+Libre 3 watch work moved to the private repo `flyboy-byte/extraction`
+(`docs/LIBRE3_RESUME.md`, `tools/libre3-watch/`).
 
 ## Local inputs (not tracked)
 
@@ -287,4 +287,4 @@ git).
   - `SysAdminDoc/Hushfacebook`: `v0.20.0` → `v0.29.0` (FB `591`)
   - `mich111discord/MightyMichs-Patches`: `v1.21.0` → `v1.24.0`
   - `Dev4Mod/WaEnhancer`: `v1.7.0` → `1.7.1-63808526` (`2.26.49.93`)
-- **Libre 3 watch:** left as-is on `main`; Logan plans to move it private if taken further.
+- **Libre 3 watch:** moved to private repo `flyboy-byte/extraction` (2026-12-24).
