@@ -47,7 +47,7 @@ public final class FlyboyXEntry {
     static final String EXTRA_OPEN_SETTINGS = "app.morphe.extension.newx.FLYBOY_SETTINGS";
     private static final String SHORTCUT_ID = "flyboy_x_settings";
     private static final String TAG = "morphe: FlyboyXEntry";
-    private static final String VERSION = "3.2.0";
+    private static final String VERSION = "3.2.1";
     private static final int ACCENT = 0xFF1D9BF0;
     private static final long SHOW_DELAY_MS = 600;
     private static final long SCAN_DELAY_MS = 400;

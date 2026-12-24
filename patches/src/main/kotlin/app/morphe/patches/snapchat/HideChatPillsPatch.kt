@@ -4,12 +4,8 @@
 package app.morphe.patches.snapchat
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
-import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
-import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod.Companion.toMutable
-import com.android.tools.smali.dexlib2.AccessFlags
-import com.android.tools.smali.dexlib2.immutable.ImmutableMethod
-import com.android.tools.smali.dexlib2.immutable.ImmutableMethodImplementation
-import com.android.tools.smali.dexlib2.immutable.ImmutableMethodParameter
+import app.morphe.patcher.patch.PatchException
+import app.morphe.util.superclassChain
 
 private const val MAIN_ACTIVITY = "Lcom/snap/mushroom/MainActivity;"
 private const val BUNDLE = "Landroid/os/Bundle;"
@@ -23,38 +19,20 @@ val hideChatShortcutPillsPatch = snapBytecodePatch(
     extendWith("extensions/snapchat.mpe")
 
     execute {
-        val activity = mutableClassDefBy(MAIN_ACTIVITY)
-        val existing = activity.methods.singleOrNull {
-            it.name == "onCreate" &&
-                it.parameterTypes.map(CharSequence::toString) == listOf(BUNDLE) &&
-                it.returnType == "V" &&
-                it.implementation != null
-        }
-        if (existing != null) {
-            existing.addInstruction(
-                0,
-                "invoke-static/range { p0 .. p0 }, $UI_CHAT_PILLS->watch(Landroid/app/Activity;)V",
-            )
-        } else {
-            val override = ImmutableMethod(
-                MAIN_ACTIVITY,
-                "onCreate",
-                listOf(ImmutableMethodParameter(BUNDLE, null, null)),
-                "V",
-                AccessFlags.PROTECTED.value,
-                null,
-                null,
-                ImmutableMethodImplementation(2, emptyList(), null, null),
-            ).toMutable()
-            override.addInstructions(
-                0,
-                """
-                    invoke-super {p0, p1}, ${activity.superclass}->onCreate($BUNDLE)V
-                    invoke-static {p0}, $UI_CHAT_PILLS->watch(Landroid/app/Activity;)V
-                    return-void
-                """,
-            )
-            activity.methods.add(override)
-        }
+        val declaring = superclassChain(MAIN_ACTIVITY)
+            .mapNotNull { mutableClassDefByOrNull(it) }
+            .firstNotNullOfOrNull { cls ->
+                cls.methods.singleOrNull {
+                    it.name == "onCreate" &&
+                        it.parameterTypes.map(CharSequence::toString) == listOf(BUNDLE) &&
+                        it.returnType == "V" &&
+                        it.implementation != null
+                }
+            } ?: throw PatchException("Hide My AI & Games chat pills: no onCreate(Bundle) on $MAIN_ACTIVITY chain")
+
+        declaring.addInstruction(
+            0,
+            "invoke-static/range { p0 .. p0 }, $UI_CHAT_PILLS->watch(Landroid/app/Activity;)V",
+        )
     }
 }
