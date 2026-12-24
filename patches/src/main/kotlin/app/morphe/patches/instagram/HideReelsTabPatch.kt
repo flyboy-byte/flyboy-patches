@@ -47,7 +47,7 @@ private fun Method.sameSignature(other: MethodReference): Boolean =
 val hideInstagramReelsTabPatch = bytecodePatch(
     name = "Hide the Reels tab",
     description = "Removes the Reels tab from Instagram's bottom bar and redirects Reels tab opens " +
-        "to Home. Experimental and untested on device.",
+        "to Home.",
     default = false,
 ) {
     extendWith("extensions/instagram.mpe")

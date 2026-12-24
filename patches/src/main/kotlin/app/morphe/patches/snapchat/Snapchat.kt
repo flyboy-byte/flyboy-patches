@@ -18,7 +18,7 @@ import org.w3c.dom.Element
 import org.w3c.dom.Node
 
 internal const val SNAPCHAT_BAN_WARNING =
-    "Experimental and untested on device. Snapchat bans modified apps — use a test account only."
+    "Snapchat bans modified apps — use a test account."
 
 val SNAPCHAT = Compatibility(
     name = "Snapchat",

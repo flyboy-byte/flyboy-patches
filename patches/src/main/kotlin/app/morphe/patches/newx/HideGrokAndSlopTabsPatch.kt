@@ -56,8 +56,7 @@ private object NewXTabDataFingerprint : Fingerprint(
 @Suppress("unused")
 val hideGrokAndSlopTabsPatch = bytecodePatch(
     name = "Hide Grok, Spaces, and Communities tabs",
-    description = "Removes the Grok, Spaces, and Communities tabs from X's navigation bar. " +
-        "Experimental and untested on device.",
+    description = "Removes the Grok, Spaces, and Communities tabs from X's navigation bar.",
     default = false,
 ) {
     extendWith("extensions/newx.mpe")

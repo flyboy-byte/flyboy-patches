@@ -23,7 +23,7 @@ private val META_AI_SEARCH_FLAGS_459 = listOf(
 val hideInstagramMetaAiPatch = bytecodePatch(
     name = "Hide Meta AI",
     description = "Forces Instagram's Meta AI search, inbox bar/ring, and Home top-bar flags off " +
-        "for 459.0.0.47.68. Experimental and untested on device.",
+        "for 459.0.0.47.68.",
     default = false,
 ) {
     compatibleWith(InstagramCompatibility.INSTAGRAM)

@@ -23,7 +23,7 @@ private const val PAGER_VIEW_LOOKUP = "ClipsViewPagerImpl_getViewAtIndex"
 val disableReelsScrollingPatch = bytecodePatch(
     name = "Disable Reels scrolling",
     description = "Turns off swipe-to-next on Instagram's Reels ViewPager2 so you stay on the " +
-        "reel you opened. Experimental and untested on device.",
+        "reel you opened.",
     default = false,
 ) {
     compatibleWith(InstagramCompatibility.INSTAGRAM)

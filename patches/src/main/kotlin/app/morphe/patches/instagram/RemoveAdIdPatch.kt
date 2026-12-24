@@ -40,8 +40,7 @@ private val removeInstagramAdPermissionsPatch = resourcePatch {
 @Suppress("unused")
 val removeInstagramAdIdPatch = bytecodePatch(
     name = "Remove the advertising ID",
-    description = "Stops Instagram from reading your phone's advertising ID or reporting ad attribution. " +
-        "Experimental and untested on device.",
+    description = "Stops Instagram from reading your phone's advertising ID or reporting ad attribution.",
     default = false,
 ) {
     dependsOn(removeInstagramAdPermissionsPatch)

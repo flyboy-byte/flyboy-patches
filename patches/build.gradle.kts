@@ -116,6 +116,8 @@ tasks {
         exclude("addresources/values-*/*/strings.xml")
         // Flyboy Patches is English-only: omit non-English translation JSONs (~6 MB smaller bundle).
         exclude("addresources-json/**")
+        // Pixel 9 is arm64-v8a: omit unused subtitle ABIs (~1.5 MB smaller bundle).
+        exclude("nekocap-ass/lib/x86_64/**", "nekocap-ass/lib/armeabi-v7a/**")
     }
 
     test {
@@ -275,7 +277,8 @@ val libassResources = tasks.register<Sync>("libassResources") {
     val archives = libassJni
     from({ archives.map { zipTree(it) } })
     include("jni/*/*.so")
-    exclude("jni/x86/**")
+    // Pixel 9 is arm64-v8a; drop unused x86 / x86_64 / armeabi-v7a subtitle libraries (~1.5 MB saved).
+    exclude("jni/x86/**", "jni/x86_64/**", "jni/armeabi-v7a/**")
     eachFile { path = "nekocap-ass/lib/${path.removePrefix("jni/")}" }
     includeEmptyDirs = false
     into(layout.buildDirectory.dir("generated/libass-jni"))

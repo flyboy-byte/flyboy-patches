@@ -55,7 +55,7 @@ private object ImmutableListConverterFingerprint : Fingerprint(
 val newXHideTimelineSlopPatch = bytecodePatch(
     name = "NewX: Hide ads and timeline slop",
     description = "Removes promoted posts/ads, Who to follow, Discover more, and Videos for you " +
-        "carousels from NewX timelines. Experimental and untested on device.",
+        "carousels from NewX timelines.",
     default = false,
 ) {
     extendWith("extensions/newx.mpe")

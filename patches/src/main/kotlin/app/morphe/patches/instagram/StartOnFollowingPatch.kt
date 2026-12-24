@@ -37,7 +37,7 @@ private const val LIMIT_PICKER =
 val startInstagramOnFollowingPatch = bytecodePatch(
     name = "Start Home on Following",
     description = "Defaults Instagram's Home feed to Following instead of algorithmic For You " +
-        "and removes For You from the feed picker. Experimental and untested on device.",
+        "and removes For You from the feed picker.",
     default = false,
 ) {
     extendWith("extensions/instagram.mpe")

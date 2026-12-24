@@ -58,8 +58,7 @@ private object VerticalPager17Fingerprint : Fingerprint(
 @Suppress("unused")
 val newXDisableVideoScrollingPatch = bytecodePatch(
     name = "NewX: Disable video player scrolling",
-    description = "Turns off vertical swipe-to-next in the NewX video player. " +
-        "Experimental and untested on device.",
+    description = "Turns off vertical swipe-to-next in the NewX video player.",
     default = false,
 ) {
     compatibleWith(NewXCompatibility.NEW_X)
