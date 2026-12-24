@@ -2,7 +2,7 @@
 
 The playbook for working on Flyboy Patches: how we took a published patch set and made our own, and
 how to keep it updated. Per-app details live in the other `docs/` files; this file links them.
-Last updated: 2026-12-21.
+Last updated: 2026-12-23.
 
 ## 1. Taking a published patch set and making it ours (done once, 2026-12-01)
 1. **Copy the whole upstream repo.** We cloned
@@ -102,3 +102,10 @@ imported on its own (see its README).
 | 2026-12-23 | Excluded non-English `addresources-json/**` from `patches/build.gradle.kts` `processResources` (English default `addresources/values/` kept intact; ~6 MB smaller `.mpp` download). Version 2.28.1. |
 | 2026-12-23 | Added standalone **Pinterest** privacy & ad-blocking suite from `browzomje/browzomje-patches` (`1f8e480`, `14.39.0–14.47.0`, `extensions/pinterest.mpe`, offline link stripper, `UrlStripperTest` in CI, all off by default): Disable AppsFlyer, Google Engage (manifest + worker), third-party trackers (AdMob, Bugsnag, Firebase, Privacy Sandbox, `AD_ID`), Neutralize ad ID, Hide ad views, Sanitize shared & copied links. Trimmed `libass-jni` ABIs to `arm64-v8a` only (Pixel 9; ~1.5 MB smaller). Version 2.29.0. |
 | 2026-12-23 | Added **Pinterest** `Hide sponsored and AI-labeled Pins` feed filter (`PinDetector.java` using version-proof Gson `@SerializedName` reflection, keeping viewer-owned Pins; `PinDetectorTest` added to CI). Audited `Hushfacebook` (`f8bd341`) and `HushGram` (`ca71fd0`) HEAD commits — all commits past `v0.29.0`/`v0.0.26` were Reels/Stories/Chat-reels/report changes with zero Marketplace/Home deltas needed. Version 2.30.0. |
+
+## Current position (end of 2026-12-23 session)
+- **Live release:** `Flyboy Patches v2.30.0` (`patches-2.30.0.mpp`, **17.38 MB**, English-only, `arm64-v8a` `libass.so`). Penguin icon live in `patches-bundle.png` and README.
+- **Apps covered (11):** YouTube, Gboard, Facebook Marketplace, Reddit (anti-slop defaults), YouTube Music, Pixel Camera, WhatsApp, Instagram (9 patches), X/NewX (7 patches), Snapchat (10 Chat-only patches, clone sig fix), Pinterest (7 patches incl. sponsored/AI Pin feed filter).
+- **CI unit tests (`branch-build.yml`):** Gboard (`CaptureGuardTest`, `WordTrackerTest`), Instagram (`ProductivityFilterTest`), X (`ProductivityFilterTest`), Pinterest (`UrlStripperTest`, `PinDetectorTest`).
+- **Queued for Pixel 9 testing:** Facebook `589`/`591` + price/seller filters; Instagram `Start Home on Following` + anti-slop; X `Hide Grok/Spaces/Communities` + AI-disclosed filter; Snapchat Chat-only (test account only, `APKM`); Pinterest privacy + sponsored/AI Pin filter.
+- **Parked / preferences:** Instagram caption-word hook needs a clean `459` APK (`caption` moved into a holder object in 458+); Libre 3 and Gboard untouched; no further bundle size-shrinking focus; avoid noisy "untested on device" labels in patch descriptions.

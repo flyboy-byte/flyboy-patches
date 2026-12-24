@@ -25,7 +25,7 @@ upstream work later.
 
 Build versions at the time of writing: `morphe-patcher` 2.9.0 and `morphe-patches-library` 2.5.0-dev.3
 (`gradle/libs.versions.toml`, now published under `io.github.morpheapp`), Gradle plugin
-`software.morphe.patches` 2.3.1 (`settings.gradle.kts`), bundle version 2.26.0 (`gradle.properties`).
+`software.morphe.patches` 2.3.1 (`settings.gradle.kts`), bundle version 2.30.0 (`gradle.properties`).
 
 When you sync, update the "Pinned at" column here and the commit in the relevant file header or
 provenance doc, in the same PR.
