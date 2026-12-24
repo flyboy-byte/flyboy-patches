@@ -49,6 +49,19 @@ jobs:
             $D/main/java/$P/CaptureGuard.java $D/main/java/$P/CaptureLog.java $D/main/java/$P/CaptureStats.java $D/main/java/$P/CaptureDiag.java $D/main/java/$P/WordTracker.java $D/main/java/$P/CommonWords.java $D/test/java/$P/CaptureGuardTest.java $D/test/java/$P/WordTrackerTest.java
           java -cp "/tmp/t/out:/tmp/t/lib/*" org.junit.runner.JUnitCore app.morphe.extension.gboard.capture.CaptureGuardTest app.morphe.extension.gboard.capture.WordTrackerTest
 
+      - name: Instagram & X productivity filter unit tests
+        timeout-minutes: 5
+        run: |
+          set -e
+          javac -cp "/tmp/t/lib/*" -d /tmp/t/out-ig \
+            extensions/instagram/src/main/java/app/morphe/extension/instagram/ProductivityFilter.java \
+            extensions/instagram/src/test/java/app/morphe/extension/instagram/ProductivityFilterTest.java
+          java -cp "/tmp/t/out-ig:/tmp/t/lib/*" org.junit.runner.JUnitCore app.morphe.extension.instagram.ProductivityFilterTest
+          javac -cp "/tmp/t/lib/*" -d /tmp/t/out-x \
+            extensions/newx/src/main/java/app/morphe/extension/newx/ProductivityFilter.java \
+            extensions/newx/src/test/java/app/morphe/extension/newx/ProductivityFilterTest.java
+          java -cp "/tmp/t/out-x:/tmp/t/lib/*" org.junit.runner.JUnitCore app.morphe.extension.newx.ProductivityFilterTest
+
       - name: Upload bundle
         uses: actions/upload-artifact@v4
         with:

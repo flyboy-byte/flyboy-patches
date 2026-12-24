@@ -152,8 +152,9 @@ val startInstagramOnFollowingPatch = bytecodePatch(
                 listReg = (code[freeze] as FiveRegisterInstruction).registerC
             }
         }
-        if (pickerType != null) {
-            mutableClassDefBy(pickerType!!).methods.single {
+        val targetPickerType = pickerType
+        if (targetPickerType != null) {
+            mutableClassDefBy(targetPickerType).methods.single {
                 it.name == pickerName && it.parameterTypes.map(CharSequence::toString) == pickerParams
             }.addInstructionsAtControlFlowLabel(
                 freezeAt,
