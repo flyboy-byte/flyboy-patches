@@ -1,41 +1,106 @@
 /*
  * Flyboy Patches - standalone productivity helpers for X (NewX).
  * Adapted from crimera/piko (GPL-3.0, commit 969c49f) without settings UI or piko-library.
+ * Pure Java (no android.* imports) so unit tests run directly with javac + JUnit.
  */
 package app.morphe.extension.newx;
 
 import java.net.URL;
 import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Collections;
-import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
-import java.util.Set;
 
 /**
- * Hardcoded, patch-time productivity filters for X (NewX) — same philosophy as YouTube Remove Shorts.
+ * Runtime-configurable productivity filters for X (NewX), wired to FlyboyXSettings on app start.
  * Every method fails open: unexpected input or any error leaves X's original value untouched.
  */
 @SuppressWarnings("unused")
 public final class ProductivityFilter {
+    @FunctionalInterface
+    public interface BoolProvider {
+        boolean get(String key, boolean fallback);
+    }
+
+    @FunctionalInterface
+    public interface StringProvider {
+        String get(String key, String fallback);
+    }
+
     private static final String FOR_YOU = "ForYou";
     private static final String DISCOVER_MORE_ENTRY_ID = "tweetdetailrelatedtweets";
     private static final String VIDEOS_FOR_YOU_PREFIX = "video-carousel-";
     private static final String URL_ENTITY_PREFIX = "UrlEntity(";
-    private static final Set<String> HIDDEN_NAV_TABS = Collections.unmodifiableSet(
-            new HashSet<>(Arrays.asList("GROK", "SPACES", "COMMUNITIES")));
+
+    private static volatile BoolProvider boolProvider;
+    private static volatile StringProvider stringProvider;
+    private static volatile String cachedKeywordsRaw;
     private static volatile String[] cachedKeywords;
 
     private ProductivityFilter() {
     }
 
+    /** Connects FlyboyXSettings once per process (no android.* dependency here). */
+    public static void setConfigSource(BoolProvider bools, StringProvider strings) {
+        boolProvider = bools;
+        stringProvider = strings;
+        invalidateKeywordsCache();
+    }
+
+    public static void invalidateKeywordsCache() {
+        cachedKeywordsRaw = null;
+        cachedKeywords = null;
+    }
+
+    private static boolean boolSetting(String key, boolean fallback) {
+        BoolProvider p = boolProvider;
+        if (p == null) return fallback;
+        try {
+            return p.get(key, fallback);
+        } catch (Throwable ignored) {
+            return fallback;
+        }
+    }
+
+    private static String stringSetting(String key, String fallback) {
+        StringProvider p = stringProvider;
+        if (p == null) return fallback;
+        try {
+            return p.get(key, fallback);
+        } catch (Throwable ignored) {
+            return fallback;
+        }
+    }
+
+    // Patch-time installation stubs (flipped to return true by each corresponding patch).
+    public static boolean installedNavTabs() { return false; }
+    public static boolean installedGrokDrawer() { return false; }
+    public static boolean installedForYou() { return false; }
+    public static boolean installedNewPostsPill() { return false; }
+    public static boolean installedSpacesBar() { return false; }
+    public static boolean installedCanonicalUrls() { return false; }
+    public static boolean installedShareTracking() { return false; }
+    public static boolean installedPremiumUpsell() { return false; }
+    public static boolean installedVideoScroll() { return false; }
+
+    /** Patch-time stub flipped to {@code true} by "NewX: Hide ads and timeline slop". */
+    public static boolean hideSlopEnabled() { return false; }
+
+    /** Patch-time stub flipped to {@code true} by "NewX: Filter posts by keyword". */
+    public static boolean hideKeywordsEnabled() { return false; }
+
+    /** Patch-time stub returning comma-separated default blocked keywords from the patch option. */
+    public static String blockedKeywordsCsv() { return ""; }
+
+    /** Patch-time stub returning post text for {@code UrtTimelinePost} items, or {@code null}. */
+    public static String getPostText(Object item) { return null; }
+
     /**
-     * Removes the algorithmic "For You" tab from the home tab route array so X stays on Following.
+     * Removes the algorithmic "For You" tab from the home tab route array when enabled.
      */
     public static Object hideForYouTab(Object elements) {
+        if (!boolSetting("hide_for_you_tab", true)) return elements;
         if (!(elements instanceof Object[])) return elements;
         try {
             Object[] items = (Object[]) elements;
@@ -63,10 +128,10 @@ public final class ProductivityFilter {
     }
 
     /**
-     * Strips X's share tracking parameters (s= and a=) from x.com / twitter.com URLs.
+     * Strips X's share tracking parameters (s= and a=) from x.com / twitter.com URLs when enabled.
      */
     public static String stripTrackingParams(String urlString) {
-        if (urlString == null) return null;
+        if (urlString == null || !boolSetting("strip_share_tracking", true)) return urlString;
         try {
             URL url = new URL(urlString);
             String host = url.getHost();
@@ -111,36 +176,28 @@ public final class ProductivityFilter {
         return list;
     }
 
-    /** Patch-time stub flipped to {@code true} by "NewX: Hide ads and timeline slop". */
-    public static boolean hideSlopEnabled() {
-        return false;
-    }
-
-    /** Patch-time stub flipped to {@code true} by "NewX: Filter posts by keyword". */
-    public static boolean hideKeywordsEnabled() {
-        return false;
-    }
-
-    /** Patch-time stub returning comma-separated blocked keywords from the patch option. */
-    public static String blockedKeywordsCsv() {
-        return "";
-    }
-
-    /** Patch-time stub returning post text for {@code UrtTimelinePost} items, or {@code null}. */
-    public static String getPostText(Object item) {
-        return null;
-    }
-
     /**
      * Filters promoted ads, "Who to follow", "Discover more", "Videos for you", AI-disclosed
-     * posts, and optional patch-time keyword blocks from NewX timelines.
+     * posts, and keyword blocks from NewX timelines according to Flyboy X Settings.
      */
     public static Object filterTimelineItems(Object timelineItems) {
-        boolean hideSlop = hideSlopEnabled();
-        boolean hideKeywords = hideKeywordsEnabled();
-        if (!hideSlop && !hideKeywords) return timelineItems;
-        String[] keywords = hideKeywords ? getBlockedKeywords() : null;
-        return filterTimelineItems(timelineItems, hideSlop, hideKeywords, keywords);
+        boolean slopInstalled = hideSlopEnabled();
+        boolean hideAds = slopInstalled && boolSetting("hide_ads", true);
+        boolean hideWtf = slopInstalled && boolSetting("hide_who_to_follow", true);
+        boolean hideDiscover = slopInstalled && boolSetting("hide_discover_more", true);
+        boolean hideVideos = slopInstalled && boolSetting("hide_videos_for_you", true);
+        boolean hideAi = slopInstalled && boolSetting("hide_ai_disclosed", true);
+
+        boolean kwInstalled = hideKeywordsEnabled();
+        String defaultCsv = kwInstalled ? blockedKeywordsCsv() : "";
+        boolean hideKeywords = kwInstalled && boolSetting("hide_keywords", !defaultCsv.trim().isEmpty());
+        String[] keywords = hideKeywords ? getBlockedKeywords(defaultCsv) : null;
+
+        return filterTimelineItems(
+                timelineItems,
+                hideAds, hideWtf, hideDiscover, hideVideos, hideAi,
+                hideKeywords, keywords
+        );
     }
 
     static Object filterTimelineItems(
@@ -149,8 +206,26 @@ public final class ProductivityFilter {
             boolean hideKeywords,
             String[] keywords
     ) {
-        if ((!hideSlop && (!hideKeywords || keywords == null || keywords.length == 0))
-                || !(timelineItems instanceof List<?>)) {
+        return filterTimelineItems(
+                timelineItems,
+                hideSlop, hideSlop, hideSlop, hideSlop, hideSlop,
+                hideKeywords, keywords
+        );
+    }
+
+    static Object filterTimelineItems(
+            Object timelineItems,
+            boolean hideAds,
+            boolean hideWtf,
+            boolean hideDiscover,
+            boolean hideVideos,
+            boolean hideAi,
+            boolean hideKeywords,
+            String[] keywords
+    ) {
+        boolean anySlop = hideAds || hideWtf || hideDiscover || hideVideos || hideAi;
+        boolean activeKw = hideKeywords && keywords != null && keywords.length > 0;
+        if ((!anySlop && !activeKw) || !(timelineItems instanceof List<?>)) {
             return timelineItems;
         }
         try {
@@ -159,8 +234,8 @@ public final class ProductivityFilter {
             List<Object> kept = new ArrayList<>(items.size());
             boolean changed = false;
             for (Object item : items) {
-                boolean drop = hideSlop && shouldDropTimelineItem(item);
-                if (!drop && hideKeywords && keywords != null && keywords.length > 0) {
+                boolean drop = anySlop && shouldDropTimelineItem(item, hideAds, hideWtf, hideDiscover, hideVideos, hideAi);
+                if (!drop && activeKw) {
                     String text = getPostText(item);
                     if (text != null && matchesBlockedKeyword(text, keywords)) {
                         drop = true;
@@ -179,10 +254,14 @@ public final class ProductivityFilter {
         }
     }
 
-    private static String[] getBlockedKeywords() {
-        String[] cached = cachedKeywords;
-        if (cached != null) return cached;
-        String[] parsed = parseKeywords(blockedKeywordsCsv());
+    private static String[] getBlockedKeywords(String defaultCsv) {
+        String raw = stringSetting("blocked_keywords", defaultCsv);
+        if (raw == null) raw = "";
+        if (raw.equals(cachedKeywordsRaw) && cachedKeywords != null) {
+            return cachedKeywords;
+        }
+        String[] parsed = parseKeywords(raw);
+        cachedKeywordsRaw = raw;
         cachedKeywords = parsed;
         return parsed;
     }
@@ -199,10 +278,6 @@ public final class ProductivityFilter {
         return terms.toArray(new String[0]);
     }
 
-    /**
-     * Case-insensitive match against normalized lowercase terms. Pure word terms match on word
-     * boundaries so e.g. "ai" won't hide "wait"; phrases or symbols match as substrings.
-     */
     static boolean matchesBlockedKeyword(String text, String[] keywords) {
         if (text == null || text.isEmpty() || keywords == null || keywords.length == 0) {
             return false;
@@ -246,10 +321,10 @@ public final class ProductivityFilter {
 
     /**
      * Resolves shortened card {@code t.co} URLs through the contextual post's {@code UrlEntity}
-     * list via Kotlin data-class {@code toString()} output. Fails open and returns {@code cardUrl}.
+     * list via Kotlin data-class {@code toString()} output when canonical URLs are enabled.
      */
     public static String resolveCanonicalCardUrl(Object post, String cardUrl) {
-        if (post == null || cardUrl == null) return cardUrl;
+        if (post == null || cardUrl == null || !boolSetting("canonical_urls", true)) return cardUrl;
         try {
             String canonicalPost = extractFieldValue(post.toString(), "canonicalPost");
             if (canonicalPost == null) return cardUrl;
@@ -318,33 +393,65 @@ public final class ProductivityFilter {
         return i < text.length() && text.charAt(i) == '(' ? i : -1;
     }
 
-    private static boolean shouldDropTimelineItem(Object item) {
+    private static boolean shouldDropTimelineItem(
+            Object item,
+            boolean hideAds,
+            boolean hideWtf,
+            boolean hideDiscover,
+            boolean hideVideos,
+            boolean hideAi
+    ) {
         if (item == null) return false;
         String text = item.toString();
-        if (text.startsWith("UrtTimelineRtbImageAd(")) return true;
-        if (hasNonNullField(text, "promotedMetadata=")) return true;
-        if (text.contains("hasAiGeneratedDisclosure=true")) return true;
+        if (hideAds) {
+            if (text.startsWith("UrtTimelineRtbImageAd(")) return true;
+            if (hasNonNullField(text, "promotedMetadata=")) return true;
+        }
+        if (hideAi && text.contains("hasAiGeneratedDisclosure=true")) return true;
         if (text.startsWith("UrtTimelineModule(")) {
-            if (text.contains("entryId=" + DISCOVER_MORE_ENTRY_ID)) return true;
-            if (text.contains("entryId=" + VIDEOS_FOR_YOU_PREFIX)) return true;
-            if (text.contains("entryId=who-to-follow") || text.contains("entryId=who-to-subscribe")) return true;
-            if (text.contains("component=suggest_who_to_follow")) return true;
+            if (hideDiscover && text.contains("entryId=" + DISCOVER_MORE_ENTRY_ID)) return true;
+            if (hideVideos && text.contains("entryId=" + VIDEOS_FOR_YOU_PREFIX)) return true;
+            if (hideWtf && (text.contains("entryId=who-to-follow")
+                    || text.contains("entryId=who-to-subscribe")
+                    || text.contains("component=suggest_who_to_follow"))) {
+                return true;
+            }
         }
         return false;
     }
 
     /**
-     * Removes distraction navigation tabs (Grok, Spaces, Communities) from NewX's tab map
-     * while preserving insertion order and keeping at least one tab.
+     * Removes navigation tabs (Grok, Spaces, Communities) according to individual toggles.
+     * Grok defaults to visible (false) so Grok bot remains accessible until flipped off.
      */
     public static Map<Object, Object> filterNavTabs(Map<Object, Object> tabData) {
-        if (tabData == null || tabData.size() <= 1) return tabData;
+        return filterNavTabs(
+                tabData,
+                boolSetting("hide_grok_tab", false),
+                boolSetting("hide_spaces_tab", true),
+                boolSetting("hide_communities_tab", true)
+        );
+    }
+
+    static Map<Object, Object> filterNavTabs(
+            Map<Object, Object> tabData,
+            boolean hideGrok,
+            boolean hideSpaces,
+            boolean hideCommunities
+    ) {
+        if (tabData == null || tabData.size() <= 1 || (!hideGrok && !hideSpaces && !hideCommunities)) {
+            return tabData;
+        }
         try {
             Map<Object, Object> filtered = new LinkedHashMap<>(tabData.size());
             boolean changed = false;
             for (Map.Entry<Object, Object> entry : tabData.entrySet()) {
                 Object key = entry.getKey();
-                if (key != null && HIDDEN_NAV_TABS.contains(key.toString())) {
+                String name = key == null ? "" : key.toString();
+                boolean drop = (hideGrok && "GROK".equals(name))
+                        || (hideSpaces && "SPACES".equals(name))
+                        || (hideCommunities && "COMMUNITIES".equals(name));
+                if (drop) {
                     changed = true;
                     continue;
                 }

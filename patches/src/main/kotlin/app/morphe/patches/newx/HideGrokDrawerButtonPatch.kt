@@ -6,7 +6,6 @@
 package app.morphe.patches.newx
 
 import app.morphe.patcher.Fingerprint
-import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.patch.resourcePatch
@@ -69,11 +68,12 @@ private object DrawerGrokButtonFingerprint : Fingerprint(
 @Suppress("unused")
 val newXHideGrokDrawerButtonPatch = bytecodePatch(
     name = "NewX: Hide Grok button in drawer",
-    description = "Hides the Get/Open Grok button in NewX's slide-out profile drawer.",
+    description = "Adds a live toggle in Flyboy X Settings for the Grok button in the slide-out drawer (visible by default).",
     default = false,
 ) {
+    extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
-    dependsOn(grokDrawerStringIdsPatch)
+    dependsOn(grokDrawerStringIdsPatch, newXSettingsMenuPatch)
 
     execute {
         val matches = DrawerGrokButtonFingerprint.matchAllOrNull().orEmpty()
@@ -82,6 +82,10 @@ val newXHideGrokDrawerButtonPatch = bytecodePatch(
             ?: throw PatchException(
                 "NewX: Hide Grok button in drawer: expected 1 Grok drawer button composable, found ${matches.size}",
             )
-        match.method.addInstructions(0, "return-void")
+        match.method.prependReturnVoidIf(
+            "$NEW_X_SETTINGS->shouldHideGrokDrawer()Z",
+            "NewX: Hide Grok button in drawer",
+        )
+        markNewXInstalled("installedGrokDrawer")
     }
 }

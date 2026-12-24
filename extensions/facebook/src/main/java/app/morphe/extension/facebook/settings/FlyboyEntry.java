@@ -219,7 +219,7 @@ public final class FlyboyEntry {
     }
 
     /** Shown under the title. Changes with the bundle's version in gradle.properties. */
-    private static final String VERSION = "2.31.0";
+    private static final String VERSION = "2.32.0";
     private static final int ACCENT = 0xFF1877F2;
 
     private static void show(Activity activity) {

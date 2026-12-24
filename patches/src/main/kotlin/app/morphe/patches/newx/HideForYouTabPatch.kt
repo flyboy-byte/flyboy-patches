@@ -124,13 +124,15 @@ private fun Method.hasHomeTabRouteCreation(): Boolean {
 @Suppress("unused")
 val newXHideForYouTabPatch = bytecodePatch(
     name = "NewX: Hide For You tab",
-    description = "Removes the algorithmic For You tab from NewX so Home stays on Following.",
+    description = "Removes the algorithmic For You tab from NewX so Home stays on Following (toggleable in Flyboy X Settings).",
     default = false,
 ) {
     extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
+    dependsOn(newXSettingsMenuPatch)
 
     execute {
+        markNewXInstalled("installedForYou")
         val matches = HomeTabbedComponentFingerprint.matchAllOrNull().orEmpty()
         val match = matches.singleOrNull()
             ?: throw PatchException(

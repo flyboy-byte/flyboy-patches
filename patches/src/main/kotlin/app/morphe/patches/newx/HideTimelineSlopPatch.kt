@@ -119,25 +119,14 @@ internal val newXTimelineHookPatch = bytecodePatch {
 @Suppress("unused")
 val newXHideTimelineSlopPatch = bytecodePatch(
     name = "NewX: Hide ads and timeline slop",
-    description = "Removes promoted posts/ads, Who to follow, Discover more, Videos for you " +
-        "carousels, and AI-disclosed posts from NewX timelines.",
+    description = "Adds live toggles in Flyboy X Settings for promoted ads, Who to follow, Discover more, Videos for you, and AI-disclosed posts.",
     default = false,
 ) {
     extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
-    dependsOn(newXTimelineHookPatch)
+    dependsOn(newXSettingsMenuPatch, newXTimelineHookPatch)
 
     execute {
-        val filterClass = mutableClassDefBy(PRODUCTIVITY_FILTER)
-        val flagMethod = filterClass.methods.single {
-            it.name == "hideSlopEnabled" && it.parameterTypes.isEmpty()
-        }
-        flagMethod.addInstructions(
-            0,
-            """
-                const/4 v0, 0x1
-                return v0
-            """,
-        )
+        markNewXInstalled("hideSlopEnabled")
     }
 }

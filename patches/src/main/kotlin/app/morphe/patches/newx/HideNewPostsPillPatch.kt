@@ -5,7 +5,6 @@
 package app.morphe.patches.newx
 
 import app.morphe.patcher.Fingerprint
-import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.string
@@ -25,10 +24,12 @@ private object NewXNewPostsPillFingerprint : Fingerprint(
 @Suppress("unused")
 val newXHideNewPostsPillPatch = bytecodePatch(
     name = "NewX: Hide new posts pill",
-    description = "Hides the floating new posts pill in NewX timelines.",
+    description = "Hides the floating new posts pill in NewX timelines (toggleable in Flyboy X Settings).",
     default = false,
 ) {
+    extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
+    dependsOn(newXSettingsMenuPatch)
 
     execute {
         val matches = NewXNewPostsPillFingerprint.matchAllOrNull().orEmpty()
@@ -37,6 +38,10 @@ val newXHideNewPostsPillPatch = bytecodePatch(
             ?: throw PatchException(
                 "NewX: Hide new posts pill: expected 1 new-post pill renderer, found ${matches.size}",
             )
-        match.method.addInstructions(0, "return-void")
+        match.method.prependReturnVoidIf(
+            "$NEW_X_SETTINGS->shouldHideNewPostsPill()Z",
+            "NewX: Hide new posts pill",
+        )
+        markNewXInstalled("installedNewPostsPill")
     }
 }
