@@ -35,12 +35,12 @@ private object TimelinePostModelFingerprint : Fingerprint(
 @Suppress("unused")
 val newXFilterPostsByKeywordPatch = bytecodePatch(
     name = "NewX: Filter posts by keyword",
-    description = "Hides NewX timeline posts matching a comma-separated list of blocked words or phrases.",
+    description = "Adds a live keyword filter toggle and editable word list to Flyboy X Settings (optionally seeded here).",
     default = false,
 ) {
     extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
-    dependsOn(newXTimelineHookPatch)
+    dependsOn(newXSettingsMenuPatch, newXTimelineHookPatch)
 
     val blockedKeywords by stringOption(
         key = "blockedKeywords",

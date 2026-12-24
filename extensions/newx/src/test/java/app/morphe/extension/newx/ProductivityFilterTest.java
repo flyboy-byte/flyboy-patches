@@ -106,10 +106,41 @@ public class ProductivityFilterTest {
         input.put(FakeTab.NOTIFICATIONS, "notif");
         input.put(FakeTab.DM, "dm");
 
-        Map<Object, Object> result = ProductivityFilter.filterNavTabs(input);
+        // Default keeps Grok visible, hides Spaces and Communities.
+        ProductivityFilter.setConfigSource(null, null);
+        Map<Object, Object> defaultResult = ProductivityFilter.filterNavTabs(input);
+        assertEquals(
+                Arrays.asList(FakeTab.HOME, FakeTab.EXPLORE, FakeTab.GROK, FakeTab.NOTIFICATIONS, FakeTab.DM),
+                Arrays.asList(defaultResult.keySet().toArray())
+        );
+
+        // With Grok toggle enabled, hides Grok too.
+        Map<Object, Object> hideAll = ProductivityFilter.filterNavTabs(input, true, true, true);
         assertEquals(
                 Arrays.asList(FakeTab.HOME, FakeTab.EXPLORE, FakeTab.NOTIFICATIONS, FakeTab.DM),
-                Arrays.asList(result.keySet().toArray())
+                Arrays.asList(hideAll.keySet().toArray())
+        );
+    }
+
+    @Test
+    @SuppressWarnings("unchecked")
+    public void filterTimelineItemsTogglesCategoriesIndependently() {
+        List<String> items = Arrays.asList(
+                "UrtTimelinePost(id=1, promotedMetadata=null)",
+                "UrtTimelinePost(id=2, promotedMetadata=Promo(id=99))",
+                "UrtTimelineModule(entryId=who-to-follow-1)",
+                "UrtTimelinePost(id=3, contentDisclosure=ContentDisclosure(hasAiGeneratedDisclosure=true))"
+        );
+        List<String> onlyAds = (List<String>) ProductivityFilter.filterTimelineItems(
+                items, true, false, false, false, false, false, null
+        );
+        assertEquals(
+                Arrays.asList(
+                        "UrtTimelinePost(id=1, promotedMetadata=null)",
+                        "UrtTimelineModule(entryId=who-to-follow-1)",
+                        "UrtTimelinePost(id=3, contentDisclosure=ContentDisclosure(hasAiGeneratedDisclosure=true))"
+                ),
+                onlyAds
         );
     }
 }

@@ -38,13 +38,15 @@ private object ShareAttributionUrlBuilderFingerprint : Fingerprint(
 @Suppress("unused")
 val newXRemoveShareTrackingPatch = bytecodePatch(
     name = "NewX: Remove share tracking parameters",
-    description = "Strips s= and a= attribution parameters from shared X URLs.",
+    description = "Strips s= and a= attribution parameters from shared X URLs (toggleable in Flyboy X Settings).",
     default = false,
 ) {
     extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
+    dependsOn(newXSettingsMenuPatch)
 
     execute {
+        markNewXInstalled("installedShareTracking")
         val matches = ShareAttributionUrlBuilderFingerprint.matchAllOrNull().orEmpty()
         val match = matches.singleOrNull()
             ?: throw PatchException(

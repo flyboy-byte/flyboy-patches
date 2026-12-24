@@ -58,12 +58,15 @@ private object VerticalPager17Fingerprint : Fingerprint(
 @Suppress("unused")
 val newXDisableVideoScrollingPatch = bytecodePatch(
     name = "NewX: Disable video player scrolling",
-    description = "Turns off vertical swipe-to-next in the NewX video player.",
+    description = "Turns off vertical swipe-to-next in the NewX video player (toggleable in Flyboy X Settings).",
     default = false,
 ) {
+    extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
+    dependsOn(newXSettingsMenuPatch)
 
     execute {
+        markNewXInstalled("installedVideoScroll")
         val matches = VerticalPager17Fingerprint.matchAllOrNull().orEmpty()
         val match = matches.singleOrNull()
             ?: throw PatchException(
@@ -77,16 +80,21 @@ val newXDisableVideoScrollingPatch = bytecodePatch(
         val userScrollReg = p0 + boolIdx
         val defaultMaskReg = p0 + method.parameterTypes.lastIndex
         val scratchReg = 0
-        if (scratchReg == userScrollReg || scratchReg == defaultMaskReg) {
+        if (scratchReg == userScrollReg || scratchReg == defaultMaskReg || p0 < 1) {
             throw PatchException("NewX: VerticalPager v0 aliases a parameter register")
         }
-        // Clear userScrollEnabled and drop the UserScrollEnabled default bit (0x100).
+        // Clear userScrollEnabled and drop the UserScrollEnabled default bit (0x100) when enabled.
         method.addInstructions(
             0,
             """
+                invoke-static {}, $NEW_X_SETTINGS->shouldDisableVideoScroll()Z
+                move-result v$scratchReg
+                if-eqz v$scratchReg, :flyboy_keep_scroll
                 const/16 v$userScrollReg, 0x0
                 const/16 v$scratchReg, -0x101
                 and-int v$defaultMaskReg, v$defaultMaskReg, v$scratchReg
+                :flyboy_keep_scroll
+                nop
             """,
         )
     }

@@ -120,12 +120,15 @@ private object NewXHomeNavUpsellEnabledFingerprint : Fingerprint(
 @Suppress("unused")
 val newXHidePremiumUpsellPatch = bytecodePatch(
     name = "NewX: Hide premium upsell",
-    description = "Hides the Premium upsell chip from the NewX home top bar.",
+    description = "Hides the Premium upsell chip from the NewX home top bar (toggleable in Flyboy X Settings).",
     default = false,
 ) {
+    extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
+    dependsOn(newXSettingsMenuPatch)
 
     execute {
+        markNewXInstalled("installedPremiumUpsell")
         val composeMatches = NewXHomeNavUpsellComposableFingerprint.matchAllOrNull().orEmpty()
         if (composeMatches.isNotEmpty()) {
             val match = composeMatches.singleOrNull()
@@ -138,7 +141,20 @@ val newXHidePremiumUpsellPatch = bytecodePatch(
                 ?: throw PatchException("NewX: Hide premium upsell: lost state parameter")
             val stateReg = method.paramStartRegister() +
                 params.take(stateIdx).sumOf { if (it == "J" || it == "D") 2 else 1 }
-            method.addInstructions(0, "const/16 v$stateReg, 0x0")
+            if (method.paramStartRegister() < 1) {
+                throw PatchException("NewX: Hide premium upsell: no local register for v0 scratch")
+            }
+            method.addInstructions(
+                0,
+                """
+                    invoke-static {}, $NEW_X_SETTINGS->shouldHidePremiumUpsell()Z
+                    move-result v0
+                    if-eqz v0, :flyboy_keep_upsell
+                    const/16 v$stateReg, 0x0
+                    :flyboy_keep_upsell
+                    nop
+                """,
+            )
             return@execute
         }
 
@@ -150,6 +166,9 @@ val newXHidePremiumUpsellPatch = bytecodePatch(
                 "NewX: Hide premium upsell: expected 1 upsell checker, found ${matches.size}",
             )
         val method = match.method
+        if (method.paramStartRegister() < 1) {
+            throw PatchException("NewX: Hide premium upsell: no local register for v0 scratch")
+        }
         if (match in typeMatches) {
             val startIdx = match.instructionMatches.first().index
             val pairs = method.instructions.drop(startIdx).zipWithNext().mapNotNull { (a, b) ->
@@ -166,16 +185,26 @@ val newXHidePremiumUpsellPatch = bytecodePatch(
             method.addInstructions(
                 0,
                 """
+                    invoke-static {}, $NEW_X_SETTINGS->shouldHidePremiumUpsell()Z
+                    move-result v0
+                    if-eqz v0, :flyboy_keep_upsell
                     sget-object v0, ${disabledField.definingClass}->${disabledField.name}:${disabledField.type}
                     return-object v0
+                    :flyboy_keep_upsell
+                    nop
                 """,
             )
         } else {
             method.addInstructions(
                 0,
                 """
+                    invoke-static {}, $NEW_X_SETTINGS->shouldHidePremiumUpsell()Z
+                    move-result v0
+                    if-eqz v0, :flyboy_keep_upsell
                     const/4 v0, 0x0
                     return v0
+                    :flyboy_keep_upsell
+                    nop
                 """,
             )
         }

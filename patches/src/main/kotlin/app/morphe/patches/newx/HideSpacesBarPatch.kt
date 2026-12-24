@@ -33,12 +33,15 @@ private object SpacesBarRefreshFingerprint : Fingerprint(
 @Suppress("unused")
 val newXHideSpacesBarPatch = bytecodePatch(
     name = "NewX: Hide Spaces bar",
-    description = "Clears the Spaces bar above NewX timelines and skips refreshing it.",
+    description = "Clears the Spaces bar above NewX timelines and skips refreshing it (toggleable in Flyboy X Settings).",
     default = false,
 ) {
+    extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
+    dependsOn(newXSettingsMenuPatch)
 
     execute {
+        markNewXInstalled("installedSpacesBar")
         val matches = SpacesBarRefreshFingerprint.matchAllOrNull().orEmpty()
         val match = matches.singleOrNull()
             ?: throw PatchException(
@@ -97,14 +100,17 @@ val newXHideSpacesBarPatch = bytecodePatch(
 
         val impl = method.implementation
             ?: throw PatchException("NewX: Hide Spaces bar: missing implementation")
-        if (impl.registerCount < 2) {
-            throw PatchException("NewX: Hide Spaces bar: need at least 2 registers")
+        if (method.paramStartRegister() < 2) {
+            throw PatchException("NewX: Hide Spaces bar: need at least 2 local registers")
         }
         val thisReg = method.paramStartRegister()
         val invokeOp = if (update.isInterface) "invoke-interface" else "invoke-virtual"
         method.addInstructions(
             0,
             """
+                invoke-static {}, $NEW_X_SETTINGS->shouldHideSpacesBar()Z
+                move-result v0
+                if-eqz v0, :flyboy_keep_spaces
                 move-object/from16 v0, v$thisReg
                 iget-object v0, v0, ${update.field.definingClass}->${update.field.name}:${update.field.type}
                 invoke-static {}, Ljava/util/Collections;->emptyList()$LIST_DESCRIPTOR
@@ -112,6 +118,8 @@ val newXHideSpacesBarPatch = bytecodePatch(
                 $invokeOp { v0, v1 }, ${update.setter.definingClass}->${update.setter.name}(Ljava/lang/Object;)V
                 sget-object v0, ${unitField.definingClass}->${unitField.name}:${unitField.type}
                 return-object v0
+                :flyboy_keep_spaces
+                nop
             """,
         )
     }

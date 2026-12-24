@@ -30,9 +30,6 @@ import com.android.tools.smali.dexlib2.AccessFlags
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.builder.MethodImplementationBuilder
 import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction10x
-import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction12x
-import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction20t
-import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction21t
 import com.android.tools.smali.dexlib2.iface.Method
 import com.android.tools.smali.dexlib2.iface.instruction.Instruction
 import com.android.tools.smali.dexlib2.iface.instruction.OffsetInstruction
@@ -139,13 +136,15 @@ private fun uriAuthorityCall(
 @Suppress("unused")
 val newXOpenCanonicalUrlsPatch = bytecodePatch(
     name = "NewX: Open canonical URLs",
-    description = "Opens expanded canonical URLs directly instead of shortened t.co links.",
+    description = "Opens expanded canonical URLs directly instead of shortened t.co links (toggleable in Flyboy X Settings).",
     default = false,
 ) {
     extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
+    dependsOn(newXSettingsMenuPatch)
 
     execute {
+        markNewXInstalled("installedCanonicalUrls")
         val urlEntityMatch = UrlEntityModelFingerprint.matchAllOrNull().orEmpty()
             .distinctBy { it.originalMethod.toString() }
             .singleOrNull()
@@ -310,8 +309,12 @@ private fun BytecodePatchContext.installPreferredUrlHelper(
         helper.addInstructions(
             0,
             """
+                invoke-static {}, $NEW_X_SETTINGS->useCanonicalUrls()Z
+                move-result v0
+                if-eqz v0, :use_fallback
                 iget-object v0, p0, ${expanded.definingClass}->${expanded.name}:${expanded.type}
                 if-nez v0, :use_expanded
+                :use_fallback
                 iget-object v0, p0, ${fallback.definingClass}->${fallback.name}:${fallback.type}
                 :use_expanded
                 return-object v0
@@ -387,12 +390,15 @@ private fun patchUrlPicker(shape: UrlPickerShape) {
         is UrlPickerShape.Extracted -> {
             val method = shape.match.method
             val expandedReg = method.paramStartRegister() + 1
-            if (expandedReg > 0xff) {
-                throw PatchException("NewX: Open canonical URLs: expanded URL register v$expandedReg exceeds 8-bit limit")
+            if (expandedReg > 0xff || method.paramStartRegister() < 1) {
+                throw PatchException("NewX: Open canonical URLs: extracted picker needs v0 scratch and 8-bit expanded register")
             }
             method.addInstructions(
                 0,
                 """
+                    invoke-static {}, $NEW_X_SETTINGS->useCanonicalUrls()Z
+                    move-result v0
+                    if-eqz v0, :keep_base
                     if-eqz v$expandedReg, :keep_base
                     return-object v$expandedReg
                     :keep_base
@@ -402,20 +408,18 @@ private fun patchUrlPicker(shape: UrlPickerShape) {
         }
         is UrlPickerShape.Inlined -> {
             val method = shape.match.method
-            val impl = method.implementation
-                ?: throw PatchException("NewX: Open canonical URLs: inlined URL picker has no body")
             shape.sites.sortedByDescending(InlinedUrlPickerSite::gateIndex).forEach { site ->
                 if (site.selectedRegister !in 0..15 || site.expandedRegister !in 0..15) {
                     throw PatchException("NewX: Open canonical URLs: inlined picker requires 4-bit registers")
                 }
-                val origLabel = impl.newLabelForIndex(site.gateIndex)
-                val contLabel = impl.newLabelForIndex(site.continuationIndex)
-                impl.addInstruction(site.gateIndex, BuilderInstruction21t(Opcode.IF_EQZ, site.expandedRegister, origLabel))
-                impl.addInstruction(
-                    site.gateIndex + 1,
-                    BuilderInstruction12x(Opcode.MOVE_OBJECT, site.selectedRegister, site.expandedRegister),
+                // Zero-scratch, runtime-gated selection: leaves base untouched when toggle is off.
+                method.addInstructionsAtControlFlowLabel(
+                    site.gateIndex,
+                    """
+                        invoke-static { v${site.selectedRegister}, v${site.expandedRegister} }, $NEW_X_SETTINGS->pickCanonicalUrl(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+                        move-result-object v${site.selectedRegister}
+                    """,
                 )
-                impl.addInstruction(site.gateIndex + 2, BuilderInstruction20t(Opcode.GOTO_16, contLabel))
             }
         }
     }

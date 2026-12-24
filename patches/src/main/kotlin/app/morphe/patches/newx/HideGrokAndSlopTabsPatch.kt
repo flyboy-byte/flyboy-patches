@@ -56,13 +56,15 @@ private object NewXTabDataFingerprint : Fingerprint(
 @Suppress("unused")
 val hideGrokAndSlopTabsPatch = bytecodePatch(
     name = "Hide Grok, Spaces, and Communities tabs",
-    description = "Removes the Grok, Spaces, and Communities tabs from X's navigation bar.",
+    description = "Adds live toggles in Flyboy X Settings for the Grok (visible by default), Spaces, and Communities nav tabs.",
     default = false,
 ) {
     extendWith("extensions/newx.mpe")
     compatibleWith(NewXCompatibility.NEW_X)
+    dependsOn(newXSettingsMenuPatch)
 
     execute {
+        markNewXInstalled("installedNavTabs")
         val matches = NewXTabDataFingerprint.matchAllOrNull().orEmpty()
         val match = matches.singleOrNull()
             ?: throw PatchException("Hide Grok/slop tabs: expected 1 tab data constructor, found ${matches.size}")
