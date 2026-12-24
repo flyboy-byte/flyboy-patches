@@ -67,6 +67,10 @@ jobs:
             extensions/pinterest/src/test/java/app/morphe/extension/pinterest/UrlStripperTest.java \
             extensions/pinterest/src/test/java/app/morphe/extension/pinterest/PinDetectorTest.java
           java -cp "/tmp/t/out-pin:/tmp/t/lib/*" org.junit.runner.JUnitCore app.morphe.extension.pinterest.UrlStripperTest app.morphe.extension.pinterest.PinDetectorTest
+          javac -cp "/tmp/t/lib/*" -d /tmp/t/out-yt \
+            extensions/flyboy-youtube/src/main/java/app/morphe/extension/flyboy/youtube/ShortsRules.java \
+            extensions/flyboy-youtube/src/test/java/app/morphe/extension/flyboy/youtube/ShortsKillerTest.java
+          java -cp "/tmp/t/out-yt:/tmp/t/lib/*" org.junit.runner.JUnitCore app.morphe.extension.flyboy.youtube.ShortsKillerTest
 
       - name: Upload bundle
         uses: actions/upload-artifact@v4
