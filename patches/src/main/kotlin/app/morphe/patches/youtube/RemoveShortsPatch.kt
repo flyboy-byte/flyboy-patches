@@ -16,12 +16,14 @@ import app.morphe.patcher.checkCast
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.instructions
+import app.morphe.patcher.fieldAccess
 import app.morphe.patcher.methodCall
 import app.morphe.patcher.opcode
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.string
 import app.morphe.patcher.util.addInstructionsAtControlFlowLabel
+import app.morphe.patcher.util.addPatchInterface
 import app.morphe.patcher.util.getFreeRegisterProvider
 import app.morphe.patcher.util.getReference
 import com.android.tools.smali.dexlib2.AccessFlags
@@ -31,6 +33,8 @@ import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import com.android.tools.smali.dexlib2.util.MethodUtil
 
 private const val SHORTS_KILLER = "Lapp/morphe/extension/flyboy/youtube/ShortsKiller;"
+private const val ELEMENT_BYTES_INTERFACE =
+    "Lapp/morphe/extension/flyboy/youtube/ShortsKiller\$ElementBytes;"
 private const val PIVOT_BAR = "Lcom/google/android/libraries/youtube/rendering/ui/pivotbar/PivotBar;"
 
 // --- Layer 1: Playback intent block ---
@@ -129,6 +133,23 @@ private object AccessibilityIdFingerprint : Fingerprint(
     ),
 )
 
+private object ProtobufBufferEncodeFingerprint : Fingerprint(
+    accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
+    returnType = "[B",
+    parameters = listOf(),
+    filters = listOf(
+        fieldAccess(
+            opcode = Opcode.IGET_OBJECT,
+            definingClass = "this",
+            type = "Lcom/google/android/libraries/elements/adl/UpbMessage;",
+        ),
+        methodCall(
+            definingClass = "Lcom/google/android/libraries/elements/adl/UpbMessage;",
+            name = "jniEncode",
+        ),
+    ),
+)
+
 @Suppress("unused")
 val removeShortsPatch = bytecodePatch(
     name = "Remove Shorts",
@@ -181,7 +202,16 @@ val removeShortsPatch = bytecodePatch(
             )
         }
 
-        // 3. Filter Shorts shelves/grids/carousels in Litho (Home, Search, Subs, Channel, History).
+        // 3. Expose element protobuf bytes via our own interface (zero collision with Morphe).
+        ProtobufBufferEncodeFingerprint.let {
+            it.classDef.addPatchInterface(
+                ELEMENT_BYTES_INTERFACE,
+                "flyboy_getElementBytes",
+                it.method,
+            )
+        }
+
+        // 4. Filter Shorts shelves/grids/carousels & generic Search/feed Short cards in Litho.
         val emptyBuilder = EmptyComponentFingerprint.method
         val emptyField = classDefBy(emptyBuilder.returnType).fields.single()
         val accessibilityIdMethod = AccessibilityIdFingerprint.instructionMatches.first().methodReference
@@ -196,24 +226,33 @@ val removeShortsPatch = bytecodePatch(
             ),
         )
         componentCreate.method.apply {
-            val insertIndex = componentCreate.instructionMatches[2].index
-            val buttonViewModelReg =
-                getInstruction<OneRegisterInstruction>(componentCreate.instructionMatches[1].index).registerA
-            val regs = getFreeRegisterProvider(insertIndex, 2, buttonViewModelReg)
+            val checkCastIndex = componentCreate.instructionMatches[1].index
+            val missingTypeExtIndex = componentCreate.instructionMatches[3].index
+            // Pick the last return-object before the error branch so we still hook the real return
+            // even if official Morphe's LithoFilterPatch already injected its own early return.
+            val insertIndex = (missingTypeExtIndex - 1 downTo checkCastIndex + 1).firstOrNull {
+                getInstruction(it).opcode == Opcode.RETURN_OBJECT
+            } ?: componentCreate.instructionMatches[2].index
+            val buttonViewModelReg = getInstruction<OneRegisterInstruction>(checkCastIndex).registerA
+            val origReturnReg = getInstruction<OneRegisterInstruction>(insertIndex).registerA
+            val regs = getFreeRegisterProvider(insertIndex, 2, buttonViewModelReg, origReturnReg)
             val ctxReg = regs.getFreeRegister()
             val flagReg = regs.getFreeRegister()
+            // Overwrite origReturnReg instead of adding another return-object so Morphe's
+            // fingerprint still matches cleanly if Flyboy runs before official Morphe.
             addInstructionsAtControlFlowLabel(
                 insertIndex,
                 """
                     move-object/from16 v$ctxReg, p2
-                    invoke-static { v$ctxReg }, $SHORTS_KILLER->isShortsContext(Ljava/lang/Object;)Z
+                    move-object/from16 v$flagReg, p3
+                    invoke-static { v$ctxReg, v$flagReg }, $SHORTS_KILLER->isShortsElement(Ljava/lang/Object;Ljava/lang/Object;)Z
                     move-result v$flagReg
                     if-eqz v$flagReg, :flyboy_keep_component
                     move-object/from16 v$flagReg, p1
                     invoke-static { v$flagReg }, $emptyBuilder
                     move-result-object v$flagReg
                     iget-object v$flagReg, v$flagReg, $emptyField
-                    return-object v$flagReg
+                    move-object/from16 v$origReturnReg, v$flagReg
                     :flyboy_keep_component
                     nop
                 """,
