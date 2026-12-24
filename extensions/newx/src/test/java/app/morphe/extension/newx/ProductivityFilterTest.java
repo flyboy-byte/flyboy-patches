@@ -9,6 +9,8 @@ import java.util.Map;
 
 import static org.junit.Assert.assertArrayEquals;
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.assertTrue;
 
 public class ProductivityFilterTest {
     private enum FakeTab { HOME, EXPLORE, GROK, SPACES, COMMUNITIES, NOTIFICATIONS, DM }
@@ -48,8 +50,49 @@ public class ProductivityFilterTest {
                 "UrtTimelineModule(entryId=video-carousel-1)",
                 "UrtTimelinePost(id=4, contentDisclosure=ContentDisclosure(hasPaidPromotionDisclosure=false, hasAiGeneratedDisclosure=true))"
         );
-        List<String> kept = (List<String>) ProductivityFilter.filterTimelineItems(items);
+        List<String> kept = (List<String>) ProductivityFilter.filterTimelineItems(items, true, false, null);
         assertEquals(Arrays.asList("UrtTimelinePost(id=1, promotedMetadata=null)"), kept);
+    }
+
+    @Test
+    @SuppressWarnings("unchecked")
+    public void filterTimelineItemsRespectsDisabledFlag() {
+        List<String> items = Arrays.asList("UrtTimelineRtbImageAd(id=1)");
+        List<String> kept = (List<String>) ProductivityFilter.filterTimelineItems(items, false, false, null);
+        assertEquals(items, kept);
+    }
+
+    @Test
+    public void parseAndMatchBlockedKeywordsUsesWholeWordsAndPhrases() {
+        String[] terms = ProductivityFilter.parseKeywords("AI, crypto\n  free money , #promo ");
+        assertArrayEquals(new String[]{"ai", "crypto", "free money", "#promo"}, terms);
+
+        assertTrue(ProductivityFilter.matchesBlockedKeyword("Check out this AI tool", terms));
+        assertFalse(ProductivityFilter.matchesBlockedKeyword("Please wait for the train", terms));
+        assertTrue(ProductivityFilter.matchesBlockedKeyword("Win free money today!", terms));
+        assertTrue(ProductivityFilter.matchesBlockedKeyword("Big #PROMO drop", terms));
+        assertFalse(ProductivityFilter.matchesBlockedKeyword("Ordinary post about coffee", terms));
+    }
+
+    @Test
+    public void resolveCanonicalCardUrlFindsMatchingExpandedUrl() {
+        String post = "ContextualPost(canonicalPost=CanonicalPost(id=1, entityList=PostEntityList(urls=[" +
+                "UrlEntity(displayUrl=example.com/a, expandedUrl=https://example.com/article, url=https://t.co/abc)," +
+                "UrlEntity(displayUrl=other.com, expandedUrl=null, url=https://t.co/def)])))";
+
+        assertEquals(
+                "https://example.com/article",
+                ProductivityFilter.resolveCanonicalCardUrl(post, "https://t.co/abc")
+        );
+        assertEquals(
+                "https://t.co/def",
+                ProductivityFilter.resolveCanonicalCardUrl(post, "https://t.co/def")
+        );
+        assertEquals(
+                "https://t.co/missing",
+                ProductivityFilter.resolveCanonicalCardUrl(post, "https://t.co/missing")
+        );
+        assertEquals("https://t.co/abc", ProductivityFilter.resolveCanonicalCardUrl(null, "https://t.co/abc"));
     }
 
     @Test
