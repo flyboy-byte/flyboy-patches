@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/flyboy-byte/flyboy-patches/releases/latest"><img src="https://img.shields.io/github/v/release/flyboy-byte/flyboy-patches?label=bundle" alt="Latest bundle release"></a>
-  <img src="https://img.shields.io/badge/size-~16%20MB%20EN-1793d1" alt="Bundle size about 16 MB English-only">
+  <img src="https://img.shields.io/badge/size-~17%20MB%20EN-1793d1" alt="Bundle size about 17 MB English-only">
   <img src="https://img.shields.io/badge/apps-11-34a853" alt="11 apps">
   <img src="https://img.shields.io/badge/tested%20on-Pixel%209-34a853" alt="Tested on Pixel 9">
   <img src="https://img.shields.io/badge/license-GPLv3-informational" alt="GPLv3">
@@ -26,7 +26,7 @@
   <a href="#license"><b>License</b></a>
 </p>
 
-<p align="center"><sub>Unofficial fork of <a href="https://github.com/MorpheApp/morphe-patches">Morphe Patches</a> (based on <a href="https://github.com/ReVanced">ReVanced</a>). English-only, arm64 (~16 MB).</sub></p>
+<p align="center"><sub>Unofficial fork of <a href="https://github.com/MorpheApp/morphe-patches">Morphe Patches</a> (based on <a href="https://github.com/ReVanced">ReVanced</a>). English-only, arm64 (~17 MB).</sub></p>
 
 ---
 
@@ -52,7 +52,7 @@ What has actually been checked on a phone, versus what merely builds:
 |---|---|---|---|
 | ✅ | **YouTube** | Remove Shorts everywhere; Shorts links open in the normal player | Works on Pixel 9 (`21.35.448`). [Decisions](docs/YOUTUBE_DECISIONS.md) |
 | ✅ | **Gboard** | Local-only typing stats on device (no letters stored) | Works on Pixel 9 (GrapheneOS). Off by default. [Details](#gboard-typing-capture) |
-| ✅ | **Facebook** | Marketplace only — strips Feed, Reels, Watch, fake prices, ads & blocked sellers | Works on `585`; `589`/`591` & newer filters untested. [Resume](docs/FACEBOOK_RESUME.md) |
+| ✅ | **Facebook** | Marketplace only — strips Feed, Reels, Watch, fake prices, ads & blocked sellers | Works on `585`; `589`/`591` & newer filters added. [Resume](docs/FACEBOOK_RESUME.md) |
 | ✅ | **Reddit** | Morphe's patches with anti-slop defaults (no For You, AI Answers, or NSFW slop) | Configurable in-app. [Upstream list](docs/UPSTREAM_README.md) |
 | ✅ | **YouTube Music** | Upstream Morphe patches, unchanged | As upstream. [Upstream list](docs/UPSTREAM_README.md) |
 | 🚧 | **Pixel Camera** | Opens Ente / third-party gallery, Add Me without EdgeTPU, Pixel 11 Looks | Upstream-verified. [Details](docs/PIXELCAMERA.md) |
@@ -156,7 +156,7 @@ upstream Morphe ─┐
 other bundles ───┼─► claude/<topic> branch (CI + unit tests)
 new patches ─────┘          │ PR
                             ▼
-                    main ─► GitHub release (.mpp, ~16 MB)
+                    main ─► GitHub release (.mpp, ~17 MB)
                                     │
                                     ▼
                     Morphe Manager on Pixel 9
