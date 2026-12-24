@@ -37,13 +37,42 @@ public final class ShortsKiller {
         }
     }
 
+    /** Interface added to YouTube's UpbMessage element wrapper so bytes are encoded lazily. */
+    public interface ElementBytes {
+        byte[] flyboy_getElementBytes();
+    }
+
     /** Hook: checks a Litho {@code ConversionContext} before component creation completes. */
     public static boolean isShortsContext(Object conversionContext) {
+        return isShortsElement(conversionContext, null);
+    }
+
+    /**
+     * Hook: checks a Litho {@code ConversionContext} and, only for generic Search/feed video or
+     * shelf-header components, lazily encodes {@code element} to detect Shorts thumbnails/headers.
+     */
+    public static boolean isShortsElement(Object conversionContext, Object element) {
         if (conversionContext == null) return false;
         try {
-            return ShortsRules.isShortsComponent(conversionContext.toString());
+            String contextString = conversionContext.toString();
+            if (ShortsRules.isShortsComponent(contextString)) return true;
+            if (element == null) return false;
+            int kind = ShortsRules.candidateBufferKind(contextString);
+            if (kind == ShortsRules.BUFFER_NONE) return false;
+            byte[] bytes = extractBytes(element);
+            return ShortsRules.isShortsBuffer(kind, bytes);
         } catch (Throwable ignored) {
             return false;
         }
+    }
+
+    private static byte[] extractBytes(Object element) {
+        if (element instanceof byte[]) {
+            return (byte[]) element;
+        }
+        if (element instanceof ElementBytes) {
+            return ((ElementBytes) element).flyboy_getElementBytes();
+        }
+        return null;
     }
 }
