@@ -23,9 +23,9 @@ public final class UiChatList {
     private static boolean warned;
 
     private static final Pattern MY_AI_ROW =
-            Pattern.compile("(?m)(?:feedDisplayName|friendDisplayName): My AI$");
+            Pattern.compile("(?m)(?:feedDisplayName|friendDisplayName):\\s*My AI\\s*$");
     private static final Pattern TEAM_ROW =
-            Pattern.compile("(?m)(?:feedDisplayName|friendDisplayName): Team Snapchat$");
+            Pattern.compile("(?m)(?:feedDisplayName|friendDisplayName):\\s*Team Snapchat\\s*$");
 
     public static void enable(int mask) {
         enabled |= mask;
