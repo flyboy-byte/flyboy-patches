@@ -1,0 +1,145 @@
+/*
+ * Copyright 2026 josselinonduty
+ * https://github.com/josselinonduty/morphe-patches (GPL-3.0).
+ * Modified for Flyboy Patches: standalone Games button/label removal without settings UI bloat.
+ */
+package app.morphe.patches.snapchat
+
+import app.morphe.patcher.Fingerprint
+import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
+import app.morphe.patcher.extensions.InstructionExtensions.removeInstruction
+import app.morphe.patcher.patch.BytecodePatchContext
+import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
+import com.android.tools.smali.dexlib2.Opcode
+import com.android.tools.smali.dexlib2.iface.Method
+import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction
+import com.android.tools.smali.dexlib2.iface.instruction.Instruction
+import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
+import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
+import com.android.tools.smali.dexlib2.iface.reference.FieldReference
+import com.android.tools.smali.dexlib2.iface.reference.MethodReference
+import com.android.tools.smali.dexlib2.iface.reference.StringReference
+import com.android.tools.smali.dexlib2.iface.reference.TypeReference
+
+private const val UI_TABS = "Lapp/morphe/extension/snapchat/UiTabs;"
+private const val SNAP_BUTTON = "Lcom/snap/component/button/SnapButtonView;"
+
+private object PluginSlotFingerprint : Fingerprint(
+    name = "<clinit>",
+    strings = listOf("MAPS", "DISCOVER", "SPOTLIGHT", "LENSES", "SNAPFEED_HINT"),
+)
+
+@Suppress("unused")
+val removeSnapchatGamesTabPatch = snapBytecodePatch(
+    name = "Remove Games tab",
+    description = "Removes the Games label and button from the center Camera tab.",
+) {
+    execute {
+        val optional = keepCameraLabel(lensesSlot())
+        removeGamesButton(optional)
+    }
+}
+
+private fun lensesSlot(): FieldReference {
+    val code = PluginSlotFingerprint.method.instructionList
+    return code.drop(code.indexOfFirst { it.string == "LENSES" })
+        .first { it.opcode == Opcode.SPUT_OBJECT }
+        .reference()!!
+}
+
+private fun BytecodePatchContext.keepCameraLabel(lenses: FieldReference): String {
+    val method = Fingerprint(
+        name = "invoke",
+        returnType = "Ljava/lang/Object;",
+        parameters = listOf(),
+        custom = { candidate: Method, _ ->
+            val code = candidate.instructionList
+            code.any { it.reads(lenses) } &&
+                code.any { it.calls("Landroid/content/Context;", "getString") } &&
+                code.any { it.calls("Ljava/util/Map;", "get") }
+        },
+    ).method
+
+    val code = method.instructionList
+    val slot = code.first { it.reads(lenses) }.register
+    val (getString, lookup) = code.indices
+        .filter { code[it].calls("Ljava/util/Map;", "get") }
+        .filter { (code[it] as FiveRegisterInstruction).registerD == slot }
+        .firstNotNullOfOrNull { lookup ->
+            (lookup - 1 downTo maxOf(0, lookup - 4))
+                .firstOrNull { code[it].calls("Landroid/content/Context;", "getString") }
+                ?.let { it to lookup }
+        } ?: error("Camera label lookup not found")
+    val blank = (lookup until code.size).firstOrNull { code[it].string == "" }
+        ?: error("Empty label fallback not found")
+    val optional = code.drop(lookup)
+        .filter { it.opcode == Opcode.INVOKE_INTERFACE }
+        .mapNotNull { it.reference<MethodReference>() }
+        .first { it.parameterTypes.isEmpty() }
+        .returnType
+
+    method.replaceEmptyString(blank, "$UI_TABS->gamesFallbackLabel()Ljava/lang/String;")
+    method.nullOutPlugin(resultIndex = lookup + 1)
+    val label = code[getString + 1].register
+    method.addInstructions(
+        getString + 2,
+        "invoke-static/range { v$label .. v$label }, $UI_TABS->setCameraLabel(Ljava/lang/String;)V",
+    )
+    return optional
+}
+
+private fun MutableMethod.replaceEmptyString(index: Int, supplier: String) {
+    val register = instructionList[index].register
+    removeInstruction(index)
+    addInstructions(
+        index,
+        """
+            invoke-static {}, $supplier
+            move-result-object v$register
+        """,
+    )
+}
+
+private fun MutableMethod.nullOutPlugin(resultIndex: Int) {
+    val plugin = instructionList[resultIndex].register
+    addInstructions(resultIndex + 1, "const/16 v$plugin, 0x0")
+}
+
+private fun BytecodePatchContext.removeGamesButton(optional: String) {
+    val method = Fingerprint(
+        name = "accept",
+        returnType = "V",
+        parameters = listOf("Ljava/lang/Object;"),
+        custom = { candidate: Method, _ -> candidate.instructionList.presenceCheck(optional) != null },
+    ).method
+
+    val result = method.instructionList.presenceCheck(optional)!! + 1
+    val present = method.instructionList[result].register
+    method.addInstructions(result + 1, "const/16 v$present, 0x0")
+}
+
+private fun List<Instruction>.presenceCheck(optional: String): Int? {
+    val created = indexOfFirst {
+        it.opcode == Opcode.NEW_INSTANCE && it.reference<TypeReference>()?.type == SNAP_BUTTON
+    }
+    if (created < 0) return null
+    return (created - 1 downTo 0).firstOrNull { index ->
+        val method = this[index].reference<MethodReference>() ?: return@firstOrNull false
+        method.definingClass == optional && method.returnType == "Z" && method.parameterTypes.isEmpty()
+    }
+}
+
+private val Method.instructionList: List<Instruction>
+    get() = implementation?.instructions?.toList().orEmpty()
+
+private val Instruction.register get() = (this as OneRegisterInstruction).registerA
+
+private inline fun <reified T> Instruction.reference() = (this as? ReferenceInstruction)?.reference as? T
+
+private val Instruction.string get() = reference<StringReference>()?.string
+
+private fun Instruction.calls(definingClass: String, name: String) =
+    reference<MethodReference>()?.let { it.definingClass == definingClass && it.name == name } == true
+
+private fun Instruction.reads(field: FieldReference) =
+    opcode == Opcode.SGET_OBJECT && reference<FieldReference>() == field
