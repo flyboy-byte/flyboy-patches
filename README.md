@@ -60,7 +60,7 @@ What has actually been checked on a phone, versus what merely builds:
 | 🚧 | **Instagram** | Start on Following, hide Reels tab/scrolling/Explore/Threads/AI & ads | `459.0.0.47.68`, off by default. [Provenance](docs/INSTAGRAM_PROVENANCE.md) |
 | 🚧 | **X (NewX)** | Hide For You, Grok/Spaces/Communities, ads & AI-disclosed posts, clean links | `12.45.1–12.48.1`, off by default. [Provenance](docs/X_PROVENANCE.md) |
 | 🚧 | **Snapchat** | Chat-only — drops Discover, Spotlight, Map, Games & My AI; keeps friend stories in Chat | `14.37.0.56`, APKM required, off by default. |
-| 🚧 | **Pinterest** | Ad & tracking block — kills AppsFlyer, Google Engage, AdMob/Bugsnag/Firebase, ad views & tracking params | `14.39.0–14.47.0`, off by default. |
+| 🚧 | **Pinterest** | Removes sponsored & AI-labeled Pins; kills AppsFlyer, Google Engage, trackers, ad views & tracking params | `14.39.0–14.47.0`, off by default. |
 
 > [!WARNING]
 > Modified **WhatsApp** and **Snapchat** clients can get your account banned. Only test them on a
@@ -82,7 +82,7 @@ What has actually been checked on a phone, versus what merely builds:
 | **Instagram** | `459.0.0.47.68` | 9 patches: Start Home on Following, Hide Reels tab, Disable Reels scrolling, Hide Reels & suggested slop in feed, Hide Explore grid, Hide Threads banner, Hide ads, Hide Meta AI, Remove advertising ID |
 | **X (NewX)** | `12.45.1–12.48.1` | 7 patches: Hide For You tab, Hide Grok/Spaces/Communities tabs, Hide ads/AI-disclosed/timeline slop, Hide premium upsell, Disable video scrolling, Hide Spaces bar, Remove share tracking params |
 | **Snapchat** | `14.37.0.56`, `14.33.1.0` | 10 patches: Remove Stories/Discover tab (friend story rings stay in Chat), Remove Spotlight tab, Remove Map tab, Remove Games tab, Hide My AI, Hide Team Snapchat, Start on Chat, Disable ads, Disable location, Spoof Snapchat signature |
-| **Pinterest** | `14.39.0–14.47.0` | 6 patches: Disable AppsFlyer tracking, Disable Google Engage (manifest + worker), Disable third-party trackers (AdMob, Bugsnag, Firebase, Privacy Sandbox, `AD_ID`), Neutralize advertising ID, Hide ad views, Sanitize shared & copied links (offline) |
+| **Pinterest** | `14.39.0–14.47.0` | 7 patches: Hide sponsored and AI-labeled Pins, Disable AppsFlyer tracking, Disable Google Engage (manifest + worker), Disable third-party trackers (AdMob, Bugsnag, Firebase, Privacy Sandbox, `AD_ID`), Neutralize advertising ID, Hide ad views, Sanitize shared & copied links (offline) |
 
 </details>
 
