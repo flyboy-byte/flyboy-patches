@@ -26,11 +26,7 @@
   <a href="#license"><b>License</b></a>
 </p>
 
-> [!NOTE]
-> An independent, modified fork of [Morphe Patches](https://github.com/MorpheApp/morphe-patches)
-> (based on [ReVanced](https://github.com/ReVanced)). Not affiliated with or endorsed by Morphe.
-> All upstream Morphe patches are included; non-English translation JSONs are stripped to keep
-> downloads around **18 MB**.
+<p align="center"><sub>Unofficial fork of <a href="https://github.com/MorpheApp/morphe-patches">Morphe Patches</a> (based on <a href="https://github.com/ReVanced">ReVanced</a>). English-only (~18 MB).</sub></p>
 
 ---
 
@@ -42,13 +38,9 @@ In **Morphe Manager → Sources → +**, paste:
 https://github.com/flyboy-byte/flyboy-patches
 ```
 
-The source card shows **Flyboy Patches** (penguin icon). Releases build automatically on every
-merge to `main`.
-
 > [!IMPORTANT]
-> **Select patches from Flyboy Patches only.** It already contains every upstream Morphe patch.
-> Enabling the official Morphe source at the same time runs the branding patch twice and fails
-> with `File already exists: MORPHE_BRANDING.TXT`.
+> **Select Flyboy Patches only.** It already includes every upstream Morphe patch — enabling
+> official Morphe too fails with `File already exists: MORPHE_BRANDING.TXT`.
 
 ---
 
