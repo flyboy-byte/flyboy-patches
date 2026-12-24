@@ -114,6 +114,8 @@ tasks {
     processResources {
         // Patching takes the translated strings from the JSON files.
         exclude("addresources/values-*/*/strings.xml")
+        // Flyboy Patches is English-only: omit non-English translation JSONs (~6 MB smaller bundle).
+        exclude("addresources-json/**")
     }
 
     test {
