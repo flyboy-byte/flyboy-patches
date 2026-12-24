@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/flyboy-byte/flyboy-patches/releases/latest"><img src="https://img.shields.io/github/v/release/flyboy-byte/flyboy-patches?label=bundle" alt="Latest bundle release"></a>
-  <img src="https://img.shields.io/badge/apps-7-1793d1" alt="7 apps">
+  <img src="https://img.shields.io/badge/apps-8-1793d1" alt="8 apps">
   <img src="https://img.shields.io/badge/tested%20on-Pixel%209-34a853" alt="Tested on Pixel 9">
   <img src="https://img.shields.io/badge/Claude%20skill-morphe--patch--builder-d97757" alt="Claude skill">
   <img src="https://img.shields.io/badge/license-GPLv3-informational" alt="GPLv3">
@@ -65,10 +65,12 @@ What has actually been checked on a phone, versus what only builds:
 | 🚧 | **WhatsApp** | 12 patches: **Share multiple photos** + **Clone WhatsApp** (recommend `2.26.49.97`), plus typing, last seen, view once, Meta AI and more (`2.26.48.72`) | Share helper verified pre-login; SMS verification rejected on re-signed clone. All off by default. [Resume](docs/WHATSAPP_RESUME.md) |
 | 🚧 | **Instagram** | 9 experimental patches for 459.0.0.47.68: Start Home on Following, Hide ads, Hide Meta AI, Disable Reels scrolling, Hide Reels tab, Hide Reels & suggested slop in feed, Hide Explore grid, Hide Threads banner, Remove advertising ID | Untested. All off by default. [Provenance](docs/INSTAGRAM_PROVENANCE.md) |
 | 🚧 | **X (NewX)** | 7 experimental productivity patches for 12.45.1–12.48.1: Hide For You tab, Hide Grok/Spaces/Communities tabs, Hide ads/AI-disclosed/timeline slop, Hide premium upsell, Disable video scrolling, Hide Spaces bar, Remove share tracking params | Untested. All off by default. [Provenance](docs/X_PROVENANCE.md) |
-| ✅ | **YouTube Music, Reddit** | Morphe's own patches, unchanged | As upstream. [Upstream list](docs/UPSTREAM_README.md) |
+| 🚧 | **Snapchat** | 10 experimental Chat-only patches for `14.37.0.56` & `14.33.1.0`: Remove Stories/Discover, Spotlight, Map & Games tabs (friends' story rings stay in Chat), Hide My AI & Team Snapchat, Start on Chat, Disable ads & location, Spoof Snapchat signature | Untested. APKM required. All off by default — test account only. |
+| ✅ | **Reddit** | Morphe's patches + **anti-slop defaults** (default adult/slop keyword regex, hide For You tab, Communities shelf, Answers/Ask AI, People also search for, auto-refresh off) | Configurable in-app. [Upstream list](docs/UPSTREAM_README.md) |
+| ✅ | **YouTube Music** | Morphe's own patches, unchanged | As upstream. [Upstream list](docs/UPSTREAM_README.md) |
 
 > [!WARNING]
-> A patched WhatsApp can get your number banned. Only use it on a number you can lose.
+> Modified WhatsApp and Snapchat clients can get your account banned. Only use them on a number/account you can lose.
 
 <details>
 <summary><b>Where each app's code came from</b></summary>
@@ -80,6 +82,7 @@ What has actually been checked on a phone, versus what only builds:
 | Facebook | [Hushfacebook](https://github.com/SysAdminDoC/Hushfacebook) | [FACEBOOK_PROVENANCE.md](docs/FACEBOOK_PROVENANCE.md) |
 | Instagram | [HushGram](https://github.com/SysAdminDoc/HushGram) | [INSTAGRAM_PROVENANCE.md](docs/INSTAGRAM_PROVENANCE.md) |
 | X (NewX) | [crimera/piko](https://github.com/crimera/piko) | [X_PROVENANCE.md](docs/X_PROVENANCE.md) |
+| Snapchat | [josselinonduty/morphe-patches](https://github.com/josselinonduty/morphe-patches) | Chat-only subset, standalone (no settings UI bloat), all off by default |
 | WhatsApp | [MightyMichs-Patches](https://github.com/mich111discord/MightyMichs-Patches), lookups from [WaEnhancer](https://github.com/Dev4Mod/WaEnhancer) | [WHATSAPP_RESEARCH.md](docs/WHATSAPP_RESEARCH.md) |
 | Pixel Camera | [Gamer92000/pixelcamera-patches](https://github.com/Gamer92000/pixelcamera-patches), [matteomorganti/pixel10pro-camera-patches](https://github.com/matteomorganti/pixel10pro-camera-patches), [Akshayykadam/Pixel-Camera](https://github.com/Akshayykadam/Pixel-Camera) | [PIXELCAMERA.md](docs/PIXELCAMERA.md) |
 | YouTube, Gboard | Written here | [YOUTUBE_DECISIONS.md](docs/YOUTUBE_DECISIONS.md), [GBOARD_DECISIONS.md](docs/GBOARD_DECISIONS.md) |
