@@ -1,0 +1,33 @@
+/*
+ * Flyboy Patches - standalone YouTube compatibility metadata.
+ * Stacks side-by-side with official Morphe Patches (no MORPHE_BRANDING.TXT or extension clash).
+ */
+package app.morphe.patches.youtube
+
+import app.morphe.patcher.patch.ApkFileType
+import app.morphe.patcher.patch.AppTarget
+import app.morphe.patcher.patch.Compatibility
+
+internal object YouTubeCompatibility {
+    val YOUTUBE = Compatibility(
+        name = "YouTube",
+        packageName = "com.google.android.youtube",
+        apkFileType = ApkFileType.APK_REQUIRED,
+        appIconColor = 0xFF0033,
+        signatures = setOf(
+            // Android 13+
+            "5aad2bee6db95d17e05a08d7d1e64c10a1511879154483916b6ae6c7fd9cb0c6",
+            // Android 7+
+            "3d7a1223019aa39d9ea0e3436ab7c0896bfb4fb679f4de5fe7c23f326c8f994a",
+        ),
+        targets = listOf(
+            AppTarget(version = "21.50.524", minSdk = 29, isExperimental = true),
+            AppTarget(version = "21.49.128", minSdk = 29, isExperimental = true),
+            AppTarget(version = "21.47.485", minSdk = 29, isExperimental = true),
+            AppTarget(version = "21.35.448", minSdk = 29),
+            AppTarget(version = "21.28.208", minSdk = 29),
+            AppTarget(version = "21.23.492", minSdk = 28),
+            AppTarget(version = "20.26.46", minSdk = 26),
+        ),
+    )
+}
