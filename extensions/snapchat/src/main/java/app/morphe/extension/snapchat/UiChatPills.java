@@ -26,6 +26,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 @SuppressWarnings("unused")
 public final class UiChatPills {
     private static final String TAG = "FlyboySnap";
+    private static final String MAIN_ACTIVITY_NAME = "com.snap.mushroom.MainActivity";
     private static final float MAX_TOP_FRACTION = 0.25f;
     private static final long SCAN_DELAY_MS = 350;
     private static final Set<String> HIDDEN_LABELS =
@@ -33,16 +34,19 @@ public final class UiChatPills {
 
     private UiChatPills() {}
 
-    /** Hook attached to MainActivity.onCreate(). */
+    /** Hook attached to the declaring onCreate(Bundle) on MainActivity's class chain. */
     public static void watch(Activity activity) {
-        if (activity == null) return;
-        try {
-            View decor = activity.getWindow().getDecorView();
-            Handler handler = new Handler(Looper.getMainLooper());
-            AtomicBoolean queued = new AtomicBoolean();
-            decor.getViewTreeObserver().addOnGlobalLayoutListener(() -> {
-                if (!queued.compareAndSet(false, true)) return;
-                handler.postDelayed(() -> {
+        if (activity == null || !MAIN_ACTIVITY_NAME.equals(activity.getClass().getName())) return;
+        Handler handler = new Handler(Looper.getMainLooper());
+        // Defer until after onCreate finishes so getDecorView() never runs before theme/features.
+        handler.post(() -> {
+            try {
+                if (activity.isFinishing() || activity.isDestroyed() || activity.getWindow() == null) {
+                    return;
+                }
+                View decor = activity.getWindow().getDecorView();
+                AtomicBoolean queued = new AtomicBoolean();
+                Runnable runScan = () -> {
                     queued.set(false);
                     try {
                         if (!activity.isFinishing() && !activity.isDestroyed()) {
@@ -51,11 +55,16 @@ public final class UiChatPills {
                     } catch (Throwable failure) {
                         Log.w(TAG, "pill scan failed", failure);
                     }
-                }, SCAN_DELAY_MS);
-            });
-        } catch (Throwable failure) {
-            Log.w(TAG, "could not attach pill watcher", failure);
-        }
+                };
+                decor.getViewTreeObserver().addOnGlobalLayoutListener(() -> {
+                    if (!queued.compareAndSet(false, true)) return;
+                    handler.postDelayed(runScan, SCAN_DELAY_MS);
+                });
+                handler.postDelayed(runScan, SCAN_DELAY_MS);
+            } catch (Throwable failure) {
+                Log.w(TAG, "could not attach pill watcher", failure);
+            }
+        });
     }
 
     private static void scan(View root) {
