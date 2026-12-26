@@ -26,7 +26,7 @@
   <a href="#license"><b>License</b></a>
 </p>
 
-<p align="center"><sub>Unofficial fork of <a href="https://github.com/MorpheApp/morphe-patches">Morphe Patches</a> (based on <a href="https://github.com/ReVanced">ReVanced</a>). English-only, arm64 (~17 MB).</sub></p>
+<p align="center"><sub>Unofficial companion bundle for <a href="https://github.com/MorpheApp/morphe-patches">Morphe Patches</a> (~2.1 MB).</sub></p>
 
 ---
 
@@ -51,14 +51,14 @@ What has actually been checked on a phone, versus what merely builds:
 
 | | App | Short summary | Status |
 |---|---|---|---|
-| ✅ | **YouTube** | Standalone `Remove Shorts` (blocks Shorts playback) + `Hide Shorts shortcut & widget` — stacks cleanly with official Morphe | Works alongside official Morphe. [Decisions](docs/YOUTUBE_DECISIONS.md) |
+| ✅ | **YouTube** | Standalone `Remove Shorts` (playback, bottom tab, feed shelves & Search cards) + `Hide Shorts shortcut & widget` | Stacks cleanly with official Morphe. [Decisions](docs/YOUTUBE_DECISIONS.md) |
 | ✅ | **Gboard** | Local-only typing stats on device (no letters stored) | Works on Pixel 9 (GrapheneOS). Off by default. [Details](#gboard-typing-capture) |
 | ✅ | **Facebook** | Marketplace only — strips Feed, Reels, Watch, fake prices, ads & blocked sellers | Works on `585`; `589`/`591` & newer filters added. [Resume](docs/FACEBOOK_RESUME.md) |
 | 🚧 | **Pixel Camera** | Opens Ente / third-party gallery, Add Me without EdgeTPU, Pixel 11 Looks | Upstream-verified. [Details](docs/PIXELCAMERA.md) |
 | 🚧 | **WhatsApp** | Share multiple photos, Clone app, privacy & Meta AI toggles | Share helper checked pre-login; SMS rejected on clone. [Resume](docs/WHATSAPP_RESUME.md) |
 | 🚧 | **Instagram** | Start on Following, hide Reels tab/scrolling/Explore/Threads/AI & ads | `459.0.0.47.68`, off by default. [Provenance](docs/INSTAGRAM_PROVENANCE.md) |
 | 🚧 | **X (NewX)** | Live **Flyboy X Settings** menu — Grok (visible by default), Spaces, Communities, For You, ads, keywords, canonical URLs | `12.45.1–12.48.1`, off by default. [Provenance](docs/X_PROVENANCE.md) |
-| 🚧 | **Snapchat** | Chat-only — drops Discover, Spotlight, Map, Games & My AI; keeps friend stories in Chat | `14.37.0.56`, APKM required, off by default. |
+| ✅ | **Snapchat** | Chat-only — drops Discover, Spotlight, Map, Games, My AI & Team Snapchat (SQL + shortcut bar + rows), AMOLED dark; keeps friend stories in Chat | `14.37.0.56`, APKM required, off by default. |
 | 🚧 | **Pinterest** | Removes sponsored & AI-labeled Pins; kills AppsFlyer, Google Engage, trackers, ad views & tracking params | `14.39.0–14.47.0`, off by default. |
 
 <sub>For **Reddit** anti-slop setup on official Morphe, enable: keyword filter regex, hide For You tab, hide Communities shelf, hide Answers preview, hide Ask button, hide "People also search for", and disable home auto-refresh.</sub>
@@ -74,15 +74,14 @@ What has actually been checked on a phone, versus what merely builds:
 
 | App | Target version(s) | Patches added / customized here |
 |---|---|---|
-| **YouTube** | `21.35.448` | Remove Shorts (default-on hide options; removes "Open Shorts in regular player" & "Skip live Shorts") |
-| **Gboard** | `18.5.4.993608717` | Typing capture (local) — pair with **Clone app** |
-| **Facebook** | `591.1.0.61.56`, `589.0.0.103.55`, `585.0.0.47.54` | Marketplace-only tab bar, ad & update-prompt blocks (`Hushfacebook v0.29.0`), fake/stand-in price filter (`$1`, `$123`, `$1234`, `$1111`, `$999999`), optional `$0` toggle, title-word filter, blocked seller ID list, chat privacy toggles |
-| **Reddit** | Upstream targets | Defaults on: whole-word adult/slop keyword regex, hide For You tab, Communities shelf, Answers preview, Ask AI button, People also search for, disable home auto-refresh |
-| **Pixel Camera** | See [PIXELCAMERA.md](docs/PIXELCAMERA.md) | Third-party gallery (Ente or default), Add Me without EdgeTPU, Pixel 11 Camera Looks, Quick Access, Creator Suite, Portrait, Photo saving, clone |
-| **WhatsApp** | `2.26.49.97` / `2.26.48.72` | 12 patches: Share multiple photos, Clone WhatsApp, typing, last seen, view once, Meta AI, read receipts, keep deleted messages, and more |
+| **YouTube** | `21.35.448` | 2 patches: Remove Shorts (blocks playback, hides bottom-bar tab, filters Shorts shelves & generic Search/feed cards via lazy protobuf inspection), Hide Shorts shortcut & widget |
+| **Gboard** | `18.5.4.993608717` | 1 patch: Typing capture (local) — pair with **Clone app** |
+| **Facebook** | `591.1.0.61.56`, `589.0.0.103.55`, `585.0.0.47.54` | 1 patch + in-app settings menu: Marketplace-only tab bar, ad & update-prompt blocks (`Hushfacebook v0.29.0`), fake/stand-in price filter (`$1`, `$123`, `$1234`, `$1111`, `$999999`), optional `$0` toggle, title-word filter, blocked seller ID list, chat privacy toggles |
+| **Pixel Camera** | See [PIXELCAMERA.md](docs/PIXELCAMERA.md) | 9 patches: Third-party gallery (Ente or default), Add Me without EdgeTPU, Pixel 11 Camera Looks, Quick Access, Creator Suite, Portrait, Photo saving, clone |
+| **WhatsApp** | `2.26.49.97` / `2.26.48.72` | 12 patches: Share multiple photos, Clone WhatsApp, typing, last seen, view once, Meta AI, read receipts, keep deleted messages (4/5-param revoke), and more |
 | **Instagram** | `459.0.0.47.68` | 9 patches: Start Home on Following, Hide Reels tab, Disable Reels scrolling, Hide Reels & suggested slop in feed, Hide Explore grid, Hide Threads banner, Hide ads, Hide Meta AI, Remove advertising ID |
-| **X (NewX)** | `12.45.1–12.48.1` | 7 patches: Hide For You tab, Hide Grok/Spaces/Communities tabs, Hide ads/AI-disclosed/timeline slop, Hide premium upsell, Disable video scrolling, Hide Spaces bar, Remove share tracking params |
-| **Snapchat** | `14.37.0.56`, `14.33.1.0` | 10 patches: Remove Stories/Discover tab (friend story rings stay in Chat), Remove Spotlight tab, Remove Map tab, Remove Games tab, Hide My AI, Hide Team Snapchat, Start on Chat, Disable ads, Disable location, Spoof Snapchat signature |
+| **X (NewX)** | `12.45.1–12.48.1` | 12 patches: Live Flyboy X Settings menu, keyword filter, open canonical URLs, Hide For You / Grok / Spaces / Communities tabs, Hide Grok in drawer, Hide new posts pill, Hide ads & AI-disclosed slop, Hide premium upsell, Disable video scrolling, Hide Spaces bar, Remove share tracking |
+| **Snapchat** | `14.37.0.56`, `14.33.1.0` | 12 patches: Remove Stories/Discover (friend story rings stay in Chat), Spotlight, Map & Games tabs, Hide My AI & Team Snapchat (SQL contact filter + row filter), Hide My AI & Games chat pills (shortcut-bar model filter), Start on Chat, AMOLED dark theme, Disable ads, Disable location, Spoof Snapchat signature |
 | **Pinterest** | `14.39.0–14.47.0` | 7 patches: Hide sponsored and AI-labeled Pins, Disable AppsFlyer tracking, Disable Google Engage (manifest + worker), Disable third-party trackers (AdMob, Bugsnag, Firebase, Privacy Sandbox, `AD_ID`), Neutralize advertising ID, Hide ad views, Sanitize shared & copied links (offline) |
 
 </details>

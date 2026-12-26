@@ -11,6 +11,9 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 
 import java.lang.reflect.Field;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 public final class UiChatList {
@@ -18,6 +21,7 @@ public final class UiChatList {
 
     public static final int MY_AI = 1;
     public static final int TEAM_SNAPCHAT = 2;
+    public static final int GAMES = 4;
 
     private static volatile int enabled;
     private static boolean warned;
@@ -26,6 +30,9 @@ public final class UiChatList {
             Pattern.compile("(?m)(?:feedDisplayName|friendDisplayName):\\s*My AI\\s*$");
     private static final Pattern TEAM_ROW =
             Pattern.compile("(?m)(?:feedDisplayName|friendDisplayName):\\s*Team Snapchat\\s*$");
+
+    // The shortcut model's toString() starts with "Shortcut(id=<id>,".
+    private static final Pattern SHORTCUT_ID = Pattern.compile("^Shortcut\\(id=([^,]*),");
 
     public static void enable(int mask) {
         enabled |= mask;
@@ -38,8 +45,31 @@ public final class UiChatList {
         if (row != null) setHidden(row, isHidden(model.toString()));
     }
 
+    /** Drops hidden shortcuts (My AI, Games) from the bar above the Chat list at the model layer. */
+    public static List<?> filterShortcuts(List<?> shortcuts) {
+        if (shortcuts == null || enabled == 0) return shortcuts;
+        List<Object> kept = new ArrayList<>(shortcuts.size());
+        for (Object shortcut : shortcuts) {
+            if (!hiddenShortcut(String.valueOf(shortcut))) kept.add(shortcut);
+        }
+        return kept.size() == shortcuts.size() ? shortcuts : kept;
+    }
+
+    private static boolean hiddenShortcut(String shortcut) {
+        Matcher id = SHORTCUT_ID.matcher(shortcut);
+        if (!id.find()) return false;
+        switch (id.group(1)) {
+            case "my_ai-list-id":
+                return (enabled & MY_AI) != 0;
+            case "games-chat-list-id":
+                return (enabled & GAMES) != 0;
+            default:
+                return false;
+        }
+    }
+
     static boolean isHidden(String model) {
-        if (!warned && !model.contains("feedDisplayName: ")) {
+        if (!warned && !model.contains("feedDisplayName: ") && !model.contains("friendDisplayName: ")) {
             warned = true;
             Log.w("FlyboySnap", "chat row model has no display name, rows are not hidden");
         }
