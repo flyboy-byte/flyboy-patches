@@ -1,0 +1,146 @@
+{
+ "package": "com.windyty.android",
+ "name": "Windy",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Windy Pro features by patching the versioned JS bundle. Sets subscription store default to 'premium' (P1), forces gr=true (P2) and hasAny()=true (P3) at module load. Prevents cu() from clearing the subscription store (P4) and flips its body class call from remove to add (P5), ensuring the 'subs-premium' CSS class persists on <body> even when the server reports no active subscription. Unlocks higher tile zoom, 1-hour forecast steps, premium minifest API params, the premium calendar view, and all premium UI.",
+     "default": true,
+     "versions": [
+      "com.windyty.android@51.0.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Stops AppsFlyer, Facebook App Events and Windy's own usage statistics and error reports.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.windyty.android@51.3.2",
+      "com.windyty.android@51.4.4",
+      "com.windyty.android@51.5.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes \"Log in with Google\" work by signing in through microG RE (GmsCore) instead of Google Play services. Needs microG RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.windyty.android@51.3.2",
+      "com.windyty.android@51.4.4",
+      "com.windyty.android@51.5.0"
+     ]
+    },
+    {
+     "name": "Hide news",
+     "description": "Removes the news article under the weather on the start screen. Weather alerts still show there.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.windyty.android@51.3.2",
+      "com.windyty.android@51.4.4",
+      "com.windyty.android@51.5.0"
+     ]
+    },
+    {
+     "name": "Premium unlock",
+     "description": "Unlocks client-side Windy Pro features (deeper map zoom, premium screens and settings). Server-gated features like 1-hour and 15-day location forecasts remain unchanged.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "com.windyty.android@51.3.2",
+      "com.windyty.android@51.4.4",
+      "com.windyty.android@51.5.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Enables some app features locked behind the subscription paywall. Not all premium functionality is available.",
+     "default": true,
+     "versions": [
+      "com.windyty.android@51.0.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pigfoot/morphe-patches",
+   "url": "https://github.com/pigfoot/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-04",
+   "author": "pigfoot",
+   "description": "App-scoped Morphe patches built with the official Gradle template",
+   "changelogUrl": "https://raw.githubusercontent.com/pigfoot/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pigfoot/morphe-patches",
+   "patches": [
+    {
+     "name": "Windy local premium features",
+     "description": "Enable Premium features and home-screen widgets in Windy. This does not add a paid subscription to your account; some weather data may still require one.",
+     "default": true,
+     "versions": [
+      "com.windyty.android@51.3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mben25/morphe-patches",
+   "url": "https://github.com/mben25/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-24",
+   "author": "mben25",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/mben25/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mben25/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Windy Premium UI and features client-side by patching the JS bundle (store default 'premium', hasAny()=true, clearTier() neutralised, subs-premium body class) and forces the widgets' native premium check to true. Server-side premium data still requires a real subscription. Note: the map needs WebGL — it stays gray on WebViews that block WebGL (e.g. Cromite SystemWebView).",
+     "default": true,
+     "versions": [
+      "com.windyty.android@51.5.0",
+      "com.windyty.android@51.4.4",
+      "com.windyty.android@51.3.2",
+      "com.windyty.android@51.2.1",
+      "com.windyty.android@51.0.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "package": "com.valvesoftware.android.steam.friendsui",
+ "name": "Steam Chat",
+ "bundles": [
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Black theme",
+     "description": "Makes the dark gray backgrounds of the app black. Bars, fields and borders stay a very dark gray, so they can still be told apart.",
+     "default": true,
+     "category": "Look",
+     "versions": [
+      "com.valvesoftware.android.steam.friendsui@1.1",
+      "com.valvesoftware.android.steam.friendsui@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block error reports",
+     "description": "Stops the app from sending reports about its own errors to Valve.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.valvesoftware.android.steam.friendsui@1.1",
+      "com.valvesoftware.android.steam.friendsui@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Changes the package name, so the patched app installs next to the official Steam Chat app instead of replacing it. Push notifications and chat links may not work in the clone.",
+     "category": "App",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of the cloned app. Each install needs its own package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.valvesoftware.android.steam.friendsui.clone",
+       "values": {
+        "Default": "com.valvesoftware.android.steam.friendsui.clone"
+       }
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown under the clone's launcher icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Steam Chat Clone",
+       "values": {
+        "Default": "Steam Chat Clone",
+        "Steam Chat": "Steam Chat"
+       }
+      }
+     ],
+     "versions": [
+      "com.valvesoftware.android.steam.friendsui@1.1",
+      "com.valvesoftware.android.steam.friendsui@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide typing",
+     "description": "Doesn't tell a friend that you are typing a message to them. You still see when they type.",
+     "category": "Privacy",
+     "versions": [
+      "com.valvesoftware.android.steam.friendsui@1.1",
+      "com.valvesoftware.android.steam.friendsui@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions the chat doesn't need: the phone's state, changing system settings and the Google Play install referrer. The camera, microphone, photos and notifications stay.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.valvesoftware.android.steam.friendsui@1.1",
+      "com.valvesoftware.android.steam.friendsui@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

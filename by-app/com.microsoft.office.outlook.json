@@ -1,0 +1,147 @@
+{
+ "package": "com.microsoft.office.outlook",
+ "name": "Outlook",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Add custom themes",
+     "description": "Adds Custom color and Custom picture to Outlook's theme picker. Pick any color on a color wheel or any photo from the gallery.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "Add unread shortcut",
+     "description": "Adds an Unread shortcut to the Outlook icon that opens unread mail from every account.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "Fix sign-in",
+     "description": "Fixes signing in with Microsoft accounts.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "Floating navigation bar",
+     "description": "Shows the bottom tabs in a floating bar over the page, as Liquid glass or Material 3. Glass blur requires Android 12 or later, and the glass lens requires Android 13 or later.",
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in to Google accounts through MicroG instead of Google Play Services. Requires MicroG 7, or MicroG 8 if selected in the options.",
+     "default": true,
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "7",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "Hide Copilot",
+     "description": "Hides Copilot chat, summaries, scheduling and writing help on all accounts, regardless of the Copilot setting in Outlook.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "Hide navigation buttons",
+     "description": "Hides Calendar, Apps or the whole bottom bar. Choose which in the patches menu.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "Keep messages unread",
+     "description": "Leaves messages unread after opening them, or flagging or moving them from the reading pane.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "Material 3 loading indicator",
+     "description": "Shows morphing Material 3 Expressive shapes in place of loading spinners and the pull to refresh ring.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "Open email templates",
+     "description": "Opens .oft template attachments as new drafts without a Microsoft 365 subscription.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "Remove inbox ads",
+     "description": "Removes sponsored messages from Focused and Other.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "Select multiple search results",
+     "description": "Long-press search results to select several, then mark, move or delete them together. Mail tab of search only.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    },
+    {
+     "name": "Summarize messages with AI (BYOK)",
+     "description": "Adds Summarize with AI to the three-dot menu of an open email and to the menus that appear when you select emails in the inbox. The panel summarizes one email, or several selected emails together, and answers follow-up questions with any OpenAI-compatible provider and your own API key. Set the provider, model, key and custom instructions in Outlook settings, hxreborn patches, AI summary.",
+     "versions": [
+      "com.microsoft.office.outlook@5.2645.1",
+      "com.microsoft.office.outlook@5.2647.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

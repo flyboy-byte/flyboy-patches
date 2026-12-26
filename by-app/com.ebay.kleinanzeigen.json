@@ -1,0 +1,36 @@
+{
+ "package": "com.ebay.kleinanzeigen",
+ "name": "Kleinanzeigen",
+ "bundles": [
+  {
+   "repo": "2eno/morphe-patches",
+   "url": "https://github.com/2eno/morphe-patches",
+   "stars": 12,
+   "updated": "2026-10-10",
+   "author": "2eno",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/2eno/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=2eno/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide Pur",
+     "description": "Hides the offers of the ad free subscription \"Kleinanzeigen Pur\".",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides ads in the feed, search results and listings, and the promoted sellers in the feed.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Sanitize sharing links",
+     "description": "Removes the tracking parameters (utm_*) from shared listing and profile links.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

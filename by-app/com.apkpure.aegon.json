@@ -1,0 +1,118 @@
+{
+ "package": "com.apkpure.aegon",
+ "name": "APKPure",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking (Firebase, Facebook App Events, AppMetrica, Tencent Bugly, RMonitor, Beacon and Qimei device IDs) and removes the dialog that asks to send Android device info.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.apkpure.aegon@3.20.8605",
+      "com.apkpure.aegon@3.20.8606"
+     ]
+    },
+    {
+     "name": "Disable animated icons",
+     "description": "Shows the first frame of animated images, such as the shining icons of sponsored apps, and keeps the share icon on the app detail page fixed.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.apkpure.aegon@3.20.8605",
+      "com.apkpure.aegon@3.20.8606"
+     ]
+    },
+    {
+     "name": "Disable auto scan",
+     "description": "Stops the Me page from scanning the storage for junk files every time it opens.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.apkpure.aegon@3.20.8605",
+      "com.apkpure.aegon@3.20.8606"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes \"Continue with Google\" work by signing in through microG RE (GmsCore) instead of Google Play services. Needs microG RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.apkpure.aegon@3.20.8605",
+      "com.apkpure.aegon@3.20.8606"
+     ]
+    },
+    {
+     "name": "Hide Games and Tools tabs",
+     "description": "Removes the Games and Tools tabs from the navigation bar.",
+     "default": true,
+     "category": "Navigation bar",
+     "versions": [
+      "com.apkpure.aegon@3.20.8605",
+      "com.apkpure.aegon@3.20.8606"
+     ]
+    },
+    {
+     "name": "Hide Telegram channel",
+     "description": "Removes the APKPure Telegram channel card from every page and the Telegram button in the app detail toolbar.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.apkpure.aegon@3.20.8605",
+      "com.apkpure.aegon@3.20.8606"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the splash ad, the sponsored banner on app pages, the sponsored apps marked \"AD\" and every other ad slot.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.apkpure.aegon@3.20.8605",
+      "com.apkpure.aegon@3.20.8606"
+     ]
+    },
+    {
+     "name": "Hide cleaner",
+     "description": "Removes the junk cleaner card and the Battery Saver, App Cleaner, Large Files and More Functions shortcuts from the Me page.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.apkpure.aegon@3.20.8605",
+      "com.apkpure.aegon@3.20.8606"
+     ]
+    },
+    {
+     "name": "Hide promos",
+     "description": "Removes APKPure's own promotions: promo popups, the floating promo, the Must-Have Apps popup, the Exploring card, the game tools card, the Game Discount banner and Weekly Recommend Apps.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.apkpure.aegon@3.20.8605",
+      "com.apkpure.aegon@3.20.8606"
+     ]
+    },
+    {
+     "name": "Static search hint",
+     "description": "Keeps the search box on its own \"Search apps & games\" text instead of rotating through server hints.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.apkpure.aegon@3.20.8605",
+      "com.apkpure.aegon@3.20.8606"
+     ]
+    }
+   ]
+  }
+ ]
+}

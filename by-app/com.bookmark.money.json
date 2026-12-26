@@ -1,0 +1,36 @@
+{
+ "package": "com.bookmark.money",
+ "name": "Money Lover",
+ "bundles": [
+  {
+   "repo": "HaiGH-Space/morphe-patches",
+   "url": "https://github.com/HaiGH-Space/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-26",
+   "author": "HaiGH-Space",
+   "description": "Custom patches for apps. Have an app you want patched? Open an issue! If you find these patches useful, consider giving the repo a star ⭐.",
+   "changelogUrl": "https://raw.githubusercontent.com/HaiGH-Space/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HaiGH-Space/morphe-patches",
+   "patches": [
+    {
+     "name": "MicroG Support",
+     "description": "Support login via MicroG RE",
+     "default": true,
+     "versions": [
+      "com.bookmark.money@8.98.0.207",
+      "com.bookmark.money@8.79.0.174"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks local Premium features (unlimited wallets & budgets, CSV/Excel export, no ads). Online bank sync (Linked Wallet) requires server-side API.",
+     "default": true,
+     "versions": [
+      "com.bookmark.money@8.98.0.207",
+      "com.bookmark.money@8.79.0.174"
+     ]
+    }
+   ]
+  }
+ ]
+}

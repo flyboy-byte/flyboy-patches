@@ -1,0 +1,70 @@
+{
+ "package": "com.vmi.apneo.android",
+ "name": "Apneo",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Apneo Pro (Root)",
+     "description": "Unlocks all Pro features by forcing the web app's profile funnel (`fromRemoteUserProfile`) to report `subscriptionState=Subscribed` and `lockState=Unlocked`, regardless of the server-computed entitlement. Also falls back to Firebase guest sign-in (anonymous, then a generated email/password account) when Google Sign-In fails (e.g. on re-signed builds whose SHA-1 is not registered in the developer's Firebase project). Server-side receipt validation is left untouched. Requires root: use a mount install so Google Sign-In still sees the original signing certificate (standalone re-signed builds fail its SHA-1 check, and this project's Anonymous/Email providers are disabled).",
+     "default": true,
+     "versions": [
+      "com.vmi.apneo.android@1.5.13827"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Disable trackers",
+     "description": "Disables Adjust attribution/analytics (Cordova plugin calls, referrer receiver and lifecycle provider), Google Analytics for Firebase collection (plugin methods, measurement components and documented opt-out flags), and Facebook auto app events/advertiser-ID collection while keeping Facebook login working. Removes AD_ID, install-referrer and AdServices advertising permissions.",
+     "default": true,
+     "versions": [
+      "com.vmi.apneo.android@1.5.13827"
+     ]
+    },
+    {
+     "name": "Google Sign-In support",
+     "description": "Enables native MicroG/GmsCore Google Sign-In compatibility for Apneo after re-signing: original-certificate identity metadata, package visibility, account permissions and bundled Play Services availability checks. Requires an installed MicroG/gmsCore fork with a signed-in Google account; Google and Apneo server-side account checks still apply.",
+     "default": true,
+     "versions": [
+      "com.vmi.apneo.android@1.5.13827"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds the native-themed Morphe settings screen opened from the launcher long-press shortcut and a bottom-right Morphe 'M' FAB, with Telegram updates, pause, backup/restore and diagnostics.",
+     "default": true,
+     "category": "Settings",
+     "versions": [
+      "com.vmi.apneo.android@1.5.13827"
+     ]
+    },
+    {
+     "name": "Unlock Apneo Pro (client-side)",
+     "description": "Forces the bundled Apneo web UI's profile subscription state to Subscribed and unlock state to Unlocked so locally gated Pro screens open. Experimental and client-side only: the Apneo account and receipt remain unsubscribed on the server, and server-checked actions may still be limited.",
+     "versions": [
+      "com.vmi.apneo.android@1.5.13827"
+     ]
+    }
+   ]
+  }
+ ]
+}

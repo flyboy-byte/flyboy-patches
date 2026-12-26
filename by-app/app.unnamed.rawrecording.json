@@ -1,0 +1,48 @@
+{
+ "package": "app.unnamed.rawrecording",
+ "name": "Mereframe",
+ "bundles": [
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 40,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Allow re-signed/sideloaded installs",
+     "description": "Neutralizes Mereframe's install-integrity checks so patched (re-signed) builds start normally instead of showing the installation-refused screen. Required for any other patch here to be usable.",
+     "default": true,
+     "versions": [
+      "app.unnamed.rawrecording@0.8.4"
+     ]
+    },
+    {
+     "name": "Bypass native integrity checks",
+     "description": "Neutralizes libunnamed_raw.so's five ARM64 self-integrity gates (BTI/PAC-safe) and wraps the session-opening plus every other native-calling bridge wrapper in a real JVM try/catch that fails open on integrity errors. Required together with 'Allow re-signed/sideloaded installs'.",
+     "default": true,
+     "versions": [
+      "app.unnamed.rawrecording@0.8.4"
+     ]
+    },
+    {
+     "name": "Diagnostic crash log",
+     "description": "DIAGNOSTIC ONLY - writes the full stack trace to Downloads/mereframe-crash-*.txt when the app crashes, for remote diagnosis. Off by default; enable when asked to produce a crash log. Chain-forwards to the original crash handler.",
+     "versions": [
+      "app.unnamed.rawrecording@0.8.4"
+     ]
+    },
+    {
+     "name": "Unlock Pro features",
+     "description": "Unlocks all Mereframe Pro features locally across both the Kotlin entitlement resolver (Qu.k/m) and the native license/session verifier (Bf1c089 + libunnamed_raw.so), eliminating paywall popups and capture/editor SecurityException crashes. Pair with 'Allow re-signed/sideloaded installs' and 'Bypass native integrity checks'.",
+     "versions": [
+      "app.unnamed.rawrecording@0.8.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

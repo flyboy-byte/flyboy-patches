@@ -1,0 +1,77 @@
+{
+ "package": "com.eet.settings.launcher",
+ "name": "Settings Home",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 40,
+   "updated": "2026-12-26",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Block ads",
+     "description": "Removes the app-open, banner, and native ads.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.eet.settings.launcher@1.6.6",
+      "com.eet.settings.launcher@1.6.7",
+      "com.eet.settings.launcher@1.6.9",
+      "com.eet.settings.launcher@1.6.4"
+     ]
+    },
+    {
+     "name": "Block analytics & tracking",
+     "description": "Stops the app's analytics, attribution, session-recording, and marketing trackers.",
+     "category": "Privacy",
+     "versions": [
+      "com.eet.settings.launcher@1.6.6",
+      "com.eet.settings.launcher@1.6.7",
+      "com.eet.settings.launcher@1.6.9",
+      "com.eet.settings.launcher@1.6.4"
+     ]
+    },
+    {
+     "name": "Disable Pairip license check",
+     "description": "Lets the patched app start by skipping Google's Pairip license check.",
+     "default": true,
+     "category": "Setup",
+     "versions": [
+      "com.fox.foxone@1.25.1",
+      "com.fox.foxone@1.26.0",
+      "com.fox.foxone@1.28.0",
+      "com.fox.foxone@1.24.0",
+      "com.dealseekorg.dealseek@1.65.0",
+      "com.dealseekorg.dealseek@1.66.17",
+      "com.dealseekorg.dealseek@1.67.0",
+      "com.dealseekorg.dealseek@1.68.6",
+      "com.dealseekorg.dealseek@1.64.0",
+      "com.dealnews.android.ui@10.7.4",
+      "com.dealnews.android.ui@10.7.2",
+      "com.dealnews.android.ui@10.7.1",
+      "com.whaleshark.retailmenot@10.1.0",
+      "com.whaleshark.retailmenot@10.2.0",
+      "com.whaleshark.retailmenot@10.0.6",
+      "com.eet.settings.launcher@1.6.6",
+      "com.eet.settings.launcher@1.6.7",
+      "com.eet.settings.launcher@1.6.9",
+      "com.eet.settings.launcher@1.6.4",
+      "gov.whitehouse.app@47.7.11",
+      "gov.whitehouse.app@47.7.13",
+      "gov.whitehouse.app@47.7.8",
+      "gov.usda.fs.nfg@1.3.0",
+      "gov.usda.fs.nfg@1.4.0",
+      "com.moviebase@7.7.1",
+      "com.moviebase@7.7.2",
+      "com.moviebase@7.8.1",
+      "com.moviebase@7.7.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

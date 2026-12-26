@@ -1,0 +1,151 @@
+{
+ "package": "com.guardian",
+ "name": "The Guardian",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.guardian@6.244.23717"
+     ]
+    },
+    {
+     "name": "Disable article limit",
+     "description": "Removes the article limit.",
+     "default": true,
+     "versions": [
+      "com.guardian@6.244.23717"
+     ]
+    },
+    {
+     "name": "Disable nags",
+     "description": "Hides onboarding screens, tooltips, nudge cards, promo offers and the review request.",
+     "default": true,
+     "options": [
+      {
+       "key": "onboarding",
+       "title": "Onboarding and welcome",
+       "description": "Hides the welcome screen, the homepage onboarding cards and the homepage customisation banners.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "notificationPrompts",
+       "title": "Notification prompts",
+       "description": "Hides the prompts and cards that ask you to turn on notifications.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "tooltips",
+       "title": "Tooltips and badges",
+       "description": "Hides the tooltips and the blue badges on new tabs.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "cards",
+       "title": "Nudge cards",
+       "description": "Hides the cards that suggest features, teams to follow and feedback.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "promos",
+       "title": "Promo offers",
+       "description": "Hides the subscription promo offers and price-rise messages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "reviewRequest",
+       "title": "Play review request",
+       "description": "Skips the Google Play review request.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.guardian@6.244.23717"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.guardian@6.244.23717"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Fixes push notifications.",
+     "default": true,
+     "versions": [
+      "com.guardian@6.244.23717"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Hides the tabs you choose from the bottom bar.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideMyGuardian",
+       "title": "Hide My Guardian",
+       "description": "Removes the My Guardian tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hidePodcasts",
+       "title": "Hide Podcasts",
+       "description": "Removes the Podcasts tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hidePuzzles",
+       "title": "Hide Puzzles",
+       "description": "Removes the Puzzles tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.guardian@6.244.23717"
+     ]
+    }
+   ]
+  }
+ ]
+}

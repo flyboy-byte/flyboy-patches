@@ -1,0 +1,55 @@
+{
+ "package": "com.lumina.wallpapers",
+ "name": "Lumina Walls",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 85,
+   "updated": "2026-12-26",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Lumina PairIP License Bypass",
+     "description": "Disables the PairIP license check (Play licensing service validation + signed-response verification + paywall/error dialog + forced System.exit). Required for patched APKs — the original check fails on any non-Play signature and force-closes the app.",
+     "default": true,
+     "versions": [
+      "com.lumina.wallpapers@1.0.2.6"
+     ]
+    },
+    {
+     "name": "Lumina Premium",
+     "description": "Unlocks all premium wallpapers and categories.",
+     "default": true,
+     "versions": [
+      "com.lumina.wallpapers@1.0.2.6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Paresh-Maheshwari/paresh-patches",
+   "url": "https://gitlab.com/Paresh-Maheshwari/paresh-patches",
+   "stars": 76,
+   "updated": "2026-11-01",
+   "author": "Paresh-Maheshwari",
+   "description": "Morphe patches",
+   "changelogUrl": "https://gitlab.com/Paresh-Maheshwari/paresh-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=Paresh-Maheshwari/paresh-patches",
+   "patches": [
+    {
+     "name": "Lumina Premium",
+     "description": "Unlocks all premium wallpapers and categories.",
+     "default": true,
+     "versions": [
+      "com.lumina.wallpapers@1.0.2.4",
+      "com.lumina.wallpapers@1.0.2.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "package": "yogaworkout.dailyyoga.go.weightloss.loseweight",
+ "name": "Yoga for Weight Loss",
+ "bundles": [
+  {
+   "repo": "binolus/bino-morphe-patch",
+   "url": "https://github.com/binolus/bino-morphe-patch",
+   "stars": 1,
+   "updated": "2026-12-26",
+   "author": "binolus",
+   "description": "Custom Morphe patches for supported apps",
+   "changelogUrl": "https://raw.githubusercontent.com/binolus/bino-morphe-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=binolus/bino-morphe-patch",
+   "patches": [
+    {
+     "name": "Bypass certificate checks",
+     "description": "Makes the app's signature checks see the original signing certificate.",
+     "default": true,
+     "versions": [
+      "yogaworkout.dailyyoga.go.weightloss.loseweight@1.10.8"
+     ]
+    },
+    {
+     "name": "Bypass native signature check",
+     "description": "Disables the native liblpcore signature check so the repatched APK can decrypt its resources.",
+     "default": true,
+     "versions": [
+      "yogaworkout.dailyyoga.go.weightloss.loseweight@1.10.8"
+     ]
+    },
+    {
+     "name": "Google login via MicroG-RE",
+     "description": "Routes Google Sign-In to MicroG-RE (supports both the app.revanced.android.gms and app.morphe.android.gms packages) and spoofs the original package and signing certificate. Requires MicroG-RE installed and signed in.",
+     "default": true,
+     "versions": [
+      "yogaworkout.dailyyoga.go.weightloss.loseweight@1.10.8"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium features and removes ads by forcing the premium check to true.",
+     "default": true,
+     "versions": [
+      "yogaworkout.dailyyoga.go.weightloss.loseweight@1.10.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

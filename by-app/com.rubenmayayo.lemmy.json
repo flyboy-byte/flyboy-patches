@@ -1,0 +1,27 @@
+{
+ "package": "com.rubenmayayo.lemmy",
+ "name": "Boost for Lemmy",
+ "bundles": [
+  {
+   "repo": "Apostolique/apos-morphe-patches",
+   "url": "https://github.com/Apostolique/apos-morphe-patches",
+   "stars": 2,
+   "updated": "2026-08-25",
+   "author": "Apostolique",
+   "description": "Unofficial Morphe patch bundle for Boost for Lemmy.",
+   "changelogUrl": "https://raw.githubusercontent.com/Apostolique/apos-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Apostolique/apos-morphe-patches",
+   "patches": [
+    {
+     "name": "Boost for Tildes",
+     "description": "Adds tildes.net to Boost for Lemmy, as an account beside the Lemmy ones.",
+     "default": true,
+     "versions": [
+      "com.rubenmayayo.lemmy@1.0.32",
+      "com.rubenmayayo.lemmy@1.0.33 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

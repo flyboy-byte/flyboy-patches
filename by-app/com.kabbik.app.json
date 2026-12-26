@@ -1,0 +1,36 @@
+{
+ "package": "com.kabbik.app",
+ "name": "Kabbik",
+ "bundles": [
+  {
+   "repo": "HellLord77/media-patches",
+   "url": "https://github.com/HellLord77/media-patches",
+   "stars": 11,
+   "updated": "2026-12-25",
+   "author": "HellLord77",
+   "description": "Media Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/HellLord77/media-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HellLord77/media-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP",
+     "description": "Bypasses PairIP checks.",
+     "default": true,
+     "versions": [
+      "com.kabbik.app@1.8.2 (experimental)",
+      "com.kabbik.app@1.7.12 (experimental)"
+     ]
+    },
+    {
+     "name": "Temp user",
+     "description": "Log in as subscribed temp user.",
+     "default": true,
+     "versions": [
+      "com.kabbik.app@1.8.2 (experimental)",
+      "com.kabbik.app@1.7.12 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

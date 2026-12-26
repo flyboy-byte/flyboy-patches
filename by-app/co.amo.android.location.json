@@ -1,0 +1,153 @@
+{
+ "package": "co.amo.android.location",
+ "name": "Bump",
+ "bundles": [
+  {
+   "repo": "ImNoammm/Noams-Morphe-Patches",
+   "url": "https://github.com/ImNoammm/Noams-Morphe-Patches",
+   "stars": 64,
+   "updated": "2026-12-26",
+   "author": "ImNoammm",
+   "description": "My Morphe patches for the apps I use, in one source for Morphe Manager.",
+   "changelogUrl": "https://raw.githubusercontent.com/ImNoammm/Noams-Morphe-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ImNoammm/Noams-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Client side premium unlock",
+     "description": "Adds a switch in Noam's Patches. When it's on, Bump treats your account as Bump Club on the client: premium UI unlocks and upsells disappear. The server still knows you are not subscribed.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Clone Bump",
+     "description": "Renames the app to co.amo.android.location.noam so it installs next to the real Bump app instead of over it. The clone needs \"Map without root\" to have a map.",
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Disable analytics and trackers",
+     "description": "Stops Amplitude, AppsFlyer, Firebase Analytics and Sentry crash reports from sending what you do in the app, and removes the advertising id permissions.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Fake my location",
+     "description": "Adds a switch in Noam's Patches. When it's on, friends see you at a spot you pick instead of where you really are. Hold a spot on Bump's map to pick it. It doesn't use a mock location app, so Bump doesn't mark the location as faked.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Friends' stickers on the side",
+     "description": "Adds a switch in Noam's Patches. When it's on, stickers friends send show as a small list in the top-left corner instead of Bump's full-screen takeover. Tapping a line tells the friend you got it.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Ghost mode",
+     "description": "Adds a Ghost mode button on the map, under the notifications bell. When it's on, Bump doesn't send that you have the app open, that you're in a chat, or what you're doing there, typing included. Location sharing keeps working.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Hebrew in chat",
+     "description": "Hebrew and Arabic messages run from the right, start at the right, and keep their words whole. Messages in English stay as they are.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Hidden features",
+     "description": "Adds switches in Noam's Patches for features Bump has but keeps off.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Hide Bump Club banner",
+     "description": "Bump's banner that advertises Bump Club, its paid subscription, never shows.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Hide my battery",
+     "description": "Adds a switch in Noam's Patches. When it's on, friends see your battery at a percent you pick (100 unless you change it), not charging and with battery saver off, whatever your phone's real battery is.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Hide my calls",
+     "description": "Adds a switch in Noam's Patches. When it's on, Bump doesn't send that you're on a call, for phone calls and calls in other apps.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Hide that I looked",
+     "description": "Adds a switch in Noam's Patches. When it's on, friends don't see you in their profile viewers or map viewers when you open the map or their profile, or check their spot. Their profile and location still load.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Map without root",
+     "description": "Google only sends Bump's map to an app signed by amo, so without root it stays empty. This shows a free map from OpenStreetMap instead, in Bump's own colors, with satellite photos too. With root (Root mount mode) Bump keeps Google's map.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "No forced update",
+     "description": "The app never locks you out to make you update. It keeps working until amo's server stops accepting this version.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "No location while closed",
+     "description": "Adds a switch in Noam's Patches. When it's on, Bump follows your location only while it's open, and doesn't ask for the \"Allow all the time\" permission.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "See friends' music",
+     "description": "Adds a switch in Noam's Patches. When it's on, the songs friends share show without connecting Spotify. Nothing is sent.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    },
+    {
+     "name": "Sticker bursts",
+     "description": "Adds a switch in Noam's Patches. When it's on, holding a sticker on a friend through a 3, 2, 1 countdown and letting go asks how many to send, and Bump sends that many at once.",
+     "default": true,
+     "versions": [
+      "co.amo.android.location@2.141.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

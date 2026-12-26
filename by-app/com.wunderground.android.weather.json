@@ -1,0 +1,114 @@
+{
+ "package": "com.wunderground.android.weather",
+ "name": "Weather Underground",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable rating prompts",
+     "description": "Disables the rating prompt.",
+     "default": true,
+     "versions": [
+      "com.wunderground.android.weather@6.20.1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics, crash reporting and tracking.",
+     "default": true,
+     "versions": [
+      "com.wunderground.android.weather@6.20.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.wunderground.android.weather@6.20.1"
+     ]
+    },
+    {
+     "name": "Hide home cards",
+     "description": "Hides the cards you choose on the home page.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideMap",
+       "title": "Hide Map",
+       "description": "Removes the Map card from the home page.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideDailyForecast",
+       "title": "Hide Daily forecast",
+       "description": "Removes the Daily forecast card from the home page.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideHourly",
+       "title": "Hide Hourly forecast",
+       "description": "Removes the Hourly forecast card from the home page.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideAirQuality",
+       "title": "Hide Air quality",
+       "description": "Removes the Air quality card from the home page.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSunAndMoon",
+       "title": "Hide Sun and moon",
+       "description": "Removes the Sun and moon card from the home page.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSmartForecast",
+       "title": "Hide Smart forecast",
+       "description": "Removes the Smart forecast card from the home page.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.wunderground.android.weather@6.20.1"
+     ]
+    },
+    {
+     "name": "Hide news card",
+     "description": "Hides the news card on the home page.",
+     "preRelease": true,
+     "versions": [
+      "com.wunderground.android.weather@6.20.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "package": "com.hatena.android.bookmark",
+ "name": "Hatena Bookmark",
+ "bundles": [
+  {
+   "repo": "rikunode/hatena-bookmark-hide-pr-patches",
+   "url": "https://github.com/rikunode/hatena-bookmark-hide-pr-patches",
+   "stars": 2,
+   "updated": "2026-12-03",
+   "author": "rikunode",
+   "description": "はてなブックマークAndroidアプリ5.80専用の非公式Morpheパッチ集。PR記事・ランキング通知・記事内広告の非表示、Cookie保持、クローン化に対応。",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=rikunode/hatena-bookmark-hide-pr-patches",
+   "patches": [
+    {
+     "name": "Block ads in in-app article browser",
+     "description": "Block list-based ad subrequests and hide safe ad containers in the article WebView.",
+     "default": true,
+     "options": [
+      {
+       "key": "blockInAppBrowserAds",
+       "title": "Block in-app browser ads",
+       "description": "Block ad hosts and insert minimal ad-hiding CSS in article pages.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "updateAdBlockLists",
+       "title": "Automatically update ad-block lists",
+       "description": "Update the local snapshot from the repository at most once per 24 hours.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.hatena.android.bookmark@5.80"
+     ]
+    },
+    {
+     "name": "Clone Hatena Bookmark for safe side-by-side testing",
+     "description": "Use a separate package name and provider authorities. Keeps the original installed app untouched; Play license checks may still prevent launch.",
+     "default": true,
+     "versions": [
+      "com.hatena.android.bookmark@5.80"
+     ]
+    },
+    {
+     "name": "Customize the Hoshiori navigation drawer",
+     "description": "Reorder or hide existing drawer items; the settings item always remains visible.",
+     "default": true,
+     "versions": [
+      "com.hatena.android.bookmark@5.80"
+     ]
+    },
+    {
+     "name": "Hide native PR entries from article feeds",
+     "description": "Exclude PR entries even for logged-out or no-mute hot feeds; keep ordinary articles and existing mute behavior.",
+     "default": true,
+     "versions": [
+      "com.hatena.android.bookmark@5.80"
+     ]
+    },
+    {
+     "name": "Hide weekly bookmark ranking announcement",
+     "description": "Hide only weekly bookmark ranking announcements while preserving other announcements.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideWeeklyRanking",
+       "title": "Hide weekly bookmark ranking",
+       "description": "Hide weekly bookmark ranking announcements.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.hatena.android.bookmark@5.80"
+     ]
+    },
+    {
+     "name": "Hoshiori in-app settings",
+     "description": "Add a Hoshiori entry to the original settings and store app toggles locally.",
+     "default": true,
+     "versions": [
+      "com.hatena.android.bookmark@5.80"
+     ]
+    },
+    {
+     "name": "Hoshiori settings Activity registration",
+     "description": "Register the private in-app settings screen used by Hoshiori.",
+     "default": true,
+     "versions": [
+      "com.hatena.android.bookmark@5.80"
+     ]
+    },
+    {
+     "name": "Open article from bookmark card",
+     "description": "Tap the article card in bookmark details to open the article in the in-app browser.",
+     "default": true,
+     "options": [
+      {
+       "key": "openArticleFromBookmarkCard",
+       "title": "Open article from bookmark card",
+       "description": "Tap an article card in bookmark details to open it in the in-app browser.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.hatena.android.bookmark@5.80"
+     ]
+    },
+    {
+     "name": "PR article tab",
+     "description": "Optionally show received PR articles in a separate home tab.",
+     "default": true,
+     "versions": [
+      "com.hatena.android.bookmark@5.80"
+     ]
+    },
+    {
+     "name": "Preserve article WebView cookies and storage",
+     "description": "Optionally retain website preferences after closing articles and restarting the app; affects all article sites.",
+     "default": true,
+     "options": [
+      {
+       "key": "preserveArticleWebStorage",
+       "title": "Preserve article website preferences",
+       "description": "Keep cookies and website storage across article closes and app restarts. All article websites may retain login and tracking data.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.hatena.android.bookmark@5.80"
+     ]
+    }
+   ]
+  }
+ ]
+}

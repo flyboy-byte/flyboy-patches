@@ -1,0 +1,34 @@
+{
+ "package": "com.bhoos.marriage",
+ "name": "Marriage",
+ "bundles": [
+  {
+   "repo": "franticg33k/morphe-patches",
+   "url": "https://github.com/franticg33k/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-22",
+   "author": "franticg33k",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/franticg33k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=franticg33k/morphe-patches",
+   "patches": [
+    {
+     "name": "Reward when the ad fails to load",
+     "description": "The reward for a rewarded ad is granted by one branch of the ad listener, and the redemption call it makes (a/redeemAdReward) never checks that an ad was actually shown. This routes the ad-load-failure branch into that same reward call, so pressing \"Watch ad\" with no ad available pays out instead of showing \"Ad Error\".",
+     "default": true,
+     "versions": [
+      "com.bhoos.marriage@2.8.45"
+     ]
+    },
+    {
+     "name": "Skip hourly gift cooldown",
+     "description": "Removes the one-hour countdown gate on the lobby gift button, so the gift screen opens on every press instead of after the timer. The window is computed on the device (account.giftTimeStamp + 1 h) - this only removes that gate; whether the server accepts a claim inside the hour is up to the server.",
+     "default": true,
+     "versions": [
+      "com.bhoos.marriage@2.8.45"
+     ]
+    }
+   ]
+  }
+ ]
+}

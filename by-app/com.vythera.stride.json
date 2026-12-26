@@ -1,0 +1,100 @@
+{
+ "package": "com.vythera.stride",
+ "name": "Stride",
+ "bundles": [
+  {
+   "repo": "kveld9/kveld-extra-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-extra-morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "kveld9",
+   "description": "Android patches for extra apps",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-extra-morphe-patches/raw/branch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-extra-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Promo Announcements",
+     "description": "Stops the app from downloading and showing promotional banners.",
+     "default": true,
+     "versions": [
+      "com.vythera.stride@1.1.2-direct"
+     ]
+    },
+    {
+     "name": "Disable Telemetry",
+     "description": "Disables analytics initialization and background usage check-ins.",
+     "default": true,
+     "versions": [
+      "com.vythera.stride@1.1.2-direct"
+     ]
+    },
+    {
+     "name": "Disable Update Check",
+     "description": "Stops the app from checking GitHub for new releases.",
+     "default": true,
+     "versions": [
+      "com.vythera.stride@1.1.2-direct"
+     ]
+    },
+    {
+     "name": "Hide Play Store Promo",
+     "description": "Hides the Play Store migration banner and stops its recurring reminder notification.",
+     "default": true,
+     "versions": [
+      "com.vythera.stride@1.1.2-direct"
+     ]
+    },
+    {
+     "name": "Offline License Validator",
+     "description": "Lets license activation and background checks succeed offline without contacting the license server.",
+     "default": true,
+     "versions": [
+      "com.vythera.stride@1.1.2-direct"
+     ]
+    },
+    {
+     "name": "Remove Firebase Tracking (Setup)",
+     "description": "Removes Firebase components, ad identifiers and tracking permissions from the manifest.",
+     "versions": [
+      "com.vythera.stride@1.1.2-direct"
+     ]
+    },
+    {
+     "name": "Strip Optional Permissions",
+     "description": "Removes optional Stride permissions you select, disabling the floating island overlay or wallpaper setting when stripped.",
+     "options": [
+      {
+       "key": "stripOverlay",
+       "title": "Screen overlay access",
+       "description": "WARNING: Removes android.permission.SYSTEM_ALERT_WINDOW, breaking the floating island overlay and any draw-over-other-apps behavior.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripWallpaper",
+       "title": "Set wallpaper",
+       "description": "WARNING: Removes android.permission.SET_WALLPAPER, breaking setting the home-screen wallpaper from the liquid glass widget customizer.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.vythera.stride@1.1.2-direct"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Stride Pro themes, retro skin, streak freeze, island overlay, and custom challenge goals locally.",
+     "default": true,
+     "versions": [
+      "com.vythera.stride@1.1.2-direct"
+     ]
+    }
+   ]
+  }
+ ]
+}

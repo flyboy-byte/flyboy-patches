@@ -1,0 +1,33 @@
+{
+ "package": "h7.hamzio.emuithemeotg",
+ "name": "Peafowl Theme Maker for EMUI",
+ "bundles": [
+  {
+   "repo": "Santodan/santodan-patches",
+   "url": "https://github.com/Santodan/santodan-patches",
+   "stars": 10,
+   "updated": "2026-12-03",
+   "author": "Santodan",
+   "description": "Some patches made with AI for Morphe-Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Santodan/santodan-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Santodan/santodan-patches",
+   "patches": [
+    {
+     "name": "Peafowl - Bypass Signature Verification (Experimental)",
+     "description": "Allow a resigned Peafowl build to launch by neutralizing its own signing-certificate check. Required because GMS_27.5.2 verifies its signature at startup. Experimental.",
+     "versions": [
+      "h7.hamzio.emuithemeotg@GMS_27.5.2"
+     ]
+    },
+    {
+     "name": "Peafowl - Unlock Theme Ownership (Experimental)",
+     "description": "Use Peafowl's local free-theme path without the billing preflight. Experimental; server downloads are not guaranteed.",
+     "versions": [
+      "h7.hamzio.emuithemeotg@GMS_27.5.2",
+      "h7.hamzio.emuithemeotg@GMS_27.5.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

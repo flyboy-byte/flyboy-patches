@@ -1,0 +1,35 @@
+{
+ "package": "ai.x.grok.build",
+ "name": "Grok Build",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables Grok Build's PairIP / Play licence verification, including repeated and custom-trial paths. This is only a re-signing compatibility patch: Play Integrity, hardware attestation and server-side account/quota decisions are not bypassed.",
+     "default": true,
+     "versions": [
+      "ai.x.grok.build@0.6.0"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a Morphe settings menu with recovery, backup/restore and the Telegram updates link, opened from the launcher icon long-press shortcut and a bottom-right Morphe 'M' FAB on the app's settings screen.",
+     "default": true,
+     "category": "Settings",
+     "versions": [
+      "ai.x.grok.build@0.6.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

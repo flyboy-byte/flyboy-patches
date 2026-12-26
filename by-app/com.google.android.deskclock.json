@@ -1,0 +1,101 @@
+{
+ "package": "com.google.android.deskclock",
+ "name": "Clock",
+ "bundles": [
+  {
+   "repo": "senatorhaa/morphe-patches",
+   "url": "https://github.com/senatorhaa/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-16",
+   "author": "senatorhaa",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/senatorhaa/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=senatorhaa/morphe-patches",
+   "patches": [
+    {
+     "name": "Allow non-Pixel watches",
+     "description": "Lets the app install and start on Wear OS watches that are not a Pixel Watch, and turns on alarm sync with the phone there.",
+     "default": true,
+     "versions": [
+      "com.google.android.deskclock@6.12.195.877790408"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the package name to dev.senatorhaa.clocksync and the app name to unClock (phone) or Clock Sync (watch), so the app installs next to the stock Clock. Patch the phone and the watch app with the same signing key, or they do not sync alarms.",
+     "default": true,
+     "versions": [
+      "com.google.android.deskclock@9.3 (1033234942)",
+      "com.google.android.deskclock@6.12.195.877790408"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the package name to dev.senatorhaa.clocksync and the app name to unClock (phone) or Clock Sync (watch), so the app installs next to the stock Clock. Patch the phone and the watch app with the same signing key, or they do not sync alarms.",
+     "default": true,
+     "versions": [
+      "com.google.android.deskclock@9.3 (1033234942)",
+      "com.google.android.deskclock@6.12.195.877790408"
+     ]
+    },
+    {
+     "name": "Add microG-RE support",
+     "description": "Makes the phone Clock use microG-RE instead of Google Play services, and tells microG-RE to report the stock Clock's package name and signing certificate to Google. The watch connection keeps using Google Play services. Install microG-RE first.",
+     "preRelease": true,
+     "versions": [
+      "com.google.android.deskclock@9.3 (1033234942)"
+     ]
+    },
+    {
+     "name": "Fix online city search",
+     "description": "Sends the stock Clock's package name and certificate to the Places API, whose key only accepts the stock app. Without it the world clock city search shows \"Go online for more cities\".",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.google.android.deskclock@9.3 (1033234942)"
+     ]
+    },
+    {
+     "name": "Open-Meteo weather",
+     "description": "Shows weather in the Clock tab and the world clock, from Open-Meteo.com or, with an API key, from OpenWeatherMap.org. Google Weather only answers the stock Clock, so the renamed app shows no weather without this. Adds a switch in the app's settings and asks for the approximate location for the local weather.",
+     "default": true,
+     "preRelease": true,
+     "options": [
+      {
+       "key": "openWeatherMapKey",
+       "title": "OpenWeatherMap API key",
+       "description": "Leave empty to use Open-Meteo, which needs no key. With a key from openweathermap.org, the patch uses OpenWeatherMap instead. The key is stored in the patched app.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.deskclock@9.3 (1033234942)"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops the app from recording usage events and Primes performance metrics (startup, memory, battery, crashes) and from sending any Clearcut logs to Google through Play services.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.google.android.deskclock@9.3 (1033234942)",
+      "com.google.android.deskclock@6.12.195.877790408"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops the app from recording usage events and Primes performance metrics (startup, memory, battery, crashes) and from sending any Clearcut logs to Google through Play services.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.google.android.deskclock@9.3 (1033234942)",
+      "com.google.android.deskclock@6.12.195.877790408"
+     ]
+    }
+   ]
+  }
+ ]
+}

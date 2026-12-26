@@ -1,0 +1,48 @@
+{
+ "package": "com.appsomniacs.da2",
+ "name": "Mini Militia",
+ "bundles": [
+  {
+   "repo": "REP-Julian/Morphe-Patches",
+   "url": "https://github.com/REP-Julian/Morphe-Patches",
+   "stars": 5,
+   "updated": "2026-12-15",
+   "author": "REP-Julian",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/REP-Julian/Morphe-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=REP-Julian/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Mini Militia | Fix Facebook Login & MicroG Support (Experimental)",
+     "description": "Experimental: forces CustomTab/WebView OAuth (WEB_ONLY) for Facebook login and bypasses Google Play Services signature/availability checks for MicroG/GmsCore.",
+     "versions": [
+      "com.appsomniacs.da2@5.6.0"
+     ]
+    },
+    {
+     "name": "Mini Militia | Level 1 Unlocks",
+     "description": "Unlocks Avatar, Armory, Store, Custom Games, Rewards, and Friends at level 1.",
+     "default": true,
+     "versions": [
+      "com.appsomniacs.da2@5.6.0"
+     ]
+    },
+    {
+     "name": "Mini Militia | Overlay Mod Menu (Experimental)",
+     "description": "Experimental: injects the interactive Mini Militia overlay mod menu (combat, movement, speed presets, and drone zoom).",
+     "versions": [
+      "com.appsomniacs.da2@5.6.0"
+     ]
+    },
+    {
+     "name": "Mini Militia | Remove Ads",
+     "description": "Blocks forced interstitial ads while keeping rewarded video callbacks safe.",
+     "default": true,
+     "versions": [
+      "com.appsomniacs.da2@5.6.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

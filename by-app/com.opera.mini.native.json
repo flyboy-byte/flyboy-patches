@@ -1,0 +1,74 @@
+{
+ "package": "com.opera.mini.native",
+ "name": "Opera Mini",
+ "bundles": [
+  {
+   "repo": "maniesh-NR/Vogelkop-MorphePatches",
+   "url": "https://github.com/maniesh-NR/Vogelkop-MorphePatches",
+   "stars": 7,
+   "updated": "2026-12-24",
+   "author": "maniesh-NR",
+   "description": "Morphe patches that de-ads Opera Browser / Opera Beta / Opera GX: removes sponsored Speed Dial tiles, the hidden Acceptable-Ads partner whitelists and third-party ad modules. Built by the Z.ai agent (GLM).",
+   "changelogUrl": "https://raw.githubusercontent.com/maniesh-NR/Vogelkop-MorphePatches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=maniesh-NR/Vogelkop-MorphePatches",
+   "patches": [
+    {
+     "name": "Limit Mini measurement endpoints",
+     "description": "Redirects recognized Google measurement, Opera statistics and crash reporting addresses. Leaves Opera data savings, carrier and store endpoints alone.",
+     "versions": [
+      "com.opera.mini.native@99.8.2254.3041 (experimental)",
+      "com.opera.mini.native@99.9.2254.3456 (experimental)"
+     ]
+    },
+    {
+     "name": "Mini Speed Dial only",
+     "description": "Default the start page to Speed Dial only instead of the news and entertainment tabs.",
+     "versions": [
+      "com.opera.mini.native@99.8.2254.3041 (experimental)"
+     ]
+    },
+    {
+     "name": "Mini private defaults",
+     "description": "Decline the six optional data uses when accepting Mini's terms. Default usage reports off and ad blocking on. Keep manual controls.",
+     "versions": [
+      "com.opera.mini.native@99.8.2254.3041 (experimental)"
+     ]
+    },
+    {
+     "name": "Mini quiet sports defaults",
+     "description": "Start with football, odds, the scoreboard and sports navigation off. Server overrides may still apply.",
+     "versions": [
+      "com.opera.mini.native@99.8.2254.3041 (experimental)"
+     ]
+    },
+    {
+     "name": "Mini without MiniPay and mobile missions",
+     "description": "For new installs without a wallet only. Disable MiniPay initialization and mobile missions. Do not use if you need wallet access.",
+     "versions": [
+      "com.opera.mini.native@99.8.2254.3041 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ad & tracking permissions",
+     "description": "Drops ad-profiling and tracking permissions from the manifest: Privacy Sandbox (ACCESS_ADSERVICES_*), Google Advertising ID, Play install-referrer attribution, basic phone state and Huawei store junk (except the Opera Mini privacy pilot).",
+     "default": true,
+     "versions": [
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser.beta@104.0.5262.91143",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)",
+      "com.opera.browser.beta@any (experimental)",
+      "com.opera.gx@3.3.18",
+      "com.opera.gx@any (experimental)",
+      "com.opera.gx@3.3.19 (experimental)",
+      "com.opera.mini.native@99.8.2254.3041 (experimental)",
+      "com.opera.mini.native@99.9.2254.3456 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

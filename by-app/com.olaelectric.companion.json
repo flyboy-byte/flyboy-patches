@@ -1,0 +1,34 @@
+{
+ "package": "com.olaelectric.companion",
+ "name": "Ola Electric",
+ "bundles": [
+  {
+   "repo": "madhu-gowda6/atharv-patches",
+   "url": "https://github.com/madhu-gowda6/atharv-patches",
+   "stars": 4,
+   "updated": "2026-08-10",
+   "author": "madhu-gowda6",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/madhu-gowda6/atharv-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madhu-gowda6/atharv-patches",
+   "patches": [
+    {
+     "name": "Force enable Megaphone, Tamper Detection, Krutrim and Kruti",
+     "description": "Forces the Megaphone, Tamper & Fall Detection, Krutrim Assistant, and Kruti features to always report as available, regardless of the server-driven onboarding feature flags returned by the app's backend.",
+     "default": true,
+     "versions": [
+      "com.olaelectric.companion@5.4.0"
+     ]
+    },
+    {
+     "name": "High quality document upload",
+     "description": "Raises the JPEG re-encode quality used by the camera capture-with-compression flow from 0 to 100, and raises the 6MB per-file size limit enforced on document uploads to 100MB, so scanned documents and high-resolution photos are no longer degraded or rejected before upload.",
+     "default": true,
+     "versions": [
+      "com.olaelectric.companion@5.4.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

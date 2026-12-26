@@ -1,0 +1,46 @@
+{
+ "package": "omegle.tv",
+ "name": "OmeTV",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics (Firebase, Crashlytics, Facebook) and removes unused ad permissions.",
+     "default": true,
+     "versions": [
+      "omegle.tv@605116"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nataphonk/jb-patches",
+   "url": "https://github.com/nataphonk/jb-patches",
+   "stars": 2,
+   "updated": "2026-12-15",
+   "author": "nataphonk",
+   "description": "Targeted Android app compatibility fixes for Morphe Manager and Desktop",
+   "changelogUrl": "https://raw.githubusercontent.com/nataphonk/jb-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=nataphonk/jb-patches",
+   "patches": [
+    {
+     "name": "Client-side gender filter",
+     "description": "Add All, Female and Male choices and optional skip toasts to Settings. Automatically skip using reported gender through the normal Next path; stop on unknown metadata. Does not provide server-side filtering.",
+     "default": true,
+     "versions": [
+      "omegle.tv@605120"
+     ]
+    }
+   ]
+  }
+ ]
+}

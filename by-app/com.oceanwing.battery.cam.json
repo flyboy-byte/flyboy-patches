@@ -1,0 +1,51 @@
+{
+ "package": "com.oceanwing.battery.cam",
+ "name": "Anker eufy",
+ "bundles": [
+  {
+   "repo": "Mlkem/Morphe",
+   "url": "https://github.com/Mlkem/Morphe",
+   "stars": 5,
+   "updated": "2026-12-23",
+   "author": "Mlkem",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Mlkem/Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mlkem/Morphe",
+   "patches": [
+    {
+     "name": "Auto-confirm Eufy mobile-data streaming",
+     "description": "Accepts only the exact Mobile Data Consuming streaming prompt. Checks Don't show again when exposed as a standard checkbox; other prompts, Wi-Fi and camera transport are unchanged. A brief prompt flash is possible. Phone testing pending.",
+     "versions": [
+      "com.oceanwing.battery.cam@6.1.50_33652 (experimental)",
+      "com.oceanwing.battery.cam@6.1.40_33274 (experimental)",
+      "com.oceanwing.battery.cam@6.1.32_32827 (experimental)",
+      "com.oceanwing.battery.cam@6.1.30_32823 (experimental)",
+      "com.oceanwing.battery.cam@6.1.20_31181 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Eufy Discover, Smart and Shop",
+     "description": "Hides Discover, Smart and Shop in the main bottom navigation, retaining original tab indices. Restored hidden tabs return to Home. Other Smart controls, cameras, events and Profile are preserved. Phone testing pending.",
+     "versions": [
+      "com.oceanwing.battery.cam@6.1.50_33652 (experimental)",
+      "com.oceanwing.battery.cam@6.1.40_33274 (experimental)",
+      "com.oceanwing.battery.cam@6.1.32_32827 (experimental)",
+      "com.oceanwing.battery.cam@6.1.30_32823 (experimental)",
+      "com.oceanwing.battery.cam@6.1.20_31181 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Eufy promotions",
+     "description": "Collapses the identified camera-home marketing and AI offer banners and promotional inbox cards, and closes the identified shopping and solar-panel offer popups. No network blocking or notification filtering; remote/React Native offers may remain. Phone testing pending.",
+     "versions": [
+      "com.oceanwing.battery.cam@6.1.50_33652 (experimental)",
+      "com.oceanwing.battery.cam@6.1.40_33274 (experimental)",
+      "com.oceanwing.battery.cam@6.1.32_32827 (experimental)",
+      "com.oceanwing.battery.cam@6.1.30_32823 (experimental)",
+      "com.oceanwing.battery.cam@6.1.20_31181 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

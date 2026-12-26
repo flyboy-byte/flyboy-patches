@@ -1,0 +1,448 @@
+{
+ "package": "com.groundspeak.geocaching.intro",
+ "name": "Geocaching",
+ "bundles": [
+  {
+   "repo": "ImNoammm/Noams-Morphe-Patches",
+   "url": "https://github.com/ImNoammm/Noams-Morphe-Patches",
+   "stars": 64,
+   "updated": "2026-12-26",
+   "author": "ImNoammm",
+   "description": "My Morphe patches for the apps I use, in one source for Morphe Manager.",
+   "changelogUrl": "https://raw.githubusercontent.com/ImNoammm/Noams-Morphe-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ImNoammm/Noams-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Download photos",
+     "description": "Adds a Download button to the photo viewer that saves the photo to Pictures/Geocaching.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Export lists to GPX",
+     "description": "An Export GPX button in every local list saves its caches, with their descriptions and hints, to a GPX file for a GPS unit, c:geo or another app.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Extra map layers",
+     "description": "Street (OpenStreetMap), Satellite and Hybrid (Esri) and Terrain (OpenTopoMap) layers in the map type picker, no keys needed.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Faster map reloads after switching tabs",
+     "description": "Coming back to the Map tab shows the map as you left it right away while it redraws underneath.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Hide Upgrade badges",
+     "description": "Removes the Upgrade badge from the map and the Premium badge from the Trails map layer.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Keep map in place after closing a cache",
+     "description": "Coming back to the map from a cache leaves it where it was instead of moving it and loading again.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Local lists",
+     "description": "Lists kept on the device: the Lists tab opens without Premium, Create a List makes them there, and Add to list saves the cache into the list you pick so it opens offline.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Map search from geocaching.com",
+     "description": "Map caches come from geocaching.com's search the way c:geo gets them, without the app's cap and with every map filter applied.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Map without a Google key",
+     "description": "Uses the app's built-in MapLibre map instead of Google Maps, so no Google Maps key is needed.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Native description viewer",
+     "description": "Shows cache descriptions in one native viewer with their formatting, images, tables and buttons, instead of the Web View and Text View tabs.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Offline caches",
+     "description": "Keeps every cache the map shows (the 6000 most recent) and every cache you open, with its images (the 300 most recent), on the device, so the map and the caches work without a connection.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "One sign-in for app and website",
+     "description": "Signing in to the app with username and password also signs in to geocaching.com, which the website features need. The password is kept encrypted with the Android Keystore. Google sign-in, which Google refuses in patched apps, says so instead of doing nothing.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Open description links in the app",
+     "description": "Checker links and buttons (GeoCheck, Certitude...) and other description links open in a page inside the app instead of the browser.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Show hidden Experimental features",
+     "description": "Adds the features Groundspeak is still testing to Experimental features: More Stats, Events calendar, Hint Photos, Confetti and more. Some aren't finished, and Map pin multi select needs the Google map.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Unlock Experimental features",
+     "description": "Opens Experimental features in Settings without Premium and keeps its toggles on after the app restarts.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Unlock Finds and Hides sorting",
+     "description": "Every sort option in Finds and Hides works without Premium.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium caches",
+     "description": "Opens the caches the app locks behind Premium by loading them from geocaching.com, the way c:geo does, so they show what the website shows your account.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Unlock Statistics",
+     "description": "Statistics (D/T grid, averages, streaks) worked out from your own finds, opened from the profile without Premium and without the Go Premium line under it.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Unlock Templates",
+     "description": "Log Templates kept on the device, opened from Settings and from the Templates button when you log a cache, without Premium.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    },
+    {
+     "name": "Unlock map filters",
+     "description": "Opens the map filter button and every filter option, including Fill in your D/T grid, without Premium. The geocaching.com map search applies them.",
+     "default": true,
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.26.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ihatenodejs/aidans-patches",
+   "url": "https://github.com/ihatenodejs/aidans-patches",
+   "stars": 16,
+   "updated": "2026-11-25",
+   "author": "ihatenodejs",
+   "description": "My Morphe patches and APK decompilation suite",
+   "changelogUrl": "https://raw.githubusercontent.com/ihatenodejs/aidans-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ihatenodejs/aidans-patches",
+   "patches": [
+    {
+     "name": "Enable Developer Tools and Feature Flags",
+     "description": "Exposes the internal Debug Menu in Settings and provides selectors for LaunchDarkly feature flags, Remote Config controls, and remaining membership gates.",
+     "category": "Developer",
+     "options": [
+      {
+       "key": "exposeDebugMenuInSettings",
+       "title": "Expose Debug Menu in Settings",
+       "description": "Restores the internal Debug Menu item in Settings (LaunchDarkly overrides, Remote Config overrides, AutoLogger, Style/Component/Tooltip previews, and DebugSharedPrefs toggles).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockTrailsMapTypeGate",
+       "title": "Unlock Trails Map Types",
+       "description": "Unlocks Trails and Wheelchair Trails in MapTypeSelectionFragment when OpenStreetMap Drop-in Replacement is not enabled.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockNewsletterSettingsGate",
+       "title": "Unlock Newsletter Language Settings",
+       "description": "Unlocks newsletter language selection and hides the Basic-account upgrade banner in NewsletterSettingsFragment.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockHideCachePremiumOption",
+       "title": "Unlock Hide Cache Premium Controls",
+       "description": "Enables Premium-only controls in HideCacheViewModel and ConversationViewModel GC code validation.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "enableShareablesInApp",
+       "title": "Enable Shareables",
+       "description": "Enables in-app Shareables and the Shareables filter (show-shareables, mobile-shareables-filter).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "enableCollaborativeLists",
+       "title": "Enable Collaborative Lists",
+       "description": "Enables the collaborative lists feature in Listhub (collab-list-release).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "enableLodestones",
+       "title": "Enable Lodestones",
+       "description": "Enables Lodestone features across the app (show-lodestones-mobile, show-lodestone-mobile-finders).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "enableEditLogDate",
+       "title": "Enable Edit Log Date",
+       "description": "Enables editing geocache log dates and date selector (edit-geocache-log, show-log-date-selector).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "forceMapTrayEnabled",
+       "title": "Force Map Tray Enabled",
+       "description": "Forces the map tray feature enabled (mapTray).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "forceHideLastLogCount",
+       "title": "Force Hide Last Log DNF",
+       "description": "Forces hiding the last log DNF count (hideLastLogDNF).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "forceShowDowntimeBanner",
+       "title": "Force Show Downtime Banner",
+       "description": "Forces the downtime maintenance banner visible (showMobileDowntimeBanner).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.24.0"
+     ]
+    },
+    {
+     "name": "Local Premium",
+     "description": "Enables local Premium membership status across profile and account screens, removes upgrade promotions, banners, icons, and server-dependent profile statistics, and enriches public cache details (description, hints, owner) when server blocks basic accounts.",
+     "default": true,
+     "category": "Interface",
+     "options": [
+      {
+       "key": "showLocalPremiumWarnings",
+       "title": "Show Local Premium Warnings",
+       "description": "Shows an informational notice when opening a Premium Member Only cache, indicating that complete cache data is restricted by the server for basic accounts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.24.0"
+     ]
+    },
+    {
+     "name": "OpenStreetMap Drop-in Replacement",
+     "description": "Replaces Google Maps with OpenStreetMap (MapLibre vector engine) and adds in-app OpenStreetMap style switching and custom URL configuration to Map settings.",
+     "default": true,
+     "category": "Customization",
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.24.0"
+     ]
+    },
+    {
+     "name": "Remove Lists",
+     "description": "Removes the Lists option from the bottom navigation bar.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.24.0"
+     ]
+    },
+    {
+     "name": "Remove Shop",
+     "description": "Removes the Shop Geocaching promotional section and link from the Profile screen.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.24.0"
+     ]
+    },
+    {
+     "name": "Remove Tracking and Analytics",
+     "description": "Neutralizes first-party analytics (AnalyticsRepo), Google Analytics / Firebase (Analytics, Crashlytics, Performance, In-App Messaging), Facebook App Events dispatch, Iterable marketing telemetry, Usercentrics consent collection, and zeros the Google Play Advertising ID (AAID).",
+     "default": true,
+     "category": "Privacy",
+     "options": [
+      {
+       "key": "stripCrashlytics",
+       "title": "Disable Firebase Crashlytics",
+       "description": "Neutralizes Firebase Crashlytics diagnostic telemetry and crash reporting.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripFacebook",
+       "title": "Disable Facebook Telemetry",
+       "description": "Neutralizes Facebook App Events SDK logging and activation pings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripIterable",
+       "title": "Disable Iterable Marketing Telemetry",
+       "description": "Neutralizes Iterable marketing SDK event and push tracking.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripUsercentrics",
+       "title": "Disable Usercentrics Consent Telemetry",
+       "description": "Neutralizes Usercentrics consent management and tracking telemetry.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.24.0"
+     ]
+    },
+    {
+     "name": "Unlock Cache Filter and Sorting Tools",
+     "description": "Unlocks advanced cache search filters and sorting options without prompting for Geocaching Premium.",
+     "default": true,
+     "category": "Features",
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.24.0"
+     ]
+    },
+    {
+     "name": "Unlock Experimental Features",
+     "description": "Unlocks beta and experimental features in Settings without Geocaching Premium.",
+     "category": "Features",
+     "options": [
+      {
+       "key": "unlockAllBetaFeatures",
+       "title": "Unlock All Beta Projects",
+       "description": "Unlocks all 10% beta features (Activity Feed, Cache Log Translation, Autofill, Confetti, etc.).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "enableUnpersistedExperimentalFeatures",
+       "title": "Enable Hidden Experimental Toggles",
+       "description": "Persists and enables the Collaborative Lists, Has Parking, and Trackables Only toggles in Experimental Features.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassExperimentalServerSync",
+       "title": "Bypass Experimental Server Sync",
+       "description": "Keeps experimental feature toggles local without POSTing to or being overwritten by /mobile/v1/user/settings/mobileexperiments.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.24.0"
+     ]
+    },
+    {
+     "name": "Unlock Templates",
+     "description": "Unlocks geocache log templates, allowing creating, editing, and applying custom log templates without Geocaching Premium.",
+     "default": true,
+     "category": "Features",
+     "versions": [
+      "com.groundspeak.geocaching.intro@10.24.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

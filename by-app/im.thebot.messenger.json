@@ -1,0 +1,94 @@
+{
+ "package": "im.thebot.messenger",
+ "name": "botim",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable background logging",
+     "description": "Stops the logging service and the extra background process the app starts at launch.",
+     "versions": [
+      "im.thebot.messenger@4.22.1",
+      "im.thebot.messenger@4.23.1"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics, Adjust and MoEngage from collecting usage data.",
+     "default": true,
+     "versions": [
+      "im.thebot.messenger@4.22.1",
+      "im.thebot.messenger@4.23.1"
+     ]
+    },
+    {
+     "name": "Fix sign-in",
+     "description": "Fixes sending the verification code when signing in with a phone number.",
+     "default": true,
+     "versions": [
+      "im.thebot.messenger@4.22.1",
+      "im.thebot.messenger@4.23.1"
+     ]
+    },
+    {
+     "name": "Hide All tab",
+     "description": "Hides the All tab from the bottom bar.",
+     "versions": [
+      "im.thebot.messenger@4.22.1",
+      "im.thebot.messenger@4.23.1"
+     ]
+    },
+    {
+     "name": "Hide Home tab",
+     "description": "Hides the Home tab from the bottom bar and opens the app on Calls.",
+     "versions": [
+      "im.thebot.messenger@4.22.1",
+      "im.thebot.messenger@4.23.1"
+     ]
+    },
+    {
+     "name": "Remove Home sections",
+     "description": "Removes the Services grid, Discover more banners and the search bar from Home.",
+     "versions": [
+      "im.thebot.messenger@4.22.1",
+      "im.thebot.messenger@4.23.1"
+     ]
+    },
+    {
+     "name": "Remove botim AI",
+     "description": "Removes Chat with botim AI from New chat and New call.",
+     "versions": [
+      "im.thebot.messenger@4.22.1",
+      "im.thebot.messenger@4.23.1"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Lets a new phone number receive the verification code and sign in.",
+     "default": true,
+     "versions": [
+      "im.thebot.messenger@4.22.1",
+      "im.thebot.messenger@4.23.1"
+     ]
+    },
+    {
+     "name": "Unlock VIP",
+     "description": "Removes ads and upgrade prompts. Shows the VIP badge in the header.",
+     "default": true,
+     "versions": [
+      "im.thebot.messenger@4.22.1",
+      "im.thebot.messenger@4.23.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

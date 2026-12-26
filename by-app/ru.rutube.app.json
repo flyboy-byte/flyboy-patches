@@ -1,0 +1,264 @@
+{
+ "package": "ru.rutube.app",
+ "name": "RuTube",
+ "bundles": [
+  {
+   "repo": "Basil-AS/ru-apps-patches",
+   "url": "https://github.com/Basil-AS/ru-apps-patches",
+   "stars": 12,
+   "updated": "2026-12-02",
+   "author": "Basil-AS",
+   "description": "Патчи Morphe для российских Android-приложений",
+   "changelogUrl": "https://raw.githubusercontent.com/Basil-AS/ru-apps-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Basil-AS/ru-apps-patches",
+   "patches": [
+    {
+     "name": "Custom branding icon",
+     "description": "Adds a badge to the launcher icon so the patched app is distinguishable from an unpatched install.",
+     "versions": [
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Prevents the ad SDK from starting, which stops banner ads and pre-roll video ads.",
+     "versions": [
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)"
+     ]
+    },
+    {
+     "name": "Disable RuTube advertising ID",
+     "description": "Removes the advertising ID permission so ad SDKs cannot read the device's real advertising identifier.",
+     "versions": [
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Segment analytics",
+     "description": "Disables Segment (segment.com) event tracking by no-opping its event-processing entry point.",
+     "versions": [
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)"
+     ]
+    },
+    {
+     "name": "Enable background playback",
+     "description": "Allows playback to continue when the app is not in the foreground, which is otherwise only available with a paid subscription.",
+     "versions": [
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)"
+     ]
+    },
+    {
+     "name": "Lift download restrictions",
+     "description": "Allows downloading videos the app otherwise refuses, either because the uploader disabled downloads or because the video is longer than six hours.",
+     "versions": [
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock subscription features",
+     "description": "Reports the account as subscribed to the app itself, which enables features gated behind a paid subscription such as background playback. Anything the server enforces is unaffected.",
+     "versions": [
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics libraries",
+     "description": "Disables analytics event submission while preserving AppMetrica initialization and callback APIs. Experimental; app behaviour requires device verification.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)",
+      "com.vk.vkvideo@1.165 (experimental)",
+      "com.vk.vkvideo@1.163 (experimental)",
+      "com.vk.vkvideo@2.0 (experimental)",
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)",
+      "ru.vk.store@1.111.0.3 (experimental)",
+      "ru.vk.store@1.108.0.2 (experimental)",
+      "ru.yandex.music@2026.09.5 #167.1rur (experimental)",
+      "ru.yandex.yandexmaps@31.1.3 (experimental)",
+      "ru.yandex.taxi@5.98.0 (experimental)",
+      "ru.yandex.rasp@3.73.0 (experimental)",
+      "ru.yandex.weatherplugin@26.10.10 (experimental)",
+      "com.yandex.bank@0.243.0 (experimental)",
+      "com.yandex.bank@0.248.2 (experimental)",
+      "ru.sberbankmobile@17.13.0 (experimental)",
+      "ru.alfabank.mobile.android@12.60.07 (experimental)",
+      "ru.alfabank.mobile.android@12.63.37 (experimental)",
+      "ru.vtb24.mobilebanking.android@20.18.1.3 (experimental)",
+      "ru.nspk.mirpay@1.64.5.350 (experimental)",
+      "ru.dublgis.dgismobile@7.29.1.632.4 (experimental)",
+      "com.zvooq.openplay@4.117.0rs (experimental)",
+      "com.zvooq.openplay@4.121.0rs (experimental)",
+      "ru.oneme.app@26.35.0 (experimental)",
+      "ru.rostel@27.1.0.9876-rustore (experimental)",
+      "ru.ozon.app.android@19.38.0 (experimental)",
+      "com.wildberries.ru@7.8.3002-rustore (experimental)",
+      "com.wildberries.ru@7.9.1000-rustore (experimental)",
+      "com.avito.android@234.5 (experimental)",
+      "com.avito.android@238.5 (experimental)",
+      "ru.aliexpress.buyer@8.89.1.3597464 (experimental)",
+      "ru.aliexpress.buyer@8.93.5.3726643 (experimental)",
+      "ru.perekrestok.app@3.99.0 (experimental)",
+      "com.punicapp.whoosh@4.0.0 (experimental)",
+      "com.punicapp.whoosh@4.3.0 (experimental)",
+      "com.idamob.tinkoff.android@8.4.2 (experimental)",
+      "com.idamob.tinkoff.android@8.7.1 (experimental)",
+      "ru.yandex.mail@9.30.1 (experimental)",
+      "ru.beeline.services@5.48.5 (experimental)",
+      "ru.beeline.services@5.52.5 (experimental)",
+      "ru.mts.mymts@6.77 (experimental)",
+      "ru.megafon.mlk@4.69.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics manifest components",
+     "description": "Optional removal of tracking entry points. Preserves AppMetrica lifecycle components needed by SDK initialization.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)",
+      "com.vk.vkvideo@1.165 (experimental)",
+      "com.vk.vkvideo@1.163 (experimental)",
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)",
+      "ru.vk.store@1.111.0.3 (experimental)",
+      "ru.vk.store@1.108.0.2 (experimental)",
+      "ru.yandex.music@2026.09.5 #167.1rur (experimental)",
+      "ru.yandex.yandexmaps@31.1.3 (experimental)",
+      "ru.yandex.taxi@5.98.0 (experimental)",
+      "ru.yandex.rasp@3.73.0 (experimental)",
+      "ru.yandex.weatherplugin@26.10.10 (experimental)",
+      "com.yandex.bank@0.243.0 (experimental)",
+      "ru.sberbankmobile@17.13.0 (experimental)",
+      "ru.alfabank.mobile.android@12.60.07 (experimental)",
+      "ru.vtb24.mobilebanking.android@20.18.1.3 (experimental)",
+      "ru.nspk.mirpay@1.64.5.350 (experimental)",
+      "ru.dublgis.dgismobile@7.29.1.632.4 (experimental)",
+      "com.zvooq.openplay@4.117.0rs (experimental)",
+      "ru.oneme.app@26.35.0 (experimental)",
+      "ru.rostel@27.1.0.9876-rustore (experimental)",
+      "ru.ozon.app.android@19.38.0 (experimental)",
+      "com.wildberries.ru@7.8.3002-rustore (experimental)",
+      "com.avito.android@234.5 (experimental)",
+      "ru.aliexpress.buyer@8.89.1.3597464 (experimental)",
+      "ru.perekrestok.app@3.99.0 (experimental)",
+      "com.punicapp.whoosh@4.0.0 (experimental)",
+      "com.idamob.tinkoff.android@8.4.2 (experimental)",
+      "ru.yandex.mail@9.30.1 (experimental)",
+      "ru.beeline.services@5.48.5 (experimental)",
+      "ru.mts.mymts@6.77 (experimental)",
+      "ru.megafon.mlk@4.69.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable AppsFlyer",
+     "description": "Disables AppsFlyer attribution/tracking: no-ops its SDK implementation's start() choke point (the actual activation entry point, called directly from app code — not manifest-gated in the v6+ SDK) and disables its install-referrer manifest entries.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)",
+      "com.vk.vkvideo@1.165 (experimental)",
+      "com.vk.vkvideo@1.163 (experimental)",
+      "com.vk.vkvideo@2.0 (experimental)",
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)",
+      "ru.vk.store@1.111.0.3 (experimental)",
+      "ru.vk.store@1.108.0.2 (experimental)",
+      "ru.yandex.music@2026.09.5 #167.1rur (experimental)",
+      "ru.yandex.yandexmaps@31.1.3 (experimental)",
+      "ru.yandex.taxi@5.98.0 (experimental)",
+      "ru.yandex.rasp@3.73.0 (experimental)",
+      "ru.yandex.weatherplugin@26.10.10 (experimental)",
+      "com.yandex.bank@0.243.0 (experimental)",
+      "com.yandex.bank@0.248.2 (experimental)",
+      "ru.sberbankmobile@17.13.0 (experimental)",
+      "ru.alfabank.mobile.android@12.60.07 (experimental)",
+      "ru.alfabank.mobile.android@12.63.37 (experimental)",
+      "ru.vtb24.mobilebanking.android@20.18.1.3 (experimental)",
+      "ru.nspk.mirpay@1.64.5.350 (experimental)",
+      "ru.dublgis.dgismobile@7.29.1.632.4 (experimental)",
+      "com.zvooq.openplay@4.117.0rs (experimental)",
+      "com.zvooq.openplay@4.121.0rs (experimental)",
+      "ru.oneme.app@26.35.0 (experimental)",
+      "ru.rostel@27.1.0.9876-rustore (experimental)",
+      "ru.ozon.app.android@19.38.0 (experimental)",
+      "com.wildberries.ru@7.8.3002-rustore (experimental)",
+      "com.wildberries.ru@7.9.1000-rustore (experimental)",
+      "com.avito.android@234.5 (experimental)",
+      "com.avito.android@238.5 (experimental)",
+      "ru.aliexpress.buyer@8.89.1.3597464 (experimental)",
+      "ru.aliexpress.buyer@8.93.5.3726643 (experimental)",
+      "ru.perekrestok.app@3.99.0 (experimental)",
+      "com.punicapp.whoosh@4.0.0 (experimental)",
+      "com.punicapp.whoosh@4.3.0 (experimental)",
+      "com.idamob.tinkoff.android@8.4.2 (experimental)",
+      "com.idamob.tinkoff.android@8.7.1 (experimental)",
+      "ru.yandex.mail@9.30.1 (experimental)",
+      "ru.beeline.services@5.48.5 (experimental)",
+      "ru.beeline.services@5.52.5 (experimental)",
+      "ru.mts.mymts@6.77 (experimental)",
+      "ru.megafon.mlk@4.69.0 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kubkain/kubkain-patches",
+   "url": "https://github.com/kubkain/kubkain-patches",
+   "stars": 0,
+   "updated": "",
+   "author": "kubkain",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=kubkain/kubkain-patches",
+   "patches": [
+    {
+     "name": "Custom branding icon",
+     "description": "Marks the launcher icon with a badge so a patched install is easy to tell apart from a stock one.",
+     "versions": [
+      "ru.rutube.app@31.14.2-rustore",
+      "ru.rutube.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Stops the bundled ad SDK from starting up, so banner ads and pre-roll video ads never load.",
+     "default": true,
+     "versions": [
+      "ru.rutube.app@31.14.2-rustore",
+      "ru.rutube.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Enable background playback",
+     "description": "Keeps audio and video playing after the app leaves the foreground, which the app otherwise reserves for paying subscribers.",
+     "versions": [
+      "ru.rutube.app@31.14.2-rustore",
+      "ru.rutube.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Lift download restrictions",
+     "description": "Lets you download videos the app normally blocks, whether the uploader turned downloads off or the clip runs past six hours.",
+     "versions": [
+      "ru.rutube.app@31.14.2-rustore",
+      "ru.rutube.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock subscription features",
+     "description": "Makes the app treat the account as subscribed, turning on features it keeps behind a paid plan such as background playback. Anything checked on the server stays as it was.",
+     "versions": [
+      "ru.rutube.app@31.14.2-rustore",
+      "ru.rutube.app@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

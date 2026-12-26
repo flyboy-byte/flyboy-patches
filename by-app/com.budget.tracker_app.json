@@ -1,0 +1,46 @@
+{
+ "package": "com.budget.tracker_app",
+ "name": "Cashew",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlock Pro Features in Cashew App",
+     "default": true,
+     "versions": [
+      "com.budget.tracker_app@6.7.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Cashew's Pro features without a purchase: unlimited budgets and goals, the full past-period budget history, the complete color picker, and no more upgrade popups. Everything here is computed on-device. Google Drive cloud sync is gated separately and won't unlock, and it relies on Google sign-in, which breaks once the app is re-signed.",
+     "default": true,
+     "versions": [
+      "com.budget.tracker_app@6.6.11"
+     ]
+    }
+   ]
+  }
+ ]
+}

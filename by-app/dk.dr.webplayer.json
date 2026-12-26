@@ -1,0 +1,80 @@
+{
+ "package": "dk.dr.webplayer",
+ "name": "DRTV",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Allow free rotation",
+     "description": "Lets the video player turn to portrait as well as landscape.",
+     "versions": [
+      "dk.dr.webplayer@4.40.6"
+     ]
+    },
+    {
+     "name": "Auto skip intro",
+     "description": "Skips intros and recaps automatically.",
+     "default": true,
+     "versions": [
+      "dk.dr.webplayer@4.40.6"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Removes the promo banners on the front and sports pages.",
+     "default": true,
+     "versions": [
+      "dk.dr.webplayer@4.40.6"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "dk.dr.webplayer@4.40.6"
+     ]
+    },
+    {
+     "name": "Keep autoplaying episodes",
+     "description": "Keeps playing the next episode when you have not touched the player for a while.",
+     "default": true,
+     "versions": [
+      "dk.dr.webplayer@4.40.6"
+     ]
+    },
+    {
+     "name": "Next episode countdown",
+     "description": "Sets how many seconds the countdown to the next episode lasts.",
+     "options": [
+      {
+       "key": "seconds",
+       "title": "Seconds",
+       "description": "How long the countdown lasts (1 to 60 seconds).",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 5,
+       "values": {
+        "3": 3,
+        "5": 5,
+        "10": 10,
+        "15": 15
+       }
+      }
+     ],
+     "versions": [
+      "dk.dr.webplayer@4.40.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

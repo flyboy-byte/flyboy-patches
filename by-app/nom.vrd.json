@@ -1,0 +1,36 @@
+{
+ "package": "nom.vrd",
+ "name": "NOMone Desktop",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Disables event logging sent to the app's custom endpoint.",
+     "default": true,
+     "versions": [
+      "nom.vrd@1.9.3-GooglePlay",
+      "nom.vrd@1.9.3-storage"
+     ]
+    },
+    {
+     "name": "Remove trial limit",
+     "description": "Removes the imposed 6-hour trial usage limit.",
+     "default": true,
+     "versions": [
+      "nom.vrd@1.9.3-GooglePlay",
+      "nom.vrd@1.9.3-storage"
+     ]
+    }
+   ]
+  }
+ ]
+}

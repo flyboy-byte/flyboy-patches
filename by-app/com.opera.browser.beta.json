@@ -1,0 +1,258 @@
+{
+ "package": "com.opera.browser.beta",
+ "name": "Opera Browser Beta",
+ "bundles": [
+  {
+   "repo": "maniesh-NR/Vogelkop-MorphePatches",
+   "url": "https://github.com/maniesh-NR/Vogelkop-MorphePatches",
+   "stars": 7,
+   "updated": "2026-12-24",
+   "author": "maniesh-NR",
+   "description": "Morphe patches that de-ads Opera Browser / Opera Beta / Opera GX: removes sponsored Speed Dial tiles, the hidden Acceptable-Ads partner whitelists and third-party ad modules. Built by the Z.ai agent (GLM).",
+   "changelogUrl": "https://raw.githubusercontent.com/maniesh-NR/Vogelkop-MorphePatches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=maniesh-NR/Vogelkop-MorphePatches",
+   "patches": [
+    {
+     "name": "Disable Acceptable Ads whitelist",
+     "description": "Replaces Opera's hidden partner whitelists (Google/Yandex measurement, Taboola, gambling and shopping affiliates, AppsFlyer/Adjust/Kochava/CJ tracking domains) with empty filter lists, so the built-in ad blocker actually blocks them.",
+     "default": true,
+     "versions": [
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser.beta@104.0.5262.91143",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)",
+      "com.opera.browser.beta@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Rewards by default",
+     "description": "Start with Rewards disabled.",
+     "versions": [
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable ad modules",
+     "description": "Prevents Opera from loading its bundled third-party ad network modules (Liftoff/Vungle, Mintegral, Pangle/ByteDance) by breaking the reflective class lookup used by the ad mediation layer.",
+     "default": true,
+     "versions": [
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser.beta@104.0.5262.91143",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)",
+      "com.opera.browser.beta@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics & tracking",
+     "description": "Redirects recognized ad and analytics endpoint constants to an invalid host. Preserves unrelated URLs and cookie cleanup directives.",
+     "default": true,
+     "versions": [
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser.beta@104.0.5262.91143",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)",
+      "com.opera.browser.beta@any (experimental)",
+      "com.opera.gx@3.3.18",
+      "com.opera.gx@any (experimental)",
+      "com.opera.gx@3.3.19 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable bundled Opera Site Fixes",
+     "description": "Remove both bundled Site Fixes entries and their menu record. Does not modify remote updates.",
+     "versions": [
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable live scores by default",
+     "description": "Default live scores and betting odds to off.",
+     "versions": [
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable news feed by default",
+     "description": "Start with the news feed disabled on all screen sizes.",
+     "versions": [
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)"
+     ]
+    },
+    {
+     "name": "Enable ad blocking on first use",
+     "description": "Start with the ad blocker enabled. Saved preferences take priority.",
+     "versions": [
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide VPN Pro banners",
+     "description": "Suppress the Pro menu banner subscription and collapse the dedicated VPN Pro banner view. Leaves VPN connections and safety dialogs alone.",
+     "versions": [
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide broken installation dialog",
+     "description": "Prevents the \"Your app installation appears to be broken. Try to uninstall and reinstall\" dialog from blocking startup. The dialog is Opera's crash-recovery nag (it also appears on unmodified installs after a crash or inside app-cloning tools), not a signature check, and its reinstall advice cannot fix a patched build.",
+     "default": true,
+     "versions": [
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser.beta@104.0.5262.91143"
+     ]
+    },
+    {
+     "name": "Ignore browser boot failures",
+     "description": "Stops a failed engine boot (MainLibraryBoot) from deadlocking the welcome screen. The Chromium engine ships inside the APK; if its load or start still fails (device without ARM support, a start error), Opera announces the failure to the welcome flow, which used to call the now-hidden \"broken installation\" dialog and then wait forever. The announcements are converted into success notifications so startup always continues. Pair with \"Spoof app signature\", which keeps Opera's in-app signature reads on their vendor-build behavior.",
+     "default": true,
+     "versions": [
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser.beta@104.0.5262.91143"
+     ]
+    },
+    {
+     "name": "Local appearance without daily check-ins",
+     "description": "Use bundled wallpaper and icon choices without waiting for points. Leaves account balances and purchase records alone.",
+     "versions": [
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)"
+     ]
+    },
+    {
+     "name": "Private usage and suggestion defaults",
+     "description": "Defaults usage statistics, clipboard suggestions, search recommendations and suggested Speed Dials to off. Does not change saved preferences or consent.",
+     "versions": [
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)"
+     ]
+    },
+    {
+     "name": "Quiet promotional defaults",
+     "description": "Defaults in-app offers, wallpaper prompts, feedback requests, feature tips and product suggestions to off.",
+     "versions": [
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)"
+     ]
+    },
+    {
+     "name": "Quiet suggestions and notification defaults",
+     "description": "Defaults trending searches, Rewards alerts and eSIM alerts to off. Keeps configuration from resetting the trending choice.",
+     "versions": [
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ad & tracking permissions",
+     "description": "Drops ad-profiling and tracking permissions from the manifest: Privacy Sandbox (ACCESS_ADSERVICES_*), Google Advertising ID, Play install-referrer attribution, basic phone state and Huawei store junk (except the Opera Mini privacy pilot).",
+     "default": true,
+     "versions": [
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser.beta@104.0.5262.91143",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)",
+      "com.opera.browser.beta@any (experimental)",
+      "com.opera.gx@3.3.18",
+      "com.opera.gx@any (experimental)",
+      "com.opera.gx@3.3.19 (experimental)",
+      "com.opera.mini.native@99.8.2254.3041 (experimental)",
+      "com.opera.mini.native@99.9.2254.3456 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove sponsored Speed Dial",
+     "description": "Stops sponsored/partner tiles from appearing on the start page by making Opera's suggested-sites database queries return no rows. Regular Speed Dial entries and bookmarks are not affected.",
+     "default": true,
+     "versions": [
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser.beta@104.0.5262.91143",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)",
+      "com.opera.browser.beta@any (experimental)"
+     ]
+    },
+    {
+     "name": "Spoof app signature",
+     "description": "Makes the app see the original Opera signing certificate after Morphe re-signs it. Opera's code reads its own signature in several places (preinstall partner checks, the MoMi SDK, metrics), and a patched build would answer those reads with the Morphe key. Signature-reading call sites are redirected to a helper that presents the vendor certificate, with a PackageInfo.CREATOR parcel proxy as a second, independent layer. Does not bypass Play Integrity hardware attestation.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name override (optional)",
+       "description": "Leave blank to read the package name from the app manifest.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "signature",
+       "title": "Base64 DER certificate override (optional)",
+       "description": "Leave blank to use the bundled official Opera certificate. Only set this if you are patching a build signed with a different vendor key. Get it with: apksigner verify --print-certs app.apk",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser.beta@104.0.5262.91143",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)",
+      "com.opera.browser.beta@any (experimental)",
+      "com.opera.gx@3.3.18",
+      "com.opera.gx@any (experimental)"
+     ]
+    },
+    {
+     "name": "Startup diagnostics",
+     "description": "Records a startup breadcrumb trail (mirrored to logcat tag VogelkopDiag) and the full stack trace of any launch crash to Android/data/<package>/files/vogelkop-diag.log (openable with any file manager). v1.3.0: unbuffered fsync'ed writes, a 500 ms heartbeat, and a launcher-activity injection point, so a launch death always leaves a trace in the file or in logcat. Also logs which signing certificate the app sees for itself. Leave enabled while debugging a startup crash; it does not alter app behavior and never throws.",
+     "default": true,
+     "versions": [
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser@103.3.5234.91185",
+      "com.opera.browser@105.1.5290.92006 (experimental)",
+      "com.opera.browser@any (experimental)",
+      "com.opera.browser.beta@104.0.5262.91143",
+      "com.opera.browser.beta@105.1.5290.91889 (experimental)",
+      "com.opera.browser.beta@any (experimental)",
+      "com.opera.gx@3.3.18",
+      "com.opera.gx@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "package": "ru.yandex.music",
+ "name": "Yandex Music",
+ "bundles": [
+  {
+   "repo": "Basil-AS/ru-apps-patches",
+   "url": "https://github.com/Basil-AS/ru-apps-patches",
+   "stars": 12,
+   "updated": "2026-12-02",
+   "author": "Basil-AS",
+   "description": "Патчи Morphe для российских Android-приложений",
+   "changelogUrl": "https://raw.githubusercontent.com/Basil-AS/ru-apps-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Basil-AS/ru-apps-patches",
+   "patches": [
+    {
+     "name": "Disable analytics libraries",
+     "description": "Disables analytics event submission while preserving AppMetrica initialization and callback APIs. Experimental; app behaviour requires device verification.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)",
+      "com.vk.vkvideo@1.165 (experimental)",
+      "com.vk.vkvideo@1.163 (experimental)",
+      "com.vk.vkvideo@2.0 (experimental)",
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)",
+      "ru.vk.store@1.111.0.3 (experimental)",
+      "ru.vk.store@1.108.0.2 (experimental)",
+      "ru.yandex.music@2026.09.5 #167.1rur (experimental)",
+      "ru.yandex.yandexmaps@31.1.3 (experimental)",
+      "ru.yandex.taxi@5.98.0 (experimental)",
+      "ru.yandex.rasp@3.73.0 (experimental)",
+      "ru.yandex.weatherplugin@26.10.10 (experimental)",
+      "com.yandex.bank@0.243.0 (experimental)",
+      "com.yandex.bank@0.248.2 (experimental)",
+      "ru.sberbankmobile@17.13.0 (experimental)",
+      "ru.alfabank.mobile.android@12.60.07 (experimental)",
+      "ru.alfabank.mobile.android@12.63.37 (experimental)",
+      "ru.vtb24.mobilebanking.android@20.18.1.3 (experimental)",
+      "ru.nspk.mirpay@1.64.5.350 (experimental)",
+      "ru.dublgis.dgismobile@7.29.1.632.4 (experimental)",
+      "com.zvooq.openplay@4.117.0rs (experimental)",
+      "com.zvooq.openplay@4.121.0rs (experimental)",
+      "ru.oneme.app@26.35.0 (experimental)",
+      "ru.rostel@27.1.0.9876-rustore (experimental)",
+      "ru.ozon.app.android@19.38.0 (experimental)",
+      "com.wildberries.ru@7.8.3002-rustore (experimental)",
+      "com.wildberries.ru@7.9.1000-rustore (experimental)",
+      "com.avito.android@234.5 (experimental)",
+      "com.avito.android@238.5 (experimental)",
+      "ru.aliexpress.buyer@8.89.1.3597464 (experimental)",
+      "ru.aliexpress.buyer@8.93.5.3726643 (experimental)",
+      "ru.perekrestok.app@3.99.0 (experimental)",
+      "com.punicapp.whoosh@4.0.0 (experimental)",
+      "com.punicapp.whoosh@4.3.0 (experimental)",
+      "com.idamob.tinkoff.android@8.4.2 (experimental)",
+      "com.idamob.tinkoff.android@8.7.1 (experimental)",
+      "ru.yandex.mail@9.30.1 (experimental)",
+      "ru.beeline.services@5.48.5 (experimental)",
+      "ru.beeline.services@5.52.5 (experimental)",
+      "ru.mts.mymts@6.77 (experimental)",
+      "ru.megafon.mlk@4.69.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics manifest components",
+     "description": "Optional removal of tracking entry points. Preserves AppMetrica lifecycle components needed by SDK initialization.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)",
+      "com.vk.vkvideo@1.165 (experimental)",
+      "com.vk.vkvideo@1.163 (experimental)",
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)",
+      "ru.vk.store@1.111.0.3 (experimental)",
+      "ru.vk.store@1.108.0.2 (experimental)",
+      "ru.yandex.music@2026.09.5 #167.1rur (experimental)",
+      "ru.yandex.yandexmaps@31.1.3 (experimental)",
+      "ru.yandex.taxi@5.98.0 (experimental)",
+      "ru.yandex.rasp@3.73.0 (experimental)",
+      "ru.yandex.weatherplugin@26.10.10 (experimental)",
+      "com.yandex.bank@0.243.0 (experimental)",
+      "ru.sberbankmobile@17.13.0 (experimental)",
+      "ru.alfabank.mobile.android@12.60.07 (experimental)",
+      "ru.vtb24.mobilebanking.android@20.18.1.3 (experimental)",
+      "ru.nspk.mirpay@1.64.5.350 (experimental)",
+      "ru.dublgis.dgismobile@7.29.1.632.4 (experimental)",
+      "com.zvooq.openplay@4.117.0rs (experimental)",
+      "ru.oneme.app@26.35.0 (experimental)",
+      "ru.rostel@27.1.0.9876-rustore (experimental)",
+      "ru.ozon.app.android@19.38.0 (experimental)",
+      "com.wildberries.ru@7.8.3002-rustore (experimental)",
+      "com.avito.android@234.5 (experimental)",
+      "ru.aliexpress.buyer@8.89.1.3597464 (experimental)",
+      "ru.perekrestok.app@3.99.0 (experimental)",
+      "com.punicapp.whoosh@4.0.0 (experimental)",
+      "com.idamob.tinkoff.android@8.4.2 (experimental)",
+      "ru.yandex.mail@9.30.1 (experimental)",
+      "ru.beeline.services@5.48.5 (experimental)",
+      "ru.mts.mymts@6.77 (experimental)",
+      "ru.megafon.mlk@4.69.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable AppsFlyer",
+     "description": "Disables AppsFlyer attribution/tracking: no-ops its SDK implementation's start() choke point (the actual activation entry point, called directly from app code — not manifest-gated in the v6+ SDK) and disables its install-referrer manifest entries.",
+     "versions": [
+      "ru.ozon.fintech.finance@19.37.0 (experimental)",
+      "ru.ozon.fintech.finance@19.31.0 (experimental)",
+      "com.vk.vkvideo@1.165 (experimental)",
+      "com.vk.vkvideo@1.163 (experimental)",
+      "com.vk.vkvideo@2.0 (experimental)",
+      "ru.rutube.app@31.17.2-rustore (experimental)",
+      "ru.rutube.app@31.14.2-rustore (experimental)",
+      "ru.vk.store@1.111.0.3 (experimental)",
+      "ru.vk.store@1.108.0.2 (experimental)",
+      "ru.yandex.music@2026.09.5 #167.1rur (experimental)",
+      "ru.yandex.yandexmaps@31.1.3 (experimental)",
+      "ru.yandex.taxi@5.98.0 (experimental)",
+      "ru.yandex.rasp@3.73.0 (experimental)",
+      "ru.yandex.weatherplugin@26.10.10 (experimental)",
+      "com.yandex.bank@0.243.0 (experimental)",
+      "com.yandex.bank@0.248.2 (experimental)",
+      "ru.sberbankmobile@17.13.0 (experimental)",
+      "ru.alfabank.mobile.android@12.60.07 (experimental)",
+      "ru.alfabank.mobile.android@12.63.37 (experimental)",
+      "ru.vtb24.mobilebanking.android@20.18.1.3 (experimental)",
+      "ru.nspk.mirpay@1.64.5.350 (experimental)",
+      "ru.dublgis.dgismobile@7.29.1.632.4 (experimental)",
+      "com.zvooq.openplay@4.117.0rs (experimental)",
+      "com.zvooq.openplay@4.121.0rs (experimental)",
+      "ru.oneme.app@26.35.0 (experimental)",
+      "ru.rostel@27.1.0.9876-rustore (experimental)",
+      "ru.ozon.app.android@19.38.0 (experimental)",
+      "com.wildberries.ru@7.8.3002-rustore (experimental)",
+      "com.wildberries.ru@7.9.1000-rustore (experimental)",
+      "com.avito.android@234.5 (experimental)",
+      "com.avito.android@238.5 (experimental)",
+      "ru.aliexpress.buyer@8.89.1.3597464 (experimental)",
+      "ru.aliexpress.buyer@8.93.5.3726643 (experimental)",
+      "ru.perekrestok.app@3.99.0 (experimental)",
+      "com.punicapp.whoosh@4.0.0 (experimental)",
+      "com.punicapp.whoosh@4.3.0 (experimental)",
+      "com.idamob.tinkoff.android@8.4.2 (experimental)",
+      "com.idamob.tinkoff.android@8.7.1 (experimental)",
+      "ru.yandex.mail@9.30.1 (experimental)",
+      "ru.beeline.services@5.48.5 (experimental)",
+      "ru.beeline.services@5.52.5 (experimental)",
+      "ru.mts.mymts@6.77 (experimental)",
+      "ru.megafon.mlk@4.69.0 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Ser1-1y/nyandex",
+   "url": "https://github.com/Ser1-1y/nyandex",
+   "stars": 10,
+   "updated": "2026-12-21",
+   "author": "Ser1-1y",
+   "description": "Yandex Music patches for Morphe: LRCLIB lyrics, Monet theme, hideable tabs, privacy fixes",
+   "changelogUrl": "https://raw.githubusercontent.com/Ser1-1y/nyandex/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ser1-1y/nyandex",
+   "patches": [
+    {
+     "name": "F_ckCensor",
+     "description": "Подставляет звук и названия цензурированных/удалённых треков из списка F_ckCensor.",
+     "default": true,
+     "category": "Главные",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Блокировать аналитику Плюса",
+     "description": "Перенаправляет на localhost хосты событий и привлечения Плюса, а также устаревшие триггеры динамических страниц.",
+     "default": true,
+     "category": "Приватность",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Брендинг Nyandex",
+     "description": "Заменяет «Яндекс Музыка» на «Nyandex Музыка» в логотипе и текстах приложения, а «Я» в логотипе Яндекс ID на «N». Треки F_ckCensor отмечает логотипом Nyandex.",
+     "default": true,
+     "category": "Кастомизация",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Настройки Nyandex",
+     "description": "Добавляет страницу «Настройки Nyandex», которая открывается новой строкой вверху настроек приложения. Там же показываются параметры патчей.",
+     "default": true,
+     "category": "Главные",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Отдельный аккаунт Passport",
+     "description": "Требуется для работы. Создаёт собственный тип аккаунта Passport, не мешая работе других приложений Яндекс.",
+     "default": true,
+     "category": "Обязательные",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Отключить Play Billing",
+     "description": "Отключает вызовы Play Billing и Play Core. Делает покупки недоступными.",
+     "default": true,
+     "category": "Обязательные",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Отключить телеметрию",
+     "description": "Отключает адреса и описания сервисов AppsFlyer, AppMetrica, OpenTelemetry и Firebase/Crashlytics.",
+     "default": true,
+     "category": "Приватность",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Подменить заголовок сертификата Firebase",
+     "description": "Передаёт сертификат оригинального приложения в заголовке X-Android-Cert, который использует Firebase Installations, чтобы переподпись APK не ломала Firebase.",
+     "default": true,
+     "category": "Обязательные",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Подменить подпись приложения",
+     "description": "Нужен для входа. Приложение видит свою оригинальную подпись Яндекса, поэтому вход через Яндекс ID и другие проверки подписи работают после переподписи APK в Morphe.",
+     "default": true,
+     "category": "Обязательные",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Пульсация под бит",
+     "description": "Обложка пульсирует под такт трека. Выключается в «Настройках Nyandex».",
+     "default": true,
+     "category": "Кастомизация",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Разблокировать Яндекс Плюс",
+     "description": "Разблокирует клиентский код, включающий подписку Plus. Может привести к бану прослушивания путём замены треков рекламой.",
+     "default": true,
+     "category": "Главные",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Скрыть вкладки нижней панели",
+     "description": "Добавляет настройки скрытия нижних панелей в параметры Nyandex. Вместе с патчем F_ckCensor там же можно включить вкладку со всеми удалёнными и изменёнными песнями.",
+     "default": true,
+     "category": "Кастомизация",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Скрыть рекламу и промо",
+     "description": "Добавляет настройки скрытия промо и рекламы в параметры Nyandex.",
+     "default": true,
+     "category": "Приватность",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Статус в Discord",
+     "description": "Показывает играющий трек в вашем статусе Discord. Включается в «Настройках Nyandex».",
+     "default": true,
+     "category": "Главные",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Тактильный отклик",
+     "description": "Добавляет настройки виброотклика при нажатии клавиш в параметры Nyandex.",
+     "default": true,
+     "category": "Кастомизация",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Тексты песен из LRCLIB",
+     "description": "Получает тексты песен из LRCLIB. API текстов Яндекса не используется.",
+     "default": true,
+     "category": "Главные",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Тема Monet",
+     "description": "(Android 12+) Окрашивает большУю часть элементов интерфейсов в цвета Material You, генерируемые из Ваших обоев.",
+     "default": true,
+     "category": "Кастомизация",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Убрать заголовки отслеживания",
+     "description": "Перестаёт добавлять X-Request-Id и идентификаторы устройства Яндекса в запросы Музыки и Плюса.",
+     "default": true,
+     "category": "Приватность",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    },
+    {
+     "name": "Чистые ссылки",
+     "description": "Убирает из ссылок «Поделиться» и «Скопировать ссылку» метки utm_* и случайный ref_id, по которому переход по ссылке можно связать с тем, кто ею поделился. Ссылки-приглашения сохраняют invite_id.",
+     "default": true,
+     "category": "Приватность",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@2026.11.2 #172.1gpr",
+      "ru.yandex.music@2026.12.1 #176gpr"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "murikbmx/yanmus",
+   "url": "https://github.com/murikbmx/yanmus",
+   "stars": 2,
+   "updated": "2026-11-17",
+   "author": "murikbmx",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/murikbmx/yanmus/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=murikbmx/yanmus",
+   "patches": [
+    {
+     "name": "Disable AppMetrica",
+     "description": "Отключает отправку аналитики AppMetrica: события, ошибки, сессии и местоположение не отправляются. Идентификаторы устройства для входа в аккаунт продолжают работать. Push-уведомления Яндекса, которые идут через AppMetrica Push, могут перестать приходить.",
+     "default": true,
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable AppsFlyer",
+     "description": "Отключает рекламный трекер AppsFlyer: он не запускается и не отправляет события.",
+     "default": true,
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Firebase telemetry",
+     "description": "Отключает Firebase Analytics, Crashlytics, Performance и сбор рекламного ID через флаги манифеста.",
+     "default": true,
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Extract native libraries",
+     "description": "Исправляет ошибку установки INSTALL_FAILED_NO_MATCHING_ABIS после патчинга на телефоне: библиотеки извлекаются при установке (приложение займёт на пару МБ больше).",
+     "default": true,
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove tracker components",
+     "description": "Экспериментально. Удаляет из манифеста сервисы и ресиверы трекеров (AppsFlyer, Firebase Analytics/Crashlytics/Sessions).",
+     "versions": [
+      "ru.yandex.music@2026.11.1 #171gpr",
+      "ru.yandex.music@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

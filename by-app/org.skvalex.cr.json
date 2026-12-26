@@ -1,0 +1,26 @@
+{
+ "package": "org.skvalex.cr",
+ "name": "Call Recorder - SKVALEX",
+ "bundles": [
+  {
+   "repo": "TgSeed/Morpheeeps",
+   "url": "https://github.com/TgSeed/Morpheeeps",
+   "stars": 3,
+   "updated": "2026-11-16",
+   "author": "TgSeed",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/TgSeed/Morpheeeps/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TgSeed/Morpheeeps",
+   "patches": [
+    {
+     "name": "Ignore trial expiry",
+     "description": "Makes the trial/grace expiry predicates report \"not expired\", so recording is never blocked and the purchase wall never appears. The licence state itself is left untouched, so the app keeps telling its licence engine the truth.",
+     "versions": [
+      "org.skvalex.cr@3.7.8",
+      "org.skvalex.cr@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "package": "com.candywriter.bitlife",
+ "name": "BitLife - Life Simulator",
+ "bundles": [
+  {
+   "repo": "rahmanjimmy504-code/BitLife-Morphe-Patches",
+   "url": "https://github.com/rahmanjimmy504-code/BitLife-Morphe-Patches",
+   "stars": 1,
+   "updated": "2026-12-24",
+   "author": "rahmanjimmy504-code",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=rahmanjimmy504-code/BitLife-Morphe-Patches",
+   "patches": [
+    {
+     "name": "No ads",
+     "description": "Blocks ad loading and showing across BitLife's ad stack (Unity Ads, LevelPlay mediation, AdMob, AppLovin MAX, InMobi and Bigo) by neutering the SDK entry points, so no interstitial, rewarded or banner ads are presented.",
+     "default": true,
+     "versions": [
+      "com.candywriter.bitlife@3.29.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Premium unlock (experimental)",
+     "description": "Attempts to unlock BitLife Premium/Bitizenship by faking Play Billing ownership at the Java layer (purchase queries answer with owned Bitizenship purchases, billing flow is short-circuited). Experimental: BitLife verifies entitlement in native code, so this may not take effect on every build.",
+     "default": true,
+     "versions": [
+      "com.candywriter.bitlife@3.29.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

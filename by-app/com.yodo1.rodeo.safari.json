@@ -1,0 +1,34 @@
+{
+ "package": "com.yodo1.rodeo.safari",
+ "name": "Rodeo Stampede: Sky Zoo Safari",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 85,
+   "updated": "2026-12-26",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Rodeo Stampede Ad-Free (Ads blocked + instant rewards)",
+     "description": "Blocks banner/app-open/native ads and turns rewarded + interstitial ads into instant no-ad events so the game never fetches or displays ads.",
+     "default": true,
+     "versions": [
+      "com.yodo1.rodeo.safari@4.27.0"
+     ]
+    },
+    {
+     "name": "Rodeo Stampede Free Purchase",
+     "description": "Spoofs in-app purchases as instantly successful at the Yodo1 purchase funnel.",
+     "default": true,
+     "versions": [
+      "com.yodo1.rodeo.safari@4.27.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

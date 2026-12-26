@@ -1,0 +1,34 @@
+{
+ "package": "com.unbrokensoftware.launchbox",
+ "name": "LaunchBox",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Sentry and App Center from sending crash reports, usage events and performance traces.",
+     "default": true,
+     "versions": [
+      "com.unbrokensoftware.launchbox@1.23"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Removes the 100-game limit and the license prompts.",
+     "default": true,
+     "versions": [
+      "com.unbrokensoftware.launchbox@1.23"
+     ]
+    }
+   ]
+  }
+ ]
+}

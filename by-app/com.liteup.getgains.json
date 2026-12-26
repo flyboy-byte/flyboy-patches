@@ -1,0 +1,26 @@
+{
+ "package": "com.liteup.getgains",
+ "name": "Gravl",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Gravl Pro",
+     "description": "Unlocks Gravl Pro (including the macros-pro entitlement) by forcing the RevenueCat entitlement checks, the paywall state flows and the cached paywall flag to true.",
+     "default": true,
+     "versions": [
+      "com.liteup.getgains@1.55.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "package": "com.kiloo.subwaysurf",
+ "name": "Subway Surfers",
+ "bundles": [
+  {
+   "repo": "legendsciber/morphe-patches",
+   "url": "https://github.com/legendsciber/morphe-patches",
+   "stars": 23,
+   "updated": "2026-12-22",
+   "author": "legendsciber",
+   "description": "legendsciber's Patches - Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/legendsciber/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=legendsciber/morphe-patches",
+   "patches": [
+    {
+     "name": "Subway Surfers Free IAP",
+     "description": "Coins, keys and shop items are granted instantly and free without Google Play billing.",
+     "default": true,
+     "versions": [
+      "com.kiloo.subwaysurf@3.73.0",
+      "com.kiloo.subwaysurf@3.73.1"
+     ]
+    },
+    {
+     "name": "Subway Surfers Instant Rewarded Ads",
+     "description": "Rewarded ad buttons grant their reward immediately without playing a video, and ad availability is forced ready so shop ad offers work without the ad SDK. Interstitial and banner ads are untouched.",
+     "default": true,
+     "versions": [
+      "com.kiloo.subwaysurf@3.73.0",
+      "com.kiloo.subwaysurf@3.73.1"
+     ]
+    },
+    {
+     "name": "Subway Surfers Remove Ads",
+     "description": "Removes interstitial and banner ads. Depends on Instant Rewarded Ads, so rewarded videos are skipped while their rewards are still granted.",
+     "default": true,
+     "versions": [
+      "com.kiloo.subwaysurf@3.73.0",
+      "com.kiloo.subwaysurf@3.73.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Unlimited coins and keys",
+     "description": "Coins and keys always report 2,147,483,647, so every purchase is affordable. Ported from legendsciber's Currency Hack and re-anchored for 3.71.0.",
+     "default": true,
+     "versions": [
+      "com.kiloo.subwaysurf@3.70.0",
+      "com.kiloo.subwaysurf@3.71.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

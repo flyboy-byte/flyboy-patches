@@ -1,0 +1,36 @@
+{
+ "package": "com.jernung.writeit.android",
+ "name": "Write It! - Learn Languages",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Turns off Firebase Analytics, Crashlytics, Performance Monitoring and Sentry, and stops sending your user ID, premium state, study language and screens.",
+     "default": true,
+     "versions": [
+      "com.jernung.writeit.android@2026.11.6",
+      "com.jernung.writeit.android@2026.11.7"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks every deck and language, custom reviews, entry notes and word status controls, and removes ads.",
+     "default": true,
+     "versions": [
+      "com.jernung.writeit.android@2026.11.6",
+      "com.jernung.writeit.android@2026.11.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

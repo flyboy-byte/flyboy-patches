@@ -1,0 +1,154 @@
+{
+ "package": "com.grofers.customerapp",
+ "name": "Blinkit",
+ "bundles": [
+  {
+   "repo": "Vtsalparmar/blinkit-morphe-patches",
+   "url": "https://github.com/Vtsalparmar/blinkit-morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-22",
+   "author": "Vtsalparmar",
+   "description": "Independent patches for Blinkit — appearance, usability and privacy. Compatible with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/Vtsalparmar/blinkit-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Vtsalparmar/blinkit-morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark mode",
+     "description": "Adds optional pure-black backgrounds when Dark mode is active. Enable in Patches Settings and reopen the app.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "AppsFlyer advertising identifier opt-out",
+     "description": "Requests advertising identifier opt-out from AppsFlyer.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Complete themed app icon support",
+     "description": "Adds support for themed launcher icons.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Custom app icon",
+     "description": "Choose a launcher icon in Patches Settings. Keeps the original icon by default.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Default to system appearance",
+     "description": "Follows your device theme by default and keeps your manual theme choice.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Disable app vibrations",
+     "description": "Disables in-app vibrations and touch haptic feedback. System notifications and keyboard feedback remain unchanged.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Disable optional update reminders",
+     "description": "Hides optional update reminders. Required updates are unaffected.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Fix maps",
+     "description": "Displays OpenStreetMap-based maps, smooths delivery tracking, and removes tracking promotions while keeping native controls.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Fixed Order Again tab",
+     "description": "Shows your grocery order history in the Order Again tab.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Force highest refresh rate",
+     "description": "Requests the highest supported refresh rate, up to 120 Hz.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Hide District shortcut",
+     "description": "Hides the District shortcut in the bottom navigation.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Hide app-rating dialog",
+     "description": "Hides the app rating prompt.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Hide post-delivery review prompt",
+     "description": "Hides automatic in-app review prompts after delivery. Manual order ratings remain available.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "In-app patch settings",
+     "description": "Adds Patches Settings to your profile to manage supported features.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Reduce nonessential analytics",
+     "description": "Reduces selected AppsFlyer analytics events.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Show live cart value",
+     "description": "Shows the cart subtotal and an animated glow on the View cart button across the bottom tabs. Excludes checkout charges.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    },
+    {
+     "name": "Show spending dashboard",
+     "description": "Adds an Insights tab to view spending, order trends and shopping habits.",
+     "default": true,
+     "versions": [
+      "com.grofers.customerapp@18.45.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

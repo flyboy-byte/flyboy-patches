@@ -1,0 +1,411 @@
+{
+ "package": "com.alibaba.aliexpresshd",
+ "name": "AliExpress",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Choose checkout currency",
+     "description": "Sends checkout and payment requests in the currency you pick and keeps the rest of the app in yours. Starts after you pick one in the Patches menu.",
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Claim GoGo Match check-in",
+     "description": "Claims the GoGo Match daily check-in reward when the app opens. Starts after you turn it on in the Patches menu.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Changes the app package name to allow installing AliExpress multiple times. By default \".clone1\" is appended to the package name. Each cloned install must use a unique package name.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of this copy.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.alibaba.aliexpresshd.clone1",
+       "values": {
+        "Clone 1": "com.alibaba.aliexpresshd.clone1",
+        "Clone 2": "com.alibaba.aliexpresshd.clone2",
+        "Clone 3": "com.alibaba.aliexpresshd.clone3",
+        "Clone 4": "com.alibaba.aliexpresshd.clone4",
+        "Clone 5": "com.alibaba.aliexpresshd.clone5"
+       }
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown on the launcher, in recent apps and in Settings. Leave empty for AliExpress followed by the last part of the package name.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Collect daily coins",
+     "description": "Checks in for Daily coins and completes browse tasks when the app opens. Browse tasks pause when you leave the app and resume when you return. Starts after you turn it on in the Patches menu.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Stops usage statistics and affiliate link reports.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Removes automatic update dialogs. The Version row in Settings still checks manually.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Enable image saving",
+     "description": "Shows a save button on full-screen product and review photos.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Fix dark mode",
+     "description": "Fixes the screens and web pages the built-in Dark mode leaves white. Requires Android 10 or later.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Floating navigation bar",
+     "description": "Shows the bottom tabs in a floating bar over the page, as Liquid glass or Material 3. Glass blur requires Android 12 or later, and the glass lens requires Android 13 or later. Starts after you turn it on in the Patches menu.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through MicroG instead of Google Play Services. Requires MicroG 7, or MicroG 8 if selected in the options.",
+     "default": true,
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "7",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Hide navigation buttons",
+     "description": "Hides the chosen tabs from the bottom bar.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Remove bundle deals",
+     "description": "Removes Bundle deals listings from search results and product feeds, plus the Bundle deals box and tile on Home, and the SuperDeals tile, which has its own switch.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Remove promotional popups",
+     "description": "Stops coupon offers opening over Home and search results.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Remove sponsored items",
+     "description": "Removes paid placements from search results and product feeds.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Skip splash promotions",
+     "description": "Skips the full-screen promotion shown at launch.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Restores product loading on patched installs.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    },
+    {
+     "name": "Use daily spin",
+     "description": "Uses the free daily spin in Play & Earn when the app opens. Starts after you turn it on in the Patches menu.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1",
+      "com.alibaba.aliexpresshd@8.180.6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Stops usage statistics and affiliate link reports.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Removes automatic update dialogs. The Version row in Settings still checks manually.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Enable image saving",
+     "description": "Shows the save button in the full-screen image viewer.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Fix dark mode",
+     "description": "Fixes the screens and web pages the built-in Dark mode leaves white. Requires Android 10 or later.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Remove promotional popups",
+     "description": "Stops coupon offers opening over Home and search results.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Remove promotions and games",
+     "description": "Removes campaign and coupon offers, channel-only deals, registration gift prompts, games, coin offers and entries, and the Fast & Free tab.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Remove sponsored items",
+     "description": "Removes paid placements from search results and product feeds.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Skip splash promotions",
+     "description": "Skips the full-screen promotion shown at launch.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Restores product loading on patched installs.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "CasketPizza/MorphePatches",
+   "url": "https://github.com/CasketPizza/MorphePatches",
+   "stars": 4,
+   "updated": "2026-12-16",
+   "author": "CasketPizza",
+   "description": "Casket Pizza's oven for baking Morphe patches. 😘🤌",
+   "changelogUrl": "https://raw.githubusercontent.com/CasketPizza/MorphePatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CasketPizza/MorphePatches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Stops usage statistics and affiliate link reports.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Removes automatic update dialogs. The Version row in Settings still checks manually.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Enable image saving",
+     "description": "Shows the save button in the full-screen image viewer.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Fix dark mode",
+     "description": "Fixes the screens and web pages the built-in Dark mode leaves white. Requires Android 10 or later.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Remove promotional popups",
+     "description": "Stops coupon offers opening over Home and search results.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Remove promotions and games",
+     "description": "Removes campaign and coupon offers, channel-only deals, registration gift prompts, games, coin offers and entries, and the Fast & Free tab.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Remove sponsored items",
+     "description": "Removes paid placements from search results and product feeds.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Skip splash promotions",
+     "description": "Skips the full-screen promotion shown at launch.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Restores product loading on patched installs.",
+     "default": true,
+     "versions": [
+      "com.alibaba.aliexpresshd@8.180.0",
+      "com.alibaba.aliexpresshd@8.180.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

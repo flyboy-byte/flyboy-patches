@@ -1,0 +1,26 @@
+{
+ "package": "com.mt.mtxx.mtxx",
+ "name": "Meitu",
+ "bundles": [
+  {
+   "repo": "azkiabenington/meitu-morphe-patches",
+   "url": "https://github.com/azkiabenington/meitu-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-20",
+   "author": "azkiabenington",
+   "description": "Meitu Clone for Morphe. Installs a separate copy of Meitu 12.5.0 on Android.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=azkiabenington/meitu-morphe-patches",
+   "patches": [
+    {
+     "name": "Clone Meitu",
+     "description": "Install Meitu Clone alongside Meitu with separate app data. Sign-in may still fail.",
+     "default": true,
+     "versions": [
+      "com.mt.mtxx.mtxx@12.5.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

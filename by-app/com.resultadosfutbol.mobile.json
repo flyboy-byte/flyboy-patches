@@ -1,0 +1,97 @@
+{
+ "package": "com.resultadosfutbol.mobile",
+ "name": "BeSoccer",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.resultadosfutbol.mobile@6.8.0"
+     ]
+    },
+    {
+     "name": "Disable license check",
+     "description": "Disables the Play Store license check so the app starts.",
+     "default": true,
+     "versions": [
+      "com.resultadosfutbol.mobile@6.8.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.resultadosfutbol.mobile@6.8.0"
+     ]
+    },
+    {
+     "name": "Disable nags",
+     "description": "Hides the new features, subscription, rating and survey popups.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.resultadosfutbol.mobile@6.8.0"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Hides the tabs you choose from the bottom bar.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideFavorites",
+       "title": "Hide Favorites",
+       "description": "Removes the Favorites tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideExplore",
+       "title": "Hide Explore",
+       "description": "Removes the Explore tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTransfers",
+       "title": "Hide Transfers",
+       "description": "Removes the Transfers tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideNews",
+       "title": "Hide News",
+       "description": "Removes the News tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.resultadosfutbol.mobile@6.8.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

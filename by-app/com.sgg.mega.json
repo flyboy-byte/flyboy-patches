@@ -1,0 +1,42 @@
+{
+ "package": "com.sgg.mega",
+ "name": "I Love Crosswords",
+ "bundles": [
+  {
+   "repo": "emberglazee/bourbon-patches",
+   "url": "https://github.com/emberglazee/bourbon-patches",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "emberglazee",
+   "description": "Community Morphe patch bundle: NetMonster premium unlock + license bypass; I Love Crosswords ad removal, free ad rewards and free coin/token packs; SD Maid SE Pro unlock (FOSS + Play); Wplace install-source spoof (skips the startup Play Store check). GPLv3.",
+   "changelogUrl": "https://raw.githubusercontent.com/emberglazee/bourbon-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=emberglazee/bourbon-patches",
+   "patches": [
+    {
+     "name": "Free ad rewards (I Love Crosswords)",
+     "description": "Rewarded button grants 25 tokens and 25 coins per tap without a video.",
+     "default": true,
+     "versions": [
+      "com.sgg.mega@1.0.10"
+     ]
+    },
+    {
+     "name": "Free coin & token packs (I Love Crosswords)",
+     "description": "Credits coin and token packs instantly without Play Billing.",
+     "default": true,
+     "versions": [
+      "com.sgg.mega@1.0.10"
+     ]
+    },
+    {
+     "name": "Remove ads (I Love Crosswords)",
+     "description": "Blocks AdMob, UMP consent, and Second Gear Games house ads.",
+     "default": true,
+     "versions": [
+      "com.sgg.mega@1.0.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

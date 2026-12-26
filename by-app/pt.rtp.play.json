@@ -1,0 +1,163 @@
+{
+ "package": "pt.rtp.play",
+ "name": "RTP Play",
+ "bundles": [
+  {
+   "repo": "70ny0/morphe-patches",
+   "url": "https://github.com/70ny0/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-24",
+   "author": "70ny0",
+   "description": "Mods for various Android apps",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=70ny0/morphe-patches",
+   "patches": [
+    {
+     "name": "Content loading support",
+     "description": "Adds a component the content-loading fix needs.",
+     "versions": [
+      "pt.rtp.play@2.0.75",
+      "pt.rtp.play@2.0.76"
+     ]
+    },
+    {
+     "name": "Continue watching on top",
+     "description": "Moves the continue-watching row to the top of the home screen, matching the TV layout.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@2.0.75",
+      "pt.rtp.play@2.0.76"
+     ]
+    },
+    {
+     "name": "Local profile",
+     "description": "Runs the app with a local profile on the device. Favorites and continue watching are stored privately on the device and never synced to a server.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@1.0.70"
+     ]
+    },
+    {
+     "name": "Local profile",
+     "description": "Runs the app with a local profile on the device. Favorites and continue watching are stored privately on the device and never synced to a server.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@2.0.75",
+      "pt.rtp.play@2.0.76"
+     ]
+    },
+    {
+     "name": "Playback override",
+     "description": "Treats every title as having online broadcast rights, so playback is never blocked by the client-side rights screen.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@1.0.70"
+     ]
+    },
+    {
+     "name": "Playback override",
+     "description": "Treats every title as having online broadcast rights, so playback is never blocked by the client-side rights check.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@2.0.75",
+      "pt.rtp.play@2.0.76"
+     ]
+    },
+    {
+     "name": "Region override",
+     "description": "Adds a Portugal client IP header to media requests so streams that are normally blocked outside Portugal play without a VPN.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@1.0.70"
+     ]
+    },
+    {
+     "name": "Region override",
+     "description": "Adds a Portugal client IP header to media requests so streams that are normally blocked outside Portugal play without a VPN.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@2.0.75",
+      "pt.rtp.play@2.0.76"
+     ]
+    },
+    {
+     "name": "Remove Firebase and analytics",
+     "description": "Stops Firebase from starting and neutralises Analytics, Crashlytics, Performance monitoring, Remote Config, Installations and Sessions, so no analytics, crash reports or performance traces are collected or sent.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@1.0.70"
+     ]
+    },
+    {
+     "name": "Remove Firebase and analytics",
+     "description": "Turns off Firebase Analytics, Crashlytics and Performance data collection, so no analytics, crash reports or performance traces are collected or sent. Push notifications are left working.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@2.0.75",
+      "pt.rtp.play@2.0.76"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops the Google Mobile Ads SDK from starting, blocks its AppMeasurement task, and drops the preroll ad tag from media playback.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@1.0.70"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops the Google Mobile Ads SDK from starting and keeps the app from attaching any video or audio preroll, so playback begins with no ads.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@2.0.75",
+      "pt.rtp.play@2.0.76"
+     ]
+    },
+    {
+     "name": "Remove consent prompt",
+     "description": "Skips the first-run Didomi privacy consent and preferences screens, so the app opens straight to its content with no consent prompt and no Didomi network traffic.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@1.0.70"
+     ]
+    },
+    {
+     "name": "Remove consent prompt",
+     "description": "Skips the first-run Didomi privacy consent and preferences screens, so the app opens straight to its content with no consent prompt and no Didomi network traffic.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@2.0.75",
+      "pt.rtp.play@2.0.76"
+     ]
+    },
+    {
+     "name": "Remove tracking",
+     "description": "Disables the Gemius and Conviva analytics SDKs and the app's SSO telemetry, so no audience, playback or usage tracking is initialised or sent.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@1.0.70"
+     ]
+    },
+    {
+     "name": "Remove tracking",
+     "description": "Stops the Gemius, Conviva and Chartbeat analytics from initialising or sending, so no audience, playback or usage tracking leaves the device.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@2.0.75",
+      "pt.rtp.play@2.0.76"
+     ]
+    },
+    {
+     "name": "Restore content loading",
+     "description": "A repackaged build otherwise fails to load content and video. This restores normal loading and playback.",
+     "default": true,
+     "versions": [
+      "pt.rtp.play@2.0.75",
+      "pt.rtp.play@2.0.76"
+     ]
+    }
+   ]
+  }
+ ]
+}

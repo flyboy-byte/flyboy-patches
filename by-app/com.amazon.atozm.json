@@ -1,0 +1,49 @@
+{
+ "package": "com.amazon.atozm",
+ "name": "Amazon A to Z",
+ "bundles": [
+  {
+   "repo": "XiONDiGiTaL/MorphePatches",
+   "url": "https://github.com/XiONDiGiTaL/MorphePatches",
+   "stars": 2,
+   "updated": "2026-11-22",
+   "author": "XiONDiGiTaL",
+   "description": "Android application patches for Morphe utilization.",
+   "changelogUrl": "https://raw.githubusercontent.com/XiONDiGiTaL/MorphePatches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=XiONDiGiTaL/MorphePatches",
+   "patches": [
+    {
+     "name": "Clone package",
+     "description": "Installs the patched build under its own application id (app.xiondigital.atoz by default), so it can sit next to the official Amazon A to Z instead of replacing it. Renames the provider authorities, the app's runtime permission and the launcher label, and drops the Amazon SDK permission declarations a re-signed build cannot own. Off by default: a clone starts empty, and Play services, FCM targeting, attestation and verified App Links stay bound to the original package.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Application id the patched build installs as. Must not be com.amazon.atozm.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.xiondigital.atoz",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Launcher label of the clone.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "A to Z (clone)",
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Force dark mode",
+     "description": "Turns on Amazon A to Z's night mode before the first screen is created and opts the app into Android's automatic dark transform, so the interface is dark even when the phone is set to light mode.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

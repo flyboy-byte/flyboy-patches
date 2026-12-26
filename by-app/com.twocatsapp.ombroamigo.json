@@ -1,0 +1,38 @@
+{
+ "package": "com.twocatsapp.ombroamigo",
+ "name": "Friend Shoulder",
+ "bundles": [
+  {
+   "repo": "sofianeO1/euthopiar-patches",
+   "url": "https://github.com/sofianeO1/euthopiar-patches",
+   "stars": 2,
+   "updated": "2026-12-20",
+   "author": "sofianeO1",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sofianeO1/euthopiar-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sofianeO1/euthopiar-patches",
+   "patches": [
+    {
+     "name": "Material You colors",
+     "description": "Friend Shoulder (Ombro Amigo) usa i colori del tuo sfondo (Material You, Android 12+) al posto del verde acqua del tema predefinito. Gli altri temi dell'app restano sceglibili. Funziona anche con l'installazione montata (root).",
+     "default": true,
+     "options": [
+      {
+       "key": "tintBackgrounds",
+       "title": "Colora tutto (anche bianco e nero)",
+       "description": "Anche sfondi, bolle della chat, testi, bianco e nero prendono la tinta del tuo tema. Restano solo i rossi e gli arancioni (errori, avvisi). Disattiva per cambiare solo il verde e gli altri colori accesi.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.twocatsapp.ombroamigo@2.5.0",
+      "com.twocatsapp.ombroamigo@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

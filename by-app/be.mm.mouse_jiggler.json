@@ -1,0 +1,28 @@
+{
+ "package": "be.mm.mouse_jiggler",
+ "name": "Mouse Jiggler",
+ "bundles": [
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 91,
+   "updated": "2026-12-24",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Mouse Jiggler Premium by forcing RevenueCat entitlement isActive gates. Soft-success on 1.0.94+ Flutter builds.",
+     "default": true,
+     "versions": [
+      "be.mm.mouse_jiggler@1.0.94",
+      "be.mm.mouse_jiggler@1.0.93 (experimental)",
+      "be.mm.mouse_jiggler@1.0.92 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

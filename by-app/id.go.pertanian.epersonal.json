@@ -1,0 +1,34 @@
+{
+ "package": "id.go.pertanian.epersonal",
+ "name": "Siaga Tani",
+ "bundles": [
+  {
+   "repo": "EryrizalH/Morphe-patch-Siagatani",
+   "url": "https://github.com/EryrizalH/Morphe-patch-Siagatani",
+   "stars": 1,
+   "updated": "2026-05-20",
+   "author": "EryrizalH",
+   "description": "Repo template for creating and releasing custom Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/EryrizalH/Morphe-patch-Siagatani/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=EryrizalH/Morphe-patch-Siagatani",
+   "patches": [
+    {
+     "name": "Disable license check",
+     "description": "Bypasses PairIP license verification so the app works after re-signing.",
+     "default": true,
+     "versions": [
+      "id.go.pertanian.epersonal@1.0.6"
+     ]
+    },
+    {
+     "name": "Disable mock location detection",
+     "description": "Bypasses mock location detection so fake GPS works without root.",
+     "default": true,
+     "versions": [
+      "id.go.pertanian.epersonal@1.0.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

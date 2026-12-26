@@ -1,0 +1,36 @@
+{
+ "package": "com.captha.didymoi",
+ "name": "HiTV",
+ "bundles": [
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 91,
+   "updated": "2026-12-24",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Remove Viewing/Download Restrictions",
+     "description": "Relaxes client-side download and viewing login/pass gates. Soft-success; server limits may remain.",
+     "default": true,
+     "versions": [
+      "com.captha.didymoi@2.1.1",
+      "com.captha.didymoi@4.3.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock VIP",
+     "description": "Forces local VIP / member / premium and film-unlock gates. Soft-success on packed Flutter builds.",
+     "default": true,
+     "versions": [
+      "com.captha.didymoi@2.1.1",
+      "com.captha.didymoi@4.3.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

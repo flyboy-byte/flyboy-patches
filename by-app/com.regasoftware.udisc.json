@@ -1,0 +1,114 @@
+{
+ "package": "com.regasoftware.udisc",
+ "name": "UDisc",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks UDisc Pro subscription.",
+     "default": true,
+     "versions": [
+      "com.regasoftware.udisc@24.3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kiraio-moe/Lain-Patches",
+   "url": "https://github.com/kiraio-moe/Lain-Patches",
+   "stars": 79,
+   "updated": "2026-08-20",
+   "author": "kiraio-moe",
+   "description": "Morphe patches ✨",
+   "changelogUrl": "https://raw.githubusercontent.com/kiraio-moe/Lain-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kiraio-moe/Lain-Patches",
+   "patches": [
+    {
+     "name": "Course Maps Fix",
+     "description": "Fix course maps not rendered by using your own Google Maps API key.",
+     "default": true,
+     "options": [
+      {
+       "key": "apiKey",
+       "title": "Google Maps API Key",
+       "description": "The API key you created in Google Cloud Console. The Free key should be enough for normal daily use. DON'T SHARE YOUR OWN KEY!\nIn the Google Cloud Console: Create a project -> Enable Maps SDK for Android -> A billing account is required, you will be prompted to create one if none exists (You will not get charged as long the monthly $200 limit not passed, use wisely) -> Under Credentials, create an API key. The easiest way is to leave it unrestricted. If you do, fill in the patched app package name and SHA-1 signature. -> If the maps still blank, either the app signature is invalid; the project missing Maps SDK for Android or billing account.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.regasoftware.udisc@24.1.2"
+     ]
+    },
+    {
+     "name": "Login Fix",
+     "description": "Fix login issue by spoofing the installation source to Play Store.",
+     "default": true,
+     "versions": [
+      "com.regasoftware.udisc@24.1.2"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Enable premium features.",
+     "default": true,
+     "versions": [
+      "com.regasoftware.udisc@24.1.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "tedcook94/pebble-patches",
+   "url": "https://github.com/tedcook94/pebble-patches",
+   "stars": 1,
+   "updated": "2026-12-26",
+   "author": "tedcook94",
+   "description": "Morphe-compatible patches that add Pebble smartwatch support to disc golf apps",
+   "changelogUrl": "https://raw.githubusercontent.com/tedcook94/pebble-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=tedcook94/pebble-patches",
+   "patches": [
+    {
+     "name": "GmsCore support",
+     "description": "Uses GmsCore (Morphe MicroG) instead of Google Play services, so maps and Google sign-in keep working after patching. Requires Morphe MicroG 8.0.0 or later. Disables Wear OS support.",
+     "default": true,
+     "versions": [
+      "com.regasoftware.udisc@24.3.10",
+      "com.regasoftware.udisc@24.3.4"
+     ]
+    },
+    {
+     "name": "Pebble support",
+     "description": "Adds scoring on Pebble smartwatches. Requires the UDisc Pebble watchapp and the Pebble phone app.",
+     "default": true,
+     "options": [
+      {
+       "key": "openWatchappOnRoundStart",
+       "title": "Open watchapp when a round starts",
+       "description": "Opens the UDisc watchapp on the Pebble when a round starts on the phone, and closes it when the round ends.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.regasoftware.udisc@24.3.10",
+      "com.regasoftware.udisc@24.3.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

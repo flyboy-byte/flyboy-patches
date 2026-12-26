@@ -1,0 +1,748 @@
+{
+ "package": "com.viber.voip",
+ "name": "Viber",
+ "bundles": [
+  {
+   "repo": "RookieEnough/De-Vanced",
+   "url": "https://github.com/RookieEnough/De-Vanced",
+   "stars": 1408,
+   "updated": "2026-12-26",
+   "author": "RookieEnough",
+   "description": "ReVanced patches, migrated to Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/RookieEnough/De-Vanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RookieEnough/De-Vanced",
+   "patches": [
+    {
+     "name": "Hide Ads",
+     "description": "Hides ad banners between chats.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@25.9.2.0",
+      "com.viber.voip@26.1.2.0"
+     ]
+    },
+    {
+     "name": "Hide navigation buttons",
+     "description": "Permanently hides navigation bar buttons, such as Explore and Marketplace.",
+     "options": [
+      {
+       "key": "hideExplore",
+       "title": null,
+       "description": null,
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hidePay",
+       "title": null,
+       "description": null,
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideCamera",
+       "title": null,
+       "description": null,
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideMarketplace",
+       "title": null,
+       "description": null,
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.viber.voip@25.9.2.0",
+      "com.viber.voip@26.1.2.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Chat backup to file",
+     "description": "Adds a Chat backups screen to the patches menu. Back up chats saves messages to a file you choose and Restore chats reads them back, without Google Drive. Scheduled backups save to a folder on a timer while Viber is open.",
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Installs Viber as a separate app with its own data. Also applies Spoof signature.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of this copy. At most 14 characters.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.viber.voi1",
+       "values": {
+        "Clone 1": "com.viber.voi1",
+        "Clone 2": "com.viber.voi2",
+        "Clone 3": "com.viber.voi3",
+        "Clone 4": "com.viber.voi4",
+        "Clone 5": "com.viber.voi5"
+       }
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown on the launcher, in recent apps and in Settings. Leave empty for Viber followed by the last part of the package name.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Compact ChatGPT replies",
+     "description": "Shows ChatGPT text replies in chats as one line with an Expand link that opens the reply, the quoted message and the rating buttons, all in the normal message bubble.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Disable AI features",
+     "description": "Removes AI, Dailies and inline Translate, and hides ChatGPT replies in chats behind a Show reply link.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Stops Viber's own analytics, Mixpanel, Adjust, Braze, Firebase, Crashlytics and Snap Kit from collecting and sending usage data, and stops Meta Audience Network from starting with the app.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Stops the Google Play update dialog, the suggested and required upgrade dialogs and the update request on links this version can't open. Viber's servers can still stop serving an old version.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Disappearing media privacy",
+     "description": "Stops screenshot alerts and opening reports for disappearing messages. Opening reports resume once you read a newer message in that chat.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Enable Viber Plus features",
+     "description": "Enables Viber Plus app icons and the typing privacy switch. The Plus badge and Invisible Mode need a paid subscription.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Explain Google Drive errors",
+     "description": "Shows how to fix Google Drive backup and restore errors when GmsCore support is not applied.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Filter business chats",
+     "description": "Filters selected business chats after reading and removes inbox discovery prompts. Shows unread chats and verification-code chats.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Fix chat time after draft",
+     "description": "Restores a chat's last message time and list position when you delete its draft.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Floating navigation bar",
+     "description": "Shows the bottom tabs in a floating bar over the page, as Liquid glass or Material 3. Glass blur requires Android 12 or later, and the glass lens requires Android 13 or later.",
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through MicroG instead of Google Play Services. Google Drive backup and restore work only with this patch. Requires MicroG 7, or MicroG 8 if selected in the options.",
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "7",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Hide More screen items",
+     "description": "Hides selected entries from the main screen and More screen.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideAboutAndFaq",
+       "title": "Hide About and FAQ",
+       "description": "Hides About and FAQ from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideBusinessAccount",
+       "title": "Hide Business Account",
+       "description": "Hides Business Account from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideCallerId",
+       "title": "Hide Caller ID",
+       "description": "Hides Caller ID from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideDailies",
+       "title": "Hide Dailies",
+       "description": "Hides Dailies from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideDating",
+       "title": "Hide Viber Dating",
+       "description": "Hides Viber Dating from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideEsim",
+       "title": "Hide eSIM",
+       "description": "Hides eSIM from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideFreeStickers",
+       "title": "Hide Get free stickers",
+       "description": "Hides Get free stickers from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideInviteFriends",
+       "title": "Hide Invite friends",
+       "description": "Hides Invite friends from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideOpenBusinessAccount",
+       "title": "Hide Open Business Account",
+       "description": "Hides Open Business Account from the main screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hidePromotionalBanners",
+       "title": "Hide promotional banners",
+       "description": "Hides promotional banners from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideRakutenAccount",
+       "title": "Hide Rakuten account",
+       "description": "Hides Rakuten account from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideViberLenses",
+       "title": "Hide Viber Lenses",
+       "description": "Hides Viber Lenses from the main screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideViberOut",
+       "title": "Hide Viber Out",
+       "description": "Hides Viber Out from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideViberPlus",
+       "title": "Hide Viber Plus",
+       "description": "Hides Viber Plus from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideYourNews",
+       "title": "Hide Your News",
+       "description": "Hides Your News from the More screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Hide Polish message",
+     "description": "Hides the AI Polish message button above the message input.",
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Hide Viber Dating",
+     "description": "Hides the Viber Dating entry in Settings and the Start dating banner in Chats, and sets the top bar dating icon to Hide by default.",
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Hide Viber Out and channel promotions",
+     "description": "Hides the Viber Out banners and intro on the Calls tab and keypad, and the channel and bot suggestions in the chat list.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides ads in the chat list, the More screen, Explore, search and after calls.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Hide foldered groups",
+     "description": "Hides groups and communities in your folders from the All tab",
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Hide image remix",
+     "description": "Hides Remix actions and the Remix introduction popup on images.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Hide navigation buttons",
+     "description": "Hides the chosen tabs from the bottom bar.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Ignore accents in contact search",
+     "description": "Matches accented contact names when the search has no accents.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Keep deleted messages",
+     "description": "Keeps incoming messages the sender deleted for everyone and marks them as deleted. Wins over Remove deleted message notices for those messages.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Keep edit history",
+     "description": "Keeps earlier versions of messages that you or other people edit and adds Edit history to the message menu. Saves the versions on this device, outside Viber backups.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Link as secondary device",
+     "description": "Links to your main Viber phone.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Mute reaction sound",
+     "description": "Turns off the sound when you react to a message. Other sounds keep playing.",
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Raise folder limit",
+     "description": "Allows up to 10 chat folders.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Remove Caller ID prompts",
+     "description": "Removes Caller ID introduction sheets and the Calls tab banner.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Remove chat payment actions",
+     "description": "Removes payment actions from chat menus.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Remove deleted message notices",
+     "description": "Makes Delete for everyone leave no notice on either side and clears deleted message notices from chats. Hides Viber's own Delete without a trace option.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Remove list gaps",
+     "description": "Removes list gaps and extra scrolling.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Remove locked Plus items",
+     "description": "Removes Invisible status options, Plus badge settings and locked Plus entries.",
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Remove online status limit",
+     "description": "Removes the 24-hour wait between online status changes.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Remove typing privacy banner",
+     "description": "Removes typing privacy promotions.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Save disappearing media",
+     "description": "Shows Save to gallery for disappearing photos and videos.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Send any file type",
+     "description": "Lets you pick and send files of any type, such as APK files, from the Send file browser and from other apps.",
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Show who called in groups",
+     "description": "Shows the caller's name under missed and answered calls in group chats.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Snooze chats forever",
+     "description": "Keeps snoozed chats muted at the bottom of the chat list until you unsnooze them.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Lets the app send and receive messages and get its push token.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Start folder",
+     "description": "Opens Chats in the selected folder.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    },
+    {
+     "name": "Unfiled chats",
+     "description": "Adds a folder tab for chats outside your custom folders.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@29.10.1-b.0 (experimental)",
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@29.8.1.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Turns off Google Analytics for Firebase, Crashlytics' crash reports, the Facebook SDK's automatic events and Adjust.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix push notifications",
+     "description": "Makes messages and calls show up while Viber is closed. Viber's Firebase key only accepts the official app's signature, so a patched app never gets a push token.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve ads: the advertising ID and Android's ad services.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.viber.voip@29.9.0.0",
+      "com.viber.voip@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "canh0chua/Morphe-patches",
+   "url": "https://github.com/canh0chua/Morphe-patches",
+   "stars": 4,
+   "updated": "2026-08-27",
+   "author": "canh0chua",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/canh0chua/Morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=canh0chua/Morphe-patches",
+   "patches": [
+    {
+     "name": "Remove AI News",
+     "description": "Disables the AI News feature in Viber.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Ads",
+     "description": "Disables ads in Viber.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ChatGPT",
+     "description": "Disables the ChatGPT feature in Viber.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@any (experimental)"
+     ]
+    },
+    {
+     "name": "Secondary Viber Device",
+     "description": "Forces Viber to detect the device as a tablet, enabling the 'Link as secondary device' flow.",
+     "default": true,
+     "versions": [
+      "com.viber.voip@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

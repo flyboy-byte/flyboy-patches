@@ -1,0 +1,27 @@
+{
+ "package": "io.cards.getcards",
+ "name": "getcards",
+ "bundles": [
+  {
+   "repo": "Ch4s3r/morphe-patches",
+   "url": "https://github.com/Ch4s3r/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-05",
+   "author": "Ch4s3r",
+   "description": "Ch4s3r Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Ch4s3r/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ch4s3r/morphe-patches",
+   "patches": [
+    {
+     "name": "Authenticator code prompt",
+     "description": "Asks for the authenticator app (TOTP) code when logging in. Without it, accounts with authenticator 2FA are rejected as \"wrong email or password\".",
+     "default": true,
+     "versions": [
+      "io.cards.getcards@6.3.1",
+      "io.cards.getcards@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

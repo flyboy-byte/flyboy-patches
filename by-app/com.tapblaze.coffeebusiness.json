@@ -1,0 +1,55 @@
+{
+ "package": "com.tapblaze.coffeebusiness",
+ "name": "Good Coffee, Great Coffee",
+ "bundles": [
+  {
+   "repo": "dawidd612/dudeks-morphe-patches",
+   "url": "https://github.com/dawidd612/dudeks-morphe-patches",
+   "stars": 6,
+   "updated": "2026-11-06",
+   "author": "dawidd612",
+   "description": "App patches by Dudek, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/dawidd612/dudeks-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dawidd612/dudeks-morphe-patches",
+   "patches": [
+    {
+     "name": "Coffee startup support",
+     "description": "Restores version-specific Unity startup after re-signing.",
+     "versions": [
+      "com.tapblaze.coffeebusiness@1.24.0",
+      "com.tapblaze.coffeebusiness@1.25.1",
+      "com.tapblaze.coffeebusiness@1.26.0"
+     ]
+    },
+    {
+     "name": "Google Play Games via MicroG-RE",
+     "description": "Routes Google Play Games sign-in and player/server authorization through MicroG-RE 7.1.0+. Requires app.revanced.android.gms.",
+     "default": true,
+     "versions": [
+      "com.tapblaze.coffeebusiness@1.24.0",
+      "com.tapblaze.coffeebusiness@1.25.1",
+      "com.tapblaze.coffeebusiness@1.26.0"
+     ]
+    },
+    {
+     "name": "Non-blocking update notice",
+     "description": "Replaces Coffee's blocking update/install notice with one short toast and continues loading the game.",
+     "default": true,
+     "versions": [
+      "com.tapblaze.coffeebusiness@1.26.0"
+     ]
+    },
+    {
+     "name": "Skip rewarded ads",
+     "description": "Completes the requested rewarded-video flow locally using the game's callbacks.",
+     "default": true,
+     "versions": [
+      "com.tapblaze.coffeebusiness@1.24.0",
+      "com.tapblaze.coffeebusiness@1.25.1",
+      "com.tapblaze.coffeebusiness@1.26.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

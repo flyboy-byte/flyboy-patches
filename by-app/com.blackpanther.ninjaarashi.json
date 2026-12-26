@@ -1,0 +1,42 @@
+{
+ "package": "com.blackpanther.ninjaarashi",
+ "name": "Ninja Arashi",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 85,
+   "updated": "2026-12-26",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Free Ad Rewards",
+     "description": "Every \"watch ad\" button pays out immediately without playing an ad: the shop reward grants 2000 coins and 50 diamonds, and the in-level revive button revives you. Works offline and can be tapped repeatedly.",
+     "default": true,
+     "versions": [
+      "com.blackpanther.ninjaarashi@1.9.5"
+     ]
+    },
+    {
+     "name": "Free In-App Purchases",
+     "description": "The four shop buttons grant their item directly instead of opening Google Play billing: 20,000 coins, 2,000 diamonds, Remove Ads and the Halo pack. No payment sheet appears and the purchases are saved normally.",
+     "default": true,
+     "versions": [
+      "com.blackpanther.ninjaarashi@1.9.5"
+     ]
+    },
+    {
+     "name": "Remove Ads",
+     "description": "Makes the game start up ad-free: banners, interstitials and the app-open ad never load, and the shop already shows \"Remove Ads\" as owned. The game's own ad-free flag is set before Unity starts, so the setting survives restarts and clearing app data simply re-applies it on the next launch.",
+     "default": true,
+     "versions": [
+      "com.blackpanther.ninjaarashi@1.9.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

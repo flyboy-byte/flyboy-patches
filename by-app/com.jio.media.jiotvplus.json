@@ -1,0 +1,61 @@
+{
+ "package": "com.jio.media.jiotvplus",
+ "name": "Jiotv+: LiveTV & OTT (Android TV)",
+ "bundles": [
+  {
+   "repo": "durgesh0505/chiggi_morphe_patches",
+   "url": "https://github.com/durgesh0505/chiggi_morphe_patches",
+   "stars": 65,
+   "updated": "2026-11-09",
+   "author": "durgesh0505",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/durgesh0505/chiggi_morphe_patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=durgesh0505/chiggi_morphe_patches",
+   "patches": [
+    {
+     "name": "Change app name",
+     "description": "Changes the app name shown under the launcher icon. Set the desired name in the patch options.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the app icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "JioTV+ Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.jio.media.jiotvplus@2.6.4_2076"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Disables Firebase/Google Analytics, Crashlytics and Performance data collection via manifest flags. CleverTap is left intact (it drives in-app UI and disabling it would crash the app). Push notifications are unaffected.",
+     "default": true,
+     "versions": [
+      "com.jio.media.jiotvplus@2.6.4_2076"
+     ]
+    },
+    {
+     "name": "Remove AD_ID permission",
+     "description": "Removes the advertising-id and Ad Services (Privacy Sandbox) permissions so the device advertising id, Attribution and Topics signals cannot be read for ad tracking.",
+     "default": true,
+     "versions": [
+      "com.jio.media.jiotvplus@2.6.4_2076"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes JioTV+ ads. Display/banner ads are neutered at the JioAds SDK entry (JioAdView.loadAd / cacheAd), and player video ads (pre-roll, mid-roll, post-roll and SSAI stitched ads) are removed by no-oping VMAPAdsHelper.fetchAds — the single method that fetches and sets up all player ads from the playback-rights model.",
+     "default": true,
+     "versions": [
+      "com.jio.media.jiotvplus@2.6.4_2076"
+     ]
+    }
+   ]
+  }
+ ]
+}

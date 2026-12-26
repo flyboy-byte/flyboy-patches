@@ -1,0 +1,69 @@
+{
+ "package": "com.mycompany.app.soulbrowser",
+ "name": "Soul Browser",
+ "bundles": [
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Fix dark web pages",
+     "description": "Makes \"Dark mode\" darken web pages in the patched app. The WebView doesn't darken them for the patched app, so Soul Browser darkens them itself, as it does on older WebViews.",
+     "default": true,
+     "category": "Web",
+     "versions": [
+      "com.mycompany.app.soulbrowser@1.4.86",
+      "com.mycompany.app.soulbrowser@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Stops Google's ads from loading, also the ones you watch for a reward. Paid features stay as they are.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.mycompany.app.soulbrowser@1.4.86",
+      "com.mycompany.app.soulbrowser@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve ads: the advertising ID and Android's ad services.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.mycompany.app.soulbrowser@1.4.86",
+      "com.mycompany.app.soulbrowser@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "AWTMODS/AWT-Morphe",
+   "url": "https://github.com/AWTMODS/AWT-Morphe",
+   "stars": 5,
+   "updated": "2026-12-23",
+   "author": "AWTMODS",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/AWTMODS/AWT-Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AWTMODS/AWT-Morphe",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Forces the PayHelper initialization to state 2 (Premium/Unlocked).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.mycompany.app.soulbrowser@1.4.86"
+     ]
+    }
+   ]
+  }
+ ]
+}

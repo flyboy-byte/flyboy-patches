@@ -1,0 +1,85 @@
+{
+ "package": "com.streetwriters.notesnook",
+ "name": "Notesnook",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Material You theme",
+     "description": "Applies the system accent colours to the default light and dark themes. Colours refresh when the app restarts, and start from the second launch. Requires Android 12 or later.",
+     "default": true,
+     "versions": [
+      "com.streetwriters.notesnook@3.4.17",
+      "com.streetwriters.notesnook@3.4.18"
+     ]
+    },
+    {
+     "name": "Unlock pro",
+     "description": "Unlocks task lists, callouts, app lock, and the notebook, tag, colour and reminder limits. Requires a signed-in account. The server still enforces storage, attachment size, monographs and SMS 2FA.",
+     "default": true,
+     "versions": [
+      "com.streetwriters.notesnook@3.4.17",
+      "com.streetwriters.notesnook@3.4.18"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-26",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "Material You theme",
+     "description": "Applies the system accent colours to the default light and dark themes. Colours refresh when the app restarts, and start from the second launch. Requires Android 12 or later.",
+     "versions": [
+      "com.streetwriters.notesnook@3.4.18"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks task lists, callouts, app lock, and the notebook, tag, colour and reminder limits. Requires a signed-in account. The server still enforces storage, attachment size, monographs and SMS 2FA.",
+     "default": true,
+     "versions": [
+      "com.streetwriters.notesnook@3.4.18"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "zimza1abim/kanye-morphe-patches",
+   "url": "https://github.com/zimza1abim/kanye-morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "zimza1abim",
+   "description": "Custom fonts and small fixes for Android browsers, note apps, OpenBot and Bitwarden, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/zimza1abim/kanye-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zimza1abim/kanye-morphe-patches",
+   "patches": [
+    {
+     "name": "Notesnook custom font",
+     "description": "Use a device font or a TTF, OTF or TTC file across Notesnook. Icons, emoji and math keep theirs.",
+     "default": true,
+     "versions": [
+      "com.streetwriters.notesnook@3.4.16",
+      "com.streetwriters.notesnook@3.4.17",
+      "com.streetwriters.notesnook@3.4.18"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "package": "com.xstudios.cleanx",
+ "name": "CleanX",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Bypasses the PairIP license check so the patched APK can launch normally.",
+     "default": true,
+     "versions": [
+      "com.xstudios.cleanx@1.0.10"
+     ]
+    },
+    {
+     "name": "Hide trial banner",
+     "description": "Hides the free-trial banner on the home screen and the Pro card in Settings.",
+     "default": true,
+     "versions": [
+      "com.xstudios.cleanx@1.0.10"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium features locally, including swipe clean, video compression, and photo, video, app, contact, and email cleanup.",
+     "default": true,
+     "versions": [
+      "com.xstudios.cleanx@1.0.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

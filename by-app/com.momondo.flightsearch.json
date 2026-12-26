@@ -1,0 +1,83 @@
+{
+ "package": "com.momondo.flightsearch",
+ "name": "momondo",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable rating and update prompts",
+     "description": "No rating, app update, sign-in or new-feature prompts.",
+     "default": true,
+     "versions": [
+      "com.kayak.android@268.1",
+      "com.momondo.flightsearch@268.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides sponsored results and ads in flight, stay and car results.",
+     "default": true,
+     "versions": [
+      "com.kayak.android@268.1",
+      "com.momondo.flightsearch@268.1"
+     ]
+    },
+    {
+     "name": "Open links in browser",
+     "description": "Opens partner sites in a browser tab instead of the in-app web view.",
+     "default": true,
+     "versions": [
+      "com.kayak.android@268.1",
+      "com.momondo.flightsearch@268.1"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "No analytics, attribution, session replay, crash reports or advertising ID.",
+     "default": true,
+     "versions": [
+      "com.kayak.android@268.1",
+      "com.momondo.flightsearch@268.1"
+     ]
+    },
+    {
+     "name": "Show total price",
+     "description": "Shows stay prices with taxes and fees included, the nightly price under them.",
+     "default": true,
+     "versions": [
+      "com.kayak.android@268.1",
+      "com.momondo.flightsearch@268.1"
+     ]
+    },
+    {
+     "name": "Sort by price",
+     "description": "Results open sorted cheapest first, or by the sort you last picked.",
+     "default": true,
+     "options": [
+      {
+       "key": "rememberSort",
+       "title": "Remember sort",
+       "description": "New searches use the sort you last picked instead of cheapest first.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.kayak.android@268.1",
+      "com.momondo.flightsearch@268.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

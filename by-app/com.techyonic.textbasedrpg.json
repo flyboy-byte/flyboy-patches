@@ -1,0 +1,34 @@
+{
+ "package": "com.techyonic.textbasedrpg",
+ "name": "An Elmwood Trail",
+ "bundles": [
+  {
+   "repo": "epxec/android-patches",
+   "url": "https://github.com/epxec/android-patches",
+   "stars": 25,
+   "updated": "2026-10-02",
+   "author": "epxec",
+   "description": "Patches for \"useful\" apps",
+   "changelogUrl": "https://raw.githubusercontent.com/epxec/android-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=epxec/android-patches",
+   "patches": [
+    {
+     "name": "Enable Saver Pack",
+     "description": "Enables side trail and no ads",
+     "default": true,
+     "versions": [
+      "com.techyonic.textbasedrpg@3.1.6"
+     ]
+    },
+    {
+     "name": "MicroG support",
+     "description": "Enables Google Sign-In and GMS-dependent features via MicroG without root.",
+     "default": true,
+     "versions": [
+      "com.techyonic.textbasedrpg@3.1.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "package": "com.fundevs.app.mediaconverter",
+ "name": "Video MP3 Converter",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics and Firebase Sessions from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.fundevs.app.mediaconverter@2.8.1",
+      "com.fundevs.app.mediaconverter@2.8.2"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ads.",
+     "default": true,
+     "versions": [
+      "com.fundevs.app.mediaconverter@2.8.1",
+      "com.fundevs.app.mediaconverter@2.8.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,917 @@
+{
+ "package": "com.tiktok.lite.go",
+ "name": "TikTok Lite",
+ "bundles": [
+  {
+   "repo": "kveld9/kveld-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-24",
+   "author": "kveld9",
+   "description": "Morphe patches for Brave, Gboard Lite and TikTok",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-morphe-patches",
+   "patches": [
+    {
+     "name": "Battery & Data Saver",
+     "description": "Stops interactive ad sensors and aggressive video preloading to save battery and data.",
+     "default": true,
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Block Coin Rewards",
+     "description": "Removes the Rewards entry and floating coin widgets.",
+     "default": true,
+     "versions": [
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Block Popups & Prompts (Lite)",
+     "description": "Blocks popups, nags and promo dialogs on TikTok Lite.",
+     "default": true,
+     "options": [
+      {
+       "key": "suppressNotificationPrompts",
+       "title": "Hide Notification Prompts",
+       "description": "Stops prompts asking you to turn on notifications.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "suppressStickerRecommendations",
+       "title": "Suppress Sticker Recommendations",
+       "description": "Disables personalized sticker suggestion popups and typing recommendations in direct messages.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "filterPopLayerPrompts",
+       "title": "Filter PopLayer Prompts & Nags",
+       "description": "Suppresses repetitive PopLayer prompts including favorites collection guides, launcher shortcut dialogs, repost newbie sheets, STEM feed prompts, campus education sheets, creator inbox guides, app review dialogs, marketing opt-ins, FYP surveys, CapCut/Lemon8 upsells, profile visitor prompts, and story intro sheets.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "suppressUpdateNags",
+       "title": "Update Prompt Suppressor",
+       "description": "Neutralizes background update polling tasks and device ID check routines to prevent forced update popups.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Block Trackers",
+     "description": "Neutralizes ByteDance AppLog tracking, crash monitors, and analytics.",
+     "default": true,
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Block Trackers (Setup)",
+     "description": "Removes tracking permissions and disables telemetry components.",
+     "default": true,
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Bypass Mandatory Login",
+     "description": "Lets you browse videos and feeds without creating an account or logging in.",
+     "default": true,
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Cap Playback Quality",
+     "description": "Caps playback resolution and HDR to save battery. The refresh-rate lock keeps the screen at its peak rate for smoother scrolling, at a higher power cost.",
+     "options": [
+      {
+       "key": "capPlaybackQuality",
+       "title": "Cap Playback Resolution",
+       "description": "Caps video playback resolution to conserve battery, GPU/MediaCodec load, and mobile data.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "maxQuality",
+       "title": "Maximum Playback Resolution",
+       "description": "Select maximum video playback resolution ceiling: 1080 (1080p ExtremelyHigh), 720 (720p SuperHigh), 540 (540p H_High), 480 (480p High), or 360 (360p Standard).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "480",
+       "values": {
+        "1080p ExtremelyHigh": "1080",
+        "720p SuperHigh": "720",
+        "540p H_High": "540",
+        "480p High": "480",
+        "360p Standard": "360"
+       }
+      },
+      {
+       "key": "avoidByteVC2",
+       "title": "Avoid ByteVC2 Software Decoding",
+       "description": "Drops ByteVC2 renditions from playback bitrate lists when an H.264 or ByteVC1 alternative exists, so videos use the hardware decoder instead of TikTok's CPU-bound ByteVC2 software decoder.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "dropUndecodableVideo",
+       "title": "Drop Undecodable Video Streams",
+       "description": "When the ladder's lowest video stream exceeds the device hardware decoder capability (queried via MediaCodecList), drops video streams and keeps audio-only instead of entering decoder-reject retry loops that freeze the device.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableHdr",
+       "title": "Disable HDR Video Playback",
+       "description": "Plays standard video instead of HDR. Keeps screen brightness normal.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "governRefreshRate",
+       "title": "Govern Display Refresh Rate",
+       "description": "Forces TikTok to run at peak display refresh rate (120Hz/90Hz/60Hz) and neutralizes video playback framerate downclocking routines. Smoother scrolling, but it increases display power use.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "targetRate",
+       "title": "Target Refresh Rate",
+       "description": "Select target display refresh rate: max (display peak rate), 120 (120 Hz), 90 (90 Hz), or 60 (60 Hz). Clamped automatically to display maximum.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "max",
+       "values": {
+        "Display peak rate": "max",
+        "120 Hz": "120",
+        "90 Hz": "90",
+        "60 Hz": "60"
+       }
+      }
+     ],
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Clean Share Links",
+     "description": "Removes tracking parameters from shared links.",
+     "default": true,
+     "options": [
+      {
+       "key": "shareHost",
+       "title": "Custom Share Host",
+       "description": "Custom hostname to replace in shared links (e.g. 'vxtiktok.com', 'tiktxk.com', or empty to keep original host).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Declutter Navigation Bar",
+     "description": "Removes extra tabs and buttons from navigation bars.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideShopTab",
+       "title": "Hide Shop Navigation Tab",
+       "description": "Removes the TikTok Shop / Mall navigation tab and indicator from navigation bars. Disable if you want to keep access to your purchases and orders while still hiding video product tags.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideCommunityTab",
+       "title": "Hide Community Tab",
+       "description": "Removes the Community (Explore) tab from the top navigation feed strip and bottom bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hidePublishTab",
+       "title": "Hide Create / Publish Button",
+       "description": "Removes the central '+' create / publish content button from the bottom navigation bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideFriendsTab",
+       "title": "Hide Friends Tab",
+       "description": "Removes the Friends navigation tab from navigation bars.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideInboxTab",
+       "title": "Hide Inbox Tab",
+       "description": "Removes the Inbox / Messages navigation tab from the bottom navigation bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTopLiveEntrance",
+       "title": "Hide Top-Left LIVE Button",
+       "description": "Removes the top-left LIVE broadcast button and tab entry point from the top navigation bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideFeedSearchBar",
+       "title": "Hide Feed Search Bar",
+       "description": "Removes the search suggestion pill and trending bar ('Search · <keyword>') from the bottom of feed videos.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideInboxBadge",
+       "title": "Hide Inbox Notification Badge",
+       "description": "Removes the unread message counter badge and notification red dot from the bottom Messages (Inbox) tab.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideStemTab",
+       "title": "Hide STEM Feed Tab",
+       "description": "Removes the STEM feed tab from the top navigation feed strip.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Declutter Video Interface",
+     "description": "Cleans up the buttons and overlays on top of videos.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideCommentButton",
+       "title": "Hide Comment Button",
+       "description": "Hides the comment button on the right-side action rail of feed videos.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSaveButton",
+       "title": "Hide Save Button",
+       "description": "Hides the bookmark/favorite save button on the right-side action rail of feed videos.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideMusicCover",
+       "title": "Hide Music Cover Disc",
+       "description": "Hides the rotating vinyl music album cover disc at the bottom right corner of feed videos.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideAvatarFollowButton",
+       "title": "Hide Profile Photo Follow Button",
+       "description": "Hides the plus (+) follow badge on creator profile avatars in the feed and disables its touch interaction.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideVideoDescriptions",
+       "title": "Hide Video Descriptions",
+       "description": "Hides video descriptions, captions, and hashtags across feed videos while keeping creator and author title intact.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableStoryRings",
+       "title": "Disable Story Feed Indicators",
+       "description": "Removes creator profile photo story rings from feed videos, ensuring avatar photos remain clean without blue story rings.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableDoubleTapLike",
+       "title": "Disable Double Tap to Like",
+       "description": "Disables the double tap gesture to like videos in the feed, preventing accidental likes while scrolling or pausing. Videos can still be liked using the like button.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "longPressVideo",
+       "title": "Long Press Video Action",
+       "description": "On TikTok Lite, 'nothing' suppresses the long-press action panel; 'default' keeps it.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "nothing",
+       "values": {
+        "Do nothing": "nothing",
+        "Keep menu": "default"
+       }
+      }
+     ],
+     "versions": [
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Disable Push Notifications",
+     "description": "Stops background push notifications.",
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Disable QUIC",
+     "description": "Uses HTTPS instead of QUIC for video, uploads, and live traffic.",
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Download Without Watermark",
+     "description": "Unlocks downloading and saves videos without watermarks.",
+     "default": true,
+     "options": [
+      {
+       "key": "removeWatermark",
+       "title": "Remove Watermark",
+       "description": "Saves clean videos without watermark overlays.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "downloadQuality",
+       "title": "Saved-Video Quality Preference",
+       "description": "Select download quality: 'high', 'medium', 'low', or a resolution ceiling (e.g. 1080, 720).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "high",
+       "values": {
+        "High": "high",
+        "Medium": "medium",
+        "Low": "low",
+        "1080p": "1080",
+        "720p": "720",
+        "540p": "540",
+        "480p": "480",
+        "360p": "360"
+       }
+      },
+      {
+       "key": "suppressPostDownloadDialog",
+       "title": "Disable Post-Download Share Dialog",
+       "description": "Suppresses the automatic 'Share to' and friend suggestions bottom sheet that pops up after finishing a download.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Feed Ad Blocker",
+     "description": "Removes ads and promotional audio from the feed and search results.",
+     "default": true,
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Hide AI-Generated Content",
+     "description": "Hides videos tagged as AI-generated in For You, Following, and Friends.",
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Hide Feed Clutter",
+     "description": "Hides shopping tags, live cards, and other feed clutter.",
+     "default": true,
+     "options": [
+      {
+       "key": "filterBloat",
+       "title": "Filter Feed Bloat",
+       "description": "Removes non-video clutter and floating ad widgets from the For You and Following feeds, including Touchpoint Rewards pendants, floating ad stickers, mini-games, CapCut/template creation prompts, memories ('On This Day'), community/topic cards, post-video surveys and evaluation questionnaires, the full-screen interest selection card, mini-drama paywalls, and in-feed search recommendations.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripShopAnchors",
+       "title": "Hide Video Product Anchors",
+       "description": "Removes shopping cart tags, product showcase badges, and commercial anchors from FYP and Following feed videos.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockLiveStreams",
+       "title": "Block Live Streams",
+       "description": "Removes live stream broadcast cards and live recommendations from the For You and Following feeds.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSeenVideos",
+       "title": "Hide Seen Videos",
+       "description": "Filters previously watched videos from incoming For You feed batches.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "minViews",
+       "title": "Minimum Views",
+       "description": "Hide videos with fewer views than this. 0 disables the minimum.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "maxViews",
+       "title": "Maximum Views",
+       "description": "Hide videos with more views than this. 0 disables the maximum.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "minLikes",
+       "title": "Minimum Likes",
+       "description": "Hide videos with fewer likes than this. 0 disables the minimum.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "maxLikes",
+       "title": "Maximum Likes",
+       "description": "Hide videos with more likes than this. 0 disables the maximum.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "blockedAuthors",
+       "title": "Blocked Creators",
+       "description": "Hide posts from these creators. Comma-separated usernames, for example: user1,user2.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "blockedHashtags",
+       "title": "Blocked Hashtags",
+       "description": "Hide posts with any of these hashtags. Comma-separated, for example: fyp,ad.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "blockedKeywords",
+       "title": "Blocked Keywords",
+       "description": "Hide posts whose caption contains any of these words. Comma-separated, for example: giveaway,crypto.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "hiddenRegions",
+       "title": "Hidden Regions",
+       "description": "Hide posts from these countries. Comma-separated two-letter country codes, for example: US,BR. On TikTok Lite, where posts expose no country, the creator account region is used.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "maxAgeDays",
+       "title": "Maximum Post Age",
+       "description": "Hide posts older than this many days. 0 disables it.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "minDurationSec",
+       "title": "Minimum Video Length",
+       "description": "Hide videos shorter than this many seconds. 0 disables it.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "maxDurationSec",
+       "title": "Maximum Video Length",
+       "description": "Hide videos longer than this many seconds. 0 disables it.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "hideStories",
+       "title": "Hide Stories",
+       "description": "Removes story posts from the For You feed.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hidePhotoPosts",
+       "title": "Hide Photo Posts",
+       "description": "Removes photo-mode posts from the For You feed.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Hide Sponsored & Paid Partnership",
+     "description": "Hides sponsored and paid-partnership posts from the feed.",
+     "default": true,
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Remember Clear Display",
+     "description": "Keeps clear-display mode active when scrolling to the next video.",
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Remember Playback Speed",
+     "description": "Keeps your chosen playback speed across videos and restarts.",
+     "options": [
+      {
+       "key": "defaultSpeed",
+       "title": "Default Playback Speed",
+       "description": "Sets the default playback speed for videos when no UI selector is present.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "1.0",
+       "values": {
+        "0.5x": "0.5",
+        "0.75x": "0.75",
+        "1.0x": "1.0",
+        "1.25x": "1.25",
+        "1.5x": "1.5",
+        "2.0x": "2.0"
+       }
+      },
+      {
+       "key": "enableSpeedLock",
+       "title": "Hold-And-Slide 2x Speed Lock",
+       "description": "Enables TikTok's native hold, slide down, and release gesture for locking playback at 2x speed (140dp slide distance fallback when the server returns no distance).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "SIM Region Selector",
+     "description": "Locks the app to a chosen country to unlock regional content.",
+     "options": [
+      {
+       "key": "region",
+       "title": "Spoofed Region ISO Code",
+       "description": "Two-letter ISO country code for SIM and network country spoofing (e.g. 'CH', 'US', 'JP', 'GB').",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "CH",
+       "values": null
+      },
+      {
+       "key": "operatorNumeric",
+       "title": "Spoofed Operator Numeric Code (MCC+MNC)",
+       "description": "5-6 digit MCC+MNC code (e.g. '22801' for Switzerland/Swisscom) used to spoof TelephonyManager operator queries and CellIdentity MCC/MNC reads. Empty keeps stock operator values.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "operatorName",
+       "title": "Spoofed Operator Name",
+       "description": "Display name reported for SIM/network operator queries (e.g. 'Swisscom'). Empty keeps the stock operator name.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Show Exact Counts",
+     "description": "Shows exact numbers on likes, comments, views and followers.",
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Show Seekbar",
+     "description": "Restores the video progress seekbar and scrubbing controls.",
+     "default": true,
+     "versions": [
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Stop Video Looping",
+     "description": "Stops videos at the end instead of replaying them in an infinite loop.",
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    },
+    {
+     "name": "Strip Sensitive Permissions",
+     "description": "Removes sensitive hardware, sensor, and tracking permissions.",
+     "options": [
+      {
+       "key": "stripNotifications",
+       "title": "Strip Notification Permission",
+       "description": "Remove POST_NOTIFICATIONS permission (Android 13+). Notification channels cannot dispatch push alerts.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripCamera",
+       "title": "Strip Camera Permission",
+       "description": "Remove CAMERA permission. WARNING: Breaks camera recording, photo capturing, QR scanning, LIVE broadcasting, and video creation.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripMicrophone",
+       "title": "Strip Microphone Permissions",
+       "description": "Remove RECORD_AUDIO, FOREGROUND_SERVICE_MICROPHONE, and FOREGROUND_SERVICE_CAMERA permissions. WARNING: Breaks video voice recording, LIVE audio broadcasting, audio comments, and voice/video calling.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripStorageMedia",
+       "title": "Strip Storage & Media Permissions",
+       "description": "Remove external storage (READ/WRITE_EXTERNAL_STORAGE) and media permissions (READ_MEDIA_IMAGES, READ_MEDIA_VIDEO, READ_MEDIA_AUDIO, READ_MEDIA_VISUAL_USER_SELECTED, ACCESS_MEDIA_LOCATION). WARNING: Breaks local gallery picker, drafts, and video/photo saving.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripBluetooth",
+       "title": "Strip Bluetooth Permissions",
+       "description": "Remove BLUETOOTH, BLUETOOTH_SCAN, BLUETOOTH_CONNECT, and BLUETOOTH_ADVERTISE permissions. WARNING: Breaks Bluetooth audio accessories, wireless headphones low-latency sync, Cast devices, and external remote controls.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripNfc",
+       "title": "Strip NFC Permission",
+       "description": "Remove NFC permission. WARNING: Disables NFC tag interactions and NFC-based hardware authentication tokens.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripBiometric",
+       "title": "Strip Biometric Permissions",
+       "description": "Remove USE_BIOMETRIC and USE_FINGERPRINT permissions. WARNING: Breaks fingerprint/face biometric unlocking, passkeys, and biometric payment authorization.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripForegroundServices",
+       "title": "Strip Foreground Service Permissions",
+       "description": "Remove generic FOREGROUND_SERVICE and specialized types (DATA_SYNC, MEDIA_PLAYBACK, MEDIA_PROJECTION, PHONE_CALL). WARNING: HIGH RISK. Breaks background video uploads, offline caching, media playback notification services, screen sharing, and VoIP calls in background.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripSystemAlertWindow",
+       "title": "Strip System Alert Window Permission",
+       "description": "Remove SYSTEM_ALERT_WINDOW permission. WARNING: Breaks Picture-in-Picture overlay window outside the app, floating mini-player, and overlay notification heads.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripWakeLock",
+       "title": "Strip Wake Lock Permission",
+       "description": "Remove WAKE_LOCK permission. WARNING: Device CPU may sleep during media playback or long video uploads/downloads when screen turns off, suspending progress.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripScreenshotDetection",
+       "title": "Strip Screenshot & Recording Detection Permissions",
+       "description": "Remove DETECT_SCREEN_CAPTURE and DETECT_SCREEN_RECORDING permissions to neutralize system-level capture callbacks.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripMiscHardware",
+       "title": "Strip Miscellaneous Hardware & System Permissions",
+       "description": "Remove MODIFY_AUDIO_SETTINGS, MANAGE_OWN_CALLS, REORDER_TASKS, SET_WALLPAPER, and USE_FULL_SCREEN_INTENT permissions. WARNING: Breaks volume adjustments, alarm priority intents, and live wallpaper export. Haptic vibration is always kept because TikTok crashes without it.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripOemSignals",
+       "title": "Strip OEM Diagnostic & Background Signals",
+       "description": "Remove OEM attribution, launcher badges, AICore bindings, and proprietary TikTok internal IPC permissions.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripPushDelivery",
+       "title": "Strip Push Delivery Permissions",
+       "description": "Remove Google C2DM/FCM and Amazon ADM push receiver permissions. WARNING: Breaks push notification delivery.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripBilling",
+       "title": "Strip In-App Billing Permission",
+       "description": "Remove Google Play in-app billing permission (com.android.vending.BILLING). WARNING: Breaks coin purchases and in-app transactions.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripLocation",
+       "title": "Strip Location Permissions",
+       "description": "Remove ACCESS_FINE_LOCATION (precise) and ACCESS_COARSE_LOCATION (coarse) location permissions used for feed and ads personalization. Location-based features (nearby content, local services) stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripContacts",
+       "title": "Strip Contacts Permission",
+       "description": "Remove READ_CONTACTS permission, blocking contact access used for friend sync. Contact-based friend suggestions stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripLocalNetwork",
+       "title": "Strip Local Network Permission",
+       "description": "Remove ACCESS_LOCAL_NETWORK permission. WARNING: Breaks casting, local discovery devices, and LAN features on Android 16+.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.zhiliaoapp.musically@48.3.3",
+      "com.tiktok.lite.go@48.0.52"
+     ]
+    }
+   ]
+  }
+ ]
+}

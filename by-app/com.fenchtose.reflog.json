@@ -1,0 +1,51 @@
+{
+ "package": "com.fenchtose.reflog",
+ "name": "Taskito",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.fenchtose.reflog@26.12.3"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Taskito's premium features locally (account sync still needs an account).",
+     "default": true,
+     "versions": [
+      "com.fenchtose.reflog@26.12.3"
+     ]
+    },
+    {
+     "name": "Hide Premium tab",
+     "description": "Hides the Premium tab in the bottom bar.",
+     "default": true,
+     "versions": [
+      "com.fenchtose.reflog@26.12.3"
+     ]
+    },
+    {
+     "name": "Disable nags",
+     "description": "Removes the rating prompts, timeline tips and the What's new sheet.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.fenchtose.reflog@26.12.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

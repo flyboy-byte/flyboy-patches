@@ -1,0 +1,34 @@
+{
+ "package": "com.JindoBlu.TwoPlayerGamesChallenge",
+ "name": "2 Player Games",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes the banner and interstitial ads, the same as the paid Remove Ads purchase. Rewarded ads you choose to watch for a reward still work.",
+     "default": true,
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@7.21.3"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Turns off the data collection services and tracking permissions in the app's manifest. Reporting built into the game engine itself cannot be removed this way.",
+     "default": true,
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@7.21.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "package": "de.mm20.launcher2.release",
+ "name": "Kvaesitso",
+ "bundles": [
+  {
+   "repo": "pengusto/penguin-patches",
+   "url": "https://github.com/pengusto/penguin-patches",
+   "stars": 9,
+   "updated": "2026-12-12",
+   "author": "pengusto",
+   "description": "Infinity+ for Reddit with your own OAuth client, plus everyday fixes for Fossify, Feeder, Kvaesitso and Tasks.org. 13 Android patches for Morphe Manager.",
+   "changelogUrl": "https://raw.githubusercontent.com/pengusto/penguin-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pengusto/penguin-patches",
+   "patches": [
+    {
+     "name": "Restore widget editing from the search menu",
+     "description": "Open the existing widget editor from the search bar menu when the Edit button is hidden, without changing the preference or stored widgets.",
+     "default": true,
+     "versions": [
+      "de.mm20.launcher2.release@1.41.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sircoderin/morphe-patches",
+   "url": "https://github.com/sircoderin/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-21",
+   "author": "sircoderin",
+   "description": "Morphe patches by sircoderin (Kvaesitso search overlay tweaks, more to come)",
+   "changelogUrl": "https://raw.githubusercontent.com/sircoderin/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sircoderin/morphe-patches",
+   "patches": [
+    {
+     "name": "Clean search on reopen",
+     "description": "Opening the search overlay again always starts a clean search with the keyboard open. Going back to it from an app you launched keeps what you typed.",
+     "default": true,
+     "versions": [
+      "de.mm20.launcher2.release@1.42.2",
+      "de.mm20.launcher2.release@1.42.1",
+      "de.mm20.launcher2.release@1.42.0",
+      "de.mm20.launcher2.release@1.41.0",
+      "de.mm20.launcher2.release@any (experimental)"
+     ]
+    },
+    {
+     "name": "Instant search dismiss",
+     "description": "Closes the search overlay as soon as the swipe-to-close is released, instead of after the swipe animation fully settles (removes the frozen blur when closing).",
+     "default": true,
+     "versions": [
+      "de.mm20.launcher2.release@1.42.2",
+      "de.mm20.launcher2.release@1.42.1",
+      "de.mm20.launcher2.release@1.42.0",
+      "de.mm20.launcher2.release@1.41.0",
+      "de.mm20.launcher2.release@any (experimental)"
+     ]
+    },
+    {
+     "name": "Search fade-in",
+     "description": "Fades and gently scales the search overlay in when it opens, mirroring the close animation.",
+     "default": true,
+     "versions": [
+      "de.mm20.launcher2.release@1.42.2",
+      "de.mm20.launcher2.release@1.42.1",
+      "de.mm20.launcher2.release@1.42.0",
+      "de.mm20.launcher2.release@1.41.0",
+      "de.mm20.launcher2.release@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

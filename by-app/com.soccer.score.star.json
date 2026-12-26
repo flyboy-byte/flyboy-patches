@@ -1,0 +1,42 @@
+{
+ "package": "com.soccer.score.star",
+ "name": "Soccer Star",
+ "bundles": [
+  {
+   "repo": "legendsciber/morphe-patches",
+   "url": "https://github.com/legendsciber/morphe-patches",
+   "stars": 23,
+   "updated": "2026-12-22",
+   "author": "legendsciber",
+   "description": "legendsciber's Patches - Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/legendsciber/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=legendsciber/morphe-patches",
+   "patches": [
+    {
+     "name": "Soccer Star Ad Removal",
+     "description": "Disables ads completely: EnableAD always returns false, interstitials and banners are no-ops, Adjust purchase verification is skipped.",
+     "default": true,
+     "versions": [
+      "com.soccer.score.star@0.3.98"
+     ]
+    },
+    {
+     "name": "Soccer Star Instant Rewarded",
+     "description": "Rewarded ads always count as loaded and WatchVideo grants the success callback immediately without playing an ad, including offline.",
+     "default": true,
+     "versions": [
+      "com.soccer.score.star@0.3.98"
+     ]
+    },
+    {
+     "name": "Soccer Star VIP Unlock",
+     "description": "Unlocks VIP permanently: EnableVIP always reports true, unsubscribe and subscription refresh can no longer clear the flag.",
+     "default": true,
+     "versions": [
+      "com.soccer.score.star@0.3.98"
+     ]
+    }
+   ]
+  }
+ ]
+}

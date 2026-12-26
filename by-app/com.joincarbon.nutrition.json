@@ -1,0 +1,46 @@
+{
+ "package": "com.joincarbon.nutrition",
+ "name": "Carbon",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Carbon premium subscription.",
+     "default": true,
+     "versions": [
+      "com.joincarbon.nutrition@2.76.5966"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Carbon Premium by forcing the app's `isSubscribed` reads to true, stubbing `hasActiveSubscription()` and the RevenueCat entitlement readers (`activeProductId()`, `activeProductPlanId()`, `subscriptionState()`) to a canned active yearly entitlement. Account data the server owns is not affected.",
+     "default": true,
+     "versions": [
+      "com.joincarbon.nutrition@2.77.6010"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "package": "com.palmtronix.shreddit.v1",
+ "name": "Shreddit",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Shreddit Pro Lifetime: all 16 erase standards with up to 7 passes, erase verification, external and OTG storage, file-system metadata erasure, simultaneous and background jobs, passcode and biometric lock, and the dark theme. Removes ads and the Google Play billing connection.",
+     "default": true,
+     "versions": [
+      "com.palmtronix.shreddit.v1@5.56.261125"
+     ]
+    },
+    {
+     "name": "Work offline",
+     "description": "Skips the remote settings download and the recovery email upload to the developer's server at launch. Passcode recovery by email still needs a connection. Includes Unlock Pro, which removes ads.",
+     "default": true,
+     "versions": [
+      "com.palmtronix.shreddit.v1@5.56.261125"
+     ]
+    }
+   ]
+  }
+ ]
+}

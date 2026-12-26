@@ -1,0 +1,26 @@
+{
+ "package": "in.yoboshu.yoboshu",
+ "name": "Health Tick",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Health Tick Premium",
+     "description": "Unlocks Health Tick Premium by forcing the Dart AOT payment status (libapp.so) to onGoingPlan at every verified status write site. Also disables Shorebird OTA auto-updates in shorebird.yaml so an update cannot replace the patched snapshot. arm64-v8a only; build-id and stock words are verified before patching.",
+     "default": true,
+     "versions": [
+      "in.yoboshu.yoboshu@5.7.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

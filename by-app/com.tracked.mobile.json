@@ -1,0 +1,54 @@
+{
+ "package": "com.tracked.mobile",
+ "name": "Tracked",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Tracked's premium training tools without a subscription, like muscle analytics, training programs, dashboard customization, and session density/net progression. They run on the workout data already on your device, so they keep working offline. The separate human-coaching marketplace still needs its own subscription.",
+     "default": true,
+     "versions": [
+      "com.tracked.mobile@7.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Disables the PairIP Play licence check so a re-signed build launches instead of opening the Play Store listing or shutting itself down. Required for every re-signed build of this app.",
+     "default": true,
+     "versions": [
+      "com.tracked.mobile@8.6.3"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Tracked Pro by reporting an active `Pro` RevenueCat entitlement to the app's JavaScript layer, unlocking the paid UI and client-side pro feature gates. Limitation: the account's real server-side entitlement, Play Billing, RevenueCat's native paywall and server-validated features (such as AI features and meal-photo results) remain unchanged and may still require a paid subscription. Requires the PairIP patch to launch.",
+     "default": true,
+     "versions": [
+      "com.tracked.mobile@8.6.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

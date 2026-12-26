@@ -1,0 +1,66 @@
+{
+ "package": "jp.ne.ibis.ibispaintx.app",
+ "name": "ibis Paint X",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Prime membership",
+     "description": "Enables app features locked behind the subscription paywall. Requirements: arm64-v8a",
+     "default": true,
+     "versions": [
+      "jp.ne.ibis.ibispaintx.app@14.1.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kveld9/kveld-extra-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-extra-morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "kveld9",
+   "description": "Android patches for extra apps",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-extra-morphe-patches/raw/branch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-extra-morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Prime Membership",
+     "description": "Enables Prime features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "jp.ne.ibis.ibispaintx.app@14.1.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "10kx/lustx-patches",
+   "url": "https://codeberg.org/10kx/lustx-patches",
+   "stars": 2,
+   "updated": "2026-12-26",
+   "author": "10kx",
+   "description": "mirror for github since my account [sqzass] got banned lol",
+   "changelogUrl": "https://codeberg.org/10kx/lustx-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=10kx/lustx-patches",
+   "patches": [
+    {
+     "name": "Enable Prime Membership",
+     "description": "Unlocks Prime. Requires arm64-v8a.",
+     "default": true,
+     "versions": [
+      "jp.ne.ibis.ibispaintx.app@14.1.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

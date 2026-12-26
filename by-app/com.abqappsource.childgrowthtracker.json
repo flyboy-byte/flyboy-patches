@@ -1,0 +1,78 @@
+{
+ "package": "com.abqappsource.childgrowthtracker",
+ "name": "Child Growth Tracker",
+ "bundles": [
+  {
+   "repo": "slyakot/slyakot-patches",
+   "url": "https://gitlab.com/slyakot/slyakot-patches",
+   "stars": 0,
+   "updated": "2026-12-26",
+   "author": "slyakot",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/slyakot/slyakot-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=slyakot/slyakot-patches",
+   "patches": [
+    {
+     "name": "MicroG sign-in support",
+     "description": "Routes Google Play services and Credential Manager Google sign-in to MicroG RE (app.revanced.android.gms). Install MicroG RE 7.6.1+ and open it once before signing in. Keep the Clone app patch enabled if you want to keep the original app installed.",
+     "default": true,
+     "versions": [
+      "com.abqappsource.childgrowthtracker@A.2026.11.12",
+      "com.abqappsource.childgrowthtracker@A.2026.11.07"
+     ]
+    },
+    {
+     "name": "True black OLED",
+     "description": "Uses pure black (#000000) for dark-theme backgrounds, surfaces, containers, top and bottom bars, and the dark splash screen instead of dark blue-grey.",
+     "default": true,
+     "versions": [
+      "com.abqappsource.childgrowthtracker@A.2026.11.12",
+      "com.abqappsource.childgrowthtracker@A.2026.11.07"
+     ]
+    },
+    {
+     "name": "Unlock paid features",
+     "description": "Unlocks Ad-Free, Premium, Premium+ and Unlimited (all growth curves, PDF reports, cloud limits and no ads), marks every tier as owned, hides the Play Billing upgrade catalog, and bypasses the app's Play license check.",
+     "default": true,
+     "versions": [
+      "com.abqappsource.childgrowthtracker@A.2026.11.12",
+      "com.abqappsource.childgrowthtracker@A.2026.11.07"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Keeps app analytics and crash reports switched off (both are on by default) and removes the advertising ID and ad measurement permissions.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.abqappsource.childgrowthtracker@A.2026.12.15",
+      "com.abqappsource.childgrowthtracker@A.2026.11.12",
+      "com.abqappsource.childgrowthtracker@A.2026.11.07"
+     ]
+    },
+    {
+     "name": "Fix unexpected logouts",
+     "description": "Keeps you signed in when the app's login check is interrupted, for example by closing the widget settings quickly. You are still signed out if the account itself is no longer valid.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.abqappsource.childgrowthtracker@A.2026.12.15",
+      "com.abqappsource.childgrowthtracker@A.2026.11.12",
+      "com.abqappsource.childgrowthtracker@A.2026.11.07"
+     ]
+    },
+    {
+     "name": "Skip review prompt",
+     "description": "Never asks how you like the app or to rate it on Google Play.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.abqappsource.childgrowthtracker@A.2026.12.15",
+      "com.abqappsource.childgrowthtracker@A.2026.11.12",
+      "com.abqappsource.childgrowthtracker@A.2026.11.07"
+     ]
+    }
+   ]
+  }
+ ]
+}

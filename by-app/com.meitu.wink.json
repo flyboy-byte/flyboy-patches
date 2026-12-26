@@ -1,0 +1,34 @@
+{
+ "package": "com.meitu.wink",
+ "name": "Wink",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Stops Google Mobile Ads and AppLovin MAX from loading or showing ads.",
+     "default": true,
+     "versions": [
+      "com.meitu.wink@3.24.5"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics and event tracking.",
+     "default": true,
+     "versions": [
+      "com.meitu.wink@3.24.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

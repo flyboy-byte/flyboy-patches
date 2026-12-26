@@ -1,0 +1,26 @@
+{
+ "package": "org.fossify.musicplayer",
+ "name": "Fossify Music Player",
+ "bundles": [
+  {
+   "repo": "pengusto/penguin-patches",
+   "url": "https://github.com/pengusto/penguin-patches",
+   "stars": 9,
+   "updated": "2026-12-12",
+   "author": "pengusto",
+   "description": "Infinity+ for Reddit with your own OAuth client, plus everyday fixes for Fossify, Feeder, Kvaesitso and Tasks.org. 13 Android patches for Morphe Manager.",
+   "changelogUrl": "https://raw.githubusercontent.com/pengusto/penguin-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pengusto/penguin-patches",
+   "patches": [
+    {
+     "name": "Prefer each track's embedded cover",
+     "description": "Use file-specific cover artwork before shared album art, retaining the original fallback and worker callback.",
+     "default": true,
+     "versions": [
+      "org.fossify.musicplayer@1.8.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

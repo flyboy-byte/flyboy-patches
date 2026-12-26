@@ -1,0 +1,66 @@
+{
+ "package": "com.actionlauncher.playstore",
+ "name": "Action Launcher",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes the native ads.",
+     "default": true,
+     "versions": [
+      "com.actionlauncher.playstore@53.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables crash reporting.",
+     "default": true,
+     "versions": [
+      "com.actionlauncher.playstore@53.0"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks the Plus features.",
+     "default": true,
+     "versions": [
+      "com.actionlauncher.playstore@53.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-22",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Disables crash reporting.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks the Plus features.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

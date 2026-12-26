@@ -1,0 +1,34 @@
+{
+ "package": "com.coloros.compass2",
+ "name": "OnePlus Compass",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable non-ColorOS ROM support",
+     "description": "Makes OnePlus Compass installable and usable on non-ColorOS ROMs.",
+     "default": true,
+     "versions": [
+      "com.coloros.compass2@17.0.0"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops usage statistics to OPPO's statistics service on OPPO, OnePlus and realme phones.",
+     "default": true,
+     "versions": [
+      "com.coloros.compass2@17.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "package": "chipolo.net.v3",
+ "name": "Chipolo",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "GmsCore support",
+     "description": "Opens Chipolo with its map and Google sign-in on phones without Google Play Services. Requires MicroG 7, or MicroG 8 if selected in the options.",
+     "default": true,
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "7",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "chipolo.net.v3@5.13.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

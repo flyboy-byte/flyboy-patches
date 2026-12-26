@@ -1,0 +1,87 @@
+{
+ "package": "com.eurosport",
+ "name": "Eurosport",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes ads, including video pre-rolls on free videos.",
+     "default": true,
+     "versions": [
+      "com.eurosport@8.36.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.eurosport@8.36.0"
+     ]
+    },
+    {
+     "name": "Hide partner promotions",
+     "description": "Hides the \"Watch on\" streaming partner banners.",
+     "versions": [
+      "com.eurosport@8.36.0"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Disables the optional update prompt.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.eurosport@8.36.0"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Hides the tabs you choose from the bottom bar.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideWatch",
+       "title": "Hide Watch",
+       "description": "Removes the Watch tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideResults",
+       "title": "Hide Results",
+       "description": "Removes the Results tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSports",
+       "title": "Hide Sports",
+       "description": "Removes the Sports tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.eurosport@8.36.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

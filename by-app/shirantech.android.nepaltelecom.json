@@ -1,0 +1,116 @@
+{
+ "package": "shirantech.android.nepaltelecom",
+ "name": "Nepal Telecom",
+ "bundles": [
+  {
+   "repo": "VoidPanther0/voidpanther-patches",
+   "url": "https://github.com/VoidPanther0/voidpanther-patches",
+   "stars": 3,
+   "updated": "2026-12-25",
+   "author": "VoidPanther0",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/VoidPanther0/voidpanther-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=VoidPanther0/voidpanther-patches",
+   "patches": [
+    {
+     "name": "Disable Firebase Analytics collection at runtime",
+     "description": "Forces Firebase Analytics collection to remain disabled at runtime.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Disable Firebase Messaging auto init",
+     "description": "Disables Firebase Messaging automatic initialization through manifest metadata.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Disable Firebase Messaging auto init at runtime",
+     "description": "Forces Firebase Messaging automatic initialization to remain disabled at runtime.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Disable Google Analytics SSAID collection",
+     "description": "Disables Google Analytics SSAID collection through manifest metadata.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Disable Google Analytics ad ID collection",
+     "description": "Disables Google Analytics advertising ID collection through manifest metadata.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Disable Google Analytics ad personalization",
+     "description": "Disables Google Analytics ad personalization signals through manifest metadata.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Disable Nepal Telecom AppMeasurement components",
+     "description": "Disables the Google Analytics AppMeasurement receiver and services, so queued events are not uploaded.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Disable Nepal Telecom Firebase Analytics collection",
+     "description": "Disables Firebase Analytics collection and automatic screen reporting through manifest metadata.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Disable app backup",
+     "description": "Disables Android app backup by setting allowBackup to false in the manifest.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Enable InAppWebView debugging",
+     "description": "Forces WebView debugging to be enabled for the embedded InAppWebView.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Ignore InAppWebView SSL errors",
+     "description": "Accepts InAppWebView SSL certificate errors instead of blocking the connection.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Remove ad services permissions",
+     "description": "Removes Google ad services attribution and ad ID permissions from the manifest.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Remove advertising ID permission",
+     "description": "Removes the Google advertising ID permission from the manifest.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    },
+    {
+     "name": "Spoof advertising ID",
+     "description": "Replaces the Google advertising ID with an empty value and reports limit ad tracking enabled.",
+     "versions": [
+      "shirantech.android.nepaltelecom@4.0.50"
+     ]
+    }
+   ]
+  }
+ ]
+}

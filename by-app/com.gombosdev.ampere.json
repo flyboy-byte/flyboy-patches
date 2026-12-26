@@ -1,0 +1,43 @@
+{
+ "package": "com.gombosdev.ampere",
+ "name": "Ampere",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks the Remove Ads purchase in Ampere by bypassing the isProVersion getter and purchase verifier.",
+     "default": true,
+     "versions": [
+      "com.gombosdev.ampere@v4.37.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 10,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Material Colors Upgrade Peach And Purple",
+     "description": "Updates Accent/Primary/CardBgDark to the newer Material color palette.",
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

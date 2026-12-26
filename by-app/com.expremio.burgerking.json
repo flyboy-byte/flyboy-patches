@@ -1,0 +1,119 @@
+{
+ "package": "com.expremio.burgerking",
+ "name": "Burger King Magyarország",
+ "bundles": [
+  {
+   "repo": "TabbyEgg/tabby-patches",
+   "url": "https://github.com/TabbyEgg/tabby-patches",
+   "stars": 2,
+   "updated": "2026-12-10",
+   "author": "TabbyEgg",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/TabbyEgg/tabby-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TabbyEgg/tabby-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark mode",
+     "description": "Uses black for the main dark-mode backgrounds and charcoal for dark cards, panels and bottom navigation. ARM64.",
+     "default": true,
+     "versions": [
+      "com.expremio.burgerking@6.0.784"
+     ]
+    },
+    {
+     "name": "Automatically open Spice up your order",
+     "description": "Shows available BK Bonus choices when the product page opens. Keeps the existing choice controls. ARM64.",
+     "default": true,
+     "versions": [
+      "com.expremio.burgerking@6.0.784"
+     ]
+    },
+    {
+     "name": "Clean up Home and put Coupons first",
+     "description": "Hides the top promotional carousel and Last Order card. Choose the Home tile order in the patch options. ARM64.",
+     "default": true,
+     "options": [
+      {
+       "key": "tileOrder",
+       "title": "Home tile order",
+       "description": "Place Coupons or Have you tried? directly under the Home header.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "coupons-first",
+       "values": {
+        "Coupons first": "coupons-first",
+        "Have you tried? then Coupons": "recommendations-first",
+        "Original tile order": "original"
+       }
+      }
+     ],
+     "versions": [
+      "com.expremio.burgerking@6.0.784"
+     ]
+    },
+    {
+     "name": "Coupon sorting",
+     "description": "Choose Burger King's original order or sort by nearest expiry within each coupon group. ARM64.",
+     "default": true,
+     "options": [
+      {
+       "key": "couponSortOrder",
+       "title": "Coupon sort order",
+       "description": "Expiring soon places dated coupons first within each group. Default uses the original app order.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "expiry",
+       "values": {
+        "Default": "default",
+        "Expiring soon": "expiry"
+       }
+      }
+     ],
+     "versions": [
+      "com.expremio.burgerking@6.0.784"
+     ]
+    },
+    {
+     "name": "Disable carousel autoplay",
+     "description": "Stops carousels from advancing on their own. Cards can still be swiped and opened. ARM64.",
+     "default": true,
+     "versions": [
+      "com.expremio.burgerking@6.0.784"
+     ]
+    },
+    {
+     "name": "Plain startup screen",
+     "description": "Replaces the promotional startup artwork with a solid background in both themes.",
+     "default": true,
+     "versions": [
+      "com.expremio.burgerking@6.0.784"
+     ]
+    },
+    {
+     "name": "Reduce analytics and diagnostics",
+     "description": "Disables mParticle analytics and batch uploads, Firebase analytics, Sessions, performance collection and automatic crash reports, Meta automatic events, and Google Advertising ID retrieval.",
+     "default": true,
+     "versions": [
+      "com.expremio.burgerking@6.0.784"
+     ]
+    },
+    {
+     "name": "Shorten screen animations",
+     "description": "Halves Flutter animation-controller durations. Android's stricter reduced-motion setting still takes precedence where Flutter honors it. ARM64.",
+     "default": true,
+     "versions": [
+      "com.expremio.burgerking@6.0.784"
+     ]
+    },
+    {
+     "name": "Whole-number crown badge",
+     "description": "Hides fractional digits on the crown badge without rounding up. ARM64.",
+     "default": true,
+     "versions": [
+      "com.expremio.burgerking@6.0.784"
+     ]
+    }
+   ]
+  }
+ ]
+}

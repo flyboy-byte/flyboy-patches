@@ -1,0 +1,35 @@
+{
+ "package": "air.com.midjiwan.polytopia",
+ "name": "The Battle of Polytopia",
+ "bundles": [
+  {
+   "repo": "MiguelNinja19/miguel-morphe-patches",
+   "url": "https://github.com/MiguelNinja19/miguel-morphe-patches",
+   "stars": 38,
+   "updated": "2026-12-05",
+   "author": "MiguelNinja19",
+   "description": "🧩Patches for Morphe, made with AI",
+   "changelogUrl": "https://raw.githubusercontent.com/MiguelNinja19/miguel-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MiguelNinja19/miguel-morphe-patches",
+   "patches": [
+    {
+     "name": "Free in-app purchases",
+     "description": "Patches the Google Play Billing bridge to report success and validate purchases. Handles crystal packs and other IAP items at the billing layer. For unlocking tribes and skins, use the 'Unlock all tribes' patch instead.",
+     "versions": [
+      "air.com.midjiwan.polytopia@2.17.2.16299",
+      "air.com.midjiwan.polytopia@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock all tribes",
+     "description": "Unlocks all 20 tribes (Xinxi, Imperius, Bardur, Oumaji, Kickoo, Hoodrick, Luxidoor, Vengir, Zebasi, Aimo, Aquarion, Elyrion, Polaris, Magma, Yadakk, Quetzali, Cymanti, Swamp, Ikarus, Urkaz) and all skins by patching the native IL2CPP library (libil2cpp.so). Makes IsProductUnlocked return true, skips the purchase flow, and suppresses the 'Purchase error' dialog. Pure ARM64 hex patching, no smali, no extension.",
+     "default": true,
+     "versions": [
+      "air.com.midjiwan.polytopia@2.17.2.16299",
+      "air.com.midjiwan.polytopia@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

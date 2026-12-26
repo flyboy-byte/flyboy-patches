@@ -1,0 +1,50 @@
+{
+ "package": "com.halfbrick.jetpackjoyride",
+ "name": "Jetpack Joyride",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 85,
+   "updated": "2026-12-26",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Free Ad Rewards",
+     "description": "Every \"watch an ad\" offer in Jetpack Joyride pays out instantly — the reward is claimed without playing any video, with no countdown and no network round trip, and the offer stays repeatable. Works offline.",
+     "default": true,
+     "versions": [
+      "com.halfbrick.jetpackjoyride@1.104.2"
+     ]
+    },
+    {
+     "name": "Jetpack Joyride Billing Bypass",
+     "description": "Intercepts all in-app purchases and reports instant success to the game engine.",
+     "default": true,
+     "versions": [
+      "com.halfbrick.jetpackjoyride@1.104.2"
+     ]
+    },
+    {
+     "name": "Remove Ads",
+     "description": "Stops the full-screen interstitial adverts Jetpack Joyride shows between runs. The game's own \"no ad available\" path is replayed, so the run continues immediately instead of freezing or waiting on a skipped advert.",
+     "default": true,
+     "versions": [
+      "com.halfbrick.jetpackjoyride@1.104.2"
+     ]
+    },
+    {
+     "name": "Unlock Events",
+     "description": "Unlocks every event (seasonal worlds, event missions and their pop-ups) by disabling the game's internal \"IAP cheat\" flag check. When a free-IAP patch forges a purchase the game's receipt validator marks the account as a cheater and locks all cheater-restricted events behind an 'Event Restricted' pop-up; this patch makes that check always answer 'not a cheat', so the events open normally.",
+     "default": true,
+     "versions": [
+      "com.halfbrick.jetpackjoyride@1.104.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

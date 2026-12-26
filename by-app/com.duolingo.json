@@ -1,0 +1,501 @@
+{
+ "package": "com.duolingo",
+ "name": "Duolingo",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces the dark theme background with pure black.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.108.3",
+      "com.duolingo@6.109.5"
+     ]
+    },
+    {
+     "name": "Disable dynamic app icon",
+     "description": "Keeps the default launcher icon.",
+     "versions": [
+      "com.duolingo@6.108.3",
+      "com.duolingo@6.109.5"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Stops Adjust, Sentry, Firebase Analytics and Facebook from collecting usage data and removes the advertising ID and install attribution permissions.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.108.3",
+      "com.duolingo@6.109.5"
+     ]
+    },
+    {
+     "name": "Enable debug mode",
+     "description": "Shows the debug menu and debug button. Turn it on in the patches menu.",
+     "versions": [
+      "com.duolingo@6.108.3",
+      "com.duolingo@6.109.5"
+     ]
+    },
+    {
+     "name": "Linear lesson progress",
+     "description": "The lesson progress bar starts almost empty, and every correct answer moves it by the same amount. A mistake still moves it less, or moves it back.",
+     "versions": [
+      "com.duolingo@6.108.3",
+      "com.duolingo@6.109.5"
+     ]
+    },
+    {
+     "name": "Prevent screenshot detection",
+     "description": "Screenshots save to the gallery while the lesson keeps going, with no Share this sentence sheet or detected screenshot notice.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.108.3",
+      "com.duolingo@6.109.5"
+     ]
+    },
+    {
+     "name": "Skip collected puzzle pieces",
+     "description": "Lesson rewards in avatar collection events give a puzzle piece you don't own yet. After you finish every puzzle, lessons award duplicates again. Pieces bought in the shop are unchanged.",
+     "versions": [
+      "com.duolingo@6.108.3",
+      "com.duolingo@6.109.5"
+     ]
+    },
+    {
+     "name": "Skip lesson widget promos",
+     "description": "After a lesson, skips the screens that ask you to add a Duolingo widget to your home screen. XP, streak, streak goal and lesson complete screens are unchanged.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.108.3",
+      "com.duolingo@6.109.5"
+     ]
+    },
+    {
+     "name": "Unlimited RampUp time",
+     "description": "Holds the RampUp timer at one hour.",
+     "versions": [
+      "com.duolingo@6.108.3",
+      "com.duolingo@6.109.5"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Super or Max and keeps energy full. Max Video Call does not work.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.108.3",
+      "com.duolingo@6.109.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 91,
+   "updated": "2026-12-24",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Disable login integrity",
+     "description": "Soft-bypasses Play Integrity / SecuritySignal checks that can block patched logins. Soft-success.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.106.7",
+      "com.duolingo@6.106.0 (experimental)",
+      "com.duolingo@6.105.0 (experimental)"
+     ]
+    },
+    {
+     "name": "MightyMich settings entry",
+     "description": "Prepares MightyMich strings. Use Unlock Premium options in Morphe Manager for Super / Max / energy. In-app row is soft.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.106.7",
+      "com.duolingo@6.106.0 (experimental)",
+      "com.duolingo@6.105.0 (experimental)"
+     ]
+    },
+    {
+     "name": "MightyMich settings resources",
+     "description": "Adds English strings for the MightyMich section in Duolingo.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.106.7",
+      "com.duolingo@6.106.0 (experimental)",
+      "com.duolingo@6.105.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Super and/or Max flags and optional full energy. Configure via MightyMich options. Soft-success.",
+     "default": true,
+     "options": [
+      {
+       "key": "unlockSuper",
+       "title": "Unlock Super",
+       "description": "Force Super / hasPlus / isPaid style flags.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockMax",
+       "title": "Unlock Max",
+       "description": "Force hasMax / Gold-tier flags. Video Call may still fail online.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "fullEnergy",
+       "title": "Full energy",
+       "description": "Force local EnergyConfig values high.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.duolingo@6.106.7",
+      "com.duolingo@6.106.0 (experimental)",
+      "com.duolingo@6.105.0 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable dynamic app icon",
+     "description": "Prevents Duolingo from changing the app icon. Only the default icon will be available.",
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Enables app features locked behind the subscription paywall. Some features like AI video calls may not work.",
+     "default": true,
+     "options": [
+      {
+       "key": "premiumVariant",
+       "title": "Type",
+       "description": "Choose which type of premium Duolingo subscription to enable.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "SUPER",
+       "values": {
+        "Duolingo Super": "SUPER",
+        "Duolingo MAX": "MAX"
+       }
+      }
+     ],
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    },
+    {
+     "name": "Enable debug mode",
+     "description": "Enables hidden debug menu in settings.",
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    },
+    {
+     "name": "Unlimited RampUp time",
+     "description": "The timer for RampUp challenges will never decrease.",
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-26",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces the dark theme background with pure black.",
+     "versions": [
+      "com.duolingo@6.110.2",
+      "com.duolingo@6.107.4"
+     ]
+    },
+    {
+     "name": "Disable dynamic app icon",
+     "description": "Prevents Duolingo from changing the app icon. Only the default icon will be available.",
+     "versions": [
+      "com.duolingo@6.110.2",
+      "com.duolingo@6.107.4"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Stops third-party tracking at the source: Sentry crash reporting, performance tracing and session replay, Adjust install attribution, Google Analytics for Firebase, and the ad SDKs' advertising-ID collection. Removes the advertising-ID and install-referrer permissions. Push notifications and sign-in keep working.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.110.2",
+      "com.duolingo@6.107.4"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Enables app features locked behind the subscription paywall. Some features like AI video calls may not work.",
+     "default": true,
+     "options": [
+      {
+       "key": "premiumVariant",
+       "title": "Type",
+       "description": "Choose which type of premium Duolingo subscription to enable.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "SUPER",
+       "values": {
+        "Duolingo Super": "SUPER",
+        "Duolingo MAX": "MAX"
+       }
+      }
+     ],
+     "versions": [
+      "com.duolingo@6.110.2",
+      "com.duolingo@6.107.4"
+     ]
+    },
+    {
+     "name": "Enable debug mode",
+     "description": "Enables hidden debug menu in settings.",
+     "versions": [
+      "com.duolingo@6.110.2",
+      "com.duolingo@6.107.4"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes signing in with Google work through Morphe MicroG instead of Google Play services, which refuse a patched app. Needs Morphe MicroG 8.0 or newer (app.morphe.android.gms) installed, with your Google account added to it.",
+     "versions": [
+      "com.duolingo@6.110.2",
+      "com.duolingo@6.107.4"
+     ]
+    },
+    {
+     "name": "Unlimited RampUp time",
+     "description": "The timer for RampUp challenges will never decrease.",
+     "versions": [
+      "com.duolingo@6.110.2",
+      "com.duolingo@6.107.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "HaiGH-Space/morphe-patches",
+   "url": "https://github.com/HaiGH-Space/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-26",
+   "author": "HaiGH-Space",
+   "description": "Custom patches for apps. Have an app you want patched? Open an issue! If you find these patches useful, consider giving the repo a star ⭐.",
+   "changelogUrl": "https://raw.githubusercontent.com/HaiGH-Space/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HaiGH-Space/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlimited RampUp time",
+     "description": "The timer for RampUp challenges will never decrease.",
+     "versions": [
+      "com.duolingo@6.107.4"
+     ]
+    },
+    {
+     "name": "Unlock Duolingo Super / Max",
+     "description": "Unlocks Super or Max premium subscription status and keeps energy full.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.107.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "iloxmn/MorphePatches",
+   "url": "https://github.com/iloxmn/MorphePatches",
+   "stars": 2,
+   "updated": "2026-11-17",
+   "author": "iloxmn",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/iloxmn/MorphePatches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=iloxmn/MorphePatches",
+   "patches": [
+    {
+     "name": "Skip Session-End Screens",
+     "description": "Pass an empty session-end screen list to Duolingo.",
+     "versions": [
+      "com.duolingo@6.105"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ZevroGD/ZevroPatches",
+   "url": "https://github.com/ZevroGD/ZevroPatches",
+   "stars": 2,
+   "updated": "2026-12-25",
+   "author": "ZevroGD",
+   "description": "Morphe patches for Android apps, focused on customization and quality-of-life improvements.",
+   "changelogUrl": "https://raw.githubusercontent.com/ZevroGD/ZevroPatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ZevroGD/ZevroPatches",
+   "patches": [
+    {
+     "name": "Linear lesson progress",
+     "description": "Removes the experiment curve so the lesson progress bar fills in proportion to completed steps.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    },
+    {
+     "name": "Constant speed lesson progress",
+     "description": "Animates lesson progress at a constant speed with no easing, overshoot or start delay.",
+     "default": true,
+     "options": [
+      {
+       "key": "fullBarMs",
+       "title": "Full bar duration (ms)",
+       "description": "How long the bar takes to travel its whole length. Smaller steps take proportionally less time.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 5000,
+       "values": null
+      },
+      {
+       "key": "maxStepMs",
+       "title": "Longest single update (ms)",
+       "description": "Caps the duration of one update. 0 disables the cap.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 0,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    },
+    {
+     "name": "Disable Rive lesson progress bar",
+     "description": "Uses the Android lesson progress bar instead of the experimental Rive animation.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    },
+    {
+     "name": "Remove leagues",
+     "description": "Removes the Leagues tab, Diamond Tournament, related deep links and session-end screens.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    },
+    {
+     "name": "Block leagues notifications",
+     "description": "Stops Leagues, leaderboard, tournament and friend-nudge push notifications.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    },
+    {
+     "name": "Remove video calls",
+     "description": "Removes the video-call tab and its promotions from session-end, app-open, Practice Hub and Plus screens.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    },
+    {
+     "name": "Remove video call path nodes (experimental)",
+     "description": "Removes video-call levels from the learning path. Unit completion is untested; disabled by default.",
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    },
+    {
+     "name": "Hide video call quests",
+     "description": "Hides the daily quests that require a video call.",
+     "default": true,
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    },
+    {
+     "name": "Instant lesson end buttons",
+     "description": "Shows the Continue button of the lesson end screens right away instead of waiting for each screen's animation, or lets you set the fade-in delay and duration.",
+     "default": true,
+     "options": [
+      {
+       "key": "showImmediately",
+       "title": "Show buttons immediately",
+       "description": "Shows the Continue button as soon as the screen appears, without waiting for any animation. Turn this off to set the fade-in delay and duration yourself.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "delayMs",
+       "title": "Fade-in delay (ms)",
+       "description": "Only used when \"Show buttons immediately\" is off. How long the buttons wait before they start to fade in. -1 keeps Duolingo's own delay.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "fadeMs",
+       "title": "Fade-in duration (ms)",
+       "description": "Only used when \"Show buttons immediately\" is off. How long the fade-in itself takes. -1 keeps Duolingo's own duration.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 0,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.duolingo@6.98.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

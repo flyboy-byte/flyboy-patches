@@ -1,0 +1,27 @@
+{
+ "package": "com.hb.dialer.free",
+ "name": "True Phone Dialer & Contacts",
+ "bundles": [
+  {
+   "repo": "WZSE/aapam-patches",
+   "url": "https://github.com/WZSE/aapam-patches",
+   "stars": 11,
+   "updated": "2026-12-26",
+   "author": "WZSE",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WZSE/aapam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WZSE/aapam-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Disables ads and upgrade prompts, removes Meta Audience Network's DEX payload, and strips Meta/Yandex ad SDK manifest components.",
+     "default": true,
+     "versions": [
+      "com.hb.dialer.free@2.0.24",
+      "com.hb.dialer.free@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

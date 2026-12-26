@@ -1,0 +1,71 @@
+{
+ "package": "net.hexage.redcon",
+ "name": "REDCON",
+ "bundles": [
+  {
+   "repo": "CrispyToken/crispytoken-morphe-patches",
+   "url": "https://github.com/CrispyToken/crispytoken-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-22",
+   "author": "CrispyToken",
+   "description": "Random patches for the occasional apps I like.",
+   "changelogUrl": "https://raw.githubusercontent.com/CrispyToken/crispytoken-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CrispyToken/crispytoken-morphe-patches",
+   "patches": [
+    {
+     "name": "Fort mod loader",
+     "description": "Injects a loader mechanism for JSON fortress mods from `Android/media/net.hexage.redcon/mods/`. Edit any vanilla fort or add new playable ones to the Layouts menu. Uses the same mod files as Mavanha's `Redcon-modloader` project on GitHub. Creates a copy of your unpatched save which is used while any patches are active. Remove all patches to restore your old save.",
+     "versions": [
+      "net.hexage.redcon@2.2.0"
+     ]
+    },
+    {
+     "name": "Infinite credits",
+     "description": "Pins your credit balance at the chosen number. Creates a copy of your unpatched save which is used while any patches are active. Remove all patches to restore your old save.",
+     "options": [
+      {
+       "key": "frozenCreditsAmount",
+       "title": "Frozen credit amount",
+       "description": "The credit balance to pin. It is re-written every frame, so your balance stays at this value even after spending.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 999999,
+       "values": null
+      }
+     ],
+     "versions": [
+      "net.hexage.redcon@2.2.0"
+     ]
+    },
+    {
+     "name": "Unlimited equipment",
+     "description": "Raises the per-item ownership cap on every weapon, utility and defense turret up to maximum 63 per item. Creates a copy of your unpatched save which is used while any patches are active. Remove all patches to restore your old save.",
+     "versions": [
+      "net.hexage.redcon@2.2.0"
+     ]
+    },
+    {
+     "name": "Unlock all equipment",
+     "description": "Unlocks every weapon, utility and defense equipment and upgrades by pinning your player level to the maximum 60. (If the menus appear empty, relaunching the game once should fix it) Apply together with \"Unlock premium\" to include premium-gated content. Creates a copy of your unpatched save which is used while any patches are active. Remove all patches to restore your old save.",
+     "versions": [
+      "net.hexage.redcon@2.2.0"
+     ]
+    },
+    {
+     "name": "Unlock all perks",
+     "description": "Instantly marks all 102 perks in the game as owned, even normally unobtainable ones. Creates a copy of your unpatched save which is used while any patches are active. Remove all patches to restore your old save.",
+     "versions": [
+      "net.hexage.redcon@2.2.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the maximum premium tier with all corresponding benefits. Creates a copy of your unpatched save which is used while any patches are active. Remove all patches to restore your old save.",
+     "versions": [
+      "net.hexage.redcon@2.2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

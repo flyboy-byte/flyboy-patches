@@ -1,0 +1,53 @@
+{
+ "package": "com.xiaomo.lastextract",
+ "name": "Last Extract",
+ "bundles": [
+  {
+   "repo": "REP-Julian/Morphe-Patches",
+   "url": "https://github.com/REP-Julian/Morphe-Patches",
+   "stars": 5,
+   "updated": "2026-12-15",
+   "author": "REP-Julian",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/REP-Julian/Morphe-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=REP-Julian/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Last Extract | Fix Return-to-Base & Sweep Crash",
+     "description": "Prevents null-pointer SIGSEGV in ActivityManager.OnBattleGiveUp when returning to base or sweeping chapters.",
+     "default": true,
+     "versions": [
+      "com.xiaomo.lastextract@0.0.45",
+      "com.xiaomo.lastextract@0.0.47 (experimental)"
+     ]
+    },
+    {
+     "name": "Last Extract | No-Ads Premium & 8x EXP Boost",
+     "description": "Enables IsNoAdsPremium and multiplies Player EXP gained via MoneyManager.AddMoney by 8x.",
+     "versions": [
+      "com.xiaomo.lastextract@0.0.45",
+      "com.xiaomo.lastextract@0.0.47 (experimental)"
+     ]
+    },
+    {
+     "name": "Last Extract | Unlock 120 FPS",
+     "description": "Forces UnityEngine.Application.set_targetFrameRate to 120 FPS.",
+     "default": true,
+     "versions": [
+      "com.xiaomo.lastextract@0.0.45",
+      "com.xiaomo.lastextract@0.0.47 (experimental)"
+     ]
+    },
+    {
+     "name": "Last Extract | Zero Cost Shop, Upgrades, Blueprints & Skins",
+     "description": "Makes Chip Chests, Gold, Stamina, Chip Slots/Recast, Armor/Part upgrades, Weapon Blueprints, and Character/Weapon Skins free without breaking in-match money.",
+     "default": true,
+     "versions": [
+      "com.xiaomo.lastextract@0.0.45",
+      "com.xiaomo.lastextract@0.0.47 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "package": "com.songsterr",
+ "name": "Songsterr Guitar Tabs & Chords",
+ "bundles": [
+  {
+   "repo": "Mlkem/Morphe",
+   "url": "https://github.com/Mlkem/Morphe",
+   "stars": 5,
+   "updated": "2026-12-23",
+   "author": "Mlkem",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Mlkem/Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mlkem/Morphe",
+   "patches": [
+    {
+     "name": "Enable Songsterr premium features",
+     "description": "Songsterr 7.1.6 (2012282388): selects the highest local access tier for player controls, premium UI and ad gating. Does not grant a server subscription, AI quota or unavailable content. Requires the verified original split bundle; phone testing pending.",
+     "versions": [
+      "com.songsterr@7.1.6 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "georgewoodall82/songsterr-patches",
+   "url": "https://gitlab.com/georgewoodall82/songsterr-patches",
+   "stars": 4,
+   "updated": "2026-10-25",
+   "author": "georgewoodall82",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/georgewoodall82/songsterr-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=georgewoodall82/songsterr-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Songsterr Plus/Premium features (multi-speed, solo/mute, loop, offline, no Plus paywall).",
+     "default": true,
+     "versions": [
+      "com.songsterr@7.1.3",
+      "com.songsterr@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

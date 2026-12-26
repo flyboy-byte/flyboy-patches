@@ -1,0 +1,34 @@
+{
+ "package": "pt.iol.tviplayer.androidtv",
+ "name": "TVI Player",
+ "bundles": [
+  {
+   "repo": "70ny0/morphe-patches",
+   "url": "https://github.com/70ny0/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-24",
+   "author": "70ny0",
+   "description": "Mods for various Android apps",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=70ny0/morphe-patches",
+   "patches": [
+    {
+     "name": "Local profile",
+     "description": "Opens straight to the home screen with no consent prompt and no account: A local profile on the device, no region or rights blocks, no ads or pre-rolls, and favorites and continue watching kept on the device.",
+     "default": true,
+     "versions": [
+      "pt.iol.tviplayer.androidtv@2.0.12"
+     ]
+    },
+    {
+     "name": "Remove ads and tracking",
+     "description": "Answers WebView requests to Google Ad Manager, Google Analytics and Tag Manager, Consentmanager, Radiant Media Player, JW Player telemetry and Titaniclog with an empty response, so none of them is ever contacted.",
+     "default": true,
+     "versions": [
+      "pt.iol.tviplayer.androidtv@2.0.12"
+     ]
+    }
+   ]
+  }
+ ]
+}

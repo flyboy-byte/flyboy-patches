@@ -1,0 +1,46 @@
+{
+ "package": "com.miui.miwallpaper.saturn",
+ "name": "Saturn Super Wallpaper",
+ "bundles": [
+  {
+   "repo": "MatthewRiley05/Machu-Morphe-Patches",
+   "url": "https://github.com/MatthewRiley05/Machu-Morphe-Patches",
+   "stars": 2,
+   "updated": "2026-12-05",
+   "author": "MatthewRiley05",
+   "description": "Morphe patches for Earth Super Wallpaper — AOSP unlock and idle-animation fix",
+   "changelogUrl": "https://raw.githubusercontent.com/MatthewRiley05/Machu-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MatthewRiley05/Machu-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Delay screen-off zoom-out (Saturn)",
+     "description": "Delays the AOD zoom-out on screen-off so the device's closing animation can finish first. The delay is configurable (default 500 ms).",
+     "options": [
+      {
+       "key": "delay_ms",
+       "title": "Zoom-out delay (ms)",
+       "description": "How long to wait before the AOD zoom-out starts when the screen turns off.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 500,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.miui.miwallpaper.saturn@ALPHA-2.6.574-11141617-ogl-64",
+      "com.miui.miwallpaper.saturn@any (experimental)"
+     ]
+    },
+    {
+     "name": "Saturn Super Wallpaper (AOSP)",
+     "description": "Makes the official Saturn Super Wallpaper work on non-MIUI Android: removes MIUI framework crashes, fixes ambient-mode and weather settings, restores the unlock animation, and keeps picker applies stable.",
+     "default": true,
+     "versions": [
+      "com.miui.miwallpaper.saturn@ALPHA-2.6.574-11141617-ogl-64",
+      "com.miui.miwallpaper.saturn@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

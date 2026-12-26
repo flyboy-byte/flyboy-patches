@@ -1,0 +1,66 @@
+{
+ "package": "pt.cofina.cmandroid",
+ "name": "Correio da Manhã",
+ "bundles": [
+  {
+   "repo": "70ny0/morphe-patches",
+   "url": "https://github.com/70ny0/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-24",
+   "author": "70ny0",
+   "description": "Mods for various Android apps",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=70ny0/morphe-patches",
+   "patches": [
+    {
+     "name": "Fix section tabs",
+     "description": "Gives menu tabs without an id a unique id from their link, so tapping a tab opens its section.",
+     "default": true,
+     "versions": [
+      "pt.cofina.cmandroid@5.0.4"
+     ]
+    },
+    {
+     "name": "Local profile",
+     "description": "Runs the app with a local profile on the device and its anonymous session, so articles open in full and the e-paper edition opens.",
+     "default": true,
+     "versions": [
+      "pt.cofina.cmandroid@5.0.4"
+     ]
+    },
+    {
+     "name": "Remove Firebase and analytics",
+     "description": "Removes the Firebase Analytics, Crashlytics, Sessions, AppMeasurement and DataTransport components and turns their collection off, so no analytics or crash reports are gathered or sent. Messaging stays, so push notifications still work.",
+     "default": true,
+     "versions": [
+      "pt.cofina.cmandroid@5.0.4"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops Google Mobile Ads from starting and removes its components, the advertising ID permissions and the ad configuration from the app, so no ad is requested or shown.",
+     "default": true,
+     "versions": [
+      "pt.cofina.cmandroid@5.0.4"
+     ]
+    },
+    {
+     "name": "Remove consent prompt",
+     "description": "Skips the Google UMP consent prompt, so the app opens straight to its content with no consent dialog and no consent network traffic.",
+     "default": true,
+     "versions": [
+      "pt.cofina.cmandroid@5.0.4"
+     ]
+    },
+    {
+     "name": "Remove tracking",
+     "description": "Silences Chartbeat, Gemius audience measurement, the Cofina analytics beacon and ACRA crash reporting, so none of them is set up or contacted.",
+     "default": true,
+     "versions": [
+      "pt.cofina.cmandroid@5.0.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

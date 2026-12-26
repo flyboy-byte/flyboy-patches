@@ -1,0 +1,83 @@
+{
+ "package": "dk.tacit.android.foldersync.lite",
+ "name": "FolderSync",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks FolderSync's premium without the in-app purchase and removes the ads, so you get unlimited sync pairs and the advanced options.",
+     "default": true,
+     "versions": [
+      "dk.tacit.android.foldersync.lite@4.9.3",
+      "dk.tacit.android.foldersync.lite@4.12.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-26",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops FolderSync's Firebase Analytics, Crashlytics and Sentry reporting, removes the advertising-ID and install-referrer permissions, and skips the Google ad-consent form and ad requests.",
+     "default": true,
+     "versions": [
+      "dk.tacit.android.foldersync.lite@4.17.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks FolderSync's premium without the in-app purchase and removes the ads, enabling the webhook and automation options.",
+     "default": true,
+     "versions": [
+      "dk.tacit.android.foldersync.lite@4.17.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Kirby1997/morphe-patches",
+   "url": "https://github.com/Kirby1997/morphe-patches",
+   "stars": 5,
+   "updated": "2026-10-05",
+   "author": "Kirby1997",
+   "description": "A variety of morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Kirby1997/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Kirby1997/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable AdMob banners",
+     "description": "Turns the AppAdmobBannerLoader composable into a no-op so the lite-version banner ad never renders.",
+     "default": true,
+     "versions": [
+      "dk.tacit.android.foldersync.lite@4.8.5"
+     ]
+    },
+    {
+     "name": "Disable AdMob interstitials",
+     "description": "Neutralises the synthetic Runnable that loads and shows AdMob interstitial ads on navigation events.",
+     "default": true,
+     "versions": [
+      "dk.tacit.android.foldersync.lite@4.8.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

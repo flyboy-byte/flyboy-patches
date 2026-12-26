@@ -1,0 +1,188 @@
+{
+ "package": "com.amazon.amazonvideo.livingroom",
+ "name": "Prime Video",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/tv-stream-patches",
+   "url": "https://github.com/semicoloncolonel/tv-stream-patches",
+   "stars": 20,
+   "updated": "2026-12-26",
+   "author": "semicoloncolonel",
+   "description": "Patches for Android TV streaming apps",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/tv-stream-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/tv-stream-patches",
+   "patches": [
+    {
+     "name": "Auto-skip",
+     "description": "Skips recaps and intros for you. Choose which in its options.",
+     "category": "Playback",
+     "options": [
+      {
+       "key": "skipIntros",
+       "title": "Skip intros",
+       "description": "Skips a show's opening titles.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "skipRecaps",
+       "title": "Skip recaps",
+       "description": "Skips the recap of earlier episodes.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.24.15+v16.0.1.422-allAbis",
+      "com.amazon.amazonvideo.livingroom@6.24.13+v16.0.1.93-allAbis"
+     ]
+    },
+    {
+     "name": "Force highest quality",
+     "description": "Reports every video quality as fully supported, so the app streams the highest available. Experimental: can stutter or fail on a device that cannot decode the top quality.",
+     "category": "Video",
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.24.15+v16.0.1.422-allAbis",
+      "com.amazon.amazonvideo.livingroom@6.24.13+v16.0.1.93-allAbis"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Removes the ads in Android TV titles. Ads in live channels still play.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.24.15+v16.0.1.422-allAbis",
+      "com.amazon.amazonvideo.livingroom@6.24.13+v16.0.1.93-allAbis"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WZSE/aapam-patches",
+   "url": "https://github.com/WZSE/aapam-patches",
+   "stars": 11,
+   "updated": "2026-12-26",
+   "author": "WZSE",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WZSE/aapam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WZSE/aapam-patches",
+   "patches": [
+    {
+     "name": "Bundle native ad-strip hook",
+     "description": "Packages the Prime Video libignite interception library for this APK's ABIs.",
+     "default": true,
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.23.23+v15.5.0.70-armv7a"
+     ]
+    },
+    {
+     "name": "Bundle native ad-strip hook",
+     "description": "Packages the Prime Video libignite interception library for this APK's ABIs.",
+     "default": true,
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.24.5+v16.0.0.231-allAbis",
+      "com.amazon.amazonvideo.livingroom@6.24.8+v16.0.0.361-allAbis"
+     ]
+    },
+    {
+     "name": "Clone Prime Video",
+     "description": "Renames the package to <original>.mod (and its provider authorities / custom permissions) so the patched app installs side-by-side with a non-removable system Prime Video. Opt-in.",
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.23.23+v15.5.0.70-armv7a",
+      "com.amazon.amazonvideo.livingroom@6.24.5+v16.0.0.231-allAbis",
+      "com.amazon.amazonvideo.livingroom@6.24.8+v16.0.0.361-allAbis"
+     ]
+    },
+    {
+     "name": "Disable auto-updates",
+     "description": "Prevents Google Play Store from automatically replacing the patched APK with the official unpatched version.",
+     "default": true,
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.23.23+v15.5.0.70-armv7a",
+      "com.amazon.amazonvideo.livingroom@6.24.5+v16.0.0.231-allAbis",
+      "com.amazon.amazonvideo.livingroom@6.24.8+v16.0.0.361-allAbis"
+     ]
+    },
+    {
+     "name": "Load native ad-strip hook",
+     "description": "Loads libpvhook.so at startup before Prime Video constructs its media pipeline.",
+     "default": true,
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.23.23+v15.5.0.70-armv7a"
+     ]
+    },
+    {
+     "name": "Load native ad-strip hook",
+     "description": "Loads libpvhook.so at startup before Prime Video constructs its media pipeline.",
+     "default": true,
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.24.5+v16.0.0.231-allAbis",
+      "com.amazon.amazonvideo.livingroom@6.24.8+v16.0.0.361-allAbis"
+     ]
+    },
+    {
+     "name": "Override certificate pinning",
+     "description": "Adds a network_security_config trusting user CAs (no pin sets) so AdGuard Premium can inspect the app's platform-stack HTTPS. Optional adjunct: Prime Video's ad plane is largely native libcurl, so DNS blocking is the primary tool.",
+     "default": true,
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.23.23+v15.5.0.70-armv7a",
+      "com.amazon.amazonvideo.livingroom@6.24.5+v16.0.0.231-allAbis",
+      "com.amazon.amazonvideo.livingroom@6.24.8+v16.0.0.361-allAbis"
+     ]
+    },
+    {
+     "name": "Prime Video extension",
+     "description": "Integrates the Prime Video ATV extension for ad group skipping.",
+     "default": true,
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.23.23+v15.5.0.70-armv7a",
+      "com.amazon.amazonvideo.livingroom@6.24.5+v16.0.0.231-allAbis",
+      "com.amazon.amazonvideo.livingroom@6.24.8+v16.0.0.361-allAbis"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Multi-layer ad suppression targeting the SSAI schedule, impression reporting, and the Volley network chokepoint.",
+     "default": true,
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.23.23+v15.5.0.70-armv7a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "gittermaster/hulu-tv-adblock-patch",
+   "url": "https://github.com/gittermaster/hulu-tv-adblock-patch",
+   "stars": 2,
+   "updated": "2026-12-09",
+   "author": "gittermaster",
+   "description": "This a adblocking patch for the hulu tv app that is installed via the Morphe App. https://github.com/morpheapp",
+   "changelogUrl": "https://raw.githubusercontent.com/gittermaster/hulu-tv-adblock-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=gittermaster/hulu-tv-adblock-patch",
+   "patches": [
+    {
+     "name": "Force highest quality",
+     "description": "Reports every video quality as fully supported, so the app streams the highest available. Experimental: can stutter or fail on a device that cannot decode the top quality.",
+     "category": "Video",
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.24.13+v16.0.1.93-allAbis"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Removes the ads in Android TV titles. Ads in live channels still play.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.amazon.amazonvideo.livingroom@6.24.13+v16.0.1.93-allAbis"
+     ]
+    }
+   ]
+  }
+ ]
+}

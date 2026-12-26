@@ -1,0 +1,34 @@
+{
+ "package": "com.sidheinteractive.sif.DR",
+ "name": "Into the Dead",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 85,
+   "updated": "2026-12-26",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Ad Removal & Instant Boost Rewards",
+     "description": "Removes all ads (interstitials, banners, app-open) and grants rewarded-video perk boosts instantly on tap (no ad watch) using the correct reward name PERKS_BOOST, verified against a real rewarded event.",
+     "default": true,
+     "versions": [
+      "com.sidheinteractive.sif.DR@2.9.6"
+     ]
+    },
+    {
+     "name": "Into the Dead Billing Bypass",
+     "description": "Unlocks all in-app purchases for free and bypasses SHA1withRSA receipt verification: every store item is granted instantly without launching the Google Play payment dialog, and any fabricated receipt is accepted.",
+     "default": true,
+     "versions": [
+      "com.sidheinteractive.sif.DR@2.9.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "package": "tdtu.edu.vn.apptdtsinhvien",
+ "name": "TDTU Student",
+ "bundles": [
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 30,
+   "updated": "2026-12-26",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Disable Impeller renderer",
+     "description": "Forces Flutter to use the Skia rendering backend instead of Impeller Vulkan/GLES to avoid GPU glitches or jank on affected devices.",
+     "versions": [
+      "tdtu.edu.vn.apptdtsinhvien@2.0.21"
+     ]
+    },
+    {
+     "name": "Disable Play Store auto-updates",
+     "description": "Prevents Google Play Store from overwriting the patched TDTU Student build while preserving the real version code inside the app.",
+     "default": true,
+     "versions": [
+      "tdtu.edu.vn.apptdtsinhvien@2.0.21"
+     ]
+    },
+    {
+     "name": "Disable activity telemetry",
+     "description": "Blocks client usage telemetry uploads (ActivityLog/WriteLog) inside libapp.so. Requires a merged APK or arm64-v8a split containing libapp.so.",
+     "versions": [
+      "tdtu.edu.vn.apptdtsinhvien@2.0.21"
+     ]
+    },
+    {
+     "name": "Disable in-app update prompts",
+     "description": "Suppresses UpgradeAlert Play Store update dialogs inside TDTU Student without spoofing the displayed app version.",
+     "default": true,
+     "versions": [
+      "tdtu.edu.vn.apptdtsinhvien@2.0.21"
+     ]
+    },
+    {
+     "name": "Fix notification channels",
+     "description": "Replaces placeholder notification channel names/descriptions, routes FCM notifications to the sanitized channel, and registers missing flutter_local_notifications receivers.",
+     "default": true,
+     "options": [
+      {
+       "key": "channelName",
+       "title": "Notification channel name",
+       "description": "Display name replacing the placeholder 'your channel name' notification channel.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "TDTU Notifications",
+       "values": null
+      },
+      {
+       "key": "channelDescription",
+       "title": "Notification channel description",
+       "description": "Description replacing the placeholder 'your channel description' notification channel.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Notifications from TDTU Student",
+       "values": null
+      },
+      {
+       "key": "registerScheduledReceivers",
+       "title": "Register missing scheduled notification receivers",
+       "description": "Registers ScheduledNotificationReceiver, ScheduledNotificationBootReceiver, and ActionBroadcastReceiver; disables SCHEDULE_EXACT_ALARM when off.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "tdtu.edu.vn.apptdtsinhvien@2.0.21"
+     ]
+    },
+    {
+     "name": "Home screen schedule widgets",
+     "description": "Adds resizable Material 3 Expressive home screen widgets for TDTU classes and exams (Agenda, Month, Today, Week strip, Countdown), each with its own settings and live preview. Includes the Material 3 Expressive UI patch.",
+     "default": true,
+     "versions": [
+      "tdtu.edu.vn.apptdtsinhvien@2.0.21"
+     ]
+    },
+    {
+     "name": "Keep screen awake",
+     "description": "Keeps the device screen awake while viewing TDTU Student (useful for schedules, exam rooms, and PDFs) via FLAG_KEEP_SCREEN_ON.",
+     "versions": [
+      "tdtu.edu.vn.apptdtsinhvien@2.0.21"
+     ]
+    },
+    {
+     "name": "Material 3 Expressive UI",
+     "description": "Replaces the TDTU Student interface with a full native Android Material 3 Expressive redesign (floating pill nav, morphing FAB menu, expressive shapes, spring motion, dynamic/custom palettes, live schedule hero, barcode/QR Student ID wallet pass) with one-tap switch to Classic Flutter UI.",
+     "default": true,
+     "options": [
+      {
+       "key": "colorScheme",
+       "title": "Color palette",
+       "description": "Material 3 Expressive tonal palette used across native surfaces, accents, and shapes.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "tdtu_expressive",
+       "values": {
+        "Dynamic (Material You)": "dynamic",
+        "TDTU Expressive": "tdtu_expressive",
+        "Botanical Sage": "botanical_sage",
+        "Sunset Iris": "sunset_iris"
+       }
+      },
+      {
+       "key": "themeMode",
+       "title": "Theme mode",
+       "description": "Choose whether the expressive UI follows Android system dark mode or stays dark/light.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "follow_system",
+       "values": {
+        "Follow system": "follow_system",
+        "Dark": "dark",
+        "Light": "light"
+       }
+      },
+      {
+       "key": "expressiveMotion",
+       "title": "Expressive spring motion",
+       "description": "Enable damped spring animations, morphing shapes, and tactile corner-radius press feedback.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "startInExpressiveUi",
+       "title": "Start in Expressive UI",
+       "description": "Launch directly into the native Material 3 Expressive interface. You can switch to Classic Flutter UI anytime.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "refreshIntervalMinutes",
+       "title": "API refresh interval",
+       "description": "How often cached student data refreshes automatically in the background (default 1 hour). App launch always performs a non-destructive refresh.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "60",
+       "values": {
+        "15 minutes": "15",
+        "30 minutes": "30",
+        "1 hour (Default)": "60",
+        "3 hours": "180",
+        "6 hours": "360",
+        "24 hours": "1440",
+        "Manual only": "0"
+       }
+      }
+     ],
+     "versions": [
+      "tdtu.edu.vn.apptdtsinhvien@2.0.21"
+     ]
+    },
+    {
+     "name": "Patches settings menu",
+     "description": "Adds an in-app Material 3 Expressive TDTU Patches settings sheet (in-app entry, launcher shortcut, Quick Settings tile, or Classic long-press fallback) to configure M3E themes, motion, refresh intervals, keep screen awake, update suppression, and notification channels live.",
+     "default": true,
+     "options": [
+      {
+       "key": "registerQuickSettingsTile",
+       "title": "Register Quick Settings tile",
+       "description": "Registers a Quick Settings 'TDTU Patches' tile (Android 7+) to open the settings sheet directly.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "tdtu.edu.vn.apptdtsinhvien@2.0.21"
+     ]
+    },
+    {
+     "name": "Remove dead permissions and harden privacy",
+     "description": "Strips unused location/phone permissions and FlutterLocationService, disables dead LocationPlugin registration, caps READ_EXTERNAL_STORAGE at SDK 32, disables cloud backup, enforces HTTPS network security config, and cleans up verified unused assets.",
+     "default": true,
+     "options": [
+      {
+       "key": "allowUserCerts",
+       "title": "Trust user-installed CA certificates (WebViews)",
+       "description": "Adds user-installed CA certificates to network_security_config.xml trust anchors while keeping cleartext HTTP disabled.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "removeUnusedAssets",
+       "title": "Remove unreferenced leftover assets",
+       "description": "Deletes verified unreferenced leftover assets from the APK while preserving all runtime-referenced assets.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "tdtu.edu.vn.apptdtsinhvien@2.0.21"
+     ]
+    },
+    {
+     "name": "Unlock screen rotation and multi-window",
+     "description": "Unlocks landscape/auto-rotation and split-screen/freeform multi-window mode for TDTU Student by updating AndroidManifest.xml and making MainActivity.setRequestedOrientation a no-op.",
+     "default": true,
+     "versions": [
+      "tdtu.edu.vn.apptdtsinhvien@2.0.21"
+     ]
+    }
+   ]
+  }
+ ]
+}

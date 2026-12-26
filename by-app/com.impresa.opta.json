@@ -1,0 +1,66 @@
+{
+ "package": "com.impresa.opta",
+ "name": "Opto SIC",
+ "bundles": [
+  {
+   "repo": "70ny0/morphe-patches",
+   "url": "https://github.com/70ny0/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-24",
+   "author": "70ny0",
+   "description": "Mods for various Android apps",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=70ny0/morphe-patches",
+   "patches": [
+    {
+     "name": "Local profile",
+     "description": "Runs the app with a local profile on the device. Profiles, with avatars, PIN and parental rules, favorites, continue watching and watched state are stored privately on the device and never synced to a server.",
+     "default": true,
+     "versions": [
+      "com.impresa.opta@4.6.3"
+     ]
+    },
+    {
+     "name": "Region override",
+     "description": "Resolves on-demand titles, live SIC and SIC Noticias, the FAST channels, catch-up and reels from public sources, so they play outside Portugal without a VPN.",
+     "default": true,
+     "versions": [
+      "com.impresa.opta@4.6.3"
+     ]
+    },
+    {
+     "name": "Remove Firebase and analytics",
+     "description": "Stops Firebase from starting and neutralises Analytics, Crashlytics, Sessions, Installations, Remote Config and Messaging, so no analytics, crash reports or push tokens are collected or sent.",
+     "default": true,
+     "versions": [
+      "com.impresa.opta@4.6.3"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Turns off the IMA preroll and the ad tag, the Android TV inactivity ads, and stops the Google Mobile Ads SDK from starting.",
+     "default": true,
+     "versions": [
+      "com.impresa.opta@4.6.3"
+     ]
+    },
+    {
+     "name": "Remove consent prompt",
+     "description": "Skips the Didomi privacy consent and preferences screens, so the app opens straight to its content with no consent prompt and no Didomi network traffic.",
+     "default": true,
+     "versions": [
+      "com.impresa.opta@4.6.3"
+     ]
+    },
+    {
+     "name": "Remove tracking",
+     "description": "Disables Gemius audience measurement, Youbora (NPAW) playback analytics, the Kaltura Kava, Phoenix and TVPAPI analytics plugins and the app's own analytics events, so no audience, playback or usage tracking is initialised or sent.",
+     "default": true,
+     "versions": [
+      "com.impresa.opta@4.6.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

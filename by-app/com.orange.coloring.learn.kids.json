@@ -1,0 +1,34 @@
+{
+ "package": "com.orange.coloring.learn.kids",
+ "name": "Coloring and Learn",
+ "bundles": [
+  {
+   "repo": "WZSE/aapam-patches",
+   "url": "https://github.com/WZSE/aapam-patches",
+   "stars": 11,
+   "updated": "2026-12-26",
+   "author": "WZSE",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WZSE/aapam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WZSE/aapam-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all AdMob ads (banner, interstitial, rewarded, rewarded interstitial, app open) by intercepting the Corona SDK AdMob plugin bridge before any ad is initialised, loaded, or shown.",
+     "default": true,
+     "versions": [
+      "com.orange.coloring.learn.kids@2.28"
+     ]
+    },
+    {
+     "name": "Unlock ad-free",
+     "description": "Hooks CoronaRuntime.onWillLoadMain() to execute a Lua bootstrap script that stubs in-app purchases (Tienda.ProductoComprado returning 'S'), hides promo/ad UI buttons, and stubs libads.",
+     "default": true,
+     "versions": [
+      "com.orange.coloring.learn.kids@2.28"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1163 @@
+{
+ "package": "com.google.android.googlequicksearchbox",
+ "name": "Google",
+ "bundles": [
+  {
+   "repo": "ryuya0124/gemini-microg-patches",
+   "url": "https://github.com/ryuya0124/gemini-microg-patches",
+   "stars": 31,
+   "updated": "2026-12-25",
+   "author": "ryuya0124",
+   "description": "Morphe patches for Gemini with microG and Samsung Secure Folder support",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=ryuya0124/gemini-microg-patches",
+   "patches": [
+    {
+     "name": "Account ID Fallback for Clone",
+     "description": "UNSUPPORTED historical experiment. Do not select: breaks account synchronization/login. Patching will stop if enabled.",
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Account Switch Lock Bypass",
+     "description": "UNSUPPORTED historical experiment. Do not select: breaks account synchronization/login. Patching will stop if enabled.",
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Account Sync Binder Loop Fix",
+     "description": "UNSUPPORTED historical experiment. Do not select: breaks account synchronization/login. Patching will stop if enabled.",
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Allow Work Profile Gemini Eligibility",
+     "description": "Secure FolderでのWORK_PROFILE_NOT_SUPPORTED (19)を、既存のプロファイル許可分岐で回避します。",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Attach files from Google Drive",
+     "description": "Use Drive or an in-app file browser to select Drive attachments in Gemini.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Automatic Clone Setup",
+     "description": "Automatically creates the fixed .morphe clone and isolates its permissions and providers. No official Clone app or Expert mode configuration is required.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.1029085851",
+      "com.google.android.apps.bard@1.0.411.1041356000.0-release"
+     ]
+    },
+    {
+     "name": "Bypass Work Profile Gemini Restriction",
+     "description": "セキュアフォルダ（Work Profile）環境下でGeminiネイティブUIの起動を拒否しWeb版へリダイレクトする制限をバイパスします。",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Compatible Play Store Update Blocking",
+     "description": "Keeps Google and Gemini version checks working when Disable Play Store updates is also selected.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.1029085851",
+      "com.google.android.apps.bard@1.0.411.1041356000.0-release"
+     ]
+    },
+    {
+     "name": "Conversation update warning compatibility",
+     "description": "Keeps chats usable when Gemini returns the recognized conversation update notice.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Enable assistant overlay",
+     "description": "Lets Gemini open as the device assistant overlay when the Google app clone is the default assistant app. microG does not provide the account flags that normally enable it.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Gemini haptic feedback setting",
+     "description": "Adds controls for vibration, the Google icon, Discover and AMOLED black for Google and Gemini in dark mode.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Gemini location fallback",
+     "description": "Uses microG for location and checks for a newer Android fix when permitted. Keeps chat usable if location is unavailable.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Gemini voice languages",
+     "description": "Uses your Google voice languages in Gemini and offers device voice input if Google denies a voice search.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "GmsCore Bytecode Redirect (MicroG RE)",
+     "description": "Redirects Google service requests to the selected MicroG provider.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "GmsCore Signature and Availability Bypass",
+     "description": "Google Play Services の署名不一致 (SERVICE_INVALID) や可用性チェックを常時成功 (SUCCESS / true) にバイパスします。",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Google App Manifest Tweaks",
+     "description": "MicroG可視性を付与し、Split制約解除とクラッシュレシーバー無効化を行います。",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Google App Package Clone Support",
+     "description": "Redirects Google package and owned permission references to .morphe. Automatic Clone Setup handles package, permission and provider isolation with the default selection.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Google and Gemini icons",
+     "description": "Choose the Google app icon and the Gemini icon shown in Recents independently.",
+     "default": true,
+     "options": [
+      {
+       "key": "googleIcon",
+       "title": "Google app icon",
+       "description": "Choose a G design. This does not change launcher visibility.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "original",
+       "values": {
+        "Original": "original",
+        "A · Midnight": "a",
+        "B · Electric": "b",
+        "C · Morphe": "c",
+        "E · Mint": "e"
+       }
+      },
+      {
+       "key": "geminiIcon",
+       "title": "Gemini in Recents",
+       "description": "Choose the same style as the Gemini launcher icon for a matching pair.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "original",
+       "values": {
+        "Original": "original",
+        "A · Midnight": "a",
+        "B · Electric": "b",
+        "C · Morphe": "c",
+        "E · Mint": "e"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Google and Gemini names",
+     "description": "Choose names for Google and the Gemini task in Recents.",
+     "default": true,
+     "options": [
+      {
+       "key": "nameStyle",
+       "title": "App names",
+       "description": "Original keeps the APK's own labels. Custom names take priority.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "morphe",
+       "values": {
+        "Morphe": "morphe",
+        "Original": "original"
+       }
+      },
+      {
+       "key": "googleName",
+       "title": "Custom Google name",
+       "description": "Leave blank to use the selected app name style.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "geminiName",
+       "title": "Custom Gemini name in Recents",
+       "description": "For a matching pair, also enter this name when patching the Gemini launcher.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "MicroG Account Permissions",
+     "description": "Checks the selected microG setup and updates, explains account access and refreshes permitted accounts when returning to Gemini.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "MicroG Device Compliance Redirect",
+     "description": "microG利用時にGoogleアプリ内の未認定警告へ転送するローカル分岐を抑止します。端末認定は変更しません。",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "MicroG Provider",
+     "description": "Select the same provider for Google and Gemini. Switching providers requires signing in again.",
+     "default": true,
+     "options": [
+      {
+       "key": "microgProvider",
+       "title": "MicroG version",
+       "description": "Use MicroG RE for 7.x or Morphe MicroG for 8.x.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "auto",
+       "values": {
+        "Automatic (installed microG)": "auto",
+        "MicroG RE (7.x)": "app.revanced",
+        "Morphe MicroG (8.x)": "app.morphe"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.1029085851",
+      "com.google.android.apps.bard@1.0.411.1041356000.0-release"
+     ]
+    },
+    {
+     "name": "Process Name Spoofing for Clone Support",
+     "description": "クローン環境下でプロセス名から .morphe を自動除去し、Dagger DI コンポーネントの初期化クラッシュを防止します。",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Resolve Gemini managed-profile error 900009",
+     "description": "Lets the Google app clone use the Gemini path for personal profiles when Gemini refuses the work profile.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Restore Gemini controls and media UI",
+     "description": "Restores available model controls, drawer sections and generated media controls in Gemini.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Restore Task conversations in Gemini history",
+     "description": "Restores recent chats and includes Task conversations in the history drawer.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Show Chat / Task switch",
+     "description": "Lets Gemini render the native Chat / Task switch when Task mode is available for the account.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    },
+    {
+     "name": "Use patched apps in Gemini",
+     "description": "Lets Gemini open and control Morphe versions of other apps, such as YouTube Music. Choose between the original and the patched version of each app in Gemini settings under Patched apps.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.82.15.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.82.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.sa.arm64",
+      "com.google.android.googlequicksearchbox@17.86.10.ve.arm64"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Ripthulhu/morphe-google-patches",
+   "url": "https://github.com/Ripthulhu/morphe-google-patches",
+   "stars": 21,
+   "updated": "2026-06-30",
+   "author": "Ripthulhu",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Ripthulhu/morphe-google-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ripthulhu/morphe-google-patches",
+   "patches": [
+    {
+     "name": "Install as standalone app",
+     "description": "Changes the Google app package identity so the patched APK can be installed beside the system Google app.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to use for the standalone patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.ripthulhu.googlequicksearchbox",
+       "values": {
+        "Default": "app.ripthulhu.googlequicksearchbox"
+       }
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The launcher name to use for the standalone patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Google Morphe",
+       "values": {
+        "Default": "Google Morphe"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.34.30.ve.arm64"
+     ]
+    },
+    {
+     "name": "Remove Discover feed ads",
+     "description": "Filters likely ad nodes from the Google app Discover feed.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.34.30.ve.arm64"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "official-Arvind/Jigar-Morphe",
+   "url": "https://github.com/official-Arvind/Jigar-Morphe",
+   "stars": 6,
+   "updated": "2026-12-22",
+   "author": "official-Arvind",
+   "description": "🧩 Android patches for LinkedIn, Google Photos, Chess.com, Truecaller, Splitwise, ChatGPT, Gboard, Voidcaller & more. Ad-free, Pro unlocks, AMOLED themes and one unified menu for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/official-Arvind/Jigar-Morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=official-Arvind/Jigar-Morphe",
+   "patches": [
+    {
+     "name": "Hide disclaimers and upsells (Gemini)",
+     "description": "Hides bottom AI disclaimer banners, Google One / Workspace upgrade prompts, and deprecation banners.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.83.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@any (experimental)"
+     ]
+    },
+    {
+     "name": "Native Jigar Morphe settings (Gemini)",
+     "description": "Adds a native Jigar Morphe row inside Gemini Settings with hidden screen launchers and live capability toggles.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.83.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Gemini web features",
+     "description": "Unlocks Canvas, Deep Research, Deep Zoom, Scheduled Actions, Projects, Storybook, Learning Mode, Temp Chat, Keep, and Agent Mode.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.83.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock all-region features (Gemini)",
+     "description": "Enables Memory Page, Saved Info, LLM/NotebookLM Import, Gems & Skills, Live Translation, and clears region/upload restrictions.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.83.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock media generation tools (Gemini)",
+     "description": "Enables Image templates, Video Gen, Music Gen, Audio Overview, Podcasts, Video Trimmer, and creative editing tools.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.83.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock mode picker (Gemini)",
+     "description": "Shows the model/mode picker in both the chat header and input bar on mobile.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.83.19.ve.arm64",
+      "com.google.android.googlequicksearchbox@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Johannes7k75/gemini-work-profile-patches",
+   "url": "https://github.com/Johannes7k75/gemini-work-profile-patches",
+   "stars": 2,
+   "updated": "2026-11-10",
+   "author": "Johannes7k75",
+   "description": "Run the Gemini app inside Android work profiles (Shelter, Island, Secure Folder) with microG — Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Johannes7k75/gemini-work-profile-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Johannes7k75/gemini-work-profile-patches",
+   "patches": [
+    {
+     "name": "Allow work profile",
+     "description": "Lets Gemini run in a work profile (Shelter, Island, Secure Folder) instead of asking to use the personal profile (errors 19 and 900009) or opening the web app.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Request microG permissions",
+     "description": "Asks for account access and microG extended access when Gemini starts, so signing in works without granting them manually.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Skip uncertified device warning",
+     "description": "Skips the local \"device is not Play Protect certified\" screen that the bundled Google Play services client shows with microG. Does not change any device or server certification state.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Unlock update-required chats",
+     "description": "Keeps the input field and hides the \"Update required for this conversation\" card (\"App aktualisieren\") that the server shows for some chats. The patched app cannot be updated from the Play Store, so this card would otherwise block these chats for good.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "microG support",
+     "description": "Installs the Google app as a separate clone that signs in with microG (app.revanced.android.gms) instead of Google Play services. microG must be installed in the same profile.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sofianeO1/euthopiar-patches",
+   "url": "https://github.com/sofianeO1/euthopiar-patches",
+   "stars": 2,
+   "updated": "2026-12-20",
+   "author": "sofianeO1",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sofianeO1/euthopiar-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sofianeO1/euthopiar-patches",
+   "patches": [
+    {
+     "name": "Material You colors",
+     "description": "Gemini (e le altre schermate dell'app Google fatte in Compose) usa i colori del tuo sfondo (Material You, Android 12+) al posto del blu. Funziona anche con l'installazione montata (root).",
+     "default": true,
+     "options": [
+      {
+       "key": "tintBackgrounds",
+       "title": "Colora tutto (anche bianco e nero)",
+       "description": "Anche sfondi, barre, testi, bianco e nero prendono la tinta del tuo tema. Restano solo i rossi e gli arancioni (errori, avvisi). Disattiva per cambiare solo il blu e gli altri colori accesi.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.80.14.sa.arm64",
+      "com.google.android.googlequicksearchbox@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "2u1jun/gemini-microg-patches",
+   "url": "https://github.com/2u1jun/gemini-microg-patches",
+   "stars": 1,
+   "updated": "2026-12-09",
+   "author": "2u1jun",
+   "description": "[DISCONTINUED] No longer updated (final: v0.4.5) — Gemini microG, Work Profile, and UI/media Morphe patches for Google 17.76.14+",
+   "changelogUrl": "https://raw.githubusercontent.com/2u1jun/gemini-microg-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=2u1jun/gemini-microg-patches",
+   "patches": [
+    {
+     "name": "Restore Gemini UI Flags (microG)",
+     "description": "[DISCONTINUED - No longer updated] Restores official Gemini UI and media features (thinking level selector, locked upsell indicators, Chat/Task toggle, @-mention hint, profile avatar, left drawer layout/Customize/Skills, generated GIF/video rendering, conversation history fallback, and Task-mode thread list merge) that default off without GMS Phenotype sync.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64"
+     ]
+    },
+    {
+     "name": "Unlock Update-Required Chats",
+     "description": "[DISCONTINUED - No longer updated] Keeps the input field enabled and hides the 'Update required for this conversation' card in cloned Gemini.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64"
+     ]
+    },
+    {
+     "name": "Automatic Clone Setup",
+     "description": "[DISCONTINUED - No longer updated] Automatically creates the fixed .morphe clone and isolates its permissions and providers. No official Clone app or Expert mode configuration is required.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64",
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.958859967"
+     ]
+    },
+    {
+     "name": "Compatible Play Store Update Blocking",
+     "description": "[DISCONTINUED - No longer updated] Keeps Google and Gemini version checks working when Disable Play Store updates is also selected.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64",
+      "com.google.android.apps.bard@1.0.1009090390",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.apps.bard@1.0.958859967"
+     ]
+    },
+    {
+     "name": "MicroG Device Compliance Redirect",
+     "description": "[DISCONTINUED - No longer updated] Skips the local uncertified device warning redirect when running with microG without modifying device certification.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64"
+     ]
+    },
+    {
+     "name": "GmsCore Bytecode Redirect (MicroG RE)",
+     "description": "[DISCONTINUED - No longer updated] Redirects GMS package/permissions/provider references to app.revanced.android.gms.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64"
+     ]
+    },
+    {
+     "name": "GmsCore Signature and Availability Bypass",
+     "description": "[DISCONTINUED - No longer updated] Bypasses Google Play services signature mismatch (SERVICE_INVALID), availability checks, missing LocationServices.API (via native Android LocationManager fallback), and stock Drive GET_METADATA signature rejection (via hybrid stock Drive / microG Drive picker).",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64"
+     ]
+    },
+    {
+     "name": "Google App Manifest Tweaks",
+     "description": "[DISCONTINUED - No longer updated] Updates app display name to 'Google (Morphe)', sets microG spoof metadata (compatible with microG RE 7.5.0+), registers hybrid DriveFilePickerActivity, grants microG & Google Drive package visibility, removes split restrictions, and disables crash receiver conflicts.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64"
+     ]
+    },
+    {
+     "name": "MicroG Account Permissions",
+     "description": "[DISCONTINUED - No longer updated] Explains microG account permissions before requesting them (Korean, Japanese, English), respects Not now, and syncs Android 8+ microG account visibility for multi-account switching.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64"
+     ]
+    },
+    {
+     "name": "Google App Package Clone Support",
+     "description": "[DISCONTINUED - No longer updated] Redirects Google package, owned permissions, and RobinFileProvider DEX authorities to the .morphe clone for clean GIF/video sharing and isolation.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64"
+     ]
+    },
+    {
+     "name": "Bypass Managed Profile Check (900009)",
+     "description": "[DISCONTINUED - No longer updated] Forces the central managed-profile check to return false so Gemini works in work profiles without error 900009.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64"
+     ]
+    },
+    {
+     "name": "Process Name Spoofing for Clone Support",
+     "description": "[DISCONTINUED - No longer updated] Strips .morphe from the process name for Dagger DI process routing to prevent startup crashes in cloned installs.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64"
+     ]
+    },
+    {
+     "name": "Bypass Work Profile Gemini Restriction",
+     "description": "[DISCONTINUED - No longer updated] Bypasses the work-profile trampoline that redirects native Gemini UI to the web app inside Work Profile / Secure Folder.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64"
+     ]
+    },
+    {
+     "name": "Allow Work Profile Gemini Eligibility",
+     "description": "[DISCONTINUED - No longer updated] Prevents WORK_PROFILE_NOT_SUPPORTED (error 19) in Work Profile / Secure Folder using the native allowed-profile branch.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.76.14.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.54.18.ve.arm64"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Shaaaafin/gemini-privacy-patches",
+   "url": "https://github.com/Shaaaafin/gemini-privacy-patches",
+   "stars": 1,
+   "updated": "2026-12-21",
+   "author": "Shaaaafin",
+   "description": "Privacy controls and Android work-profile support for Gemini using microG",
+   "changelogUrl": "https://raw.githubusercontent.com/Shaaaafin/gemini-privacy-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Shaaaafin/gemini-privacy-patches",
+   "patches": [
+    {
+     "name": "Allow work profile",
+     "description": "Lets Gemini run in a work profile (Shelter, Island, Secure Folder) instead of asking to use the personal profile (errors 19 and 900009) or opening the web app.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Block camera and microphone",
+     "description": "Removes camera and microphone permissions. Voice input, Gemini Live audio/video and taking photos inside the app will be unavailable.",
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Block location and nearby devices",
+     "description": "Removes device location, activity recognition, Bluetooth, nearby Wi-Fi and NFC access. Location-based answers and nearby-device features may be limited.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Block personal data access",
+     "description": "Prevents access to contacts, calendars, SMS, call logs, phone identifiers and browser history. Disables local phone and SMS actions. Account access for microG sign-in is retained.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Disable client telemetry",
+     "description": "Drops Clearcut and Google Play services client telemetry events, disables Primes crash uploads, Cronet telemetry, RenderNext crash metadata, measurement and install attribution. Removes advertising ID and attribution permissions, disables Lens federated analytics, and opts out of Firebase reporting.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.bard@any (experimental)",
+      "com.google.android.apps.bard@1.0.411.1041356000.0-release",
+      "com.google.android.apps.bard@1.0.1029085851",
+      "com.google.android.apps.bard@1.0.995038376",
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Disable system assistant access",
+     "description": "Removes background hotword privileges, overlays, notification access and screenshot detection. Disables registration of system assistant, voice keyboard, notification listener and call services.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Hide launcher icon",
+     "description": "Removes the app's icon(s) from the launcher. Useful for the cloned Google app, which is only opened through Gemini.",
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Request microG permissions",
+     "description": "Asks for account access and microG extended access when Gemini starts, so signing in works without granting them manually.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Restore thinking-level selector",
+     "description": "Enables the thinking level menu on older builds and verifies the native menu on newer builds. Uses only the thinking levels supplied by Gemini.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Restrict app visibility",
+     "description": "Removes unrestricted installed-app queries, package size queries, usage statistics, task inspection and cross-profile access. Android still exposes essential system and explicitly queried apps.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64",
+      "com.google.android.apps.bard@any (experimental)",
+      "com.google.android.apps.bard@1.0.411.1041356000.0-release",
+      "com.google.android.apps.bard@1.0.1029085851",
+      "com.google.android.apps.bard@1.0.995038376"
+     ]
+    },
+    {
+     "name": "Restrict media library access",
+     "description": "Removes shared-storage and media-library permissions. Files selected through Android's system picker can still be accessed through the URI granted by the user.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Skip uncertified device warning",
+     "description": "Skips the local \"device is not Play Protect certified\" screen that the bundled Google Play services client shows with microG. Does not change any device or server certification state.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "Unlock update-required chats",
+     "description": "Keeps the input field and hides the \"Update required for this conversation\" card (\"App aktualisieren\") that the server shows for some chats. The patched app cannot be updated from the Play Store, so this card would otherwise block these chats for good.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    },
+    {
+     "name": "microG support",
+     "description": "Installs the Google app as a separate clone that signs in with microG (app.revanced.android.gms) instead of Google Play services. microG must be installed in the same profile.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@any (experimental)",
+      "com.google.android.googlequicksearchbox@17.85.20.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.84.16.ve.arm64 (experimental)",
+      "com.google.android.googlequicksearchbox@17.72.17.ve.arm64",
+      "com.google.android.googlequicksearchbox@17.70.11.ve.arm64"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Zioyre/gemini-task-mode-unlock",
+   "url": "https://github.com/Zioyre/gemini-task-mode-unlock",
+   "stars": 1,
+   "updated": "2026-12-15",
+   "author": "Zioyre",
+   "description": "Morphe patch: unlock Gemini Task mode / Chat-Task switcher in the Google app (AGSA) when regional feature gates hide it",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Zioyre/gemini-task-mode-unlock",
+   "patches": [
+    {
+     "name": "Unlock Task Mode Region Gate",
+     "description": "Forces the Google app's Remy/Task-mode feature-gate checks to pass so the Chat/Task switcher and Task mode UI appear even when Google withholds the regional feature gates.",
+     "default": true,
+     "versions": [
+      "com.google.android.googlequicksearchbox@17.82.15.ve.arm64"
+     ]
+    }
+   ]
+  }
+ ]
+}

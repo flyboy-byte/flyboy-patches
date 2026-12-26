@@ -1,0 +1,42 @@
+{
+ "package": "projekt.launcher",
+ "name": "Hyperion Launcher",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "projekt.launcher@2.2.22"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks premium features.",
+     "default": true,
+     "versions": [
+      "projekt.launcher@2.2.22"
+     ]
+    },
+    {
+     "name": "Extend grid and icon size ranges",
+     "description": "Allows smaller and larger grids, docks and icon sizes.",
+     "default": true,
+     "versions": [
+      "projekt.launcher@2.2.22"
+     ]
+    }
+   ]
+  }
+ ]
+}

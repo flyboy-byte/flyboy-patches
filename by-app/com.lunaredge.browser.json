@@ -1,0 +1,50 @@
+{
+ "package": "com.lunaredge.browser",
+ "name": "Lunar Edge",
+ "bundles": [
+  {
+   "repo": "adriviciano/morphe-patch-lunar-edge",
+   "url": "https://github.com/adriviciano/morphe-patch-lunar-edge",
+   "stars": 2,
+   "updated": "2026-11-20",
+   "author": "adriviciano",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=adriviciano/morphe-patch-lunar-edge",
+   "patches": [
+    {
+     "name": "Enable Google Cast",
+     "description": "Añade Google Cast con puente CORS para HLS local y controles. Exige la corrección del motor y conserva DLNA. Reproducción confirmada en Android TV.",
+     "default": true,
+     "versions": [
+      "com.lunaredge.browser@4.0.2"
+     ]
+    },
+    {
+     "name": "Fix local video engine",
+     "description": "Permite arrancar el motor local de vídeo después de firmar la APK con Morphe. Corrige el falso error de red o servidor en Lunar Edge 4.0.2 (ARM64/ARMv7).",
+     "default": true,
+     "versions": [
+      "com.lunaredge.browser@4.0.2"
+     ]
+    },
+    {
+     "name": "Remove player display ads",
+     "description": "Evita cargar los intersticiales y anuncios nativos superpuestos del reproductor de Lunar Edge 4.0.2.",
+     "default": true,
+     "versions": [
+      "com.lunaredge.browser@4.0.2"
+     ]
+    },
+    {
+     "name": "Remove player video ads",
+     "description": "Omite los anuncios de vídeo del reproductor y continúa por su ruta local de reproducción. Compatible con Lunar Edge 4.0.2.",
+     "default": true,
+     "versions": [
+      "com.lunaredge.browser@4.0.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

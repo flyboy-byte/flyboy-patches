@@ -1,0 +1,72 @@
+{
+ "package": "com.lima.doodlejump",
+ "name": "Doodle Jump",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 85,
+   "updated": "2026-12-26",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Doodle Jump Billing Bypass",
+     "description": "Unlocks the full game by bypassing Google Play billing.",
+     "default": true,
+     "versions": [
+      "com.lima.doodlejump@3.11.38",
+      "com.lima.doodlejump@3.11.40"
+     ]
+    },
+    {
+     "name": "Doodle Jump Resurrection Bypass",
+     "description": "Resurrect instantly after death without watching a rewarded ad.",
+     "default": true,
+     "versions": [
+      "com.lima.doodlejump@3.11.38",
+      "com.lima.doodlejump@3.11.40"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Darkaxt/morphe-patches",
+   "url": "https://github.com/Darkaxt/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-03",
+   "author": "Darkaxt",
+   "description": "Custom Morphe patches for Android apps and games",
+   "changelogUrl": "https://raw.githubusercontent.com/Darkaxt/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Darkaxt/morphe-patches",
+   "patches": [
+    {
+     "name": "Endless Fall & 3-Lives",
+     "description": "Replaces instant fall-death with continuous falling onto previous platforms with live score reduction, adds a 3-lives HUD system with balanced fall damage and monster/UFO damage with brief invulnerability, and tracks Peak Score. Black Holes remain instant Game Over.",
+     "default": true,
+     "versions": [
+      "com.lima.doodlejump@3.11.40"
+     ]
+    },
+    {
+     "name": "Foldable Seamless Wide View",
+     "description": "Zooms out wide/unfolded screens (such as Galaxy Z Fold / 4:3 tablets) to full tall portrait vertical visibility (~600 logical height), centers UI cleanly without 4:3 overlap, remaps touch input, and fills the side margins with seamless cylindrical wrap-around rendering of the playfield.",
+     "default": true,
+     "versions": [
+      "com.lima.doodlejump@3.11.40"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Routes Google Play Games and Google sign-in through MicroG-RE (app.revanced.android.gms) instead of Google Play services, which rejects the re-signed game. Needs MicroG-RE installed with your Google account added to it.",
+     "default": true,
+     "versions": [
+      "com.lima.doodlejump@3.11.40"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "package": "xyz.rtrvr.pillo",
+ "name": "Pillo",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all premium features and removes ads by overriding the subscription state setters in pillo.",
+     "default": true,
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.24"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kondratjev/morphe-patches",
+   "url": "https://github.com/kondratjev/morphe-patches",
+   "stars": 49,
+   "updated": "2026-12-19",
+   "author": "kondratjev",
+   "description": "Morphe Manager patches for Android apps — premium unlock, remove ads, disable tracking & PairIP bypass (Lyfta, Lifesum, Yazio, FatSecret, Pillo, Parcels, Ornament)",
+   "changelogUrl": "https://raw.githubusercontent.com/kondratjev/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kondratjev/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Disables PulseSDK analytics.",
+     "default": true,
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.31"
+     ]
+    },
+    {
+     "name": "Edit paused medications",
+     "description": "Allows editing paused medications without resuming them first.",
+     "default": true,
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.31"
+     ]
+    },
+    {
+     "name": "MicroG support",
+     "description": "Fixes Google sign-in and sync on patched builds: routes Google services through MicroG-RE and reports the original certificate to Firebase. Requires MicroG-RE with a Google account.",
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.31"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium features and removes ads.",
+     "default": true,
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.31"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Santodan/santodan-patches",
+   "url": "https://github.com/Santodan/santodan-patches",
+   "stars": 10,
+   "updated": "2026-12-03",
+   "author": "Santodan",
+   "description": "Some patches made with AI for Morphe-Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Santodan/santodan-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Santodan/santodan-patches",
+   "patches": [
+    {
+     "name": "Pillo - Export weight history to JSON",
+     "description": "Adds an Export weights button to Pillo's Weight > Add record screen that saves the selected profile's weight history to a JSON file ({\"weights\":[{\"date\":<epoch ms>,\"weight\":<kg>}]}), the format the Simple Weight Tracker importer reads. Epoch seconds and pounds are converted to epoch milliseconds and kilograms. For Pillo 0.6.30 and 0.6.27.",
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.30",
+      "xyz.rtrvr.pillo@0.6.27"
+     ]
+    },
+    {
+     "name": "Pillo - Hybrid Lock-Screen Notifications",
+     "description": "Use fullscreen alarms while the phone is locked and banner notifications while it is unlocked. Select Pillo's Banner/Light notification mode.",
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.30",
+      "xyz.rtrvr.pillo@0.6.27",
+      "xyz.rtrvr.pillo@0.6.20",
+      "xyz.rtrvr.pillo@0.6.19"
+     ]
+    },
+    {
+     "name": "Pillo - Import weight history from JSON",
+     "description": "Adds a native Import weights JSON button above Skip in Weight > Add record. Imports SWT backup weights with their dates into the selected profile, with kg/lb selection and duplicate skipping.",
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.30",
+      "xyz.rtrvr.pillo@0.6.27",
+      "xyz.rtrvr.pillo@0.6.20"
+     ]
+    },
+    {
+     "name": "Pillo - Local backup and restore",
+     "description": "Adds local-file export and restore of Pillo's database, settings and app-managed files, without Google sign-in. Restore replaces current data, keeps a recovery backup and restarts Pillo.",
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.30",
+      "xyz.rtrvr.pillo@0.6.27",
+      "xyz.rtrvr.pillo@0.6.20"
+     ]
+    },
+    {
+     "name": "Pillo - Premium and ad-free",
+     "description": "Enables premium and ad-free state through Pillo's native subscription setters. For 0.6.30 and 0.6.27; select instead of an external Unlock Premium patch.",
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.30",
+      "xyz.rtrvr.pillo@0.6.27"
+     ]
+    },
+    {
+     "name": "Pillo - Weight change summaries",
+     "description": "Adds signed Total weight change, an All default filter, a selectable comparison date, and Last 30 days / Last 15 days / Change summaries using full profile history.",
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.30",
+      "xyz.rtrvr.pillo@0.6.27",
+      "xyz.rtrvr.pillo@0.6.20"
+     ]
+    },
+    {
+     "name": "Pillo - Weight in Progress",
+     "description": "Shows the native weight graph, weight-change summaries and dated record list below the existing Progress calendar. Includes Weight change summaries.",
+     "versions": [
+      "xyz.rtrvr.pillo@0.6.30",
+      "xyz.rtrvr.pillo@0.6.27",
+      "xyz.rtrvr.pillo@0.6.20"
+     ]
+    }
+   ]
+  }
+ ]
+}

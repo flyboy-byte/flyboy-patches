@@ -1,0 +1,106 @@
+{
+ "package": "kr.co.nowcom.mobile.afreeca",
+ "name": "SOOP",
+ "bundles": [
+  {
+   "repo": "AmpleReVanced/revanced-patches",
+   "url": "https://github.com/AmpleReVanced/revanced-patches",
+   "stars": 211,
+   "updated": "2026-12-11",
+   "author": "naijun0403",
+   "description": "Morphe patches for DCinside and other Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/AmpleReVanced/revanced-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AmpleReVanced/revanced-patches",
+   "patches": [
+    {
+     "name": "Disable P2P",
+     "description": "Disables SOOP peer-assisted grid streaming.",
+     "default": true,
+     "versions": [
+      "kr.co.nowcom.mobile.afreeca@8.36.2"
+     ]
+    },
+    {
+     "name": "Remove Ad Balloon banner",
+     "description": "Removes Ad Balloon banners displayed over the live player.",
+     "default": true,
+     "versions": [
+      "kr.co.nowcom.mobile.afreeca@8.36.2"
+     ]
+    },
+    {
+     "name": "Remove Catch ads",
+     "description": "Removes the ads inserted between clips in the Catch feed by reporting no ad slots.",
+     "default": true,
+     "versions": [
+      "kr.co.nowcom.mobile.afreeca@8.36.2"
+     ]
+    },
+    {
+     "name": "Remove VOD ads",
+     "description": "Removes VOD pre-roll ads by reporting every stream as QuickView Plus to the player's own ad-skip check.",
+     "default": true,
+     "versions": [
+      "kr.co.nowcom.mobile.afreeca@8.36.2"
+     ]
+    },
+    {
+     "name": "Remove banner ads",
+     "description": "Removes the VOD companion and search banner ads.",
+     "default": true,
+     "versions": [
+      "kr.co.nowcom.mobile.afreeca@8.36.2"
+     ]
+    },
+    {
+     "name": "Remove exit dialog ad",
+     "description": "Removes the ad area shown in the app-exit confirmation dialog, keeping the dialog itself.",
+     "default": true,
+     "versions": [
+      "kr.co.nowcom.mobile.afreeca@8.36.2"
+     ]
+    },
+    {
+     "name": "Remove intro ads",
+     "description": "Removes the image, video and cinema intro ad banners shown on launch.",
+     "default": true,
+     "versions": [
+      "kr.co.nowcom.mobile.afreeca@8.36.2"
+     ]
+    },
+    {
+     "name": "Remove list banner ads",
+     "description": "Removes the native banner ads under the live player and in feeds by stopping their ad request, so no banner is fetched or shown.",
+     "default": true,
+     "versions": [
+      "kr.co.nowcom.mobile.afreeca@8.36.2"
+     ]
+    },
+    {
+     "name": "Remove live ads",
+     "description": "Removes the live pre-roll ad by routing every ad decision into the app's own no-video path so the stream starts immediately.",
+     "default": true,
+     "versions": [
+      "kr.co.nowcom.mobile.afreeca@8.36.2"
+     ]
+    },
+    {
+     "name": "Remove live banner ads",
+     "description": "Removes the banner ads shown under the live player by stopping their driver from attaching the banner fragments.",
+     "default": true,
+     "versions": [
+      "kr.co.nowcom.mobile.afreeca@8.36.2"
+     ]
+    },
+    {
+     "name": "Remove main board ads",
+     "description": "Removes the native \"main board\" banner ad shown in feeds and under the live player.",
+     "default": true,
+     "versions": [
+      "kr.co.nowcom.mobile.afreeca@8.36.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

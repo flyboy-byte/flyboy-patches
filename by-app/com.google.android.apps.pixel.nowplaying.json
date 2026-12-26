@@ -1,0 +1,120 @@
+{
+ "package": "com.google.android.apps.pixel.nowplaying",
+ "name": "Now Playing",
+ "bundles": [
+  {
+   "repo": "Kecerim24/morphe-patches",
+   "url": "https://github.com/Kecerim24/morphe-patches",
+   "stars": 4,
+   "updated": "2026-10-22",
+   "author": "Kecerim24",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Kecerim24/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Kecerim24/morphe-patches",
+   "patches": [
+    {
+     "name": "Change music service packages",
+     "description": "Changes the package names of the supported music apps, so that Now Playing can open patched or renamed builds of them.",
+     "options": [
+      {
+       "key": "appleMusicPackage",
+       "title": "Apple Music",
+       "description": "The package name of the Apple Music app to use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.apple.android.music",
+       "values": {
+        "Original": "com.apple.android.music"
+       }
+      },
+      {
+       "key": "deezerPackage",
+       "title": "Deezer",
+       "description": "The package name of the Deezer app to use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "deezer.android.app",
+       "values": {
+        "Original": "deezer.android.app"
+       }
+      },
+      {
+       "key": "pandoraPackage",
+       "title": "Pandora",
+       "description": "The package name of the Pandora app to use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.pandora.android",
+       "values": {
+        "Original": "com.pandora.android"
+       }
+      },
+      {
+       "key": "soundcloudPackage",
+       "title": "SoundCloud",
+       "description": "The package name of the SoundCloud app to use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.soundcloud.android",
+       "values": {
+        "Original": "com.soundcloud.android"
+       }
+      },
+      {
+       "key": "spotifyPackage",
+       "title": "Spotify",
+       "description": "The package name of the Spotify app to use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.spotify.music",
+       "values": {
+        "Original": "com.spotify.music"
+       }
+      },
+      {
+       "key": "tidalPackage",
+       "title": "TIDAL",
+       "description": "The package name of the TIDAL app to use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.aspiro.tidal",
+       "values": {
+        "Original": "com.aspiro.tidal"
+       }
+      },
+      {
+       "key": "youtubePackage",
+       "title": "YouTube",
+       "description": "The package name of the YouTube app to use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.google.android.youtube",
+       "values": {
+        "Original": "com.google.android.youtube",
+        "Morphe": "app.morphe.android.youtube",
+        "ReVanced": "app.revanced.android.youtube"
+       }
+      },
+      {
+       "key": "youtubeMusicPackage",
+       "title": "YouTube Music",
+       "description": "The package name of the YouTube Music app to use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.google.android.apps.youtube.music",
+       "values": {
+        "Original": "com.google.android.apps.youtube.music",
+        "Morphe": "app.morphe.android.apps.youtube.music",
+        "ReVanced": "app.revanced.android.apps.youtube.music"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.pixel.nowplaying@any (experimental)",
+      "com.google.android.apps.pixel.nowplaying@2026.08.27.978158805.4-release"
+     ]
+    }
+   ]
+  }
+ ]
+}

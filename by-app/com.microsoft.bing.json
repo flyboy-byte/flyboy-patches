@@ -1,0 +1,121 @@
+{
+ "package": "com.microsoft.bing",
+ "name": "Microsoft Bing",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Disable trackers",
+     "description": "Stops Microsoft Aria records and Adjust initialization, events, third-party sharing and ad-revenue uploads. Disables the Adjust install-referrer receiver, strips advertising permissions and applies Firebase analytics/Crashlytics opt-outs. Firebase core, notifications and account features are preserved.",
+     "default": true,
+     "versions": [
+      "com.microsoft.bing@34.7.441217022",
+      "com.microsoft.bing@34.7.441218006"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a Morphe settings menu with recovery, backup/restore and the Telegram updates link, opened from the launcher icon long-press shortcut and a bottom-right Morphe 'M' FAB on the app's settings screen.",
+     "default": true,
+     "category": "Settings",
+     "versions": [
+      "com.microsoft.bing@34.7.441217022",
+      "com.microsoft.bing@34.7.441218006"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Suppresses Bing's native answer-card ad composables (AdsCardView, AdsCardContent, CompactAdsCardView, LegacyAdsCardView, HorizontalAdListView, MultimediaAdView and AdsSummaryView) before Compose starts, and strips advertising-ID / ad-services permissions. Server responses are left intact; native ad cards are not rendered (WebView/miniapp ads are outside this patch).",
+     "default": true,
+     "versions": [
+      "com.microsoft.bing@34.7.441217022",
+      "com.microsoft.bing@34.7.441218006"
+     ]
+    },
+    {
+     "name": "Show hidden debug tools",
+     "description": "Adds an optional 'Copilot Debug' launcher entry for Bing's built-in debug activity: feature switches, experiment and flight management, endpoint overrides, telemetry tools, mock location, build information and testing utilities. Off by default.",
+     "versions": [
+      "com.microsoft.bing@34.7.441217022",
+      "com.microsoft.bing@34.7.441218006"
+     ]
+    },
+    {
+     "name": "Show paid-tier features (UI only)",
+     "description": "Changes the local account tier used by Bing's user-settings mapper and client feature gates. Choose Copilot Pro, Microsoft 365 Personal or Microsoft 365 Premium. This does not create a subscription and does not bypass server-side entitlements, generation limits or quotas. Off by default.",
+     "options": [
+      {
+       "key": "accountTier",
+       "title": "Displayed account tier",
+       "description": "Local UI tier only; the server can still reject paid features.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Pro",
+       "values": {
+        "Copilot Pro": "Pro",
+        "Microsoft 365 Personal": "M365Personal",
+        "Microsoft 365 Premium": "M365Premium"
+       }
+      }
+     ],
+     "versions": [
+      "com.microsoft.bing@34.7.441217022",
+      "com.microsoft.bing@34.7.441218006"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Ezorith/ezorith-patches",
+   "url": "https://github.com/Ezorith/ezorith-patches",
+   "stars": 1,
+   "updated": "2026-12-21",
+   "author": "Ezorith",
+   "description": "Ezorith's Patches: Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Ezorith/ezorith-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ezorith/ezorith-patches",
+   "patches": [
+    {
+     "name": "Always show today's image",
+     "description": "Makes the live wallpaper show Bing's image of the day, instead of cycling back through the past week's images.",
+     "default": true,
+     "versions": [
+      "com.microsoft.bing@34.7.441217022"
+     ]
+    },
+    {
+     "name": "Center wallpaper",
+     "description": "Centers the live wallpaper horizontally instead of aligning it to the left edge.",
+     "default": true,
+     "versions": [
+      "com.microsoft.bing@34.7.441217022"
+     ]
+    },
+    {
+     "name": "Morphe Settings",
+     "description": "Adds Morphe Settings to Bing's settings, under Advanced, to switch the other patches on or off without patching again.",
+     "default": true,
+     "versions": [
+      "com.microsoft.bing@34.7.441217022"
+     ]
+    },
+    {
+     "name": "Remove wallpaper watermark",
+     "description": "Removes the Bing logo from the bottom-right corner of the daily live wallpaper.",
+     "default": true,
+     "versions": [
+      "com.microsoft.bing@34.7.441217022"
+     ]
+    }
+   ]
+  }
+ ]
+}

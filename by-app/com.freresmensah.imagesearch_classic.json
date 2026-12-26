@@ -1,0 +1,42 @@
+{
+ "package": "com.freresmensah.imagesearch_classic",
+ "name": "Image Search Classic",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Stops the app checking its Play Store licence, so the patched app can open. It does not unlock premium by itself.",
+     "default": true,
+     "versions": [
+      "com.freresmensah.imagesearch_classic@1.1.6"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops the app sending usage reports: Firebase analytics events are dropped, the background upload services are turned off, and the ad ID and install tracking permissions are removed.",
+     "default": true,
+     "versions": [
+      "com.freresmensah.imagesearch_classic@1.1.6"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium: no ads, plus the premium themes, bulk download and advanced similar search. Works offline, no subscription needed.",
+     "default": true,
+     "versions": [
+      "com.freresmensah.imagesearch_classic@1.1.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

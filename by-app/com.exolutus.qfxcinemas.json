@@ -1,0 +1,88 @@
+{
+ "package": "com.exolutus.qfxcinemas",
+ "name": "QFX Cinemas",
+ "bundles": [
+  {
+   "repo": "VoidPanther0/voidpanther-patches",
+   "url": "https://github.com/VoidPanther0/voidpanther-patches",
+   "stars": 3,
+   "updated": "2026-12-25",
+   "author": "VoidPanther0",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/VoidPanther0/voidpanther-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=VoidPanther0/voidpanther-patches",
+   "patches": [
+    {
+     "name": "Bypass QFX OkHttp certificate pinning",
+     "description": "Skips OkHttp certificate pin checks so pinned connections are not rejected by the client. Server-side checks are unaffected.",
+     "versions": [
+      "com.exolutus.qfxcinemas@3.5.41"
+     ]
+    },
+    {
+     "name": "Disable QFX AppsFlyer ad ID collection",
+     "description": "Skips AppsFlyer advertising ID enrichment so attribution does not read the device advertising identifier.",
+     "versions": [
+      "com.exolutus.qfxcinemas@3.5.41"
+     ]
+    },
+    {
+     "name": "Disable QFX Crashlytics collection",
+     "description": "No-ops Firebase Crashlytics collection toggles so runtime calls cannot enable crash reporting.",
+     "versions": [
+      "com.exolutus.qfxcinemas@3.5.41"
+     ]
+    },
+    {
+     "name": "Disable QFX Crashlytics reporting",
+     "description": "No-ops Firebase Crashlytics exception and log reporting to suppress crash telemetry.",
+     "versions": [
+      "com.exolutus.qfxcinemas@3.5.41"
+     ]
+    },
+    {
+     "name": "Disable QFX Firebase Analytics collection",
+     "description": "Disables Firebase Analytics collection so runtime calls cannot enable analytics tracking.",
+     "versions": [
+      "com.exolutus.qfxcinemas@3.5.41"
+     ]
+    },
+    {
+     "name": "Disable QFX Firebase Analytics event logging",
+     "description": "No-ops Firebase Analytics event logging to suppress telemetry events.",
+     "versions": [
+      "com.exolutus.qfxcinemas@3.5.41"
+     ]
+    },
+    {
+     "name": "Disable QFX Firebase Remote Config fetch",
+     "description": "Skips Firebase Remote Config activation so remote feature flags keep local defaults. Server-side enforcement is unaffected.",
+     "versions": [
+      "com.exolutus.qfxcinemas@3.5.41"
+     ]
+    },
+    {
+     "name": "Disable QFX OneSignal identity tracking",
+     "description": "No-ops OneSignal login and logout calls to reduce cross-session identity linkage.",
+     "versions": [
+      "com.exolutus.qfxcinemas@3.5.41"
+     ]
+    },
+    {
+     "name": "Disable QFX advertising ID",
+     "description": "Spoofs the Google Advertising ID and enables limit-ad-tracking to reduce ad tracking and attribution fingerprinting.",
+     "versions": [
+      "com.exolutus.qfxcinemas@3.5.41"
+     ]
+    },
+    {
+     "name": "Disable QFX app backup",
+     "description": "Disables Android app backup in the manifest to reduce local data extraction surface.",
+     "versions": [
+      "com.exolutus.qfxcinemas@3.5.41"
+     ]
+    }
+   ]
+  }
+ ]
+}

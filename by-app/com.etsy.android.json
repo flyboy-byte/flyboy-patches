@@ -1,0 +1,27 @@
+{
+ "package": "com.etsy.android",
+ "name": "Etsy",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide ads",
+     "description": "Removes promoted listings and the \"with Ads\" label from search results.",
+     "default": true,
+     "versions": [
+      "com.etsy.android@8.4.0",
+      "com.etsy.android@8.6.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

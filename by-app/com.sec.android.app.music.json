@@ -1,0 +1,146 @@
+{
+ "package": "com.sec.android.app.music",
+ "name": "Samsung Music",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Change package name",
+     "description": "Installs next to Samsung's own Music on Galaxy phones.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Must be a valid Android package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.samsungmusic",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sec.android.app.music@16.2.45.1"
+     ]
+    },
+    {
+     "name": "Enable non-One UI ROM support",
+     "description": "Makes Samsung Music installable and usable on non-One UI ROMs.",
+     "default": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.45.1"
+     ]
+    },
+    {
+     "name": "Follow system font size",
+     "description": "Scales Samsung Music's text with the phone's font size.",
+     "default": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.45.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "happymanv-1/samsung-music-custom-patches",
+   "url": "https://github.com/happymanv-1/samsung-music-custom-patches",
+   "stars": 5,
+   "updated": "2026-12-24",
+   "author": "happymanv-1",
+   "description": "Independent custom patches for Samsung Music",
+   "changelogUrl": "https://raw.githubusercontent.com/happymanv-1/samsung-music-custom-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=happymanv-1/samsung-music-custom-patches",
+   "patches": [
+    {
+     "name": "Dynamic Library Theme",
+     "description": "Calm artwork-tinted matte Library cards with a Theme picker and live preview inside Happy Man settings.",
+     "default": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.46.0"
+     ]
+    },
+    {
+     "name": "Mini Player Liquid Glass",
+     "description": "Adds a subtle artwork-tinted frosted glass style to the floating Mini Player.",
+     "default": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.46.0"
+     ]
+    },
+    {
+     "name": "Redesigned Full Player",
+     "description": "Modern Full Player with dynamic album-art colors, synced inline lyrics, floating hearts animation, and rounded glass controls.",
+     "default": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.46.0"
+     ]
+    },
+    {
+     "name": "Aurora Glass experience",
+     "description": "Applies the static blurred album-art background, floating Library actions, refined My Music tabs, native album-art layout, circular seek thumb, glass transport capsule, expandable lyrics capsule, Mini Player glass and optional slow movement (off by default).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.46.0"
+     ]
+    },
+    {
+     "name": "Full Player diagnostics (read-only)",
+     "description": "Read-only diagnostics for Samsung Music 16.2.46.0. Records entry/exit of the native Full Player create, metadata, detach and release methods and correlates them with the album/title/artist/lyrics motion probe using a shared session ID, controller identity and uptime clock. Distinguishes the outer ContentFrameLayout scene host from the native controller_root (resource ID 0x7f0b01b7), logs the geometry and insets of both, and checks queue, favorite, playlist, shuffle, previous, play/pause, next, repeat and seek controls only inside controller_root so duplicate Mini Player IDs cannot contaminate the results. Captures a bounded native View-tree dump (maximum depth 6 and 300 nodes) only when its class/ID/visibility/child-count structure changes. Does not install inset or layout listeners, replace native listeners, create/hide/reparent views, synthesize clicks or touches, or alter playback, seeking, queue, lyrics, favorites or playlists. Use to validate the controller_root lifecycle and measurements before implementing the Full Player content replacement.",
+     "preRelease": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.46.0"
+     ]
+    },
+    {
+     "name": "Full Player layout refinement",
+     "description": "Places one compact glass capsule behind the measured native transport row without changing button sizes, positions, or click behaviour.",
+     "preRelease": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.46.0"
+     ]
+    },
+    {
+     "name": "Full Player replacement",
+     "description": "Replaces the Full Player content area with a clean artwork, metadata, synced-lyrics, actions, seek and transport layout. Keeps Samsung's native top toolbar, actual action Views, SeekBar listeners, playback controller, queue and lyrics lifecycle.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.46.0"
+     ]
+    },
+    {
+     "name": "Inline synchronized lyrics",
+     "description": "Displays synchronized or plain lyrics inside Now Playing and opens a separate live-synced lyrics screen when tapped.",
+     "preRelease": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.46.0"
+     ]
+    },
+    {
+     "name": "Library theme refinement",
+     "description": "Adds softly rounded artwork and clearer active My Music tab typography without changing native row bounds or touch targets.",
+     "preRelease": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.46.0"
+     ]
+    },
+    {
+     "name": "Now Playing refinement",
+     "description": "Adds artwork-tinted seek feedback, soft rounded album artwork, and subtle native control ripples.",
+     "preRelease": true,
+     "versions": [
+      "com.sec.android.app.music@16.2.46.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

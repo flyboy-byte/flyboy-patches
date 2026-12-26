@@ -1,0 +1,34 @@
+{
+ "package": "com.zenthek.autozen",
+ "name": "AutoZen",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Stops AutoZen from sending its own usage analytics. All app events, screen views, and user properties flow through one tracker list; this empties it so nothing is reported.",
+     "default": true,
+     "versions": [
+      "com.zenthek.autozen@8.0.10"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks AutoZen's premium features (all tiers and lifetime), which also removes the ads since the ad manager only shows ads to non-premium users. Anything AutoZen verifies on its own servers is not affected.",
+     "default": true,
+     "versions": [
+      "com.zenthek.autozen@8.0.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

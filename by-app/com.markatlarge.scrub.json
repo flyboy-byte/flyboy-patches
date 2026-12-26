@@ -1,0 +1,54 @@
+{
+ "package": "com.markatlarge.scrub",
+ "name": "Punge",
+ "bundles": [
+  {
+   "repo": "hhawkinsau/hh-patches",
+   "url": "https://github.com/hhawkinsau/hh-patches",
+   "stars": 3,
+   "updated": "2026-08-19",
+   "author": "hhawkinsau",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hhawkinsau/hh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hhawkinsau/hh-patches",
+   "patches": [
+    {
+     "name": "Disable Play Store redirect for Punge",
+     "description": "Stops Punge from opening the Play Store on launch when the app was sideloaded or patched instead of installed from Play.",
+     "default": true,
+     "versions": [
+      "com.markatlarge.scrub@3.1.4",
+      "com.markatlarge.scrub@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable remote config for Punge",
+     "description": "Stops Firebase Remote Config fetches and Play Measurement so feature flags cannot be changed after install.",
+     "default": true,
+     "versions": [
+      "com.markatlarge.scrub@3.1.4",
+      "com.markatlarge.scrub@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads for Punge",
+     "description": "Stops AdMob banners and interstitials from loading or showing.",
+     "default": true,
+     "versions": [
+      "com.markatlarge.scrub@3.1.4",
+      "com.markatlarge.scrub@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Punge premium",
+     "description": "Unlocks Punge's paid feature gates by making RevenueCat report an active entitlement.",
+     "default": true,
+     "versions": [
+      "com.markatlarge.scrub@3.1.4",
+      "com.markatlarge.scrub@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

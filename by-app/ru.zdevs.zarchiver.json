@@ -1,0 +1,93 @@
+{
+ "package": "ru.zdevs.zarchiver",
+ "name": "ZArchiver",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Archive image thumbnails",
+     "description": "Enables the option to show image thumbnails inside archives.",
+     "default": true,
+     "versions": [
+      "ru.zdevs.zarchiver@1.0.10"
+     ]
+    },
+    {
+     "name": "Edit files in archives",
+     "description": "Saves changes to files in local ZIP, 7z, and TAR archives. Requires Android 6.0 or later.",
+     "default": true,
+     "versions": [
+      "ru.zdevs.zarchiver@1.0.10"
+     ]
+    },
+    {
+     "name": "Saved passwords",
+     "description": "Saves and reuses archive passwords. Requires Android 6.0 or later.",
+     "default": true,
+     "versions": [
+      "ru.zdevs.zarchiver@1.0.10"
+     ]
+    },
+    {
+     "name": "Unlock themes",
+     "description": "Enables six color themes in settings.",
+     "default": true,
+     "versions": [
+      "ru.zdevs.zarchiver@1.0.10"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "AMOLED theme Extended",
+     "description": "Makes the Black theme truly black on every screen (settings, about, editor, dialogs, menus, toolbar and status bar) and the default on a fresh install. A theme you already picked is kept.",
+     "default": true,
+     "versions": [
+      "ru.zdevs.zarchiver@1.0.10"
+     ]
+    },
+    {
+     "name": "Disable app backup",
+     "description": "Stops Android backups (to a computer or the cloud) from copying the app's settings off the device.",
+     "versions": [
+      "ru.zdevs.zarchiver@1.0.10"
+     ]
+    },
+    {
+     "name": "Unlock archive thumbnails",
+     "description": "Enables the option to show image thumbnails inside archives.",
+     "default": true,
+     "versions": [
+      "ru.zdevs.zarchiver@1.0.10"
+     ]
+    },
+    {
+     "name": "Unlock themes",
+     "description": "Enables the six built-in themes, including Black (AMOLED), and their accent colors. The free version keeps them locked.",
+     "default": true,
+     "versions": [
+      "ru.zdevs.zarchiver@1.0.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

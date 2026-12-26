@@ -1,0 +1,36 @@
+{
+ "package": "com.hardcodedjoy.iototoy",
+ "name": "IoToToy",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops the AppBrain SDK from starting, loading ads and reading the advertising ID. Disables ML Kit usage logging.",
+     "default": true,
+     "versions": [
+      "com.hardcodedjoy.iototoy@1.1.0",
+      "com.hardcodedjoy.iototoy@1.1.1"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium blocks, diagrams over 25 blocks and runs longer than 15 minutes. Removes ads.",
+     "default": true,
+     "versions": [
+      "com.hardcodedjoy.iototoy@1.1.0",
+      "com.hardcodedjoy.iototoy@1.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

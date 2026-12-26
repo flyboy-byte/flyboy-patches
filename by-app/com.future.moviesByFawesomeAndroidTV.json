@@ -1,0 +1,46 @@
+{
+ "package": "com.future.moviesByFawesomeAndroidTV",
+ "name": "Fawesome",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 40,
+   "updated": "2026-12-26",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Auto-skip (experimental)",
+     "description": "Presses the player's Skip Intro button when it appears. Experimental and not yet confirmed on a device.",
+     "category": "Playback",
+     "versions": [
+      "com.future.moviesByFawesomeAndroidTV@21.6"
+     ]
+    },
+    {
+     "name": "Respect rotation lock (experimental)",
+     "description": "Stops the player from flipping upside down when you turn the phone with auto-rotate off. Experimental and not yet confirmed on a device.",
+     "category": "Playback",
+     "versions": [
+      "com.bydeluxe.d3.android.program.starz@6.12.3",
+      "com.epix.epix.now@243.0.2026243000",
+      "com.dramafever.docclub@5.0.30.1",
+      "com.future.moviesByFawesomeAndroidTV@21.6"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Removes the video ads and promo videos before and during movies and shows.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.future.moviesByFawesomeAndroidTV@20.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

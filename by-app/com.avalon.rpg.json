@@ -1,0 +1,36 @@
+{
+ "package": "com.avalon.rpg",
+ "name": "Hero of Aethric",
+ "bundles": [
+  {
+   "repo": "HagiaHaya/morphe-patches",
+   "url": "https://github.com/HagiaHaya/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "HagiaHaya",
+   "description": "Patches for the Wykop.pl app, for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/HagiaHaya/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HagiaHaya/morphe-patches",
+   "patches": [
+    {
+     "name": "GigaAethric",
+     "description": "Adds Quick Hacks UI with teleport, automation, and gameplay mods.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.avalon.rpg@4.0.12"
+     ]
+    },
+    {
+     "name": "PairIP bypass",
+     "description": "Removes the PairIP protection so the modified APK starts without the Play Store.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.avalon.rpg@4.0.12"
+     ]
+    }
+   ]
+  }
+ ]
+}

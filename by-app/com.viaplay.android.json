@@ -1,0 +1,50 @@
+{
+ "package": "com.viaplay.android",
+ "name": "Viaplay",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Allow free rotation",
+     "description": "Lets the video player turn to portrait as well as landscape.",
+     "versions": [
+      "com.viaplay.android@26.50.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.viaplay.android@26.50.0"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Skips the ad breaks in on-demand videos.",
+     "default": true,
+     "versions": [
+      "com.viaplay.android@26.50.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Disables the prompt to rate the app.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.viaplay.android@26.50.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

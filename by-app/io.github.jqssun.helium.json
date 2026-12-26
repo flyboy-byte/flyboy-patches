@@ -1,0 +1,205 @@
+{
+ "package": "io.github.jqssun.helium",
+ "name": "Titanium Browser for Android",
+ "bundles": [
+  {
+   "repo": "dh6k/morphe-patches",
+   "url": "https://github.com/dh6k/morphe-patches",
+   "stars": 93,
+   "updated": "2026-12-18",
+   "author": "dh6k",
+   "description": "Open-source Morphe patch source for Android browsers (Brave, Quetta, Titanium): privacy, performance, and user-control patches. ~28k release downloads.",
+   "changelogUrl": "https://raw.githubusercontent.com/dh6k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dh6k/morphe-patches",
+   "patches": [
+    {
+     "name": "Force highest refresh rate",
+     "description": "Experimental version-unpinned patch: forces Chromium to pick the highest-refresh display mode by requesting Float.MAX_VALUE through WindowAndroid. Works on any panel (60/90/120/144/165Hz+) without knowing the max at patch time. May increase battery usage; ambiguous targets fail closed.",
+     "versions": [
+      "io.github.jqssun.helium@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep Titanium Extensions Child Processes Alive",
+     "description": "Experimental version-unpinned structural/data-flow patch: starts one main-process foreground service with persistent low-priority notification and forces STRONG binding plus IMPORTANT priority only for extension child processes (detected via --extension-process, matching upstream Titanium commit ff12f1c). Renderer and GPU children keep stock priority, so RAM and battery pressure stay closer to baseline. Tolerates routine signature, register, and helper-name changes; ambiguous targets fail closed. Mitigates LMK kills only. To hide the notification, use Android Settings > Apps > Titanium > Notifications (the keep-alive service stays active either way).",
+     "options": [
+      {
+       "key": "notificationTitle",
+       "title": "Notification title",
+       "description": "First line of the keep-alive notification. Blank falls back to default.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Titanium process protection active",
+       "values": null
+      },
+      {
+       "key": "notificationText",
+       "title": "Notification text",
+       "description": "Second line of the keep-alive notification. Blank falls back to default.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Reduces likelihood of extension runtime reclaim",
+       "values": null
+      }
+     ],
+     "versions": [
+      "io.github.jqssun.helium@any (experimental)"
+     ]
+    },
+    {
+     "name": "Titanium AMOLED theme",
+     "description": "Patch-time AMOLED dark theme (issue #47): rewrites Titanium dark chrome surfaces to pure black (or custom opaque hexes) in three tiers — window backgrounds #000000, Settings background #121212, raised surfaces #1A1A1A — matching the Ungoogled Chromium pure-black reference. Pins Material You dark roles to the AMOLED hexes by default; leaving that off keeps the wallpaper palette. Resource-only, no bytecode. Apply Dark theme in Titanium to see it. Does not change web content force-dark, does not reach ColorProvider / native .pak chrome, and adds no runtime color picker. Default off.",
+     "options": [
+      {
+       "key": "backgroundColor",
+       "title": "AMOLED background",
+       "description": "Opaque hex for window backgrounds and the rest of dark chrome. Use #000000 for pure black OLED. Example elevated near-black: #0a0a0a.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "settingsBackgroundColor",
+       "title": "Settings background",
+       "description": "Opaque hex for the Settings page background (Ungoogled containerHigh). #121212 matches the reference; use #000000 for flat black.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#121212",
+       "values": null
+      },
+      {
+       "key": "surfaceColor",
+       "title": "Surface / button color",
+       "description": "Opaque hex for raised surfaces — buttons, cards, sheets, menu panels and the Material You container ladder. #1A1A1A matches the Ungoogled reference (containerBright / containerHighest).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#1A1A1A",
+       "values": null
+      },
+      {
+       "key": "textColor",
+       "title": "Text color",
+       "description": "Opaque hex for text and icon ink (primary/secondary/muted). Chromium dark default: #e3e3e3.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#e3e3e3",
+       "values": null
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "Opaque hex for Chromium accent (toggles, links, highlights). Default: #8ab4f8. Status coral/orange is left alone.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#8ab4f8",
+       "values": null
+      },
+      {
+       "key": "pinMaterialYou",
+       "title": "Pin Material You dark roles to black",
+       "description": "Rewrite the Material You system-role files (values-v31/v34/v35) and the low-lStar selectors to the AMOLED hexes, so the wallpaper palette stops affecting the browser. Turning this off leaves those files untouched — closer to Ungoogled, which leaves dynamic accents alive — but role-driven surfaces will stay grey.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "io.github.jqssun.helium@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Custom branding",
+     "description": "Renames Titanium Browser to Chrome and gives it the Chrome launcher icon. Choose another name or Titanium's original icon.",
+     "default": true,
+     "options": [
+      {
+       "key": "customName",
+       "title": "App name",
+       "description": "Name shown in the launcher and Android app information. Leave empty to keep Titanium Browser.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Chrome",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Launcher icon applied when patching.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "chrome",
+       "values": {
+        "Original Titanium": "original",
+        "Chrome (default)": "chrome"
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "zimza1abim/kanye-morphe-patches",
+   "url": "https://github.com/zimza1abim/kanye-morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "zimza1abim",
+   "description": "Custom fonts and small fixes for Android browsers, note apps, OpenBot and Bitwarden, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/zimza1abim/kanye-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zimza1abim/kanye-morphe-patches",
+   "patches": [
+    {
+     "name": "Auto-hide toolbar with accessibility services",
+     "description": "Lets the address bar auto-hide while an accessibility service is on.",
+     "versions": [
+      "io.github.jqssun.helium@159.0.8154.58",
+      "io.github.jqssun.helium@159.0.8154.107",
+      "io.github.jqssun.helium@159.0.8154.112"
+     ]
+    },
+    {
+     "name": "Hide tab close undo snackbar",
+     "description": "Hides the Undo bar after closing a tab. Closed tabs stay in Recent tabs.",
+     "versions": [
+      "io.github.jqssun.helium@159.0.8154.58",
+      "io.github.jqssun.helium@159.0.8154.107",
+      "io.github.jqssun.helium@159.0.8154.112"
+     ]
+    },
+    {
+     "name": "Titanium custom webpage fonts",
+     "description": "Renders webpages in your chosen font. Icons and emoji keep theirs. Restart the browser after changing.",
+     "default": true,
+     "versions": [
+      "io.github.jqssun.helium@159.0.8154.58",
+      "io.github.jqssun.helium@159.0.8154.107",
+      "io.github.jqssun.helium@159.0.8154.112"
+     ]
+    },
+    {
+     "name": "Titanium font picker in settings",
+     "description": "Adds Settings > Appearance > Custom font. Use a font APK or a TTF, OTF or TTC file.",
+     "versions": [
+      "io.github.jqssun.helium@159.0.8154.58",
+      "io.github.jqssun.helium@159.0.8154.107",
+      "io.github.jqssun.helium@159.0.8154.112"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "package": "com.nekki.vector",
+ "name": "Vector",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 85,
+   "updated": "2026-12-26",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Enable cheats panel",
+     "description": "Enables the cheats/developer panel that ships inside the game (Settings → CHEATS or the backquote key): FULL toggle, heroes, trails, levels, skins and locations, plus run/VFX/payments/popups/debug sections.",
+     "default": true,
+     "versions": [
+      "com.nekki.vector@3.2.0"
+     ]
+    },
+    {
+     "name": "Extract native libs (emulator)",
+     "description": "Sets android:extractNativeLibs=true so the ARM-only build can run on x86_64 emulators/Waydroid with libhoudini. Not required on real ARM devices.",
+     "versions": [
+      "com.nekki.vector@3.2.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Disables interstitial and rewarded ad requests in assets/www/level.js. Rewarded-ad rewards (crate ad, ad hero, double coins) become unavailable as a consequence. The FULL edition patch already removes ads by itself.",
+     "default": true,
+     "versions": [
+      "com.nekki.vector@3.2.0"
+     ]
+    },
+    {
+     "name": "Unlock FULL edition",
+     "description": "Unlocks the FULL edition by enabling the client-side \"premiumBonus\" feature flag: FULL skins, trails and heroes, the FULL badge, 2x race/star coins, and ads disabled. No purchase or server check is involved.",
+     "default": true,
+     "versions": [
+      "com.nekki.vector@3.2.0"
+     ]
+    },
+    {
+     "name": "Unlock all heroes",
+     "description": "Marks every hero in the shipped roster as owned by setting window.VECTOR_ALL_HEROES before the game boots. Hero trails and skins are entitlements and need the FULL edition patch.",
+     "default": true,
+     "versions": [
+      "com.nekki.vector@3.2.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rahmanjimmy504-code/Vector-Morphe-Patches",
+   "url": "https://github.com/rahmanjimmy504-code/Vector-Morphe-Patches",
+   "stars": 1,
+   "updated": "2026-12-24",
+   "author": "rahmanjimmy504-code",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/rahmanjimmy504-code/Vector-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rahmanjimmy504-code/Vector-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Bot menu (legit autoplay)",
+     "description": "Adds a mod menu that lets the game's own planner bot play any level legitimately: real inputs only, aims for every cube/trick/coin, rides platforms and speed boosts, and (with rewind budget 0) never rolls back state after death.",
+     "default": true,
+     "versions": [
+      "com.nekki.vector@3.2.0",
+      "com.nekki.vector@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlimited coins & hero coins",
+     "description": "Makes both of Vector's currencies unlimited: the global coin wallet (character boxes, Starr cases) and every hero's hero-coin wallet (hero cases) start at 999,999,999 and are never deducted, so every price check passes. Drop tables, shard costs and everything else stay as shipped.",
+     "default": true,
+     "versions": [
+      "com.nekki.vector@3.2.0",
+      "com.nekki.vector@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock all heroes, trails, themes & colours",
+     "description": "Unlocks everything cosmetic: the full-version heroes Shadow and Miki, every hero owned and selectable, all trail/VFX colours for every hero shown and equippable, and every location theme wearable from the start. Prices and drop tables stay as shipped; only the locks are removed.",
+     "default": true,
+     "versions": [
+      "com.nekki.vector@3.2.0",
+      "com.nekki.vector@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock developer mode (secret cheats)",
+     "description": "Unlocks Vector's hidden developer mode: the secret cheat panel (Settings → CHEATS, `~` key, or the bot menu's developer-mode button) with 40+ dev toggles, the window.scene debug object, ?bot/?try/?edit URL flags, Editor Developer Mode (on by default) and the other dev-only paths gated behind the cheat gate. Everything stays local to the device.",
+     "default": true,
+     "versions": [
+      "com.nekki.vector@3.2.0",
+      "com.nekki.vector@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

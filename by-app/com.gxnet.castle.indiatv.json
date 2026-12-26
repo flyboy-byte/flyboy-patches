@@ -1,0 +1,54 @@
+{
+ "package": "com.gxnet.castle.indiatv",
+ "name": "Castle for TV",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable update prompt",
+     "description": "Disables the new version dialog.",
+     "default": true,
+     "versions": [
+      "com.gxnet.castle.indiatv@1.1.5",
+      "com.gxnet.castle.indiatv@1.1.6"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the pre-roll and mid-roll ads from playback.",
+     "default": true,
+     "versions": [
+      "com.gxnet.castle.indiatv@1.1.5",
+      "com.gxnet.castle.indiatv@1.1.6"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Removes the modified app warning that stops video playback.",
+     "default": true,
+     "versions": [
+      "com.gxnet.castle.indiatv@1.1.5",
+      "com.gxnet.castle.indiatv@1.1.6"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks member-only titles and shows the account as Premium. Requires a signed-in account.",
+     "default": true,
+     "versions": [
+      "com.gxnet.castle.indiatv@1.1.5",
+      "com.gxnet.castle.indiatv@1.1.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "package": "nl.weerplaza.app",
+ "name": "Weerplaza",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Disables app/Firebase analytics, Crashlytics, Performance, Sessions, PPID, advertising identifiers, video statistics, Didomi metrics/API events, optional RevenueCat telemetry and known WebView trackers, retaining weather, purchases and push.",
+     "default": true,
+     "versions": [
+      "nl.weerplaza.app@3.13.1"
+     ]
+    },
+    {
+     "name": "Fix Google Maps",
+     "description": "Supplies the authorized community Google Maps key after re-signing, leaving Firebase configuration unchanged.",
+     "default": true,
+     "versions": [
+      "nl.weerplaza.app@3.13.1"
+     ]
+    },
+    {
+     "name": "Hide Premium banner",
+     "description": "Hides subscription menus, settings promotions, automatic paywalls, declined-consent upsells and locked-hourly subscription notices. Paid hourly data remains unchanged for subscribers.",
+     "default": true,
+     "versions": [
+      "nl.weerplaza.app@3.13.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Disables native, Compose, WebView and bottom-navigation banners, Google/OpenWrap loading, ad targeting and video ads while preserving weather completion and paid feature state.",
+     "default": true,
+     "versions": [
+      "nl.weerplaza.app@3.13.1"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Skips automatic consent through the existing ConsentNotRequired completion after disabling ads and tracking. Records no consent choice and retains manual privacy settings.",
+     "default": true,
+     "versions": [
+      "nl.weerplaza.app@3.13.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "package": "com.pluralsight",
+ "name": "Pluralsight",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables Pluralsight's PairIP / Play licence verification (including its custom-trial re-check) so the app runs after Morphe re-signs it. Launch gate only — subscriptions and course access are validated by Pluralsight's servers.",
+     "default": true,
+     "versions": [
+      "com.pluralsight@2026.11.05"
+     ]
+    },
+    {
+     "name": "Disable tracker components",
+     "description": "Disables Heap's two auto-init ContentProviders (behavioural session recording) and sets the Firebase analytics collection opt-outs. FCM push and remote config are kept.",
+     "default": true,
+     "versions": [
+      "com.pluralsight@2026.11.05"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "No-ops Pluralsight's own Firebase Analytics event sink (pa1.a), so no usage event and no analytics user-id is sent. SDK components are disabled by 'Disable tracker components'. Mux video analytics is deliberately left alone (see the docs): it is reachable only through suspend wrappers.",
+     "default": true,
+     "versions": [
+      "com.pluralsight@2026.11.05"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a native-themed Morphe settings menu opened from the launcher icon long-press shortcut and a bottom-right Morphe 'M' FAB on the app's settings screen.",
+     "default": true,
+     "category": "Settings",
+     "versions": [
+      "com.pluralsight@2026.11.05"
+     ]
+    }
+   ]
+  }
+ ]
+}

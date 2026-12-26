@@ -1,0 +1,123 @@
+{
+ "package": "io.github.artcraftandroid.pdfcraft",
+ "name": "PdfCraft",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Change app name",
+     "description": "Renames PdfCraft on the home screen.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Shown on the home screen and in App info.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "PDF Reader",
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Custom icon",
+     "description": "Replaces the launcher icon with a PDF icon or your own image.",
+     "options": [
+      {
+       "key": "design",
+       "title": "Icon",
+       "description": "Built-in icon to use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "red",
+       "values": {
+        "Red PDF": "red",
+        "Blue PDF": "blue",
+        "Dark page": "dark"
+       }
+      },
+      {
+       "key": "image",
+       "title": "Your own image",
+       "description": "Path to a square PNG, JPG or WebP. Used instead of the icon above.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "background",
+       "title": "Background",
+       "description": "Colour behind your own image.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#FFFFFF",
+       "values": null
+      },
+      {
+       "key": "fill",
+       "title": "Fill the whole icon",
+       "description": "Your own image covers the icon edge to edge instead of sitting inside it.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Custom branding",
+     "description": "Renames PdfCraft to Adobe Acrobat and gives it the Adobe Acrobat launcher icon. Choose another name, the classic Acrobat icon or PdfCraft's original icon.",
+     "default": true,
+     "options": [
+      {
+       "key": "customName",
+       "title": "App name",
+       "description": "Name shown in the launcher and Android app information. Leave empty to keep PdfCraft.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Adobe Acrobat",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Launcher icon applied when patching.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "acrobat",
+       "values": {
+        "Original PdfCraft": "original",
+        "Adobe Acrobat (default)": "acrobat",
+        "Adobe Acrobat classic": "acrobat_classic"
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

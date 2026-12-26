@@ -1,0 +1,74 @@
+{
+ "package": "com.teejay.trebedit",
+ "name": "TrebEdit",
+ "bundles": [
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 91,
+   "updated": "2026-12-24",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Unlock Premium Features",
+     "description": "Unlocks TrebEdit premium by forcing the premium check to return true. ",
+     "default": true,
+     "versions": [
+      "com.teejay.trebedit@3.6.7"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shuhaibnc/morphe-patches",
+   "url": "https://github.com/shuhaibnc/morphe-patches",
+   "stars": 25,
+   "updated": "2026-12-05",
+   "author": "shuhaibnc",
+   "description": "🐈‍⬛ Patches for niche apps",
+   "changelogUrl": "https://raw.githubusercontent.com/shuhaibnc/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=shuhaibnc/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium Features",
+     "description": "Unlocks lifetime access to TrebEdit Premium.",
+     "default": true,
+     "versions": [
+      "com.teejay.trebedit@3.5.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Remove telemetry",
+     "description": "Stops the app sending usage reports: Firebase analytics events are dropped and the background upload services are turned off. Editing, browsing and all other features still work.",
+     "default": true,
+     "versions": [
+      "com.teejay.trebedit@3.6.9"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks the Pro features, including the premium editor themes and code suggestions, and the menu shows the subscription as active. No account or purchase is created; everything the features need is already in the app.",
+     "default": true,
+     "versions": [
+      "com.teejay.trebedit@3.6.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

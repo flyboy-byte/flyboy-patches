@@ -1,0 +1,28 @@
+{
+ "package": "net.cozic.joplin",
+ "name": "Joplin",
+ "bundles": [
+  {
+   "repo": "zimza1abim/kanye-morphe-patches",
+   "url": "https://github.com/zimza1abim/kanye-morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "zimza1abim",
+   "description": "Custom fonts and small fixes for Android browsers, note apps, OpenBot and Bitwarden, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/zimza1abim/kanye-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zimza1abim/kanye-morphe-patches",
+   "patches": [
+    {
+     "name": "Joplin zero-flash custom font",
+     "description": "Flash-free custom font for all Joplin text, plus the Blush Pink theme.",
+     "default": true,
+     "versions": [
+      "net.cozic.joplin@3.7.11",
+      "net.cozic.joplin@3.7.12",
+      "net.cozic.joplin@3.7.15"
+     ]
+    }
+   ]
+  }
+ ]
+}

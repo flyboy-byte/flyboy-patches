@@ -1,0 +1,34 @@
+{
+ "package": "com.eakteam.networkmanager.pro",
+ "name": "Network Manager",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes ads and the ad consent form.",
+     "default": true,
+     "versions": [
+      "com.eakteam.networkmanager.pro@32.0.1-PRO"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium tools such as Network Change Tracer, Bonjour scanner and backup. Tools the app downloads from Play, such as Nmap and the VPN clients, can't download on a standard install.",
+     "default": true,
+     "versions": [
+      "com.eakteam.networkmanager.pro@32.0.1-PRO"
+     ]
+    }
+   ]
+  }
+ ]
+}

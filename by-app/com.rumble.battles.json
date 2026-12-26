@@ -1,0 +1,549 @@
+{
+ "package": "com.rumble.battles",
+ "name": "Rumble",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Turns on Rumble Premium without a subscription: removes the ad-supported playback, drops the premium upsell, and unlocks the premium-only videos. The premium flag is read from your account profile when you sign in, so it takes effect on a logged-in Rumble account.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.14.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "jordanwoodson/lurk-morphe-patches",
+   "url": "https://github.com/jordanwoodson/lurk-morphe-patches",
+   "stars": 66,
+   "updated": "2026-12-23",
+   "author": "jordanwoodson",
+   "description": "Privacy patches for Twitch, Kick and Rumble on Android, for Morphe: ad-free streams, no tracking, 7TV/BetterTTV/FrankerFaceZ emotes, background audio, sleep timer and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/jordanwoodson/lurk-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jordanwoodson/lurk-morphe-patches",
+   "patches": [
+    {
+     "name": "App font",
+     "description": "Changes the font and the emojis of the whole app, also to font files of your own.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Audio interruptions",
+     "description": "Sets when other apps can pause playback. Phone calls still pause it.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Background audio",
+     "description": "Makes audio-only playback the default when you leave Rumble.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "Makes cards, search fields and the bottom bar black or near-black in dark mode.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Black video bars",
+     "description": "Makes the space around a video black instead of dark blue.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Block ads",
+     "description": "Blocks video and feed ads, filters boosted videos and stops ad impression and click reports.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Block update prompts",
+     "description": "Hides optional and required app update prompts.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Chat filters",
+     "description": "Highlights mentions and words you choose. Hides messages by word or sender.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Chat timestamps",
+     "description": "Shows when each chat message was sent.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Clean share links",
+     "description": "Removes everything after the question mark in shared Rumble links.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Choose a package name when patching to install a second copy with separate settings and sign-in.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name for the clone. Each install needs its own.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.rumble.battles.lurk",
+       "values": {
+        "Rumble (Lurk)": "com.rumble.battles.lurk"
+       }
+      }
+     ],
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Default playback speed",
+     "description": "Sets the speed videos start at until you choose another in the player.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Default video quality",
+     "description": "Starts videos at your preferred quality or the closest available. Live streams and mobile data have separate settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "quality",
+       "title": "Quality",
+       "description": "Starting video height in pixels. Use 0 for Rumble's default.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "0",
+       "values": {
+        "Rumble's default": "0",
+        "2160p": "2160",
+        "1440p": "1440",
+        "1080p": "1080",
+        "720p": "720",
+        "480p": "480",
+        "360p": "360",
+        "240p": "240"
+       }
+      },
+      {
+       "key": "live",
+       "title": "Live streams too",
+       "description": "Use the selected quality for live streams.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "mobileQuality",
+       "title": "On mobile data",
+       "description": "Maximum starting height on metered networks. Use 0 to match Wi-Fi.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "0",
+       "values": {
+        "Same as on Wi-Fi": "0",
+        "2160p": "2160",
+        "1440p": "1440",
+        "1080p": "1080",
+        "720p": "720",
+        "480p": "480",
+        "360p": "360",
+        "240p": "240"
+       }
+      }
+     ],
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Blocks Rumble's click, search and playback reports. Watch history may stop updating unless you allow watch progress.",
+     "default": true,
+     "options": [
+      {
+       "key": "keepWatchProgress",
+       "title": "Keep watch progress",
+       "description": "Sends video progress with your user, advertising and AppsFlyer IDs for watch history and view counts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Disable autoplay",
+     "description": "Turns off automatic next-video playback and muted feed previews by default.",
+     "default": true,
+     "options": [
+      {
+       "key": "nextVideo",
+       "title": "Next video",
+       "description": "Stops the next video from starting automatically.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "feedPreviews",
+       "title": "Feed previews",
+       "description": "Turns off muted previews in feeds and on Home.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Disable tracking SDKs",
+     "description": "Disables Firebase analytics and performance reporting and restricts Facebook tracking when patching.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Don't save searches",
+     "description": "Stops saving searches on this device and hides earlier searches.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Fill screen",
+     "description": "Zooms video to fill the screen in landscape, cropping the edges.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Force landscape",
+     "description": "Opens streams and videos in landscape full screen on a phone.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Guest chat",
+     "description": "Opens read-only guest chat while you stay signed in.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hide Create tab",
+     "description": "Removes the camera and upload button from the bottom bar.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hide Home sections",
+     "description": "Hides categories, creators, playlists or Home sections you name.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hide Join and Shop buttons",
+     "description": "Hides the Join and Shop buttons on channels and videos.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hide Premium upsells",
+     "description": "Hides Premium offers on videos, feeds, the account screen and in chat.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hide Shorts",
+     "description": "Hides Shorts in navigation, feeds, channels and search. Shared Shorts links still open.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hide chat clutter",
+     "description": "Hides selected pins, raids, gifts, sponsor messages and badges, or the whole live chat.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hide comments and related videos",
+     "description": "Hides comments, related videos or both on video pages.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hide cookie notice",
+     "description": "Hides the consent prompt and keeps consent-based trackers off, even after earlier consent.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hide premium-only videos",
+     "description": "Filters out Premium videos you cannot watch from Home, search, categories and related videos.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hide streams",
+     "description": "Leaves streams and videos out of lists by channel, category or words in the title. Off until you turn it on.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hide tipping and Rants",
+     "description": "Hides tipping buttons, paid chat controls and Rumble Wallet payments.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Hold for 2x speed",
+     "description": "Plays a video at twice the speed while a finger is held on it.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Keep screen on while paused",
+     "description": "Keeps the screen awake while a video is paused.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Local Premium features",
+     "description": "Skips ads and Premium offers after sign-in. Premium-only videos still require a subscription.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Lurk icon",
+     "description": "Adds the Lurk launcher icon. Choose Lurk or the original icon in settings.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "My Feed list view",
+     "description": "Can show My Feed as a list of small thumbnails with the titles beside them.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Player gestures",
+     "description": "Swipe up or down in landscape to adjust brightness on the left and volume on the right.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Refresh stream",
+     "description": "Tap the error screen to retry a failed stream or resume a video at the same spot.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Remember playback speed",
+     "description": "Keeps your last playback speed across videos and app restarts.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Remote control",
+     "description": "Controls playback with a TV remote, gamepad or keyboard.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Remove tracking permissions",
+     "description": "Removes advertising ID, ad measurement, install referrer and phone state permissions when patching.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Rename app",
+     "description": "Sets the name shown in the launcher and Android settings when you patch the app.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name to show.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Rumble Lurk",
+       "values": {
+        "Rumble Lurk": "Rumble Lurk",
+        "Lurk": "Lurk"
+       }
+      }
+     ],
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Resume videos when signed out",
+     "description": "Resumes videos from the position saved on this device while signed out.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Show deleted messages",
+     "description": "Keeps the text of removed or muted messages visible in live chat.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Show exact counts",
+     "description": "Shows full view, like, comment, follower and live viewer counts.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Show video stats",
+     "description": "Shows bitrate, buffering, dropped frames, resolution and live delay over the video.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Skip interval",
+     "description": "Sets how many seconds the rewind and forward buttons skip.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Sleep timer",
+     "description": "Pauses playback after a set time, counted from when playback starts or resumes.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Startup tab",
+     "description": "Opens Rumble on Home or My Feed.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Tabletop mode",
+     "description": "Keeps the player above the fold and chat below it on a half-open foldable.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    },
+    {
+     "name": "Video info while paused",
+     "description": "Shows the title, channel and progress when you pause with a TV remote or a mouse.",
+     "default": true,
+     "versions": [
+      "com.rumble.battles@3.26.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

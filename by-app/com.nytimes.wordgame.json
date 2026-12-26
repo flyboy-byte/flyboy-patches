@@ -1,0 +1,50 @@
+{
+ "package": "com.nytimes.wordgame",
+ "name": "Crossplay - NYT Games",
+ "bundles": [
+  {
+   "repo": "Dan1elTheMan1el/Morphe-Patches",
+   "url": "https://github.com/Dan1elTheMan1el/Morphe-Patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "Dan1elTheMan1el",
+   "description": "Pokémon GO related and other patches for apps I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/Dan1elTheMan1el/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Dan1elTheMan1el/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Fix Firebase init crash",
+     "description": "Initializes the default FirebaseApp at the start of Application.onCreate so the app doesn't crash on launch with \"Default FirebaseApp is not initialized\" once PairIP is bypassed. Idempotent — safe whether or not Firebase's own init provider ran.",
+     "default": true,
+     "versions": [
+      "com.nytimes.wordgame@2.39.0"
+     ]
+    },
+    {
+     "name": "Material You Dark Theme",
+     "description": "Recolors Crossplay dark and tinted to your wallpaper's Material You palette, by remapping every Compose color at the two Color() builders the whole app constructs colors through, and forces white status-bar icons to match. Requires Android 12+ for dynamic colors.",
+     "default": true,
+     "versions": [
+      "com.nytimes.wordgame@2.39.0"
+     ]
+    },
+    {
+     "name": "No Ads",
+     "description": "Disables the between-puzzle interstitial ads by forcing NYT's interstitial ad manager to report no ad available. The app's own built-in \"no ad\" path then runs, so no ad dialog is ever shown.",
+     "default": true,
+     "versions": [
+      "com.nytimes.wordgame@2.39.0"
+     ]
+    },
+    {
+     "name": "PairIP bypass",
+     "description": "Neutralizes PairIP's Play-licensing check (the com.pairip.licensecheck family). checkLicense() becomes a no-op, so the app never binds to the licensing service and never shows the paywall/error screen or force-closes — required to run a modded build, and on microG/de-Googled devices where the stock check always fails. This build of Crossplay has no native PairIP VM, so nothing else needs touching.",
+     "default": true,
+     "versions": [
+      "com.nytimes.wordgame@2.39.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

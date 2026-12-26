@@ -1,0 +1,92 @@
+{
+ "package": "jp.nicovideo.nicobox",
+ "name": "VocaColle",
+ "bundles": [
+  {
+   "repo": "ilikeadofai/vocacolle-morphe-patches",
+   "url": "https://github.com/ilikeadofai/vocacolle-morphe-patches",
+   "stars": 10,
+   "updated": "2026-08-10",
+   "author": "ilikeadofai",
+   "description": "Korean translation patches for VocaColle, built for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/ilikeadofai/vocacolle-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ilikeadofai/vocacolle-morphe-patches",
+   "patches": [
+    {
+     "name": "Customize VocaColle branding",
+     "description": "Optionally changes the launcher name and icon while preserving the original Japanese branding by default.",
+     "options": [
+      {
+       "key": "vocacolleAppName",
+       "title": "App name",
+       "description": "Launcher name. Keep ボカコレ to preserve the original Japanese name.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "ボカコレ",
+       "values": null
+      },
+      {
+       "key": "vocacolleAppIconPath",
+       "title": "App icon PNG path",
+       "description": "Path to a square PNG. Leave empty to preserve the original icon.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "jp.nicovideo.nicobox@7.40.0"
+     ]
+    },
+    {
+     "name": "English UI",
+     "description": "Adds complete English static, hardcoded, and server-provided UI localization.",
+     "default": true,
+     "versions": [
+      "jp.nicovideo.nicobox@7.40.0"
+     ]
+    },
+    {
+     "name": "Korean UI",
+     "description": "Adds complete Korean static, hardcoded, and server-provided UI localization.",
+     "default": true,
+     "versions": [
+      "jp.nicovideo.nicobox@7.40.0"
+     ]
+    },
+    {
+     "name": "VocaColle Morphe settings",
+     "description": "Adds display-language, cache, diagnostic, and patch-version controls to native Morphe settings.",
+     "default": true,
+     "versions": [
+      "jp.nicovideo.nicobox@7.40.0"
+     ]
+    },
+    {
+     "name": "VocaColle compatibility probe",
+     "description": "Verifies that VocaColle 7.40.0 can be decoded, rebuilt, and signed without changing app behavior.",
+     "versions": [
+      "jp.nicovideo.nicobox@7.40.0"
+     ]
+    },
+    {
+     "name": "VocaColle ad control",
+     "description": "Adds opt-in controls for VocaColle advertising surfaces.",
+     "preRelease": true,
+     "versions": [
+      "jp.nicovideo.nicobox@7.40.0"
+     ]
+    },
+    {
+     "name": "VocaDB player titles",
+     "description": "Adds opt-in exact VocaDB title metadata to the full player.",
+     "preRelease": true,
+     "versions": [
+      "jp.nicovideo.nicobox@7.40.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

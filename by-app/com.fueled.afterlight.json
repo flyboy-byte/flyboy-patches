@@ -1,0 +1,47 @@
+{
+ "package": "com.fueled.afterlight",
+ "name": "Afterlight",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through MicroG instead of Google Play Services. Google Drive backup and restore of Fusions work only with this patch. Requires MicroG 7, or MicroG 8 if selected in the options.",
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "7",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "com.fueled.afterlight@1.8"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Pro presets, filters, effects, frames, light leaks and texture overlays.",
+     "default": true,
+     "versions": [
+      "com.fueled.afterlight@1.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

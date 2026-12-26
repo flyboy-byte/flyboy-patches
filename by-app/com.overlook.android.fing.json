@@ -1,0 +1,82 @@
+{
+ "package": "com.overlook.android.fing",
+ "name": "Fing",
+ "bundles": [
+  {
+   "repo": "Paresh-Maheshwari/paresh-patches",
+   "url": "https://gitlab.com/Paresh-Maheshwari/paresh-patches",
+   "stars": 76,
+   "updated": "2026-11-01",
+   "author": "Paresh-Maheshwari",
+   "description": "Morphe patches",
+   "changelogUrl": "https://gitlab.com/Paresh-Maheshwari/paresh-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=Paresh-Maheshwari/paresh-patches",
+   "patches": [
+    {
+     "name": "Fing Premium",
+     "description": "Unlocks premium network tools and features.",
+     "default": true,
+     "versions": [
+      "com.overlook.android.fing@12.12.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pigfoot/morphe-patches",
+   "url": "https://github.com/pigfoot/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-04",
+   "author": "pigfoot",
+   "description": "App-scoped Morphe patches built with the official Gradle template",
+   "changelogUrl": "https://raw.githubusercontent.com/pigfoot/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pigfoot/morphe-patches",
+   "patches": [
+    {
+     "name": "Fing local premium features",
+     "description": "Change qualified local tier, feature-entry and purchase-status gates while preserving service readiness. Does not create purchases, account entitlements, cloud grants or server authorization. Device functionality still requires verification.",
+     "default": true,
+     "versions": [
+      "com.overlook.android.fing@12.13.5"
+     ]
+    },
+    {
+     "name": "Fing reduce telemetry",
+     "description": "Disable qualified Google Analytics and automatic Crashlytics collection, opt out of ad identifiers/app-event collection and remove reviewed analytics components. Preserve push, login, Billing and network discovery. Show Crash reporting off and disable its switch while selected. Not a zero-telemetry guarantee.",
+     "default": true,
+     "versions": [
+      "com.overlook.android.fing@12.13.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "NotknownnA/KnownnPatches",
+   "url": "https://github.com/NotknownnA/KnownnPatches",
+   "stars": 3,
+   "updated": "2026-12-25",
+   "author": "NotknownnA",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/NotknownnA/KnownnPatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=NotknownnA/KnownnPatches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, Crashlytics collection and user profiling.",
+     "default": true,
+     "versions": [
+      "com.overlook.android.fing@12.13.7"
+     ]
+    },
+    {
+     "name": "Enable premium",
+     "description": "Unlocks premium tools and removes the scan limit.",
+     "default": true,
+     "versions": [
+      "com.overlook.android.fing@12.13.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

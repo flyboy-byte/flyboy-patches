@@ -1,0 +1,38 @@
+{
+ "package": "com.pixelcrater.Diaro",
+ "name": "Diaro",
+ "bundles": [
+  {
+   "repo": "sofianeO1/euthopiar-patches",
+   "url": "https://github.com/sofianeO1/euthopiar-patches",
+   "stars": 2,
+   "updated": "2026-12-20",
+   "author": "sofianeO1",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sofianeO1/euthopiar-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sofianeO1/euthopiar-patches",
+   "patches": [
+    {
+     "name": "Material You colors",
+     "description": "Diaro usa i colori del tuo sfondo (Material You, Android 12+) per l'interfaccia e l'accento, al posto di quelli scelti nelle impostazioni. Funziona anche con l'installazione montata (root).",
+     "default": true,
+     "options": [
+      {
+       "key": "tintBackgrounds",
+       "title": "Colora anche sfondi e testi",
+       "description": "Anche bianco, nero e grigi prendono la tinta del tuo tema (come per WhatsApp). Spegnilo per cambiare solo i colori dell'interfaccia.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.pixelcrater.Diaro@4.30.1",
+      "com.pixelcrater.Diaro@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

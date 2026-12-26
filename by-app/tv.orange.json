@@ -1,0 +1,140 @@
+{
+ "package": "tv.orange",
+ "name": "PurpleTV",
+ "bundles": [
+  {
+   "repo": "Troupster/Twitchster",
+   "url": "https://github.com/Troupster/Twitchster",
+   "stars": 1,
+   "updated": "2026-12-22",
+   "author": "Troupster",
+   "description": "Small quality-of-life patches for the Twitch Android app, for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/Troupster/Twitchster/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Troupster/Twitchster",
+   "patches": [
+    {
+     "name": "Black fullscreen side bars",
+     "description": "Paints the strip beside the landscape player (next to the camera cutout) black instead of gray.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Following tab in columns",
+     "description": "In landscape, PurpleTV's Following tab shows live channels in columns and no Stories row, and a menu button replaces the top and bottom bars.",
+     "default": true,
+     "versions": [
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide chat mode popup",
+     "description": "Hides the \"Changed to ... / Next Mode\" popup shown when the landscape chat mode changes.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide content warnings",
+     "description": "Hides the \"intended for certain audiences\" label over the player and passes the warning screen shown before such a stream. Twitch's age verification is not affected.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Home screen in landscape",
+     "description": "Lets the home screen (browsing, following, mini player) turn to landscape with the system's auto-rotate instead of being locked to portrait.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep top edge swipes for the system",
+     "description": "In landscape, swiping down from the top edge to open the notifications no longer also changes the volume or brightness when a swipe gesture patch is in use.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Separate quality for Wi-Fi and mobile data",
+     "description": "The stream quality you pick is remembered separately on Wi-Fi and on mobile data. When a stream does not have it, the highest quality below it is used instead of Auto.",
+     "default": true,
+     "versions": [
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Use full width in landscape",
+     "description": "Lets the landscape player and chat use the empty strip beside the camera cutout, so no space is wasted. The camera then sits over the edge of the picture. Android 11 and newer.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Volume and brightness swipes",
+     "description": "In landscape, drag up or down on the left third of the player for brightness and the right third for volume, as in ViolaTV. Leave it off where ViolaTV's swipes are already on.",
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

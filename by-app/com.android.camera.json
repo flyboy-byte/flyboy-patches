@@ -1,0 +1,42 @@
+{
+ "package": "com.android.camera",
+ "name": "Xiaomi Camera",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Stops the app from sending usage data to Xiaomi.",
+     "default": true,
+     "versions": [
+      "com.android.camera@6.7.000500.0"
+     ]
+    },
+    {
+     "name": "Run on any phone",
+     "description": "Lets the Xiaomi camera app run on phones that are not made by Xiaomi.",
+     "default": true,
+     "versions": [
+      "com.android.camera@6.7.000500.0"
+     ]
+    },
+    {
+     "name": "Unlock hidden features",
+     "description": "Turns on the advanced settings page and extra camera options that are hidden by default.",
+     "default": true,
+     "versions": [
+      "com.android.camera@6.7.000500.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

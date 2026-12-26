@@ -1,0 +1,54 @@
+{
+ "package": "com.onyx.galaxy.global.note",
+ "name": "StarNote",
+ "bundles": [
+  {
+   "repo": "AmpleReVanced/revanced-patches",
+   "url": "https://github.com/AmpleReVanced/revanced-patches",
+   "stars": 211,
+   "updated": "2026-12-11",
+   "author": "naijun0403",
+   "description": "Morphe patches for DCinside and other Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/AmpleReVanced/revanced-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AmpleReVanced/revanced-patches",
+   "patches": [
+    {
+     "name": "Bypass login",
+     "description": "Skips the mandatory account sign-in on launch and opens the app directly.",
+     "default": true,
+     "versions": [
+      "com.onyx.galaxy.global.note@1.5.4.1 (experimental)",
+      "com.onyx.galaxy.global.note@1.5.3 (experimental)"
+     ]
+    },
+    {
+     "name": "Enable local handwriting search",
+     "description": "Uses the on-device ML engine to index and search handwriting.",
+     "default": true,
+     "versions": [
+      "com.onyx.galaxy.global.note@1.5.4.1 (experimental)",
+      "com.onyx.galaxy.global.note@1.5.3 (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Premium features",
+     "description": "Enables local premium features and raises the local note creation quota.",
+     "default": true,
+     "versions": [
+      "com.onyx.galaxy.global.note@1.5.4.1 (experimental)",
+      "com.onyx.galaxy.global.note@1.5.3 (experimental)"
+     ]
+    },
+    {
+     "name": "Use local ML for Smart HWR",
+     "description": "Uses the on-device ML engine instead of SuNia for Smart HWR.",
+     "default": true,
+     "versions": [
+      "com.onyx.galaxy.global.note@1.5.4.1 (experimental)",
+      "com.onyx.galaxy.global.note@1.5.3 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

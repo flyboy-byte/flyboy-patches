@@ -1,0 +1,94 @@
+{
+ "package": "com.oakever.meowdoku",
+ "name": "Meowdoku",
+ "bundles": [
+  {
+   "repo": "TheDefaultState/meowdoku-patches",
+   "url": "https://github.com/TheDefaultState/meowdoku-patches",
+   "stars": 2,
+   "updated": "2026-10-31",
+   "author": "TheDefaultState",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/TheDefaultState/meowdoku-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TheDefaultState/meowdoku-patches",
+   "patches": [
+    {
+     "name": "Block banner and native ads",
+     "description": "Skips banner and native ads entirely and collapses their space in the UI.",
+     "default": true,
+     "options": [
+      {
+       "key": "Block banner and native ads",
+       "title": null,
+       "description": "Stop loading inline ads and hide their containers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.oakever.meowdoku@1.22.1"
+     ]
+    },
+    {
+     "name": "Block interstitial and app-open ads",
+     "description": "Skips the full-screen ads between levels and the ones shown when the app opens.",
+     "default": true,
+     "options": [
+      {
+       "key": "Block interstitial ads",
+       "title": null,
+       "description": "Skip the ad between levels and continue right away.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.oakever.meowdoku@1.22.1"
+     ]
+    },
+    {
+     "name": "Block rewarded ads",
+     "description": "Blocks rewarded ads, keeps the button visible without a loaded ad and grants the reward instantly.",
+     "default": true,
+     "options": [
+      {
+       "key": "Block rewarded ads",
+       "title": null,
+       "description": "Skip the ad, keep the button visible and grant the reward right away.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.oakever.meowdoku@1.22.1"
+     ]
+    },
+    {
+     "name": "Block telemetry",
+     "description": "Stops AppsFlyer, Firebase Analytics and Facebook App Events from being started or sent anything.",
+     "default": true,
+     "options": [
+      {
+       "key": "Block telemetry",
+       "title": null,
+       "description": "Keep the analytics SDKs from starting and drop every queued event.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.oakever.meowdoku@1.22.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

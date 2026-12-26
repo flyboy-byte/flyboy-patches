@@ -1,0 +1,125 @@
+{
+ "package": "mobi.ifunny",
+ "name": "iFunny",
+ "bundles": [
+  {
+   "repo": "EagerGoose32/jaybyte-morphe-patches",
+   "url": "https://github.com/EagerGoose32/jaybyte-morphe-patches",
+   "stars": 3,
+   "updated": "2026-11-19",
+   "author": "EagerGoose32",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/EagerGoose32/jaybyte-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=EagerGoose32/jaybyte-morphe-patches",
+   "patches": [
+    {
+     "name": "Block ads",
+     "description": "Stops all bundled ad SDKs from initialising or loading ads (AppLovin MAX, AdMob, Meta, Prebid, BidMachine, Smaato, InMobi, Fyber, Unity, Pangle, BIGO, Vungle, Moloco, Amazon, Nimbus) and removes the empty banner space. Premium is not unlocked.",
+     "default": true,
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    },
+    {
+     "name": "Block cleartext traffic",
+     "description": "Disallows unencrypted HTTP connections app-wide (the stock app allows them everywhere).",
+     "default": true,
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    },
+    {
+     "name": "Block identity trackers",
+     "description": "Disables LiveRamp ATS (hashed-email identity graph) and the HUMAN/WhiteOps device-fingerprinting SDK.",
+     "default": true,
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    },
+    {
+     "name": "Bypass VPN detection",
+     "description": "Always reports that no VPN is active to the ad SDK that checks for one.",
+     "default": true,
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Disables AppsFlyer, Yandex AppMetrica, Firebase Analytics, iFunny's own event uploads and the upload of ad/attribution IDs to iFunny's servers.",
+     "default": true,
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    },
+    {
+     "name": "Disable crash reporters",
+     "description": "Disables Firebase Crashlytics and Firebase Sessions telemetry.",
+     "default": true,
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    },
+    {
+     "name": "Disable location",
+     "description": "Removes the location permissions and stops iFunny's background location upload. The in-app map will no longer work.",
+     "default": true,
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    },
+    {
+     "name": "Hide Premium upsells",
+     "description": "Hides the \"Hide ads\" tab and badge, the Boost post button and the Premium / Trial / limited-time-offer entries in the toolbar and side menu. Does not unlock Premium.",
+     "default": true,
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    },
+    {
+     "name": "Hide promo cards",
+     "description": "Removes Premium trial promo cards, surveys, \"ask to smile\" prompts and the inline push-notification request from the feed. Content cards are kept.",
+     "default": true,
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    },
+    {
+     "name": "Limit ad tracking",
+     "description": "Removes advertising-ID, Privacy Sandbox, Google Services ID, account-list and vendor app-info permissions, denies analytics/ad consent by default and removes root-app detection queries.",
+     "default": true,
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    },
+    {
+     "name": "Material You theme",
+     "description": "Recolors iFunny with your wallpaper-based Material You (dynamic) colors on Android 12+, and fixes low-contrast date / view-count text.",
+     "default": true,
+     "options": [
+      {
+       "key": "amoled",
+       "title": "AMOLED black",
+       "description": "Use a pure black background. Cards and toolbars keep a subtle Material You tint.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    },
+    {
+     "name": "Strip photo location",
+     "description": "Removes GPS and camera serial/owner EXIF tags from JPEG, PNG and WebP images before upload. A cache copy is uploaded; the original photo is never modified.",
+     "default": true,
+     "versions": [
+      "mobi.ifunny@10.45.14"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "package": "com.aim.racing",
+ "name": "Extreme Car Driving Simulator",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes banner, interstitial, app open and billboard ads, and the ad-free offer. Grants ad rewards without a video.",
+     "default": true,
+     "versions": [
+      "com.aim.racing@7.28.0"
+     ]
+    },
+    {
+     "name": "Unlimited currency",
+     "description": "Sets gold, gears and diamonds to 999,999 at each start and makes spending them free.",
+     "default": true,
+     "versions": [
+      "com.aim.racing@7.28.0"
+     ]
+    },
+    {
+     "name": "Unlock all cars",
+     "description": "Makes every car in the garage free to claim at any level. Cars missing from the APK download from the game server.",
+     "default": true,
+     "versions": [
+      "com.aim.racing@7.28.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "legendsciber/morphe-patches",
+   "url": "https://github.com/legendsciber/morphe-patches",
+   "stars": 23,
+   "updated": "2026-12-22",
+   "author": "legendsciber",
+   "description": "legendsciber's Patches - Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/legendsciber/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=legendsciber/morphe-patches",
+   "patches": [
+    {
+     "name": "Extreme Car Driving Add Native Lib",
+     "description": "Adds libcurrencyhack.so to assets and helper dex.",
+     "default": true,
+     "versions": [
+      "com.aim.racing@7.13.1"
+     ]
+    },
+    {
+     "name": "Extreme Car Driving Unlimited Currencies",
+     "description": "Sets all in-game currencies (diamonds, coins, upgrade points) to 999,999,999 via IL2CPP API.",
+     "default": true,
+     "versions": [
+      "com.aim.racing@7.13.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

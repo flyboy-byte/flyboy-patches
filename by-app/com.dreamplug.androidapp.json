@@ -1,0 +1,78 @@
+{
+ "package": "com.dreamplug.androidapp",
+ "name": "CRED",
+ "bundles": [
+  {
+   "repo": "WZSE/aapam-patches",
+   "url": "https://github.com/WZSE/aapam-patches",
+   "stars": 11,
+   "updated": "2026-12-26",
+   "author": "WZSE",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WZSE/aapam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WZSE/aapam-patches",
+   "patches": [
+    {
+     "name": "Disable CRED Protect",
+     "description": "Suppresses CRED Protect consent prompts before they open, forces CP consent shown status to true, strips card CP nudge banners, and blocks gmail.readonly OAuth with clean cancellation callbacks.",
+     "versions": [
+      "com.dreamplug.androidapp@6.2.1.214",
+      "com.dreamplug.androidapp@6.1.9.205",
+      "com.dreamplug.androidapp@6.1.6.170",
+      "com.dreamplug.androidapp@6.1.4.157",
+      "com.dreamplug.androidapp@6.1.2.144",
+      "com.dreamplug.androidapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Spying & Security Checks",
+     "description": "Removes other app querying & root checks, for NFC support check the our readme file.",
+     "versions": [
+      "com.dreamplug.androidapp@6.2.1.214",
+      "com.dreamplug.androidapp@6.1.9.205",
+      "com.dreamplug.androidapp@6.1.6.170",
+      "com.dreamplug.androidapp@6.1.4.157",
+      "com.dreamplug.androidapp@6.1.2.144",
+      "com.dreamplug.androidapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Spoof Contacts",
+     "description": "Returns spoofed contacts to CRED even when Contacts permission is granted, so flows requiring contacts keep working without exposing your real address book.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "fakeContacts",
+       "title": "Spoofed contacts",
+       "description": "Contacts returned to CRED in 'Name:Phone' format (one per entry). Leave empty to return 0 contacts.",
+       "required": false,
+       "type": "java.util.List<java.lang.String> (Kotlin reflection is not available)",
+       "default": [
+        "Alex:9000000001",
+        "Kanimozhi:9000000002",
+        "Sam:9000000003",
+        "Tharagai:9000000004",
+        "Thenmozhi:9000000005",
+        "Thendral:9000000006",
+        "Tamil:9000000007",
+        "Stalin:9000000008",
+        "Raja:9000000009",
+        "Arivu:9000000010"
+       ],
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.dreamplug.androidapp@6.2.4.228",
+      "com.dreamplug.androidapp@6.2.1.214",
+      "com.dreamplug.androidapp@6.1.9.205",
+      "com.dreamplug.androidapp@6.1.6.170",
+      "com.dreamplug.androidapp@6.1.4.157",
+      "com.dreamplug.androidapp@6.1.2.144",
+      "com.dreamplug.androidapp@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

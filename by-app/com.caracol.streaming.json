@@ -1,0 +1,80 @@
+{
+ "package": "com.caracol.streaming",
+ "name": "Ditu",
+ "bundles": [
+  {
+   "repo": "stivencop414-bot/PatchLab",
+   "url": "https://github.com/stivencop414-bot/PatchLab",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "stivencop414-bot",
+   "description": "Community patches for various apps, compatible with Morphe. Improve privacy, customize features, and reduce ads.",
+   "changelogUrl": "https://raw.githubusercontent.com/stivencop414-bot/PatchLab/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=stivencop414-bot/PatchLab",
+   "patches": [
+    {
+     "name": "Block app Firebase custom events",
+     "description": "Stops the app's Firebase custom-event logging call. Other Firebase collection and other analytics SDKs may remain active.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.caracol.streaming@2.8.1"
+     ]
+    },
+    {
+     "name": "Block client-side VOD ads",
+     "description": "Keeps the original VOD media item instead of attaching the client-side ad configuration. Does not remove stitched server-side ads.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.caracol.streaming@2.8.1"
+     ]
+    },
+    {
+     "name": "Block client-side live prerolls",
+     "description": "Uses the live player's existing content-only route in place of its local IMA preroll. Ads already in the live stream can still play.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.caracol.streaming@2.8.1"
+     ]
+    },
+    {
+     "name": "Block remote startup video",
+     "description": "Loads the bundled Ditu logo animation in place of the remote full-screen startup video.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.caracol.streaming@2.8.1"
+     ]
+    },
+    {
+     "name": "Bypass forced update",
+     "description": "Disables the client forced-update decision while retaining optional update checks. Server-side version requirements can still apply.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.caracol.streaming@2.8.1"
+     ]
+    },
+    {
+     "name": "Hide player campaign banners",
+     "description": "Disables the player's optional Megaphone banner overlay on phone and TV. This can hide announcements as well as promotions.",
+     "category": "Ads",
+     "versions": [
+      "com.caracol.streaming@2.8.1"
+     ]
+    },
+    {
+     "name": "Remove advertising ID permissions",
+     "description": "Removes the Google advertising ID and Android Ad Services advertising ID permissions. Other identifiers and telemetry may remain.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.caracol.streaming@2.8.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

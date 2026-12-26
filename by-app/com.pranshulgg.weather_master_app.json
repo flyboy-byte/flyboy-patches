@@ -1,0 +1,50 @@
+{
+ "package": "com.pranshulgg.weather_master_app",
+ "name": "WeatherMaster",
+ "bundles": [
+  {
+   "repo": "trustosas/morphe-patches",
+   "url": "https://github.com/trustosas/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-25",
+   "author": "trustosas",
+   "description": "Patches for apps I use daily.",
+   "changelogUrl": "https://raw.githubusercontent.com/trustosas/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=trustosas/morphe-patches",
+   "patches": [
+    {
+     "name": "Mute background update failures",
+     "description": "Creates WeatherMaster's \"Background update failed\" notification channel turned off. It can be turned back on in the system notification settings.",
+     "default": true,
+     "versions": [
+      "com.pranshulgg.weather_master_app@any (experimental)",
+      "com.pranshulgg.weather_master_app@3.11.1",
+      "com.pranshulgg.weather_master@any (experimental)",
+      "com.pranshulgg.weather_master@3.11.1"
+     ]
+    },
+    {
+     "name": "WeatherMaster weather bridge debug log",
+     "description": "Writes a timeline of the weather bridge (publishes, binds, refresh requests, update worker states and failures) to weather_bridge.log in the app's external files folder. For troubleshooting only: leave it off otherwise, the log costs time and storage.",
+     "versions": [
+      "com.pranshulgg.weather_master_app@any (experimental)",
+      "com.pranshulgg.weather_master_app@3.11.1",
+      "com.pranshulgg.weather_master@any (experimental)",
+      "com.pranshulgg.weather_master@3.11.1"
+     ]
+    },
+    {
+     "name": "WeatherMaster weather broadcast",
+     "description": "Shares the default location's weather with the patched Niagara Launcher. After every refresh (background updates and in-app) a broadcast tells Niagara there is new data, and Niagara pulls it over an AIDL service. Requires the \"WeatherMaster weather source\" patch applied to Niagara Launcher.",
+     "default": true,
+     "versions": [
+      "com.pranshulgg.weather_master_app@any (experimental)",
+      "com.pranshulgg.weather_master_app@3.11.1",
+      "com.pranshulgg.weather_master@any (experimental)",
+      "com.pranshulgg.weather_master@3.11.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

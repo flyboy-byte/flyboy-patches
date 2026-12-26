@@ -1,0 +1,216 @@
+{
+ "package": "com.robtopx.geometrydashsubzero",
+ "name": "Geometry Dash SubZero",
+ "bundles": [
+  {
+   "repo": "sjshb57/Morphe-Patches",
+   "url": "https://github.com/sjshb57/Morphe-Patches",
+   "stars": 29,
+   "updated": "2026-12-26",
+   "author": "sjshb57",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sjshb57/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sjshb57/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Clean APK Files",
+     "description": "Removes selected auxiliary files from the APK root. May affect some features.",
+     "default": true,
+     "category": "Cleanup",
+     "versions": [
+      "com.miui.player@4.41.1.23-R",
+      "com.weico.international@7.0.0",
+      "com.gzhi.neatreader.r2.main@8.3.5",
+      "com.paget96.batteryguru@2.5.1.5",
+      "vomic.v1@1.3.0",
+      "com.PixelStudio@5.57",
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Clean Advertising Resources",
+     "description": "Removes selected advertising assets and native libraries. May affect SDK initialization.",
+     "default": true,
+     "category": "Cleanup",
+     "versions": [
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Hide Free Chest",
+     "description": "Hides the chest button on the main menu.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Remove Split Resources",
+     "description": "Removes splits0.xml and selected associated metadata from the merged APK.",
+     "default": true,
+     "category": "Cleanup",
+     "versions": [
+      "com.gzhi.neatreader.r2.main@8.3.5",
+      "com.PixelStudio@5.57",
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Remove Unused Languages",
+     "description": "Removes translations except the selected languages, keeping default resources.",
+     "default": true,
+     "category": "Cleanup",
+     "options": [
+      {
+       "key": "keptLocales",
+       "title": "Languages to keep",
+       "description": "Android language qualifiers to keep, e.g. zh-rCN, en-rUS, ja or b+zh+Hans. Default resources are always kept.",
+       "required": true,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [
+        "zh",
+        "zh-rCN",
+        "zh-rTW",
+        "b+zh",
+        "b+zh+CN",
+        "b+zh+TW",
+        "b+zh+Hans",
+        "b+zh+Hans+CN",
+        "b+zh+Hans+TW",
+        "b+zh+Hant",
+        "b+zh+Hant+CN",
+        "b+zh+Hant+TW"
+       ],
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.miui.player@4.41.1.23-R",
+      "com.weico.international@7.0.0",
+      "com.gzhi.neatreader.r2.main@8.3.5",
+      "com.paget96.batteryguru@2.5.1.5",
+      "vomic.v1@1.3.0",
+      "com.PixelStudio@5.57",
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Rename App",
+     "description": "Changes the display name of Geometry Dash.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Replace Activity",
+     "description": "Replaces the main activity and strips advertising and unused manifest declarations.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Replace Dex",
+     "description": "Replaces all original DEX files with a clean ad-free DEX.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    },
+    {
+     "name": "Unlock Icons",
+     "description": "Unlocks locally available player icons and colors.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.robtopx.geometrydashsubzero@2.2.148",
+      "com.robtopx.geometrydashmeltdown@2.2.148",
+      "com.robtopx.geometrydashworld@2.2.148",
+      "com.robtopx.geometryjumplite@2.2.148"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dieroboter/morphe-patches",
+   "url": "https://github.com/dieroboter/morphe-patches",
+   "stars": 13,
+   "updated": "2026-12-26",
+   "author": "dieroboter",
+   "description": "Personal patch bundle for Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/dieroboter/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dieroboter/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable AppMetrica activation",
+     "description": "Makes AppMetrica.activateReporter a no-op, so the AppMetrica reporter the Yandex mediation glue sets up is never activated and its events are dropped.",
+     "default": true,
+     "versions": [
+      "com.robtopx.geometrydashsubzero@2.2.148"
+     ]
+    },
+    {
+     "name": "Disable ad consent flow",
+     "description": "Flips the AppLovin terms-and-privacy flow in LiteRobTopActivity.setupGAM from enabled to disabled, so the first-launch ad consent dialog never appears.",
+     "default": true,
+     "versions": [
+      "com.robtopx.geometrydashsubzero@2.2.148"
+     ]
+    },
+    {
+     "name": "Disable banner and interstitial ads",
+     "description": "No-ops the native bridge methods that show banner and interstitial ads (LiteRobTopActivity._enableBanner / _showInterstitial) and makes _hasCachedInterstitial report false. Rewarded video ads are left working.",
+     "default": true,
+     "versions": [
+      "com.robtopx.geometrydashsubzero@2.2.148"
+     ]
+    },
+    {
+     "name": "Disable rate prompts",
+     "description": "Makes AppRater.tryShowRateDialog a no-op, so the 'Thanks for playing!' rate prompt never shows. The explicit rate action is untouched.",
+     "default": true,
+     "versions": [
+      "com.robtopx.geometrydashsubzero@2.2.148"
+     ]
+    },
+    {
+     "name": "Strip ad tracking permissions",
+     "description": "Removes the ad identifier permissions (AD_ID and the Ad Services permissions: ad ID, attribution and topics) and the Amazon PrivacyPass attestation permission from the manifest.",
+     "default": true,
+     "versions": [
+      "com.robtopx.geometrydashsubzero@2.2.148"
+     ]
+    }
+   ]
+  }
+ ]
+}

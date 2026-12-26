@@ -1,0 +1,218 @@
+{
+ "package": "com.google.android.apps.magazines",
+ "name": "Google News",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable custom tabs",
+     "description": "Open articles using your default browser.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.magazines@5.161.0.931240252"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sabopura/sabopura-morphe-patches",
+   "url": "https://github.com/sabopura/sabopura-morphe-patches",
+   "stars": 8,
+   "updated": "2026-11-28",
+   "author": "sabopura",
+   "description": "Patches for use with Morphe: danmaku comments for YouTube and Twitch, Twitch chat and player enhancements, and cleanup for Reddit, SmartNews, Pinterest, pixiv, Google News and Sankaku.",
+   "changelogUrl": "https://raw.githubusercontent.com/sabopura/sabopura-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabopura/sabopura-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable device account notification sync",
+     "description": "Stops the notification SDK from requesting a token for every Google account on the device, which under MicroG shows an \"Account ... requested by Google News\" notification per account. Account-bound push notifications are no longer registered.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.magazines@5.170.0.999208975",
+      "com.google.android.apps.magazines@5.171.0.1009119516"
+     ]
+    },
+    {
+     "name": "Enable CustomTabs",
+     "description": "Opens articles in your default browser through Custom Tabs instead of the in-app WebView, so browser ad blockers and extensions apply.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.magazines@5.170.0.999208975",
+      "com.google.android.apps.magazines@5.171.0.1009119516"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Renames the app and routes Google sign-in through MicroG (GmsCore) instead of Google Play Services, so the patched app installs next to the stock app.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of the patched app. Keep the default to update an install patched with docbt/patched-up.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.google.android.apps.magazines.morphe",
+       "values": {
+        "docbt/patched-up default (update-compatible)": "com.google.android.apps.magazines.morphe"
+       }
+      },
+      {
+       "key": "spoofedSignature",
+       "title": "Spoofed signature",
+       "description": "Certificate SHA-1 that MicroG reports for this app. Try the Google News certificate if sign-in fails on a fresh install.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "24bb24c05e47e0aefa68a58a766179d9b613a600",
+       "values": {
+        "docbt/patched-up value (reported working)": "24bb24c05e47e0aefa68a58a766179d9b613a600",
+        "Google News signing certificate": "38918a453d07199354f8b19af05ec6562ced5788"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.magazines@5.170.0.999208975",
+      "com.google.android.apps.magazines@5.171.0.1009119516"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "way-lo/waylo-patches",
+   "url": "https://github.com/way-lo/waylo-patches",
+   "stars": 3,
+   "updated": "2026-12-12",
+   "author": "way-lo",
+   "description": "Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/way-lo/waylo-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=way-lo/waylo-patches",
+   "patches": [
+    {
+     "name": "Enable CustomTabs",
+     "description": "Enables CustomTabs to open articles in your default browser.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.magazines@5.163.0.947799485"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Allows Google News to sign in via MicroG (GmsCore) instead of Google Play Services when installed under a renamed package.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.magazines@5.163.0.947799485",
+      "com.google.android.apps.magazines@5.161.0.931240252",
+      "com.google.android.apps.magazines@5.158.0.908428942",
+      "com.google.android.apps.magazines@5.156.0.892791979"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "michalzembron/michal-morphe-patches",
+   "url": "https://github.com/michalzembron/michal-morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-13",
+   "author": "michalzembron",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/michalzembron/michal-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=michalzembron/michal-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable device account notification sync",
+     "description": "Stops the notification SDK from requesting a token for every Google account on the device, which under MicroG shows an \"Account ... requested by Google News\" notification per account. Account-bound push notifications are no longer registered.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.magazines@5.172.0.1036439826",
+      "com.google.android.apps.magazines@5.171.0.1009119516",
+      "com.google.android.apps.magazines@5.170.0.999208975"
+     ]
+    },
+    {
+     "name": "Enable CustomTabs",
+     "description": "Opens articles in your default browser through Custom Tabs instead of the in-app WebView, so the browser's ad blocking and extensions apply.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.magazines@5.172.0.1036439826",
+      "com.google.android.apps.magazines@5.171.0.1009119516",
+      "com.google.android.apps.magazines@5.170.0.999208975"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Renames the app and routes Google sign-in through MicroG (GmsCore) instead of Google Play Services, so the patched app installs next to the stock app.",
+     "default": true,
+     "options": [
+      {
+       "key": "spoofedSignature",
+       "title": "Spoofed signature",
+       "description": "Certificate SHA-1 that MicroG reports for this app. Try the Google News certificate if sign-in fails on a fresh install.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "24bb24c05e47e0aefa68a58a766179d9b613a600",
+       "values": {
+        "docbt/patched-up value (reported working)": "24bb24c05e47e0aefa68a58a766179d9b613a600",
+        "Google News signing certificate": "38918a453d07199354f8b19af05ec6562ced5788"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.magazines@5.172.0.1036439826",
+      "com.google.android.apps.magazines@5.171.0.1009119516",
+      "com.google.android.apps.magazines@5.170.0.999208975"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hfbauman/morphe-patches",
+   "url": "https://github.com/hfbauman/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-25",
+   "author": "hfbauman",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hfbauman/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hfbauman/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable custom tabs",
+     "description": "Opens articles in your default browser using Custom Tabs.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.google.android.apps.magazines@5.172.0.1046319940"
+     ]
+    },
+    {
+     "name": "MicroG support",
+     "description": "Allows Google News to run without root using Morphe MicroG 8.0 (app.morphe.android.gms) and a side-by-side package name.",
+     "default": true,
+     "preRelease": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name for the patched Google News app. Use an app.morphe.* prefix for Morphe MicroG 8.0 side-by-side installs (or com.google.android.apps.magazines for root installs).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "app.morphe.android.apps.magazines",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.magazines@5.172.0.1046319940"
+     ]
+    }
+   ]
+  }
+ ]
+}

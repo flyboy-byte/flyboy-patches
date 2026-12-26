@@ -1,0 +1,116 @@
+{
+ "package": "com.f1soft.esewa",
+ "name": "eSewa",
+ "bundles": [
+  {
+   "repo": "VoidPanther0/voidpanther-patches",
+   "url": "https://github.com/VoidPanther0/voidpanther-patches",
+   "stars": 3,
+   "updated": "2026-12-25",
+   "author": "VoidPanther0",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/VoidPanther0/voidpanther-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=VoidPanther0/voidpanther-patches",
+   "patches": [
+    {
+     "name": "Allow app data backup",
+     "description": "Sets android:allowBackup to true so the app's data can be backed up. This lowers security, and modern Android ignores adb backup for most apps.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Bypass root detection",
+     "description": "Makes the client-side root check return false, so the root detection dialog is not shown. Play Integrity verdicts are evaluated server-side and are unaffected.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Disable Facebook SDK auto-init",
+     "description": "Turns off automatic Facebook SDK initialization. Facebook login will not work.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Disable Firebase Analytics collection at app start",
+     "description": "Passes false to FirebaseAnalytics.setAnalyticsCollectionEnabled in AppController.onCreate so Firebase stops collecting analytics.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Disable Firebase Analytics tracker events",
+     "description": "Drops events sent through the Firebase Analytics tracker.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Disable Plotline tracking",
+     "description": "Drops events sent to Plotline. Plotline in-app messages and flows may stop working.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Disable VPN detection",
+     "description": "Makes the client-side VPN check return false, so the blocking VPN dialog is not shown.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Disable all analytics",
+     "description": "Drops every event before it reaches the trackers. Plotline messaging and Facebook tracking also stop.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Disable app update prompt",
+     "description": "Makes the update check report that no update is required, ignoring the server response.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Disable crash reporting",
+     "description": "Stops Timber-forwarded non-fatal errors from reaching Crashlytics. Fatal crash upload is handled by Crashlytics itself and is not disabled.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Enable Chucker network inspector",
+     "description": "Forces the Chucker network inspector on, so requests and responses can be inspected in the app.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Enable app debugging",
+     "description": "Adds android:debuggable to the application so a debugger can attach. The app may refuse to run on secure builds, and this is detectable server-side.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Force dark theme",
+     "description": "Forces the app into night mode regardless of the selected theme.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    },
+    {
+     "name": "Unredact HTTP logs",
+     "description": "Stops adding header names to the HTTP logging redaction set. This exposes tpin, token and Authorization values in logs and is a security risk.",
+     "versions": [
+      "com.f1soft.esewa@4.9.1.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

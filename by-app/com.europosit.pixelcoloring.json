@@ -1,0 +1,36 @@
+{
+ "package": "com.europosit.pixelcoloring",
+ "name": "Pixel Art",
+ "bundles": [
+  {
+   "repo": "HagiaHaya/morphe-patches",
+   "url": "https://github.com/HagiaHaya/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "HagiaHaya",
+   "description": "Patches for the Wykop.pl app, for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/HagiaHaya/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HagiaHaya/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Stops banner, interstitial and app-open ads (Easybrain mediation). Rewarded ads for earning hints are left working.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.europosit.pixelcoloring@10.10.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks every premium feature of the game (premium pictures and books, no-ads state, trial perks) by making IAPWrapper.get_Subscribed return true in libil2cpp.so. Works on arm64-v8a and armeabi-v7a builds.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.europosit.pixelcoloring@10.10.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

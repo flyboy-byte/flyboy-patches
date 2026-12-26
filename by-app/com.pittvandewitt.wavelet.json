@@ -1,0 +1,46 @@
+{
+ "package": "com.pittvandewitt.wavelet",
+ "name": "Wavelet",
+ "bundles": [
+  {
+   "repo": "epxec/android-patches",
+   "url": "https://github.com/epxec/android-patches",
+   "stars": 25,
+   "updated": "2026-10-02",
+   "author": "epxec",
+   "description": "Patches for \"useful\" apps",
+   "changelogUrl": "https://raw.githubusercontent.com/epxec/android-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=epxec/android-patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Enables Pro features.",
+     "default": true,
+     "versions": [
+      "com.pittvandewitt.wavelet@26.05"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "o0b/morphe-patches",
+   "url": "https://github.com/o0b/morphe-patches",
+   "stars": 5,
+   "updated": "2026-11-09",
+   "author": "o0b",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/o0b/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=o0b/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Wavelet's pro features (Reverberation, Virtualizer, Bass tuner, Equal loudness) by initializing the purchase-verified state flow to true and making the purchase processor always report a verified purchase, which also suppresses the purchase flow.",
+     "default": true,
+     "versions": [
+      "com.pittvandewitt.wavelet@26.05"
+     ]
+    }
+   ]
+  }
+ ]
+}

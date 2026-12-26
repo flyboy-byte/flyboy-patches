@@ -1,0 +1,42 @@
+{
+ "package": "com.flavionet.android.camera.lite",
+ "name": "Camera FV-5 Lite",
+ "bundles": [
+  {
+   "repo": "kiraio-moe/Lain-Patches",
+   "url": "https://github.com/kiraio-moe/Lain-Patches",
+   "stars": 79,
+   "updated": "2026-08-20",
+   "author": "kiraio-moe",
+   "description": "Morphe patches ✨",
+   "changelogUrl": "https://raw.githubusercontent.com/kiraio-moe/Lain-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kiraio-moe/Lain-Patches",
+   "patches": [
+    {
+     "name": "Enable Raw Capture",
+     "description": "Force enable DNG raw capture option.",
+     "default": true,
+     "versions": [
+      "com.flavionet.android.camera.lite@5.4.0"
+     ]
+    },
+    {
+     "name": "Fix Video Recording Intent",
+     "description": "Fix opening Cinema FV-5 Lite from video recording menu.",
+     "default": true,
+     "versions": [
+      "com.flavionet.android.camera.lite@5.4.0"
+     ]
+    },
+    {
+     "name": "Higher Image Resolution",
+     "description": "Unlock higher image resolutions that the device support.",
+     "default": true,
+     "versions": [
+      "com.flavionet.android.camera.lite@5.4.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

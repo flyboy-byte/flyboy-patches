@@ -1,0 +1,130 @@
+{
+ "package": "com.cardfeed.video_public",
+ "name": "Public",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops AppsFlyer, Flurry, comScore, Firebase Analytics and Facebook from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.cardfeed.video_public@3.4.5",
+      "com.cardfeed.video_public@3.4.7"
+     ]
+    },
+    {
+     "name": "Disable trailer autoplay",
+     "description": "Stops the trailers that play on their own at the top of the Local Drama page. Only thumbnails load.",
+     "default": true,
+     "versions": [
+      "com.cardfeed.video_public@3.4.5",
+      "com.cardfeed.video_public@3.4.7"
+     ]
+    },
+    {
+     "name": "Disable video preloading",
+     "description": "Stops preloading upcoming videos in the feed and in dramas.",
+     "default": true,
+     "versions": [
+      "com.cardfeed.video_public@3.4.5",
+      "com.cardfeed.video_public@3.4.7"
+     ]
+    },
+    {
+     "name": "Follow system theme",
+     "description": "Switches the app between light and dark with the system theme. The app's Night Mode setting has no effect.",
+     "default": true,
+     "versions": [
+      "com.cardfeed.video_public@3.4.5",
+      "com.cardfeed.video_public@3.4.7"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through MicroG instead of Google Play Services. Requires MicroG 7, or MicroG 8 if selected in the options.",
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "7",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "com.cardfeed.video_public@3.4.5",
+      "com.cardfeed.video_public@3.4.7"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes ads from the feed and under posts, plus app open, interstitial and rewarded placements and the sponsor banner on the launch screen.",
+     "default": true,
+     "versions": [
+      "com.cardfeed.video_public@3.4.5",
+      "com.cardfeed.video_public@3.4.7"
+     ]
+    },
+    {
+     "name": "Load videos on tap",
+     "description": "Loads feed videos only after a tap when Autoplay is set to Off in the app's settings. YouTube videos are not affected.",
+     "default": true,
+     "versions": [
+      "com.cardfeed.video_public@3.4.5",
+      "com.cardfeed.video_public@3.4.7"
+     ]
+    },
+    {
+     "name": "Remove feed cards",
+     "description": "Removes follow suggestion cards and custom cards from the For You feed.",
+     "default": true,
+     "versions": [
+      "com.cardfeed.video_public@3.4.5",
+      "com.cardfeed.video_public@3.4.7"
+     ]
+    },
+    {
+     "name": "Remove promotions",
+     "description": "Removes advertiser banners under posts, the VIP package and advertising offers on the profile, and the pop-ups over bottom bar tabs.",
+     "default": true,
+     "versions": [
+      "com.cardfeed.video_public@3.4.5",
+      "com.cardfeed.video_public@3.4.7"
+     ]
+    },
+    {
+     "name": "Remove screenshot restriction",
+     "description": "Allows screenshots and screen recording on every screen.",
+     "default": true,
+     "versions": [
+      "com.cardfeed.video_public@3.4.5",
+      "com.cardfeed.video_public@3.4.7"
+     ]
+    },
+    {
+     "name": "Remove startup animation",
+     "description": "Opens the app without playing the animated logo on launch.",
+     "default": true,
+     "versions": [
+      "com.cardfeed.video_public@3.4.5",
+      "com.cardfeed.video_public@3.4.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

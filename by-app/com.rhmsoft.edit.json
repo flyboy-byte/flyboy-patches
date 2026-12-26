@@ -1,0 +1,62 @@
+{
+ "package": "com.rhmsoft.edit",
+ "name": "QuickEdit Text Editor",
+ "bundles": [
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 30,
+   "updated": "2026-12-26",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Disable analytics / telemetry",
+     "description": "Disables Firebase Analytics, Crashlytics and Facebook event collection.",
+     "default": true,
+     "versions": [
+      "com.rhmsoft.edit@1.12.13"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the banner, native, interstitial and app-open ads along with the Google consent prompt.",
+     "default": true,
+     "versions": [
+      "com.rhmsoft.edit@1.12.13"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Ashishsri2018/quickedit-patches",
+   "url": "https://github.com/Ashishsri2018/quickedit-patches",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "Ashishsri2018",
+   "description": "QuickEdit Text Editor patches for Morphe Manager: remove ads and telemetry",
+   "changelogUrl": "https://raw.githubusercontent.com/Ashishsri2018/quickedit-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ashishsri2018/quickedit-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Disables Google Mobile Ads initialization, UMP consent, and banner, interstitial, native and app-open ads; removes ad-related permissions and metadata.",
+     "default": true,
+     "versions": [
+      "com.rhmsoft.edit@1.12.13"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Disables Firebase Analytics, Crashlytics, Remote Config, Sessions and Installations, and Facebook Audience Network initialization.",
+     "default": true,
+     "versions": [
+      "com.rhmsoft.edit@1.12.13"
+     ]
+    }
+   ]
+  }
+ ]
+}

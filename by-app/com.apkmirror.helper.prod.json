@@ -1,0 +1,47 @@
+{
+ "package": "com.apkmirror.helper.prod",
+ "name": "APKMirror Installer",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Ultimate",
+     "description": "Unlocks Ultimate Ad-Free + Android TV.",
+     "default": true,
+     "versions": [
+      "com.apkmirror.helper.prod@2.0.3 (41-d04e542)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "romphe/patches",
+   "url": "https://gitlab.com/romphe/patches",
+   "stars": 0,
+   "updated": "",
+   "author": "romphe",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=romphe/patches",
+   "patches": [
+    {
+     "name": "Unlock Ultimate",
+     "description": "Use local Ultimate status and disable ads. Does not grant a purchase or server-side entitlement.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.apkmirror.helper.prod@3.0.2 (44-17ea75d) (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

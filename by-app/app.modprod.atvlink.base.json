@@ -1,0 +1,120 @@
+{
+ "package": "app.modprod.atvlink.base",
+ "name": "ATV Base",
+ "bundles": [
+  {
+   "repo": "MOD-PROD/modprod-apk-creator",
+   "url": "https://github.com/MOD-PROD/modprod-apk-creator",
+   "stars": 2,
+   "updated": "2026-11-09",
+   "author": "MOD-PROD",
+   "description": "Appli Android de base ModProd + patches Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/MOD-PROD/modprod-apk-creator/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MOD-PROD/modprod-apk-creator",
+   "patches": [
+    {
+     "name": "ATV Launcher",
+     "description": "Crée un lanceur Android TV : ouvre un lien, une appli installée, ou l'appli sinon le lien. Nom, package, bannière TV, icône et version.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "Nom du lanceur",
+       "description": "Nom affiché sur l'écran d'accueil de la TV.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Nom de package",
+       "description": "Identifiant unique du lanceur (ex. app.modprod.atvlink.youtube). Minuscules, au moins deux segments, lettres/chiffres/_, pas de mot réservé Java.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "mode",
+       "title": "Action au lancement",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "url",
+       "values": {
+        "Lien (URL ou intent)": "url",
+        "Appli installée": "apk",
+        "Appli installée, sinon lien": "apkToUrl"
+       }
+      },
+      {
+       "key": "targetUrl",
+       "title": "Lien cible",
+       "description": "Pour « Lien » et « Appli, sinon lien » : https://… ou intent://…#Intent;scheme=https;end",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "targetApk",
+       "title": "Package de l'appli cible",
+       "description": "Pour « Appli installée » : ex. com.google.android.youtube.tv",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "banner",
+       "title": "Bannière TV",
+       "description": "Image PNG 320 × 180 affichée sur l'écran d'accueil Android TV.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "icon",
+       "title": "Icône",
+       "description": "Image PNG carrée (512 × 512 conseillé).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "isGame",
+       "title": "Ranger dans « Jeux »",
+       "description": "Le lanceur apparaît dans la rangée des jeux de la TV.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "versionName",
+       "title": "Version (nom)",
+       "description": "Ex. 1.0.0. Vide = inchangé.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "versionCode",
+       "title": "Version (code)",
+       "description": "Nombre entier, à augmenter à chaque mise à jour. Vide = inchangé.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "package": "com.androbaby.original2048",
+ "name": "2048",
+ "bundles": [
+  {
+   "repo": "Diegiwg/morphe-patches",
+   "url": "https://github.com/Diegiwg/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-23",
+   "author": "Diegiwg",
+   "description": "Personal Morphe patch bundle for Android apps (2048, YouTube, Music, Reddit, ...)",
+   "changelogUrl": "https://raw.githubusercontent.com/Diegiwg/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Diegiwg/morphe-patches",
+   "patches": [
+    {
+     "name": "Multi-step undo",
+     "description": "Adds an undo history so multiple moves can be undone instead of only the last move.",
+     "default": true,
+     "options": [
+      {
+       "key": "Undo history limit",
+       "title": "Undo history limit",
+       "description": "Maximum number of moves that can be undone. Defaults to 50.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 50,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.androbaby.original2048@3.7"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner ads, interstitial ads and the remove-ads upsell.",
+     "default": true,
+     "versions": [
+      "com.androbaby.original2048@3.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

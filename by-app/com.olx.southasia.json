@@ -1,0 +1,34 @@
+{
+ "package": "com.olx.southasia",
+ "name": "OLX India",
+ "bundles": [
+  {
+   "repo": "totsiaw/proxma-patches",
+   "url": "https://github.com/totsiaw/proxma-patches",
+   "stars": 32,
+   "updated": "2026-12-24",
+   "author": "totsiaw",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/totsiaw/proxma-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=totsiaw/proxma-patches",
+   "patches": [
+    {
+     "name": "Remove Elite promotions",
+     "description": "Removes the promoted Elite seller cards and the buyer-matchmaking recommendation slot from OLX India's listing feed — OLX's own paid placements, which the ad-removal patch does not cover.",
+     "default": true,
+     "versions": [
+      "com.olx.southasia@20.07.001"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ads from OLX India by disabling the in-house Baxter ad SDK at its own enable predicate (com.naspers.advertising.baxterandroid.f.d()). Every ad path — native feed, full-page, interstitial, swipe, adpv and the ad view itself — already checks this predicate, so disabling it stops the ad requests rather than just hiding the boxes.",
+     "default": true,
+     "versions": [
+      "com.olx.southasia@20.07.001"
+     ]
+    }
+   ]
+  }
+ ]
+}

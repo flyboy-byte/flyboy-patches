@@ -1,0 +1,858 @@
+{
+ "package": "com.truecaller",
+ "name": "Truecaller",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable Who viewed me",
+     "description": "Stops Truecaller telling others you viewed their profile.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Disable auto-launch",
+     "description": "Stops Truecaller from opening itself in the background.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Disable call button haptics",
+     "description": "Stops the vibration when you answer or decline a call.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Disable contact upload",
+     "description": "Stops uploading your contacts. Chat can no longer find which contacts use it.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Disable nags",
+     "description": "Hides default app, permission, survey and profile reminders and the call log promo cards.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Disables the update prompts.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks premium features. Server features like Who viewed me stay locked.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Fix T9 contact search",
+     "description": "Fixes T9 search not finding new contacts.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Floating navigation bar",
+     "description": "Turns the bottom bar into a floating glass bar.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes Google sign-in and Google services work. Requires MicroG RE. Needed for Google Drive backup.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide Assistant tab",
+     "description": "Turns off Call Assistant and hides its tab.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide Blocking tab",
+     "description": "Hides the Blocking tab from the bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide Messages tab",
+     "description": "Hides the Messages tab from the bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide Premium tab",
+     "description": "Hides the Premium tab and the Premium entry in settings.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide Scam feed",
+     "description": "Turns off the Scam feed, its tab and its notifications.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide Search in Truecaller",
+     "description": "Removes \"Search in Truecaller\" from the text selection menu.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide Verify on LinkedIn",
+     "description": "Hides the Verify on LinkedIn promo on your profile.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide Wear OS settings",
+     "description": "Hides the Wear OS entry in settings.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide You tab",
+     "description": "Hides the You tab and puts the profile button back in the search bar.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide ad controls in Privacy Center",
+     "description": "Hides the \"Control how ads appear to you\" row in Privacy Center.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide after-call screen for contacts",
+     "description": "Hides the after-call screen for saved contacts.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide business media",
+     "description": "Hides brand images, videos and campaign cards on business contacts.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide call log filters",
+     "description": "Hides the filter bar above the call log.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide family button",
+     "description": "Turns off Family Protection and the Family plan and hides their button.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide frequently called contacts",
+     "description": "Hides the row of frequently called contacts above the call log.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide important senders",
+     "description": "Hides the Important senders section in the Messages tab.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide inbox cards",
+     "description": "Hides the info and promo cards above the Messages inbox.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide inbox categories",
+     "description": "Hides the Categories section on the Messages tab.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide poor network warning",
+     "description": "Hides the \"Your network is poor\" tooltip on the in-call screen.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide profile menu items",
+     "description": "Adds switches to hide items in the profile menu.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide promotions",
+     "description": "Hides promo banners, referral offers, share and invite cards and Who viewed me promos.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide subscription offers",
+     "description": "Hides the plan purchase buttons in Premium settings.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide surveys",
+     "description": "Hides Truecaller's feedback surveys, such as \"Did we show the right name?\".",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Hide typing status",
+     "description": "Stops chats showing others that you are typing.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Patch settings",
+     "description": "Adds a screen to turn supported features on or off.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Plain caller announcement",
+     "description": "Announce caller ID says \"Call from <name>\" without mentioning Truecaller.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Privacy defaults",
+     "description": "Turns the Privacy Center sharing options off unless you opt in.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Private read receipts",
+     "description": "Stops sending read receipts but still shows when others read yours.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Restore classic call log",
+     "description": "Experimental: restores the classic call log.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Return to call log after calls",
+     "description": "Stops the contact page from opening after calls you make in Truecaller.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Show caller number in call log",
+     "description": "Shows the caller's number in the new call log for callers who aren't in your contacts.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Fixes Google features that check the app's original signature.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Swap call answer and decline buttons",
+     "description": "Puts the answer button on the left and the decline button on the right for incoming calls.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Tap call history to call",
+     "description": "Tapping a call in the new call log calls the number instead of opening the profile.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Turn off Ad Campaign Analytics",
+     "description": "Turns Ad Campaign Analytics off unless you turn it on in Privacy Center.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Use SMS for verification codes",
+     "description": "Reads the verification code from SMS instead of Google Play services.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Block number patterns",
+     "description": "Blocks calls from numbers that match your patterns of 3 or more digits, like +1800555#### or 0140*, but never contacts.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    },
+    {
+     "name": "Show the time on older calls",
+     "description": "Shows the time next to the day on older calls in the new call log.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.truecaller@26.49.9"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "lokesh-sparrow/loki-patches",
+   "url": "https://github.com/lokesh-sparrow/loki-patches",
+   "stars": 152,
+   "updated": "2026-12-24",
+   "author": "lokesh-sparrow",
+   "description": "Your apps. Your rules. Open-source Morphe patches for Android: less clutter, more privacy, and one Loki Patches menu in every app.",
+   "changelogUrl": "https://raw.githubusercontent.com/lokesh-sparrow/loki-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=lokesh-sparrow/loki-patches",
+   "patches": [
+    {
+     "name": "Enable premium features (Truecaller)",
+     "description": "Turns on the premium features the app decides on the phone, plus switches to hide the after-call screen and to view profiles and search privately.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9",
+      "com.truecaller@26.47.6",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support (Truecaller)",
+     "description": "Google sign-in, Drive backup and notifications work through MicroG-RE instead of Google Play services. MicroG-RE must be installed and signed in.",
+     "versions": [
+      "com.truecaller@26.49.9",
+      "com.truecaller@26.47.6",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads (Truecaller)",
+     "description": "Removes ads from the call history, the after-call screen, search results and the rest of the app.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9",
+      "com.truecaller@26.47.6",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide bottom bar tabs (Truecaller)",
+     "description": "Removes Premium, Assistant, Scam feed, Family and Invite from the bottom bar and can keep the You tab. Switches in Loki Patches > Tabs.",
+     "versions": [
+      "com.truecaller@26.49.9",
+      "com.truecaller@26.47.6",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Plain caller announcement (Truecaller)",
+     "description": "Announce caller ID says \"Incoming call from <name>\" without \"identified by Truecaller\".",
+     "versions": [
+      "com.truecaller@26.49.9",
+      "com.truecaller@26.47.6",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Stop contact upload (Truecaller)",
+     "description": "Keeps your phonebook on the phone: the contact list is emptied before upload, so none of your address book reaches Truecaller.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.49.9",
+      "com.truecaller@26.47.6",
+      "com.truecaller@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bufferk/morphe-patches",
+   "url": "https://github.com/bufferk/morphe-patches",
+   "stars": 145,
+   "updated": "2026-10-25",
+   "author": "bufferk",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/bufferk/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bufferk/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Suppresses Truecaller's CleverTap behavioural event tracking to prevent user-activity telemetry.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Enable premium features",
+     "description": "Unlocks all client-side premium features by bypassing the feature-availability gate.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Hide 'Get Premium' banners",
+     "description": "Dismisses premium upgrade prompts and paywall screens automatically.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes ads from the after-call screen and caller-ID overlay.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Hide premium upgrade prompts",
+     "description": "Removes 'Get Premium' and 'Switch to Premium' buttons from the nav bar, settings, and profile.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Mock premium",
+     "description": "Always shows the premium/gold badge and unlocks premium UI features.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Remove Premium UI",
+     "description": "Removes the Premium tab from the bottom navigation bar and the Premium row in the profile section.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Paresh-Maheshwari/paresh-patches",
+   "url": "https://gitlab.com/Paresh-Maheshwari/paresh-patches",
+   "stars": 76,
+   "updated": "2026-11-01",
+   "author": "Paresh-Maheshwari",
+   "description": "Morphe patches",
+   "changelogUrl": "https://gitlab.com/Paresh-Maheshwari/paresh-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=Paresh-Maheshwari/paresh-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Disables AppStartTracker and other telemetry points.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Disable update check",
+     "description": "Disables the in-app update check.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "GMS sign-in bypass",
+     "description": "Forces SMS-based OTP verification instead of GMS SmsRetriever, fixing sign-in on re-signed APKs.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Hide Assistant tab",
+     "description": "Hides the Assistant tab from the bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Hide Family Protection button",
+     "description": "Hides the Family Protection button from the bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Hide Premium from settings",
+     "description": "Hides the Premium options from the settings and user details pages.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Hide Premium tab",
+     "description": "Hides the Premium tab from the bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Hide Scams tab",
+     "description": "Hides the Scams tab from the bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Neutralize third-party SDKs",
+     "description": "Disables telemetry, ad, and tracking SDK initializations. Fixes #84.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Truecaller Premium",
+     "description": "Unlocks premium features.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Turns off Google Analytics for Firebase, Crashlytics' crash reports, the Facebook SDK's automatic events and AppsFlyer.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.truecaller@26.49.9",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Google ads",
+     "description": "Stops Google's ads from loading, also the ones you watch for a reward. Truecaller's own ads and other networks' can still show. Paid features stay as they are.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.truecaller@26.49.9",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve ads: the advertising ID and Android's ad services.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.truecaller@26.49.9",
+      "com.truecaller@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dunecache/oyasumi-patches",
+   "url": "https://github.com/dunecache/oyasumi-patches",
+   "stars": 22,
+   "updated": "2026-11-14",
+   "author": "dunecache",
+   "description": "Morphe patches for ADM (com.dv.adm): ad suppression, rating prompt removal, and download/torrent limit tweaks.",
+   "changelogUrl": "https://raw.githubusercontent.com/dunecache/oyasumi-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dunecache/oyasumi-patches",
+   "patches": [
+    {
+     "name": "Return an empty contact list",
+     "description": "Make the app see an empty contact list, so nothing is shown from your address book and nothing can be matched or uploaded from it.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.truecaller@26.31.6"
+     ]
+    },
+    {
+     "name": "Stop call history sync",
+     "description": "Stop uploading your call history to Truecaller's servers, and stop it reading the system call log to do so.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.truecaller@26.31.6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "official-Arvind/Jigar-Morphe",
+   "url": "https://github.com/official-Arvind/Jigar-Morphe",
+   "stars": 6,
+   "updated": "2026-12-22",
+   "author": "official-Arvind",
+   "description": "🧩 Android patches for LinkedIn, Google Photos, Chess.com, Truecaller, Splitwise, ChatGPT, Gboard, Voidcaller & more. Ad-free, Pro unlocks, AMOLED themes and one unified menu for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/official-Arvind/Jigar-Morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=official-Arvind/Jigar-Morphe",
+   "patches": [
+    {
+     "name": "Enable premium features (Truecaller)",
+     "description": "Turns on the premium features the app decides on the phone, plus switches to hide the after-call screen and to view profiles and search privately.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.47.6",
+      "com.truecaller@26.46.7",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support (Truecaller)",
+     "description": "Google sign-in, Drive backup and notifications work through MicroG-RE instead of Google Play services. MicroG-RE must be installed and signed in.",
+     "versions": [
+      "com.truecaller@26.47.6",
+      "com.truecaller@26.46.7",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads (Truecaller)",
+     "description": "Removes ads from the call history, the after-call screen, search results and the rest of the app.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.47.6",
+      "com.truecaller@26.46.7",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide bottom bar tabs (Truecaller)",
+     "description": "Removes Premium, Assistant, Scam feed, Family and Invite from the bottom bar and can keep the You tab. Switches in Jigar Morphe > Tabs.",
+     "versions": [
+      "com.truecaller@26.47.6",
+      "com.truecaller@26.46.7",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Plain caller announcement (Truecaller)",
+     "description": "Announce caller ID says \"Incoming call from <name>\" without \"identified by Truecaller\".",
+     "versions": [
+      "com.truecaller@26.47.6",
+      "com.truecaller@26.46.7",
+      "com.truecaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Stop contact upload (Truecaller)",
+     "description": "Keeps your phonebook on the phone: the contact list is emptied before upload, so none of your address book reaches Truecaller.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.47.6",
+      "com.truecaller@26.46.7",
+      "com.truecaller@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "RayBourn/medium",
+   "url": "https://github.com/RayBourn/medium",
+   "stars": 3,
+   "updated": "2026-11-02",
+   "author": "RayBourn",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/RayBourn/medium/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RayBourn/medium",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Suppresses Truecaller's CleverTap behavioural event tracking to prevent user-activity telemetry.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Enable premium features",
+     "description": "Unlocks all client-side premium features by bypassing the feature-availability gate.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Hide 'Get Premium' banners",
+     "description": "Dismisses premium upgrade prompts and paywall screens automatically.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes ads from the after-call screen and caller-ID overlay.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Hide premium upgrade prompts",
+     "description": "Removes 'Get Premium' and 'Switch to Premium' buttons from the nav bar, settings, and profile.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Mock premium",
+     "description": "Always shows the premium/gold badge and unlocks premium UI features.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    },
+    {
+     "name": "Remove Premium UI",
+     "description": "Removes the Premium tab from the bottom navigation bar and the Premium row in the profile section.",
+     "default": true,
+     "versions": [
+      "com.truecaller@26.10.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "package": "de.hafas.android.oebb",
+ "name": "ÖBB Scotty",
+ "bundles": [
+  {
+   "repo": "henr1klmb/henr1k-patches",
+   "url": "https://github.com/henr1klmb/henr1k-patches",
+   "stars": 7,
+   "updated": "2026-11-17",
+   "author": "henr1klmb",
+   "description": "Custom patches for multiple Apps",
+   "changelogUrl": "https://raw.githubusercontent.com/henr1klmb/henr1k-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=henr1klmb/henr1k-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Blocks Wegfinder ad, marketing banners and others.",
+     "default": true,
+     "versions": [
+      "de.hafas.android.oebb@9.0.5 (72)"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Disables Tracking and Analytics.",
+     "default": true,
+     "versions": [
+      "de.hafas.android.oebb@9.0.5 (72)"
+     ]
+    },
+    {
+     "name": "Enable OSM map",
+     "description": "Activates the built-in OpenStreetMap / HaCon map engine",
+     "default": true,
+     "options": [
+      {
+       "key": "tileServerUrl",
+       "title": "Tile server URL",
+       "description": "URL template for OSM background tiles (supports {z}, {x}, {y}).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+       "values": null
+      }
+     ],
+     "versions": [
+      "de.hafas.android.oebb@9.0.5 (72)"
+     ]
+    }
+   ]
+  }
+ ]
+}

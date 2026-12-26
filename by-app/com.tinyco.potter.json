@@ -1,0 +1,447 @@
+{
+ "package": "com.tinyco.potter",
+ "name": "Harry Potter: Hogwarts Mystery",
+ "bundles": [
+  {
+   "repo": "dawidd612/dudeks-morphe-patches",
+   "url": "https://github.com/dawidd612/dudeks-morphe-patches",
+   "stars": 6,
+   "updated": "2026-11-06",
+   "author": "dawidd612",
+   "description": "App patches by Dudek, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/dawidd612/dudeks-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dawidd612/dudeks-morphe-patches",
+   "patches": [
+    {
+     "name": "Faster action feedback",
+     "description": "Shortens the action button's local progress feedback from 0.3 to 0.125 seconds.",
+     "versions": [
+      "com.tinyco.potter@7.3.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Faster dialogue text",
+     "description": "Reveals dialogue text at 100 characters per second. Dialogue choices and manual advancement remain available.",
+     "versions": [
+      "com.tinyco.potter@7.3.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Faster interaction fades",
+     "description": "Speeds up the brief pause and fade in the action-button completion animation.",
+     "options": [
+      {
+       "key": "speed",
+       "title": "Interaction fade speed",
+       "description": "Each stage takes 0.5 seconds on Normal, 0.25 on Fast, or 0.125 on Very Fast.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "fast",
+       "values": {
+        "Normal": "normal",
+        "Fast": "fast",
+        "Very Fast": "very-fast"
+       }
+      }
+     ],
+     "versions": [
+      "com.tinyco.potter@7.3.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Faster lesson feedback",
+     "description": "Shortens the pauses after focus minigames and lesson banners while keeping earned grades and lesson progress.",
+     "versions": [
+      "com.tinyco.potter@7.3.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide automatic paid greeting",
+     "description": "Hides the paid greeting and two verified automatic starter offers. The shop and manually opened offers remain available.",
+     "versions": [
+      "com.tinyco.potter@7.3.4 (experimental)"
+     ]
+    },
+    {
+     "name": "No energy consumption",
+     "description": "Keeps action costs without debiting energy. By default, each tap advances one point, even at an empty balance.",
+     "options": [
+      {
+       "key": "tapMode",
+       "title": "Interaction taps",
+       "description": "Advance one point per tap and show progress out of the original cost, or follow the game's tap setting.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "manual",
+       "values": {
+        "One point per tap": "manual",
+        "Game default": "game"
+       }
+      }
+     ],
+     "versions": [
+      "com.tinyco.potter@7.3.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Quicker outfit previews",
+     "description": "Shortens avatar preview camera transitions when changing clothing categories or slots.",
+     "versions": [
+      "com.tinyco.potter@7.3.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Quicker reward reveals",
+     "description": "Shortens three pauses in the reward reveal screen while keeping the original reward and collection flow.",
+     "versions": [
+      "com.tinyco.potter@7.3.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Skip local quest waits",
+     "description": "Experimental. Finishes the local countdown for an already eligible quest through its normal expiry path. Objective cooldowns and event schedules still apply.",
+     "versions": [
+      "com.tinyco.potter@7.3.4 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Asphali0n/hogwarts-mystery-morphe-patches",
+   "url": "https://github.com/Asphali0n/hogwarts-mystery-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-25",
+   "author": "Asphali0n",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Asphali0n/hogwarts-mystery-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Asphali0n/hogwarts-mystery-morphe-patches",
+   "patches": [
+    {
+     "name": "Change character",
+     "description": "Experimental. Changes your character's gender and house when the game loads. Nothing changes until you choose a value in the options. The Animagus form cannot be changed yet.",
+     "options": [
+      {
+       "key": "gender",
+       "title": "Gender",
+       "description": "The look is replaced by a random starter look, which you can edit in the wardrobe.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "unchanged",
+       "values": {
+        "Unchanged": "unchanged",
+        "Female": "female",
+        "Male": "male"
+       }
+      },
+      {
+       "key": "house",
+       "title": "House",
+       "description": "House to join. The game waits, and tells you why, while an activity or a quest that depends on your house is in progress.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "unchanged",
+       "values": {
+        "Unchanged": "unchanged",
+        "Gryffindor": "gryffindor",
+        "Hufflepuff": "hufflepuff",
+        "Ravenclaw": "ravenclaw",
+        "Slytherin": "slytherin"
+       }
+      },
+      {
+       "key": "copyAnimagusChoices",
+       "title": "Copy Animagus choices",
+       "description": "Preparation for changing the Animagus form. At each launch, copies the identifiers of the Animagus quest choices in your save to the clipboard.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Easier lesson minigames",
+     "description": "Experimental. Adds the skip button to graded spell traces, slows the Focus circle down and widens its target, widens the green zone of the tapping bar, shows the best answer to questions in green, and makes card pairs, sorting and Quidditch targets much easier. Each part can be turned off.",
+     "options": [
+      {
+       "key": "skipSpells",
+       "title": "Skip button on graded spells",
+       "description": "The skip button appears at once on every spell trace, including the graded ones of lessons. Skipping gives the best grade.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "easyCircle",
+       "title": "Slow circle, wide target",
+       "description": "The Focus circle is about 4.5 times slower and its outer dotted circle much larger. Tap while the moving line is between the two dotted circles.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "wideGreenZone",
+       "title": "Wide green zone on the tapping bar",
+       "description": "The green zone covers the top 85% of the bar. Tap quickly and the cursor stays in it.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "easyCards",
+       "title": "Card pairs shown",
+       "description": "Every card keeps showing its picture, and the time is three times longer.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "easySorting",
+       "title": "Sorting accepts any side",
+       "description": "An object counts as sorted in any of the areas, and the time is three times longer.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "easyTargets",
+       "title": "Easy Quidditch targets",
+       "description": "Any hit gets the best grade, from twice as far, in any order. Bludgers and barriers no longer count, and the time is twice as long.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "showAnswers",
+       "title": "Best answer in green",
+       "description": "Questions of lessons, dates and festivals, and choices of friendship activities.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Faster action feedback",
+     "description": "Shortens the action button's local progress feedback from 0.3 to 0.125 seconds.",
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Faster dialogue text",
+     "description": "Reveals dialogue text at 100 characters per second. Dialogue choices and manual advancement remain available.",
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Faster interaction fades",
+     "description": "Speeds up the brief pause and fade in the action-button completion animation.",
+     "options": [
+      {
+       "key": "speed",
+       "title": "Interaction fade speed",
+       "description": "Each stage takes 0.5 seconds on Normal, 0.25 on Fast, or 0.125 on Very Fast.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "fast",
+       "values": {
+        "Normal": "normal",
+        "Fast": "fast",
+        "Very Fast": "very-fast"
+       }
+      }
+     ],
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Faster lesson feedback",
+     "description": "Shortens the pauses after focus minigames and lesson banners while keeping earned grades and lesson progress.",
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Friendship and romance experience multiplier",
+     "description": "Experimental. Multiplies the friendship and romance experience you earn with characters. Each has its own whole number.",
+     "options": [
+      {
+       "key": "friendship",
+       "title": "Friendship multiplier",
+       "description": "Whole number from 1. With 10, 5 points become 50. One gain stops at the maximum level or, after it, at one friendship reward. \"No limit\" gets there every time.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 10,
+       "values": {
+        "Unchanged": 1,
+        "No limit": 2147483647
+       }
+      },
+      {
+       "key": "romance",
+       "title": "Romance multiplier",
+       "description": "Whole number from 1. One gain stops at the first romance level the story still locks, at the maximum level or, after it, at one romance reward. \"No limit\" gets there every time.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 10,
+       "values": {
+        "Unchanged": 1,
+        "No limit": 2147483647
+       }
+      }
+     ],
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Full health in duels",
+     "description": "Keeps your health at its maximum during duels and other turn-based fights. Your opponent still loses health normally.",
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Hide automatic paid greeting",
+     "description": "Hides the paid greeting and two verified automatic starter offers. The shop and manually opened offers remain available.",
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Immediate spell skip",
+     "description": "Experimental. Shows the game's skip button as soon as a spell has to be traced, without the usual wait. Skipping counts as a successful trace.",
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Maximum energy",
+     "description": "Experimental. Sets the maximum energy to a number you choose, from 1 with no upper limit. Energy already owned above it is kept.",
+     "options": [
+      {
+       "key": "maximum",
+       "title": "Maximum energy",
+       "description": "Whole number from 1. \"No limit\" is 2147483647, the largest number this option can hold.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 100,
+       "values": {
+        "No limit": 2147483647
+       }
+      }
+     ],
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "No energy consumption",
+     "description": "Keeps action costs without debiting energy. By default, each tap advances one point, even at an empty balance.",
+     "options": [
+      {
+       "key": "tapMode",
+       "title": "Interaction taps",
+       "description": "Advance one point per tap and show progress out of the original cost, or follow the game's tap setting.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "manual",
+       "values": {
+        "One point per tap": "manual",
+        "Game default": "game"
+       }
+      }
+     ],
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "No page consumption",
+     "description": "Experimental. Keeps your pages when you replay an event in the Memory Book or exchange pages for notebooks. Memory Book events can be started at any balance.",
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Quicker outfit previews",
+     "description": "Shortens avatar preview camera transitions when changing clothing categories or slots.",
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Quicker reward reveals",
+     "description": "Shortens three pauses in the reward reveal screen while keeping the original reward and collection flow.",
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Save export and import",
+     "description": "Lets the companion app HM Sauvegarde export the game's account to a file and import it back, without root.",
+     "versions": []
+    },
+    {
+     "name": "Skip local quest waits",
+     "description": "Experimental. Finishes the local countdown for an already eligible quest through its normal expiry path. Objective cooldowns and event schedules still apply.",
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Star rewards multiplier",
+     "description": "Experimental. Multiplies the reward you choose after each star of an activity by a whole number you choose, on the choice screen and when it is granted.",
+     "options": [
+      {
+       "key": "multiplier",
+       "title": "Multiplier",
+       "description": "Whole number from 1, with no upper limit. With 10, 1 courage point becomes 10. 1 keeps the original rewards.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 10,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    },
+    {
+     "name": "Unlimited timer toffees",
+     "description": "Experimental. Regular, premium and add-time toffees are not used up. Opening a toffee screen tops up each kind to a minimum you choose.",
+     "options": [
+      {
+       "key": "minimum",
+       "title": "Minimum stock",
+       "description": "Whole number from 0, with no upper limit. Opening a toffee screen tops up each kind of toffee to this number. 0 gives none.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 1,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.tinyco.potter@7.4.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "package": "app.vela",
+ "name": "Vela Maps",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Receive alerts from a third-party application",
+     "description": "Receives road warnings, current speed, speed limits and average-zone progress from a third-party application through an extendable provider interface, in Vela and on Android Auto, with native fallback, silent provider startup and automatic engine recovery. Today it supports the patched Waze (De-Waze) and Flitsmeister from Dutch App Patches (gitlab.com/johninnld/nl-morphe-patches); further providers can be added.",
+     "default": true,
+     "versions": [
+      "app.vela@0.5.2621"
+     ]
+    }
+   ]
+  }
+ ]
+}

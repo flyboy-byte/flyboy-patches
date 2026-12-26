@@ -1,0 +1,165 @@
+{
+ "package": "ch.protonmail.android",
+ "name": "Proton Mail",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces the dark theme background with pure black and can dim menus, bars and buttons.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Choose launcher icon",
+     "description": "Adds Dark, Purple and Black Proton Mail icons to the patches menu. Unavailable while the discreet app icon is on.",
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Custom accent color",
+     "description": "Changes the accent color. Choose a color in the patches menu.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Receives push notifications through MicroG. Requires MicroG 7, or MicroG 8 if selected in the options.",
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "7",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Hide layout components",
+     "description": "Adds settings to hide the Subscription and Report a problem sidebar entries.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Hide upgrade promotions",
+     "description": "Hides upgrade buttons, sidebar promotions, upgrade banners and promotional screens.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Keep list position",
+     "description": "Keeps the message list in place when selecting emails and shows Select All in the toolbar.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "M3E loading indicator",
+     "description": "Shows pull to refresh and loading spinners as the Material 3 Expressive shape-morphing loading indicator.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Material 3 switches",
+     "description": "Shows switches in the Material 3 style with check and close icons.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Per-account notifications",
+     "description": "Turns off new mail notifications for chosen signed-in accounts, with a switch for each account in the patches menu.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Remove 'Sent from' signature",
+     "description": "Removes the 'Sent from Proton Mail' signature and unlocks the mobile signature setting.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Remove free accounts limit",
+     "description": "Removes the limit on signed-in free accounts.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Scheduled Trash and Spam deletion",
+     "description": "Deletes all messages in Trash and Spam on separate configurable schedules, also while the app is closed. Deleted messages cannot be recovered.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Swipe to switch accounts",
+     "description": "Switches between signed-in accounts by swiping up or down on the account avatar.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    },
+    {
+     "name": "Unlock custom time picker",
+     "description": "Enables picking a custom date and time when snoozing conversations and scheduling messages.",
+     "default": true,
+     "versions": [
+      "ch.protonmail.android@7.12.13",
+      "ch.protonmail.android@7.12.14"
+     ]
+    }
+   ]
+  }
+ ]
+}

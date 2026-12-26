@@ -1,0 +1,45 @@
+{
+ "package": "com.risesci.nyx",
+ "name": "RISE Sleep Tracker",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Stops crash and error reports from reaching Sentry.",
+     "default": true,
+     "versions": [
+      "com.risesci.nyx@Android V1.79.4",
+      "com.risesci.nyx@Android V1.79.5"
+     ]
+    },
+    {
+     "name": "Disable usage tracking",
+     "description": "Stops app usage events from being uploaded. Local usage tracking remains enabled.",
+     "default": true,
+     "versions": [
+      "com.risesci.nyx@Android V1.79.4",
+      "com.risesci.nyx@Android V1.79.5"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the energy schedule, habit tools, smart alarm and progress insights. Requires a RISE account.",
+     "default": true,
+     "versions": [
+      "com.risesci.nyx@Android V1.79.4",
+      "com.risesci.nyx@Android V1.79.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

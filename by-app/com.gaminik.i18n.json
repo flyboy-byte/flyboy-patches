@@ -1,0 +1,48 @@
+{
+ "package": "com.gaminik.i18n",
+ "name": "Gaminik",
+ "bundles": [
+  {
+   "repo": "HaiGH-Space/morphe-patches",
+   "url": "https://github.com/HaiGH-Space/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-26",
+   "author": "HaiGH-Space",
+   "description": "Custom patches for apps. Have an app you want patched? Open an issue! If you find these patches useful, consider giving the repo a star ⭐.",
+   "changelogUrl": "https://raw.githubusercontent.com/HaiGH-Space/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HaiGH-Space/morphe-patches",
+   "patches": [
+    {
+     "name": "Ad & Tracker Removal",
+     "description": "Bypasses rewarded ads by automatically granting rewards and finishing ad activities instantly, and strips ad trackers.",
+     "versions": [
+      "com.gaminik.i18n@6.1.1"
+     ]
+    },
+    {
+     "name": "Bypass Unofficial Version Warning",
+     "description": "Completely bypasses Gaminik's native security verification, Play Integrity warmup, neutralizes unofficial version dialogs, and safely intercepts all error toasts.",
+     "default": true,
+     "versions": [
+      "com.gaminik.i18n@6.1.1"
+     ]
+    },
+    {
+     "name": "Offline & Local OCR Default",
+     "description": "Defaults OCR engine to local on-device ML Kit (FastLocal/AccurateLocal) for reliable offline translation and text recognition.",
+     "versions": [
+      "com.gaminik.i18n@6.1.1"
+     ]
+    },
+    {
+     "name": "Unlock Pro & Bypass Login",
+     "description": "Unlocks active points/trial windows, bypasses login checks, and enables offline translation unlimited.",
+     "default": true,
+     "versions": [
+      "com.gaminik.i18n@6.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

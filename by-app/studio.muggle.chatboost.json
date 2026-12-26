@@ -1,0 +1,46 @@
+{
+ "package": "studio.muggle.chatboost",
+ "name": "ChatBoost",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Turns on ChatBoost premium so the app's paid features and UI open up. Premium is decided by a single internal flag holder whose two flags both ship hardcoded off, so forcing them on makes the entitlement flow report premium no matter what Google Play Billing says, and every gate reads that one flow. One thing to know: ChatBoost is bring your own key, so the AI runs on your own provider API keys and was never part of the subscription. This unlocks the client-side paid features and UX, not free AI usage. The AI already runs on your keys.",
+     "default": true,
+     "versions": [
+      "studio.muggle.chatboost@3.23.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kiraio-moe/Lain-Patches",
+   "url": "https://github.com/kiraio-moe/Lain-Patches",
+   "stars": 79,
+   "updated": "2026-08-20",
+   "author": "kiraio-moe",
+   "description": "Morphe patches ✨",
+   "changelogUrl": "https://raw.githubusercontent.com/kiraio-moe/Lain-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kiraio-moe/Lain-Patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Unlock all premium benefits.",
+     "default": true,
+     "versions": [
+      "studio.muggle.chatboost@3.24.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

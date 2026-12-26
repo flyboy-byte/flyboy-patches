@@ -1,0 +1,204 @@
+{
+ "package": "com.scores365",
+ "name": "365Scores",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "AMOLED black",
+     "description": "Makes the dark theme pure black on OLED screens.",
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Disable nags",
+     "description": "Stops the rating, tournament promotion and onboarding pop-ups.",
+     "default": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Disables the update prompts.",
+     "default": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks premium features.",
+     "default": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes Google sign-in and Google services work. Requires MicroG RE.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of the patched app. Keep the original to install over the existing app. A different name installs next to it, but can break features that are tied to the original package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.scores365",
+       "values": {
+        "Original (recommended)": "com.scores365",
+        "Clone": "com.scores365.morphe"
+       }
+      }
+     ],
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Hide competitions",
+     "description": "Hides the competitions you pick in Patch settings from the match lists.",
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Hide countries",
+     "description": "Hides every competition of the countries you pick in Patch settings from the match lists.",
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Adds switches to hide tabs from the bottom bar.",
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Patch settings",
+     "description": "Adds a screen to turn supported features on or off.",
+     "default": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Spoiler-free mode",
+     "description": "Lets you hide scores and goal alerts for matches and competitions you mark.",
+     "default": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Fixes Google features that check the app's original signature.",
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Lets the app icon follow Android's themed icons.",
+     "default": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Copy match details",
+     "description": "Adds a button to match pages that copies the match as text.",
+     "preRelease": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Default match tab",
+     "description": "Adds a setting to open match pages on the tab you choose.",
+     "preRelease": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reports.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Hide competition cards",
+     "description": "Adds switches to hide cards on competition pages.",
+     "preRelease": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Hide competition types",
+     "description": "Adds switches that hide women's, youth, reserve, friendly and lower league competitions.",
+     "preRelease": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Hide competitions by name",
+     "description": "Hides competitions whose name has one of your words.",
+     "preRelease": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Hide finished matches",
+     "description": "Hides today's finished matches on All Scores.",
+     "preRelease": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Hide match tabs",
+     "description": "Adds switches to hide tabs on the match page.",
+     "preRelease": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    },
+    {
+     "name": "Keep screen on during matches",
+     "description": "Keeps the screen on while a match page is open.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.scores365@15.0.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "package": "com.mventus.ncell.activity",
+ "name": "Ncell App",
+ "bundles": [
+  {
+   "repo": "VoidPanther0/voidpanther-patches",
+   "url": "https://github.com/VoidPanther0/voidpanther-patches",
+   "stars": 3,
+   "updated": "2026-12-25",
+   "author": "VoidPanther0",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/VoidPanther0/voidpanther-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=VoidPanther0/voidpanther-patches",
+   "patches": [
+    {
+     "name": "Bypass Ncell certificate pinning",
+     "description": "Skips installation of the OkHttp certificate pinner built from the React Native pin config. Server-side checks are unaffected.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell AppMeasurement components",
+     "description": "Disables the Google Analytics AppMeasurement receiver and services, so queued events are not uploaded.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell Crashlytics collection",
+     "description": "Disables Firebase Crashlytics collection by overriding the existing manifest metadata.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell Crashlytics reporting",
+     "description": "No-ops Firebase Crashlytics exception and log reporting calls.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell Crashlytics runtime collection",
+     "description": "No-ops Firebase Crashlytics collection toggles so runtime calls cannot re-enable crash reporting.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell Firebase Analytics collection",
+     "description": "Disables Firebase Analytics collection and automatic screen reporting by overriding the existing manifest metadata.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell Firebase Performance collection",
+     "description": "Disables Firebase Performance monitoring collection by overriding the existing manifest metadata.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell Microsoft Clarity",
+     "description": "Prevents Microsoft Clarity session replay from initializing.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell SSAID collection",
+     "description": "Disables Google Analytics SSAID collection by overriding the existing manifest metadata.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell WebView debugging",
+     "description": "Prevents React Native WebView from enabling WebContents debugging.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell advertising ID collection",
+     "description": "Disables Google Analytics advertising ID collection by overriding the existing manifest metadata.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell app backup",
+     "description": "Forces android:allowBackup to false on the application manifest.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    },
+    {
+     "name": "Disable Ncell debuggable flag",
+     "description": "Forces android:debuggable to false on the application manifest.",
+     "versions": [
+      "com.mventus.ncell.activity@8.4.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

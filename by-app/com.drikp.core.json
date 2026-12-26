@@ -1,0 +1,42 @@
+{
+ "package": "com.drikp.core",
+ "name": "Hindu Calendar - Drik Panchang",
+ "bundles": [
+  {
+   "repo": "Ashishsri2018/drikpanchang-patches",
+   "url": "https://github.com/Ashishsri2018/drikpanchang-patches",
+   "stars": 1,
+   "updated": "2026-12-22",
+   "author": "Ashishsri2018",
+   "description": "Morphe patches for Hindu Calendar - Drik Panchang",
+   "changelogUrl": "https://raw.githubusercontent.com/Ashishsri2018/drikpanchang-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ashishsri2018/drikpanchang-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP checks",
+     "description": "Disables PairIP signature verification, the Play license check entry points and the PairIP startup program. Required for the re-signed patched app to start; enable it together with the other patches.",
+     "default": true,
+     "versions": [
+      "com.drikp.core@2.6.7"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Disables the ads SDK initialization and banner, native and interstitial ads; removes ad permissions.",
+     "default": true,
+     "versions": [
+      "com.drikp.core@2.6.7"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Disables Firebase Crashlytics reporting, Analytics screen reporting and the measurement, sessions and data-transport upload components; removes the install-referrer permission. Firebase initialization is kept so FCM push reminders keep working.",
+     "default": true,
+     "versions": [
+      "com.drikp.core@2.6.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

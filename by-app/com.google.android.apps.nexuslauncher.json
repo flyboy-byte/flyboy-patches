@@ -1,0 +1,44 @@
+{
+ "package": "com.google.android.apps.nexuslauncher",
+ "name": "Pixel Launcher",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Icon pack",
+     "description": "Adds an icon pack choice to Home settings. Root (mount) install only.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "ROM compatibility layer",
+     "description": "Lets Pixel Launcher run on non-Pixel Android 16 ROMs, -tested in HyperOS",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.nexuslauncher@16"
+     ]
+    }
+   ]
+  }
+ ]
+}

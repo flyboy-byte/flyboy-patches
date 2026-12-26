@@ -1,0 +1,36 @@
+{
+ "package": "com.ensembleai.scoutai",
+ "name": "Atlas Photo",
+ "bundles": [
+  {
+   "repo": "franticg33k/morphe-patches",
+   "url": "https://github.com/franticg33k/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-22",
+   "author": "franticg33k",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/franticg33k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=franticg33k/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove License Activity",
+     "description": "Removes the PairIP LicenseActivity from AndroidManifest.xml.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove License Check",
+     "description": "Bypasses the PairIP Google Play Licensing check so Atlas Photo runs without a valid Play Store license.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Forces Atlas Photo's Hermes (React Native) JS runtime to treat every session as a Pro subscriber by patching the setIsProMember store writer, so the isProMember flag is always truthy. Unlocks all Pro features and removes the Pro paywall.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

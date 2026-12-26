@@ -1,0 +1,112 @@
+{
+ "package": "com.mojang.minecraftpe",
+ "name": "Minecraft",
+ "bundles": [
+  {
+   "repo": "hajs110208/morphe-patches",
+   "url": "https://github.com/hajs110208/morphe-patches",
+   "stars": 6,
+   "updated": "2026-12-15",
+   "author": "hajs110208",
+   "description": "Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/hajs110208/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hajs110208/morphe-patches",
+   "patches": [
+    {
+     "name": "Add documents provider",
+     "description": "Adds a documents provider so the app's data folders can be accessed from the system file manager.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Add mtbinloader2 lib",
+     "description": "Add libmtbinloader2.so to the app's native library path.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Change Package Name",
+     "description": "Changes the app package name to install patch without uninstalling original app. By default, .morphe is appended.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name to use for the cloned app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Default",
+       "values": {
+        "Default": "Default"
+       }
+      },
+      {
+       "key": "updatePermissions",
+       "title": "Update permissions",
+       "description": "Update custom permissions declared by the app. Fixes installation conflicts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "updateProviders",
+       "title": "Update providers",
+       "description": "Update provider names declared by the app. Fixes installation conflicts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Change app branding",
+     "description": "Changes the app name shown in the launcher.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name of the app shown in the launcher.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Minecraft Patch",
+       "values": {
+        "Minecraft Patch": "Minecraft Patch"
+       }
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Change app icon",
+     "description": "Replaces the app icon shown in the launcher into the patch logo. You can set a custom icon if you want other icons.",
+     "options": [
+      {
+       "key": "iconPath",
+       "title": "Custom icon",
+       "description": "Icon file (png) Leave empty to use the default icon.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Foreground service",
+     "description": "Keeps game running in the background.",
+     "versions": []
+    },
+    {
+     "name": "Remove music",
+     "description": "Removes music files. This reduces app size.",
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

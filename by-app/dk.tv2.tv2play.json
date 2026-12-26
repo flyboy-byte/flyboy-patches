@@ -1,0 +1,79 @@
+{
+ "package": "dk.tv2.tv2play",
+ "name": "TV 2 Play",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes the ads played before videos.",
+     "default": true,
+     "versions": [
+      "dk.tv2.tv2play@2026.12-1"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Disables the rating prompt.",
+     "default": true,
+     "versions": [
+      "dk.tv2.tv2play@2026.12-1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics.",
+     "default": true,
+     "versions": [
+      "dk.tv2.tv2play@2026.12-1"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Disables the optional update prompt.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "dk.tv2.tv2play@2026.12-1"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Hides the tabs you choose from the bottom bar.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideLive",
+       "title": "Hide Live",
+       "description": "Removes the Live tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSearch",
+       "title": "Hide Search",
+       "description": "Removes the Search tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "dk.tv2.tv2play@2026.12-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

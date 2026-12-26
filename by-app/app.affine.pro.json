@@ -1,0 +1,26 @@
+{
+ "package": "app.affine.pro",
+ "name": "AFFiNE",
+ "bundles": [
+  {
+   "repo": "picarica/My-moprhe-patches",
+   "url": "https://github.com/picarica/My-moprhe-patches",
+   "stars": 3,
+   "updated": "2026-09-25",
+   "author": "picarica",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/picarica/My-moprhe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=picarica/My-moprhe-patches",
+   "patches": [
+    {
+     "name": "Remove Google requirements",
+     "description": "Removes Google Play PairIP licensing, Firebase/Google startup components, analytics permissions, and AFFiNE's explicit Crashlytics startup call.",
+     "default": true,
+     "versions": [
+      "app.affine.pro@0.27.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

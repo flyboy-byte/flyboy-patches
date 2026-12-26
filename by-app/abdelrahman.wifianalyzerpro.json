@@ -1,0 +1,26 @@
+{
+ "package": "abdelrahman.wifianalyzerpro",
+ "name": "WiFi Analyzer",
+ "bundles": [
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 10,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Unlock Pro & Disable Rate Dialog",
+     "description": "Forces the premium check to always return true, unlocking every Pro feature, and stops the in-app \"rate us\" dialog from ever triggering.",
+     "default": true,
+     "versions": [
+      "abdelrahman.wifianalyzerpro@9.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "package": "com.bleacherreport.android.teamstream",
+ "name": "Bleacher Report",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes ads from feeds, articles and the splash screen.",
+     "default": true,
+     "versions": [
+      "com.bleacherreport.android.teamstream@11.16.0.40"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.bleacherreport.android.teamstream@11.16.0.40"
+     ]
+    },
+    {
+     "name": "Hide betting content",
+     "description": "Hides odds and betting content.",
+     "versions": [
+      "com.bleacherreport.android.teamstream@11.16.0.40"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Disables the optional update prompt.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.bleacherreport.android.teamstream@11.16.0.40"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Hides the tabs you choose from the bottom bar.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideSearch",
+       "title": "Hide Search",
+       "description": "Removes the Search tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideFollowing",
+       "title": "Hide Following",
+       "description": "Removes the Following tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideAlerts",
+       "title": "Hide Alerts",
+       "description": "Removes the Alerts tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideScores",
+       "title": "Hide Scores",
+       "description": "Removes the Scores tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideMyBr",
+       "title": "Hide My B/R",
+       "description": "Removes the My B/R tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.bleacherreport.android.teamstream@11.16.0.40"
+     ]
+    }
+   ]
+  }
+ ]
+}

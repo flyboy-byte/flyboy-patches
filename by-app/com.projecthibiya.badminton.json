@@ -1,0 +1,34 @@
+{
+ "package": "com.projecthibiya.badminton",
+ "name": "Badminton 27",
+ "bundles": [
+  {
+   "repo": "binolus/bino-morphe-patch",
+   "url": "https://github.com/binolus/bino-morphe-patch",
+   "stars": 1,
+   "updated": "2026-12-26",
+   "author": "binolus",
+   "description": "Custom Morphe patches for supported apps",
+   "changelogUrl": "https://raw.githubusercontent.com/binolus/bino-morphe-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=binolus/bino-morphe-patch",
+   "patches": [
+    {
+     "name": "Google login via MicroG-RE",
+     "description": "Routes Google sign-in to MicroG-RE (supports both the app.revanced.android.gms and app.morphe.android.gms packages), spoofs the original package and signing certificate, and forces the legacy Google Sign-In flow. Requires MicroG-RE installed and signed in.",
+     "default": true,
+     "versions": [
+      "com.projecthibiya.badminton@1.2.1"
+     ]
+    },
+    {
+     "name": "Remove paywall and ads",
+     "description": "Unlocks the full game (one-time purchase) and disables career ads.",
+     "default": true,
+     "versions": [
+      "com.projecthibiya.badminton@1.2.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

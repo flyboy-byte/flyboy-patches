@@ -1,0 +1,130 @@
+{
+ "package": "com.myntra.android",
+ "name": "Myntra",
+ "bundles": [
+  {
+   "repo": "debakarr/morphe-patches",
+   "url": "https://github.com/debakarr/morphe-patches",
+   "stars": 5,
+   "updated": "2026-10-12",
+   "author": "debakarr",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/debakarr/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=debakarr/morphe-patches",
+   "patches": [
+    {
+     "name": "Install alongside original",
+     "description": "Installs the patched app under its own package name and app name, so the original app stays installed. Push notifications and some sign-in options may not work in the separate copy. Disable it to replace the original app instead.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageSuffix",
+       "title": "Package name suffix",
+       "description": "Appended to the original package name, e.g. com.meesho.supply.sorted. Every copy installed on a device needs a different suffix.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "sorted",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown under the launcher icon. \"Default\" adds \" Sorted\" to the original name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Default",
+       "values": null
+      }
+     ],
+     "versions": [
+      "in.amazon.mShop.android.shopping@32.18.0.300",
+      "in.amazon.mShop.android.shopping@32.16.2.300",
+      "com.amazon.mShop.android.shopping@32.13.2.100",
+      "com.flipkart.android@9.15",
+      "com.flipkart.android@9.13",
+      "com.myntra.android@4.2609.30",
+      "com.meesho.supply@29.6",
+      "com.meesho.supply@29.5"
+     ]
+    },
+    {
+     "name": "Sort by number of ratings",
+     "description": "Adds Sort (off / most rated / top rated), 4★+, Hide ads and a 'Ranked' list to Myntra search and listing pages. The ranked list orders every page the app has loaded.",
+     "versions": [
+      "com.myntra.android@4.2609.30"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "quantavil/shopping-morphe-patches",
+   "url": "https://github.com/quantavil/shopping-morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-09",
+   "author": "quantavil",
+   "description": "Morphe patches for Amazon India, Flipkart, Myntra and Meesho.",
+   "changelogUrl": "https://raw.githubusercontent.com/quantavil/shopping-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=quantavil/shopping-morphe-patches",
+   "patches": [
+    {
+     "name": "Block analytics and tracking",
+     "description": "Removes ad-ID, AdServices and install-referrer permissions, disables AdMob start-up and measurement components, and turns Firebase Analytics, Crashlytics, Performance, AppsFlyer, Facebook App Events, and Amazon APS/Nexus metrics into no-ops. Shopping, login, payments, push notifications and the stores' own sponsored listings are not touched.",
+     "versions": [
+      "in.amazon.mShop.android.shopping@32.20.2.300",
+      "com.flipkart.android@9.16",
+      "com.myntra.android@4.2611.16",
+      "com.meesho.supply@30.3",
+      "in.pricehistory.app@20.4.0"
+     ]
+    },
+    {
+     "name": "Install alongside original",
+     "description": "Installs the patched app under its own package name and app name, so the original app stays installed. Push notifications and some sign-in options may not work in the separate copy. Disable it to replace the original app instead.",
+     "options": [
+      {
+       "key": "packageSuffix",
+       "title": "Package name suffix",
+       "description": "Appended to the original package name, e.g. com.meesho.supply.morphe. Every copy installed on a device needs a different suffix.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "morphe",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown under the launcher icon. \"Default\" keeps the original name (or adds \" Morphe\" if \"Add \\\"Morphe\\\" to app name\" is enabled).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Default",
+       "values": null
+      },
+      {
+       "key": "addMorpheToName",
+       "title": "Add \"Morphe\" to app name",
+       "description": "Appends \" Morphe\" to the launcher name when App name is \"Default\" so the sideloaded icon is easy to tell apart from the original.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "in.amazon.mShop.android.shopping@32.20.2.300",
+      "com.flipkart.android@9.16",
+      "com.myntra.android@4.2611.16",
+      "com.meesho.supply@30.3",
+      "in.pricehistory.app@20.4.0"
+     ]
+    },
+    {
+     "name": "Sort by number of ratings",
+     "description": "Adds Sort (off / most / top / best rated), 4★+, Hide ads, a 'Ranked' list, and Price History lookup to Myntra listings and product pages.",
+     "versions": [
+      "com.myntra.android@4.2611.16"
+     ]
+    }
+   ]
+  }
+ ]
+}

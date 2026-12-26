@@ -1,0 +1,112 @@
+{
+ "package": "com.microsoft.office.officehubrow",
+ "name": "Microsoft Copilot",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Bypass code transparency check",
+     "description": "Skips only the Code Transparency DEX/.so digest comparison so the patched Copilot build can open instead of showing the 'Can't open app' dialog, while still parsing the stock JWT trust chain. Account and M365 licensing checks remain native/server-side.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "com.microsoft.office.officehubrow@16.0.20813.20018"
+     ]
+    },
+    {
+     "name": "Debloat manifest",
+     "description": "Disables the exported Compose preview tooling activity in the manifest. Keeps Copilot document, Lens, Teams, Intune and accounting components untouched.",
+     "default": true,
+     "category": "Debloat",
+     "versions": [
+      "com.microsoft.office.officehubrow@16.0.20813.20018"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Stops Microsoft Aria/ACT, UCS, AppCenter/MERP, Sentry, Singular and native Office Diagnostics trace telemetry initialization and events, removes telemetry-only manifest components, strips Microsoft/Firebase auto-session and analytics opt-ins, and keeps Firebase messaging, account sign-in and Copilot features intact.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.microsoft.office.officehubrow@16.0.20813.20018"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Suppresses Microsoft Copilot's forced and optional app-upgrade dialogs plus the Play Core in-app update nudge at launch. Manual store updates remain available; the app keeps running on the installed build.",
+     "default": true,
+     "category": "Quality of life",
+     "versions": [
+      "com.microsoft.office.officehubrow@16.0.20813.20018"
+     ]
+    },
+    {
+     "name": "Fix Microsoft account sign-in",
+     "description": "Restores the original Microsoft signing-certificate SHA-1 in Copilot's MSAL/OneAuth redirect URI so Microsoft account login no longer fails with invalid_request after Morphe re-signing. Account, MFA and M365 licensing checks stay native/server-side.",
+     "default": true,
+     "category": "Login",
+     "versions": [
+      "com.microsoft.office.officehubrow@16.0.20813.20018"
+     ]
+    },
+    {
+     "name": "Google Sign-In support",
+     "description": "Enables native GmsCore account compatibility for Microsoft Copilot after re-signing (original-certificate identity metadata, package visibility, account permissions and Google package/action rewrites) and routes its Google ID-token Credential Manager requests through the installed MicroG account picker. Requires an installed MicroG/gmsCore fork with a signed-in Google account; Microsoft and Google server-side account checks still apply.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.officehubrow@16.0.20813.20018"
+     ]
+    },
+    {
+     "name": "Hide upgrade nudges",
+     "description": "Suppresses client-side Copilot AI upsell nudges and the premium feature upsell bottom sheet. Does not unlock Copilot Pro/Cowork Premium or remove server-driven trial/upgrade banners. Off by default.",
+     "category": "Quality of life",
+     "versions": [
+      "com.microsoft.office.officehubrow@16.0.20813.20018"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a Morphe settings menu with recovery, backup/restore and the Telegram updates link, opened from the launcher icon long-press shortcut and a bottom-right Morphe 'M' FAB on the app's settings screen.",
+     "default": true,
+     "category": "Settings",
+     "versions": [
+      "com.microsoft.office.officehubrow@16.0.20813.20018"
+     ]
+    },
+    {
+     "name": "Show hidden developer settings",
+     "description": "Adds an optional 'Copilot dev settings' launcher entry for Copilot's built-in Fluid Developer Settings and Discover Diagnostics UI (client request overrides such as endpoint, force-generate and tier hints). It does not bypass Microsoft account or M365 entitlements. Off by default.",
+     "category": "Debug",
+     "versions": [
+      "com.microsoft.office.officehubrow@16.0.20813.20018"
+     ]
+    },
+    {
+     "name": "Skip Copilot onboarding",
+     "description": "Suppresses Copilot's first-run welcome/FRE decision pipeline. Privacy, sign-in, consent and legal screens are untouched; verify after app updates. Off by default.",
+     "category": "Quality of life",
+     "versions": [
+      "com.microsoft.office.officehubrow@16.0.20813.20018"
+     ]
+    },
+    {
+     "name": "Strip ad identifiers",
+     "description": "Removes Microsoft Copilot's advertising-ID and install-referrer permissions from the manifest. Static manifest change: does not disable the app's telemetry SDKs or advertising services.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.officehubrow@16.0.20813.20018"
+     ]
+    }
+   ]
+  }
+ ]
+}

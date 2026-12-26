@@ -1,0 +1,26 @@
+{
+ "package": "com.anonymousaliens.cu",
+ "name": "Collegia",
+ "bundles": [
+  {
+   "repo": "thebugsmith/bugsmith-morphe-patches",
+   "url": "https://github.com/thebugsmith/bugsmith-morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-26",
+   "author": "thebugsmith",
+   "description": "Patches for apps I like for use.",
+   "changelogUrl": "https://raw.githubusercontent.com/thebugsmith/bugsmith-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=thebugsmith/bugsmith-morphe-patches",
+   "patches": [
+    {
+     "name": "Collegia remove ads",
+     "description": "Removes the automatic fullscreen popup ads (interstitials and app open) and banner ads by failing the AdMob loads; opt-in rewarded ads keep working. Also passes the PairIP local installer check so the re-signed build starts without the license dialog.",
+     "default": true,
+     "versions": [
+      "com.anonymousaliens.cu@16.046"
+     ]
+    }
+   ]
+  }
+ ]
+}

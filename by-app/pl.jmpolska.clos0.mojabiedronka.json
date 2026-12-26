@@ -1,0 +1,104 @@
+{
+ "package": "pl.jmpolska.clos0.mojabiedronka",
+ "name": "Moja Biedronka",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 30,
+   "updated": "2026-12-21",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps, just like adblocker - but for Android ⚠️ ONLY patches - no proprietary code, extracted or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Auto Shakeomat",
+     "description": "Plays the Shakeomat as soon as its screen opens, so there is no need to shake the phone or tap the button.",
+     "default": true,
+     "versions": [
+      "pl.jmpolska.clos0.mojabiedronka@2.27.0"
+     ]
+    },
+    {
+     "name": "Block telemetry",
+     "description": "Blocks Firebase Analytics, Crashlytics and Performance, Sentry, the app's own analytics event dispatcher and removes the advertising ID permissions. Push notifications are left on.",
+     "default": true,
+     "versions": [
+      "pl.jmpolska.clos0.mojabiedronka@2.27.0"
+     ]
+    },
+    {
+     "name": "Hide Wrapped",
+     "description": "Removes the yearly Wrapped summary card from the home screen.",
+     "default": true,
+     "versions": [
+      "pl.jmpolska.clos0.mojabiedronka@2.27.0"
+     ]
+    },
+    {
+     "name": "Hide extra carousels",
+     "description": "Removes the product and offer carousels from the home screen, except the first one, which holds the Shakeomat. The coupons and offers screens are unchanged.",
+     "default": true,
+     "versions": [
+      "pl.jmpolska.clos0.mojabiedronka@2.27.0"
+     ]
+    },
+    {
+     "name": "Hide leaflets",
+     "description": "Removes the leaflets (gazetki) carousel from the home screen.",
+     "default": true,
+     "versions": [
+      "pl.jmpolska.clos0.mojabiedronka@2.27.0"
+     ]
+    },
+    {
+     "name": "Hide loyalty card",
+     "description": "Removes the loyalty (Moja Biedronka card and points) section from the home screen.",
+     "versions": [
+      "pl.jmpolska.clos0.mojabiedronka@2.27.0"
+     ]
+    },
+    {
+     "name": "Hide promo banners",
+     "description": "Removes the promo banners (BH banner) from the home screen.",
+     "default": true,
+     "versions": [
+      "pl.jmpolska.clos0.mojabiedronka@2.27.0"
+     ]
+    },
+    {
+     "name": "Hide sponsored ads",
+     "description": "Removes the sponsored ad slot from the home screen. Its ad request and impression tracking are never made.",
+     "default": true,
+     "versions": [
+      "pl.jmpolska.clos0.mojabiedronka@2.27.0"
+     ]
+    },
+    {
+     "name": "Hide store header",
+     "description": "Removes the store section (your store, opening hours) from the home screen.",
+     "versions": [
+      "pl.jmpolska.clos0.mojabiedronka@2.27.0"
+     ]
+    },
+    {
+     "name": "Hide stories",
+     "description": "Removes the stories row from the home screen.",
+     "default": true,
+     "versions": [
+      "pl.jmpolska.clos0.mojabiedronka@2.27.0"
+     ]
+    },
+    {
+     "name": "Hide what's new",
+     "description": "Removes the What's new section from the home screen.",
+     "default": true,
+     "versions": [
+      "pl.jmpolska.clos0.mojabiedronka@2.27.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

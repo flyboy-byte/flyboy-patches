@@ -1,0 +1,511 @@
+{
+ "package": "com.lemon.lvoverseas",
+ "name": "CapCut",
+ "bundles": [
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 121,
+   "updated": "2026-12-26",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "CapCut Creator Accessibility",
+     "description": "Highlight timeline and audio playheads, emphasize export progress, warn about low storage on export screens, and keep the export screen awake. Each option starts off.",
+     "default": true,
+     "category": "01 · Editing accessibility",
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Isolated Workspace",
+     "description": "Install as CapCut X0R with separate app storage beside the original CapCut installation.",
+     "category": "02 · Packaging",
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Allow Asset Hosts",
+     "description": "Let CapCut API and asset domains pass the built-in network domain filter. Other domains keep the original rules.",
+     "category": "05 · Connectivity",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Alternate API Endpoints",
+     "description": "Use the v2-boot hosts for editor, template, commerce and account requests. Stopped content from loading in testing; leave off unless the default hosts are blocked.",
+     "category": "05 · Connectivity",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Block Login Screens",
+     "description": "Cancel every request to open the sign-in screen. You cannot sign in while this is applied.",
+     "category": "04 · Interface",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Block Telemetry",
+     "description": "Opt out of Google and Firebase measurement, remove advertising ID permissions, and drop AppLog custom events. Other diagnostics may still be sent.",
+     "category": "03 · Privacy",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Bypass Region Blocks",
+     "description": "Ignore the on-device list of features hidden by region. Content refused by the server stays unavailable.",
+     "category": "05 · Connectivity",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Disable Forced Update",
+     "description": "Stop the server-controlled update popup from appearing.",
+     "category": "04 · Interface",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Effects Compatibility",
+     "description": "Request effects as a desktop client without the device ID. Try only if effects fail to load.",
+     "category": "05 · Connectivity",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Locale Slimmer",
+     "description": "Remove in-app translation files for languages you do not keep. English is always kept.",
+     "category": "02 · Packaging",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "capcutLanguages",
+       "title": "Languages to keep",
+       "description": "Comma-separated language codes, for example en,vi,pt.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "en,vi",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Remove Ads",
+     "description": "Report splash and configured ad placements as disabled. Rewards that require watching an ad are not granted.",
+     "category": "04 · Interface",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Remove Login Prompts",
+     "description": "Hide the sign-in prompts shown at startup and around export. Online features still need an account.",
+     "category": "04 · Interface",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Skip Unsafe Package Warning",
+     "description": "Block the local unsafe-package page and do not save the verdict. The warning sent by the server still appears on 20.8.0.",
+     "category": "02 · Packaging",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut Spoof US Region",
+     "description": "Report the United States as the SIM, network, system and app region. Your network address is unchanged.",
+     "category": "05 · Connectivity",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    },
+    {
+     "name": "CapCut VPN and Proxy Compatibility",
+     "description": "Report no VPN or proxy to app features. Traffic routing is unchanged and servers still see your network address.",
+     "category": "05 · Connectivity",
+     "preRelease": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.8.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "durgesh0505/chiggi_morphe_patches",
+   "url": "https://github.com/durgesh0505/chiggi_morphe_patches",
+   "stars": 65,
+   "updated": "2026-11-09",
+   "author": "durgesh0505",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/durgesh0505/chiggi_morphe_patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=durgesh0505/chiggi_morphe_patches",
+   "patches": [
+    {
+     "name": "Allow Functional Network Hosts",
+     "description": "Allows CapCut API and resource-CDN domain families through Helios' runtime domain policy so templates and downloadable assets are not rejected with HTTP 410. Other domains keep the original policy.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Block All Login Screens",
+     "description": "Stops the central login action and reports cancellation to its callback. Server-session features become unavailable instead of opening login.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Block Telemetry & Trackers",
+     "description": "Neutralizes Google AppMeasurement, AppsFlyer, ByteDance AppLog, APM/Slardar, Gecko, Pitaya, BDTuring, and UserGrowth event dispatchers.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Bypass Effects Region Restriction",
+     "description": "Fixes effects, transitions, and templates failing to load (ByteDance Shark WAF block) by spoofing device_platform to 'windows' and resetting deviceId in effect requests.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Bypass GeoBlock Region Restriction",
+     "description": "Forces CapCut GeoBlock config lists (cert, dock, entrance, page, scheme) to empty so region-blocked surfaces stay enabled. Server-refused content may still fail to load.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Bypass Signature Check",
+     "description": "Spoofs the official APK signature, suppresses local and server-driven cracking notices, prevents cracking-verdict persistence, and disables Godzilla and PGL integrity gates so re-signed builds are not blocked.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Bypass Unsafe Package Modal",
+     "description": "Blocks the unsafe-package security modal at CapCut's central Lynx opener and replaces default/runtime crack-guide schemas with the template portal.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Change Package Name",
+     "description": "Changes CapCut's manifest package and package-bound authorities, permissions, actions, schemes, hosts, and instrumentation targets for side-by-side install. Login, deep links, and server identity may break.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.lemon.lvoverseas.morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Disable Forced Update",
+     "description": "Disables CapCut's server-driven update popup gate.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Do Not Persist Cracking Verdict",
+     "description": "Stops CapCut from persisting server cracking verdicts in the local crackingInfo preferences. Automatically included by Bypass Signature Check.",
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Hide VPN and Proxy Flags",
+     "description": "Reports VPN/proxy flags false without touching TTNet VPN routing or network IDs. Server IP reputation remains visible.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Locale Assets Slimmer",
+     "description": "Strips unselected CapCut asset locale bundles (assets/locales/*.json) from the APK. English is always preserved. For res/values-* string tables use the canonical universal Remove Extra Languages patch.",
+     "options": [
+      {
+       "key": "locales",
+       "title": "Locales to keep",
+       "description": "Comma-separated language codes to preserve (e.g. 'en, es, pt, fr, de'). Base fallback and English are always retained.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "en",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Neutralize Play Billing",
+     "description": "Stubs Google Play Billing client calls and disables billing manifest components for graceful degradation on devices without GMS.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Redirect API to v2 Boot",
+     "description": "For regions where CapCut's default API hosts are blocked, redirects editor, template/feed, commerce, and passport requests to official v2-boot endpoints. Leave off when the default hosts work or local DNS filtering blocks v2-boot hosts.",
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Remove Ads",
+     "description": "Disables CapCut ad configuration and splash gates, then completes export and template reward-ad callbacks through the app's supported auto-skip result.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Remove Login Prompts",
+     "description": "Suppresses cold-start and export login prompts. Cloud, AI and social server features still require a real session.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Remove Watermark",
+     "description": "Forces CapCut watermark-removal gates and default ending gate to allow export without watermark or outro.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Spoof Region to USA",
+     "description": "Reports US app, carrier, SIM, network and locale regions. Use with a US VPN; the server still sees the source IP. Does not alter stateful store_region echoes.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Ported from kveld9/kveld-extra-morphe-patches (GPLv3). Forces CapCut VIP gates to return true (SubscribeImpl, PayVipImpl, UserVipInfo, UserDetailInfo, VipUserServiceImpl, SubscribeCloudImpl) plus central account status flags (BusinessManager). Cloud-gated assets may still fail.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium Templates",
+     "description": "Unlocks CapCut 20.0.0 premium template gates and removes the logged-out template lock. Ported from kveld9/kveld-extra-morphe-patches (GPLv3), with corrected 20.0.0 R8 mappings.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Unlock Ultra HD Export",
+     "description": "Forces CapCut Ultra HD / high-resolution export gates to unlocked so 4K export options stay available.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    },
+    {
+     "name": "Unlock Ultra Plan",
+     "description": "Reports CapCut Ultra as the active locally purchased tier, sets a non-expiring local benefit end date, and disables renewal, cancellation, trial, and expiry-warning states. Server-side credits and cloud entitlements are not granted.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kveld9/kveld-extra-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-extra-morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "kveld9",
+   "description": "Android patches for extra apps",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-extra-morphe-patches/raw/branch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-extra-morphe-patches",
+   "patches": [
+    {
+     "name": "Block Telemetry & Trackers",
+     "description": "Neutralizes Google AppMeasurement, AppsFlyer, ByteDance AppLog, APM/Slardar, Gecko, Pitaya, BDTuring, and UserGrowth event dispatchers.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Bypass Effects Region Restriction",
+     "description": "Restores effects, transitions, and templates blocked by the region check.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Bypass GeoBlock Region Restriction",
+     "description": "Forces CapCut GeoBlock config lists (cert, dock, entrance, page, scheme) to empty so region-blocked surfaces stay enabled. Server-refused content may still fail to load.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Bypass Signature Check",
+     "description": "Passes CapCut's local signature checks so re-signed builds run.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Disable CapCut Billing",
+     "description": "Makes Play Billing unavailable so CapCut falls back cleanly without Google Play.",
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Remove Extra Language Assets",
+     "description": "Removes unselected CapCut asset locale bundles; English is always kept.",
+     "options": [
+      {
+       "key": "locales",
+       "title": "Locales to keep",
+       "description": "Comma-separated language codes to preserve (e.g. 'en, es, pt, fr, de'). Base fallback and English are always retained.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "en",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Remove Unused Native Libraries",
+     "description": "Zeroes unused companion native libraries; disabling speech engines breaks voice features.",
+     "options": [
+      {
+       "key": "trimSpeechEngines",
+       "title": "Trim Speech Engines (Breaks Voice Features)",
+       "description": "WARNING: Stripping speech recognition and synthesis engines (libspeechengine.so, libspeechepg.so, libspeechsdk.so) breaks voice effects, text-to-speech, and automatic captions.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Remove Watermark",
+     "description": "Forces CapCut watermark-removal gates and default ending gate to allow export without watermark or outro.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Skip Unsafe-Package Warning",
+     "description": "Redirects the unsafe-package warning to the template portal instead of blocking the app.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks local VIP gates; cloud-gated assets may still fail.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium Templates",
+     "description": "Marks premium template styles as available so locked template features stay usable.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Unlock Ultra HD Export",
+     "description": "Forces CapCut Ultra HD / high-resolution export gates to unlocked so 4K export options stay available.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "Use Alternate API Endpoints",
+     "description": "Uses official alternate endpoints when the default effects, feed, or template hosts are blocked.",
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    },
+    {
+     "name": "VPN & Proxy Compatibility",
+     "description": "Keeps region-restricted effects and tools working when the device connects through a VPN or an HTTP proxy.",
+     "default": true,
+     "versions": [
+      "com.lemon.lvoverseas@20.7.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

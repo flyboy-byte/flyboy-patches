@@ -1,0 +1,48 @@
+{
+ "package": "com.wanderlog.android",
+ "name": "Wanderlog",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Lifts Wanderlog's free-tier caps without a subscription: unlimited places per trip, the in-app feature gates unlocked, and no more upgrade nags. Your trips already sync on any tier, so this surfaces them rather than faking data. Features that run on Wanderlog's own servers still need the real subscription and may not work with this alone, including the AI Trip Assistant (the query cap is lifted on-device, but the assistant itself is server-run), offline guide downloads, and live flight-price tracking.",
+     "default": true,
+     "versions": [
+      "com.wanderlog.android@2.208"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "XBadFellaX/BadFella-Patches",
+   "url": "https://github.com/XBadFellaX/BadFella-Patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "XBadFellaX",
+   "description": "Community app patches by BadFella.",
+   "changelogUrl": "https://raw.githubusercontent.com/XBadFellaX/BadFella-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=XBadFellaX/BadFella-Patches",
+   "patches": [
+    {
+     "name": "Wanderlog Pro features",
+     "description": "Enables local Pro checks, removes paywalls, follows device dark mode, and disables Expo OTA updates. Server AI, downloads, and flight tracking remain unavailable.",
+     "default": true,
+     "versions": [
+      "com.wanderlog.android@2.229",
+      "com.wanderlog.android@2.230",
+      "com.wanderlog.android@2.232"
+     ]
+    }
+   ]
+  }
+ ]
+}

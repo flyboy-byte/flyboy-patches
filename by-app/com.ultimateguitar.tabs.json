@@ -1,0 +1,64 @@
+{
+ "package": "com.ultimateguitar.tabs",
+ "name": "Ultimate Guitar",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ad SDKs",
+     "description": "Stops AdMob, AppLovin, Unity Ads, Vungle and Facebook Audience Network from starting with the app.",
+     "default": true,
+     "versions": [
+      "com.ultimateguitar.tabs@7.3.38"
+     ]
+    },
+    {
+     "name": "Fix silent audio",
+     "description": "Keeps strumming patterns audible after a long pause on phones where they go silent until the app is restarted.",
+     "default": true,
+     "versions": [
+      "com.ultimateguitar.tabs@7.3.38"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through MicroG instead of Google Play Services. Requires MicroG 7, or MicroG 8 if selected in the options.",
+     "default": true,
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "7",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "com.ultimateguitar.tabs@7.3.38"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Pro, Sing and Practice features and removes ads. Paid course lessons and Songbooks are not unlocked.",
+     "default": true,
+     "versions": [
+      "com.ultimateguitar.tabs@7.3.38"
+     ]
+    }
+   ]
+  }
+ ]
+}

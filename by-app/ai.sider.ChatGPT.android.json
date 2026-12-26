@@ -1,0 +1,82 @@
+{
+ "package": "ai.sider.ChatGPT.android",
+ "name": "Sider",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Disable AWS analytics",
+     "description": "Stops Sider's AWS Amplify Clickstream analytics: skips Clickstream initialization and drops event recording, identity, global properties and flushes at the category; switchable from Morphe settings at runtime (restart after re-enabling). Chat, sign-in, push notifications and crash reporting are preserved.",
+     "default": true,
+     "versions": [
+      "ai.sider.ChatGPT.android@4.1.0"
+     ]
+    },
+    {
+     "name": "Disable Firebase analytics",
+     "description": "Stops Sider's Firebase Analytics event, user-property and screen-view reporting at the SDK dispatch point; switchable from Morphe settings at runtime. Chat, sign-in, push notifications and Crashlytics crash reporting are preserved.",
+     "default": true,
+     "versions": [
+      "ai.sider.ChatGPT.android@4.1.0"
+     ]
+    },
+    {
+     "name": "Disable push notifications",
+     "description": "Stops Sider's push registration: no FCM device token is fetched or registered with the server, and the app's notification channels are not created. Chat, sign-in and other features are unaffected. Switchable from Morphe settings at runtime.",
+     "default": true,
+     "versions": [
+      "ai.sider.ChatGPT.android@4.1.0"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Stops Sider's AppsFlyer attribution: blocks SDK initialization and its event uploads without affecting other analytics pipelines; switchable from Morphe settings at runtime (restart after re-enabling). Chat, sign-in, push notifications and Crashlytics crash reporting are preserved.",
+     "default": true,
+     "versions": [
+      "ai.sider.ChatGPT.android@4.1.0"
+     ]
+    },
+    {
+     "name": "Google Sign-In support",
+     "description": "Enables native GmsCore sign-in compatibility for Sider after re-signing: original-certificate metadata, package visibility and account permissions. Both Credential Manager providers are intercepted and answered by the installed MicroG account UI using Sider's own OAuth client. Google and Sider server-side account checks still apply.",
+     "default": true,
+     "versions": [
+      "ai.sider.ChatGPT.android@4.1.0"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a long-press launcher shortcut opening Morphe Settings: telemetry controls plus patch information, styled with Sider's own theme. No home-screen icon is added. Static compatibility changes remain built in; Sider server-side subscriptions and quotas still apply.",
+     "default": true,
+     "versions": [
+      "ai.sider.ChatGPT.android@4.1.0"
+     ]
+    },
+    {
+     "name": "Strip ad identifiers",
+     "description": "Removes the advertising-ID, AdServices attribution and install-referrer permissions and their receivers from Sider. This is a static change: repatching is required to restore it.",
+     "default": true,
+     "versions": [
+      "ai.sider.ChatGPT.android@4.1.0"
+     ]
+    },
+    {
+     "name": "Suppress upgrade prompts",
+     "description": "Blocks the navigation events and direct intents that open Sider's upgrade/pricing screen (chat-settings, claw-membership, exhausted-quota, sidekick and direct upgrade-launch prompts); switchable from Morphe settings at runtime (AUTO/ON suppress, OFF allows). The Play purchase/restore flow on the account screen is untouched.",
+     "default": true,
+     "versions": [
+      "ai.sider.ChatGPT.android@4.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

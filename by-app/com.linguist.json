@@ -1,0 +1,122 @@
+{
+ "package": "com.linguist",
+ "name": "LingQ",
+ "bundles": [
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Turns off Google Analytics for Firebase and Crashlytics' crash reports.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.linguist@7.0.39",
+      "com.linguist@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes signing in with Google and push notifications work through MicroG-RE instead of Google Play services. A patched app can't sign in with Google through Play services, because it is no longer signed by its maker. Needs MicroG-RE installed, with your Google account added to it; without it, every other way to sign in still works.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.linguist@7.0.39",
+      "com.linguist@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide rating prompts",
+     "description": "Stops Google Play's \"rate this app\" window from opening inside the app.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.linguist@7.0.39",
+      "com.linguist@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve ads: the advertising ID and Android's ad services.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.linguist@7.0.39",
+      "com.linguist@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Adish08/morphe-patches",
+   "url": "https://github.com/Adish08/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-01",
+   "author": "Adish08",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Adish08/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Adish08/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable update check",
+     "description": "Disables Play Store update checks by setting android:versionCode to Int.MAX_VALUE.",
+     "default": true,
+     "versions": [
+      "one4studio.wallpaper.one4wall@5.2.44",
+      "one4studio.wallpaper.one4wall@any (experimental)",
+      "com.linguist@7.0.36",
+      "com.linguist@any (experimental)",
+      "com.jaindarshan.panchangtithi@10.4.2",
+      "com.jaindarshan.panchangtithi@10.2",
+      "com.jaindarshan.panchangtithi@any (experimental)",
+      "com.ojassoft.astrosage@32.6",
+      "com.ojassoft.astrosage@any (experimental)",
+      "com.blinkslabs.blinkist.android@10.10.13",
+      "com.blinkslabs.blinkist.android@any (experimental)",
+      "com.headway.books@3.184.0",
+      "com.headway.books@any (experimental)",
+      "au.com.lehrastudio.lehrastudiopro@2.8.1",
+      "au.com.lehrastudio.lehrastudiopro@any (experimental)",
+      "au.com.lehrastudio.lehrastudiosarangi@2.6.0",
+      "au.com.lehrastudio.lehrastudiosarangi@any (experimental)",
+      "au.com.lehrastudio.lehrastudioultimate@3.1.9",
+      "au.com.lehrastudio.lehrastudioultimate@any (experimental)",
+      "com.psslabs.rhythm@6.29.1",
+      "com.psslabs.rhythm@any (experimental)",
+      "com.gamestar.pianoperfect@7.7.0",
+      "com.gamestar.pianoperfect@any (experimental)",
+      "com.sofeh.android.musicstudio3@2026.12.03",
+      "com.sofeh.android.musicstudio3@any (experimental)",
+      "com.pm2877.bandish@1.6.3",
+      "com.pm2877.bandish@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Allows LingQ to use MicroG/GmsCore for Google login without root.",
+     "default": true,
+     "versions": [
+      "com.linguist@7.0.36",
+      "com.linguist@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Forces LingQ account tier to PLUS with lifetime premium and removes local card limits.",
+     "default": true,
+     "versions": [
+      "com.linguist@7.0.36",
+      "com.linguist@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

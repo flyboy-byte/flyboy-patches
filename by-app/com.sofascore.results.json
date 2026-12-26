@@ -1,0 +1,788 @@
+{
+ "package": "com.sofascore.results",
+ "name": "SofaScore",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Remove Ads",
+     "description": "Stops the banner and interstitial ads SofaScore shows around scores and between screens. Every ad site reads one decision method off the cached account, and the app's own ad master switch caches that method's result, so forcing it to \"no ads\" turns them all off with no login needed. The result holds across a sync because the switch re-reads the same method. Ads that are served by the video/story SDK inside embedded content are not affected. The patch also keeps Firebase notification registration compatible with the re-signed build. Re-signing breaks SofaScore's login (it only offers Google and Facebook sign-in, both of which reject the new signature), but removing ads does not need an account so the patch still works.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.06.23"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "24-hour time",
+     "description": "Shows match times on a 24-hour clock whatever your phone is set to.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "AMOLED black",
+     "description": "Makes the dark theme darker.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Accent colours",
+     "description": "Recolours the app's accent with your club's colours, Material You or a colour you choose.",
+     "options": [
+      {
+       "key": "scheme",
+       "title": "Colour scheme",
+       "description": "A club's colours, the Material You colours of the phone's wallpaper (Android 12 and newer; older phones keep the stock blue), or the colour entered below.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Material You (Android 12+)",
+       "values": {
+        "Arsenal": "Arsenal",
+        "Aston Villa": "Aston Villa",
+        "Chelsea": "Chelsea",
+        "Liverpool": "Liverpool",
+        "Manchester City": "Manchester City",
+        "Manchester United": "Manchester United",
+        "Newcastle": "Newcastle",
+        "Tottenham": "Tottenham",
+        "Real Madrid": "Real Madrid",
+        "Barcelona": "Barcelona",
+        "Atlético Madrid": "Atlético Madrid",
+        "Juventus": "Juventus",
+        "Inter": "Inter",
+        "AC Milan": "AC Milan",
+        "Napoli": "Napoli",
+        "Roma": "Roma",
+        "Material You (Android 12+)": "Material You (Android 12+)",
+        "Custom colour": "Custom colour"
+       }
+      },
+      {
+       "key": "customColour",
+       "title": "Custom colour",
+       "description": "A colour as #RRGGBB, for example #2E7D32. Used only when the scheme is \"Custom colour\". It is darkened in the light theme and lightened in the dark theme where it would be hard to read.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Animation speed",
+     "description": "Adds switches to turn off or speed up animations.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Block marketing notifications",
+     "description": "Hides promo banners, pop-ups and promotional notifications.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Clean shared links",
+     "description": "Removes tracking codes from image-share text and highlight links.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Colour-blind palette",
+     "description": "Recolours ratings and good or bad marks so they are easier to tell apart with colour blindness.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Compact match lists",
+     "description": "Shortens the match rows in the player and manager lists.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Date order",
+     "description": "Adds a setting to show dates in the order you choose.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Default competition tab",
+     "description": "Adds a setting to open competition pages on the tab you choose.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Default match tab",
+     "description": "Adds a setting to open match pages on the tab you choose.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Default team tab",
+     "description": "Adds a setting to open team pages on the tab you choose.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Disable Facebook SDK",
+     "description": "Disables Facebook tracking.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Disables the rating prompt.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Disable screenshot prompt",
+     "description": "Hides the prompt to share a screenshot.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Disables the update prompts.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks premium features. AI insights stay locked.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Glass navigation bar",
+     "description": "Makes the bottom bar slightly see-through in dark mode.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Only for phones without Google Play services; notifications stop unless MicroG RE is installed.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide AI insights",
+     "description": "Hides AI insights on match pages.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide TV channels",
+     "description": "Hides where to watch a match and the TV schedule link.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide Ticket Tracker",
+     "description": "Hides the Ticket Tracker page from Favorites.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide betting content",
+     "description": "Hides odds and betting content.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide competitions",
+     "description": "Hides the competitions you pick in Patch settings from match lists, leagues and search.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide countries",
+     "description": "Hides the countries you pick in Patch settings from match lists, leagues and search.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide gambling warning pop-up",
+     "description": "Skips the responsible-gambling pop-up (Spain) when you open a match with odds.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Adds switches to hide tabs from the bottom bar.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide match cards",
+     "description": "Adds switches to hide cards on the match page.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide match chat",
+     "description": "Hides the Chat button on match and league pages.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide match tabs",
+     "description": "Adds switches to hide match page tabs.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide predictions and challenges",
+     "description": "Hides fan predictions, Pick'em and the weekly challenge reminders.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide promo pop-ups",
+     "description": "Stops promotional pop-ups.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide promo sections",
+     "description": "Adds switches to hide promotional sections.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Hide sports",
+     "description": "Adds switches to hide sports you don't follow.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Keep screen on",
+     "description": "Keeps the screen on while a match page is open.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Material You backgrounds",
+     "description": "Tints the backgrounds with your wallpaper colours on Android 12+.",
+     "options": [
+      {
+       "key": "darkStyle",
+       "title": "Dark style",
+       "description": "In dark mode, tint the page, cards and top bar with your wallpaper colours, or keep the page pure black.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Tinted page",
+       "values": {
+        "Tinted page": "Tinted page",
+        "Black page": "Black page"
+       }
+      }
+     ],
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Open links in browser",
+     "description": "Opens links in your default browser instead of the in-app browser.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Patch settings",
+     "description": "Adds a screen to turn supported features on or off.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Skip tips",
+     "description": "Skips the one-time tips that point out features.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Slower widget refresh",
+     "description": "Refreshes home screen widgets every hour instead of every 30 minutes.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Spoiler-free mode",
+     "description": "Lets you hide scores for matches and competitions you mark, and goal alerts for matches you mark.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Needed for match notifications and Google sign-in.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Start sport",
+     "description": "Adds a setting to start the app on the sport you choose.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Turn off video autoplay",
+     "description": "Highlight videos wait for a tap instead of playing on their own.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Unlock developer options",
+     "description": "Opens the hidden developer menu without the password.",
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Use custom font",
+     "description": "Replaces Sofascore's fonts with TTF or OTF files you choose.",
+     "options": [
+      {
+       "key": "fontFile",
+       "title": "Font file",
+       "description": "TTF or OTF file to use for Sofascore's text. A variable font also gives the medium and bold weights.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "mediumFontFile",
+       "title": "Medium font file",
+       "description": "Optional TTF or OTF file for medium text. Without it, medium text uses the font file.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "boldFontFile",
+       "title": "Bold font file",
+       "description": "Optional TTF or OTF file for bold text. Without it, bold text uses the font file.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "replaceDigits",
+       "title": "Replace score digits",
+       "description": "Also uses the font for scores and clocks. Off keeps Sofascore's fixed-width digits so columns line up.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sofascore.results@26.12.07"
+     ]
+    },
+    {
+     "name": "Add the stadium to calendar entries",
+     "description": "Fills in the stadium when you add a match to your calendar.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Copy match details",
+     "description": "Adds a menu item to the match page that copies the match as text.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Default Favorites tab",
+     "description": "Adds a setting to open Favorites on the tab you choose.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Default player tab",
+     "description": "Adds a setting to open player pages on the tab you choose.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Delay alerts",
+     "description": "Adds a setting that shows match alerts later, so a goal alert does not beat your TV stream.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Full standings details",
+     "description": "Adds a switch for team logos and the goal difference in the full standings on a phone.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Hide competition cards",
+     "description": "Adds switches to hide cards on the competition page.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Hide competition types",
+     "description": "Adds a list to hide women's, youth and friendly matches.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Hide competition, team and player tabs",
+     "description": "Adds switches to hide tabs on competition, team and player pages.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Hide finished matches",
+     "description": "Adds a switch that hides today's finished matches in the Matches tab.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Hide in line-ups",
+     "description": "Adds switches to hide ratings or goals, cards and subs in football line-ups.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Hide inbox tips",
+     "description": "Stops the app from adding its own tips to your inbox.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Hide player sheet sections",
+     "description": "Adds switches to hide the heatmap, rating breakdown and shot map of a player.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Hide shorts and influencer videos",
+     "description": "Hides shorts and influencer videos in the Never Miss tab.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Hide trending matches",
+     "description": "Hides the Trending matches block on the main screen.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Quiet hours",
+     "description": "Adds a setting that keeps alerts silent between two times you pick.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Separate red card and penalty alerts",
+     "description": "Adds a switch that gives red card and penalty alerts their own Android channels.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    },
+    {
+     "name": "Simpler match rows",
+     "description": "Adds switches to hide team logos, the bell and small icons in match lists.",
+     "preRelease": true,
+     "versions": [
+      "com.sofascore.results@26.12.14"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 91,
+   "updated": "2026-12-24",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Bypass Login Requirements",
+     "description": "Skips SofaScore login requirement by forcing isLoggedIn to true.",
+     "versions": [
+      "com.sofascore.results@26.09.21",
+      "com.sofascore.results@26.11.09"
+     ]
+    },
+    {
+     "name": "Unlock Premium & Remove Ads",
+     "description": "Unlocks SofaScore premium and disables ads.",
+     "versions": [
+      "com.sofascore.results@26.09.21",
+      "com.sofascore.results@26.11.09"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Turns off Google Analytics for Firebase, Crashlytics' crash reports, the Facebook SDK's automatic events and AppsFlyer.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.sofascore.results@26.12.14",
+      "com.sofascore.results@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes signing in with Google and push notifications work through MicroG-RE instead of Google Play services. A patched app can't sign in with Google through Play services, because it is no longer signed by its maker. Needs MicroG-RE installed, with your Google account added to it; without it, every other way to sign in still works.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.sofascore.results@26.12.14",
+      "com.sofascore.results@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Stops the banners and full-screen ads from loading. Ads you start yourself for a reward still work. Paid features stay as they are.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.sofascore.results@26.12.14",
+      "com.sofascore.results@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve ads: the advertising ID and Android's ad services.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.sofascore.results@26.12.14",
+      "com.sofascore.results@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Disables all ads contained within the UI.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.08.18"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "DutchPharaoh/DutchPharaoh-Patches",
+   "url": "https://github.com/DutchPharaoh/DutchPharaoh-Patches",
+   "stars": 2,
+   "updated": "2026-12-21",
+   "author": "DutchPharaoh",
+   "description": "A collection of Morphe patches by DutchPharaoh, in one source.",
+   "changelogUrl": "https://raw.githubusercontent.com/DutchPharaoh/DutchPharaoh-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=DutchPharaoh/DutchPharaoh-Patches",
+   "patches": [
+    {
+     "name": "Show goal difference in full standings",
+     "description": "Adds the goal difference column (Diff) after the goals column in the full standings view, as in the compact view. Sofascore normally drops it there for football. Column titles are kept on one line, so they shrink instead of wrapping (\"PT / S\").",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.11.23"
+     ]
+    },
+    {
+     "name": "Show team logos in full standings",
+     "description": "Shows the team logo in front of the team name in the full and form standings views, as in the compact view. Sofascore normally only shows it in the compact view.",
+     "default": true,
+     "versions": [
+      "com.sofascore.results@26.11.23"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johannes000/sofascore-morphe-patches",
+   "url": "https://github.com/johannes000/sofascore-morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-05",
+   "author": "johannes000",
+   "description": "Morphe patch for Sofascore: delay push notifications",
+   "changelogUrl": "https://raw.githubusercontent.com/johannes000/sofascore-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=johannes000/sofascore-morphe-patches",
+   "patches": [
+    {
+     "name": "Delay notifications",
+     "description": "Shows push notifications (goals, cards, results) and their text-to-speech announcement after a delay, so they do not spoil what you are watching on TV.",
+     "default": true,
+     "options": [
+      {
+       "key": "delaySeconds",
+       "title": "Delay",
+       "description": "Seconds to wait before a notification is shown.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 60,
+       "values": {
+        "30 seconds": 30,
+        "1 minute": 60,
+        "2 minutes": 120,
+        "5 minutes": 300
+       }
+      }
+     ],
+     "versions": [
+      "com.sofascore.results@any (experimental)",
+      "com.sofascore.results@26.11.23"
+     ]
+    }
+   ]
+  }
+ ]
+}

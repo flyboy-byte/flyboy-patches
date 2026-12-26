@@ -1,0 +1,71 @@
+{
+ "package": "daldev.android.gradehelper",
+ "name": "School Planner",
+ "bundles": [
+  {
+   "repo": "Bensonheimer992/Morphe-Patches",
+   "url": "https://github.com/Bensonheimer992/Morphe-Patches",
+   "stars": 3,
+   "updated": "2026-12-19",
+   "author": "Bensonheimer992",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Bensonheimer992/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Bensonheimer992/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable Firebase Analytics",
+     "description": "Deactivates Firebase Analytics collection in School Planner.",
+     "versions": [
+      "daldev.android.gradehelper@9.1.0"
+     ]
+    },
+    {
+     "name": "Disable automatic crash reports",
+     "description": "Turns off automatic Firebase Crashlytics uploads. Crash reports may still be stored locally.",
+     "versions": [
+      "daldev.android.gradehelper@9.1.0"
+     ]
+    },
+    {
+     "name": "Hide iOS and Mac promotion",
+     "description": "Removes the Get on iOS & Mac entry from the navigation drawer.",
+     "default": true,
+     "versions": [
+      "daldev.android.gradehelper@9.1.0"
+     ]
+    },
+    {
+     "name": "Hide rating prompt",
+     "description": "Stops School Planner from asking you to rate the app on Google Play.",
+     "default": true,
+     "versions": [
+      "daldev.android.gradehelper@9.1.0"
+     ]
+    },
+    {
+     "name": "Local and WebDAV backups",
+     "description": "Adds file import, export and manual HTTPS WebDAV transfers to Backup and restore. Restoring replaces local planner data. No Google account required.",
+     "versions": [
+      "daldev.android.gradehelper@9.1.0"
+     ]
+    },
+    {
+     "name": "Prevent Play Store redirect",
+     "description": "Skips the Google Play installation check that can redirect a patched app to the store at launch.",
+     "default": true,
+     "versions": [
+      "daldev.android.gradehelper@9.1.0"
+     ]
+    },
+    {
+     "name": "Remove ads and Premium prompts",
+     "description": "Stops full-screen ads and hides Premium offers on the home screen, in the drawer, in Account and in Cloud Sync. Keeps subscription management and paid feature requirements unchanged.",
+     "default": true,
+     "versions": [
+      "daldev.android.gradehelper@9.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

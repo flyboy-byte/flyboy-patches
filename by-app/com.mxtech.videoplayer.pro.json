@@ -1,0 +1,276 @@
+{
+ "package": "com.mxtech.videoplayer.pro",
+ "name": "MX Player Pro",
+ "bundles": [
+  {
+   "repo": "lokesh-sparrow/loki-patches",
+   "url": "https://github.com/lokesh-sparrow/loki-patches",
+   "stars": 152,
+   "updated": "2026-12-24",
+   "author": "lokesh-sparrow",
+   "description": "Your apps. Your rules. Open-source Morphe patches for Android: less clutter, more privacy, and one Loki Patches menu in every app.",
+   "changelogUrl": "https://raw.githubusercontent.com/lokesh-sparrow/loki-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=lokesh-sparrow/loki-patches",
+   "patches": [
+    {
+     "name": "All codecs",
+     "description": "Adds AC3, E-AC3, DTS, DTS-HD, TrueHD and MLP audio. The codec (MX_FFmpeg 1.87.0) is downloaded and checked while patching.",
+     "default": true,
+     "options": [
+      {
+       "key": "codecFilePath",
+       "title": "Codec file",
+       "description": "Optional. Leave empty and the codec is downloaded while patching from USBhost's MX_FFmpeg release and checked against its SHA-256. Pick mx_aio.zip or a libffmpeg.mx.so only to patch offline or to use a different pack.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4"
+     ]
+    },
+    {
+     "name": "GmsCore support (MX Player Pro)",
+     "description": "Google sign-in and Google Drive work through MicroG-RE instead of Google Play services. MicroG-RE must be installed and signed in.",
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4"
+     ]
+    },
+    {
+     "name": "Skip license check",
+     "description": "MX Player Pro locks itself when Google Play cannot confirm the purchase, as with any patched copy. The check is skipped.",
+     "default": true,
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 91,
+   "updated": "2026-12-24",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Unlock MX Player Pro",
+     "description": "Unlocks MX Player Pro by disabling ads and forcing pro status.",
+     "default": true,
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Paresh-Maheshwari/paresh-patches",
+   "url": "https://gitlab.com/Paresh-Maheshwari/paresh-patches",
+   "stars": 76,
+   "updated": "2026-11-01",
+   "author": "Paresh-Maheshwari",
+   "description": "Morphe patches",
+   "changelogUrl": "https://gitlab.com/Paresh-Maheshwari/paresh-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=Paresh-Maheshwari/paresh-patches",
+   "patches": [
+    {
+     "name": "MX Player Pro License",
+     "description": "Bypasses license verification and signature checks in MX Player Pro.",
+     "default": true,
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 10,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Hide File Transfer, Video Playlist, Private Folder tiles",
+     "description": "Removes the File Transfer, Video Playlist, and Private Folder tiles from settings Page.",
+     "options": [
+      {
+       "key": "hideFileTransfer",
+       "title": "Hide File Transfer",
+       "description": "Removes the File Transfer tile.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hidePrivateFolder",
+       "title": "Hide Private Folder",
+       "description": "Removes the Private Folder tile.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideVideoPlaylists",
+       "title": "Hide Video Playlists",
+       "description": "Removes the Video Playlists tile.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Hide Settings Page UseLess Buttons",
+     "description": "Collapses the WhatsApp, Legal, and Help entries on the Me tab.",
+     "options": [
+      {
+       "key": "hideWhatsApp",
+       "title": "Hide WhatsApp",
+       "description": "Collapses the WhatsApp entry.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideLegal",
+       "title": "Hide Legal",
+       "description": "Collapses the Legal entry.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideHelp",
+       "title": "Hide Help",
+       "description": "Collapses the Help entry.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Hide top tiles",
+     "description": "Hides the top tiles that appears in top of video folders in homescreen",
+     "versions": []
+    },
+    {
+     "name": "Skip Splash Screen",
+     "description": "Skips Splash Screen so the app boots straight past the splash and update screen.",
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "official-Arvind/Jigar-Morphe",
+   "url": "https://github.com/official-Arvind/Jigar-Morphe",
+   "stars": 6,
+   "updated": "2026-12-22",
+   "author": "official-Arvind",
+   "description": "🧩 Android patches for LinkedIn, Google Photos, Chess.com, Truecaller, Splitwise, ChatGPT, Gboard, Voidcaller & more. Ad-free, Pro unlocks, AMOLED themes and one unified menu for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/official-Arvind/Jigar-Morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=official-Arvind/Jigar-Morphe",
+   "patches": [
+    {
+     "name": "All codecs",
+     "description": "Adds AC3, E-AC3, DTS, DTS-HD, TrueHD and MLP audio. The codec (MX_FFmpeg 1.87.0) is downloaded and checked while patching.",
+     "default": true,
+     "options": [
+      {
+       "key": "codecFilePath",
+       "title": "Codec file",
+       "description": "Optional. Leave empty and the codec is downloaded while patching from USBhost's MX_FFmpeg release and checked against its SHA-256. Pick mx_aio.zip or a libffmpeg.mx.so only to patch offline or to use a different pack.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4"
+     ]
+    },
+    {
+     "name": "GmsCore support (MX Player Pro)",
+     "description": "Google sign-in and Google Drive work through MicroG-RE instead of Google Play services. MicroG-RE must be installed and signed in.",
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4"
+     ]
+    },
+    {
+     "name": "Skip license check",
+     "description": "MX Player Pro locks itself when Google Play cannot confirm the purchase, as with any patched copy. The check is skipped.",
+     "default": true,
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "VitaTaf/mxplayer",
+   "url": "https://github.com/VitaTaf/mxplayer",
+   "stars": 1,
+   "updated": "2026-12-14",
+   "author": "VitaTaf",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/VitaTaf/mxplayer/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=VitaTaf/mxplayer",
+   "patches": [
+    {
+     "name": "Bypass MX Player re-signing protection",
+     "description": "Disables the six verified native anti-repack sabotage branches in MX Player Pro 1.93.4 so a Morphe-signed build can start normally.",
+     "default": true,
+     "category": "MX Player Pro",
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4"
+     ]
+    },
+    {
+     "name": "Strip HDR10+ dynamic metadata (HW+)",
+     "description": "Installs the tested ARM64 buildAnnexB interposer that removes only HDR10+ ST 2094-40 SEI messages before MediaCodec while preserving HDR10 static metadata and Dolby Vision RPU.",
+     "default": true,
+     "category": "MX Player Pro",
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4"
+     ]
+    },
+    {
+     "name": "Increase SMB read buffer to 1 MiB",
+     "description": "Raises MX Player's outer IJKIO AVIO buffer from FFmpeg's default 32 KiB to 1 MiB before the shared-cache/read-through layer, allowing larger sequential SMB reads without overriding libsmb2's requested count or negotiated maximum.",
+     "category": "MX Player Pro",
+     "preRelease": true,
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4"
+     ]
+    },
+    {
+     "name": "Log SMB streaming diagnostics",
+     "description": "Logs every FFmpeg ffurl_read() request size and caller, then replaces ARM64 libsmb2.so with the transparent MXSMB proxy so the generic URL-read boundary can be correlated with exact downstream SMB requests.",
+     "category": "MX Player Pro",
+     "preRelease": true,
+     "versions": [
+      "com.mxtech.videoplayer.pro@1.93.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

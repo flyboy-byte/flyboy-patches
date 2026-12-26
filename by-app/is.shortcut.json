@@ -1,0 +1,106 @@
+{
+ "package": "is.shortcut",
+ "name": "Evie Launcher",
+ "bundles": [
+  {
+   "repo": "dballagi/load-morphe-patches",
+   "url": "https://github.com/dballagi/load-morphe-patches",
+   "stars": 4,
+   "updated": "2026-12-02",
+   "author": "dballagi",
+   "description": "Morphe patches for apps I use frequently and needed some additional love",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=dballagi/load-morphe-patches",
+   "patches": [
+    {
+     "name": "Fix icon search",
+     "description": "Fixes icon matching and adds grouped search across all installed icon packs.",
+     "category": "Appearance",
+     "versions": [
+      "is.shortcut@2.14.8"
+     ]
+    },
+    {
+     "name": "Folder icon colour",
+     "description": "Adds folder-background colour, opacity and independent size controls with closed- and open-folder previews.",
+     "category": "Appearance",
+     "versions": [
+      "is.shortcut@2.14.8"
+     ]
+    },
+    {
+     "name": "Menu themes",
+     "description": "Adds Material 3-inspired System, Light, and Dark menus with wallpaper colours on Android 12+.",
+     "category": "Appearance",
+     "versions": [
+      "is.shortcut@2.14.8"
+     ]
+    },
+    {
+     "name": "Per-app icon size",
+     "description": "Adds an icon-size slider with preview and reset to App options, without resizing labels or touch targets.",
+     "category": "Appearance",
+     "versions": [
+      "is.shortcut@2.14.8"
+     ]
+    },
+    {
+     "name": "Transparent system bars",
+     "description": "Keeps Evie's launcher system bars transparent and removes display-cutout letterboxing.",
+     "category": "Appearance",
+     "versions": [
+      "is.shortcut@2.14.8"
+     ]
+    },
+    {
+     "name": "Local backup and restore",
+     "description": "Replaces retired Google Drive backup with ZIP export/import through Android's file picker. Requires Android 11+.",
+     "category": "Backup",
+     "versions": [
+      "is.shortcut@2.14.8"
+     ]
+    },
+    {
+     "name": "64-bit compatibility",
+     "description": "Adds matching official 64-bit native libraries and fixes obsolete permission and image-cache references.",
+     "category": "Compatibility",
+     "versions": [
+      "is.shortcut@2.14.8"
+     ]
+    },
+    {
+     "name": "Optimize resources",
+     "description": "Losslessly recompresses PNG images and removes Android-version resource variants superseded on Android 8+. Keeps all architectures, languages and screen densities.",
+     "category": "Optimization",
+     "versions": [
+      "is.shortcut@2.14.8"
+     ]
+    },
+    {
+     "name": "Minimal launcher",
+     "description": "Removes optional permissions and their contacts, badges, wallpaper picker, lock and import features. Keeps core launching, uninstall and local customization. Requires Android 11+.",
+     "category": "Privacy",
+     "versions": [
+      "is.shortcut@2.14.8"
+     ]
+    },
+    {
+     "name": "Offline mode",
+     "description": "Removes Evie's network permission, telemetry, crash reporting, push and ads; keeps local launching and ZIP backups. Requires Android 11+.",
+     "category": "Privacy",
+     "versions": [
+      "is.shortcut@2.14.8"
+     ]
+    },
+    {
+     "name": "Optional permissions",
+     "description": "Removes blanket permission requests and unused permissions, makes location opt-in, and adds system-settings shortcuts.",
+     "category": "Privacy",
+     "versions": [
+      "is.shortcut@2.14.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

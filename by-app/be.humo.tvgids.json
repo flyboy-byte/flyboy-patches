@@ -1,0 +1,63 @@
+{
+ "package": "be.humo.tvgids",
+ "name": "Humo",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Suppresses native analytics collectors and queued uploads, advertising identifiers, ContentSquare/Heap WebView instrumentation and known web collector requests while preserving content, account and push.",
+     "default": true,
+     "versions": [
+      "be.humo.tvgids@7.53.1",
+      "be.humo.tvgids@7.55.0"
+     ]
+    },
+    {
+     "name": "Hide Premium banner",
+     "description": "Suppresses marketing templates, premium labels and the automatic subscriber-benefit row, retaining manual account navigation.",
+     "default": true,
+     "versions": [
+      "be.humo.tvgids@7.53.1",
+      "be.humo.tvgids@7.55.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Suppresses native ad requests, header bidding, video prerolls, body ad DTOs; filters known web advertising resources.",
+     "default": true,
+     "versions": [
+      "be.humo.tvgids@7.53.1",
+      "be.humo.tvgids@7.55.0"
+     ]
+    },
+    {
+     "name": "Read full articles",
+     "description": "Renders all editorial body components received from the article API using the normal successful empty marketing-template result, without changing account or purchase entitlements.",
+     "default": true,
+     "versions": [
+      "be.humo.tvgids@7.53.1",
+      "be.humo.tvgids@7.55.0"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Completes automatic consent refresh without opening the advertising choice screen or writing acceptance; automatically finishes first-launch login, welcome and notification setup with fresh subscriptions off; manual privacy, account and notification settings remain available.",
+     "default": true,
+     "versions": [
+      "be.humo.tvgids@7.53.1",
+      "be.humo.tvgids@7.55.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "package": "com.rockstargames.gtactw",
+ "name": "GTA: Chinatown Wars",
+ "bundles": [
+  {
+   "repo": "RAZORRZR0/gtasa-de-morphe-patches",
+   "url": "https://github.com/RAZORRZR0/gtasa-de-morphe-patches",
+   "stars": 14,
+   "updated": "2026-12-14",
+   "author": "RAZORRZR0",
+   "description": "Morphe patches: AML mod loader and PC mod ports for GTA: San Andreas - Definitive Edition (Android)",
+   "changelogUrl": "https://raw.githubusercontent.com/RAZORRZR0/gtasa-de-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RAZORRZR0/gtasa-de-morphe-patches",
+   "patches": [
+    {
+     "name": "CTW Menu",
+     "description": "A MOD button with a cheat menu: god mode, infinite ammo, never wanted, one-hit kills, money, weapons, vehicle spawner, nitro, time, weather, density, mission timer freeze and waypoint teleport.",
+     "default": true,
+     "versions": [
+      "com.rockstargames.gtactw@4.4.243"
+     ]
+    },
+    {
+     "name": "CTW Packs",
+     "description": "Loads texture packs (DXT.bin, CTWHD.bin) and radio stations (radio/*.mp3, names.txt, logos) from Android/data/com.rockstargames.gtactw/files/. CTW Menu's Packs tab imports stations, converting PSP .AT3 files. No music included.",
+     "default": true,
+     "versions": [
+      "com.rockstargames.gtactw@4.4.243"
+     ]
+    },
+    {
+     "name": "CTW Packs: HD textures",
+     "description": "Offers to download the HD texture pack (965 MB, AI-upscaled world and 2D art) when it is missing. Downloads resume.",
+     "default": true,
+     "versions": [
+      "com.rockstargames.gtactw@4.4.243"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "package": "com.voltasit.obdeleven",
+ "name": "OBDeleven",
+ "bundles": [
+  {
+   "repo": "Parideboy/macrofactor-patches",
+   "url": "https://github.com/Parideboy/macrofactor-patches",
+   "stars": 4,
+   "updated": "2026-12-22",
+   "author": "Parideboy",
+   "description": "Morphe patch bundle: Tovo Pro unlock with device-computed Statistiche, MacroFactor, MacroFactor Workouts, Hevy, Targapp",
+   "changelogUrl": "https://raw.githubusercontent.com/Parideboy/macrofactor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Parideboy/macrofactor-patches",
+   "patches": [
+    {
+     "name": "Unlock PRO",
+     "description": "Reports the ULTIMATE plan to the app's own subscription mapper, unlocking the PRO surfaces it decides on-device (PRO badge, paywall bypass, ad-free layout, online one-click-app list, crash-data and mileage-check sheets). Credits and anything the OBDeleven backend executes for paying accounts still need a real subscription.",
+     "default": true,
+     "versions": [
+      "com.voltasit.obdeleven@0.108.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

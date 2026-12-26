@@ -1,0 +1,26 @@
+{
+ "package": "de.rtli.tvnow",
+ "name": "RTL+",
+ "bundles": [
+  {
+   "repo": "ysamjo/morphe-patches",
+   "url": "https://github.com/ysamjo/morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-02",
+   "author": "ysamjo",
+   "description": "Morphe-Patches für YouTube for Android TV, TizenTube Cobalt und RTL+ — werbefrei auf Android TV",
+   "changelogUrl": "https://raw.githubusercontent.com/ysamjo/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ysamjo/morphe-patches",
+   "patches": [
+    {
+     "name": "RTL+ Werbung deaktivieren (Yospace DAI)",
+     "description": "Erzwingt die Yospace-DAI-Entscheidung auf false, sodass der saubere, werbefreie Premium-Stream genutzt wird. Für RTL+-Premium-Abonnenten, die trotz Bezahlung Werbung erhalten.",
+     "default": true,
+     "versions": [
+      "de.rtli.tvnow@7.15.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

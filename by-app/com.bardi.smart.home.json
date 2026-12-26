@@ -1,0 +1,192 @@
+{
+ "package": "com.bardi.smart.home",
+ "name": "BARDI Smart Home",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Dark device panels",
+     "description": "Darkens device control panels that have no dark mode of their own while the phone is in dark mode, using Android's automatic dark theme. It stays off until its switch in Settings is turned on.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smartlife@7.14.3",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.tuya.smart@7.14.3",
+      "com.bardi.smart.home@1.5.3",
+      "com.kawanlama.smartklic@3.1.2"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Turns off Firebase, Facebook App Events and Tuya usage statistics.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.bardi.smart.home@1.5.3"
+     ]
+    },
+    {
+     "name": "Glass cards",
+     "description": "Draws the cards on the Home tab as glass in the app's own colors, and gives the weather card a glass edge over its weather background.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smartlife@7.14.3",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.tuya.smart@7.14.3",
+      "com.bardi.smart.home@1.5.3",
+      "com.kawanlama.smartklic@3.1.2"
+     ]
+    },
+    {
+     "name": "Glass navigation bar",
+     "description": "Draws the navigation bar as a floating, translucent capsule with a sliding selection pill, in the app's own colors. Slide a finger along it to switch tabs.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smartlife@7.14.3",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.tuya.smart@7.14.3",
+      "com.bardi.smart.home@1.5.3",
+      "com.kawanlama.smartklic@3.1.2"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes \"Sign in with Google\" work by signing in through microG RE (GmsCore) instead of Google Play services. Needs microG RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smartlife@7.14.3",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.tuya.smart@7.14.3",
+      "com.bardi.smart.home@1.5.3"
+     ]
+    },
+    {
+     "name": "Hide App Mall",
+     "description": "Removes the \"App Mall\" row from the Me tab.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.bardi.smart.home@1.5.3"
+     ]
+    },
+    {
+     "name": "Hide Mall tab",
+     "description": "Removes the Mall tab from the navigation bar.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.bardi.smart.home@1.5.3"
+     ]
+    },
+    {
+     "name": "Hide Me banner",
+     "description": "Removes the promo banner (\"Enjoy Your Smart Life\") and the ad slot from the Me tab.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.bardi.smart.home@1.5.3"
+     ]
+    },
+    {
+     "name": "Hide Nearby Devices popup",
+     "description": "Removes the \"Access to Nearby Devices\" popup that comes up when you open a device, and opens the panel without asking for the permission. It stays off until its switch in Settings is turned on.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.bardi.smart.home@1.5.3",
+      "com.kawanlama.smartklic@3.1.2"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Lets the patched app start. A patched app is signed with a different key, which the app's integrity check rejects, so without this it closes a few seconds after it opens.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smartlife@7.14.3",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.tuya.smart@7.14.3",
+      "com.bardi.smart.home@1.5.3",
+      "com.kawanlama.smartklic@3.1.2"
+     ]
+    },
+    {
+     "name": "Swipe between tabs",
+     "description": "Swipe sideways to go to the next or previous tab of the navigation bar. Where Scene shows Automation and Tap-to-Run as tabs, it switches between them first.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.tuya.smartlife@7.12.3",
+      "com.tuya.smartlife@7.12.6",
+      "com.tuya.smartlife@7.14.0",
+      "com.tuya.smartlife@7.14.3",
+      "com.tuya.smart@7.12.3",
+      "com.tuya.smart@7.12.6",
+      "com.tuya.smart@7.13.0",
+      "com.tuya.smart@7.13.3",
+      "com.tuya.smart@7.14.0",
+      "com.tuya.smart@7.14.3",
+      "com.bardi.smart.home@1.5.3",
+      "com.kawanlama.smartklic@3.1.2"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.bardi.smart.home@1.5.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

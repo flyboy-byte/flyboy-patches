@@ -1,0 +1,74 @@
+{
+ "package": "np.com.worldlink.worldlinkapp",
+ "name": "myWorldLink",
+ "bundles": [
+  {
+   "repo": "VoidPanther0/voidpanther-patches",
+   "url": "https://github.com/VoidPanther0/voidpanther-patches",
+   "stars": 3,
+   "updated": "2026-12-25",
+   "author": "VoidPanther0",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/VoidPanther0/voidpanther-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=VoidPanther0/voidpanther-patches",
+   "patches": [
+    {
+     "name": "Bypass certificate pinning",
+     "description": "Disables the OkHttp certificate pinning check to allow local network inspection. Server-side checks are unaffected.",
+     "versions": [
+      "np.com.worldlink.worldlinkapp@6.1.5"
+     ]
+    },
+    {
+     "name": "Disable Firebase Analytics collection",
+     "description": "Disables Firebase Analytics collection by overriding existing manifest metadata.",
+     "versions": [
+      "np.com.worldlink.worldlinkapp@6.1.5"
+     ]
+    },
+    {
+     "name": "Disable Firebase Analytics runtime events",
+     "description": "No-ops Firebase Analytics collection and logEvent calls at runtime.",
+     "versions": [
+      "np.com.worldlink.worldlinkapp@6.1.5"
+     ]
+    },
+    {
+     "name": "Disable Firebase Remote Config fetch",
+     "description": "Treats cached Firebase Remote Config values as valid to prevent client-side remote fetches.",
+     "versions": [
+      "np.com.worldlink.worldlinkapp@6.1.5"
+     ]
+    },
+    {
+     "name": "Disable Smart WiFi action receiver",
+     "description": "No-ops the Smart WiFi action receiver to prevent automatic local WiFi actions.",
+     "versions": [
+      "np.com.worldlink.worldlinkapp@6.1.5"
+     ]
+    },
+    {
+     "name": "Disable app notification receivers",
+     "description": "No-ops the app FCM display interceptor and notification handler receivers to suppress local notification side effects.",
+     "versions": [
+      "np.com.worldlink.worldlinkapp@6.1.5"
+     ]
+    },
+    {
+     "name": "Override Firebase Remote Config values",
+     "description": "Forces Firebase Remote Config boolean, long, and double getters to return safe defaults locally.",
+     "versions": [
+      "np.com.worldlink.worldlinkapp@6.1.5"
+     ]
+    },
+    {
+     "name": "Spoof advertising ID",
+     "description": "Replaces the Google advertising ID with an empty value and reports limit ad tracking as enabled.",
+     "versions": [
+      "np.com.worldlink.worldlinkapp@6.1.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "package": "com.musclewiki.macro",
+ "name": "MuscleWiki",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Clone app",
+     "description": "Installs MuscleWiki as a separate app alongside the original, with its own account and settings. Each copy needs a different clone number.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of this copy.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.musclewiki.macro.clone1",
+       "values": {
+        "Clone 1": "com.musclewiki.macro.clone1",
+        "Clone 2": "com.musclewiki.macro.clone2",
+        "Clone 3": "com.musclewiki.macro.clone3",
+        "Clone 4": "com.musclewiki.macro.clone4",
+        "Clone 5": "com.musclewiki.macro.clone5"
+       }
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown on the launcher, in recent apps and in Settings. Leave empty for MuscleWiki followed by the last part of the package name.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.musclewiki.macro@3.2.7",
+      "com.musclewiki.macro@3.2.8"
+     ]
+    },
+    {
+     "name": "Clone routines",
+     "description": "Add Duplicate to the routine list and routine detail menus.",
+     "default": true,
+     "versions": [
+      "com.musclewiki.macro@3.2.7",
+      "com.musclewiki.macro@3.2.8"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through MicroG instead of Google Play Services. Requires MicroG 7, or MicroG 8 if selected in the options.",
+     "default": true,
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "7",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "com.musclewiki.macro@3.2.7",
+      "com.musclewiki.macro@3.2.8"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks MuscleWiki Premium and removes ads. Requires a signed-in account.",
+     "default": true,
+     "versions": [
+      "com.musclewiki.macro@3.2.7",
+      "com.musclewiki.macro@3.2.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

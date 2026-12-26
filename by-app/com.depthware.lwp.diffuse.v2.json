@@ -1,0 +1,26 @@
+{
+ "package": "com.depthware.lwp.diffuse.v2",
+ "name": "Diffuse",
+ "bundles": [
+  {
+   "repo": "rathmerdominik/nick-patches",
+   "url": "https://github.com/rathmerdominik/nick-patches",
+   "stars": 3,
+   "updated": "2026-11-18",
+   "author": "rathmerdominik",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/rathmerdominik/nick-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rathmerdominik/nick-patches",
+   "patches": [
+    {
+     "name": "Fix media notification detection",
+     "description": "Detects music notifications posted by foreground services that don't set FLAG_ONGOING_EVENT e.G Morphed YT Music. Requires a PairIP bypass patch!",
+     "default": true,
+     "versions": [
+      "com.depthware.lwp.diffuse.v2@1.1.0.0 (3433)-PUB"
+     ]
+    }
+   ]
+  }
+ ]
+}

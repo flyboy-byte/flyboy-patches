@@ -1,0 +1,217 @@
+{
+ "package": "com.google.android.apps.googlevoice",
+ "name": "Google Voice",
+ "bundles": [
+  {
+   "repo": "abegumbo-ui/gvoice-patches",
+   "url": "https://github.com/abegumbo-ui/gvoice-patches",
+   "stars": 3,
+   "updated": "2026-11-12",
+   "author": "abegumbo-ui",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=abegumbo-ui/gvoice-patches",
+   "patches": [
+    {
+     "name": "Call recording",
+     "description": "Automatically records every incoming and outgoing Voice call (both sides) to Recordings/Voice calls. Works for calls made over Wi-Fi or mobile data, not calls Voice routes through the carrier.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "Debug log",
+     "description": "Saves the app's own log to Downloads/voice-logcat-<time>.txt each time the app starts, including every push message it receives. For troubleshooting only.",
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "Default phone app",
+     "description": "Lets Google Voice be chosen as the default phone app (Settings > Apps > Default apps > Phone app). Tapping a phone number then opens Voice, and carrier calls get a basic in-call screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Lets Voice sign in and get calls/texts without root by using MicroG RE (install it from Morphe Manager) instead of Google Play Services. Also gives the app its own package name, so it installs next to the original.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name the patched app is installed under.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "app.flip.googlevoice",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "Incoming call fix",
+     "description": "Makes incoming calls ring with MicroG. MicroG can't wake the app for calls like Google Play Services does, so the app briefly shows an invisible overlay when a call comes in. Needs \"Appear on top\", which the app asks for once.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "deltaxsingh/Voice-Patches",
+   "url": "https://github.com/deltaxsingh/Voice-Patches",
+   "stars": 2,
+   "updated": "2026-12-14",
+   "author": "deltaxsingh",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=deltaxsingh/Voice-Patches",
+   "patches": [
+    {
+     "name": "Call recording",
+     "description": "Automatically records every incoming and outgoing Voice call (both sides) to Recordings/Voice calls. Works for calls made over Wi-Fi or mobile data, not calls Voice routes through the carrier.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.29.1036548152",
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "Debug log",
+     "description": "Adds live-toggleable logcat & push capture to Downloads/morphe-voice-logcat-<time>.txt for troubleshooting. Starts OFF by default (writes nothing) and can be turned on/off anytime inside Patch settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "startEnabled",
+       "title": "Start enabled on first launch",
+       "description": "Capture logs immediately on first launch. Leave off to toggle Debug log on/off live from Patch settings.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.29.1036548152",
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "Default phone app",
+     "description": "Lets Google Voice be chosen as the default phone app (Settings > Apps > Default apps > Phone app). Tapping a phone number opens Voice, carrier calls get a basic in-call screen, and 911 / emergency calls are placed directly over the cellular network (with Shizuku and stock-dialer fallbacks).",
+     "default": true,
+     "options": [
+      {
+       "key": "testEmergencyNumber",
+       "title": "Test emergency number (optional)",
+       "description": "Optional non-emergency phone number to treat as an emergency call for safely testing the override without ADB (never triggers 5x-power Emergency SOS). Can also be set or cleared live anytime inside Patch settings. Leave blank for normal use.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.29.1036548152",
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "Developer: Emergency tier controls",
+     "description": "For testing only (off by default). Unlocks master and per-tier switches (Tiers 1-3) inside Patch settings so you can test individual 911 fallback tiers. Leave disabled for normal use so emergency calling can never be turned off accidentally.",
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.29.1036548152",
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Lets Voice sign in and get calls/texts without root by using MicroG RE (install it from Morphe Manager) instead of Google Play Services. Also gives the app its own package name, so it installs next to the original.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name the patched app is installed under.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "app.morphe.googlevoice",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.29.1036548152",
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "Incoming call fix",
+     "description": "Makes incoming calls ring with MicroG. MicroG can't wake the app for calls like Google Play Services does, so the app briefly shows an invisible overlay when a call comes in. Needs \"Appear on top\", which the app asks for once.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.29.1036548152",
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "MicroG RE keep-alive",
+     "description": "Uses Shizuku (when running and authorized) to apply strictly per-app Doze, background, standby-bucket, and HyperOS memory/network whitelist exemptions to MicroG RE and Google Voice only, and periodically nudges MicroG RE Cloud Messaging so incoming call notifications stay reliable. Can be reverted completely from Patch settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "heartbeatIntervalMinutes",
+       "title": "Heartbeat interval (minutes)",
+       "description": "How often (in minutes, 1-60) to check and nudge MicroG RE Cloud Messaging via Shizuku.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 3,
+       "values": null
+      },
+      {
+       "key": "applyHyperOsWhitelist",
+       "title": "HyperOS per-app freeze & network whitelist",
+       "description": "On Xiaomi/Redmi/POCO devices, appends only MicroG RE and patched Voice to HyperOS's per-app memory-freeze, network-priority, and low-latency whitelists without affecting other apps.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.29.1036548152",
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    },
+    {
+     "name": "Patch settings",
+     "description": "Adds an in-app Patch settings menu (accessible inside Voice Settings and by long-pressing the Voice app icon) to configure a test emergency number, manage MicroG RE keep-alive (including full revert), toggle incoming call fix / call recording / Debug log live, and check permissions.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.googlevoice@2026.11.29.1036548152",
+      "com.google.android.apps.googlevoice@2026.11.01.1014278023",
+      "com.google.android.apps.googlevoice@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

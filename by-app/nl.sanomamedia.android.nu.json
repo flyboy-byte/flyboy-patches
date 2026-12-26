@@ -1,0 +1,50 @@
+{
+ "package": "nl.sanomamedia.android.nu",
+ "name": "NU.nl",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Disables inventoried native/media collectors, persistent UDS and user-profile identifiers, queued push statistics and known WebView collectors; retains BFF local state, content, login and notification forwarding.",
+     "default": true,
+     "versions": [
+      "nl.sanomamedia.android.nu@26.10.0"
+     ]
+    },
+    {
+     "name": "Hide Premium banner",
+     "description": "Removes the observed contentBlocker registration/premium notice while retaining ordinary WebAppBlock embeds and NU+ article links. Does not retrieve article bodies omitted by the server.",
+     "default": true,
+     "versions": [
+      "nl.sanomamedia.android.nu@26.10.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes DPG banner loading/space, VACS/IMA video ads and explicit sponsored/NUshop content while retaining editorial links and video playlists.",
+     "default": true,
+     "versions": [
+      "nl.sanomamedia.android.nu@26.10.0"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Skips automatic privacy prompts and onboarding offers such as notifications, an account or NUjij as a guest while keeping topic selection, manual settings and consent choices.",
+     "default": true,
+     "versions": [
+      "nl.sanomamedia.android.nu@26.10.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

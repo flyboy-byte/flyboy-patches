@@ -1,0 +1,24 @@
+{
+ "package": "com.mattermost.rnbeta",
+ "name": "Mattermost Beta",
+ "bundles": [
+  {
+   "repo": "Sergeydigl3/mattermost-trust-patches",
+   "url": "https://github.com/Sergeydigl3/mattermost-trust-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "Sergeydigl3",
+   "description": "Mattermost Beta: патч доверия корню Russian Trusted Root CA (Минцифры России / НУЦ)",
+   "changelogUrl": "https://raw.githubusercontent.com/Sergeydigl3/mattermost-trust-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Sergeydigl3/mattermost-trust-patches",
+   "patches": [
+    {
+     "name": "Trust Минцифры root CA",
+     "description": "Ручная верификация цепочек, подписанных корнем Russian Trusted Root CA (Минцифры России / НУЦ).",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

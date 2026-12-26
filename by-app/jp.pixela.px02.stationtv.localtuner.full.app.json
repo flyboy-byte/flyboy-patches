@@ -1,0 +1,130 @@
+{
+ "package": "jp.pixela.px02.stationtv.localtuner.full.app",
+ "name": "StationTV",
+ "bundles": [
+  {
+   "repo": "SyameimaruKoa/stationtv-tweaks-patches",
+   "url": "https://github.com/SyameimaruKoa/stationtv-tweaks-patches",
+   "stars": 1,
+   "updated": "2026-12-03",
+   "author": "SyameimaruKoa",
+   "description": "Patches for PIX-DT300N StationTV Android app",
+   "changelogUrl": "https://raw.githubusercontent.com/SyameimaruKoa/stationtv-tweaks-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=SyameimaruKoa/stationtv-tweaks-patches",
+   "patches": [
+    {
+     "name": "Allow dGuide cooperation",
+     "description": "Controls dGuide intent cooperation independently of PIXELA transmissions.",
+     "default": true,
+     "options": [
+      {
+       "key": "Allow dGuide cooperation",
+       "title": null,
+       "description": "Allow dGuide to open programs and reservations in StationTV.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Allow screenshots",
+     "description": "Removes the FLAG_SECURE flag so playback screens can be captured.",
+     "default": true,
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Block PIXELA transmissions",
+     "description": "Stops viewing ranking and syslog transmissions to PIXELA servers.",
+     "default": true,
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Clarify setting descriptions",
+     "description": "Rewrites unclear stock setting descriptions and labels in plain Japanese.",
+     "default": true,
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Disable reservation background services",
+     "description": "Stops the reservation receiver so the app does not start resident processes at boot.",
+     "default": true,
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Disable web browser",
+     "description": "Disables the built-in web browser (button, settings and split view).",
+     "default": true,
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Enable debug displays",
+     "description": "Shows the antenna intensity debug display.",
+     "default": true,
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Enable file logging",
+     "description": "Forces app logging on and writes logs to files/Logger.",
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Ignore external display",
+     "description": "Reports that no external display is connected so playback keeps running.",
+     "default": true,
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Relax shutdown limits",
+     "description": "Relaxes battery, memory and tuner timeout limits.",
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Relax while-watching restrictions",
+     "description": "Keeps TV volume control active when other audio is playing.",
+     "default": true,
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Retain original signature",
+     "description": "Keeps the original signature blocks for apps that read their own certificate.",
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    },
+    {
+     "name": "Shorten reception refresh",
+     "description": "Shortens reception level refresh intervals.",
+     "default": true,
+     "versions": [
+      "jp.pixela.px02.stationtv.localtuner.full.app@2.0028-r47276"
+     ]
+    }
+   ]
+  }
+ ]
+}

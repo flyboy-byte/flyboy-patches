@@ -1,0 +1,3186 @@
+{
+ "package": "tv.twitch.android.app",
+ "name": "Twitch",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "7TV and BTTV emotes",
+     "description": "Displays 7TV and BTTV emotes directly in Twitch live chat. It loads the global emote sets and the emotes for the channel you are watching, then replaces matching emote codes in incoming messages with their emote images. Sending works through normal Twitch chat: type an emote's text code and send it normally. The patch does not add an emote picker, 7TV/BTTV login, or account linking.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Auto claim channel points",
+     "description": "Claims the channel points bonus chest for you automatically. Whenever Twitch makes a bonus available, the claim fires on its own so you don't have to tap the chest.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Block live ads",
+     "description": "Routes live streams through a free third-party manifest proxy in an ad-free region. Playback depends on the proxy, and the shared exit can still occasionally receive ads. VOD ads aren't covered.",
+     "default": true,
+     "options": [
+      {
+       "key": "proxyUrl",
+       "title": "Custom Proxy URL",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "https://as.luminous.dev/live/",
+       "values": {
+        "https://eu.luminous.dev/live/": "https://eu.luminous.dev/live/",
+        "https://as.luminous.dev/live/": "https://as.luminous.dev/live/",
+        "https://lb-eu.cdn-perfprod.com/live/": "https://lb-eu.cdn-perfprod.com/live/",
+        "https://lb-na.cdn-perfprod.com/live/": "https://lb-na.cdn-perfprod.com/live/",
+        "https://lb-as.cdn-perfprod.com/live/": "https://lb-as.cdn-perfprod.com/live/",
+        "https://lb-sa.cdn-perfprod.com/live/": "https://lb-sa.cdn-perfprod.com/live/"
+       }
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Fix login",
+     "description": "Fixes the \"This app version/OS is not currently supported\" error that blocks login after the app has been patched. Twitch runs a Play Integrity check in the background and reports the result to its login server; re-signing makes that check fail, so the server refuses the login. This stops the app from sending that attestation, so it looks like a device without Google Play, where login works normally. It does not change anything else about how you log in.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Fix notifications",
+     "description": "Fixes push notifications after patching. Firebase rejects device registration because the patched APK has a different signing certificate; this sends Twitch's original certificate fingerprint only with Firebase Installations requests so registration can finish.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Hide display ads",
+     "description": "Hides the banner, overlay, and in-feed display ads Twitch shows around the app. This doesn't touch the video ads in the stream itself.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Show deleted messages",
+     "description": "Keeps deleted or moderated chat messages readable instead of replacing them with \"<message deleted>\". The message turns into a tappable spoiler: tap it to reveal the original text. Normally only moderators can do this; the patch grants that access to everyone.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@30.7.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "jordanwoodson/lurk-morphe-patches",
+   "url": "https://github.com/jordanwoodson/lurk-morphe-patches",
+   "stars": 66,
+   "updated": "2026-12-23",
+   "author": "jordanwoodson",
+   "description": "Privacy patches for Twitch, Kick and Rumble on Android, for Morphe: ad-free streams, no tracking, 7TV/BetterTTV/FrankerFaceZ emotes, background audio, sleep timer and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/jordanwoodson/lurk-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jordanwoodson/lurk-morphe-patches",
+   "patches": [
+    {
+     "name": "App font",
+     "description": "Changes the font and the emojis of the whole app, also to font files of your own.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Audio button in picture-in-picture",
+     "description": "Adds a button to the picture-in-picture window that closes it and keeps the audio playing.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Audio interruptions",
+     "description": "Sets when other apps can pause playback. Phone calls still pause it.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Auto-claim Drops",
+     "description": "Claims ready Drops from channel notifications and sends the watch time needed to earn them.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Auto-claim channel points",
+     "description": "Claims bonus channel points when the chest appears in chat and sends the watch time needed to earn them.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Avoid stitched ads",
+     "description": "Plays an ad-free stream at up to 360p during live ad breaks when one is available.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Background audio",
+     "description": "Makes audio continue by default when you leave a stream or video.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "Uses black backgrounds on native screens in dark mode.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Block client ads",
+     "description": "Declines ads that Twitch checks for in the native player.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Block display ads",
+     "description": "Blocks requests for display, audio and feed ads, ad pods and brand surveys.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Block update prompts",
+     "description": "Hides optional and required app update prompts.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Chat appearance",
+     "description": "Adjusts text, emote and badge sizes, message spacing, row colors and the landscape chat panel.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Chat filters",
+     "description": "Highlights mentions, words, users or roles you choose. Hides messages by word or sender.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Chat overlay",
+     "description": "Scrolls live chat across the video in the native landscape player.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Chat timestamps",
+     "description": "Shows when each chat message was sent.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Clean share links",
+     "description": "Removes tracking tags from shared Twitch links and copied share text.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Choose a package name when patching to install a second copy with separate settings and sign-in.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "A unique package name for this install.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "tv.twitch.android.app.lurk",
+       "values": null
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Compact chat",
+     "description": "Hides badges and shows emotes as text in native chat.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Compact stream info",
+     "description": "Moves the channel buttons beside the stream title in landscape and can hide the category.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Default playback speed",
+     "description": "Sets the speed past broadcasts start at.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Default video quality",
+     "description": "Sets the starting video quality, with a separate choice for mobile data. Saved player choices take priority.",
+     "options": [
+      {
+       "key": "quality",
+       "title": "Default rendition",
+       "description": "Starting quality before you save a choice in the player.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "1",
+       "values": {
+        "Twitch's default": "0",
+        "Source": "1",
+        "1080p60": "108060",
+        "1080p": "1080",
+        "720p60": "72060",
+        "720p": "720",
+        "480p": "480",
+        "360p": "360",
+        "160p": "160"
+       }
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Blocks app analytics, crash reports and several trackers. Watch-time reporting stays on by default.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Disable autoplay",
+     "description": "Stops recommended videos and feed clips from playing automatically and turns off feed previews by default.",
+     "default": true,
+     "options": [
+      {
+       "key": "feedPreviews",
+       "title": "Feed previews",
+       "description": "Turns off feed previews unless you have already chosen a setting.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "nextVideo",
+       "title": "Next video",
+       "description": "Stops recommendations and feed clips from playing automatically.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Disable low latency",
+     "description": "Turns off low-latency playback to reduce buffering on weak connections.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Don't save searches",
+     "description": "Stops saving searches on this device and hides earlier searches.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Double tap to seek",
+     "description": "Double tap the left or right side of a past broadcast to skip back or forward.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Download clips",
+     "description": "Saves clips as MP4 files in Downloads/Twitch from the clip menu.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Emote and badge info",
+     "description": "Tap an emote or badge in native chat to see its image, name and source.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Fill screen",
+     "description": "Zooms video to fill the screen in landscape, cropping the edges.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Fix notifications",
+     "description": "Restores push notification registration in the patched app.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Fix startup hangs",
+     "description": "Opens Twitch after five seconds if its startup link check hangs, or Home after 16 seconds for a twitch.app.link link.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Fix web page errors",
+     "description": "Keeps in-app pages open when a third-party request fails a certificate check. The request stays blocked.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Force ExoPlayer",
+     "description": "Uses ExoPlayer for supported streams and videos in the native player.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Force landscape",
+     "description": "Opens streams and videos in landscape and restores the previous orientation when you leave.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Google sign-in",
+     "description": "Lets you sign in with Google in the patched app through MicroG RE, if it is installed.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Guest chat",
+     "description": "Opens read-only guest chat while you stay signed in.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide Bits tipping",
+     "description": "Hides Bits purchase buttons and cheering controls in chat.",
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide Clips",
+     "description": "Hides Clips tabs and shelves on Home and channel pages.",
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide Home sections",
+     "description": "Hides selected sections on Home, Following and Live, or the entire Live tab.",
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide Home's tab row",
+     "description": "Hides the Following, Live and Clips tabs at the top of Home, always or when only one is left.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide chat header and input",
+     "description": "Hides the chat header in landscape and the message box in the orientations you choose.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide chat highlights",
+     "description": "Hides selected chat extras, including Hype Trains, leaderboards, gift banners and watch streaks.",
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide content label",
+     "description": "Hides the audience label at the top of the player.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide cookie notice",
+     "description": "Hides the cookie prompt without accepting it.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide follow and notification buttons",
+     "description": "Can hide the Follow, Following and notification buttons under the player.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide mature content warning",
+     "description": "Dismisses the mature content prompt on streams, videos and clips.",
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide player buttons",
+     "description": "Hides selected player controls for clips, casting, sharing and chat mode.",
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide shared chat label",
+     "description": "Hides the button under the player that says which channels share the chat.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide streams",
+     "description": "Leaves streams and videos out of lists by channel, category or words in the title. Off until you turn it on.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hide subscription upsells",
+     "description": "Hides Subscribe, Gift a Sub, upgrade and Turbo offers.",
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Highlight first-time chatters",
+     "description": "Highlights each person's first message in a channel's native live chat.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hold backspace",
+     "description": "Hold backspace in the emote picker to keep deleting characters, or delete a whole emote with one tap.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Hold for 2x speed",
+     "description": "Plays a video or clip at twice the speed while a finger is held on it.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Keep Drops banner",
+     "description": "Keeps the Drops banner above chat while you watch an eligible channel.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Latency badge",
+     "description": "Shows the live delay on the player. Tap the badge to jump back to live.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Lurk icon",
+     "description": "Adds the Lurk launcher icon. Choose Lurk or the original icon in settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Mute live ads",
+     "description": "Mutes the sound and covers the video until a live ad break ends.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Navigation bar",
+     "description": "Moves the navigation bar to the top or hides its labels and selected buttons.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "No automatic feed refresh",
+     "description": "Keeps Twitch's Home and Browse as you left them when you come back to the app.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "No automatic picture-in-picture",
+     "description": "Keeps Twitch from opening the floating video when you leave the app while watching.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Player gestures",
+     "description": "Adds landscape swipes for brightness and volume and sets the rewind and forward intervals.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Playlist proxy",
+     "description": "Sends live playlist requests to your proxy. It receives your signed playback token unless the URL uses {channel}.",
+     "options": [
+      {
+       "key": "proxyUrl",
+       "title": "Proxy URL",
+       "description": "Use {channel} for the channel name alone or {url} for the full signed playlist URL. With no placeholder, the proxy receives the original path and signed query. Leave blank to disable.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Refresh stream",
+     "description": "Hold the video or settings gear to reload a stream or resume a video at the same spot.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Reload chat history",
+     "description": "Loads recent messages again each time a chat opens, so an offline channel's chat stays complete.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Remember playback speed",
+     "description": "Starts past broadcasts at the speed you last picked, also after an app restart.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Remove tracking permissions",
+     "description": "Removes the advertising ID and Google Play install referrer permissions when patching.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Rename app",
+     "description": "Sets the name shown in the launcher and Android settings when you patch the app.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name to show.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Twitch Lurk",
+       "values": {
+        "Twitch Lurk": "Twitch Lurk",
+        "Lurk": "Lurk"
+       }
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Show deleted messages",
+     "description": "Keeps moderated messages visible with a strikethrough and can preserve chat after a moderator clears it.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Show exact counts",
+     "description": "Shows full viewer and follower counts on native screens.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Show video stats",
+     "description": "Shows bitrate, buffering, dropped frames and live delay in the native player.",
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Sleep timer",
+     "description": "Pauses playback after a set time, counted from when playback starts or resumes.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Startup tab",
+     "description": "Opens Twitch on Home, Browse, Following or Activity.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Stop raid redirects",
+     "description": "Stops Twitch from switching channels by itself when a channel raids another.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Tablet layout",
+     "description": "Uses the tablet layout on phones, with side-by-side chat and a navigation rail in landscape.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Tabletop mode",
+     "description": "Keeps the player above the fold and chat below it on a half-open foldable.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Third-party badges",
+     "description": "Shows FrankerFaceZ, Chatterino and 7TV badges, and 7TV name paints. Optional pronoun lookups send chatters' names to pronouns.alejo.io.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Third-party emotes",
+     "description": "Adds 7TV, BetterTTV and FrankerFaceZ emotes to chat and the picker. Enabled providers receive the channel ID.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Use native player",
+     "description": "Opens live channels in Twitch's native player.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Use the camera cutout area",
+     "description": "Lets video use the strip beside the camera in landscape.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "VOD chapters",
+     "description": "Adds a Chapters button to jump between games and categories in a recorded stream.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    },
+    {
+     "name": "Watch without signing in",
+     "description": "Skips the login screen so you can watch streams and read chat as a guest.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ryykitty/twitch-patched",
+   "url": "https://github.com/ryykitty/twitch-patched",
+   "stars": 32,
+   "updated": "2026-12-20",
+   "author": "ryykitty",
+   "description": "Twitch Morphe patches for android. PurpleTV and vaft inspired integrated adblock and QoL patches",
+   "changelogUrl": "https://raw.githubusercontent.com/ryykitty/twitch-patched/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ryykitty/twitch-patched",
+   "patches": [
+    {
+     "name": "Auto-claim bonus channel points",
+     "description": "Automatically claims bonus channel points while watching live streams.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "BTTV, FFZ and 7TV emotes",
+     "description": "Adds global and channel emotes to chat, autocomplete and the emote picker, with animations and input previews.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "Block client-requested ads",
+     "description": "Blocks native player ad requests. Restart Twitch after changing this setting.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "Block stream ads",
+     "description": "Replaces detected preroll and midroll ads with direct Twitch playback.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "Favorite emotes",
+     "description": "Adds a Favorites section to the emote picker, filled from the picker and from emote cards.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "Hide Turbo promotions",
+     "description": "Hides Twitch Turbo promotions and purchase prompts.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "Hide feed and display ads",
+     "description": "Hides sponsored feed cards, banners and display ads.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "Hide subscription discount banners",
+     "description": "Hides subscription offers, discount banners and promotional labels.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "Inspect Twitch APK",
+     "description": "Reports the APK package, version and DEX class count without modifying the app.",
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "Playback diagnostics",
+     "description": "Records playlist metadata and playback counters for troubleshooting.",
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "Reload stream",
+     "description": "Reloads live streams with a double-tap control.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "Show deleted messages",
+     "description": "Keeps deleted and moderated chat messages readable.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "UI settings",
+     "description": "Customizes player controls, channel actions, extensions, Hype Trains, leaderboards and fullscreen system bars.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0"
+     ]
+    },
+    {
+     "name": "7TV, FFZ, Chatterino and DankChat badges",
+     "description": "Shows one third-party badge next to the Twitch badges in live and replay chat.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@31.9.0_BETA (experimental)",
+      "tv.twitch.android.app@31.8.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@32.1.0",
+      "tv.twitch.android.app@32.2.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sabopura/sabopura-morphe-patches",
+   "url": "https://github.com/sabopura/sabopura-morphe-patches",
+   "stars": 8,
+   "updated": "2026-11-28",
+   "author": "sabopura",
+   "description": "Patches for use with Morphe: danmaku comments for YouTube and Twitch, Twitch chat and player enhancements, and cleanup for Reddit, SmartNews, Pinterest, pixiv, Google News and Sankaku.",
+   "changelogUrl": "https://raw.githubusercontent.com/sabopura/sabopura-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabopura/sabopura-morphe-patches",
+   "patches": [
+    {
+     "name": "Account: Watch without signing in",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. While signed out, opens Twitch's own signed-out mode instead of stopping at the login screen. Account actions still ask you to sign in, signed-in use is unchanged. On once you select it, with a switch in the settings.",
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Ads: Block ad server requests",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Stops banner, feed and audio ad requests before they are sent, in both the native and React Native screens.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0"
+     ]
+    },
+    {
+     "name": "Ads: Block client video ads",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Stops the pre-roll, mid-roll and VOD ads the app requests and plays itself. Switch it off any time in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0"
+     ]
+    },
+    {
+     "name": "Ads: Cover unreplaced ads",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Covers and mutes stitched ads that could not be replaced, for example on subscriber-only streams.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0"
+     ]
+    },
+    {
+     "name": "Ads: Disable picture-by-picture",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Stops the small picture-by-picture ad player from opening beside the stream.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0"
+     ]
+    },
+    {
+     "name": "Ads: Replace stitched ads",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. When Twitch stitches an ad into a live stream, swaps in an ad-free playlist of the same stream from Twitch. No third-party server unless you set a stream proxy.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0"
+     ]
+    },
+    {
+     "name": "Auto claim channel points",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Claim available bonus chests automatically after Twitch's eligibility checks. Coalesces updates and bounds retries for each claim.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: Appearance",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Text size, time stamps, alternating rows and login names.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: Badges and pronouns",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Offers third-party badges, 7TV name paints and pronouns. Off until you turn them on in the settings; once on, chatters' IDs are looked up with those services.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: Compact chat",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Offers to leave badges out of chat lines and to show emotes as their text, so no emote images load. Off until you turn it on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: Emote and badge info",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Offers a small sheet with the larger image, name and source when you tap a third-party emote or badge, and copies the name. Loads the image from the provider's CDN.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: Emote picker",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Adds a picker with favorites next to the message box, and suggestions after typing ':'.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: Filters",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Hides blocked words, hidden users and repeated messages on this device, and highlights phrases you choose.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: Hide highlights",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Offers to hide hype trains, pinned messages, gift banners, Bits and gift leaderboards, and watch-streak pop-ups above chat.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: Highlight first-time chatters",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Offers to tint a viewer's first message in a channel, using the first-msg tag from Twitch's chat server. Nothing leaves the device.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: History tools",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Recent chat from a public log, a search over messages you have seen, and a user lookup.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: Quick phrases",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Adds a row of phrases above the chat box that type into it when tapped; nothing is sent by itself. Off until you switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: Read chat aloud",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Reads live chat aloud with the device's text-to-speech. Off until you switch it on in the settings. Nothing leaves the device.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: Third-party emotes",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Shows 7TV, BetterTTV and FrankerFaceZ emotes in chat. Sends the ID of the channel you watch to those services to fetch its emotes.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Chat: VOD support",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Applies the selected chat patches to VOD chat replay too.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Danmaku chat",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Flows live chat, and the chat replay of VODs, over the video like NicoNico/bilibili, with emotes and NG words. Long-press the player menu button to switch it on or off.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Drops: Auto-claim Drops",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Presses the Claim button of a channel's drops notification as soon as it shows a claimable drop. Sends the same claim request and event a tap sends, for your signed-in account. Off until you switch it on in the settings.",
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0"
+     ]
+    },
+    {
+     "name": "Fix links during picture-in-picture",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Opens the stream or video of a link that arrives while another one plays in picture-in-picture. Twitch sometimes brought the old one back full screen instead.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Fix login",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Optional workaround for the unsupported app/OS login error after re-signing. Skips Twitch's Play Integrity submission; leave off when login works.",
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Fix login crash",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Stops sign-in from failing when Twitch's login page sends a field the app does not know.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Fix notifications",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Repair push registration after re-signing. Adjusts the certificate and package name headers only for HTTPS Firebase Installations requests.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Install: Separate app",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Installs the patched app next to the official Twitch app under its own package name instead of replacing it. Nothing extra leaves the device. Sign in again in the new app.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of the patched app. It must differ from Twitch's.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "tv.twitch.android.app.sabopura",
+       "values": null
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Interface: AMOLED black",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Turns the dark theme's greys black on screens drawn with Android views. Screens drawn with Compose and pop-up sheets keep their dark grey. Nothing leaves the device. Switch it on in the settings; applies after a restart.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Interface: Disable update prompts",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Stops the in-app Play Store update prompts, which cannot install over a patched app. Switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Interface: Following feed filters",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Chooses which sections appear in Following and how large stream cards are. On phones with Twitch 31.9.0 or later, the card size and the recommended streams need the classic home screen, switched on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Interface: Hide elements",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Offers to hide buttons and panels you do not use, such as leaderboards, Bits, clip, share and the unfollow heart.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Interface: Hide recaps",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Offers to hide stream recaps (reels of a stream's clips) from the classic home feed and channel pages. On phones with Twitch 31.9.0 or later, the new home keeps its recap shelf unless the classic home screen is switched on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Interface: Hide upsells",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Hides subscription discount banners and Twitch's Turbo offers: the startup prompt, the after-signup prompt and the Home tab. The Subscribe button stays unless you hide it separately. Switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Interface: Navigation bar position",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Moves the bottom navigation bar to the top of the screen, or hides it.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Background audio default",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Changes only the default of Twitch's background audio setting. A choice saved in Twitch's own settings still wins.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Chat speed graph",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Draws a small graph of chat speed over the player and notes sudden jumps. Nothing leaves the device. Off until you switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Close instead of mini player",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Offers to close the player with back instead of shrinking it to the floating mini player.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Default video quality",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Starts playback at a quality you choose, with a separate choice for metered networks. A quality you saved in the player still wins.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Force landscape on opening",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Turns the screen to landscape when a stream or video opens in the full player, and back when it closes. Home previews do not rotate. Switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Gestures",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Offers brightness and volume swipes along the edges of the player.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Landscape chat layout",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Changes the width and background of the chat beside the video in landscape.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Latency badge",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Shows how far a live stream is behind the broadcast on the theatre's player, green under 5 seconds, amber under 10 and red above. Tapping it reloads the stream through Twitch's own Retry. Nothing leaves the device beyond that reload. Switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Mini player size",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Makes the floating mini player larger or smaller.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: No autoplay after videos",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Offers to keep Twitch from playing another video by itself when a VOD or clip ends.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Normal latency",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Turns off the player's low-latency mode, which adds a few seconds of delay but rebuffers less on a weak connection.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Official stats panel",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Shows Twitch's staff-only video stats panel in the player. Nothing leaves the device.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Playback speed",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Adds 0.25x to 2x playback. Faster than 1x on a live stream catches up, then returns to 1x.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Reload when stalled",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Reloads the stream the player menu's way when the on-screen player keeps buffering although the network is up, at most three times per stream. Off until you switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Reload, stats, mute and lock",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Adds a stream reload, a playback statistics panel, a mute and a touch lock to the player menu.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Remember settings per channel",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Remembers volume, danmaku, VOD speed and chat text size per channel once you ask it to from the player menu, and restores them when that channel opens. Stored only on this device.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Seek buttons",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Adds rewind and forward with your own step to the player menu for VODs.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Sleep timer",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Pauses playback after the time you choose, or stops when the video ends.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Stay on channel during raids",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Stops Twitch moving you to another channel when a raid happens and shows a pill to go there instead. Nothing leaves the device. Off until you switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: Stream proxy",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Fetches live playlists through a proxy you choose. The proxy sees the channel you watch and your IP address.",
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: VOD chapters",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Lists a VOD's chapters from Twitch's public data and jumps to them.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Player: VOD chat offset",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Shifts VOD chat earlier or later when it does not match the video.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Privacy: Clean share links",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Removes known tracking parameters from twitch.tv links you share or copy, keeping timestamps and other parameters. Nothing leaves the device. Switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Privacy: Disable analytics",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Stops Twitch's usage events, Crashlytics, Sentry, Nielsen, Sprig and comScore, and Branch's custom events. Keeps the view-counting events that Drops and streamers' stats rely on, and Branch's start-up session. Switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Privacy: Remove tracking permissions",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Removes the advertising ID and Play install-referrer permissions from the manifest, so Twitch and its SDKs cannot read those two identifiers. Google Play services keep working.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Show deleted messages",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Keeps deleted or moderated chat messages readable instead of replacing them with \"<message deleted>\". The message turns into a tappable spoiler: tap it to reveal the original text. Only text already received by this client can be revealed.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Startup: Default startup tab",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Chooses the screen Twitch opens on. Links and notifications still open what they point to.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Startup: Fix stuck start screen",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Opens Twitch if its start screen is still waiting after 5 seconds, which can happen when Branch's link lookup never answers.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    },
+    {
+     "name": "Tools: Lifetime totals",
+     "description": "On Android 12L or newer, use ViolaTV (sabopura/violatv-morphe-patches) instead. Shows how many ads this patch stopped, replaced and covered, channel point bonuses claimed and hours watched, at the top of the settings screen and on its About page. Stored only on this device.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nawszym/simon-morphe",
+   "url": "https://github.com/nawszym/simon-morphe",
+   "stars": 6,
+   "updated": "2026-11-30",
+   "author": "nawszym",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/nawszym/simon-morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=nawszym/simon-morphe",
+   "patches": [
+    {
+     "name": "AMOLED",
+     "description": "Pure black theme for the Twitch TV chat and the bars above and below the video. Replaces the dark greys with #000000. One toggle in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@13.0.0.2"
+     ]
+    },
+    {
+     "name": "AD BLOCK",
+     "description": "Skips Twitch ads by filtering stitched ad segments from the HLS stream and switching to the same broadcast from an ad-free player type. One toggle in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@13.0.0.2"
+     ]
+    },
+    {
+     "name": "EMOTES",
+     "description": "Shows 7TV, BTTV and FFZ emotes in the Twitch TV chat. One toggle in Simon's Patch Settings enables or disables all providers. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@13.0.0.2"
+     ]
+    },
+    {
+     "name": "EXPAND CHAT",
+     "description": "Hides the \"Join the conversation\" footer button and lets the chat fill the full panel height. One toggle in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@13.0.0.2"
+     ]
+    },
+    {
+     "name": "HIDE PINNED",
+     "description": "Hides pinned chat messages on Twitch TV: the pinned card, its \"Pinned by\" label, the pin badge and any pinned highlight in the message list. One toggle in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@13.0.0.2"
+     ]
+    },
+    {
+     "name": "DEFAULT HOME TAB",
+     "description": "Twitch TV opens the chosen tab (Home, Following, Browse or Search) automatically on every launch instead of the stock start tab. Toggle it in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@13.0.0.2"
+     ]
+    },
+    {
+     "name": "SKIP 18+ WARNING",
+     "description": "Automatically accepts the 18+ mature content warning on Twitch TV, so a mature stream starts without the extra click. One toggle in Simon's Patch Settings. Requires the Simon's Patch Settings patch.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@13.0.0.2"
+     ]
+    },
+    {
+     "name": "Simon's Patch Settings",
+     "description": "Adds the accent-coloured Simon's Patch Settings menu to Twitch TV. The Settings row opens a native patched-tweaks dialog. This is the base patch required by every Twitch TV tweak.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@13.0.0.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Overhypedcat/overhypedcat-twitch-patches",
+   "url": "https://github.com/Overhypedcat/overhypedcat-twitch-patches",
+   "stars": 6,
+   "updated": "2026-12-22",
+   "author": "Overhypedcat",
+   "description": "Morphe patches for Twitch: vaft-style stream ad blocking",
+   "changelogUrl": "https://raw.githubusercontent.com/Overhypedcat/overhypedcat-twitch-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Overhypedcat/overhypedcat-twitch-patches",
+   "patches": [
+    {
+     "name": "Block ad servers",
+     "description": "Blocks Twitch's banner, display and feed ads (edge.ads.twitch.tv) and its tracking servers inside the app.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@any (experimental)",
+      "tv.twitch.android.app@31.8.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Block client-side ads",
+     "description": "Makes the app treat every ad eligibility check like a Turbo viewer, so it never starts the ads it plays itself (a black screen while their ad server is blocked).",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@any (experimental)",
+      "tv.twitch.android.app@31.8.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Block stream ads",
+     "description": "Replaces ad-laden live playlists with ad-free ones from other player types, and serves the ad empty when no clean playlist exists, so the stream holds its last picture.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@any (experimental)",
+      "tv.twitch.android.app@31.8.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Highest quality",
+     "description": "Adds a Highest quality switch to the video player's Options: with it on, every stream starts at its highest quality instead of Auto. A quality chosen afterwards stays as chosen.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@any (experimental)",
+      "tv.twitch.android.app@31.8.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Interface",
+     "description": "Adds an Interface row to Patch settings with switches, all off until switched on, that hide the stories on Home, the banners above chat (top gifters, hype train, predictions, polls, the pinned message), the gift and subscribe buttons beside full screen chat, on-screen celebrations, and the message that names chat's layout when a double tap switches it. Adds a Behaviour row with switches, off until switched on, that open the app on Home's Following tab and open streams in full screen. Home's lists no longer jump back up when scrolled right after the app starts.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@any (experimental)",
+      "tv.twitch.android.app@31.8.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Patch settings",
+     "description": "Adds a Patch settings group to the app's Settings (VPN servers for the quality unlock, and Debug mode: a live log window and a log file in Downloads), and the patches' switches to the video player's Options.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@any (experimental)",
+      "tv.twitch.android.app@31.8.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Patch switches in the vertical view",
+     "description": "Adds a Patches row to the video player's Options in the vertical view, which opens the patches' switches (the vertical view's Options can't hold them itself).",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@any (experimental)",
+      "tv.twitch.android.app@31.8.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Quality unlock",
+     "description": "Unlocks the higher qualities (1440p) Twitch offers only in some countries: a stream's playlist is also asked for through your WireGuard VPN server, and when it offers more, that stream plays through the VPN. Nothing else in the app uses it. Servers are added in Settings, Patch settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@any (experimental)",
+      "tv.twitch.android.app@31.8.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Song removal",
+     "description": "Takes the songs a streamer plays out of the stream's sound (Shazam names the song, its clean copy comes from YouTube, and it is subtracted live), and adds the Ear condom, a limit on how loud the stream's sound gets. Both are switched in the video player's Options.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@any (experimental)",
+      "tv.twitch.android.app@31.8.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Canic/twitch-morphe-patch",
+   "url": "https://github.com/Canic/twitch-morphe-patch",
+   "stars": 5,
+   "updated": "2026-08-02",
+   "author": "Canic",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Canic/twitch-morphe-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Canic/twitch-morphe-patch",
+   "patches": [
+    {
+     "name": "7TV emotes",
+     "description": "Adds global, channel and personal 7TV emotes to chat, Twitch's picker and autocomplete, including zero-width overlays.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@30.5.0"
+     ]
+    },
+    {
+     "name": "Auto claim channel points",
+     "description": "Claims the channel points bonus chest for you automatically. Whenever Twitch makes a bonus available, the claim fires on its own so you don't have to tap the chest.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@30.5.0"
+     ]
+    },
+    {
+     "name": "Hide display ads",
+     "description": "Hides the banner, overlay, and in-feed display ads Twitch shows around the app. This doesn't touch the video ads in the stream itself.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@30.5.0"
+     ]
+    },
+    {
+     "name": "Show deleted messages",
+     "description": "Keeps deleted or moderated chat messages readable instead of replacing them with \"<message deleted>\". The message turns into a tappable spoiler: tap it to reveal the original text. Normally only moderators can do this; the patch grants that access to everyone.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@30.5.0"
+     ]
+    },
+    {
+     "name": "Show stream latency",
+     "description": "Shows the current live-stream latency in the player. Tap the badge to seek back to the live edge.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@30.5.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "K8R8TO/kizu-morphe-patches",
+   "url": "https://github.com/K8R8TO/kizu-morphe-patches",
+   "stars": 5,
+   "updated": "2026-10-18",
+   "author": "K8R8TO",
+   "description": "Twitch patch for Morphe, inspired by projects like PurpleTV, with enhanced chat features, player controls, third-party emotes, and quality-of-life improvements.",
+   "changelogUrl": "https://raw.githubusercontent.com/K8R8TO/kizu-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=K8R8TO/kizu-morphe-patches",
+   "patches": [
+    {
+     "name": "Twitch Enhancement",
+     "description": "Kizu Twitch enhancements for Twitch 31.3.1. v2.1 adds Hide Stream Extensions, third-party emote tap-to-preview, Danmaku comments, and a fast horizontal autocomplete strip for Twitch-native/7TV/BTTV/FFZ emotes. Includes picker, catalog loading, deleted-message recovery and VOD-crash patch refinements.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Ayufa/ayufa-patches",
+   "url": "https://github.com/Ayufa/ayufa-patches",
+   "stars": 4,
+   "updated": "2026-12-26",
+   "author": "Ayufa",
+   "description": "Ayufa の自作 Morphe パッチ",
+   "changelogUrl": "https://raw.githubusercontent.com/Ayufa/ayufa-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ayufa/ayufa-patches",
+   "patches": [
+    {
+     "name": "Auto fallback relay",
+     "description": "Adds the built-in on-device fallback relay and ad guard for the Turbo playlist proxy. When the primary proxy is unreachable or loses Turbo, live playlists are relayed automatically and playback returns to the primary once it recovers. If the primary playlist is about to serve an ad (ad marker or ad segment), playback switches to the alternate proxy path and the ad is swapped out on-device so it is never shown.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Auto-claim Drops",
+     "description": "Automatically claims eligible Drops from channel notifications.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Auto-claim channel points",
+     "description": "Automatically claims bonus channel point chests when they appear in chat.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Ayufa Twitch settings",
+     "description": "Adds a custom-designed Ayufa Settings screen to Twitch Settings with automatic multi-language support (10 languages), live Turbo playlist proxy status/health display, server URL configuration, and runtime toggles for all Twitch features.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Background audio",
+     "description": "Changes the default background audio playback mode when leaving a stream (Always, Headphones/Speaker, or Never).",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Block display & tracker ads",
+     "description": "Blocks display, feed, audio, and tracker ad requests by wrapping native ad API services and filtering React Native ad/tracker hosts.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Block update prompts",
+     "description": "Hides optional and forced in-app update dialogs.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Chat restriction notices",
+     "description": "Shows a chat-native notice above the chat input with the active channel restrictions (followers-only, subscribers-only, emote-only, unique chat, slow mode), an info button with setting details, and longer display before auto-hiding.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Chat timestamps",
+     "description": "Displays the send time in front of each live chat message.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Decline client-side ads",
+     "description": "Declines native client-side ad eligibility requests so Twitch does not request or insert client-side video ads.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Hide Bits buttons",
+     "description": "Hides Bits purchase buttons ('Get Bits' / ビッツを購入) in the chat header, input bar, and Bits picker.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Hide Cast button",
+     "description": "Hides the Chromecast/Cast button on player screens.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Hide Clip button",
+     "description": "Hides the Clip button on live streams, VODs/clips, and vertical theatre.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Hide Share button",
+     "description": "Hides the Share button in the player overlay, VOD/clip overlay, and vertical theatre.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Hide content classification notices",
+     "description": "Hides content classification labels ('Intended for certain audiences') and mature content warnings.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Hide gift & Turbo promotions",
+     "description": "Hides Gift a Sub, Upgrade, and Turbo / Try Ad-Free upsells, Turbo signup prompts, and Turbo start dialogs on stream screens while keeping the Subscribe button visible.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Hide leaderboards",
+     "description": "Hides Gift, Cheer, and Clip leaderboards above chat.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Hold for 2x speed",
+     "description": "Plays archived videos (VODs) and clips at 2x speed while holding a finger on the player, restoring the original speed on release.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Ignore chat clears",
+     "description": "Ignores whole-chat CLEARCHAT clear events so the visible chat history is kept instead of being wiped.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Native player for live streams",
+     "description": "Routes live streams to Twitch's native Android player so native player controls, chat features, and the other Twitch patches work on live content.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Show deleted messages",
+     "description": "Keeps moderated chat messages struck through instead of hiding them.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Show exact counts",
+     "description": "Displays full viewer and follower counts (e.g. 24,213) instead of abbreviated numbers (e.g. 24.2K).",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Show reload stream button",
+     "description": "Adds a visible reload button beside the player's speaker (mute/unmute) button to refresh live streams and VODs with one tap.",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Startup tab",
+     "description": "Lets you choose which screen opens when launching Twitch (Home, Browse, Following, or Activity) via patch options and in-app settings.",
+     "default": true,
+     "category": "Twitch",
+     "options": [
+      {
+       "key": "startupTab",
+       "title": "Startup Tab",
+       "description": "Default tab opened when launching Twitch. Can also be changed anytime in Ayufa Settings.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "following",
+       "values": {
+        "Home": "home",
+        "Browse": "browse",
+        "Following": "following",
+        "Activity": "activity"
+       }
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Suppress player tooltips",
+     "description": "Suppresses Twitch's recurring player tap tooltips and onboarding bubbles (such as the chat mode/display customization hint).",
+     "default": true,
+     "category": "Twitch",
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Turbo playlist proxy",
+     "description": "Fetches ad-free live HLS playlists via a VideoAdBlockForTwitch-compatible proxy server instead of blocking ads in-app. Video segments stream directly from Twitch CDN. Includes /health monitoring; pair with the Auto fallback relay patch for automatic failover.",
+     "default": true,
+     "category": "Turbo",
+     "options": [
+      {
+       "key": "serverUrl",
+       "title": "Turbo Proxy Server URL",
+       "description": "Base URL of a public ad-free proxy (luminous / VideoAdBlockForTwitch compatible, e.g. https://as.luminous.dev) or your own server. Can also be changed anytime in Ayufa Settings.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "https://as.luminous.dev",
+       "values": null
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.4.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bakwudo/uyu",
+   "url": "https://github.com/bakwudo/uyu",
+   "stars": 4,
+   "updated": "2026-09-28",
+   "author": "bakwudo",
+   "description": "Morphe patches for the Android Twitch app: channel points auto claim, Niconico-style scrolling comments and ad blocking.",
+   "changelogUrl": "https://raw.githubusercontent.com/bakwudo/uyu/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bakwudo/uyu",
+   "patches": [
+    {
+     "name": "Auto claim channel points",
+     "description": "Adds an option to claim the channel points bonus chest automatically on the channel you are watching. It works while chat or the points button is hidden, for example in fullscreen. Streams open in Twitch's native player instead of the new React Native one, which this relies on.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.3.1"
+     ]
+    },
+    {
+     "name": "Block ads",
+     "description": "Adds an option to block ads. Streams are requested as Twitch's embedded web player, which gets fewer ads, and the app no longer requests or plays ads itself. Ads that are part of the stream are covered with a black screen and muted until they end. Display ads are not shown. Live streams can optionally be loaded through a proxy. Streams open in Twitch's native player instead of the new React Native one, which this relies on.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.3.1"
+     ]
+    },
+    {
+     "name": "Danmaku comments",
+     "description": "Adds an option to scroll chat messages across the video on live streams, Niconico style, in landscape fullscreen and optionally in portrait, the mini player and picture in picture. A button in the player turns it on and off, and the rows, speed, number of comments, font and colors can be changed in the uyu settings. An option hides Twitch's chat in landscape so the stream fills the screen. Streams open in Twitch's native player instead of the new React Native one, which this relies on.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.3.1"
+     ]
+    },
+    {
+     "name": "Fix login",
+     "description": "Fixes the \"This app version/OS is not currently supported\" error that blocks login after patching. Twitch reports a Play Integrity result to its login server and the re-signed app fails that check. This stops the app from sending the attestation, so it behaves like a device without Google Play, where login works normally.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.3.1"
+     ]
+    },
+    {
+     "name": "Fix notifications",
+     "description": "Fixes push notifications after patching. Firebase rejects device registration because the patched app has a different signing certificate, and a different package name when it is installed as a separate app. This sends Twitch's original certificate fingerprint and package name with Firebase Installations requests only.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.3.1"
+     ]
+    },
+    {
+     "name": "Hide promotions",
+     "description": "Adds options to hide the subscribe and Bits buttons above chat, the Bits button in the chat box, the gift leaderboard and banners that advertise subscriptions. All of them are hidden by default. They can be shown again in the Appearance section of the uyu settings. Streams open in Twitch's native player instead of the new React Native one, which this relies on.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.3.1"
+     ]
+    },
+    {
+     "name": "Install as a separate app",
+     "description": "Installs the patched app as \"uyu\" next to the official Twitch app instead of replacing it. The package name becomes io.github.bakwudo.uyu.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@31.3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "sabopura/violatv-morphe-patches",
+   "url": "https://github.com/sabopura/violatv-morphe-patches",
+   "stars": 4,
+   "updated": "2026-12-20",
+   "author": "sabopura",
+   "description": "Morphe patches for the Twitch Android app: ad blocking, 7TV/BTTV/FFZ emotes, danmaku chat, translation, custom theme, and 100+ settings. Unofficial.",
+   "changelogUrl": "https://raw.githubusercontent.com/sabopura/violatv-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabopura/violatv-morphe-patches",
+   "patches": [
+    {
+     "name": "App name and icon",
+     "description": "Changes the app's name and icon.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name under the app's icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "ViolaTV",
+       "values": null
+      },
+      {
+       "key": "icon",
+       "title": "ViolaTV's icon",
+       "description": "Gives the app ViolaTV's icon instead of Twitch's.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Appearance",
+     "description": "Calmer dark and light theme with Inter type, player tools by the message box, stream color tinting, and readable chat names.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Block ads",
+     "description": "Removes stream, video, banner and picture-by-picture ads without losing points, Drops or watch time.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Channel points and Drops",
+     "description": "Claims channel points and Drops automatically.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Chat",
+     "description": "Chat appearance, highlights, filters, timestamps and deleted messages, live and in videos.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Danmaku chat",
+     "description": "Shows chat messages flying across the video.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Interface",
+     "description": "Hides upsells and clutter, and adjusts navigation, colors and numbers.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Playback",
+     "description": "Video quality, latency, background audio, gestures and other player controls.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Privacy",
+     "description": "Stops analytics and tracking, and removes tracking from shared links.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Separate app",
+     "description": "Installs ViolaTV next to the official Twitch app.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name of ViolaTV. It must differ from Twitch's.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "tv.twitch.android.app.violatv",
+       "values": null
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "Third-party emotes",
+     "description": "7TV, BetterTTV and FrankerFaceZ emotes in chat, the emote picker and suggestions.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    },
+    {
+     "name": "ViolaTV",
+     "description": "The ViolaTV settings screen, self-repair, and the fixes every other patch relies on.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "luckylunch6727/morphe-twitch-patches",
+   "url": "https://github.com/luckylunch6727/morphe-twitch-patches",
+   "stars": 2,
+   "updated": "2026-12-03",
+   "author": "luckylunch6727",
+   "description": "Unofficial Morphe patches for Twitch Android (personal use)",
+   "changelogUrl": "https://raw.githubusercontent.com/luckylunch6727/morphe-twitch-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=luckylunch6727/morphe-twitch-patches",
+   "patches": [
+    {
+     "name": "Block video ads",
+     "description": "Removes ads from live streams. Loads the stream without ads when ads start, or removes the ad segments. Can be configured in the app settings menu.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.3.0"
+     ]
+    },
+    {
+     "name": "Danmaku chat",
+     "description": "Shows live chat messages scrolling over the video from right to left. Connects to Twitch chat anonymously. Can be configured in the app settings menu.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.3.0"
+     ]
+    },
+    {
+     "name": "Hide landscape chat",
+     "description": "Hides the column chat, the overlaid chat, the chat input and the chat button while watching in landscape. Portrait is not changed.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.3.0"
+     ]
+    },
+    {
+     "name": "Spoiler protection",
+     "description": "Keeps live video close to chat so chat does not spoil what is about to happen: plays a little faster while the video is behind, can show how far behind it is, and can stop danmaku while it is far behind. Chat is never delayed. Can be configured in the app settings menu.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.3.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Nachtalb/morphe-patches",
+   "url": "https://github.com/Nachtalb/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-21",
+   "author": "Nachtalb",
+   "description": "Nick's Morphe patches for various apps",
+   "changelogUrl": "https://raw.githubusercontent.com/Nachtalb/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Nachtalb/morphe-patches",
+   "patches": [
+    {
+     "name": "7TV, FFZ, Chatterino and DankChat badges",
+     "description": "Shows one third-party badge next to the Twitch badges in live and replay chat.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "Auto-claim bonus channel points",
+     "description": "Automatically claims bonus channel points while watching live streams.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "BTTV, FFZ and 7TV emotes",
+     "description": "Adds global and channel emotes to chat, autocomplete and the emote picker, with animations and input previews.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "Block client-requested ads",
+     "description": "Blocks native player ad requests. Restart Twitch after changing this setting.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "Block stream ads",
+     "description": "Replaces detected preroll and midroll ads with direct Twitch playback.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "Favorite emotes",
+     "description": "Adds a Favorites section to the emote picker, filled from the picker and from emote cards.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "Hide Turbo promotions",
+     "description": "Hides Twitch Turbo promotions and purchase prompts.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "Hide feed and display ads",
+     "description": "Hides sponsored feed cards, banners and display ads.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "Hide subscription discount banners",
+     "description": "Hides subscription offers, discount banners and promotional labels.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "Inspect Twitch APK",
+     "description": "Reports the APK package, version and DEX class count without modifying the app.",
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "Playback diagnostics",
+     "description": "Records playlist metadata and playback counters for troubleshooting.",
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "Reload stream",
+     "description": "Reloads live streams with a double-tap control.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "Show deleted messages",
+     "description": "Keeps deleted and moderated chat messages readable.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    },
+    {
+     "name": "UI settings",
+     "description": "Customizes Home, creator tools, the player layout, chat, the Settings menu, an AMOLED theme, player controls, channel actions, extensions, Hype Trains, leaderboards and fullscreen system bars.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.2.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Dabrogost/Twitch-Proxy-Patches",
+   "url": "https://github.com/Dabrogost/Twitch-Proxy-Patches",
+   "stars": 1,
+   "updated": "2026-12-14",
+   "author": "Dabrogost",
+   "description": "Use your own proxy to route network traffic in the Twitch Android app. Designed for use with a VPN or personal proxy. Cosmetic cleanup and chat features included. ",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Dabrogost/Twitch-Proxy-Patches",
+   "patches": [
+    {
+     "name": "Auto-claim Channel Points",
+     "description": "Automatically claims Channel Points bonus chests in live chat, fullscreen, and background playback (toggleable at runtime in Settings -> Chat Features).",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Chat timestamps",
+     "description": "Enables Twitch's native chat message timestamps (respecting your device's 12h/24h clock) in live chat and chat history.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Disable Bugsnag / crash reporting",
+     "description": "Disables crash and telemetry reporting SDKs (Sentry, Firebase Crashlytics, Crashlytics NDK, and Bugsnag if present) and blocks crash-report network uploads.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Disable Comscore measurement",
+     "description": "Disables the Comscore audience and streaming analytics SDK and blocks Comscore measurement network beacons.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Disable supported link disclaimer",
+     "description": "Opens external links directly without showing Twitch's external-link disclaimer dialog.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Fix stream options when proxied",
+     "description": "Hides the false \"You're logged out!\" prompt and unplayable logged-in-only resolutions in the stream options menu when the Twitch proxy is active.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Bits button",
+     "description": "Hides the Bits / Cheer button from portrait and landscape chat input bars.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Cast button",
+     "description": "Hides the Cast button from live and VOD player overlays.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Continue Watching",
+     "description": "Hides the Continue Watching section from the Following feed.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Create Clip button",
+     "description": "Hides the Create Clip button from live and VOD player overlays.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Go Ad-Free / Turbo in Following",
+     "description": "Hides the Go Ad-Free / Twitch Turbo upsell button from the Following feed.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Go Ad-Free popup",
+     "description": "Prevents Twitch's Go Ad-Free / Turbo startup upsell popup from appearing.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Hype Train in chat",
+     "description": "Hides Hype Train banners, overlays, and reward callouts in chat.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Live Share button",
+     "description": "Hides the Share button from the live player overlay.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Offline Channels",
+     "description": "Hides Offline Channels from the Following feed and Following drawer.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Recaps",
+     "description": "Hides the Recaps section from the Home screen.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Stories",
+     "description": "Hides the Stories shelf on Home/Following and disables Stories avatar rings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Subscribe / Gift Sub / Bits controls above chat",
+     "description": "Hides Subscribe, Gift a Sub, Upgrade Sub, and Bits buttons above chat, collapses the empty portrait bar so chat extends up to the video, and keeps Follow and Notification controls when tapping the stream.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Try Ad-Free in Profile",
+     "description": "Hides the Try Ad-Free / Go Ad-Free Twitch Turbo banner from the Profile page.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide Twitch Turbo in Settings",
+     "description": "Hides the Twitch Turbo entry and Go Ad-Free badge from the Settings page.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide banners",
+     "description": "Hides non-video banner elements from feeds and streams.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide gift leaderboard",
+     "description": "Hides the Gift Subs and Bits leaderboard above chat.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide stream extensions",
+     "description": "Hides Twitch stream extensions, with options for extension icons, panels, and video overlays.",
+     "default": true,
+     "options": [
+      {
+       "key": "hide-icons",
+       "title": "Hide extension icons",
+       "description": "Hides extension icon buttons in chat and leaderboard headers.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hide-panels",
+       "title": "Hide extension panels",
+       "description": "Hides extension panels in the theatre pager and vertical theatre.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hide-video-overlays",
+       "title": "Hide video overlay extensions",
+       "description": "Hides video overlay and component extensions rendered over the stream player.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Hide subscription and promotion banners",
+     "description": "Hides subscription, promotional, social gift sub, and post-ad Turbo upsell banners.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Mention highlighting",
+     "description": "Highlights chat messages that mention your username or reply to you using a customizable highlight color (configurable live in Settings -> Chat Features).",
+     "default": true,
+     "options": [
+      {
+       "key": "mention-highlight-color",
+       "title": "Default mention highlight color",
+       "description": "Default hex color (#RRGGBB or #AARRGGBB) used to highlight chat mentions (also customizable live in Settings -> Chat Features).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#9146FF",
+       "values": null
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Show deleted messages",
+     "description": "Keeps chat messages deleted by moderators or timeouts visible with selectable styling (Mod, Strikethrough, or Grey), configurable at runtime in Settings -> Chat Features.",
+     "default": true,
+     "options": [
+      {
+       "key": "deleted-message-style",
+       "title": "Default deleted-message style",
+       "description": "How deleted chat messages are styled by default (also switchable live in Settings -> Chat Features).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "mod",
+       "values": {
+        "Mod": "mod",
+        "Strikethrough": "strikethrough",
+        "Grey": "grey"
+       }
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Show proxy status on player overlay",
+     "description": "Displays a passive proxy connection status pill on the player controls overlay using real proxied playback traffic with zero extra pings or requests.",
+     "default": true,
+     "options": [
+      {
+       "key": "show-when-disabled",
+       "title": "Show badge when proxy is disabled",
+       "description": "Display a muted \"Proxy Off\" pill on the player overlay when the Twitch proxy is disabled in Settings.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Third-party emotes",
+     "description": "Adds 7TV, BTTV, and FFZ emotes in chat with animated emotes, zero-width overlays, emote picker, autocomplete, tap-to-preview, image caching, and a settings toggle page.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Twitch AMOLED Black",
+     "description": "Replaces Twitch's dark gray base and elevated surfaces with pure black.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    },
+    {
+     "name": "Twitch Proxy",
+     "description": "Provides TTV LOL-style split-tunnel routing with a user-provided proxy (HTTPS, HTTP, SOCKS5, SOCKS5h, SOCKS4a, or SOCKS4): routes Twitch playback-token and HLS playlist requests through the proxy, keeps video CDN segments direct, and strips OAuth authorization from playback-token requests.",
+     "default": true,
+     "options": [
+      {
+       "key": "proxy-url",
+       "title": "Default proxy URL",
+       "description": "Optional default proxy URL (https://, http://, socks5://, socks5h://, socks4a://, or socks4://) pre-populated in Twitch Settings -> Proxy.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "enabled-by-default",
+       "title": "Enable proxy by default",
+       "description": "Enable the split-tunnel proxy automatically on first launch (requires a valid default proxy URL).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.3.0",
+      "tv.twitch.android.app@32.1.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hamu86-416/Twitch_Patches",
+   "url": "https://github.com/hamu86-416/Twitch_Patches",
+   "stars": 1,
+   "updated": "2026-12-21",
+   "author": "hamu86-416",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hamu86-416/Twitch_Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hamu86-416/Twitch_Patches",
+   "patches": [
+    {
+     "name": "Block stream ads",
+     "description": "Blocks the ads Twitch inserts into live streams, including pre-roll and mid-roll ads. Uses the ad free stream of another player type, like the vaft userscript.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.2.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes push notifications, like stream live notifications, work in the patched app by using MicroG-RE instead of Google Play services. MicroG-RE must be installed. Chromecast and Google sign in may not work.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.2.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Troupster/Twitchster",
+   "url": "https://github.com/Troupster/Twitchster",
+   "stars": 1,
+   "updated": "2026-12-22",
+   "author": "Troupster",
+   "description": "Small quality-of-life patches for the Twitch Android app, for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/Troupster/Twitchster/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Troupster/Twitchster",
+   "patches": [
+    {
+     "name": "Ask for streams as the Exo player",
+     "description": "The stream request names PurpleTV's Exo player instead of Twitch's own, as PurpleTV does with its Exo player setting.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Black fullscreen side bars",
+     "description": "Paints the strip beside the landscape player (next to the camera cutout) black instead of gray.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Classic home screen",
+     "description": "Uses Twitch's older home, browse and player screens (the ones tablets get) instead of the newer ones phones get. Needed by the Twitchster patches that change the Following tab and the Live tab.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Compact landscape home",
+     "description": "In landscape, hides the Following / Clips row, the section titles of the Following tab and the bottom bar, and adds a small menu button at the top right for Home, Browse, Activity, Profile and Twitchster's settings. Each part has a switch in the settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Decline ad breaks",
+     "description": "When a stream wants an ad break, the app treats it as having no ad to show, as PurpleTV's ad blocker does.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide chat mode popup",
+     "description": "Hides the \"Changed to ... / Next Mode\" popup shown when the landscape chat mode changes.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide content warnings",
+     "description": "Hides the \"intended for certain audiences\" label over the player and passes the warning screen shown before such a stream. Twitch's age verification is not affected.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide following sidebar",
+     "description": "Removes the permanent \"Live Following Channels\" panel beside the home screen on wide screens and in landscape. Twitch then uses its narrow-screen layout: the navigation moves from the left edge to the bottom.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Home screen in landscape",
+     "description": "Lets the home screen (browsing, following, mini player) turn to landscape with the system's auto-rotate instead of being locked to portrait.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep top edge swipes for the system",
+     "description": "In landscape, swiping down from the top edge to open the notifications no longer also changes the volume or brightness when a swipe gesture patch is in use.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Large live channel cards",
+     "description": "On the Following tab, shows each live channel as a large card with the picture on top instead of a compact row. With \"Live channels in columns\" this gives a grid of cards in landscape.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Live channels in columns",
+     "description": "On the Following tab, shows live channels several to a row in landscape and on wide screens instead of one per row. The number, six to start with, is chosen in Twitchster's settings.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Live tab",
+     "description": "Removes the Live tab from the top of Home and opens Home on Following instead. If another patch bundle has its own Live tab option, use only one of the two.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Sort Following by viewers",
+     "description": "The Following tab lists live channels with the most viewers first every time Twitch starts, instead of Twitch's recommended order.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Use full width in landscape",
+     "description": "Lets the landscape player and chat use the empty strip beside the camera cutout, so no space is wasted. The camera then sits over the edge of the picture. Android 11 and newer.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Volume and brightness swipes",
+     "description": "In landscape, drag up or down on the left third of the player for brightness and the right third for volume, as in ViolaTV. Leave it off where ViolaTV's swipes are already on.",
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@32.4.0",
+      "tv.twitch.android.app@32.0.0",
+      "tv.twitch.android.app@31.9.0",
+      "tv.twitch.android.app@30.7.2",
+      "tv.twitch.android.app@any (experimental)",
+      "tv.orange@18.2.0",
+      "tv.orange@any (experimental)"
+     ]
+    },
+    {
+     "name": "Watch streams signed out",
+     "description": "Asks Twitch for the stream itself without your login, as PurpleTV's old app does. Chat, follows and the rest of the app stay signed in.",
+     "default": true,
+     "versions": [
+      "tv.twitch.android.app@32.5.0",
+      "tv.twitch.android.app@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

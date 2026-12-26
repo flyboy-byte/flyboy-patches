@@ -1,0 +1,50 @@
+{
+ "package": "org.prowl.torquefree",
+ "name": "Torque Lite",
+ "bundles": [
+  {
+   "repo": "btraas/btraas-morphe-patches",
+   "url": "https://github.com/btraas/btraas-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-24",
+   "author": "btraas",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/btraas/btraas-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=btraas/btraas-morphe-patches",
+   "patches": [
+    {
+     "name": "Bump target SDK to 37 (Android 17)",
+     "description": "Edge to edge & taller screen support, reworked permissions (makes Google Play Protect happy). Asks for permissions as required by newer SDK (full file access, nearby devices).",
+     "default": true,
+     "versions": [
+      "org.prowl.torquefree@1.2.22"
+     ]
+    },
+    {
+     "name": "Fix theme browsing",
+     "description": "Switch to newer URL for themes that Torque Pro uses that was never backfilled to Torque Lite.",
+     "default": true,
+     "versions": [
+      "org.prowl.torquefree@1.2.22"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides the ad banner at the bottom of the screen, and stops loading ads.",
+     "default": true,
+     "versions": [
+      "org.prowl.torquefree@1.2.22"
+     ]
+    },
+    {
+     "name": "Support current Android versions",
+     "description": "Makes the app install and run on current Android versions. Asks for the permissions that older versions granted on install before the app starts, and fixes the status notification, GPS and sharing logs.",
+     "default": true,
+     "versions": [
+      "org.prowl.torquefree@1.2.22"
+     ]
+    }
+   ]
+  }
+ ]
+}

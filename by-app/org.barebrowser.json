@@ -1,0 +1,230 @@
+{
+ "package": "org.barebrowser",
+ "name": "Bare",
+ "bundles": [
+  {
+   "repo": "dh6k/morphe-patches",
+   "url": "https://github.com/dh6k/morphe-patches",
+   "stars": 93,
+   "updated": "2026-12-18",
+   "author": "dh6k",
+   "description": "Open-source Morphe patch source for Android browsers (Brave, Quetta, Titanium): privacy, performance, and user-control patches. ~28k release downloads.",
+   "changelogUrl": "https://raw.githubusercontent.com/dh6k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dh6k/morphe-patches",
+   "patches": [
+    {
+     "name": "Keep Bare Extensions Child Processes Alive",
+     "description": "Experimental version-unpinned structural/data-flow patch: starts one main-process foreground service with persistent low-priority notification and forces STRONG binding plus IMPORTANT priority only for extension child processes (detected via --extension-process). Renderer and GPU children keep stock priority. Tolerates routine signature, register, and helper-name changes; ambiguous targets fail closed. Mitigates LMK kills only. To hide the notification, use Android Settings > Apps > Bare > Notifications (the keep-alive service stays active either way).",
+     "options": [
+      {
+       "key": "notificationTitle",
+       "title": "Notification title",
+       "description": "First line of the keep-alive notification. Blank falls back to default.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Extension background protection active",
+       "values": null
+      },
+      {
+       "key": "notificationText",
+       "title": "Notification text",
+       "description": "Second line of the keep-alive notification. Blank falls back to default.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Reduces likelihood of extension runtime reclaim",
+       "values": null
+      }
+     ],
+     "versions": [
+      "org.barebrowser@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ireetul/Bare-Patches",
+   "url": "https://github.com/ireetul/Bare-Patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "ireetul",
+   "description": "Morphe Patches for Bare Browser.",
+   "changelogUrl": "https://raw.githubusercontent.com/ireetul/Bare-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ireetul/Bare-Patches",
+   "patches": [
+    {
+     "name": "Fix Bare menu bottom bar backdrop",
+     "description": "Restores a solid backdrop behind the bottom address bar while the Bare menu is open.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Fix immersive status bar layout glitches",
+     "description": "Prevents display cutout resets in the Tab Switcher and on background resume, and extends the 3-dot menu dim backdrop into the cutout area.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide status bar by default",
+     "description": "Enables Bare Browser's built-in immersive status bar mode on launch.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Redesign address bar",
+     "description": "Styles the address bar as a shorter, circular frosted pill with border, hides the website icon, displays the page title instead of the URL, and centers the text.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove bottom address bar block",
+     "description": "Removes the solid bottom address bar backdrop and disables Java/C++ bottom viewport clipping so webpages render edge-to-edge.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Swipe to hide bottom address bar",
+     "description": "Hides the bottom address bar on an upward finger swipe and restores it on a downward swipe across all pages, including unscrollable pages and nested scrollers.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Always lock Incognito",
+     "description": "Requires screen-lock or biometric authentication even when opening a brand-new Incognito tab. Stays unlocked while Bare remains in the foreground and re-locks on app background or screen lock (requires Bare's 'Lock Incognito tabs' setting to be enabled).",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Decouple Incognito screenshot blocking",
+     "description": "Separates 'Block screenshots in Incognito' from 'Lock Incognito tabs' so screenshot blocking stays independently toggleable and only activates when explicitly enabled.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Disable launch splash animation",
+     "description": "Removes Bare's launch leaf overlays, startup progress screen, and splash icon while matching the opening backdrop to Bare's in-app theme (light surface in Light mode, pure black in Dark/AMOLED mode).",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Disable pull-to-refresh",
+     "description": "Disables the pull-to-refresh overscroll gesture while keeping edge navigation gestures intact.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "New Tab Page clock",
+     "description": "Adds a centered 24-hour clock to the regular New Tab Page with automatic light/dark contrast.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Non-blocking long-press menu pill",
+     "description": "Replaces the blocking long-press context menu dialog with a 5-second frosted 'Open Menu' pill above the address bar so website hold gestures (e.g. YouTube Shorts 2x speed) stay uninterrupted.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Remove blue touch indicator",
+     "description": "Removes Chromium's default blue tap highlight by adding a gentle rule to Blink's built-in User-Agent stylesheet.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "zimza1abim/kanye-morphe-patches",
+   "url": "https://github.com/zimza1abim/kanye-morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "zimza1abim",
+   "description": "Custom fonts and small fixes for Android browsers, note apps, OpenBot and Bitwarden, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/zimza1abim/kanye-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zimza1abim/kanye-morphe-patches",
+   "patches": [
+    {
+     "name": "Bare auto-hide toolbar with accessibility services",
+     "description": "Lets the address bar auto-hide while an accessibility service is on.",
+     "versions": [
+      "org.barebrowser@2.1.1",
+      "org.barebrowser@2.2.0",
+      "org.barebrowser@2.3.0"
+     ]
+    },
+    {
+     "name": "Bare custom webpage fonts",
+     "description": "Renders webpages in your chosen font. Icons and emoji keep theirs. Restart the browser after changing.",
+     "default": true,
+     "versions": [
+      "org.barebrowser@2.1.1",
+      "org.barebrowser@2.2.0",
+      "org.barebrowser@2.3.0"
+     ]
+    },
+    {
+     "name": "Bare font picker in settings",
+     "description": "Adds Settings > Appearance > Look & feel > Custom font. Use a font APK or a TTF, OTF or TTC file.",
+     "versions": [
+      "org.barebrowser@2.1.1",
+      "org.barebrowser@2.2.0",
+      "org.barebrowser@2.3.0"
+     ]
+    },
+    {
+     "name": "Skip Bare welcome screens",
+     "description": "Skips the welcome and setup pages at startup.",
+     "default": true,
+     "versions": [
+      "org.barebrowser@2.1.1",
+      "org.barebrowser@2.2.0",
+      "org.barebrowser@2.3.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "smacur/Barepatch",
+   "url": "https://github.com/smacur/Barepatch",
+   "stars": 3,
+   "updated": "2026-12-25",
+   "author": "smacur",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/smacur/Barepatch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=smacur/Barepatch",
+   "patches": [
+    {
+     "name": "Force web Google Pay",
+     "description": "Disables Android payment app lookup so Google Pay falls back to web checkout instead of failing with OR_BIBED_11.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "blankspace/bare-patches",
+   "url": "https://github.com/blankspace/bare-patches",
+   "stars": 1,
+   "updated": "2026-12-20",
+   "author": "blankspace",
+   "description": "Morphe patches for the Bare browser",
+   "changelogUrl": "https://raw.githubusercontent.com/blankspace/bare-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=blankspace/bare-patches",
+   "patches": [
+    {
+     "name": "Disable toolbar swipe up",
+     "description": "Stops a swipe up on the bottom toolbar from opening the tab switcher, so the system home gesture no longer opens it by accident.",
+     "default": true,
+     "versions": [
+      "org.barebrowser@2.2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

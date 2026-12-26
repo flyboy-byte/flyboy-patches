@@ -1,0 +1,172 @@
+{
+ "package": "com.x8bit.bitwarden",
+ "name": "Bitwarden",
+ "bundles": [
+  {
+   "repo": "ch3thanhs/stylus",
+   "url": "https://github.com/ch3thanhs/stylus",
+   "stars": 37,
+   "updated": "2026-12-25",
+   "author": "ch3thanhs",
+   "description": "A collection of font-related Morphe patches to improve readability/accessibility.",
+   "changelogUrl": "https://raw.githubusercontent.com/ch3thanhs/stylus/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ch3thanhs/stylus",
+   "patches": [
+    {
+     "name": "Custom font",
+     "description": "Replaces the bundled Inter UI font with your own font.",
+     "category": "Font",
+     "options": [
+      {
+       "key": "customFontFile",
+       "title": "Custom font",
+       "description": "The file path to your font. Tap the file picker and select it. The font must be in TTF or OTF format. Use a variable font with a weight axis to keep the different UI weights. A static font uses its single weight throughout the UI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "fontFeatureSettings",
+       "title": "Font feature settings",
+       "description": "Optional OpenType features for the custom font. For example, enter 'ss01' 1 to use Inter's open-style digits. You can also paste a CSS declaration such as font-feature-settings: \"ss01\" 1;. Android ignores features that the selected font does not support.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.x8bit.bitwarden@2026.12.0"
+     ]
+    },
+    {
+     "name": "Custom monospace font",
+     "description": "Replaces the bundled Roboto Mono font with your own monospace font.",
+     "category": "Font",
+     "options": [
+      {
+       "key": "customMonospaceFontFile",
+       "title": "Custom monospace font",
+       "description": "The file path to your monospace font. Tap the file picker and select it. The font must be in TTF or OTF format.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.x8bit.bitwarden@2026.12.0"
+     ]
+    },
+    {
+     "name": "Force system font",
+     "description": "Uses the device's system font for UI text. Monospace text keeps its bundled font.",
+     "default": true,
+     "category": "Font",
+     "versions": [
+      "com.x8bit.bitwarden@2026.12.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pigfoot/morphe-patches",
+   "url": "https://github.com/pigfoot/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-04",
+   "author": "pigfoot",
+   "description": "App-scoped Morphe patches built with the official Gradle template",
+   "changelogUrl": "https://raw.githubusercontent.com/pigfoot/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pigfoot/morphe-patches",
+   "patches": [
+    {
+     "name": "Bitwarden: Trust re-signed browsers for passkeys",
+     "description": "Lets you trust a browser that was patched and re-signed. Bitwarden normally rejects it with \"signature does not match\" and offers no choice; this shows the standard \"trust this browser?\" prompt instead. Browsers whose signature already matches are not affected.",
+     "default": true,
+     "versions": [
+      "com.x8bit.bitwarden@2026.10.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "zimza1abim/kanye-morphe-patches",
+   "url": "https://github.com/zimza1abim/kanye-morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "zimza1abim",
+   "description": "Custom fonts and small fixes for Android browsers, note apps, OpenBot and Bitwarden, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/zimza1abim/kanye-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zimza1abim/kanye-morphe-patches",
+   "patches": [
+    {
+     "name": "Bitwarden custom special characters",
+     "description": "Choose which special characters the password generator uses.",
+     "default": true,
+     "versions": [
+      "com.x8bit.bitwarden@2026.10.1",
+      "com.x8bit.bitwarden@2026.11.1",
+      "com.x8bit.bitwarden@2026.12.0"
+     ]
+    },
+    {
+     "name": "Bitwarden passphrase total length",
+     "description": "Shows the total character count above a generated passphrase.",
+     "default": true,
+     "versions": [
+      "com.x8bit.bitwarden@2026.10.1",
+      "com.x8bit.bitwarden@2026.11.1",
+      "com.x8bit.bitwarden@2026.12.0"
+     ]
+    },
+    {
+     "name": "Bitwarden trust re-signed browsers for passkeys",
+     "description": "Lets you trust Morphe-patched browsers for passkeys instead of failing the signature check.",
+     "default": true,
+     "versions": [
+      "com.x8bit.bitwarden@2026.10.1",
+      "com.x8bit.bitwarden@2026.11.1",
+      "com.x8bit.bitwarden@2026.12.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "aayy-dev/patches",
+   "url": "https://github.com/aayy-dev/patches",
+   "stars": 3,
+   "updated": "2026-11-10",
+   "author": "aayy-dev",
+   "description": "Personal patches for use with Morphe",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=aayy-dev/patches",
+   "patches": [
+    {
+     "name": "No screen lock passkey",
+     "description": "Skips the master password / PIN prompt for Bitwarden passkey sign-in and creation on a device with no secure lock screen. Devices with a PIN, pattern, password, or biometric lock are unchanged.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "No screen lock passkey",
+     "description": "Skips the master password / PIN prompt for Bitwarden passkey sign-in and creation on a device with no secure lock screen. Devices with a PIN, pattern, password, or biometric lock are unchanged.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Trust re-signed browsers for passkeys",
+     "description": "Lets you trust a Morphe-patched (re-signed) browser for passkeys. Normally Bitwarden hard-fails such a browser with \"signature does not match\" and offers no way to trust it; this routes it to the standard \"trust this browser?\" prompt instead, so you approve it once and it's remembered. Browsers whose signature already matches are unaffected.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Trust re-signed browsers for passkeys",
+     "description": "Lets you trust a Morphe-patched (re-signed) browser for passkeys. Normally Bitwarden hard-fails such a browser with \"signature does not match\" and offers no way to trust it; this routes it to the standard \"trust this browser?\" prompt instead, so you approve it once and it's remembered. Browsers whose signature already matches are unaffected.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

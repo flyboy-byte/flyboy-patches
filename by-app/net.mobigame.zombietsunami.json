@@ -1,0 +1,34 @@
+{
+ "package": "net.mobigame.zombietsunami",
+ "name": "Zombie Tsunami",
+ "bundles": [
+  {
+   "repo": "legendsciber/morphe-patches",
+   "url": "https://github.com/legendsciber/morphe-patches",
+   "stars": 23,
+   "updated": "2026-12-22",
+   "author": "legendsciber",
+   "description": "legendsciber's Patches - Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/legendsciber/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=legendsciber/morphe-patches",
+   "patches": [
+    {
+     "name": "Zombie Tsunami Free IAP",
+     "description": "Every store item is granted the moment you tap buy, with no Google Play billing sheet in between: all coin packs, the coins and diamonds bundle and the double coins upgrade arrive instantly and for free, and coin packs can be bought as many times as you like.",
+     "default": true,
+     "versions": [
+      "net.mobigame.zombietsunami@4.7.3"
+     ]
+    },
+    {
+     "name": "Zombie Tsunami Installer Check Fix",
+     "description": "The game's PairIP license client asks Android who installed the package and treats anything other than the Play Store as a failed check, so sideloaded installs are rejected on launch. This makes that one check report the Play Store as the installer.",
+     "default": true,
+     "versions": [
+      "net.mobigame.zombietsunami@4.7.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

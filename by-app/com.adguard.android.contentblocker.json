@@ -1,0 +1,53 @@
+{
+ "package": "com.adguard.android.contentblocker",
+ "name": "AdGuard Mini",
+ "bundles": [
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 19,
+   "updated": "2026-12-23",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "Unlock lifetime premium",
+     "description": "Unlocks the features behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.adguard.android.contentblocker@3.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ginDoki19/gin-patches",
+   "url": "https://gitlab.com/ginDoki19/gin-patches",
+   "stars": 4,
+   "updated": "",
+   "author": "ginDoki19",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=ginDoki19/gin-patches",
+   "patches": [
+    {
+     "name": "Disable AdGuard Mini analytics",
+     "description": "Disables crash-reporting and telemetry settings and Sentry entry points. Optional.",
+     "versions": [
+      "com.adguard.android.contentblocker@3.1.1"
+     ]
+    },
+    {
+     "name": "Unlock AdGuard Mini Premium",
+     "description": "Unlocks local Premium features and suppresses license and upgrade prompts.",
+     "default": true,
+     "versions": [
+      "com.adguard.android.contentblocker@3.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

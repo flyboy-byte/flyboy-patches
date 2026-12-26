@@ -1,0 +1,42 @@
+{
+ "package": "com.theclashsoft.sofatime",
+ "name": "SofaTime",
+ "bundles": [
+  {
+   "repo": "alan7383/sofatime-patches",
+   "url": "https://github.com/alan7383/sofatime-patches",
+   "stars": 9,
+   "updated": "2026-10-18",
+   "author": "alan7383",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/alan7383/sofatime-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=alan7383/sofatime-patches",
+   "patches": [
+    {
+     "name": "Bypass Google Sign-In",
+     "description": "Bypasses SHA-1 check by using embedded WebView OAuth for Google Sign-In.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Bypass license check",
+     "description": "Bypasses PairIP license verification.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables Firebase Crashlytics, Sessions, and Analytics.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Unlock premium features",
+     "description": "Unlocks all premium capabilities.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

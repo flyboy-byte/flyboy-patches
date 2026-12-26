@@ -1,0 +1,41 @@
+{
+ "package": "hu.spar.mobile",
+ "name": "MySPAR Hungary",
+ "bundles": [
+  {
+   "repo": "TabbyEgg/tabby-patches",
+   "url": "https://github.com/TabbyEgg/tabby-patches",
+   "stars": 2,
+   "updated": "2026-12-10",
+   "author": "TabbyEgg",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/TabbyEgg/tabby-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TabbyEgg/tabby-patches",
+   "patches": [
+    {
+     "name": "Auto activate MySPAR coupons",
+     "description": "Activates eligible standard coupons when the signed-in MySPAR coupon list loads.",
+     "versions": [
+      "hu.spar.mobile@7.15.0"
+     ]
+    },
+    {
+     "name": "MySPAR AMOLED dark mode",
+     "description": "Uses a black background and dark cards on Home and the coupon list, even when Android is in light mode.",
+     "default": true,
+     "versions": [
+      "hu.spar.mobile@7.15.0"
+     ]
+    },
+    {
+     "name": "MySPAR telemetry controls",
+     "description": "Turns off the app analytics opt-in, Firebase collection, Facebook automatic events and advertising ID access.",
+     "default": true,
+     "versions": [
+      "hu.spar.mobile@7.15.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "package": "co.nick.uzlji",
+ "name": "WebSankul Live",
+ "bundles": [
+  {
+   "repo": "BakaUsopp/GodUsopp",
+   "url": "https://github.com/BakaUsopp/GodUsopp",
+   "stars": 1,
+   "updated": "2026-12-25",
+   "author": "BakaUsopp",
+   "description": "Community Morphe patches for Android apps by BakaUsopp",
+   "changelogUrl": "https://raw.githubusercontent.com/BakaUsopp/GodUsopp/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=BakaUsopp/GodUsopp",
+   "patches": [
+    {
+     "name": "Allow screenshots and recording",
+     "description": "Allows screenshots, screen recording, downloaded PDF capture, and external display mirroring while preventing AppX anti-tamper crashes and playback blocks.",
+     "default": true,
+     "versions": [
+      "co.nick.uzlji@3.7.10"
+     ]
+    },
+    {
+     "name": "Bypass root, emulator, and proxy checks",
+     "description": "Disables root, emulator, and proxy detection checks in WebSankul.",
+     "default": true,
+     "versions": [
+      "co.nick.uzlji@3.7.10"
+     ]
+    },
+    {
+     "name": "Disable in-app updates and promo popups",
+     "description": "Disables Google Play in-app update prompts and promotional popup dialogs.",
+     "default": true,
+     "versions": [
+      "co.nick.uzlji@3.7.10"
+     ]
+    },
+    {
+     "name": "Hide video and PDF watermarks",
+     "description": "Hides floating watermark overlays in course videos, live streams, PDF viewers, and tests.",
+     "default": true,
+     "versions": [
+      "co.nick.uzlji@3.7.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "package": "se.footballaddicts.livescore",
+ "name": "Forza Football",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "se.footballaddicts.livescore@7.0.1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "se.footballaddicts.livescore@7.0.1"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Forza Legend, the ad-free premium subscription.",
+     "default": true,
+     "versions": [
+      "se.footballaddicts.livescore@7.0.1"
+     ]
+    },
+    {
+     "name": "Hide betting content",
+     "description": "Hides gambling ads and betting content.",
+     "versions": [
+      "se.footballaddicts.livescore@7.0.1"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Fixes push notifications.",
+     "default": true,
+     "versions": [
+      "se.footballaddicts.livescore@7.0.1"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Lets the app icon follow Android's themed icons.",
+     "default": true,
+     "versions": [
+      "se.footballaddicts.livescore@7.0.1"
+     ]
+    },
+    {
+     "name": "Default team and tournament tabs",
+     "description": "Opens team and tournament pages on the tab you choose.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "teamTab",
+       "title": "Team tab",
+       "description": "The tab team pages open on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Matches",
+       "values": {
+        "App default": "Overview",
+        "Table": "Table",
+        "Matches": "Matches",
+        "Squad": "Squad"
+       }
+      },
+      {
+       "key": "tournamentTab",
+       "title": "Tournament tab",
+       "description": "The tab tournament pages open on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Table",
+       "values": {
+        "App default": "Overview",
+        "Table": "Table",
+        "Matches": "Matches",
+        "Player stats": "PlayerStats"
+       }
+      }
+     ],
+     "versions": [
+      "se.footballaddicts.livescore@7.0.1"
+     ]
+    },
+    {
+     "name": "Hide match and tournament tabs",
+     "description": "Hides the tabs you choose on match and tournament pages.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideMatchStats",
+       "title": "Hide Stats (match)",
+       "description": "Removes the Stats tab from match pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideMatchTable",
+       "title": "Hide Table (match)",
+       "description": "Removes the Table tab from match pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideMatchVideos",
+       "title": "Hide Videos (match)",
+       "description": "Removes the Videos tab from match pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideMatchLineup",
+       "title": "Hide Line-up (match)",
+       "description": "Removes the Line-up tab from match pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTournamentTable",
+       "title": "Hide Table (tournament)",
+       "description": "Removes the Table tab from tournament pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTournamentPlayoff",
+       "title": "Hide Playoff (tournament)",
+       "description": "Removes the Playoff tab from tournament pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTournamentMatches",
+       "title": "Hide Matches (tournament)",
+       "description": "Removes the Matches tab from tournament pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTournamentPlayerStats",
+       "title": "Hide Player stats (tournament)",
+       "description": "Removes the Player stats tab from tournament pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTournamentVideos",
+       "title": "Hide Videos (tournament)",
+       "description": "Removes the Videos tab from tournament pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "se.footballaddicts.livescore@7.0.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

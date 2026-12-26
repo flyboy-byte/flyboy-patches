@@ -1,0 +1,57 @@
+{
+ "package": "com.bt.bms",
+ "name": "BookMyShow",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Force dark mode",
+     "description": "Forces the app into dark mode by changing the night mode the app sets at startup from light to dark.",
+     "default": true,
+     "versions": [
+      "com.bt.bms@18.3.3 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Lounge and Live Events nav icons",
+     "description": "Hides the Lounge and Live Events tabs from the bottom navigation by skipping them when the tab list is built.",
+     "default": true,
+     "versions": [
+      "com.bt.bms@18.3.3"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Turns off BookMyShow ad tech by forcing the adtech_enabled and razorpay_ads live config gates to false, so no ads load.",
+     "default": true,
+     "versions": [
+      "com.bt.bms@18.3.3"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops Firebase Analytics event reporting: the logEvent and setUserProperty sinks are no-oped, so no analytics events leave the device. Firebase Remote Config is left running — it is the app's configuration channel.",
+     "default": true,
+     "versions": [
+      "com.bt.bms@18.3.3"
+     ]
+    },
+    {
+     "name": "Sign in with Google through microG",
+     "description": "Routes BookMyShow's Google sign-in to microG-RE (MicroG-RE or ReVanced GmsCore), so a re-signed build can sign in with a Google account. Includes the Play services availability fix, so the splash update dialog never appears. Needs microG installed; without it, Google sign-in will not work.",
+     "versions": [
+      "com.bt.bms@18.3.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "package": "com.voidware.voidcaller",
+ "name": "Voidcaller",
+ "bundles": [
+  {
+   "repo": "official-Arvind/Jigar-Morphe",
+   "url": "https://github.com/official-Arvind/Jigar-Morphe",
+   "stars": 6,
+   "updated": "2026-12-22",
+   "author": "official-Arvind",
+   "description": "🧩 Android patches for LinkedIn, Google Photos, Chess.com, Truecaller, Splitwise, ChatGPT, Gboard, Voidcaller & more. Ad-free, Pro unlocks, AMOLED themes and one unified menu for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/official-Arvind/Jigar-Morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=official-Arvind/Jigar-Morphe",
+   "patches": [
+    {
+     "name": "Bypass Voidcaller Play check",
+     "description": "Neutralizes PairIP licensecheck (LicenseClient / LicenseActivity) and spoofs getInstallerPackageName to com.android.vending in Voidcaller classes.",
+     "default": true,
+     "versions": [
+      "com.voidware.voidcaller@3.2.0.151226",
+      "com.voidware.voidcaller@3.1.1.031226",
+      "com.voidware.voidcaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Voidcaller Premium",
+     "description": "Forces AppPreferences premium status true with lifetime tier and blocks premium revocation.",
+     "default": true,
+     "versions": [
+      "com.voidware.voidcaller@3.2.0.151226",
+      "com.voidware.voidcaller@3.1.1.031226",
+      "com.voidware.voidcaller@any (experimental)"
+     ]
+    },
+    {
+     "name": "Voidcaller menu integration",
+     "description": "Registers Voidcaller menu flags for Jigar Morphe status reporting.",
+     "default": true,
+     "versions": [
+      "com.voidware.voidcaller@3.2.0.151226",
+      "com.voidware.voidcaller@3.1.1.031226",
+      "com.voidware.voidcaller@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

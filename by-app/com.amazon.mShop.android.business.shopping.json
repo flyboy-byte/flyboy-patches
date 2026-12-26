@@ -1,0 +1,335 @@
+{
+ "package": "com.amazon.mShop.android.business.shopping",
+ "name": "Amazon Business",
+ "bundles": [
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 40,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Amazon: Stop feed video autoplay",
+     "description": "Stops Amazon's home-feed native video units (live promotional videos,\nreview carousels, sponsored reels) from starting on their own, using\nthe same setPlayWhenReady(true) → false heuristic as the universal\n'Disable video autoplay (ExoPlayer/Media3)' patch.\n\nCovers native ExoPlayer/Media3 players only — NOT the in-app WebView\npages (use the default-on 'Disable video autoplay' patch for those),\nand NOT WebView CSS-injected ad blocks (use 'Remove ads'). Heuristic:\nreflection or obfuscated player setup is not covered. Can stop playback\nentirely in apps whose only play path is a flipped literal call — turn\nit off if videos never start. Unverified on device.",
+     "versions": [
+      "com.amazon.mShop.android.shopping@32.18.0.100",
+      "com.amazon.mShop.android.shopping@32.19.0.100",
+      "com.amazon.mShop.android.business.shopping@32.19.0.451",
+      "com.amazon.mShop.android.business.shopping@32.20.0.451",
+      "in.amazon.mShop.android.shopping@32.18.0.300",
+      "in.amazon.mShop.android.shopping@32.19.0.300"
+     ]
+    },
+    {
+     "name": "Dark mode",
+     "description": "Force dark mode for Amazon Shopping.",
+     "default": true,
+     "options": [
+      {
+       "key": "amazonDarkMode",
+       "title": "Dark mode",
+       "description": "Off / Follow system / Always on.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "follow_system",
+       "values": {
+        "Off": "off",
+        "Follow system": "follow_system",
+        "Always on": "on"
+       }
+      }
+     ],
+     "versions": [
+      "com.amazon.mShop.android.shopping@32.18.0.100",
+      "com.amazon.mShop.android.shopping@32.19.0.100",
+      "com.amazon.mShop.android.business.shopping@32.19.0.451",
+      "com.amazon.mShop.android.business.shopping@32.20.0.451",
+      "in.amazon.mShop.android.shopping@32.18.0.300",
+      "in.amazon.mShop.android.shopping@32.19.0.300"
+     ]
+    },
+    {
+     "name": "Disable screenshot detection",
+     "description": "Prevents the app from detecting screenshots and displaying the share popup on Android 14+.",
+     "default": true,
+     "versions": [
+      "com.amazon.mShop.android.shopping@32.18.0.100",
+      "com.amazon.mShop.android.shopping@32.19.0.100",
+      "com.amazon.mShop.android.business.shopping@32.19.0.451",
+      "com.amazon.mShop.android.business.shopping@32.20.0.451",
+      "in.amazon.mShop.android.shopping@32.18.0.300",
+      "in.amazon.mShop.android.shopping@32.19.0.300"
+     ]
+    },
+    {
+     "name": "Disable search suggestions tracking",
+     "description": "Prevents search keypress and focus events from being sent with suggestion requests.",
+     "default": true,
+     "versions": [
+      "com.amazon.mShop.android.shopping@32.18.0.100",
+      "com.amazon.mShop.android.shopping@32.19.0.100",
+      "com.amazon.mShop.android.business.shopping@32.19.0.451",
+      "com.amazon.mShop.android.business.shopping@32.20.0.451",
+      "in.amazon.mShop.android.shopping@32.18.0.300",
+      "in.amazon.mShop.android.shopping@32.19.0.300"
+     ]
+    },
+    {
+     "name": "Disable video autoplay",
+     "description": "Prevents videos from autoplaying in Amazon's in-app WebView pages.",
+     "default": true,
+     "versions": [
+      "com.amazon.mShop.android.shopping@32.18.0.100",
+      "com.amazon.mShop.android.shopping@32.19.0.100",
+      "com.amazon.mShop.android.business.shopping@32.19.0.451",
+      "com.amazon.mShop.android.business.shopping@32.20.0.451",
+      "in.amazon.mShop.android.shopping@32.18.0.300",
+      "in.amazon.mShop.android.shopping@32.19.0.300"
+     ]
+    },
+    {
+     "name": "Fix Amazon manifest conflicts",
+     "description": "Updates shared Amazon permissions so other Amazon apps can coexist.",
+     "default": true,
+     "versions": [
+      "com.amazon.mShop.android.shopping@32.18.0.100",
+      "com.amazon.mShop.android.shopping@32.19.0.100",
+      "com.amazon.mShop.android.business.shopping@32.19.0.451",
+      "com.amazon.mShop.android.business.shopping@32.20.0.451",
+      "in.amazon.mShop.android.shopping@32.18.0.300",
+      "in.amazon.mShop.android.shopping@32.19.0.300"
+     ]
+    },
+    {
+     "name": "Hide Rufus tab",
+     "description": "Removes the Rufus AI assistant tab from Amazon's bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "com.amazon.mShop.android.shopping@32.18.0.100",
+      "com.amazon.mShop.android.shopping@32.19.0.100",
+      "com.amazon.mShop.android.business.shopping@32.19.0.451",
+      "com.amazon.mShop.android.business.shopping@32.20.0.451",
+      "in.amazon.mShop.android.shopping@32.18.0.300",
+      "in.amazon.mShop.android.shopping@32.19.0.300"
+     ]
+    },
+    {
+     "name": "Open links in browser",
+     "description": "Opens non-Amazon URLs in the default browser instead of the in-app WebView.",
+     "default": true,
+     "versions": [
+      "com.amazon.mShop.android.shopping@32.18.0.100",
+      "com.amazon.mShop.android.shopping@32.19.0.100",
+      "com.amazon.mShop.android.business.shopping@32.19.0.451",
+      "com.amazon.mShop.android.business.shopping@32.20.0.451",
+      "in.amazon.mShop.android.shopping@32.18.0.300",
+      "in.amazon.mShop.android.shopping@32.19.0.300"
+     ]
+    },
+    {
+     "name": "Price history charts",
+     "description": "Injects Keepa and CamelCamelCamel price history charts on Amazon product pages.",
+     "default": true,
+     "options": [
+      {
+       "key": "amazonPriceChartPeriod",
+       "title": "Chart period",
+       "description": "Default time range for the price history charts.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "1y",
+       "values": {
+        "1 month": "1m",
+        "6 months": "6m",
+        "1 year": "1y",
+        "3 years": "3y",
+        "5 years": "5y",
+        "All time": "all"
+       }
+      },
+      {
+       "key": "amazonPriceChartToggle",
+       "title": "Show period toggle",
+       "description": "Add period buttons under each chart to switch views.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "amazonPriceChartTogglePeriods",
+       "title": "Toggle periods",
+       "description": "Which periods appear in the toggle buttons.",
+       "required": false,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [
+        "1m",
+        "6m",
+        "1y",
+        "3y",
+        "5y",
+        "all"
+       ],
+       "values": {
+        "1 month": [
+         "1m"
+        ],
+        "6 months": [
+         "6m"
+        ],
+        "1 year": [
+         "1y"
+        ],
+        "3 years": [
+         "3y"
+        ],
+        "5 years": [
+         "5y"
+        ],
+        "All time": [
+         "all"
+        ]
+       }
+      },
+      {
+       "key": "amazonKeepaSeries",
+       "title": "Keepa price lines",
+       "description": "Which price series the Keepa chart shows.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "all",
+       "values": {
+        "New only": "new",
+        "New + Used": "new_used",
+        "New + Used + Amazon": "all"
+       }
+      },
+      {
+       "key": "amazonCccChartType",
+       "title": "CamelCamelCamel chart",
+       "description": "Which price lines the CCC chart shows.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "new_used",
+       "values": {
+        "New + Used": "new_used",
+        "New only": "new",
+        "Used only": "used"
+       }
+      },
+      {
+       "key": "amazonCccHideZero",
+       "title": "Hide zero-price gaps",
+       "description": "Omit flat zero-price segments on the CCC chart.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "amazonChartSize",
+       "title": "Chart size",
+       "description": "Width of the CCC chart image (Keepa renders at a fixed size).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "625",
+       "values": {
+        "Compact": "500",
+        "Default": "625",
+        "Large": "750"
+       }
+      },
+      {
+       "key": "amazonChartsCollapsed",
+       "title": "Start collapsed",
+       "description": "Render the charts inside a collapsed section; tap to expand.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.amazon.mShop.android.shopping@32.18.0.100",
+      "com.amazon.mShop.android.shopping@32.19.0.100",
+      "com.amazon.mShop.android.business.shopping@32.19.0.451",
+      "com.amazon.mShop.android.business.shopping@32.20.0.451",
+      "in.amazon.mShop.android.shopping@32.18.0.300",
+      "in.amazon.mShop.android.shopping@32.19.0.300"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Hides sponsored and ad content in Amazon Shopping via CSS injection.",
+     "default": true,
+     "versions": [
+      "com.amazon.mShop.android.shopping@32.18.0.100",
+      "com.amazon.mShop.android.shopping@32.19.0.100",
+      "com.amazon.mShop.android.business.shopping@32.19.0.451",
+      "com.amazon.mShop.android.business.shopping@32.20.0.451",
+      "in.amazon.mShop.android.shopping@32.18.0.300",
+      "in.amazon.mShop.android.shopping@32.19.0.300"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Axandel/amazon-amoled-patches",
+   "url": "https://github.com/Axandel/amazon-amoled-patches",
+   "stars": 2,
+   "updated": "2026-12-04",
+   "author": "Axandel",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Axandel/amazon-amoled-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Axandel/amazon-amoled-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Pure black backgrounds for the whole app: web pages (products, search, cart...) and native screens. Text and dark icons are lightened; product photos are never altered. Do not combine with another \"Dark mode\" patch.",
+     "default": true,
+     "options": [
+      {
+       "key": "mode",
+       "title": "When to use the dark theme",
+       "description": "\"Always on\" makes the app dark even when the phone is in light mode.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "on",
+       "values": {
+        "Always on": "on",
+        "Follow the system theme": "follow_system"
+       }
+      },
+      {
+       "key": "nativeScreens",
+       "title": "Black native screens",
+       "description": "Also repaint the screens that are not web pages (menus, top bar, bottom bar, settings) in pure black.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "diagnostics",
+       "title": "Diagnostic mode",
+       "description": "For troubleshooting only. Logs how each screen is built (logcat tag AmazonAmoledDiag) and lets the app's web pages be inspected from a computer (chrome://inspect).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.amazon.mShop.android.shopping@32.19.0.100",
+      "in.amazon.mShop.android.shopping@32.19.0.300",
+      "com.amazon.mShop.android.business.shopping@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

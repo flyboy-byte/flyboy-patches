@@ -1,0 +1,92 @@
+{
+ "package": "com.microsoft.office.onenote",
+ "name": "Microsoft OneNote",
+ "bundles": [
+  {
+   "repo": "MintOcha/BetterOneNote",
+   "url": "https://github.com/MintOcha/BetterOneNote",
+   "stars": 4,
+   "updated": "2026-12-17",
+   "author": "MintOcha",
+   "description": "Morphe patches for Microsoft OneNote — the right way to use OneNote: typing cursor fix, standalone non-root native, iPadOS Liquid Glass tablet studio with full table editing",
+   "changelogUrl": "https://raw.githubusercontent.com/MintOcha/BetterOneNote/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MintOcha/BetterOneNote",
+   "patches": [
+    {
+     "name": "BetterOneNote Tablet Studio",
+     "description": "iPadOS-style Liquid Glass top tab pill & floating tool pill, full table editing, customizable/reorderable pens & highlighters, hardware Ctrl+B/I/U shortcuts, live sync status indicator, non-blocking floating progress pill, sharper PDF printouts, and cohesive chrome.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.onenote@16.0.20625.20126",
+      "com.microsoft.office.onenote@16.0.20625.20070",
+      "com.microsoft.office.onenote@16.0.19725.20156",
+      "com.microsoft.office.onenote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Enable image pasting",
+     "description": "Fixes Android OneNote rejecting pasted images ('This app doesn't support image insertion here') from Gboard, Samsung Keyboard, SwiftKey, system clipboard (Ctrl+V / Paste), and drag-and-drop.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.onenote@16.0.20625.20126",
+      "com.microsoft.office.onenote@16.0.20625.20070",
+      "com.microsoft.office.onenote@16.0.19725.20156",
+      "com.microsoft.office.onenote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix typing cursor jump",
+     "description": "Fixes the cursor jumping to the left of the first typed character after pressing Enter on Android keyboards (e.g. 'fun' becoming 'unf').",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.onenote@16.0.20625.20126",
+      "com.microsoft.office.onenote@16.0.20625.20070",
+      "com.microsoft.office.onenote@16.0.19725.20156",
+      "com.microsoft.office.onenote@any (experimental)"
+     ]
+    },
+    {
+     "name": "OneNote Non-Root Native",
+     "description": "Patches libplat.so anti-tamper signature checks for re-signed non-root OneNote (arm64-v8a, armeabi-v7a, x86_64).",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.onenote@16.0.20625.20126",
+      "com.microsoft.office.onenote@16.0.20625.20070",
+      "com.microsoft.office.onenote@16.0.19725.20156",
+      "com.microsoft.office.onenote@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "youssefnoser/onenote-tablet-morphe",
+   "url": "https://github.com/youssefnoser/onenote-tablet-morphe",
+   "stars": 2,
+   "updated": "2026-12-01",
+   "author": "youssefnoser",
+   "description": "Morphe patch source for OneNote Tablet Workspace",
+   "changelogUrl": "https://raw.githubusercontent.com/youssefnoser/onenote-tablet-morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=youssefnoser/onenote-tablet-morphe",
+   "patches": [
+    {
+     "name": "OneNote Non-Root Native",
+     "description": "Patches the libplat.so anti-tamper check for re-signed non-root OneNote (arm64-v8a, armeabi-v7a, x86_64).",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.onenote@16.0.20625.20070",
+      "com.microsoft.office.onenote@any (experimental)"
+     ]
+    },
+    {
+     "name": "OneNote Tablet Workspace",
+     "description": "Adaptive sidebar, floating ribbon and ink tools, sync status, themed dialogs, lasso and stylus input, sharper printouts, and fullscreen for OneNote on tablets.",
+     "default": true,
+     "versions": [
+      "com.microsoft.office.onenote@16.0.20625.20070",
+      "com.microsoft.office.onenote@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "package": "co.feeld",
+ "name": "Feeld",
+ "bundles": [
+  {
+   "repo": "Kirby1997/morphe-patches",
+   "url": "https://github.com/Kirby1997/morphe-patches",
+   "stars": 5,
+   "updated": "2026-10-05",
+   "author": "Kirby1997",
+   "description": "A variety of morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Kirby1997/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Kirby1997/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking hosts (okhttp)",
+     "description": "Drops any okhttp request to known analytics/tracking hosts (Amplitude, AppsFlyer, Braze, Facebook app-events) with an IOException, before a connection is opened. Covers JS-fetch trackers that bypass the native-SDK kills.",
+     "default": true,
+     "versions": [
+      "co.feeld@9.10.0"
+     ]
+    },
+    {
+     "name": "Bypass forced update (spoof app version)",
+     "description": "Reports a very high app version (99.0.0) from react-native-device-info so Feeld's \"version not supported\" force-update wall never triggers. Overrides versionName at its native source, covering both the appVersion constant and the x-app-version header; buildNumber is unchanged.",
+     "default": true,
+     "versions": [
+      "co.feeld@9.10.0"
+     ]
+    },
+    {
+     "name": "Disable Adapty tracking",
+     "description": "Stops the Adapty subscription SDK from opening any connection (it uses java.net, bypassing the okhttp block), killing its device-fingerprinting analytics and the ipify IP lookup. Adapty treats it as a network failure. May affect subscription entitlement sync for paying users.",
+     "default": true,
+     "versions": [
+      "co.feeld@9.10.0"
+     ]
+    },
+    {
+     "name": "Disable AppsFlyer tracking",
+     "description": "Stops the AppsFlyer SDK from starting, so it never uploads launches, installs, or attribution events to *.appsflyer.com / appsflyersdk.com.",
+     "default": true,
+     "versions": [
+      "co.feeld@9.10.0"
+     ]
+    },
+    {
+     "name": "Disable Braze tracking",
+     "description": "Short-circuits the Braze network executor so no analytics/session data is ever POSTed to *.braze.eu; Braze treats it as a transient network failure.",
+     "default": true,
+     "versions": [
+      "co.feeld@9.10.0"
+     ]
+    },
+    {
+     "name": "Disable Facebook tracking",
+     "description": "Stops Facebook's GraphRequest transport from opening any connection (it uses java.net, bypassing the okhttp block), killing app-events (/activities) and gatekeeper (/mobile_sdk_gk) calls to graph.facebook.com. Also breaks 'Continue with Facebook' login.",
+     "default": true,
+     "versions": [
+      "co.feeld@9.10.0"
+     ]
+    },
+    {
+     "name": "Disable Sentry telemetry",
+     "description": "Short-circuits the Sentry HTTP transport so no crash reports, performance traces, or Session Replay recordings are uploaded to *.ingest.sentry.io. Returns Sentry's own SUCCESS result so the event is silently dropped with no retries.",
+     "default": true,
+     "versions": [
+      "co.feeld@9.10.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

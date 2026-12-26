@@ -1,0 +1,50 @@
+{
+ "package": "com.playstack.balatro.android",
+ "name": "Balatro (AN1 build)",
+ "bundles": [
+  {
+   "repo": "smtgpm/morphe-patches-smtgpm",
+   "url": "https://github.com/smtgpm/morphe-patches-smtgpm",
+   "stars": 4,
+   "updated": "2026-12-24",
+   "author": "smtgpm",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/smtgpm/morphe-patches-smtgpm/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=smtgpm/morphe-patches-smtgpm",
+   "patches": [
+    {
+     "name": "Clear all AN1 Repack additions",
+     "description": "Removes the AN1.com update check, toast and string encryption library.",
+     "default": true,
+     "versions": [
+      "com.playstack.balatro.android@1.9"
+     ]
+    },
+    {
+     "name": "In-game mods",
+     "description": "Adds a Mods tab to Settings with independent gameplay, touch and animation controls.",
+     "default": true,
+     "versions": [
+      "com.playstack.balatro.android@1.9"
+     ]
+    },
+    {
+     "name": "Offline sandbox",
+     "description": "Disables Google sign-in, cloud saves, the offline warning, tracking and billing. Removes network access and keeps only vibration and the app’s private receiver permission.",
+     "default": true,
+     "versions": [
+      "com.playstack.balatro.android@1.9"
+     ]
+    },
+    {
+     "name": "Skip intro animation",
+     "description": "Opens the main menu directly at launch, without the animated logo and the menu's entrance animation.",
+     "default": true,
+     "versions": [
+      "com.playstack.balatro.android@1.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

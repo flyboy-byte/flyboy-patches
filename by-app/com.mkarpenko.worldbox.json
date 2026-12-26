@@ -1,0 +1,34 @@
+{
+ "package": "com.mkarpenko.worldbox",
+ "name": "WorldBox - Sandbox God Sim",
+ "bundles": [
+  {
+   "repo": "rahmanjimmy504-code/WorldBox-Morphe-Patches",
+   "url": "https://github.com/rahmanjimmy504-code/WorldBox-Morphe-Patches",
+   "stars": 0,
+   "updated": "2026-12-25",
+   "author": "rahmanjimmy504-code",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=rahmanjimmy504-code/WorldBox-Morphe-Patches",
+   "patches": [
+    {
+     "name": "No ads",
+     "description": "Blocks ad loading and showing across WorldBox's ad stack (Unity Ads, LevelPlay mediation, AdMob, AppLovin MAX and InMobi) by neutering the SDK entry points, so no interstitial, rewarded or banner ads are presented.",
+     "default": true,
+     "versions": [
+      "com.mkarpenko.worldbox@0.51.4 (experimental)"
+     ]
+    },
+    {
+     "name": "Premium unlock (experimental)",
+     "description": "Attempts to unlock WorldBox Premium (premium god powers + ad removal) by faking Play Billing ownership at the Java layer (purchase queries answer with owned premium purchases, billing flow is short-circuited). Experimental: WorldBox verifies entitlement in native code, so this may not take effect.",
+     "default": true,
+     "versions": [
+      "com.mkarpenko.worldbox@0.51.4 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

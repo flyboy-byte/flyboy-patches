@@ -1,0 +1,114 @@
+{
+ "package": "com.app.nobrokerhood",
+ "name": "NoBrokerHood",
+ "bundles": [
+  {
+   "repo": "srinath1848/nobrokerhood-patches",
+   "url": "https://github.com/srinath1848/nobrokerhood-patches",
+   "stars": 3,
+   "updated": "2026-11-12",
+   "author": "srinath1848",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/srinath1848/nobrokerhood-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=srinath1848/nobrokerhood-patches",
+   "patches": [
+    {
+     "name": "NoBrokerHood: Default browser, block known ad hosts (experimental)",
+     "description": "Keep default-browser support but block known Multipl and Innovid ad-tracking hosts.",
+     "versions": [
+      "com.app.nobrokerhood@3.6.11"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Hide expanded notification images (experimental)",
+     "description": "Hide large banner images in entry/exit notifications while retaining text (3.6.11).",
+     "versions": [
+      "com.app.nobrokerhood@3.6.11"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Hide feed ad cards",
+     "description": "Hide forum/home-feed ad cards (3.6.11).",
+     "default": true,
+     "versions": [
+      "com.app.nobrokerhood@3.6.11"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Hide floating promotional sidebar",
+     "description": "Hide the SideAd.kt Compose renderer attached to the RIGHT_AD home section.",
+     "versions": [
+      "com.app.nobrokerhood@3.6.11"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Hide homepage billboard",
+     "description": "Clear both top-billboard state and app-bar banner state to hide rotating top ads.",
+     "versions": [
+      "com.app.nobrokerhood@3.6.11"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Hide post-approval sponsored media",
+     "description": "Suppress the Compose PacCard image/video renderer while retaining the approval screen (experimental).",
+     "versions": [
+      "com.app.nobrokerhood@3.6.11"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Hide promotional popups",
+     "description": "Suppress app-level marketing dialogs (3.6.11).",
+     "default": true,
+     "versions": [
+      "com.app.nobrokerhood@3.6.11"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Hide visitor promotional island",
+     "description": "Suppress AppBarIsland single-card and horizontal promotional rendering (experimental).",
+     "versions": [
+      "com.app.nobrokerhood@3.6.11"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Hide visitor-flow ads",
+     "description": "Hide the visitor-flow promotional carousel (3.6.11).",
+     "default": true,
+     "versions": [
+      "com.app.nobrokerhood@3.6.11"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Sanitize entry/exit notification ad links",
+     "description": "Remove promotional URL extras when building entry/exit notification tap intents (experimental).",
+     "versions": [
+      "com.app.nobrokerhood@3.6.11"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Stop full-screen permission nag",
+     "description": "Stop the home-screen full-screen alert reminder without changing permissions.",
+     "versions": [
+      "com.app.nobrokerhood@3.6.11"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Hide door-notification banners (experimental)",
+     "description": "Suppresses optional banners in door push data.",
+     "preRelease": true,
+     "versions": [
+      "com.app.nobrokerhood@3.6.6"
+     ]
+    },
+    {
+     "name": "NoBrokerHood: Hide entry banner fragment (experimental)",
+     "description": "Suppresses entry promotional fragment setup.",
+     "preRelease": true,
+     "versions": [
+      "com.app.nobrokerhood@3.6.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

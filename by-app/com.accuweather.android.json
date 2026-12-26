@@ -1,0 +1,124 @@
+{
+ "package": "com.accuweather.android",
+ "name": "AccuWeather",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium+",
+     "description": "Unlocks AccuWeather's Premium+ subscription tier without a Play Store purchase. Enables the full 15-day and hourly forecast detail, MinuteCast extended precision, air quality and health indexes, real-feel temperature, severe weather notifications, and widget customisation.",
+     "default": true,
+     "versions": [
+      "com.accuweather.android@21.1.15-3-rc"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Turns off Google Analytics for Firebase and Crashlytics' crash reports.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.accuweather.android@21.2.3-1-rc",
+      "com.accuweather.android@21.2.2-1-rc",
+      "com.accuweather.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Stops Google's ads from loading, also the ones you watch for a reward. Paid features stay as they are.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.accuweather.android@21.2.3-1-rc",
+      "com.accuweather.android@21.2.2-1-rc",
+      "com.accuweather.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide rating prompts",
+     "description": "Stops Google Play's \"rate this app\" window from opening inside the app.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.accuweather.android@21.2.3-1-rc",
+      "com.accuweather.android@21.2.2-1-rc",
+      "com.accuweather.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve ads: the advertising ID and Android's ad services.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.accuweather.android@21.2.3-1-rc",
+      "com.accuweather.android@21.2.2-1-rc",
+      "com.accuweather.android@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "NotknownnA/KnownnPatches",
+   "url": "https://github.com/NotknownnA/KnownnPatches",
+   "stars": 3,
+   "updated": "2026-12-25",
+   "author": "NotknownnA",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/NotknownnA/KnownnPatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=NotknownnA/KnownnPatches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes ads.",
+     "default": true,
+     "versions": [
+      "com.accuweather.android@21.2.3-1-rc",
+      "com.accuweather.android@21.2.2-1-rc",
+      "com.accuweather.android@21.2.1-1-rc"
+     ]
+    },
+    {
+     "name": "Enable Premium+",
+     "description": "Enables the Premium+ features locally.",
+     "default": true,
+     "versions": [
+      "com.accuweather.android@21.2.3-1-rc",
+      "com.accuweather.android@21.2.2-1-rc",
+      "com.accuweather.android@21.2.1-1-rc"
+     ]
+    },
+    {
+     "name": "Reduce telemetry",
+     "description": "Reduces analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.accuweather.android@21.2.3-1-rc",
+      "com.accuweather.android@21.2.2-1-rc",
+      "com.accuweather.android@21.2.1-1-rc"
+     ]
+    }
+   ]
+  }
+ ]
+}

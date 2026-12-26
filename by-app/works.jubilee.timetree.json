@@ -1,0 +1,36 @@
+{
+ "package": "works.jubilee.timetree",
+ "name": "TimeTree",
+ "bundles": [
+  {
+   "repo": "Rico957/timetree-ads-patch",
+   "url": "https://github.com/Rico957/timetree-ads-patch",
+   "stars": 2,
+   "updated": "2026-11-09",
+   "author": "Rico957",
+   "description": "Morphe patch bundle that removes ads from TimeTree (works.jubilee.timetree)",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Rico957/timetree-ads-patch",
+   "patches": [
+    {
+     "name": "Disable ad slot flags",
+     "description": "Forces every boolean in the server-driven AdsConfigModel to false, so no ad slot is created at all. Reads the fields at patch time, so it is not tied to obfuscated field names.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove in-app ads",
+     "description": "Emits AdsAdModel.Empty for every ad placement, so calendar banners, in-feed ad cards and premium-upsell ad slots are never rendered. Anchored on unobfuscated domain types and reuses the app's own method ids.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove splash/open ads",
+     "description": "Forces the splash ad screen to take its built-in \"no ad to show\" path, so no full screen ad covers the app on cold start.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

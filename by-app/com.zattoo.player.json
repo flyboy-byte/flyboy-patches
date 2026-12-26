@@ -1,0 +1,36 @@
+{
+ "package": "com.zattoo.player",
+ "name": "Zattoo",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/tv-stream-patches",
+   "url": "https://github.com/semicoloncolonel/tv-stream-patches",
+   "stars": 20,
+   "updated": "2026-12-26",
+   "author": "semicoloncolonel",
+   "description": "Patches for Android TV streaming apps",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/tv-stream-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/tv-stream-patches",
+   "patches": [
+    {
+     "name": "Block analytics & tracking",
+     "description": "Stops the app's analytics, crash reporting, marketing, and ad event services. Experimental, not yet tested on a device.",
+     "category": "Privacy",
+     "preRelease": true,
+     "versions": [
+      "com.zattoo.player@6.2647.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Removes the pre-roll, mid-roll, fast-forward, and pause ads.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.zattoo.player@6.2647.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "package": "com.chessable.chessable",
+ "name": "Chessable",
+ "bundles": [
+  {
+   "repo": "JCapretta/chessable-patches",
+   "url": "https://github.com/JCapretta/chessable-patches",
+   "stars": 2,
+   "updated": "2026-09-25",
+   "author": "JCapretta",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/JCapretta/chessable-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JCapretta/chessable-patches",
+   "patches": [
+    {
+     "name": "Enable folder reviews",
+     "description": "Review due material across a folder using Chessable's native random or sequential order.",
+     "default": true,
+     "versions": [
+      "com.chessable.chessable@3.0.4"
+     ]
+    },
+    {
+     "name": "Enable offline mode",
+     "description": "Download owned courses and accessible course videos for offline study using Chessable's native storage and progress sync.",
+     "default": true,
+     "versions": [
+      "com.chessable.chessable@3.0.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

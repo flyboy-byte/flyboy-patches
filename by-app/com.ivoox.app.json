@@ -1,0 +1,36 @@
+{
+ "package": "com.ivoox.app",
+ "name": "iVoox",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove rating prompts",
+     "description": "Removes the prompts asking for a rating.",
+     "default": true,
+     "versions": [
+      "com.ivoox.app@2.4041",
+      "com.ivoox.app@2.4060"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Removes audio, banner, full-screen and splash screen ads, Premium and Plus offers, the player subscribe banner and Home alerts, and enables car mode, volume boost and up to 20 smart lists.",
+     "default": true,
+     "versions": [
+      "com.ivoox.app@2.4041",
+      "com.ivoox.app@2.4060"
+     ]
+    }
+   ]
+  }
+ ]
+}

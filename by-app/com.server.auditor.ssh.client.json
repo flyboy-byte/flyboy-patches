@@ -1,0 +1,54 @@
+{
+ "package": "com.server.auditor.ssh.client",
+ "name": "Server Auditor",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Server Auditor Premium",
+     "description": "Unlocks Pro features by forcing the UserType mapper to always return UserType$Pro.",
+     "default": true,
+     "versions": [
+      "com.server.auditor.ssh.client@7.11.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "FISHYau/fishyau-morphe-patches",
+   "url": "https://github.com/FISHYau/fishyau-morphe-patches",
+   "stars": 1,
+   "updated": "2026-11-10",
+   "author": "FISHYau",
+   "description": "Independent Android patch collection compatible with Morphe; not affiliated with the Morphe project.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=FISHYau/fishyau-morphe-patches",
+   "patches": [
+    {
+     "name": "Server Auditor Offline Automation",
+     "description": "Enables local startup-snippet Automation without a Termius account in 8.0.1. Select alone; leaves global authentication and Pro state unchanged. Offline means account-independent, not network-free SSH.",
+     "default": true,
+     "versions": [
+      "com.server.auditor.ssh.client@8.0.1"
+     ]
+    },
+    {
+     "name": "Server Auditor Premium",
+     "description": "Optional legacy Pro title/expiry override for Termius 8.0.1. Does not enable account-free Automation or change storage/server entitlements.",
+     "default": true,
+     "versions": [
+      "com.server.auditor.ssh.client@8.0.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

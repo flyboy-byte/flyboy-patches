@@ -1,0 +1,40 @@
+{
+ "package": "com.feralinteractive.laracroftgol_android",
+ "name": "Lara Croft: Guardian of Light",
+ "bundles": [
+  {
+   "repo": "MiguelNinja19/miguel-morphe-patches",
+   "url": "https://github.com/MiguelNinja19/miguel-morphe-patches",
+   "stars": 38,
+   "updated": "2026-12-05",
+   "author": "MiguelNinja19",
+   "description": "🧩Patches for Morphe, made with AI",
+   "changelogUrl": "https://raw.githubusercontent.com/MiguelNinja19/miguel-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MiguelNinja19/miguel-morphe-patches",
+   "patches": [
+    {
+     "name": "Load game data from device storage",
+     "description": "Fixes the infinite loading screen after the license bypass: the game's 1.3 GB data pack (data_core) normally ships as a Play Asset Delivery split that cannot be installed next to a re-signed APK, and Feral's FDR servers do not host the Android data (404). This patch makes the game load the data from a file YOU provide: extract data_core.apk from the full XAPK and copy it to Android/data/com.feralinteractive.laracroftgol_android/files/packs/data_core.apk. With the file in place the game boots the full data; without it this patch changes nothing. Use together with 'Unlock full game (TBYB bypass + license)'. Replaces the old 'Force FDR data download' patch (FDR cannot deliver the Android pack).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.feralinteractive.laracroftgol_android@1.2.6RC1",
+      "com.feralinteractive.laracroftgol_android@1.2.7RC2",
+      "com.feralinteractive.laracroftgol_android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock full game (TBYB bypass + license)",
+     "description": "Unlocks the full game (all levels + DLC) of the try-before-you-buy version and bypasses the Google Play Licensing (LVL) startup check that blocks re-signed APKs. Injects 'Demo.FullGame' and 'Demo.FullGamePlusDLC' as already purchased into the Feral billing bridge, so the native game marks the full game as owned without contacting Google Play. Also patches every LVL Policy.allowAccess() to return true and the LicenseCheckerCallback failure callbacks to behave as licensed. Note: this game does NOT use PairIP (verified against the manifest and all split APKs).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.feralinteractive.laracroftgol_android@1.2.6RC1",
+      "com.feralinteractive.laracroftgol_android@1.2.7RC2",
+      "com.feralinteractive.laracroftgol_android@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

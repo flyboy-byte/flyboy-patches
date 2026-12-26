@@ -1,0 +1,139 @@
+{
+ "package": "com.gregacucnik.fishingpoints",
+ "name": "Fishing Points",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.gregacucnik.fishingpoints@4.8.3"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.gregacucnik.fishingpoints@4.8.3"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks premium features and removes ads.",
+     "default": true,
+     "versions": [
+      "com.gregacucnik.fishingpoints@4.8.3"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes Google sign-in and Google services work. Requires MicroG RE. Needed to show the map.",
+     "versions": [
+      "com.gregacucnik.fishingpoints@4.8.3"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Fixes place search and other Google services in the patched app.",
+     "default": true,
+     "versions": [
+      "com.gregacucnik.fishingpoints@4.8.3"
+     ]
+    },
+    {
+     "name": "Hide menu entries",
+     "description": "Hides the entries you choose from the side menu.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideLocations",
+       "title": "Hide Locations",
+       "description": "Removes Locations from the side menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCatches",
+       "title": "Hide Catches",
+       "description": "Removes Catches from the side menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideFishActivity",
+       "title": "Hide Fish activity",
+       "description": "Removes Fish activity from the side menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideMarine",
+       "title": "Hide Marine",
+       "description": "Removes Marine from the side menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTides",
+       "title": "Hide Tides",
+       "description": "Removes Tides from the side menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideWeather",
+       "title": "Hide Weather",
+       "description": "Removes Weather from the side menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSolunar",
+       "title": "Hide Solunar",
+       "description": "Removes Solunar from the side menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideAbout",
+       "title": "Hide About",
+       "description": "Removes About from the side menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.gregacucnik.fishingpoints@4.8.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "package": "com.foxit.mobile.pdf.lite",
+ "name": "Foxit PDF Editor",
+ "bundles": [
+  {
+   "repo": "HaiGH-Space/morphe-patches",
+   "url": "https://github.com/HaiGH-Space/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-26",
+   "author": "HaiGH-Space",
+   "description": "Custom patches for apps. Have an app you want patched? Open an issue! If you find these patches useful, consider giving the repo a star ⭐.",
+   "changelogUrl": "https://raw.githubusercontent.com/HaiGH-Space/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HaiGH-Space/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass Security Warning",
+     "description": "Bypasses Foxit root and certificate security warnings and Intune MAM signature verification.",
+     "default": true,
+     "versions": [
+      "com.foxit.mobile.pdf.lite@2026.6.0.1026.0325"
+     ]
+    },
+    {
+     "name": "Fix AppComponentFactory",
+     "description": "Fixes ClassNotFoundException when launching app by replacing invalid appComponentFactory attribute with CoreComponentFactory in AndroidManifest.xml.",
+     "default": true,
+     "versions": [
+      "com.foxit.mobile.pdf.lite@2026.6.0.1026.0325"
+     ]
+    },
+    {
+     "name": "Unlock Foxit PDF Editor+",
+     "description": "Unlocks Foxit PDF Editor+ Pro features (AI is not include).",
+     "default": true,
+     "versions": [
+      "com.foxit.mobile.pdf.lite@2026.6.0.1026.0325"
+     ]
+    }
+   ]
+  }
+ ]
+}

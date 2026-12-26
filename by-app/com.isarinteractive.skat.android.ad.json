@@ -1,0 +1,34 @@
+{
+ "package": "com.isarinteractive.skat.android.ad",
+ "name": "Skat",
+ "bundles": [
+  {
+   "repo": "TorbenStriegel/morphe-patches-custom",
+   "url": "https://github.com/TorbenStriegel/morphe-patches-custom",
+   "stars": 9,
+   "updated": "2026-11-22",
+   "author": "TorbenStriegel",
+   "description": "Custom Morphe patches (Weather&Radar, Skat). Built from the official Morphe patches template.",
+   "changelogUrl": "https://raw.githubusercontent.com/TorbenStriegel/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TorbenStriegel/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Remove Ads",
+     "description": "Removes banner and fullscreen (interstitial) ads from the game. Interstitials are reported as shown and closed immediately so the Qt game flow is unaffected. Works without an account.",
+     "default": true,
+     "versions": [
+      "com.isarinteractive.skat.android.ad@19.2.4"
+     ]
+    },
+    {
+     "name": "Remove Play Store redirect",
+     "description": "Removes the PairIP license check that redirects to the Play Store and exits on sideloaded installs.",
+     "default": true,
+     "versions": [
+      "com.isarinteractive.skat.android.ad@19.2.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

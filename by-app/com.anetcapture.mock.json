@@ -1,0 +1,94 @@
+{
+ "package": "com.anetcapture.mock",
+ "name": "HTTP Sniffer",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock VIP",
+     "description": "Forces permanent professional VIP tier, removes ads and upgrade popups, bypasses PairIP.",
+     "default": true,
+     "versions": [
+      "com.anetcapture.mock@2.5.2-ad_mob"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 30,
+   "updated": "2026-12-26",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP",
+     "description": "Bypasses the PairIP license check and security-check dialog so the repacked app starts without its signature and installer checks.",
+     "default": true,
+     "versions": [
+      "com.anetcapture.mock@3.1.2-ad_mob"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Blocks banner, interstitial and rewarded ads and stops ad requests.",
+     "default": true,
+     "versions": [
+      "com.anetcapture.mock@3.1.2-ad_mob"
+     ]
+    },
+    {
+     "name": "Extra panel",
+     "description": "Adds an HTTP Sniffer Extra panel (More-page row and httpsniffer://extra/open deep link) with runtime switches for ads, pro features, AI Professional and themes.",
+     "default": true,
+     "versions": [
+      "com.anetcapture.mock@3.1.2-ad_mob"
+     ]
+    },
+    {
+     "name": "Remove feature restrictions",
+     "description": "Unlocks pro-only features such as request forwarding, cURL copy, bulk domain rules and decrypt tools.",
+     "default": true,
+     "versions": [
+      "com.anetcapture.mock@3.1.2-ad_mob"
+     ]
+    },
+    {
+     "name": "Unlock AI Professional",
+     "description": "Grants the AI assistant the Professional tier entitlement.",
+     "default": true,
+     "versions": [
+      "com.anetcapture.mock@3.1.2-ad_mob"
+     ]
+    },
+    {
+     "name": "Unlock VIP",
+     "description": "Unlocks permanent VIP, removes ads and upgrade prompts.",
+     "default": true,
+     "versions": [
+      "com.anetcapture.mock@3.1.2-ad_mob"
+     ]
+    },
+    {
+     "name": "Unlock themes",
+     "description": "Unlocks all theme colors and removes theme purchase prompts.",
+     "default": true,
+     "versions": [
+      "com.anetcapture.mock@3.1.2-ad_mob"
+     ]
+    }
+   ]
+  }
+ ]
+}

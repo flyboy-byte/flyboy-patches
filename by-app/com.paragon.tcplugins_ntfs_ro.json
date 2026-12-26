@@ -1,0 +1,27 @@
+{
+ "package": "com.paragon.tcplugins_ntfs_ro",
+ "name": "Microsoft exFAT/NTFS for USB by Paragon Software",
+ "bundles": [
+  {
+   "repo": "wizzwuz/morphe-patch",
+   "url": "https://github.com/wizzwuz/morphe-patch",
+   "stars": 2,
+   "updated": "2026-11-08",
+   "author": "wizzwuz",
+   "description": "Morphe patches for Paragon NTFS plugins",
+   "changelogUrl": "https://raw.githubusercontent.com/wizzwuz/morphe-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=wizzwuz/morphe-patch",
+   "patches": [
+    {
+     "name": "Unlock value pack",
+     "description": "Unlocks value pack",
+     "default": true,
+     "versions": [
+      "com.paragon.tcplugins_ntfs_ro@5.4.0",
+      "com.paragon.tcplugins_ntfs_ro@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "package": "com.eryodsoft.android.cards.tarot.lite",
+ "name": "French Tarot",
+ "bundles": [
+  {
+   "repo": "smtgpm/morphe-patches-smtgpm",
+   "url": "https://github.com/smtgpm/morphe-patches-smtgpm",
+   "stars": 4,
+   "updated": "2026-12-24",
+   "author": "smtgpm",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/smtgpm/morphe-patches-smtgpm/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=smtgpm/morphe-patches-smtgpm",
+   "patches": [
+    {
+     "name": "Disable analytics and crash reports",
+     "description": "Turns off Firebase Analytics, crash reports and the advertising ID, which the app collects without asking.",
+     "default": true,
+     "versions": [
+      "com.eryodsoft.android.cards.tarot.lite@3.3.2",
+      "com.eryodsoft.android.cards.tarot.lite@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banners, full-screen ads and reward videos, like the paid version.",
+     "default": true,
+     "versions": [
+      "com.eryodsoft.android.cards.tarot.lite@3.3.2",
+      "com.eryodsoft.android.cards.tarot.lite@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

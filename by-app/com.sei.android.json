@@ -1,0 +1,75 @@
+{
+ "package": "com.sei.android",
+ "name": "7-Eleven",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 40,
+   "updated": "2026-12-26",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Allow screenshots (experimental)",
+     "description": "Experimental. Lets you screenshot and screen-record the rewards barcode, checkout QR, Show & Go, and gift-card screens.",
+     "category": "Interface",
+     "versions": [
+      "com.sei.android@4.2612.0"
+     ]
+    },
+    {
+     "name": "Disable Mobile Protect (experimental)",
+     "description": "Experimental. Lets a re-signed 7-Eleven start by turning off Data Theorem Mobile Protect's tamper, root, and app-verification checks. Does not affect Play Integrity.",
+     "default": true,
+     "category": "Setup",
+     "versions": [
+      "com.sei.android@4.2612.0"
+     ]
+    },
+    {
+     "name": "Disable forced update (experimental)",
+     "description": "Experimental. Stops the blocking \"please update\" screen so the app keeps working on the installed version.",
+     "category": "Interface",
+     "versions": [
+      "com.sei.android@4.2612.0"
+     ]
+    },
+    {
+     "name": "Disable session replay (experimental)",
+     "description": "Experimental. Stops Mixpanel Session Replay from recording what you do in the app.",
+     "category": "Privacy",
+     "versions": [
+      "com.sei.android@4.2612.0"
+     ]
+    },
+    {
+     "name": "Disable tracking (experimental)",
+     "description": "Experimental. Stops the Kochava and New Relic tracking SDKs from starting.",
+     "category": "Privacy",
+     "versions": [
+      "com.sei.android@4.2612.0"
+     ]
+    },
+    {
+     "name": "Enable API debug logging (experimental)",
+     "description": "Experimental. FOR DEBUGGING: writes full HTTP request and response bodies, including tokens and personal data, to logcat. Leave off for normal use.",
+     "category": "Interface",
+     "versions": [
+      "com.sei.android@4.2612.0"
+     ]
+    },
+    {
+     "name": "Suppress rating prompt (experimental)",
+     "description": "Experimental. Stops the in-app \"rate this app\" prompt from appearing.",
+     "category": "Interface",
+     "versions": [
+      "com.sei.android@4.2612.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

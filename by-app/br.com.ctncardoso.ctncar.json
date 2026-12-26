@@ -1,0 +1,34 @@
+{
+ "package": "br.com.ctncardoso.ctncar",
+ "name": "Drivvo",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Keep account BAN on device ",
+     "description": "Prevents the server from disconnecting you if your account is banned, by keeping your local account on the device in offline mode.",
+     "default": true,
+     "versions": [
+      "br.com.ctncardoso.ctncar@14.3"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium features and removes ads.",
+     "default": true,
+     "versions": [
+      "br.com.ctncardoso.ctncar@14.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

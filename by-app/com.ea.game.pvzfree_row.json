@@ -1,0 +1,210 @@
+{
+ "package": "com.ea.game.pvzfree_row",
+ "name": "Plants vs. Zombies FREE",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 85,
+   "updated": "2026-12-26",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "PvZ FREE Ad Removal & Free Rewards",
+     "description": "Removes interstitials and grants rewarded-video rewards instantly without showing an ad.",
+     "default": true,
+     "versions": [
+      "com.ea.game.pvzfree_row@3.19.0"
+     ]
+    },
+    {
+     "name": "PvZ FREE Free IAP",
+     "description": "Forge in-app purchases so coins, Ads Free and bundles are granted without Google Play payment.",
+     "default": true,
+     "versions": [
+      "com.ea.game.pvzfree_row@3.19.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Custom sun value",
+     "description": "Sets the starting sun and the amount each sun pickup adds.",
+     "options": [
+      {
+       "key": "startingSun",
+       "title": "Starting sun",
+       "description": "How much sun each level starts with (0..9990).",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 50,
+       "values": null
+      },
+      {
+       "key": "sunPerPickup",
+       "title": "Sun per pickup",
+       "description": "How much sun each collected sun adds (1..9990).",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 25,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.ea.game.pvzfree_row@3.19.0"
+     ]
+    },
+    {
+     "name": "Faster plant recharge",
+     "description": "Plants are ready again immediately, or keep the original recharge time.",
+     "default": true,
+     "options": [
+      {
+       "key": "rechargeMode",
+       "title": "Recharge time",
+       "description": "Instantâneo: a carta fica pronta no proximo tick. Tempo Original: sem alteracao.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "instant",
+       "values": {
+        "Instantâneo": "instant",
+        "Tempo Original": "original"
+       }
+      }
+     ],
+     "versions": [
+      "com.ea.game.pvzfree_row@3.19.0"
+     ]
+    },
+    {
+     "name": "Infinite sun",
+     "description": "Every level starts with a huge amount of sun that never goes up or down, so you can plant anything at any time.",
+     "default": true,
+     "options": [
+      {
+       "key": "sunAmount",
+       "title": "Sun amount",
+       "description": "How much sun you have during a level.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 99999,
+       "values": {
+        "99,999": 99999,
+        "9,999": 9999
+       }
+      }
+     ],
+     "versions": [
+      "com.ea.game.pvzfree_row@3.19.0"
+     ]
+    },
+    {
+     "name": "Initial plant damage",
+     "description": "Configures initial damage values for selected plants.",
+     "default": true,
+     "options": [
+      {
+       "key": "damage20",
+       "title": "Damage 20",
+       "description": "Damage for standard shooter projectiles.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 20,
+       "values": null
+      },
+      {
+       "key": "damage40",
+       "title": "Damage 40",
+       "description": "Damage for Chomper.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 40,
+       "values": null
+      },
+      {
+       "key": "damage60",
+       "title": "Damage 60",
+       "description": "Damage for Potato Mine.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 60,
+       "values": null
+      },
+      {
+       "key": "damage115",
+       "title": "Damage 115",
+       "description": "Damage for Cherry Bomb.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 115,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.ea.game.pvzfree_row@3.19.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Skips the video ads. Rewards from ad prompts are given right away.",
+     "default": true,
+     "versions": [
+      "com.ea.game.pvzfree_row@3.19.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MiguelNinja19/miguel-morphe-patches",
+   "url": "https://github.com/MiguelNinja19/miguel-morphe-patches",
+   "stars": 38,
+   "updated": "2026-12-05",
+   "author": "MiguelNinja19",
+   "description": "🧩Patches for Morphe, made with AI",
+   "changelogUrl": "https://raw.githubusercontent.com/MiguelNinja19/miguel-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MiguelNinja19/miguel-morphe-patches",
+   "patches": [
+    {
+     "name": "Free in-app purchases",
+     "description": "When you try to buy something, the purchase is immediately marked as successful without contacting Google Play. The EA Nimble MTX system receives a null error (success) and grants the item.",
+     "default": true,
+     "versions": [
+      "com.ea.game.pvzfree_row@3.16.0",
+      "com.ea.game.pvzfree_row@any (experimental)"
+     ]
+    },
+    {
+     "name": "Free reward ads",
+     "description": "When the game tries to show a rewarded ad, it immediately fires the ad-clicked and ad-closed callbacks without actually showing the ad. You get the reward instantly.",
+     "default": true,
+     "versions": [
+      "com.ea.game.pvzfree_row@3.16.0",
+      "com.ea.game.pvzfree_row@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Prevents video ads from loading. When the game tries to load an ad, nothing happens. Ads will not be shown.",
+     "default": true,
+     "versions": [
+      "com.ea.game.pvzfree_row@3.16.0",
+      "com.ea.game.pvzfree_row@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

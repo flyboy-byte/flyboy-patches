@@ -1,0 +1,5207 @@
+{
+ "package": "com.instagram.android",
+ "name": "Instagram",
+ "bundles": [
+  {
+   "repo": "crimera/piko",
+   "url": "https://github.com/crimera/piko",
+   "stars": 6417,
+   "updated": "2026-12-24",
+   "author": "crimera",
+   "description": "morphe patches for twitter and instagram",
+   "changelogUrl": "https://raw.githubusercontent.com/crimera/piko/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=crimera/piko",
+   "patches": [
+    {
+     "name": "Add settings",
+     "description": "Adds settings to control preferences are patching",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Change app icon",
+     "description": "Adds an option in Piko settings to change the home screen icon.\nTo use your own image, select it when patching",
+     "default": true,
+     "options": [
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "The icon shown on the APK, in Android settings, and initially on your home screen.\nAutomatic uses your custom image if provided, or the original Instagram icon.\nOnly the home screen icon can be changed later in Piko settings",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "automatic",
+       "values": {
+        "Automatic": "automatic",
+        "Original": "original",
+        "Felipe": "felipe",
+        "Fire": "flame",
+        "Floral": "floral",
+        "Haruko": "haruko",
+        "Humberto": "humberto",
+        "K-pop": "kpop",
+        "Metal": "metal",
+        "Neon": "neon",
+        "Ricky": "ricky",
+        "Slime": "slime",
+        "Throwback": "throwback",
+        "Uzo": "uzo",
+        "Zipeng": "zipeng",
+        "Custom": "custom"
+       }
+      },
+      {
+       "key": "customIcon",
+       "title": "Custom icon",
+       "description": "Select a PNG, JPEG, or WebP image to add to the icon choices in Piko settings",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Change like animation",
+     "description": "Change the animation to one from existing Rings like animations",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Clone",
+     "description": "Changes the package name and the app name. This allows you to install the patched app alongside the original Instagram app.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "A new package name for the patched app.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "com.instagram.android.piko",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "A new app name (label). Entering \"Instagram\" will skip changing the app name.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Piko Instagram",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Copy comment",
+     "description": "Adds buttons to copy comments and their authors' usernames on posts and reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Copy media comment",
+     "description": "Adds a button to copy images and GIFs from comments on posts and reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Custom emoji font",
+     "description": "Adds options to import or delete a custom emoji font.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Custom font",
+     "description": "Adds an option to replace the app font with a font file from the device storage.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Custom sharing domain",
+     "description": "Allows for using custom domains when sharing posts, reels and stories.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Customise story ring size",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Customise story timestamp",
+     "description": "Customise the timestamp that shows when the story was posted",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Customize navigation bar",
+     "description": "Choose and reorder bottom navigation tabs and the Saved shortcut",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable Play Store updates",
+     "description": "Prevents the patched app from being listed in Play Store updates by setting the version code to the maximum allowed. This also allows downgrading an existing app install to an older app version.",
+     "default": true,
+     "versions": [
+      "com.twitter.android@12.19.1-release.0",
+      "com.twitter.android@12.48.1-prod.01",
+      "com.twitter.android@12.49.0-prod.01",
+      "com.twitter.android@12.50.0-prod.01",
+      "com.twitter.android@12.53.0-prod.01",
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable Reels scrolling",
+     "description": "Disables the endless scrolling behavior in Instagram Reels, preventing swiping to the next Reel. Note: On a clean install, the 'Tip' animation may appear but will stop on its own after a few seconds.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable comments",
+     "description": "Disables comments and hides comment buttons on posts, reels and stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable disappearing messages swipe",
+     "description": "Prevents swiping up in a chat from enabling disappearing messages",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable discover people",
+     "description": "Hides suggested accounts",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable double tap like",
+     "description": "Disable double tap like on post, reel, comment and message",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable explore",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable feed auto-refresh",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable highlights",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable screenshot detection",
+     "description": "Disables screenshots detection in DM",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable story flipping",
+     "description": "Disable automatic flipping/moving to next story",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable swipe to create",
+     "description": "Prevents opening the creation screen by swiping right on the home tab.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable swipe-up quick reactions",
+     "description": "Adds a setting to prevent swiping up on a story from opening quick reactions",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable typing status",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable video autoplay",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Download media",
+     "description": "Adds ability to download posts, reels, stories and highlights",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Download voice message",
+     "description": "Enables ability to download voice messages",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "External downloader",
+     "description": "Adds support to share post links directly to external downloader",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Filter stories",
+     "description": "Filter stories to hide based on different categories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Focus Lock",
+     "description": "Commitment mode for cutting down on Instagram. Pick what to block (Reels, Explore) and a duration; once locked those protections are forced on and cannot be switched off. Reels shared with you still open. Unlocking early requires a 24 hour cooling-off period, and resetting or importing settings is blocked while locked.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Friendship status indicator",
+     "description": "Adds a follows you back status label on the profile page and shows a detailed friendship status breakdown on click",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hidden chats",
+     "description": "Adds an option to the chat menu that moves the chat to a private inbox, opened from Piko settings.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide Reels comment bar",
+     "description": "Hides the comment bar at the bottom of Reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide feed posts",
+     "description": "Hides posts from the home feed",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide follow button",
+     "description": "Hides the follow button on feed posts, reels and stories.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide group creation button on sharesheet",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide hidden requests",
+     "description": "Hides the hidden requests (spam) button in the message requests page",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide like buttons",
+     "description": "Hides like buttons on posts, reels and stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide notes tray",
+     "description": "Hides notes tray in DM section",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide reshare button",
+     "description": "Hides the reshare button on posts and reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide save buttons",
+     "description": "Hides save buttons on posts and reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide share button",
+     "description": "Hides the share button on posts, reels and stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide stories tray",
+     "description": "Hides stories tray from main feed.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide suggested content",
+     "description": "Hides suggested stories, reels, threads (Suggested posts will still be shown).",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Improve image viewing",
+     "description": "Fetches max resolution images from server.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Inbox lock",
+     "description": "Asks for your fingerprint, face or screen lock before the inbox is shown.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Limit feed to following profiles",
+     "description": "Filters the home feed to display only content from profiles you follow.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Loop story",
+     "description": "Replay the current story when it ends",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Make ephemeral media permanent",
+     "description": "Changes unexpired view once, view twice media to permanent view.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Mark chat as read manually",
+     "description": "Adds option to mark a thread aka message as read manually",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "More options",
+     "description": "Adds an overflow menu button to get more options on post/reels/stories, like copy description, copy username etc",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "More options on profile",
+     "description": "Adds a new button to handle user related data like copy handle, download profile picture etc",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Open Reels on Following",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Open links externally",
+     "description": "Changes links to always open in your external browser, instead of the in-app browser.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Pause Reels watch history",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Recommended flags",
+     "description": "Developer flags suggested by the community",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Remove empty bottom space",
+     "description": "Removes empty space below bottom navigation bar",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Resume Reels after scrolling",
+     "description": "Resumes videos from where you left off when you scroll back to them in Reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Sanitize share links",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Save Instants",
+     "description": "Captures view-once Instants as you view them so you can re-view and download them later.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Save deleted messages",
+     "description": "Captures incoming DMs locally as they arrive from the server and marks them when the sender deletes them.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Save media comment",
+     "description": "Adds a button to save media comments on posts and reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Send keyboard GIFs",
+     "description": "Sends GIFs picked in the keyboard's GIF picker as animated images in DMs",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Theme",
+     "description": "On Android 12 and later, use Piko settings to customize Material You colors and toggle AMOLED",
+     "default": true,
+     "options": [
+      {
+       "key": "amoled",
+       "title": "AMOLED (Android 9–11)",
+       "description": "Use a pure black background instead of the fixed Material You theme",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Unlock developer options",
+     "description": "Unlocks developer option by long pressing home icon",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View DMs anonymously",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View live anonymously",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View stories anonymously",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View story mentions",
+     "description": "Add option to view visible and hidden story mentions.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "brosssh/morphe-patches",
+   "url": "https://github.com/brosssh/morphe-patches",
+   "stars": 358,
+   "updated": "2026-10-06",
+   "author": "brosssh",
+   "description": "🧩 Distraction free Instagram + few patches for apps I care about",
+   "changelogUrl": "https://raw.githubusercontent.com/brosssh/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=brosssh/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass signature check",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Clone",
+     "description": "Changes the package name and the app name. This allows you to install the patched app alongside the original Instagram app.\nCaution: Do not select the official Morphe's \"Change package name\" universal patch.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "A new package name for the patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.instagram.android.brosssh",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "A new app name (label). Entering \"Instagram\" will skip changing the app name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Instagram Distraction Free",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable Reels scrolling",
+     "description": "Disables the endless scrolling behavior in Instagram Reels, preventing swiping to the next Reel. Note: On a clean install, the 'Tip' animation may appear but will stop on its own after a few seconds.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable story auto flipping",
+     "description": "Disable stories automatically flipping/skipping after some seconds.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable video autoplay",
+     "description": "Disable video autoplay from feed",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide Instants",
+     "description": "Hides Instants from DMs page.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide Reels save button",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide Threads profile button",
+     "description": "Hides the Threads button from the profile page action bar (top right of the profile page).",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide all stories",
+     "description": "Hides all stories from the tray in the feed page.\nYou may need to clean app data after the initial use of this patch to see its effects.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide explore feed",
+     "description": "Hides posts and reels from the explore/search page.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide feed content",
+     "description": "Hide the feed content, leaving only stories in the home page.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide navigation buttons",
+     "description": "Hides navigation bar buttons, such as the Reels and Create button. Choose what button to hide using the patch options.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideHome",
+       "title": "Hide Home",
+       "description": "Permanently hides the Home button. App starts at next available tab.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideReels",
+       "title": "Hide Reels",
+       "description": "Permanently hides the Reels button.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideDirect",
+       "title": "Hide Direct",
+       "description": "Permanently hides the Direct button.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSearch",
+       "title": "Hide Search",
+       "description": "Permanently hides the Search button.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideProfile",
+       "title": "Hide Profile",
+       "description": "Permanently hides the Profile button.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCreate",
+       "title": "Hide Create",
+       "description": "Permanently hides the Create button.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide notes tray",
+     "description": "Hides the notes tray from the direct tab.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide reshare button",
+     "description": "Hides the reshare button from both posts and reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide suggested content",
+     "description": "Choose the suggested content to hide using the patch options.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideSuggestedReels",
+       "title": "Hide suggested reels",
+       "description": "Hides suggested reels from feed and reels tab.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideSuggestedStories",
+       "title": "Hide suggested stories",
+       "description": "Hides suggested stories/users from story tray.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideHighlightStories",
+       "title": "Hide highlights in stories",
+       "description": "Hides highlighted stories from story tray, sponsored stories which have no set expiration.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideSuggestedAccount",
+       "title": "Hide suggested accounts",
+       "description": "Hides suggested accounts from the list of followers and from other profiles.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Limit feed to following profiles",
+     "description": "Filters the home feed to display only content from profiles you follow.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Remove build expired popup",
+     "description": "Removes the popup that appears after a while, when the app version ages.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "southstar21dev/southstar21-patches",
+   "url": "https://github.com/southstar21dev/southstar21-patches",
+   "stars": 78,
+   "updated": "2026-12-24",
+   "author": "southstar21dev",
+   "description": "Customizable Liquid Glass navigation bars, Doomscroll and ad blocking, and many more patches for Instagram & YouTube Music.",
+   "changelogUrl": "https://raw.githubusercontent.com/southstar21dev/southstar21-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=southstar21dev/southstar21-patches",
+   "patches": [
+    {
+     "name": "Bypass signature check",
+     "description": "Stops Instagram rejecting apps by their signature, which a patched app no longer matches.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Community",
+     "description": "Beta. Adds Community, Liquid Glass bar themes shared by other people, and Bug reports, to report a bug from the app without a GitHub account. It talks to the southstar21 Patches server, but only after you open one of them and agree. Your Instagram account is never used. It needs the Liquid Glass navigation bar patch and brings it in. Privacy policy: github.com/southstar21dev/southstar21-patches-community/blob/main/PRIVACY.md",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Conscious gate",
+     "description": "Gives the home feed, Reels, Explore, stories and post feeds a daily time budget. In the last 15 seconds they frost over and can only be scrolled, then a gate closes them until the next day. Messages, searching for people and profiles keep working. Off until you switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Reels",
+     "description": "Removes reels from the home feed and Explore, stops scrolling from one reel to the next, and can keep reels from opening at all. Each part is off until you switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes sponsored posts, stories and reels, and ad units in the home feed. Each part can be switched off in the settings. It can also hide the share sheet's group chat button.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide navigation buttons",
+     "description": "Adds settings to hide Search, Reels, Create, Messages and other tabs from the bottom bar. Every tab stays until you hide it in the settings.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Liquid Glass navigation bar",
+     "description": "Turns the bottom tab bar into a floating bar: a plain Solid pill, the default on a fresh install, or an iOS 26 style Liquid Glass pill with live background blur and edge refraction, picked in the settings. Refraction needs Android 13+, blur needs Android 12+, older versions get a tinted pill.",
+     "default": true,
+     "options": [
+      {
+       "key": "blurRadius",
+       "title": "Blur radius",
+       "description": "Blur applied to content behind the bar, in dp. Sets where the in-app setting starts; a value changed in the app stays.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 4,
+       "values": {
+        "Clear": 2,
+        "Default": 4,
+        "Frosted": 16
+       }
+      },
+      {
+       "key": "refractionStrength",
+       "title": "Refraction",
+       "description": "How strongly the glass edge bends the content behind it, from 0 to 100. Sets where the in-app setting starts; a value changed in the app stays.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 60,
+       "values": {
+        "Off": 0,
+        "Subtle": 30,
+        "Default": 60,
+        "Strong": 100
+       }
+      },
+      {
+       "key": "extendContentBehindBar",
+       "title": "Content behind bar",
+       "description": "Lets feeds scroll underneath the bar so there is something to see through the glass. Turn off if the last item of a list ends up hidden. Sets where the in-app setting starts; a value changed in the app stays.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Look",
+     "description": "Gives Instagram one accent color of your choice across its buttons, links and Compose screens, and your chat bubbles if you like. Pick a whole look in one tap, or set the font, button and picture shapes, spacing, Home header and a glow behind posts yourself. Needs Android 11 or newer, and a restart to apply. Each part is applied once as a screen or post appears. Off until you pick a look in the settings.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Mascot",
+     "description": "Beta. Adds a little drawn friend to the tab bar. It follows your finger, naps when you stop, catches your likes and can be petted, thrown and tucked away. Off until you switch it on in the settings.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove build expired popup",
+     "description": "Removes the popup Instagram shows once the installed version has aged, asking you to update.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "View profile picture",
+     "description": "Adds a button on the profile picture of profile pages that shows the profile picture in full resolution and saves it to the gallery.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Archive current story",
+     "description": "Adds \"Archive current story\" to the long-press menu of your own story avatar.",
+     "versions": [
+      "com.instagram.android@452.1.0.53.64"
+     ]
+    },
+    {
+     "name": "Save Instants to gallery",
+     "description": "Adds a \"Save to gallery\" option to the Instants menu, so you can keep the photo or video you are viewing.",
+     "versions": [
+      "com.instagram.android@452.1.0.53.64"
+     ]
+    },
+    {
+     "name": "Story like history",
+     "description": "Keeps a local history of the stories you liked in the last 24 hours and shows it in a native grid, opened from the story \"...\" menu.",
+     "versions": [
+      "com.instagram.android@452.1.0.53.64"
+     ]
+    },
+    {
+     "name": "Story mention indicator",
+     "description": "Shows an \"@N mention\" pill in the story header when the story mentions someone. Tap it to list and open the mentioned profiles.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Watch history",
+     "description": "Keeps a local history of the stories, posts, reels and profiles you open, without ads. Opened from the story \"...\" menu, or from the gear menu when that patch is also applied.",
+     "versions": [
+      "com.instagram.android@452.1.0.53.64"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "aic0d3r/oxbow",
+   "url": "https://github.com/aic0d3r/oxbow",
+   "stars": 44,
+   "updated": "2026-12-12",
+   "author": "aic0d3r",
+   "description": "Oxbow: Instagram without Reels, feed or ads. Open-source patched Instagram for Android with downloads, ghost mode and clean links. Morphe patches + prebuilt APKs.",
+   "changelogUrl": "https://raw.githubusercontent.com/aic0d3r/oxbow/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=aic0d3r/oxbow",
+   "patches": [
+    {
+     "name": "Clean share links",
+     "description": "Strips Instagram's tracking parameters (igsh, utm_*...) from links you copy or share.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Clone",
+     "description": "Renames the package and app label so the patched build installs alongside a stock Instagram instead of replacing it.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "A new package name for the patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.instagram.android.oxbow",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "A new app name (label). Entering \"Instagram\" skips changing the label.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Oxbow",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Comments and endless scroll",
+     "description": "Optional comment blocking (no comment button, no comment sheet), no swiping to the next reel in reel viewers, and the story viewer's swipe-up gesture does nothing. Runtime toggles.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Content response filtering",
+     "description": "Keeps Instagram's native requests and filters blocked content only after responses arrive. Logging, seen, uploads and security responses are preserved.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Debug bridge",
+     "description": "Development only: exposes the Oxbow settings over ADB broadcasts so they can be driven from a shell instead of the on-screen panel.",
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Download media",
+     "description": "Adds Instagram's native Download item to every post's menu and saves the original photo or video (current carousel slide) to Pictures/Oxbow or Movies/Oxbow.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Feed item filtering",
+     "description": "Drops sponsored posts, ad/promo and suggested feed units at the JSON-parse layer, catching the ones injected inline into the timeline that URL blocking misses. Gated on the Ads and Suggested toggles.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Force SDR display",
+     "description": "Reroutes Instagram's window colour-mode changes so the app can be pinned to SDR, keeping the dark UI's blacks deep instead of the washed-out look HDR forces.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Ghost mode",
+     "description": "Optional: watch stories without being listed as a viewer, read DMs without sending read receipts, type without showing \"typing...\", screenshot disappearing photos and videos without the sender being told. Each is a runtime toggle.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hidden Home in Back history",
+     "description": "Leaves the app on Back from the first tab shown when the Home icon is hidden, instead of walking back onto the hidden feed.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide Meta AI",
+     "description": "Removes Meta AI and Muse from the share sheet, quick-promotion cards and the \"About this reel\" summary with its Ask Meta AI box; its feed units (Vibes, Meta AI chats, Imagine) are dropped by the feed item filter. Gated on the Meta AI and Muse toggle.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Install-packages permission",
+     "description": "Declares REQUEST_INSTALL_PACKAGES so the update dialog can download and install a new release directly instead of opening the browser.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Limit feed to following profiles",
+     "description": "Optionally restricts the home feed to accounts you follow, by rewriting the feed request's pagination header. Gated on the runtime toggle.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Notes tray",
+     "description": "Lets the Notes block take the Notes tray out of the Direct inbox's list, for the accounts where Instagram draws it with Compose and no view id to hide.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Oxbow icon",
+     "description": "Replaces the launcher icon with the Oxbow mark (adaptive, with a monochrome layer for themed icons).",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Popup hiding",
+     "description": "Drops Instagram's popups (\"Couldn't refresh feed\"), which a blocked surface raises on every failed request. Gated on the Instagram popups toggle.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Preserve post caption",
+     "description": "Saves caption edits directly to the current post draft before opening music or story options.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Restart relay",
+     "description": "Declares the one-shot activity Oxbow runs in its own process to bring Instagram back after the cache-clear restart.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Settings entry point",
+     "description": "Opens the Oxbow settings on a long-press of the Home tab, and installs the surface hiders and update check.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Signature check bypass",
+     "description": "Lets Instagram's two signing-certificate trust checks answer yes for this APK's own certificate, so a re-signed build is treated as an official Meta build and deep links route to their content. Every other certificate gets Instagram's own answer, so other apps are still checked.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Suggested accounts in the story tray",
+     "description": "Drops the suggested accounts Instagram mixes into the story tray, gated on the Suggested accounts toggle.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "crimera/piko-ig-lite",
+   "url": "https://github.com/crimera/piko-ig-lite",
+   "stars": 44,
+   "updated": "2026-11-07",
+   "author": "crimera",
+   "description": "Lean piko Instagram patch bundle",
+   "changelogUrl": "https://raw.githubusercontent.com/crimera/piko-ig-lite/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=crimera/piko-ig-lite",
+   "patches": [
+    {
+     "name": "AMOLED theme",
+     "description": "Uses pure black for dark-mode Compose and View surfaces when enabled.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@453.0.0.57.79"
+     ]
+    },
+    {
+     "name": "Disable swipe to camera",
+     "description": "Stops a swipe right on the home feed from opening the camera. The camera button and deep links still open it.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@453.0.0.57.79"
+     ]
+    },
+    {
+     "name": "Downloads",
+     "description": "Adds a download button beside the save icon on feed posts and reels and beside the reply pill on stories. Posts with several media open a bottom sheet to pick what to save.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@453.0.0.57.79"
+     ]
+    },
+    {
+     "name": "Ghost mode",
+     "description": "Lets you watch stories, Instants and messages without being marked as seen. Each surface has its own toggle in Piko settings.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@453.0.0.57.79"
+     ]
+    },
+    {
+     "name": "Hide feed ads",
+     "description": "Removes sponsored posts and ad units from the main feed.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@453.0.0.57.79"
+     ]
+    },
+    {
+     "name": "Hide reels and stories ads",
+     "description": "Stops Instagram from inserting ads into Reels and Stories. The same ad injector also feeds Explore and the contextual feeds, so they stay ad-free too.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@453.0.0.57.79"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 40,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Bypass signature check",
+     "description": "Bypasses Instagram's internal provider signature verification after patching.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Change like animation",
+     "description": "Lets you choose one of Instagram's built-in double-tap like animations, or pick a random one per session, from the Proteus settings dialog. Experimental on builds where Instagram renamed the animation classes.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Clone",
+     "description": "Changes the package name and the app name so you can install the patched app alongside the official Instagram app. Caution: Do not combine with the universal \"Change package name\" patch.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "A new package name for the patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.instagram.android.proteus",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "A new app name (label). Entering \"Instagram\" will skip changing the app name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Instagram Distraction Free",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable Reels scrolling",
+     "description": "Disables the endless scrolling behavior in Instagram Reels, preventing swiping to the next Reel. Note: On a clean install, the 'Tip' animation may appear but will stop on its own after a few seconds.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable story auto flipping",
+     "description": "Disable stories automatically flipping/skipping after some seconds.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable video autoplay",
+     "description": "Disable video autoplay from feed.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Ghost mode",
+     "description": "Hides typing indicators, prevents DM read receipts, and best-effort blocks story view receipts. Controlled at runtime from the Proteus settings button.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide Instants",
+     "description": "Hides Instants from DMs page.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide Reels save button",
+     "description": "Hides the save button from Reels.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide Threads profile button",
+     "description": "Hides the Threads button from the profile page action bar (top right of the profile page).",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes ads from the Instagram feed and stories.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide all stories",
+     "description": "Hides all stories from the tray in the feed page. You may need to clean app data after the initial use of this patch to see its effects.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide explore feed",
+     "description": "Hides posts and reels from the explore/search page.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide feed content",
+     "description": "Hide the feed content, leaving only stories in the home page.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide navigation buttons",
+     "description": "Hides navigation bar buttons, such as the Reels and Create button. Choose what button to hide using the patch options.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideHome",
+       "title": "Hide Home",
+       "description": "Permanently hides the Home button. App starts at next available tab.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideReels",
+       "title": "Hide Reels",
+       "description": "Permanently hides the Reels button.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideDirect",
+       "title": "Hide Direct",
+       "description": "Permanently hides the Direct button.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideSearch",
+       "title": "Hide Search",
+       "description": "Permanently hides the Search button.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideProfile",
+       "title": "Hide Profile",
+       "description": "Permanently hides the Profile button.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCreate",
+       "title": "Hide Create",
+       "description": "Permanently hides the Create button.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide notes tray",
+     "description": "Hides the notes tray from the direct tab.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide reshare button",
+     "description": "Hides the reshare button from both posts and reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide suggested content",
+     "description": "Choose the suggested content to hide using the patch options.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideSuggestedReels",
+       "title": "Hide suggested reels",
+       "description": "Hides suggested reels from feed and reels tab.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideSuggestedStories",
+       "title": "Hide suggested stories",
+       "description": "Hides suggested stories/users from story tray.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideHighlightStories",
+       "title": "Hide highlights in stories",
+       "description": "Hides highlighted stories from story tray, sponsored stories which have no set expiration.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideSuggestedAccount",
+       "title": "Hide suggested accounts",
+       "description": "Hides suggested accounts from the list of followers and from other profiles.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Limit feed to following profiles",
+     "description": "Filters the home feed to display only chronological content from profiles you follow.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Proteus settings",
+     "description": "Adds settings and Ghost Mode buttons to the Instagram feed action bar. The dialog controls the runtime options of the other Instagram patches.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Reels double-tap seek",
+     "description": "Enables double-tap skip/rewind controls in Reels. The controls can be disabled at runtime from the Proteus settings button.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Reels flirty comment picker",
+     "description": "Adds a quick-picker button in the Reels comment section with multiple flirty comment options tailored to the current reel.",
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Reels playback speed menu",
+     "description": "Adds Instagram's playback-speed menu to the Reels overflow menu. The speed can be changed at runtime from the Proteus settings button.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Remove build expired popup",
+     "description": "Removes the popup that appears after a while when the app version ages.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kuntal-devrat/Melo",
+   "url": "https://github.com/kuntal-devrat/Melo",
+   "stars": 32,
+   "updated": "2026-12-25",
+   "author": "kuntal-devrat",
+   "description": "Instagram Morphe patches combining Piko, HushGram, and community PRs cleanly",
+   "changelogUrl": "https://raw.githubusercontent.com/kuntal-devrat/Melo/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kuntal-devrat/Melo",
+   "patches": [
+    {
+     "name": "Add settings",
+     "description": "Adds settings to control preferences are patching",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "App lock",
+     "description": "Asks for your fingerprint, face or screen lock when opening Instagram and when returning to it.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Change app icon",
+     "description": "Adds an option in Piko settings to change the home screen icon.\nTo use your own image, select it when patching",
+     "default": true,
+     "options": [
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "The icon shown on the APK, in Android settings, and initially on your home screen.\nAutomatic uses your custom image if provided, or the original Instagram icon.\nOnly the home screen icon can be changed later in Piko settings",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "automatic",
+       "values": {
+        "Automatic": "automatic",
+        "Original": "original",
+        "Felipe": "felipe",
+        "Fire": "flame",
+        "Floral": "floral",
+        "Haruko": "haruko",
+        "Humberto": "humberto",
+        "K-pop": "kpop",
+        "Metal": "metal",
+        "Neon": "neon",
+        "Ricky": "ricky",
+        "Slime": "slime",
+        "Throwback": "throwback",
+        "Uzo": "uzo",
+        "Zipeng": "zipeng",
+        "Custom": "custom"
+       }
+      },
+      {
+       "key": "customIcon",
+       "title": "Custom icon",
+       "description": "Select a PNG, JPEG, or WebP image to add to the icon choices in Piko settings",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Change like animation",
+     "description": "Change the animation to one from existing Rings like animations",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Clone",
+     "description": "Changes the package name and the app name. This allows you to install the patched app alongside the original Instagram app.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "A new package name for the patched app.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "com.instagram.android.melo",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "A new app name (label). Entering \"Instagram\" will skip changing the app name.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Melo Instagram",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Copy comment",
+     "description": "Adds buttons to copy comments and their authors' usernames on posts and reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Custom color for Notes text & bubble",
+     "description": "Adds custom text and background bubble color pickers when creating Notes.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Custom emoji font",
+     "description": "Adds options to import or delete a custom emoji font.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Custom font",
+     "description": "Adds an option to replace the app font with a font file from the device storage.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Custom sharing domain",
+     "description": "Allows for using custom domains when sharing posts, reels and stories.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Customise story ring size",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Customise story timestamp",
+     "description": "Customise the timestamp that shows when the story was posted",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Customize navigation bar",
+     "description": "Choose and reorder bottom navigation tabs and the Saved shortcut",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable Play Store updates",
+     "description": "Prevents the patched app from being listed in Play Store updates by setting the version code to the maximum allowed. This also allows downgrading an existing app install to an older app version.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable Reels scrolling",
+     "description": "Disables the endless scrolling behavior in Instagram Reels, preventing swiping to the next Reel. Note: On a clean install, the 'Tip' animation may appear but will stop on its own after a few seconds.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable comments",
+     "description": "Disables comments and hides comment buttons on posts, reels and stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable disappearing messages swipe",
+     "description": "Prevents swiping up in a chat from enabling disappearing messages",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable discover people",
+     "description": "Hides suggested accounts",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable double tap like",
+     "description": "Disable double tap like on post, reel, comment and message",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable explore",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable highlights",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable screenshot detection",
+     "description": "Disables screenshots detection in DM",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable story flipping",
+     "description": "Disable automatic flipping/moving to next story",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable swipe to create",
+     "description": "Prevents opening the creation screen by swiping right on the home tab.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable swipe-up quick reactions",
+     "description": "Adds a setting to prevent swiping up on a story from opening quick reactions",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable typing status",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable video autoplay",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Don't reply on comment tap",
+     "description": "Prevents tapping a comment row from opening the reply bar and keyboard while keeping the Reply button working.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Download media",
+     "description": "Adds ability to download posts, reels, stories and highlights",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Download voice message",
+     "description": "Enables ability to download voice messages",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "External downloader",
+     "description": "Adds support to share post links directly to external downloader",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Filter stories",
+     "description": "Filter stories to hide based on different categories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Find the reel you came from",
+     "description": "Open a creator's profile from a reel, then their Reels tab (or posts grid for photo reels), and it scrolls to that reel and highlights it.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Fix story position",
+     "description": "Keeps story media above the reply bar when a story is opened outside the home feed.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Focus Lock",
+     "description": "Commitment mode for cutting down on Instagram. Pick what to block (Reels, Explore) and a duration; once locked those protections are forced on and cannot be switched off. Reels shared with you still open. Unlocking early requires a 24 hour cooling-off period, and resetting or importing settings is blocked while locked.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Friendship status indicator",
+     "description": "Adds a follows you back status label on the profile page and shows a detailed friendship status breakdown on click",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Glass navigation bar",
+     "description": "Turns the bottom tab bar into a floating iOS 26 style Liquid Glass pill with live blur, edge refraction, header blur, Reels frosted strip, and glass sheets. Enable in Melo settings > Appearance.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hidden chats",
+     "description": "Adds an option to the chat menu that moves the chat to a private inbox, opened from Piko settings.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide Meta AI",
+     "description": "Removes Meta AI across search bars, DMs, home top bar, reels menus, share sheet, profile, stories, feed, and restyle credits.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide Reels comment bar",
+     "description": "Hides the comment bar at the bottom of Reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide Reels follow button",
+     "description": "Removes the follow button from Reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide feed posts",
+     "description": "Hides posts from the home feed",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide group creation button on sharesheet",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide hidden requests",
+     "description": "Hides the hidden requests (spam) button in the message requests page",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide like buttons",
+     "description": "Hides like buttons on posts, reels and stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide notes tray",
+     "description": "Hides notes tray in DM section",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide reshare button",
+     "description": "Hides the reshare button on posts and reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide save buttons",
+     "description": "Hides save buttons on posts and reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide share button",
+     "description": "Hides the share button on posts, reels and stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide stories tray",
+     "description": "Hides stories tray from main feed.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide story follow button",
+     "description": "Hides the follow button at the top of stories.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide suggested content",
+     "description": "Hides suggested stories, reels, threads (Suggested posts will still be shown).",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Improve image viewing",
+     "description": "Fetches max resolution images from server.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Inbox lock",
+     "description": "Asks for your fingerprint, face or screen lock before the inbox is shown.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Keep a seek bar on Reels",
+     "description": "Keeps a seek bar visible under all Reels (including short reels and photo-with-music reels), adds a time label, and keeps button taps working cleanly.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Limit feed to following profiles",
+     "description": "Filters the home feed to display only content from profiles you follow.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Loop story",
+     "description": "Replay the current story when it ends",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Make ephemeral media permanent",
+     "description": "Changes unexpired view once, view twice media to permanent view.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Mark as read after reply",
+     "description": "Adds an option to mark chats as read after replying while viewing DMs anonymously.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Mark chat as read manually",
+     "description": "Adds option to mark a thread aka message as read manually",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "More options on post",
+     "description": "Adds an overflow menu button to get more options on post/reels, like copy description, copy username etc",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "More options on profile",
+     "description": "Adds a new button to handle user related data like copy handle, download profile picture etc",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "No menu on a long press",
+     "description": "Prevents holding a reel from opening Instagram's long-press menu while keeping 2x edge hold and the three-dot menu working.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Open links externally",
+     "description": "Changes links to always open in your external browser, instead of the in-app browser.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Pause Reels watch history",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Recommended flags",
+     "description": "Developer flags suggested by the community",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Remove empty bottom space",
+     "description": "Removes empty space below bottom navigation bar",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Resume Reels after scrolling",
+     "description": "Resumes videos from where you left off when you scroll back to them in Reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Rounded media corners in feed and story",
+     "description": "Rounds the corners of feed post media and stories, and optionally shows the next carousel page peeking in from the right edge. Turn the switches on in Melo settings > Story and > Posts.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Sanitize share links",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Save Instants",
+     "description": "Captures view-once Instants as you view them so you can re-view and download them later.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Save chat photos and videos",
+     "description": "Adds Save to the long-press menu on plain photos and videos sent in direct messages (view-once and replayable media stay excluded).",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Save deleted messages",
+     "description": "Captures incoming DMs locally as they arrive from the server and marks them when the sender deletes them.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Save media comment",
+     "description": "Adds a button to save media comments on posts and reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Send keyboard GIFs",
+     "description": "Sends GIFs picked in the keyboard's GIF picker as animated images in DMs",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Swipe through a chat's photos and posts",
+     "description": "Open a photo, video, or shared post from a chat and swipe up or down through the chat's other media in chat order. Starts off; enable in Melo Settings > Messages.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Swipe through a chat's reels",
+     "description": "Swiping up on a reel opened from a chat goes through other reels shared in that chat with working replies, can stop before suggested reels, skip your sent reels, point out messages sent after a reel, or block opening reels from chats. Starts off; enable in Melo Settings > Messages.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Theme",
+     "description": "On Android 12 and later, use Melo settings to customize Material You colors and toggle AMOLED",
+     "default": true,
+     "options": [
+      {
+       "key": "amoled",
+       "title": "AMOLED (Android 9–11)",
+       "description": "Use a pure black background instead of the fixed Material You theme",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Unlock developer options",
+     "description": "Unlocks developer option by long pressing home icon",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Upload instants from gallery",
+     "description": "Lets you share images and videos from your gallery as Instants.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View DMs anonymously",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View live anonymously",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View stories anonymously",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View story mentions",
+     "description": "Add option to view visible and hidden story mentions.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Rounded media corners in feed, story and reels",
+     "description": "Rounds the corners of feed post media, stories and reels, and optionally shows the next carousel page peeking in from the right edge. Turn the switches on in Meloneko settings > Story, > Posts and > Reels.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.instagram.android@459.1.0.56.68"
+     ]
+    },
+    {
+     "name": "Upload at full quality",
+     "description": "Raises video and photo upload quality caps for Stories, Instants, and optionally posts and reels (bitrate up to 50 Mbps, resolution up to 2160p, frame rate up to 120 fps, higher JPEG quality and size). All switches start off in Settings > Story and Settings > Instants.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.instagram.android@459.1.0.56.68"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Dan1elTheMan1el/Morphe-Patches",
+   "url": "https://github.com/Dan1elTheMan1el/Morphe-Patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "Dan1elTheMan1el",
+   "description": "Pokémon GO related and other patches for apps I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/Dan1elTheMan1el/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Dan1elTheMan1el/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Apple emojis everywhere",
+     "description": "Replaces Instagram's emoji with Apple-style emoji. The emoji font is downloaded once, after asking, the first time the app is opened.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@447.0.0.55.81",
+      "com.instagram.android@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kveld9/kveld-extra-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-extra-morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "kveld9",
+   "description": "Android patches for extra apps",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-extra-morphe-patches/raw/branch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-extra-morphe-patches",
+   "patches": [
+    {
+     "name": "AR Effects Slimmer",
+     "description": "Strips ARCore native binaries (libarcore_sdk_c.so, libarcore_sdk_jni.so) and AR effect/face tracking asset models. WARNING: Disables camera AR filters, 3D face effects, and body/face tracking.",
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Block Crash & Diagnostics",
+     "description": "Neutralizes crash reporting, process exit-reason diagnostics, crash-loop receivers, debug diagnostics, carrier preload trackers, and lead-ads entrypoints.",
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Block Telemetry & Trackers",
+     "description": "Neutralizes Facebook Analytics2, DataTransport, FDID/PhoneId providers, and strips AD_ID permissions.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide App Rating Prompt",
+     "description": "Hides the in-app rating dialog prompt.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Strip Unused Permissions",
+     "description": "Removes unnecessary and user-selected permissions from Instagram.",
+     "default": true,
+     "options": [
+      {
+       "key": "stripCaptureDetection",
+       "title": "Strip Screen Capture Detection",
+       "description": "Removes screenshot and screen-recording detection permissions.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripOemSignals",
+       "title": "Strip OEM Launcher & Attribution Signals",
+       "description": "Removes third-party OEM launcher badge, smart-capture, and lock-screen affordance permissions.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripLocation",
+       "title": "Strip Location Access",
+       "description": "Removes precise location access permission.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripContacts",
+       "title": "Strip Contacts & Profile Access",
+       "description": "Removes permissions used to read your device contacts and local user profile.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripPhoneState",
+       "title": "Strip Phone State & Call Logs",
+       "description": "Removes carrier, phone number, and legacy call-log verification permissions.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "stripCamera",
+       "title": "Strip Camera",
+       "description": "WARNING: Removes camera access. Breaks taking photos or videos, Stories and Reels camera capture, video calls, and QR code scanning.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripMicrophone",
+       "title": "Strip Microphone",
+       "description": "WARNING: Removes microphone access. Breaks voice messages, audio recording in Stories and Reels, and voice or video calls.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripMediaAccess",
+       "title": "Strip Media & Storage Access",
+       "description": "WARNING: Removes storage and media library permissions. Breaks picking photos or videos from your gallery, saving media, and reading photo locations.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripNotifications",
+       "title": "Strip Notifications",
+       "description": "WARNING: Removes notification permission. Breaks push notifications, direct message alerts, and incoming call alerts on Android 13 and newer.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripAccounts",
+       "title": "Strip Accounts & Credentials",
+       "description": "WARNING: Removes system account and credential permissions. May break Google account discovery, saved passkey prompts, and system sign-in integration.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripNearbyDevices",
+       "title": "Strip Nearby Devices, Bluetooth & NFC",
+       "description": "WARNING: Removes Bluetooth, local Wi-Fi, local network, and NFC permissions. Breaks Bluetooth headset audio in calls, smart-glasses pairing, and NFC security key verification.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripCalendar",
+       "title": "Strip Calendar Write",
+       "description": "WARNING: Removes calendar write access. Breaks adding event or scheduled live reminders to your calendar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripBiometric",
+       "title": "Strip Biometric Authentication",
+       "description": "WARNING: Removes fingerprint and biometric permissions. Breaks biometric lock, payment confirmation, and encrypted backup unlock prompts.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripCallsAndScreenSharing",
+       "title": "Strip Calls & Screen Sharing",
+       "description": "WARNING: Removes direct calling, full-screen call alert, and screen-sharing permissions. Breaks direct calls from business profiles, full-screen call rings, and sharing your screen.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripBilling",
+       "title": "Strip Play Billing",
+       "description": "WARNING: Removes Google Play Billing permission. Breaks in-app purchases, creator subscriptions, and verified badges.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dawidd612/dudeks-morphe-patches",
+   "url": "https://github.com/dawidd612/dudeks-morphe-patches",
+   "stars": 6,
+   "updated": "2026-11-06",
+   "author": "dawidd612",
+   "description": "App patches by Dudek, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/dawidd612/dudeks-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dawidd612/dudeks-morphe-patches",
+   "patches": [
+    {
+     "name": "Keep DM scroll position",
+     "description": "Prevents Instagram Direct from jumping to the newest message after replying to an older message. Requires Piko Add settings in the same patching run.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@447.0.0.55.81 (experimental)",
+      "com.instagram.android@439.0.0.37.89 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "iAmGodKiller/M3-Redesign",
+   "url": "https://github.com/iAmGodKiller/M3-Redesign",
+   "stars": 6,
+   "updated": "2026-12-19",
+   "author": "iAmGodKiller",
+   "description": "M3-Redesign",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=iAmGodKiller/M3-Redesign",
+   "patches": [
+    {
+     "name": "Move Reels handle to top",
+     "description": "Moves the Reels creator @handle together with its same-row Follow / Subscribe button from the bottom of each Reel to the top of the screen while keeping avatar taps, handle taps, and Follow actions working natively.",
+     "options": [
+      {
+       "key": "reelsHandleOnTop",
+       "title": "Enabled by default",
+       "description": "Whether moving the Reels @handle and Follow button to the top starts enabled by default. Can also be toggled live inside HushGram Settings > Tab bar.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "true",
+       "values": {
+        "Enabled": "true",
+        "Disabled": "false"
+       }
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Replace profile photo with icon",
+     "description": "Replaces your profile photo and circular border ring on Instagram's bottom tab bar with a crisp vector person silhouette (outlined when unselected, filled when selected) matching sibling tab icon sizes and GlassTabBar / AccentTheme colors.",
+     "options": [
+      {
+       "key": "swapProfilePhotoIcon",
+       "title": "Enabled by default",
+       "description": "Whether the vector profile icon replaces your profile photo by default. Can also be toggled live inside HushGram Settings > Tab bar.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "true",
+       "values": {
+        "Enabled": "true",
+        "Disabled": "false"
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "FoxxoOwO/foxxo-patches",
+   "url": "https://github.com/FoxxoOwO/foxxo-patches",
+   "stars": 4,
+   "updated": "2026-12-23",
+   "author": "FoxxoOwO",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/FoxxoOwO/foxxo-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=FoxxoOwO/foxxo-patches",
+   "patches": [
+    {
+     "name": "Chat only",
+     "description": "Turns Instagram into a chat-only messenger: opens Direct instead of the feed and removes the home feed, Reels, Explore, ads and suggestions, while the Stories tray stays visible. Long-press any bottom tab (or the Direct title) to open the Feurstagram settings.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Clone",
+     "description": "Renames the package and app label so the patched build installs alongside a stock Instagram instead of replacing it.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "A new package name for the patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.instagram.android.feurstagram",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "A new app name (label). Entering \"Instagram\" skips changing the label.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Feurstagram",
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Debug bridge",
+     "description": "Development only: exposes the Feurstagram settings over ADB broadcasts so they can be driven from a shell instead of the on-screen panel.",
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "K1at3s/vetra-instagram-patches",
+   "url": "https://github.com/K1at3s/vetra-instagram-patches",
+   "stars": 4,
+   "updated": "2026-12-20",
+   "author": "K1at3s",
+   "description": "Vetra — Instagram Morphe patches built on Melo with iOS 26 Liquid Glass, DM header glass, Reels comfort gestures, embed viewer presets, and full Turkish support",
+   "changelogUrl": "https://raw.githubusercontent.com/K1at3s/vetra-instagram-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=K1at3s/vetra-instagram-patches",
+   "patches": [
+    {
+     "name": "Add settings",
+     "description": "Adds settings to control preferences are patching",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "App lock",
+     "description": "Asks for your fingerprint, face or screen lock when opening Instagram and when returning to it.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Change app icon",
+     "description": "Adds an option in Piko settings to change the home screen icon.\nTo use your own image, select it when patching",
+     "default": true,
+     "options": [
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "The icon shown on the APK, in Android settings, and initially on your home screen.\nAutomatic uses your custom image if provided, or the original Instagram icon.\nOnly the home screen icon can be changed later in Piko settings",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "automatic",
+       "values": {
+        "Automatic": "automatic",
+        "Original": "original",
+        "Felipe": "felipe",
+        "Fire": "flame",
+        "Floral": "floral",
+        "Haruko": "haruko",
+        "Humberto": "humberto",
+        "K-pop": "kpop",
+        "Metal": "metal",
+        "Neon": "neon",
+        "Ricky": "ricky",
+        "Slime": "slime",
+        "Throwback": "throwback",
+        "Uzo": "uzo",
+        "Zipeng": "zipeng",
+        "Custom": "custom"
+       }
+      },
+      {
+       "key": "customIcon",
+       "title": "Custom icon",
+       "description": "Select a PNG, JPEG, or WebP image to add to the icon choices in Piko settings",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Change like animation",
+     "description": "Change the animation to one from existing Rings like animations",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Clone",
+     "description": "Changes the package name and the app name. This allows you to install the patched app alongside the original Instagram app.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "A new package name for the patched app.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "com.instagram.android.vetra",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "A new app name (label). Entering \"Instagram\" will skip changing the app name.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Vetra Instagram",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Copy comment",
+     "description": "Adds buttons to copy comments and their authors' usernames on posts and reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Custom color for Notes text & bubble",
+     "description": "Adds custom text and background bubble color pickers when creating Notes.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Custom emoji font",
+     "description": "Adds options to import or delete a custom emoji font.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Custom font",
+     "description": "Adds an option to replace the app font with a font file from the device storage.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Custom sharing domain",
+     "description": "Allows for using custom domains when sharing posts, reels and stories.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Customise story ring size",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Customise story timestamp",
+     "description": "Customise the timestamp that shows when the story was posted",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Customize navigation bar",
+     "description": "Choose which tabs appear in the bottom navigation bar and reorder them",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable Play Store updates",
+     "description": "Prevents the patched app from being listed in Play Store updates by setting the version code to the maximum allowed. This also allows downgrading an existing app install to an older app version.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable Reels scrolling",
+     "description": "Disables the endless scrolling behavior in Instagram Reels, preventing swiping to the next Reel. Note: On a clean install, the 'Tip' animation may appear but will stop on its own after a few seconds.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable comments",
+     "description": "Disables comments and hides comment buttons on posts, reels and stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable disappearing messages swipe",
+     "description": "Prevents swiping up in a chat from enabling disappearing messages",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable discover people",
+     "description": "Hides suggested accounts",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable double tap like",
+     "description": "Disable double tap like on post, reel, comment and message",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable explore",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable highlights",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable screenshot detection",
+     "description": "Disables screenshots detection in DM",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable story flipping",
+     "description": "Disable automatic flipping/moving to next story",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable swipe to create",
+     "description": "Prevents opening the creation screen by swiping right on the home tab.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable swipe-up quick reactions",
+     "description": "Adds a setting to prevent swiping up on a story from opening quick reactions",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable typing status",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Disable video autoplay",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Don't reply on comment tap",
+     "description": "Prevents tapping a comment row from opening the reply bar and keyboard while keeping the Reply button working.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Download media",
+     "description": "Adds ability to download posts, reels, stories and highlights",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Download voice message",
+     "description": "Enables ability to download voice messages",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "External downloader",
+     "description": "Adds support to share post links directly to external downloader",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Filter stories",
+     "description": "Filter stories to hide based on different categories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Find the reel you came from",
+     "description": "Open a creator's profile from a reel, then their Reels tab (or posts grid for photo reels), and it scrolls to that reel and highlights it.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Fix story position",
+     "description": "Keeps story media above the reply bar when a story is opened outside the home feed.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Focus Lock",
+     "description": "Commitment mode for cutting down on Instagram. Pick what to block (Reels, Explore) and a duration; once locked those protections are forced on and cannot be switched off. Reels shared with you still open. Unlocking early requires a 24 hour cooling-off period, and resetting or importing settings is blocked while locked.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Friendship status indicator",
+     "description": "Adds a follows you back status label on the profile page and shows a detailed friendship status breakdown on click",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Glass navigation bar",
+     "description": "Turns the bottom tab bar into a floating iOS 26 style Liquid Glass pill with live blur, edge refraction, header blur, Reels frosted strip, and glass sheets. Enable in Melo settings > Appearance.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hidden chats",
+     "description": "Adds an option to the chat menu that moves the chat to a private inbox, opened from Piko settings.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide Meta AI",
+     "description": "Removes Meta AI across search bars, DMs, home top bar, reels menus, share sheet, profile, stories, feed, and restyle credits.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide Reels comment bar",
+     "description": "Hides the comment bar at the bottom of Reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide Reels follow button",
+     "description": "Removes the follow button from Reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide feed posts",
+     "description": "Hides posts from the home feed",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide group creation button on sharesheet",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide hidden requests",
+     "description": "Hides the hidden requests (spam) button in the message requests page",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide like buttons",
+     "description": "Hides like buttons on posts, reels and stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide notes tray",
+     "description": "Hides notes tray in DM section",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide reshare button",
+     "description": "Hides the reshare button on posts and reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide save buttons",
+     "description": "Hides save buttons on posts and reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide share button",
+     "description": "Hides the share button on posts, reels and stories",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide stories tray",
+     "description": "Hides stories tray from main feed.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide story follow button",
+     "description": "Hides the follow button at the top of stories.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide suggested content",
+     "description": "Hides suggested stories, reels, threads (Suggested posts will still be shown).",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Improve image viewing",
+     "description": "Fetches max resolution images from server.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Inbox lock",
+     "description": "Asks for your fingerprint, face or screen lock before the inbox is shown.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Keep a seek bar on Reels",
+     "description": "Keeps a seek bar visible under all Reels (including short reels and photo-with-music reels), adds a time label, and keeps button taps working cleanly.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Limit feed to following profiles",
+     "description": "Filters the home feed to display only content from profiles you follow.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Loop story",
+     "description": "Replay the current story when it ends",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Make ephemeral media permanent",
+     "description": "Changes unexpired view once, view twice media to permanent view.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Mark as read after reply",
+     "description": "Adds an option to mark chats as read after replying while viewing DMs anonymously.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Mark chat as read manually",
+     "description": "Adds option to mark a thread aka message as read manually",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "More options on post",
+     "description": "Adds an overflow menu button to get more options on post/reels, like copy description, copy username etc",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "More options on profile",
+     "description": "Adds a new button to handle user related data like copy handle, download profile picture etc",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Open links externally",
+     "description": "Changes links to always open in your external browser, instead of the in-app browser.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Pause Reels watch history",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Recommended flags",
+     "description": "Developer flags suggested by the community",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Reels comfort",
+     "description": "Adds edge brightness/volume gestures, long-press clean view and auto-scroll to Reels. Enable in Melo settings > Reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Remove empty bottom space",
+     "description": "Removes empty space below bottom navigation bar",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Resume Reels after scrolling",
+     "description": "Resumes videos from where you left off when you scroll back to them in Reels",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Rounded media corners in feed and story",
+     "description": "Rounds the corners of feed post media and stories, and optionally shows the next carousel page peeking in from the right edge. Turn the switches on in Melo settings > Story and > Posts.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Sanitize share links",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Save Instants",
+     "description": "Captures view-once Instants as you view them so you can re-view and download them later.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Save chat photos and videos",
+     "description": "Adds Save to the long-press menu on plain photos and videos sent in direct messages (view-once and replayable media stay excluded).",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Save deleted messages",
+     "description": "Captures incoming DMs locally as they arrive from the server and marks them when the sender deletes them.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Save media comment",
+     "description": "Adds a button to save media comments on posts and reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Send keyboard GIFs",
+     "description": "Sends GIFs picked in the keyboard's GIF picker as animated images in DMs",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Swipe through a chat's photos and posts",
+     "description": "Open a photo, video, or shared post from a chat and swipe up or down through the chat's other media in chat order. Starts off; enable in Melo Settings > Messages.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Swipe through a chat's reels",
+     "description": "Swiping up on a reel opened from a chat goes through other reels shared in that chat with working replies, can stop before suggested reels, skip your sent reels, point out messages sent after a reel, or block opening reels from chats. Starts off; enable in Melo Settings > Messages.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Theme",
+     "description": "Adds Material You and AMOLED controls to Piko settings on Android 12 and later. On Android 8–11, it applies a fixed Material You-style theme or an optional AMOLED theme.",
+     "default": true,
+     "options": [
+      {
+       "key": "amoled",
+       "title": "Pure-black AMOLED theme for Android 8–11",
+       "description": "Use a fixed pure-black AMOLED theme instead of the fixed Material You-style theme on Android 8–11. On Android 12 and later, use the AMOLED control in Piko settings.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Unlock developer options",
+     "description": "Unlocks developer option by long pressing home icon",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View DMs anonymously",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View live anonymously",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View stories anonymously",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "View story mentions",
+     "description": "Add option to view visible and hidden story mentions.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "brandonp2412/instagram-patches",
+   "url": "https://github.com/brandonp2412/instagram-patches",
+   "stars": 3,
+   "updated": "2026-11-30",
+   "author": "brandonp2412",
+   "description": "Morphe patches for Instagram: hide notification prompts and follow recommendations",
+   "changelogUrl": "https://raw.githubusercontent.com/brandonp2412/instagram-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=brandonp2412/instagram-patches",
+   "patches": [
+    {
+     "name": "Hide follow recommendations",
+     "description": "Hide suggested accounts to follow without hiding normal posts or sharing. Requires FeurStagram 456.0.0.53.78.",
+     "versions": [
+      "com.instagram.android@456.0.0.53.78"
+     ]
+    },
+    {
+     "name": "Hide notification prompts",
+     "description": "Hide Instagram's notification opt-in nags without disabling notifications.",
+     "versions": [
+      "com.instagram.android@454.0.0.13.77",
+      "com.instagram.android@456.0.0.53.78",
+      "com.instagram.android@457.0.0.55.73"
+     ]
+    },
+    {
+     "name": "Hide reel author comments",
+     "description": "Hide comments written by the author of a Reel on their own Reel.",
+     "versions": [
+      "com.instagram.android@456.0.0.53.78",
+      "com.instagram.android@457.0.0.55.73"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "giaaaacomo/nifty-patches-selection",
+   "url": "https://github.com/giaaaacomo/nifty-patches-selection",
+   "stars": 3,
+   "updated": "2026-10-08",
+   "author": "giaaaacomo",
+   "description": "robocrafted with love",
+   "changelogUrl": "https://raw.githubusercontent.com/giaaaacomo/nifty-patches-selection/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=giaaaacomo/nifty-patches-selection",
+   "patches": [
+    {
+     "name": "Force notification grouping",
+     "description": "Forces Instagram notifications into one group, or into separate groups by notification category.",
+     "options": [
+      {
+       "key": "groupingMode",
+       "title": "Grouping mode",
+       "description": "Choose whether every Instagram notification uses one notification group or separate groups by category.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "all",
+       "values": {
+        "all": "All notifications",
+        "category": "By category"
+       }
+      },
+      {
+       "key": "debugLogging",
+       "title": "Debug logging",
+       "description": "Print notification grouping decisions to logcat.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "strictAllGrouping",
+       "title": "Strict all-notifications grouping",
+       "description": "When grouping all notifications together, remove sort keys and conversation hints that can make Android or One UI split Instagram notifications anyway.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@426.0.0.37.68"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hemk651/meta-patches",
+   "url": "https://github.com/hemk651/meta-patches",
+   "stars": 2,
+   "updated": "2026-12-25",
+   "author": "hemk651",
+   "description": "Meta Patches is a community-driven project providing custom patches and modifications for Meta apps, including Instagram, Threads, Edits, and Instant. Explore new features, useful enhancements, and ongoing developments. ",
+   "changelogUrl": "https://raw.githubusercontent.com/hemk651/meta-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hemk651/meta-patches",
+   "patches": [
+    {
+     "name": "AMOLED theme",
+     "description": "Forces Instagram dark theme surfaces to pure black (AMOLED).",
+     "default": true,
+     "versions": [
+      "com.instagram.android@461.0.0.0.65"
+     ]
+    },
+    {
+     "name": "Add Mods menu",
+     "description": "Adds the Mods menu (fork of the Instafel menu): long press the home feed to open the quick menu, incl. developer options.",
+     "versions": [
+      "com.instagram.android@461.0.0.0.65"
+     ]
+    },
+    {
+     "name": "Change channel name",
+     "description": "Replaces the release channel name (NONE, ALPHA, BETA, PROD) shown in the developer options UI.",
+     "options": [
+      {
+       "key": "channelName",
+       "title": "Channel name",
+       "description": "The name shown in place of the release channel.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Mods",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@461.0.0.0.65"
+     ]
+    },
+    {
+     "name": "Clone package",
+     "description": "Install Instagram beside the original app (clone) or replace it. Choose the package name, the app name and optionally a custom launcher icon.",
+     "options": [
+      {
+       "key": "installBesideOriginal",
+       "title": "Install beside original (clone)",
+       "description": "Enabled: rename the package so the patched app installs alongside Instagram. Disabled: keep com.instagram.android and replace the installed app.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "A new package name for the cloned app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.metapaches.insta",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "A new app name (label). Entering \"Instagram\" will skip changing the app name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "insta by meta",
+       "values": null
+      },
+      {
+       "key": "customIcon",
+       "title": "Custom launcher icon",
+       "description": "Optional image (PNG/JPG) used as the launcher icon of the cloned app. Leave empty to keep the original Instagram icon. Morphe's file picker lets you choose an image from your device gallery.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@461.0.0.0.65"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ads in Instagram by stopping the ad pod flow.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@461.0.0.0.65"
+     ]
+    },
+    {
+     "name": "Remove snooze warning",
+     "description": "Removes the \"build expired\" snooze warning dialog that alpha builds show.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@461.0.0.0.65"
+     ]
+    },
+    {
+     "name": "Save Instants to gallery",
+     "description": "Adds a \"Save to gallery\" option to the Instants menu, so you can keep the photo or video you are viewing. Hooks are discovered at patch time, so this works across builds.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@461.0.0.0.65"
+     ]
+    },
+    {
+     "name": "Unlock developer options",
+     "description": "Unlocks the developer options: writes the MobileConfig overrides file that reveals Developer options in the settings together with a dedicated Employee options entry, and forces the employee options gate to true (shake-gesture entry). The overrides file becomes active after an app restart.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@461.0.0.0.65"
+     ]
+    },
+    {
+     "name": "Upload instants from gallary",
+     "description": "Adds a gallery button to the Instants camera to post photos and videos from your device's gallery.",
+     "versions": [
+      "com.instagram.android@461.0.0.0.65"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Sayan201/jellyfinsta-morphe",
+   "url": "https://github.com/Sayan201/jellyfinsta-morphe",
+   "stars": 2,
+   "updated": "2026-12-25",
+   "author": "Sayan201",
+   "description": "morphe patches for instagram",
+   "changelogUrl": "https://raw.githubusercontent.com/Sayan201/jellyfinsta-morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Sayan201/jellyfinsta-morphe",
+   "patches": [
+    {
+     "name": "Bypass signature check",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Clone",
+     "description": "Changes the package name and the app name. This allows you to install the patched app alongside the original Instagram app.\nCaution: Do not select the official Morphe's \"Change package name\" universal patch.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "A new package name for the patched app.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "com.instagram.android.jellyfinsta",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "A new app name (label). Entering \"Instagram\" will skip changing the app name.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Jellyfinsta",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Force video seekbar",
+     "description": "Forces every Reel and video (including short clips and saved-audio Reels) to display an interactive seekbar",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide Instants",
+     "description": "Hides Instants from DMs page.",
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide Threads profile button",
+     "description": "Hides the Threads button from the profile page action bar (top right of the profile page).",
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Liquid glass navigation dock",
+     "description": "Replaces Instagram's bottom navigation bar across all tabs with translucent liquid glass and an animated selection droplet",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Preview chats",
+     "description": "Long press a chat in your messages and tap Preview to read its newest messages without opening it or sending Seen, with configurable quick reply, mark as read, timestamps, and menu placement.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    },
+    {
+     "name": "Reset refresh pull",
+     "description": "Prevents accidental refreshes on Home (off by default, Liquid Glass undo droplet above dock with 1-10s timer) and Reels (Liquid Glass confirm menu above dock)",
+     "default": true,
+     "versions": [
+      "com.instagram.android@458.0.0.58.163"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "warleysr/instagram-patches",
+   "url": "https://github.com/warleysr/instagram-patches",
+   "stars": 2,
+   "updated": "2026-11-02",
+   "author": "warleysr",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=warleysr/instagram-patches",
+   "patches": [
+    {
+     "name": "Carousel auto scroll",
+     "description": "Adds a post menu button to turn on scrolling carousels to the next item when a video ends. Images in between are shown for 5 seconds.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89",
+      "com.instagram.android@447.0.0.55.81",
+      "com.instagram.android@452.1.0.53.64"
+     ]
+    },
+    {
+     "name": "Keep screen on while playing video",
+     "description": "Keeps the screen on while a video is playing in the feed, stories and other places, like in Reels.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@439.0.0.37.89",
+      "com.instagram.android@447.0.0.55.81",
+      "com.instagram.android@452.1.0.53.64"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "xboyrex/rex-ig-lite",
+   "url": "https://github.com/xboyrex/rex-ig-lite",
+   "stars": 2,
+   "updated": "2026-11-18",
+   "author": "xboyrex",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=xboyrex/rex-ig-lite",
+   "patches": [
+    {
+     "name": "AMOLED Blur UI & Navigation",
+     "description": "Enables AMOLED rounded post corners, custom navigation bar, and real-time Gaussian blur dialogs.",
+     "default": true,
+     "category": "UI & Theme",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Add settings",
+     "description": "Adds settings to control preferences are patching",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Ask before a call",
+     "description": "Asks for confirmation before starting an audio or video call in Direct Messages.",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Ask before a follow",
+     "description": "Asks for confirmation before following or requesting to follow an account.",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Ask before a like",
+     "description": "Asks for confirmation before liking or unliking a post, reel, or comment.",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Change like animation",
+     "description": "Change the animation to one from existing Rings like animations",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Clone",
+     "description": "Changes the package name to com.xboyrex.instarex and the app label/icon to InstaRex. Allows installing the patched InstaRex Clone alongside the original Instagram app without authority or Google Play Store conflicts.",
+     "default": true,
+     "category": "UI & Theme",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name for the patched app (use com.xboyrex.instarex for Clone or com.instagram.android for UnClone).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.xboyrex.instarex",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Display name (label) shown in the Android launcher and recent apps.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "InstaRex",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Copy comment",
+     "description": "Adds buttons to copy comments and their authors' usernames on posts and reels.",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Custom font",
+     "description": "Adds an option to replace the app font with a font file from the device storage.",
+     "default": true,
+     "category": "UI & Theme",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Custom sharing domain",
+     "description": "Allows for using custom domains when sharing posts, reels and stories.",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Customise story ring size",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Customise story timestamp",
+     "description": "Customise the timestamp that shows when the story was posted",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Customize navigation bar",
+     "description": "Choose which tabs appear in the bottom navigation bar and reorder them",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable Play Store updates",
+     "description": "Disables Play Store updates by setting the version code to the maximum allowed. This patch may cause unexpected issues with some apps and does not work if the app is installed by root mounting",
+     "default": true,
+     "category": "Shared",
+     "versions": [
+      "com.twitter.android@12.19.1-release.0",
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable Reels scrolling",
+     "description": "Disables the endless scrolling behavior in Instagram Reels, preventing swiping to the next Reel. Note: On a clean install, the 'Tip' animation may appear but will stop on its own after a few seconds.",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "default": true,
+     "category": "Distraction-Free & Ads",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable comments",
+     "description": "Disables comments and hides comment buttons on posts, reels and stories",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable disappearing messages swipe",
+     "description": "Prevents swiping up in a chat from enabling disappearing messages",
+     "default": true,
+     "category": "Direct Messages & Notes",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable discover people",
+     "description": "Hides suggested accounts",
+     "default": true,
+     "category": "Distraction-Free & Ads",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable double tap like",
+     "description": "Disable double tap like on post, reel, comment and message",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable explore",
+     "default": true,
+     "category": "Distraction-Free & Ads",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable highlights",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable screenshot detection",
+     "description": "Disables screenshots detection in DM",
+     "default": true,
+     "category": "Privacy & Ghost Mode",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable stories",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable story flipping",
+     "description": "Disable automatic flipping/moving to next story",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable swipe to create",
+     "description": "Prevents opening the creation screen by swiping right on the home tab.",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable typing status",
+     "default": true,
+     "category": "Privacy & Ghost Mode",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Disable video autoplay",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Download media",
+     "description": "Adds ability to download posts, reels, stories and highlights",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Download voice message",
+     "description": "Enables ability to download voice messages",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "External downloader",
+     "description": "Adds support to share post links directly to external downloader",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Filter stories",
+     "description": "Filter stories to hide based on different categories",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Focus Lock",
+     "description": "Commitment mode for cutting down on Instagram. Pick what to block (Reels, Explore) and a duration; once locked those protections are forced on and cannot be switched off. Reels shared with you still open. Unlocking early requires a 24 hour cooling-off period, and resetting or importing settings is blocked while locked.",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Force SDR display",
+     "description": "Reroutes Instagram's window colour-mode changes so the app can be pinned to SDR, keeping the dark UI's blacks deep instead of the washed-out look HDR forces.",
+     "default": true,
+     "category": "Distraction-Free & Ads",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Friendship status indicator",
+     "description": "Adds a follows you back status label on the profile page and shows a detailed friendship status breakdown on click",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hidden Home in Back history",
+     "description": "Leaves the app on Back from the first tab shown when the Home icon is hidden, instead of walking back onto the hidden feed.",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hidden chats",
+     "description": "Adds an option to the chat menu that moves the chat to a private inbox, opened by tapping the messages button several times.",
+     "default": true,
+     "category": "Direct Messages & Notes",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide Meta AI",
+     "description": "Removes Meta AI and Muse from the share sheet, quick-promotion cards and the \"About this reel\" summary with its Ask Meta AI box; its feed units (Vibes, Meta AI chats, Imagine) are dropped by the feed item filter. Gated on the Meta AI and Muse toggle.",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide Reels follow button",
+     "description": "Removes the follow button from Reels.",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide feed posts",
+     "description": "Hides posts from the home feed",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide group creation button on sharesheet",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide hidden requests",
+     "description": "Hides the hidden requests (spam) button in the message requests page",
+     "default": true,
+     "category": "Direct Messages & Notes",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide like buttons",
+     "description": "Hides like buttons on posts, reels and stories",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide notes tray",
+     "description": "Hides notes tray in DM section",
+     "default": true,
+     "category": "Direct Messages & Notes",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide reels and stories ad pods",
+     "description": "Stops Instagram's ad injection engine from inserting ad pods into Reels, Stories, and Explore.",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide reshare button",
+     "description": "Hides the reshare button from both posts and reels.",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide save buttons",
+     "description": "Hides save buttons on posts and reels",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide share button",
+     "description": "Hides the share button on posts, reels and stories",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide stories tray",
+     "description": "Hides stories tray from main feed.",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide story follow button",
+     "description": "Hides the follow button at the top of stories.",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Hide suggested content",
+     "description": "Hides suggested stories, reels, threads (Suggested posts will still be shown).",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Improve image viewing",
+     "description": "Fetches max resolution images from server.",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Inbox lock",
+     "description": "Asks for your fingerprint, face or screen lock before the inbox is shown.",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Install-packages permission",
+     "description": "Declares REQUEST_INSTALL_PACKAGES so the update dialog can download and install a new release directly instead of opening the browser.",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Limit feed to following profiles",
+     "description": "Filters the home feed to display only content from profiles you follow.",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Long press to zoom",
+     "description": "Allows pressing and holding a feed photo or video to zoom or open xboyrex options.",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Loop story",
+     "description": "Replay the current story when it ends",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Make ephemeral media permanent",
+     "description": "Changes unexpired view once, view twice media to permanent view.",
+     "default": true,
+     "category": "Privacy & Ghost Mode",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Mark as read after reply",
+     "description": "Adds an option to mark chats as read after replying while viewing DMs anonymously.",
+     "default": true,
+     "category": "Privacy & Ghost Mode",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Mark chat as read manually",
+     "description": "Adds option to mark a thread aka message as read manually",
+     "default": true,
+     "category": "Distraction-Free & Ads",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "More options on post",
+     "description": "Adds an overflow menu button to get more options on post/reels, like copy description, copy username etc",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "More options on profile",
+     "description": "Adds a new button to handle user related data like copy handle, download profile picture etc",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Open links externally",
+     "description": "Changes links to always open in your external browser, instead of the in-app browser.",
+     "default": true,
+     "category": "Distraction-Free & Ads",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Pinch to zoom on Reels",
+     "description": "Allows two-finger pinch-to-zoom on playing Reels.",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Popup hiding",
+     "description": "Drops Instagram's popups (\"Couldn't refresh feed\"), which a blocked surface raises on every failed request. Gated on the Instagram popups toggle.",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Preserve post caption",
+     "description": "Saves caption edits directly to the current post draft before opening music or story options.",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Private screen dimmer & notification filter",
+     "description": "Adds runtime privacy screen dimmer overlay with adjustable opacity and keyword/type notification filtering.",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Recommended flags",
+     "description": "Developer flags suggested by the community",
+     "default": true,
+     "category": "Distraction-Free & Ads",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Remove empty bottom space",
+     "description": "Removes empty space below bottom navigation bar",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Restart relay",
+     "description": "Declares the one-shot activity xboyrex runs in its own process to bring Instagram back after the cache-clear restart.",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Restore trust on re-signed builds",
+     "description": "Lets Instagram's own checks of who signed the app pass on a patched build, so login and local trust checks keep working.",
+     "default": true,
+     "category": "UI & Theme",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Resume Reels after scrolling",
+     "description": "Resumes videos from where you left off when you scroll back to them in Reels",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Sanitize share links",
+     "default": true,
+     "category": "Developer & System",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Save Instants",
+     "description": "Captures view-once Instants as you view them so you can re-view and download them later.",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Save deleted messages",
+     "description": "Captures incoming DMs locally as they arrive from the server and marks them when the sender deletes them.",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Save media comment",
+     "description": "Adds a button to save media comments on posts and reels.",
+     "default": true,
+     "category": "Downloads & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Signature check bypass",
+     "description": "Forces Instagram's signing-certificate trust checks to always pass, so a re-signed APK is treated as an official Meta build and deep links route to their content instead of falling back to the home feed.",
+     "default": true,
+     "category": "Feed & Reels",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Start videos, reels and stories with sound",
+     "description": "Adds runtime controls to start feed videos, reels, and stories with audio enabled.",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Story like history",
+     "description": "Keeps a local history of the stories you liked in the last 24 hours and shows it in a native grid, opened from the story menu or xboyrex settings.",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Story mention indicator",
+     "description": "Shows an interactive '@N mentions' pill in the story header when the story mentions someone, with 5 customizable pill styles and 3 popup styles.",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Theme",
+     "description": "Adds Material You and AMOLED controls to xboyrex Settings on Android 12 and later. On Android 8–11, it applies a fixed Material You-style theme or an optional AMOLED theme.",
+     "default": true,
+     "category": "UI & Theme",
+     "options": [
+      {
+       "key": "amoled",
+       "title": "Pure-black AMOLED theme for Android 8–11",
+       "description": "Use a fixed pure-black AMOLED theme instead of the fixed Material You-style theme on Android 8–11. On Android 12 and later, use the AMOLED control in xboyrex Settings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "Unlock developer options",
+     "description": "Unlocks developer option by long pressing home icon",
+     "default": true,
+     "category": "UI & Theme",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "View DMs anonymously",
+     "default": true,
+     "category": "Privacy & Ghost Mode",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "View Instants anonymously",
+     "description": "Stops Instagram from marking Instants (QuickSnaps) you watch as seen.",
+     "default": true,
+     "category": "Privacy & Ghost Mode",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "View live anonymously",
+     "default": true,
+     "category": "Privacy & Ghost Mode",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "View stories anonymously",
+     "default": true,
+     "category": "Privacy & Ghost Mode",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    },
+    {
+     "name": "View story mentions",
+     "description": "Add option to view visible and hidden story mentions.",
+     "default": true,
+     "category": "Stories & Media",
+     "versions": [
+      "com.instagram.android@453.0.0.57.79",
+      "com.instagram.android@452.1.0.53.64",
+      "com.instagram.android@454.0.0.54.77",
+      "com.instagram.android@455.0.0.51.72",
+      "com.instagram.android@444.0.0.47.66",
+      "com.instagram.android@439.0.0.37.89"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "prophet1218/iris-patches",
+   "url": "https://github.com/prophet1218/iris-patches",
+   "stars": 1,
+   "updated": "2026-12-15",
+   "author": "prophet1218",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/prophet1218/iris-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=prophet1218/iris-patches",
+   "patches": [
+    {
+     "name": "Glass over videos",
+     "description": "Plays videos on a TextureView instead of a SurfaceView, so the liquid glass bars refract videos too instead of looking solid over them. HDR videos play at normal brightness.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@457.0.0.55.73",
+      "com.instagram.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Liquid glass tab bar",
+     "description": "Replaces the bottom tab bar with the floating liquid glass bar of the Iris app (refraction, colour-adapting edge light, spring capsule, magnifying drop on press) that collapses while scrolling, and gives Home a fixed full-width glass header and status bar. Profile, search and messages stay as Instagram made them.",
+     "default": true,
+     "versions": [
+      "com.instagram.android@459.0.0.47.68",
+      "com.instagram.android@457.0.0.55.73",
+      "com.instagram.android@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "zax4r0/zax-morphe-patches",
+   "url": "https://github.com/zax4r0/zax-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-10",
+   "author": "zax4r0",
+   "description": "Custom Morphe patches for YouTube Music (Pixel Now Playing support) and Instagram (local Story viewer alerts)",
+   "changelogUrl": "https://raw.githubusercontent.com/zax4r0/zax-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zax4r0/zax-morphe-patches",
+   "patches": [
+    {
+     "name": "Story viewer alerts",
+     "description": "Locally alerts via Android notification when Instagram refreshes your story list with a new viewer (no data leaves your device).",
+     "default": true,
+     "options": [
+      {
+       "key": "alertAll",
+       "title": "Alert on all new viewers",
+       "description": "Send a local notification for every new viewer on your stories.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "alertNonFollowers",
+       "title": "Alert on non-followers",
+       "description": "Send a local notification when someone who does not follow you views your story.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "targetUsernames",
+       "title": "Target usernames",
+       "description": "Comma-separated list of usernames to always alert on (e.g. alice,bob).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instagram.android@447.0.0.55.81",
+      "com.instagram.android@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

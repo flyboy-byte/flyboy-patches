@@ -1,0 +1,192 @@
+{
+ "package": "proton.android.pass.fdroid",
+ "name": "Proton Pass (F-Droid)",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces the dark theme background with pure black and can dim bars, cards, banners and sheets.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.42.1",
+      "proton.android.pass@1.43.0",
+      "proton.android.pass.fdroid@1.41.5",
+      "proton.android.pass.fdroid@1.43.0"
+     ]
+    },
+    {
+     "name": "Custom accent color",
+     "description": "Changes the accent color. Choose a color in the patches menu.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.42.1",
+      "proton.android.pass@1.43.0",
+      "proton.android.pass.fdroid@1.41.5",
+      "proton.android.pass.fdroid@1.43.0"
+     ]
+    },
+    {
+     "name": "Floating navigation bar",
+     "description": "Shows the bottom tabs in a floating bar over the page, as Liquid glass or Material 3. Glass blur requires Android 12 or later, and the glass lens requires Android 13 or later.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.42.1",
+      "proton.android.pass@1.43.0",
+      "proton.android.pass.fdroid@1.41.5",
+      "proton.android.pass.fdroid@1.43.0"
+     ]
+    },
+    {
+     "name": "Hide layout components",
+     "description": "Adds settings to hide the Help center, Spread the word and About sections.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.42.1",
+      "proton.android.pass@1.43.0",
+      "proton.android.pass.fdroid@1.41.5",
+      "proton.android.pass.fdroid@1.43.0"
+     ]
+    },
+    {
+     "name": "Hide navigation bar on scroll",
+     "description": "Hides the bottom navigation bar on scroll down and shows it on scroll up.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.42.1",
+      "proton.android.pass@1.43.0",
+      "proton.android.pass.fdroid@1.41.5",
+      "proton.android.pass.fdroid@1.43.0"
+     ]
+    },
+    {
+     "name": "Hide promotional messages",
+     "description": "Hides promotional banners, offers and pop-up messages.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.42.1",
+      "proton.android.pass@1.43.0",
+      "proton.android.pass.fdroid@1.41.5",
+      "proton.android.pass.fdroid@1.43.0"
+     ]
+    },
+    {
+     "name": "Hide upgrade promotions",
+     "description": "Hides the Upgrade buttons, upgrade prompts and the welcome offer after signing in. Plan limits still apply.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.42.1",
+      "proton.android.pass@1.43.0",
+      "proton.android.pass.fdroid@1.41.5",
+      "proton.android.pass.fdroid@1.43.0"
+     ]
+    },
+    {
+     "name": "M3E loading indicator",
+     "description": "Shows the pull to refresh indicator as the Material 3 Expressive shape-morphing loading indicator.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.42.1",
+      "proton.android.pass@1.43.0",
+      "proton.android.pass.fdroid@1.41.5",
+      "proton.android.pass.fdroid@1.43.0"
+     ]
+    },
+    {
+     "name": "Material 3 switches",
+     "description": "Shows switches in the Material 3 style with check and close icons.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.42.1",
+      "proton.android.pass@1.43.0",
+      "proton.android.pass.fdroid@1.41.5",
+      "proton.android.pass.fdroid@1.43.0"
+     ]
+    },
+    {
+     "name": "Remove free accounts limit",
+     "description": "Removes the limit on signed-in free accounts.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.42.1",
+      "proton.android.pass@1.43.0",
+      "proton.android.pass.fdroid@1.41.5",
+      "proton.android.pass.fdroid@1.43.0"
+     ]
+    },
+    {
+     "name": "Skip autofill confirmation",
+     "description": "Autofills website logins into apps without the confirmation dialog. Turn it on in the patches menu. Apps posing as a known browser still ask.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.42.1",
+      "proton.android.pass@1.43.0",
+      "proton.android.pass.fdroid@1.41.5",
+      "proton.android.pass.fdroid@1.43.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 40,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Allow screenshots",
+     "description": "Removes FLAG_SECURE from Proton Pass activities, allowing screenshots and screen recording.",
+     "versions": [
+      "proton.android.pass@1.41.3",
+      "proton.android.pass.fdroid@1.41.3"
+     ]
+    },
+    {
+     "name": "Disable app lock",
+     "description": "Forces Proton Pass app lock and biometric authentication into the disabled/authenticated state and prevents auto-lock timeouts.",
+     "versions": [
+      "proton.android.pass@1.41.3",
+      "proton.android.pass.fdroid@1.41.3"
+     ]
+    },
+    {
+     "name": "Disable clipboard auto-clear",
+     "description": "Forces the clipboard clear delay to Never so copied passwords and aliases are not removed automatically.",
+     "versions": [
+      "proton.android.pass@1.41.3",
+      "proton.android.pass.fdroid@1.41.3"
+     ]
+    },
+    {
+     "name": "Suppress telemetry",
+     "description": "Disables Proton Pass telemetry event dispatch, listeners and repository upload entry points.",
+     "versions": [
+      "proton.android.pass@1.41.3",
+      "proton.android.pass.fdroid@1.41.3"
+     ]
+    },
+    {
+     "name": "Unlock Unlimited Plan",
+     "description": "Forces Proton Pass Plus plan with all limits removed and paid features unlocked.",
+     "default": true,
+     "versions": [
+      "proton.android.pass@1.41.3",
+      "proton.android.pass.fdroid@1.41.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "package": "gogolook.callgogolook2",
+ "name": "Whoscall",
+ "bundles": [
+  {
+   "repo": "R0bo5tudi0/whoscall-morphe-patches",
+   "url": "https://github.com/R0bo5tudi0/whoscall-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-21",
+   "author": "R0bo5tudi0",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/R0bo5tudi0/whoscall-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=R0bo5tudi0/whoscall-morphe-patches",
+   "patches": [
+    {
+     "name": "解锁高级版",
+     "description": "绕过 Whoscall 8.50 的客户端高级版/免广告权益校验，并默认开启由高级版权限控制的功能开关。仅在本地客户端生效，不保证服务器鉴权、账号页显示或云端同步。",
+     "default": true,
+     "versions": [
+      "gogolook.callgogolook2@8.50"
+     ]
+    }
+   ]
+  }
+ ]
+}

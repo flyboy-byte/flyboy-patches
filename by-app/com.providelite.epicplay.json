@@ -1,0 +1,36 @@
+{
+ "package": "com.providelite.epicplay",
+ "name": "Provide Lite",
+ "bundles": [
+  {
+   "repo": "franticg33k/morphe-patches",
+   "url": "https://github.com/franticg33k/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-22",
+   "author": "franticg33k",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/franticg33k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=franticg33k/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove Ads",
+     "description": "Blocks all ad display in Provide Lite by forcing the app's central ad gate (in libapp.so) to always take its 'skip' path. Two branch instructions are rewritten to unconditional skips: the global 'ad enabled' flag check (tbz -> b #skip) and the interstitial/rewarded cooldown gate (b.ge -> b #skip). Verified on v1.4.6 (Dart 3.7.0, arm64, obfuscated) — no ad-show invocation is reached.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove License Activity",
+     "description": "Removes the PairIP LicenseActivity and LicenseContentProvider from AndroidManifest.xml and the com.android.vending.CHECK_LICENSE permission, so the app runs without a valid Play Store license (required because the APK is re-signed during patching).",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Patches the Dart AOT-compiled libapp.so to unlock all premium / VIP features. Forces the VIP state to always be true by rewriting the constant-pool loads (add xN, x22, #0x30 -> add xN, x22, #0x20) inside the cacheIsVipKey readers (getter + 3 callers). Verified on v1.4.6 (Dart 3.7.0, arm64, obfuscated) — flutter.cacheIsVipKey=true on device.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

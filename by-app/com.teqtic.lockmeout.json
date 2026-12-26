@@ -1,0 +1,44 @@
+{
+ "package": "com.teqtic.lockmeout",
+ "name": "LockMeOut",
+ "bundles": [
+  {
+   "repo": "AJcubes/morphe-patches",
+   "url": "https://github.com/AJcubes/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-26",
+   "author": "AJcubes",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/AJcubes/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AJcubes/morphe-patches",
+   "patches": [
+    {
+     "name": "Inject Location Presets",
+     "description": "Adds preset lat/lng/radius locations into saved location lists for repatch-based setup.",
+     "options": [
+      {
+       "key": "locationPresets",
+       "title": "Location presets",
+       "description": "Format: name:lat|lng|rad;name:lat|lng|rad",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.teqtic.lockmeout@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Dynamically injects a return-early bypass into the main license gate and enables debugging (always up to date with latest version!)",
+     "default": true,
+     "versions": [
+      "com.teqtic.lockmeout@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

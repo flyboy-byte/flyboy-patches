@@ -1,0 +1,172 @@
+{
+ "package": "com.anime.witcher",
+ "name": "Anime Witcher",
+ "bundles": [
+  {
+   "repo": "catsmoker/anime-witcher-patches",
+   "url": "https://github.com/catsmoker/anime-witcher-patches",
+   "stars": 10,
+   "updated": "2026-12-05",
+   "author": "catsmoker",
+   "description": "Anime Witcher Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/catsmoker/anime-witcher-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=catsmoker/anime-witcher-patches",
+   "patches": [
+    {
+     "name": "AMOLED black theme",
+     "description": "Sets the dark theme backgrounds (window, toolbars, cards, dialogs) to pure black (#000000) so OLED and AMOLED screens turn those pixels off and battery is saved. Light appearance is unchanged. Original APK: https://www.animewitcher.com/",
+     "default": true,
+     "versions": [
+      "com.anime.witcher@1.5.0"
+     ]
+    },
+    {
+     "name": "Android TV support and D-pad navigation",
+     "description": "Adds full Android TV / Fire TV support: manifest declarations, TV launcher entry and D-pad remote navigation (focusable content rows, focus out of the top bar, dialog focus). Original APK: https://www.animewitcher.com/",
+     "versions": [
+      "com.anime.witcher@1.5.0"
+     ]
+    },
+    {
+     "name": "Disable VPN detection and alerts",
+     "description": "Removes VPN/DNS detection and the VPN alert dialogs. Original APK: https://www.animewitcher.com/",
+     "default": true,
+     "versions": [
+      "com.anime.witcher@1.5.0"
+     ]
+    },
+    {
+     "name": "Disable original ads",
+     "description": "Stops the stock ad loaders and AppLovin initialization. Does not affect the optional Start.io test banner.",
+     "default": true,
+     "versions": [
+      "com.anime.witcher@1.5.0"
+     ]
+    },
+    {
+     "name": "Play with external player",
+     "description": "Opens episodes in a system intent chooser (VLC, MX Player, etc.) and reads manga chapters in a built-in reader instead of requiring the AW Player app. Original APK: https://www.animewitcher.com/",
+     "default": true,
+     "versions": [
+      "com.anime.witcher@1.5.0"
+     ]
+    },
+    {
+     "name": "Rebranding",
+     "description": "Renames the app to Anime Witcher +, changes its package ID, badges the icon, and updates the Telegram links and About credit.",
+     "default": true,
+     "options": [
+      {
+       "key": "telegramHandle",
+       "title": "Telegram handle",
+       "description": "Telegram username used for every support/contact link in the app.",
+       "required": false,
+       "type": "String",
+       "default": "CATSM0KER",
+       "values": null
+      },
+      {
+       "key": "aboutCredit",
+       "title": "About credit",
+       "description": "Extra credit line appended to the About screen.",
+       "required": false,
+       "type": "String",
+       "default": "Patched by Catsmoker",
+       "values": null
+      },
+      {
+       "key": "keepGoogleSignIn",
+       "title": "Keep Google sign-in button",
+       "description": "Leave the Google card visible. Only useful after this build's signing certificate SHA-1 is registered in the app's Firebase project.",
+       "required": false,
+       "type": "Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.anime.witcher@1.5.0"
+     ]
+    },
+    {
+     "name": "Remove startup popup",
+     "description": "Removes the update/changelog and appearance popups that appear when the app starts. Original APK: https://www.animewitcher.com/",
+     "default": true,
+     "versions": [
+      "com.anime.witcher@1.5.0"
+     ]
+    },
+    {
+     "name": "Start.io banner ads",
+     "description": "Adds a Start.io banner below the phone home screen. Banners never appear during playback.",
+     "default": true,
+     "versions": [
+      "com.anime.witcher@1.5.0"
+     ]
+    },
+    {
+     "name": "Android TV",
+     "description": "Adds full Android TV / Fire TV support: manifest declarations, TV launcher entry and D-pad remote navigation (focusable content rows, focus out of the top bar, dialog focus). Original APK: https://www.animewitcher.com/",
+     "preRelease": true,
+     "versions": [
+      "com.anime.witcher@1.4.8"
+     ]
+    },
+    {
+     "name": "Android TV: D-pad navigation",
+     "description": "Part of Android TV: makes the app fully navigable with a TV / Fire TV remote (focusable content rows, D-pad focus out of the top bar, dialog focus). Original APK: https://www.animewitcher.com/",
+     "preRelease": true,
+     "versions": [
+      "com.anime.witcher@1.4.8"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Disables all ad display logic in the app. Original APK: https://www.animewitcher.com/",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.anime.witcher@1.4.8"
+     ]
+    },
+    {
+     "name": "Rebranding: Telegram & About",
+     "description": "Part of Rebranding: points Telegram links to the configured handle (default https://t.me/CATSM0KER) and adds a bold credit line to the About screen. Original APK: https://www.animewitcher.com/",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "telegramHandle",
+       "title": "Telegram handle",
+       "description": "Telegram username used for every support/contact link in the app.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "CATSM0KER",
+       "values": null
+      },
+      {
+       "key": "aboutCredit",
+       "title": "About credit",
+       "description": "Extra bold credit line appended to the About screen.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Patched by Catsmoker",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.anime.witcher@1.4.8"
+     ]
+    },
+    {
+     "name": "Remove AppLovin initialization",
+     "description": "Removes AppLovin SDK initialization from the Application class. Original APK: https://www.animewitcher.com/",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.anime.witcher@1.4.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

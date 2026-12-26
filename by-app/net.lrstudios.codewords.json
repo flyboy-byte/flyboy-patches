@@ -1,0 +1,42 @@
+{
+ "package": "net.lrstudios.codewords",
+ "name": "Codewords",
+ "bundles": [
+  {
+   "repo": "slyakot/slyakot-patches",
+   "url": "https://gitlab.com/slyakot/slyakot-patches",
+   "stars": 0,
+   "updated": "2026-12-26",
+   "author": "slyakot",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/slyakot/slyakot-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=slyakot/slyakot-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes all ads in Codewords 4.12: the main-screen and puzzle-list banners, full-screen interstitials between games and app-open ads. Makes the app report the \"remove_all_ads\" purchase as owned, which is the state its ad manager checks before loading or showing any ad.",
+     "default": true,
+     "versions": [
+      "net.lrstudios.codewords@4.12"
+     ]
+    },
+    {
+     "name": "True black OLED",
+     "description": "Adds a \"True Black OLED\" theme to Settings → Theme: the app's dark Nightlife theme with pure black (#000000) window, main-screen, puzzle and letter-pad backgrounds and light text instead of dark purple/white, for OLED screens. Select it in Settings → Theme; it applies immediately like the built-in themes.",
+     "default": true,
+     "versions": [
+      "net.lrstudios.codewords@4.12"
+     ]
+    },
+    {
+     "name": "Unlock all puzzles",
+     "description": "Unlocks all 7,100 puzzles in Codewords 4.12 (Volumes 1-4, including every extension pack). The first pack of each volume is free and bundled with the app; the remaining packs are in-app purchases whose puzzle data is downloaded from the developer's public pack server when first opened, so this makes the app treat every pack as purchased and the downloads proceed as normal.",
+     "default": true,
+     "versions": [
+      "net.lrstudios.codewords@4.12"
+     ]
+    }
+   ]
+  }
+ ]
+}

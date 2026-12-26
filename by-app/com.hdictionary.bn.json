@@ -1,0 +1,34 @@
+{
+ "package": "com.hdictionary.bn",
+ "name": "Bangla Dictionary",
+ "bundles": [
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 10,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Disable pronunciation nag",
+     "description": "Removes the \"device doesn't support pronunciation\" toast and install-TTS dialog, and hides the pronunciation button when no usable TTS engine/language is available.",
+     "default": true,
+     "versions": [
+      "com.hdictionary.bn@11.5.9"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Forces the purchase check to always return true, unlocking Pro.",
+     "default": true,
+     "versions": [
+      "com.hdictionary.bn@11.5.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

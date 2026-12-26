@@ -1,0 +1,26 @@
+{
+ "package": "com.shvagerfm.bestronger",
+ "name": "Home workouts BeStronger",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock BeStronger Pro",
+     "description": "Unlocks BeStronger Pro by appending a synthetic Play Billing purchase for the annual Pro product to the purchase list react-native-iap hands to JavaScript, and by keeping the billing callback from failing the flow on a re-signed build.",
+     "default": true,
+     "versions": [
+      "com.shvagerfm.bestronger@7.8.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

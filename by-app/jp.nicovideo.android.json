@@ -1,0 +1,186 @@
+{
+ "package": "jp.nicovideo.android",
+ "name": "Niconico",
+ "bundles": [
+  {
+   "repo": "AioiLight/AL-SMILEPATCH",
+   "url": "https://github.com/AioiLight/AL-SMILEPATCH",
+   "stars": 28,
+   "updated": "2026-12-23",
+   "author": "AioiLight",
+   "description": "Morphe patches for Niconico",
+   "changelogUrl": "https://raw.githubusercontent.com/AioiLight/AL-SMILEPATCH/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AioiLight/AL-SMILEPATCH",
+   "patches": [
+    {
+     "name": "Add outline to comments",
+     "description": "Adds a black outline with comments. The outline opacity can be adjusted with the \"Outline opacity (%)\" option.",
+     "options": [
+      {
+       "key": "outlineOpacity",
+       "title": "Outline opacity (%)",
+       "description": "Opacity of the comment outline. 0 makes the outline invisible, 100 makes it fully opaque.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 50,
+       "values": null
+      }
+     ],
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Adjustable max displayed comments",
+     "description": "Allows the number of comments displayed on the screen (default: 40) to be changed.",
+     "options": [
+      {
+       "key": "maxComments",
+       "title": "Max displayed comments",
+       "description": "Maximum number of comments displayed on the screen (default: 40). Excessively high values may cause performance issues.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 100,
+       "values": null
+      }
+     ],
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Block display ads",
+     "description": "Blocks display ads (banner and native ads) such as the home, search results and the watch page.",
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Block video ads",
+     "description": "Blocks video ads in video player.",
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Enable background play and PiP",
+     "description": "Enable background play and PiP (Picture-in-Picture).",
+     "default": true,
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Force PiP mode",
+     "description": "Automatically enters PiP (Picture-in-Picture) when leaving the app.",
+     "default": true,
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Hide Shorts section",
+     "description": "Removes the Shorts (ショート) carousel items.",
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Long press for 2x speed",
+     "description": "Long press the video-player to play at 2x speed while held.",
+     "default": true,
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Optimize comment rendering",
+     "description": "[EXPERIMENTAL FEATURE] To cache comment layouts, optimizes comment rendering.",
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Show toast on startup",
+     "description": "Shows a toast when the app launches. So you can confirm the patches are active.",
+     "default": true,
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Smooth comment rendering",
+     "description": "Makes the scrolling of comments smoother.",
+     "default": true,
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Swipe to fullscreen",
+     "description": "Swipe up on the video to enter landscape fullscreen. Swipe down to return to portrait.",
+     "default": true,
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "True black dark theme",
+     "description": "This feature is also known as \"Pure dark\", \"True dark\", \"AMOLED dark\", or \"真っ黒ダーク\".",
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    },
+    {
+     "name": "Use dynamic color accent",
+     "description": "Replaces the app's accent color with the Android dynamic color (Material You).",
+     "versions": [
+      "jp.nicovideo.android@9.20.0",
+      "jp.nicovideo.android@9.21.0",
+      "jp.nicovideo.android@9.22.0",
+      "jp.nicovideo.android@9.22.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

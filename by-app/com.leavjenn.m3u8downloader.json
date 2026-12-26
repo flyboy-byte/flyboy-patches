@@ -1,0 +1,36 @@
+{
+ "package": "com.leavjenn.m3u8downloader",
+ "name": "Lj Video Downloader",
+ "bundles": [
+  {
+   "repo": "ghostknow/morphe-patches",
+   "url": "https://github.com/ghostknow/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-21",
+   "author": "ghostknow",
+   "description": "Unofficial Morphe patches for 穿梭, LIHKG and myTV SUPER (mobile & Android TV)",
+   "changelogUrl": "https://raw.githubusercontent.com/ghostknow/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ghostknow/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads: the download-start interstitial never loads, the list-page banners are hidden instead of loaded, the AppLovin SDK is never initialized, and the ad SDK components and permissions are dropped from the manifest.",
+     "default": true,
+     "versions": [
+      "com.leavjenn.m3u8downloader@any (experimental)",
+      "com.leavjenn.m3u8downloader@1.1.79"
+     ]
+    },
+    {
+     "name": "Remove data collection",
+     "description": "Disables Firebase Analytics and Crashlytics collection (manifest meta-data plus the in-code enable flag) and drops the Analytics/Sessions components, the ACRA crash reporter and the ad SDK telemetry entry points from the manifest.",
+     "default": true,
+     "versions": [
+      "com.leavjenn.m3u8downloader@any (experimental)",
+      "com.leavjenn.m3u8downloader@1.1.79"
+     ]
+    }
+   ]
+  }
+ ]
+}

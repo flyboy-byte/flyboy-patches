@@ -1,0 +1,32 @@
+{
+ "package": "pl.mapa_turystyczna.app",
+ "name": "Mapa Turystyczna",
+ "bundles": [
+  {
+   "repo": "dawidd612/dudeks-morphe-patches",
+   "url": "https://github.com/dawidd612/dudeks-morphe-patches",
+   "stars": 6,
+   "updated": "2026-11-06",
+   "author": "dawidd612",
+   "description": "App patches by Dudek, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/dawidd612/dudeks-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dawidd612/dudeks-morphe-patches",
+   "patches": [
+    {
+     "name": "Hide Premium prompts",
+     "description": "Hides Premium offers and the menu entry. Removes the trial notification on launch.",
+     "versions": [
+      "pl.mapa_turystyczna.app@1.16.6"
+     ]
+    },
+    {
+     "name": "Local Premium",
+     "description": "Enables local Premium checks for navigation, offline map controls and ads. Does not activate a subscription on your account. Experimental; device testing needed.",
+     "versions": [
+      "pl.mapa_turystyczna.app@1.16.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "package": "com.google.android.apps.labs.whisk",
+ "name": "Google Flow",
+ "bundles": [
+  {
+   "repo": "ryan-c-official/morphe-patches",
+   "url": "https://github.com/ryan-c-official/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-26",
+   "author": "ryan-c-official",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/ryan-c-official/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ryan-c-official/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable CUI timers",
+     "description": "Disables the Critical User Journey (CUI) timer system that tracks latency for 51 user flows (image/video generation, sign-in, downloads, Google One purchases, etc.) and feeds timing data into the Primes telemetry pipeline and Google One intervention triggers. The UI continues normally — CUI is purely a background measurement mechanism.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Disable Firebase Analytics",
+     "description": "Stops all Firebase Analytics event uploads (app-measurement.com), including user ID tracking, user properties, and Visual Elements interaction forwarding. Does not affect Whisk's own first-party telemetry (FrontendEventLogger) which lives in the Dart layer.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Disable Google One API",
+     "description": "Stubs the Google One plugin's onAttachedToEngine, preventing all 9 Pigeon API channels from registering (launch, getInterventions, recordInterventionImpression, etc.). Dart calls receive MissingPluginException and proceed gracefully. Complementary to 'Remove Google One upsells' which kills the Activity UI.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Disable HATS surveys",
+     "description": "Stubs the Google HATS (Hat Adaptive Survey System) plugin. No surveys are ever presented or requested. The SurveyActivity is never launched.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Disable Primes telemetry",
+     "description": "Stops Google Primes/Clearcut performance telemetry uploads, including network timing, memory usage, battery stats, jank frames, and crash traces sent to GMS Clearcut under log source LABS_WHISK_ANDROID_PRIMES. The LifeboatReceiver remains registered but its upload path is dead.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Disable crash reporting",
+     "description": "Stubs the crash_info Flutter plugin (plugins.flutter.io/crash_info). Crash report URLs return null and debug crash methods are no-ops. The app's UncaughtExceptionHandler still catches crashes locally but the Flutter-side crash_info path is dead.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Disable feedback channel",
+     "description": "Stubs the feedback Flutter plugin (plugins.flutter.io/feedback). Feedback log/screenshot calls return null. The Dart side proceeds normally.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Disable push notifications",
+     "description": "Stubs the Google Notifications Platform (Chime/GNP) push messaging plugin. No device registration, no inbox fetch, no local notification creation. FCM/Chime receivers remain in the manifest but never receive work. The Dart side handles null responses gracefully.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove Google One upsells",
+     "description": "Prevents the Google One subscription/upgrade/storage-purchase flow from ever rendering. GoogleOneFlowActivity.onCreate is stubbed to immediately finish(), so every launch behaves as an instant user-cancel. Does not remove menu entries or promo banners (those are Dart-side, gated by Phenotype flags).",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove Google Play surveys",
+     "description": "Stubs SurveyActivity.onCreate to immediately finish(). Prevents the Google Play in-app survey overlay (satisfaction/rating popup) from ever rendering. Complementary to 'Disable HATS surveys' which kills the HATS plugin channel.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove Workspace upsell",
+     "description": "Stubs WsRouterActivity.onCreate to immediately finish(). Prevents the Google Workspace business signup/upgrade flow from ever rendering. The google-wsa:// deep link still resolves but the activity closes instantly.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

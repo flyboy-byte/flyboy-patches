@@ -1,0 +1,143 @@
+{
+ "package": "com.mixplorer",
+ "name": "MiXplorer",
+ "bundles": [
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 91,
+   "updated": "2026-12-24",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Disable signature verification",
+     "description": "Allows re-signed MiXplorer builds by adding the installed signing cert fingerprint to the internal allow-list.",
+     "versions": [
+      "com.mixplorer@6.71.15",
+      "com.mixplorer@6.71.14",
+      "com.mixplorer@6.71.12",
+      "com.mixplorer@6.71.10"
+     ]
+    },
+    {
+     "name": "Hide browser Download component",
+     "description": "Removes DownloadActivity intent-filters so MiXplorer is not offered in browser/Firefox download choosers.",
+     "versions": [
+      "com.mixplorer@6.71.15",
+      "com.mixplorer@6.71.14",
+      "com.mixplorer@6.71.12",
+      "com.mixplorer@6.71.10"
+     ]
+    },
+    {
+     "name": "Limit Copy to share menu",
+     "description": "Removes CopyActivity VIEW filters (open-with) while keeping SEND filters so Copy remains in the system share menu.",
+     "versions": [
+      "com.mixplorer@6.71.15",
+      "com.mixplorer@6.71.14",
+      "com.mixplorer@6.71.12",
+      "com.mixplorer@6.71.10"
+     ]
+    },
+    {
+     "name": "Remove HTTP/HTTPS intent filters",
+     "description": "Strips http/https schemes from VIEW/BROWSABLE intent-filters so MiXplorer is not offered for web links.",
+     "versions": [
+      "com.mixplorer@6.71.15",
+      "com.mixplorer@6.71.14",
+      "com.mixplorer@6.71.12",
+      "com.mixplorer@6.71.10"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 10,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Disable From Download Menu Of Browsers",
+     "description": "Removes only the http/https <data> entries from MiXplorer's Explore/Download/Copy to/Extract to shell activities' VIEW intent filters, so the app stops showing up multiple times in browsers download link chooser.",
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "ak800i/mixplorer-patches-for-morphe",
+   "url": "https://github.com/ak800i/mixplorer-patches-for-morphe",
+   "stars": 6,
+   "updated": "2026-09-19",
+   "author": "ak800i",
+   "description": "Moved to ak800i/morphe-patches. MiXplorer scoped-storage sharing fix for Morphe (archived).",
+   "changelogUrl": "https://raw.githubusercontent.com/ak800i/mixplorer-patches-for-morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ak800i/mixplorer-patches-for-morphe",
+   "patches": [
+    {
+     "name": "Fix scoped-storage file sharing",
+     "description": "Hides unreadable _data filesystem paths from external apps for single-file and multi-file shares, preserving content URI access and same-app queries.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "ak800i/morphe-patches",
+   "url": "https://github.com/ak800i/morphe-patches",
+   "stars": 3,
+   "updated": "2026-11-16",
+   "author": "ak800i",
+   "description": "Morphe patches for Waze: import and export custom voices as zipped MP3 voice packs",
+   "changelogUrl": "https://raw.githubusercontent.com/ak800i/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ak800i/morphe-patches",
+   "patches": [
+    {
+     "name": "Fix scoped-storage file sharing",
+     "description": "Hides unreadable _data filesystem paths from external apps for single-file and multi-file shares, preserving content URI access and same-app queries.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "sofianeO1/euthopiar-patches",
+   "url": "https://github.com/sofianeO1/euthopiar-patches",
+   "stars": 2,
+   "updated": "2026-12-20",
+   "author": "sofianeO1",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sofianeO1/euthopiar-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sofianeO1/euthopiar-patches",
+   "patches": [
+    {
+     "name": "Material You colors",
+     "description": "MiXplorer usa i colori del tuo sfondo (Material You, Android 12+) al posto di quelli del tema, mantenendo chiari e scuri come sono. Funziona anche con l'installazione montata (root).",
+     "default": true,
+     "options": [
+      {
+       "key": "tintBackgrounds",
+       "title": "Colora tutto (anche bianco e nero)",
+       "description": "Anche sfondi, barre, testi, bianco e nero prendono la tinta del tuo tema. Restano solo i rossi e gli arancioni (errori, avvisi). Disattiva per cambiare solo il blu e gli altri colori accesi.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.mixplorer@6.71.14",
+      "com.mixplorer@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

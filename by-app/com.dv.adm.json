@@ -1,0 +1,143 @@
+{
+ "package": "com.dv.adm",
+ "name": "Advanced Download Manager",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes the ads in Advanced Download Manager. ADM's paid state is the ad-free RevenueCat entitlement cached on the device, so the app also labels itself Pro.",
+     "default": true,
+     "versions": [
+      "com.dv.adm@14.0.39"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "lokesh-sparrow/loki-patches",
+   "url": "https://github.com/lokesh-sparrow/loki-patches",
+   "stars": 152,
+   "updated": "2026-12-24",
+   "author": "lokesh-sparrow",
+   "description": "Your apps. Your rules. Open-source Morphe patches for Android: less clutter, more privacy, and one Loki Patches menu in every app.",
+   "changelogUrl": "https://raw.githubusercontent.com/lokesh-sparrow/loki-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=lokesh-sparrow/loki-patches",
+   "patches": [
+    {
+     "name": "Remove ads (ADM)",
+     "description": "Removes the ads in ADM, including Google and AppBrain banners, the red \"Disable Ads\" menu item, and the Disable Ads and Telegram bars.",
+     "default": true,
+     "versions": [
+      "com.dv.adm@14.0.44",
+      "com.dv.adm@14.0.45"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dunecache/oyasumi-patches",
+   "url": "https://github.com/dunecache/oyasumi-patches",
+   "stars": 22,
+   "updated": "2026-11-14",
+   "author": "dunecache",
+   "description": "Morphe patches for ADM (com.dv.adm): ad suppression, rating prompt removal, and download/torrent limit tweaks.",
+   "changelogUrl": "https://raw.githubusercontent.com/dunecache/oyasumi-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dunecache/oyasumi-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Skip ADM's Appodeal and AppBrain ad setup and display routines, and the Telegram join prompt.",
+     "default": true,
+     "versions": [
+      "com.dv.adm@14.0.39"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Skip ADM's automatic rating prompt. The menu item that opens the same dialog on request is left intact.",
+     "default": true,
+     "versions": [
+      "com.dv.adm@14.0.39"
+     ]
+    },
+    {
+     "name": "Increase connection limits",
+     "description": "Raise the download ceilings to 32 simultaneous downloads and 64 connections per download, and set torrent defaults to 500 global and 100 per torrent.",
+     "default": true,
+     "versions": [
+      "com.dv.adm@14.0.39"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "official-Arvind/Jigar-Morphe",
+   "url": "https://github.com/official-Arvind/Jigar-Morphe",
+   "stars": 6,
+   "updated": "2026-12-22",
+   "author": "official-Arvind",
+   "description": "🧩 Android patches for LinkedIn, Google Photos, Chess.com, Truecaller, Splitwise, ChatGPT, Gboard, Voidcaller & more. Ad-free, Pro unlocks, AMOLED themes and one unified menu for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/official-Arvind/Jigar-Morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=official-Arvind/Jigar-Morphe",
+   "patches": [
+    {
+     "name": "Remove ads (ADM)",
+     "description": "Removes the ads in ADM, including Google and AppBrain banners, the red \"Disable Ads\" menu item, and the Disable Ads and Telegram bars.",
+     "default": true,
+     "versions": [
+      "com.dv.adm@14.0.43"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ayanrajpoot10/morphe-patches",
+   "url": "https://github.com/ayanrajpoot10/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-20",
+   "author": "ayanrajpoot10",
+   "description": "Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/ayanrajpoot10/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ayanrajpoot10/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Pro, removing ads and purchase prompts.",
+     "default": true,
+     "versions": [
+      "com.dv.adm@14.0.43"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "x00rb/PatchAnuku",
+   "url": "https://github.com/x00rb/PatchAnuku",
+   "stars": 2,
+   "updated": "2026-10-17",
+   "author": "x00rb",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/x00rb/PatchAnuku/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=x00rb/PatchAnuku",
+   "patches": [
+    {
+     "name": "Disable Ads",
+     "description": "Disables Appodeal and AppBrain ads in Advanced Download Manager.",
+     "default": true,
+     "versions": [
+      "com.dv.adm@14.0.43"
+     ]
+    }
+   ]
+  }
+ ]
+}

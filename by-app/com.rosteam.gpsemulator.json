@@ -1,0 +1,33 @@
+{
+ "package": "com.rosteam.gpsemulator",
+ "name": "GPS Emulator",
+ "bundles": [
+  {
+   "repo": "Mlkem/Morphe",
+   "url": "https://github.com/Mlkem/Morphe",
+   "stars": 5,
+   "updated": "2026-12-23",
+   "author": "Mlkem",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Mlkem/Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mlkem/Morphe",
+   "patches": [
+    {
+     "name": "Disable Play Store updates for tested app versions",
+     "description": "Applies the optional Disable Play Store updates patch to the listed ARM64 builds.",
+     "versions": [
+      "com.rosteam.gpsemulator@3.44 (experimental)",
+      "com.openwith.app@1.5 (experimental)"
+     ]
+    },
+    {
+     "name": "Enable GPS Emulator Pro",
+     "description": "GPS Emulator 3.36 (336): enables the app's shared Pro setting and 1,000 favourites at startup, and prevents billing callbacks from resetting Pro settings. Built against the original APKMirror APKM. Phone testing pending.",
+     "versions": [
+      "com.rosteam.gpsemulator@3.36 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

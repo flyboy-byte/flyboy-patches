@@ -1,0 +1,108 @@
+{
+ "package": "com.moonshot.kimichat",
+ "name": "Kimi",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables Kimi's PairIP / Play licence verification, including the custom-trial and repeated-check paths. This build has no PairIP VM. The patch is a re-signing compatibility measure, not a membership or quota override.",
+     "default": true,
+     "versions": [
+      "com.moonshot.kimichat@3.2.3",
+      "com.moonshot.kimichat@3.2.5"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Stops Kimi's event sink and AppLog forwarder (the shared msh_/android_tech_ path plus ByteDance AppLog events and ALink attribution), MonitorCrash, ByteDance APM, AppsFlyer and Firebase Analytics; switchable from Morphe settings at runtime. Disables measurement, referrer, AppLog and APM components and removes advertising-ID permissions. Chat, account requests, notifications, widgets and ML Kit are preserved.",
+     "default": true,
+     "versions": [
+      "com.moonshot.kimichat@3.2.3",
+      "com.moonshot.kimichat@3.2.5"
+     ]
+    },
+    {
+     "name": "Enable debug panels",
+     "description": "Reveals Kimi's hidden debug panel (model and task route list, dev routes) and the ASR debug panel. Both are developer surfaces and off by default; turning one on is a support/debug tool, not a feature unlock. Endpoints and purchases are unaffected. Switchable from Morphe settings at runtime.",
+     "default": true,
+     "versions": [
+      "com.moonshot.kimichat@3.2.3",
+      "com.moonshot.kimichat@3.2.5"
+     ]
+    },
+    {
+     "name": "Google Sign-In support",
+     "description": "Enables native GmsCore sign-in compatibility, original-certificate metadata, package visibility and account permissions for Kimi after re-signing. Uses the installed MicroG account UI for Credential Manager sign-in. Google and Kimi server-side account checks still apply.",
+     "default": true,
+     "versions": [
+      "com.moonshot.kimichat@3.2.3",
+      "com.moonshot.kimichat@3.2.5"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a long-press launcher shortcut opening Morphe Settings: telemetry controls and patch information. No home-screen icon is added. Static compatibility changes remain built in; Kimi server-side membership and quota checks still apply.",
+     "default": true,
+     "versions": [
+      "com.moonshot.kimichat@3.2.3",
+      "com.moonshot.kimichat@3.2.5"
+     ]
+    },
+    {
+     "name": "Morphe settings entry",
+     "description": "Adds a Morphe settings entry on top of Kimi's own settings screen (Kimi's UI is Compose with her own navigator, so no native settings seam exists to inject into). The entry appears only on the settings screen and opens the Morphe settings screen; the launcher long-press shortcut stays available.",
+     "default": true,
+     "versions": [
+      "com.moonshot.kimichat@3.2.3",
+      "com.moonshot.kimichat@3.2.5"
+     ]
+    },
+    {
+     "name": "Show gated models (UI only)",
+     "description": "Wraps only Kimi's model availability predicate so locally present gated model options can appear when the Morphe settings toggle is on, while leaving the stock body untouched when off (including the free-tier checks). UI experiment only: membership, K2 access, Deep Research, storage, balances and generation quotas remain server-enforced; gated requests may still be rejected.",
+     "default": true,
+     "versions": [
+      "com.moonshot.kimichat@3.2.3",
+      "com.moonshot.kimichat@3.2.5"
+     ]
+    },
+    {
+     "name": "Strip ad identifiers",
+     "description": "Removes the AD_ID, AdServices and install-referrer permissions plus their attribution receivers, so install attribution and advertising-id reads have no manifest surface. Analytics suppression is separate (Disable trackers).",
+     "default": true,
+     "versions": [
+      "com.moonshot.kimichat@3.2.3",
+      "com.moonshot.kimichat@3.2.5"
+     ]
+    },
+    {
+     "name": "Suppress premium promotions",
+     "description": "Clears promotion_cache and returns Unit from the promotional-assets coroutine (jx/c.a) before the PromotionalAssetService/ListPromotionalAssets request. Stops remotely supplied promotional cards and banners without changing chat, history or account settings.",
+     "default": true,
+     "versions": [
+      "com.moonshot.kimichat@3.2.3",
+      "com.moonshot.kimichat@3.2.5"
+     ]
+    },
+    {
+     "name": "Unlock AB features (UI only)",
+     "description": "Reports Kimi's has_claw_group, plugin-list and audio_transcription_exp AB variables as enabled, so the Claw group entry, the plugin list and the Android recording-transcription entry become reachable when they are hidden. Also offers the ASR vendor switch (Aliyun instead of Tencent, restart to apply). UI access only: Kimi's server authorises what those entries actually do, and the features may still be rejected. Switchable from Morphe settings at runtime.",
+     "default": true,
+     "versions": [
+      "com.moonshot.kimichat@3.2.3",
+      "com.moonshot.kimichat@3.2.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

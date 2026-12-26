@@ -1,0 +1,33 @@
+{
+ "package": "com.anthonyng.workoutapp",
+ "name": "Gym Day",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Force Premium Writes",
+     "description": "Stores true on every write of the PREMIUM_ENABLED preference, so RevenueCat entitlement callbacks and the purchase coroutine can never clear the local premium flag.",
+     "versions": [
+      "com.anthonyng.workoutapp@1.62.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks the premium surfaces gated by the app's local PREMIUM_ENABLED flag: premium schedules and workouts, unlimited custom schedules/workouts, statistics ranges, notes, AI exercise tips, coach weeks, export, sign-in, photo upload and the plate calculator.",
+     "default": true,
+     "versions": [
+      "com.anthonyng.workoutapp@1.62.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

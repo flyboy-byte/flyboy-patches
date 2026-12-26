@@ -1,0 +1,131 @@
+{
+ "package": "sun.way2sms.hyd.com",
+ "name": "Way2News",
+ "bundles": [
+  {
+   "repo": "ginDoki19/gin-patches",
+   "url": "https://gitlab.com/ginDoki19/gin-patches",
+   "stars": 4,
+   "updated": "",
+   "author": "ginDoki19",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=ginDoki19/gin-patches",
+   "patches": [
+    {
+     "name": "Clean the feed",
+     "description": "Choose whether to hide the Way2News logo on regular feed cards, video posters, and image cards.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideFeedLogo",
+       "title": "Hide logo from feed",
+       "description": "Hides the Way2News app logo on regular feed cards, while leaving video posters to their own option.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideVideoLogo",
+       "title": "Hide logo from videos",
+       "description": "Hides the Way2News app logo on normal-feed video poster overlays.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideImageCardLogo",
+       "title": "Hide logo from image cards",
+       "description": "Hides only the Way2News fallback mark in the image-card writer block.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "sun.way2sms.hyd.com@9.7"
+     ]
+    },
+    {
+     "name": "Suppress third-party feed ad requests",
+     "description": "Independently control third-party feed requests, internal panel ads, and backfill promotions.",
+     "default": true,
+     "options": [
+      {
+       "key": "blockThirdPartyFeedAds",
+       "title": "Block third-party feed ad requests",
+       "description": "Stops Google/Meta and other provider requests that use Way2News' shared ad-request gate.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "suppressInternalPanelAds",
+       "title": "Suppress internal panel ads",
+       "description": "Disables the app-managed panel ad insertion callbacks in the feed.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "suppressBackfillPromotions",
+       "title": "Suppress backfill and promoted feed rows",
+       "description": "Disables Google/Meta backfill insertion and Way2News server/backfill promo rows in the feed.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "sun.way2sms.hyd.com@9.7"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pardhu23/morphe-patches",
+   "url": "https://github.com/pardhu23/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-15",
+   "author": "pardhu23",
+   "description": "Morphe patches - https://morphe.software/",
+   "changelogUrl": "https://raw.githubusercontent.com/pardhu23/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pardhu23/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Blocks all Google Mobile Ads and Facebook Audience Network ad requests.",
+     "default": true,
+     "versions": [
+      "sun.way2sms.hyd.com@9.58",
+      "sun.way2sms.hyd.com@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Disables Singular attribution and Firebase Analytics tracking.",
+     "default": true,
+     "versions": [
+      "sun.way2sms.hyd.com@9.58",
+      "sun.way2sms.hyd.com@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove feed ads",
+     "description": "Stops the app from inserting its own ad cards (image, video, banner, webview) into the news feed.",
+     "default": true,
+     "versions": [
+      "sun.way2sms.hyd.com@9.58",
+      "sun.way2sms.hyd.com@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

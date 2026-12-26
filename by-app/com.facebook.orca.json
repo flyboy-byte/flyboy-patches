@@ -1,0 +1,2857 @@
+{
+ "package": "com.facebook.orca",
+ "name": "Messenger",
+ "bundles": [
+  {
+   "repo": "RookieEnough/De-Vanced",
+   "url": "https://github.com/RookieEnough/De-Vanced",
+   "stars": 1408,
+   "updated": "2026-12-26",
+   "author": "RookieEnough",
+   "description": "ReVanced patches, migrated to Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/RookieEnough/De-Vanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RookieEnough/De-Vanced",
+   "patches": [
+    {
+     "name": "Disable typing indicator",
+     "description": "Disables the indicator while typing a message.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@586.0.0.55.92"
+     ]
+    },
+    {
+     "name": "Hide Facebook buttons",
+     "description": "Hides buttons and shortcuts that open Facebook.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@586.0.0.55.92"
+     ]
+    },
+    {
+     "name": "Hide inbox ads",
+     "description": "Hides ads in inbox.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@586.0.0.55.92"
+     ]
+    },
+    {
+     "name": "Hide inbox stories and notes tray",
+     "description": "Hides the stories and notes horizontal tray at the top of the inbox.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@586.0.0.55.92"
+     ]
+    },
+    {
+     "name": "Hide inbox subtabs",
+     "description": "Hides Home and Channels tabs between active now tray and chats.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@586.0.0.55.92"
+     ]
+    },
+    {
+     "name": "Open links externally",
+     "description": "Always opens links in your default browser instead of the in-app browser, regardless of the in-app setting.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@586.0.0.55.92"
+     ]
+    },
+    {
+     "name": "Remove Meta AI",
+     "description": "Removes UI elements related to Meta AI.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@586.0.0.55.92"
+     ]
+    },
+    {
+     "name": "Spoof package version",
+     "description": "Sets a very high version code so the Play Store treats the app as already up to date and never offers an update.",
+     "options": [
+      {
+       "key": "versionCode",
+       "title": "Version code",
+       "description": "The version code to set. Must be higher than the Play Store version to suppress updates. Defaults to the maximum value.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "2147483647",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@586.0.0.55.92"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Allow screen capture",
+     "description": "Allows screenshots and screen recording in all conversations including end-to-end encrypted ones.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Block screenshot detection",
+     "description": "Prevents Messenger from notifying other participants when you take a screenshot or screen recording.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs Messenger beside the original by renaming the manifest package and provider authorities, removing duplicate permission declarations.",
+     "default": true,
+     "options": [
+      {
+       "key": "messengerPackageName",
+       "title": "Package name",
+       "description": "Package name for the cloned Messenger app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.messenger.orca",
+       "values": null
+      },
+      {
+       "key": "messengerAppName",
+       "title": "App name",
+       "description": "Launcher label for the cloned Messenger.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Messenger Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Disable media transcoding",
+     "description": "Sends photos and videos at original quality without re-encoding.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Disable typing indicator",
+     "description": "Disables the indicator while typing a message.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Enable chat heads",
+     "description": "Enables chat heads (bubbles) for all devices regardless of API level or RAM class.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Hide Facebook buttons",
+     "description": "Hides buttons and shortcuts that open Facebook.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Hide inbox ads",
+     "description": "Hides ads in the Messenger inbox.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Hide inbox stories and notes tray",
+     "description": "Hides the stories and notes horizontal tray at the top of the inbox.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Hide inbox subtabs",
+     "description": "Hides Home and Channels tabs between active now tray and chats.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Open links externally",
+     "description": "Opens links in the external browser instead of the in-app browser.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Remove Meta AI",
+     "description": "Removes the Meta AI floating button, drawer items, and search suggestions.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    },
+    {
+     "name": "Spoof package version",
+     "description": "Sets a very high version code so the Play Store treats the app as already up to date and never offers an update.",
+     "options": [
+      {
+       "key": "messengerVersionCode",
+       "title": "Version code",
+       "description": "The version code to set. Must be higher than the Play Store version to suppress updates. Defaults to the maximum value.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "2147483647",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@576.0.0.47.92"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "SysAdminDoc/HushMessenger",
+   "url": "https://github.com/SysAdminDoc/HushMessenger",
+   "stars": 320,
+   "updated": "2026-12-26",
+   "author": "SysAdminDoc",
+   "description": "Morphe patches for Facebook Messenger. Privacy switches and fewer promotions.",
+   "changelogUrl": "https://raw.githubusercontent.com/SysAdminDoc/HushMessenger/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=SysAdminDoc/HushMessenger",
+   "patches": [
+    {
+     "name": "Allow chat bubbles",
+     "description": "Lets you pick Stock, Chat heads or Android bubbles for floating chats. Needs Android 11 or newer. Chat heads also needs Messenger's own Chat heads switch, and Android bubbles need Messenger's bubbles allowed in Android's notification settings. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Links and bubbles",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Allow landscape",
+     "description": "Lets Messenger turn sideways with your phone, for a wider keyboard and bigger photos and videos. It follows your phone's auto-rotate setting. Calls, the camera, payments and a few other screens stay upright. Restart Messenger after you change it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Fonts and screen",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Allow screenshots",
+     "description": "Lets you screenshot protected chat media, such as view-once photos and Quicksnap, and stops screenshot notices. It doesn't add replay or saving. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Android Auto messages",
+     "description": "Lets Android Auto read your Messenger messages out loud and send the replies you speak, through its own messaging screen. Android Auto only shows apps installed from the Play Store. Unknown sources in its developer settings opens that up on a desktop head unit, and a real car can still leave Messenger out. Playing a message aloud marks the chat read and shows Seen, even with Hide read receipts on. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Appear offline",
+     "description": "Stops Messenger from telling people you're active, while you keep seeing who else is. Messenger's own Active status setting stays on, so the green dots in your chat list and the People tab work as they always did, and only what Messenger reports about you changes. It takes effect the next time Messenger goes to the background or comes back, so restarting it makes the change land right away. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Ask before a call",
+     "description": "Tapping an audio or video call button asks first, so a stray tap doesn't ring anyone. That covers a chat's top bar, the menu on someone's picture, business chats and the New message screen. Call starts it, Cancel doesn't. Calls coming in aren't affected. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Calls",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Ask before messaging people you don't know",
+     "description": "Holds the first Send in a chat with someone you aren't friends with and asks you to tap Send again. A second tap within 5 seconds sends it as a message request. Groups, pages and chats where they've written to you send right away. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Auto reply",
+     "description": "Answers messages with replies you write in HushMessenger settings, when they have words you pick or any message at all. Replies go out through Messenger's own notification reply, encrypted chats too, once every five minutes per chat or as often as you pick, every message included. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Bigger chat preview",
+     "description": "Gives the chat more room in the preview you get when you press and hold a chat, and lets you scroll back through it there. The menu under it keeps a set height and scrolls when it has more items. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat preview",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Block Meta AI chats",
+     "description": "Stops chats with Meta AI and other AI bots from opening, from search, a link or your chat list. A group with an AI in it still opens. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Block screenshots in chats",
+     "description": "Stops a screenshot or a screen recording of a chat you have open, on this phone, and leaves the chat out of the app switcher's preview. Android refuses the screenshot itself, so it works in every chat and not only the disappearing ones. A chat that was already open needs opening again. The person you're chatting with still has their own phone to screenshot on. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Blur behind menus",
+     "description": "Blurs the screen behind the menu you get when you press and hold a chat or a message, and behind Messenger's other pop-up menus and sheets, like on an iPhone. Needs Android 12 or newer. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Bold and italic text",
+     "description": "Adds Bold and Italic to the menu that shows when you select words you typed. They're special Unicode letters, so they show on any phone, but screen readers may read them oddly. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Chat bar buttons in the + menu",
+     "description": "Move the camera, gallery and mic buttons into the + menu. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Chat folders",
+     "description": "Adds Add to folder to the menu you get when you press and hold a chat, so you can sort chats into folders of your own, like Family or Work. Press and hold the Messenger logo at the top of the chat list to show one folder or all chats. Folders stay on this phone, and search and notifications still reach every chat. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Clone install under another package name",
+     "description": "Installs a second copy of Messenger beside the first, with its own app name. Push notifications may not reach the copy. Pick it in Morphe Manager's Expert mode. Works as soon as you patch it in, with no switch.",
+     "category": "Fixes",
+     "options": [
+      {
+       "key": "cloneAppName",
+       "title": "App name",
+       "description": "The name shown under the copy's home screen icon. Up to 40 characters, starting with a letter or number.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Messenger Clone",
+       "values": {}
+      },
+      {
+       "key": "cloneFacebookPackage",
+       "title": "Facebook package to open",
+       "description": "Which Facebook app Messenger opens profiles and other links in. Leave com.facebook.katana for the regular app, or put in a Facebook clone's ID. HushFacebook's clone is com.facebook.katana.hush unless you renamed it. Sign-in and account sharing keep using the regular app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.facebook.katana",
+       "values": {}
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The copy's unique app ID, like com.facebook.orca.hush. Use words joined by dots, each starting with a letter. It can't match Messenger or another Meta app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.facebook.orca.hush",
+       "values": {}
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Copy voice message transcripts",
+     "description": "Adds Copy transcript to the menu you get by holding a voice message, once Messenger shows that message's transcript. It puts the words on your clipboard so you can paste them anywhere. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Voice messages",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Custom chat sounds",
+     "description": "Replaces the sounds Messenger plays as you send a message, once it has gone through, and for a new message while Messenger is open, each with an .ogg, .mp3, .m4a or .wav file (1 MB or less) that you choose. Pick them in Morphe Manager's Expert mode. Works as soon as you patch it in, with no switch.",
+     "category": "Sounds",
+     "options": [
+      {
+       "key": "inAppSoundFile",
+       "title": "In-app message sound",
+       "description": "Plays for a new message while Messenger is open. Your .ogg, .mp3, .m4a or .wav file, 1 MB or smaller. Leave it empty to keep Messenger's own sound.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": {}
+      },
+      {
+       "key": "sendSoundFile",
+       "title": "Send sound",
+       "description": "Plays as you send a message. Your .ogg, .mp3, .m4a or .wav file, 1 MB or smaller. Leave it empty to keep Messenger's own sound.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": {}
+      },
+      {
+       "key": "sentSoundFile",
+       "title": "Sent sound",
+       "description": "Plays once a message you sent has gone through. Your .ogg, .mp3, .m4a or .wav file, 1 MB or smaller. Leave it empty to keep Messenger's own sound.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": {}
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Custom launcher icon",
+     "description": "Makes Messenger's home screen icon white on black, black on white, or a square picture of your own. Pick it and its style or picture in Morphe Manager's Expert mode. Works as soon as you patch it in, with no switch.",
+     "category": "Theme",
+     "options": [
+      {
+       "key": "iconPicture",
+       "title": "Your own picture",
+       "description": "A square .png or .jpg, at least 108 by 108 pixels and 1 MB or smaller, that fills the whole icon in place of the style. Leave it empty to use the style.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": {}
+      },
+      {
+       "key": "iconStyle",
+       "title": "Icon style",
+       "description": "White on black draws Messenger's logo in white on a black icon. Black on white draws it in black on a white one.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "white-on-black",
+       "values": {
+        "Black on white": "black-on-white",
+        "White on black": "white-on-black"
+       }
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Custom new-message sound",
+     "description": "Replaces Messenger's new-message sound with an .ogg, .mp3, .m4a or .wav file (1 MB or less) that you choose. Pick it in Morphe Manager's Expert mode. Works as soon as you patch it in, with no switch.",
+     "category": "Sounds",
+     "options": [
+      {
+       "key": "soundFile",
+       "title": "Sound file",
+       "description": "Your .ogg, .mp3, .m4a or .wav file, 1 MB or smaller. Leave it empty to keep Messenger's own sound.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": {}
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Customize message actions",
+     "description": "Lets you choose the order of the actions you get by holding a message, and hide the ones you don't use, separately for messages you sent and messages you got. The first ones show in the row under the message and the rest under More. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Exact times in your chat list",
+     "description": "Shows the time each chat's last message came in your chat list, like 3:42 PM, instead of how long ago it was. Chats from the last week add the day, and older ones the date. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Export chat",
+     "description": "Adds Export chat to the menu you get when you press and hold a chat. It saves the messages with words that Messenger already keeps on this phone for that chat into a text file in Download/Messenger. Nothing is downloaded or scrolled for it, so older messages your phone never kept aren't in the file. Android 10 or newer. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Fix videos in chat heads",
+     "description": "Draws videos in a chat head like the rest of the chat instead of on a separate layer, which some phones showed as a black box that stayed on screen after the chat head closed. On the Huawei and Honor phones where that layer also leaves a box behind in the chat itself, every video is drawn this way.",
+     "default": true,
+     "category": "Fixes",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Fix videos that won't send",
+     "description": "Messenger stops two kinds of video with \"Unable to send\". One is a video whose only sound is xHE-AAC, which Facebook and Instagram now use. The other is a Samsung screen recording whose recorder tag Messenger's media check rejects. Whether you share one into Messenger from another app or pick it in a chat, the sound is converted to regular AAC, or the tag is dropped, so it sends. The picture isn't touched. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Floating tab bar",
+     "description": "Switches the tab bar at the bottom to the floating style Messenger is trying out, which sits over your chats instead of below them. Messenger may keep its usual bar on some screens. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Forward several messages",
+     "description": "Hold a message and tap Forward to get a list of the messages the chat has loaded, with the one you held already ticked. Pick more and Messenger's forward screen opens once for each, one after another, so you choose who gets it and tap Send each time. Scroll up in the chat first to reach older ones. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Gets Messenger's push notifications through microG-RE or Morphe MicroG instead of Google Play services. It also gives MicroG the signature of Meta's own Messenger for the Google services that check one. Only for phones with MicroG installed, since Messenger stops asking Google Play services. Install MicroG before you open the patched app, and pick which one under MicroG. Pick it in Morphe Manager's Expert mode. Works as soon as you patch it in, with no switch.",
+     "category": "Fixes",
+     "options": [
+      {
+       "key": "gmsCoreVendorGroupId",
+       "title": "MicroG",
+       "description": "Which MicroG the phone has. Morphe MicroG (app.morphe.android.gms) is 8.0 and newer, and what MicroG's download page gives now. microG-RE (app.revanced.android.gms) is MicroG 7 and older. Morphe MicroG installs beside microG-RE instead of updating it. Patch again if you move from one to the other.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe",
+       "values": {
+        "Morphe MicroG (8.0 and newer)": "app.morphe",
+        "microG-RE (MicroG 7 and older)": "app.revanced"
+       }
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Group chat notifications",
+     "description": "Chats from different people go up as one Messenger notification that expands to show each chat, instead of a notification each. Every chat still rings the way it does now, and Reply works on each one. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide AI sticker tools",
+     "description": "Hides the Generate and Generate AI sticker buttons, the AI sticker tab and AI sticker suggestions. Custom and music stickers in the Generate menu go with it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Stickers",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Add friend",
+     "description": "Takes the Add friend button out of the top bar of a chat with someone you aren't friends with. You can still add them from the chat's details page. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Add people in calls",
+     "description": "Takes the Add people button off the top right of the call screen, so nobody gets pulled into a call by a stray tap. Everything else on the call screen stays where it was. Your next call picks up the change. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Calls",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Chat Moments",
+     "description": "Hides Chat Moments in the menu. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Create story",
+     "description": "Takes the Create story tile off the start of the row of stories and notes above your chats. Your own story and note sit on that tile, so they go with it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Customize",
+     "description": "Takes the Customize button off the details page you get by tapping a chat's name, in group chats and in chats with one person. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Facebook shortcuts",
+     "description": "Hides Facebook buttons, profile and sharing shortcuts, and the Also from Meta and Subscriptions sections in the Menu tab. Handy if you only use Messenger. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Instants tab",
+     "description": "Hides the Instants tab some accounts get in the middle of the bar at the bottom, the pencil that opens the Instants camera. Restart Messenger to see the tab go. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Mark as read",
+     "description": "Hides Mark as read in the menu you get when you press and hold a chat in your chat list, so you can't mark a chat read by accident. Mark as unread stays. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Meta AI",
+     "description": "Hides the Meta AI floating button, toolbar button, tab and menu entries, AI in search and in @ suggestions, and the offer to summarize a chat's unread messages. Restart Messenger to see the tab go. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Notifications tab",
+     "description": "Hides the Notifications tab in the bar at the bottom. Restart Messenger to see the tab go. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide People You May Know",
+     "description": "Hides suggested people in chats, search and stories, and on the People and Notifications tabs, so you only see people you know. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide People tab",
+     "description": "Hides the People tab in the bar at the bottom. Restart Messenger to see the tab go. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide QR code",
+     "description": "Takes the QR code button out of your chat list's top bar and search bar, and the QR code out of the side menu and your profile. Restart Messenger to see it go. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Reels badge",
+     "description": "Hides the Reels notification badge. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Stories tab",
+     "description": "Hides the Stories tab in the bar at the bottom. Restart Messenger to see the tab go. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Suggested in search",
+     "description": "Hides the suggested people at the top of search before you type anything. People still come up when you search for them. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide Your story when sharing",
+     "description": "When you share a photo, video or link into Messenger from another app, your phone's share menu no longer offers Messenger's Your story, so it goes straight to Chats. The Send to list drops Your story too, so a tap on Add can't post it by mistake. Your chats and groups are still there. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide ad banners in business chats",
+     "description": "In a chat you started from a business's ad, hides the banner that shows that ad. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Business chats",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide avatar stickers",
+     "description": "Hides the avatar tab in the sticker keyboard. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Stickers",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide business reply suggestions",
+     "description": "Hides suggested replies in conversations with businesses. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Business chats",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide business typing suggestions",
+     "description": "Hides business suggestions that pop up as you type. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Business chats",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide call buttons",
+     "description": "Takes the audio and video call buttons out of a chat's top bar, business chats and the New message screen, so you can't tap one by accident. Calls still ring, and you can still join one that's going. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Calls",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide chat menu items",
+     "description": "Hides the items you pick from the menu you get when you press and hold a chat in your chat list. Press and hold any chat once, and that menu's items show up under this switch for you to pick. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide chat promotions",
+     "description": "Hides promotion banners inside conversations. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide chosen chats",
+     "description": "Adds Hide from chat list to the menu you get when you press and hold a chat. A hidden chat stays off your chat list when new messages come in, and search still finds it. Hiding stays on this phone, and you can unhide chats in HushMessenger settings. It doesn't stop notifications, so mute the chat in Messenger for that. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide event prompts",
+     "description": "Hides event promotion prompts inside chats. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide friend request cards",
+     "description": "Hides friend request cards in your chat list so they stop taking up room. It doesn't accept or decline anyone. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide games in calls",
+     "description": "Takes the games out of video calls, so nobody starts one by accident. They leave the call's menu and the list of things you can share in a call. Your next call picks up the change. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Calls",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide growth prompts",
+     "description": "Hides prompts to add more people, the tip sheets in notes (like Make my notes public), the Share your own story card after someone else's stories, and the Turn on active status line at the top of a chat. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide inbox promotions",
+     "description": "Hides promotion banners in your chat list. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide inbox tabs",
+     "description": "Hides the All, Unread and Groups tabs above your chats. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide joined community chats",
+     "description": "Hides the community chats you joined from your main chat list. Search and community folders still show them. Messages and unread counts don't change. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide messages with your words",
+     "description": "Hides messages that have words you choose, which you type below separated by commas. A message that arrives with one of them shows as [hidden] in the chat instead of its words, and no notification goes up for it. Nothing is sent back and nothing is deleted, so the message is still there for whoever sent it, and the messages you send go out as they always did. The chat list's last line still shows Messenger's own preview of the message. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide people you don't know in search",
+     "description": "Hides the people you aren't friends with when you type in search, so you don't message a stranger by mistake. Your friends and groups still come up. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide pictures on the Blocked list",
+     "description": "Hides people's profile pictures on the list of people you've blocked, under Privacy and safety. Their names and Unblock stay. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide profile menu items",
+     "description": "Hides the items you pick from the menu you get when you tap someone's picture beside their message in a chat. Tap one picture once, and that menu's items show up under this switch for you to pick. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide read receipts",
+     "description": "Opening a chat no longer tells people you read their message, and the chat stays unread on this phone. Marking it read yourself, replying in it or reacting to a message marks it read and shows Seen, like Messenger does. Group chats aren't tested. Hide Delivered, under it, also holds back the Delivered tick in ordinary chats. Messenger's own Read receipts setting under Privacy & safety marks chats read without showing Seen. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide recent reels in search",
+     "description": "Hides the reels you watched lately from search before you type anything. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide stories and notes",
+     "description": "Hides the row of stories and notes above your chats, and the story rings around profile pictures. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide tab badges",
+     "description": "Hides the red dots and counts on the tabs at the bottom and on the Facebook button at the top. Turn on Keep for any you still want. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide tab labels",
+     "description": "Takes the words off the tabs at the bottom and leaves the icons on their own. Screen readers still name every tab. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide the Get started tip",
+     "description": "Takes the Get started title and the Tap to send a message line off an empty chat list. Restart Messenger to see it go. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide the Instants button",
+     "description": "Hides the + button that slides in at the right edge of your chat list and the one under your chat heads. Both open Instants. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide the new message button",
+     "description": "Takes the new message button off the top of your chat list. You can still start a chat by searching for someone. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide the quick reaction button",
+     "description": "Takes the like, or the emoji your chat uses instead, off the end of the message box, so a slip of the thumb can't send it. Start typing and Send shows up there as usual. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide the recent photo card",
+     "description": "Stops the card above the message box that offers to send the screenshot, photo or video you just took. You can still send it from the gallery. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide the status bar",
+     "description": "Hides Android's status bar, with the clock and battery, while you use Messenger. A swipe down from the top of the screen shows it for a moment. Android's navigation bar stays as it is. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Fonts and screen",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide the tab bar while scrolling",
+     "description": "Slides the tab bar at the bottom out of the way as you scroll down your chats and brings it back when you scroll up. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hide typing indicator",
+     "description": "Stops Messenger from showing others when you're typing, even in end-to-end encrypted chats. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Hold stories at the end",
+     "description": "Keeps a story on screen when it ends instead of moving on to the next one, so you go on with a tap or a swipe. Photos and videos both wait, and the last story stays open until you close it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Ignore the swipe up for disappearing messages",
+     "description": "Swiping up at the bottom of a chat no longer turns on disappearing messages, so a scroll can't set the timer by accident. You can still change it in the chat's settings. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Install beside Meta apps",
+     "description": "Lets your patched Messenger install next to Facebook and other Meta apps. Without it, the apps can clash over shared permissions and the install can stop at a blank screen. Works as soon as you patch it in, with no switch.",
+     "default": true,
+     "category": "Fixes",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Invisible buttons",
+     "description": "Makes buttons you pick invisible or partly see-through while they keep their place, their size and what they do, so a tap still lands. Works on the chat list, inside chats and in menus, HushMessenger's own buttons included. Good for a button you keep hitting by mistake or one you'd rather not look at. Pick them in HushMessenger settings, where every button Messenger has shown you is listed by the name a screen reader says for it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Jump to the first message or a date",
+     "description": "Long press a chat's name at the top of the chat to jump to its first message or to a day you pick. An arrow at the bottom left of a chat goes to its first message, and a long press on the arrow asks for a day. Tapping one of the dates between the messages opens the same day picker on that day. Messenger loads a chat a page at a time, so it scrolls back with a count on screen until it gets there, and Cancel stops it. It can only go as far back as Messenger can load. When the chat has messages you hadn't read, the long press also offers the first of them. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Keep a message log",
+     "description": "Saves each message when its notification arrives, so you can still read it if it's unsent, and marks the ones that were. Works in end-to-end encrypted chats too. Stays on your phone. A clock next to the new message button in Chats can open the log too, and so can a row in the menu you get when you press and hold a chat, which opens just that chat's messages. Log chats that don't notify, under it, adds muted and restricted chats without notifying you. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Keep a renamed copy working",
+     "description": "Keeps a copy of Messenger working when another patch gives it a new package name. Without it the copy stops at its loading screen, and its attachments and muted chats go to the Messenger it was copied from. HushMessenger's own Clone install already does this for the copies it makes. Works as soon as you patch it in, with no switch.",
+     "default": true,
+     "category": "Fixes",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Keep chat pop-ups",
+     "description": "Messenger can turn off message pop-ups for good when it expects a chat head to show. This stops that and brings them back on a phone where it already happened, unless you lowered them yourself in Android's settings or picked Chat heads under Allow chat bubbles.",
+     "default": true,
+     "category": "Fixes",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Keep emoji search on emoji",
+     "description": "Typing while the emoji keyboard is open no longer jumps to sticker search. The keyboard stays on emoji. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Stickers",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Keep taps in the chat preview",
+     "description": "A tap on the chat in the preview you get when you press and hold a chat no longer opens it. Your taps go to the chat itself, so its arrow down to the newest message works, and Open chat at the top of the menu under it opens the chat. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat preview",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Keep the old icons",
+     "description": "Keeps Messenger's old icons in the tab bar, chats and menus when Meta tries its redrawn icon set on your account. If you never got the new icons, nothing changes. Restart Messenger after you change it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Keep the search bar",
+     "description": "Brings back the search bar at the top of your chat list when Messenger has swapped it for a search icon. Restart Messenger after changing it. If Messenger never gave you the icon, nothing changes. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Keep typed emoticons as text",
+     "description": "Messenger draws :) :( :/ :D ;) :P and the like as emoji, in the message box and in your chats. With this on they stay the way you typed them on your phone. What you send was always the text, so the other person's app still draws it its own way. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Keep unsent messages",
+     "description": "Keeps messages on screen after someone unsends them, marked [unsent]. In end-to-end encrypted chats it keeps the words Messenger already showed you, in the chat or a notification, until Messenger restarts. Group chats aren't tested. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Keep voice messages playing",
+     "description": "A voice message you're playing keeps going when you leave the chat or Messenger, with Pause and Stop in a notification. It still stops at its end, when you pause it, or when another app starts playing sound. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Voice messages",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Live captions on calls",
+     "description": "Shows what the other people say during a call as captions over Messenger. Your phone makes them itself, and it can translate them into your language and read them aloud. It needs Android 13 or newer with speech recognition on the phone. While it's on, calls use Android's regular audio path instead of Messenger's own, and Messenger needs a restart after you change it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Calls",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Lock chosen chats",
+     "description": "Adds Lock this chat to the menu you get when you press and hold a chat. A locked chat stays blank until your fingerprint, face or screen lock opens it, and locks again when you leave Messenger. Its notifications say New message, without the words or who sent them. Needs Android 11 or newer and a screen lock. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Mark as read button",
+     "description": "Puts Messenger's Mark as read icon in a chat's top bar while Hide read receipts is on. Opening the chat still sends nothing, and a tap on the icon sends Seen and marks the chat read. When the bar is full it takes the place of the chat details button (tapping the chat's name opens the same page), or of another button that isn't for calls when a chat doesn't have one, so the call buttons stay put. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Mark as read stays on this phone",
+     "description": "Messenger's Mark as read on a chat in your list tells the other person you read their message. With this on it clears the unread look on this phone only and nothing goes to Messenger. A new message in the chat brings the unread look back. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Mark chats read on this phone",
+     "description": "Clears the unread look of a chat you've opened while Hide read receipts is on, so the chat list stops showing it bold with a count. Nothing goes to Messenger, so the other person still isn't told you read it. A new message in the chat brings the unread look back. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Material You theme",
+     "description": "Colors Messenger's dark mode with your wallpaper colors on Android 12 and newer, and a fixed blue on Android 11. Turn on dark mode in Messenger first. Light mode keeps its colors unless you turn on Light mode accent. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Notify for message requests",
+     "description": "Messages from people you aren't friends with notify you like your other chats instead of waiting unseen in Message requests. Spam still doesn't notify, and end-to-end encrypted chats aren't covered. The chat stays in Message requests until you accept it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Notify for restricted chats",
+     "description": "Chats with people you've restricted notify you like your other chats. A chat you've muted stays quiet. Restricted people still can't see when you're active or when you've read their messages. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Offer View once in every chat",
+     "description": "Messenger's gallery shows the View once toggle in some chats only, so a group never gets it. This offers it everywhere the gallery opens. Whether the other side's Messenger treats it as View once is still up to Meta. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Open settings from menu",
+     "description": "Adds a HushMessenger entry to Messenger's Menu tab and side menu, and makes a long press on the Messenger logo at the top of Chats or on the Menu tab's title open these settings too. Works as soon as you patch it in. The settings App tab can turn off each way in, as long as one stays on.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Open the chat list from notifications",
+     "description": "Tapping a message notification opens Messenger on your chat list instead of the chat, so the chat doesn't open and isn't marked Seen until you pick it. Messenger starts over on the chat list, so a screen you left open in it closes. Reply and the notification's other buttons work as before. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Open web links externally",
+     "description": "Opens web links (http and https) in your default browser instead of inside Messenger. Other link types work as before. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Links and bubbles",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Open your gallery app",
+     "description": "The gallery button in a chat opens your phone's own gallery app. One photo or video opens in Messenger's editor for that chat, ready to send. Pick several and Messenger's Send to sheet opens with all of them and that chat at the top. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Paste a photo into the chat",
+     "description": "A photo you paste into a chat goes into the chat's message box the way a pick from your gallery does, instead of going out on its own. Nothing is sent until you tap Send, so you can add a caption or change your mind. Pasted text and the keyboard's GIFs work as they did. Open the chat again after turning this on. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Pin more chats",
+     "description": "Lets you pin chats past Messenger's limit and puts Pin back on chats that don't offer it. Pins past the limit stay on this phone, so they won't show on your other devices. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Play the next voice message",
+     "description": "When a voice message you play reaches its end, the next voice message further down the chat starts by itself, so a run of them plays through. It stops after the last one, and pausing works as usual. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Voice messages",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Play video links in the chat",
+     "description": "Plays a shared YouTube, TikTok, Instagram or Facebook video in a window over the chat instead of sending you to the app or the browser. The video comes from the site's own player, so nothing is downloaded and the window keeps no cookies. Shortened links (youtu.be aside), Facebook stories and anything that isn't a video page open the way they always did. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Links and bubbles",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Preview chats on long press",
+     "description": "Pressing and holding a chat opens Messenger's own preview of it, with the chat's menu underneath, so you can peek at a chat without opening it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat preview",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Put gallery picks in the chat",
+     "description": "With Open your gallery app on, what you pick goes into the chat's message box the way Messenger's own gallery puts it there, instead of the editor or the Send to sheet. Nothing goes out until you tap Send. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Put your words above the photo",
+     "description": "Type something, attach a photo or video, and your words go out first, as their own message above it, instead of underneath. Mentions still work. With nothing typed, nothing changes. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Quiet incoming calls",
+     "description": "Calls still come in, but Messenger doesn't ring, vibrate or pop the call up over your screen. The call waits in the notification shade with Answer and Decline. A call you miss still shows in the chat. Only chosen chats keeps this to the chats you pick, and every other call rings. If the Facebook app is on your phone, it can still ring for the same call. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Calls",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Quiet mode",
+     "description": "A break from Messenger. Pick 15 minutes, an hour, two hours, eight hours or until you end it yourself, and nothing from Messenger makes a sound or vibrates for that long. Messages and calls still arrive and wait in the notification shade, so nothing goes missing. Every night, under it, does the same between two times you pick. Anyone on your Special contacts list still comes through. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Quiet the chat heads notice",
+     "description": "Keeps the Chat heads active notice off a paired watch and stops it alerting again each time another chat head opens. Android needs the notice on the phone while chat heads run, so it stays in the notification shade, silent and at the bottom. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "React to stories with any emoji",
+     "description": "Adds a + at the end of the emoji row under a story. Tap it, type or paste any emoji, and it goes out as your reaction. The last few you picked stay in the row. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Recent themes first",
+     "description": "Remembers the themes each chat has had on this phone and puts that chat's recent ones first in Messenger's theme picker, so a theme you changed by accident is one tap away. A theme Messenger no longer offers stays gone. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Record calls",
+     "description": "Adds a Record button over Messenger during a call. The call goes into one sound file in Recordings/Messenger Calls on your phone (Music/Messenger Calls on Android 10 and 11). While it's on, calls use Android's regular audio path instead of Messenger's own, and Messenger needs a restart after you change it. Messenger doesn't tell the other people, and recording laws differ from place to place, so get everyone's OK first. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Calls",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Remove photo details",
+     "description": "Takes where and when a photo was taken, and the camera it came from, out of the photos you send. The photo still shows the right way up. Small photos that Messenger would send untouched get re-saved first, like bigger ones already are. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Restore old emoji drawer",
+     "description": "Turns off Meta's redesigned emoji keyboard, so you keep the earlier layout. Restart Messenger after changing it. If Meta never gave you the redesign, nothing changes. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Stickers",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Restore screens on re-signed builds",
+     "description": "Patching and signing Messenger yourself can break some of its screens. This makes Messenger's signature check pass again, including for a Facebook you patched with the same key, and lets Threads and Instagram video links open in a Threads or Instagram you patched yourself. Works as soon as you patch it in, with no switch.",
+     "default": true,
+     "category": "Fixes",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Round chat bubbles",
+     "description": "Gives every message bubble full round corners, so messages sent one after another don't get tighter corners where they meet. Restart Messenger to see it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Save any story",
+     "description": "Adds Save to the More options menu on other people's stories, so you can keep their photo or video on your phone. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Save button for voice messages",
+     "description": "Adds Save voice message to the menu you get by holding a voice message, for saving just that one. It goes in the same folder as Save voice messages you play, and that switch can stay off. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Voice messages",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Save voice messages you play",
+     "description": "Each voice message you play is also saved to Recordings/Messenger (Music/Messenger on Android 10 and 11), so your file manager and other players can open it. Playing it again doesn't save another copy. Needs Android 10 or newer. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Voice messages",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Scheduled messages",
+     "description": "Adds Schedule a message to the menu you get when you press and hold a chat. Write the message and pick a day and time, and HushMessenger sends it from this phone then, through Messenger's own notification reply, so encrypted chats work too. The phone has to be on, and you can see or cancel what's waiting in HushMessenger settings. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Screen refresh rate",
+     "description": "Pick the refresh rate Messenger asks your screen for. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Fonts and screen",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Search saved messages",
+     "description": "Adds a button to a chat's search results that searches the messages saved on this phone, for old chats Messenger's own search finds nothing in. It works in chats that aren't end-to-end encrypted, and it can only find what the phone has loaded. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "See-through tab bar",
+     "description": "Lets your chats show through the floating tab bar at the bottom, as much as you pick in HushMessenger's settings. The tab you're on and the icons stay as they are. Needs Floating tab bar, or Messenger's own floating bar. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Select all chats",
+     "description": "Adds a Select all button next to Delete, Archive and Hide when you pick chats with Select chats. It picks every chat your list has loaded, and once they're all picked it reads Unselect all. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Send Instants from your gallery",
+     "description": "Tapping the shutter in Instants opens your phone's gallery app instead of taking a photo. The photo you pick goes out as the Instant, cut to the camera's shape. Back out of the gallery and nothing is sent. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Send photos at original quality",
+     "description": "With HD on, sends a JPEG photo at its full size instead of Messenger's smaller copy, so it stays sharp. Location is still removed. Photos over 20 MB are still made smaller. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Send videos without re-encoding",
+     "description": "Sends a video as the original file instead of a recompressed copy, when Messenger allows it. Videos over 25 MB, edited videos and some formats are still compressed. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Send with Enter on a keyboard",
+     "description": "In a chat, the Enter key of a keyboard you plugged in or paired sends your message, and Shift+Enter starts a new line. The on-screen keyboard's Enter stays as it is. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Fonts and screen",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Show Instants tab",
+     "description": "Puts Instants in the middle of the bar at the bottom, where Messenger has it on some accounts. Turn on Hide the Instants button too to take the + out of Chats. Restart Messenger to see the tab. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Show Menu tab",
+     "description": "Puts Messenger's own Menu tab in the bar at the bottom on accounts that get the side menu instead. Restart Messenger to see the tab. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Show People tab",
+     "description": "Puts the People tab back in the bar at the bottom, right after Chats, on accounts where Messenger took it away. Restart Messenger to see the tab. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Show Remove contact",
+     "description": "Adds Remove contact back to the menu for people you aren't friends with. It takes them out of your Messenger contacts without blocking them. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Show pinned messages",
+     "description": "Shows a bar under the chat's name with its newest pinned message, in end-to-end encrypted chats. Tap it to jump to the message. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Show settings tab",
+     "description": "Puts Messenger's own settings tab at the end of the bar at the bottom, with your picture on it, so your account settings are one tap away. Restart Messenger to see the tab. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Show the 40-character code option",
+     "description": "Bring back the 40-character recovery code row in Message storage. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Skip passkey sign-in",
+     "description": "Signing in no longer offers a passkey from this phone, so Facebook falls back to approving the login from another device you're signed in on, the way it does for an account with no passkey. A patched Messenger can't pass Facebook's passkey check, and that's what leaves some logins going round the browser check again and again. While it's on, Messenger can't use a passkey for its encrypted backups either, so leave it off unless a login is stuck. Turn it on in HushMessenger settings > Controls. A long press on Messenger's home screen icon opens those settings when the login won't let you through. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Slide chats in and out",
+     "description": "Slides a chat in from the side when you open it and back out when you go back. Chat heads and bubbles keep their own animations. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Smaller stories row",
+     "description": "Draws the row of stories and notes above your chats smaller, by the size you pick in HushMessenger's settings, so more of it fits across the screen. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Sound in the open chat",
+     "description": "Plays Messenger's in-app message sound when a message comes into the chat you have open. Messenger already does that for likes and stickers. A silent phone or Messenger's own In-app sounds switch still keeps it quiet. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Special contacts",
+     "description": "Adds Track this person to the menu you get when you press and hold a chat with one person. HushMessenger then keeps a history of when they come online, go offline, type to you and change their name, from what Messenger already shows you. The history stays on this phone, and you can read it in HushMessenger settings. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Spoof package version",
+     "description": "Gives Messenger a high version number so the Play Store stops offering Meta's updates. Messenger may report it to Meta. Going back means uninstalling first, which erases its data. Pick it in Expert mode. Works as soon as you patch it in, with no switch.",
+     "category": "Updates",
+     "options": [
+      {
+       "key": "versionCode",
+       "title": "Version number",
+       "description": "A whole number up to 2147483647, no lower than the Messenger you're patching. Pick one higher than Messenger's version in the Play Store, or it will keep offering updates. The default is the highest Android allows.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 2147483647,
+       "values": {}
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Square chat bubbles",
+     "description": "Draws message bubbles with squarer corners, all at a size you pick in HushMessenger settings, like LINE or KakaoTalk. It wins over Round chat bubbles when both are on. Restart Messenger to see it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Square profile pictures",
+     "description": "Shows profile pictures as squares instead of circles, or as rounded squares with Round the corners on. Restart Messenger after changing it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Stop ad attribution uploads",
+     "description": "Stops the job that reads your phone's advertising ID and sends it to Meta with your ad tracking setting. The ID itself doesn't change. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tracking",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Stop analytics uploads",
+     "description": "Stops the background services Messenger uses to upload usage statistics. It still records them on your phone, and they can upload after you turn this off. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tracking",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Stop app list and device ID sharing",
+     "description": "Stops Messenger from going through the apps on your phone to find other Meta apps, and from asking them for the device ID Meta uses to link the apps on one phone. Messenger keeps the ID it already has. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tracking",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Stop attention time logging",
+     "description": "Stops the report Messenger files when you leave a screen, which says how long you looked at each thing on it, in what order, and how often you came back. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tracking",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Stop inbox and ad link logging",
+     "description": "Stops two reports Messenger logs. One says which part of your chat list was on screen, which Messenger files under inbox ads. The other says which ad brought you in when a link from an ad opens a chat. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tracking",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Stop live connection logging",
+     "description": "Drops the health reports and push logging Messenger sends over its live connection (MQTT). Messenger sends most of its traffic another way, so there's often little for it to drop. Messages, calls and active status keep working. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tracking",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Stop nearby scans",
+     "description": "Stops Messenger from reading the list of Wi-Fi networks around you, and hides the name and hardware address of the one you're connected to, the way Android does when Messenger can't see your location. Also stops the timer it can run while it's open to check your location and scan for Wi-Fi networks and Bluetooth devices. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tracking",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Swipe between tabs",
+     "description": "Swipe sideways on your chats to move to the next tab in the bar at the bottom, instead of reaching down for its button. Hidden tabs are skipped, and a list that scrolls sideways keeps the swipe. Restart Messenger after you turn it on. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Thin story rings",
+     "description": "Draws the colored ring around a profile picture with a story thinner, at a width you pick in HushMessenger settings, so it takes less room. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Translate messages",
+     "description": "Shows messages written in another language in your phone's language, with the original words under them. Your phone's own translator does it, the one Live captions on calls uses, so nothing is sent anywhere and there's no account or key to set up. A language your phone has no translation for stays as it is. A message already on screen when its translation is ready changes the next time the chat draws it. Android 13 and newer. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Conversations",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Translucent chat bars",
+     "description": "The chat's top bar and message box go see-through, with the messages scrolling under them and showing through blurred, the way the bars on an iPhone do it. Needs Android 12 or newer. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Typing in your chat list",
+     "description": "Writes typing over a chat's last message in your list while the other person types, instead of only showing it once you're in the chat. Messenger carries this already and Meta's server keeps it off. Restart Messenger to see it start. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Unsend several messages",
+     "description": "Adds a Pick more button to the Unsend dialog you get by holding a message you sent. It lists your messages the chat has loaded, with Select all, and unsends the ones you pick one after another, the same way Unsend does for one. Where holding a message offers Delete instead, Delete messages gets a Select all button too. Scroll up in the chat first to reach older ones. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Chat menu",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Use system emoji",
+     "description": "Shows emoji in your phone's own style instead of Messenger's. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Fonts and screen",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Use the phone's camera app",
+     "description": "The camera button in a chat opens your phone's own camera app. The photo then opens in Messenger's editor, ready to send. Its Ask photo or video option records videos too. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Photos and videos",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Use your own font",
+     "description": "Shows Messenger's text in your phone's font instead of Meta's, or in a .ttf or .otf file you pick in HushMessenger settings. Emoji don't change. Restart Messenger after changing it. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Fonts and screen",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "View stories anonymously",
+     "description": "Opens other people's stories and Instants without adding you to their viewer list. Messenger still marks them as seen on your side. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Write longer notes",
+     "description": "Type more than 60 characters in a note. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Your own Chats background",
+     "description": "Puts a picture you pick in HushMessenger's settings behind your chat list, dimmed as much as you choose so names and messages stay easy to read. Other tabs keep Messenger's background. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Your own chat sounds",
+     "description": "Plays sound files you pick instead of Messenger's send, sent and in-app message sounds, and you can change them any time without patching again. Messenger still decides when each one plays. Your new-message notification can ring with one of yours too. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Your own home header",
+     "description": "Puts words or a picture of your own at the top of the chat list in place of Messenger's wordmark. Type the words or pick the picture in HushMessenger settings. With neither, the wordmark stays. It can also center the header and color the wordmark or the words. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Your own tab icons",
+     "description": "Swaps the icons in the bar at the bottom for plain outlined ones, and lets you put your own picture on any tab. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.",
+     "default": true,
+     "category": "Tab bar",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 121,
+   "updated": "2026-12-26",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Messenger Advertising ID Opt-out",
+     "description": "Remove the Google Play services advertising ID permission for Android 13 and later. Ads may still appear.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Allow Landscape",
+     "description": "Remove the portrait lock in the manifest and ignore the app's own orientation requests so screens rotate with the device. Layouts may look stretched, and full-screen video no longer forces landscape.",
+     "category": "Messenger · Display",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Allow Screenshots",
+     "description": "Stop the app from marking windows secure, so view-once media and protected screens can be captured.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Appear Offline",
+     "description": "Report yourself as not active, so your Active Now status is not shown. Other people's active dots keep working. Applies from the next time Messenger restarts.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Approximate Location Only",
+     "description": "Remove precise location permission and retain approximate access. Live location sharing may stop working.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Auto Reply",
+     "description": "Answer one-to-one message notifications with your own text, at most once per person every 30 minutes. Nothing is sent until you enter a text.",
+     "category": "Messenger · Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Block Screenshot Detection",
+     "description": "Do not listen for screenshots or screen recordings, so the other person is not told about them.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Block Telemetry Services",
+     "description": "Disable the analytics upload alarm and job service, the memory-dump uploader, the notification log service and the crash-loop bug report service. Other analytics paths inside the app are not touched, and queued logs stay on the device.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Block Update Prompts",
+     "description": "Do not start the in-app update screen.",
+     "category": "Messenger · Cleanup",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Blur Behind Menus",
+     "description": "Blur the screen behind dialogs and menus on Android 12 and newer.",
+     "category": "Messenger · Display",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Custom Message Sound",
+     "description": "Play a notification sound you choose for messages.",
+     "category": "Messenger · Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Disable Audience Network",
+     "description": "Disable the Audience Network ad activity so it can no longer open. Other ad code is not touched.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Disable Typing Indicator",
+     "description": "Stop sending the typing indicator while you write, in regular and end-to-end encrypted chats.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Full Quality Photos",
+     "description": "Encode photos you send at the highest JPEG quality. Messenger may still resize them. Uploads are larger.",
+     "category": "Messenger · Media",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide AI Stickers",
+     "description": "Refuse the generated sticker tab and the AI sticker suggestion row.",
+     "category": "Messenger · Meta AI",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Ads and Promotions",
+     "description": "Refuse the business ad, marketing message and quick promotion plugins in the chat list and in chats.",
+     "category": "Messenger · Ads",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Avatar Stickers",
+     "description": "Refuse the avatar sticker tab and suggestion rows.",
+     "category": "Messenger · Cleanup",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Chat Info Items",
+     "description": "Remove Customize, Add friend and Moments entries from chat information.",
+     "category": "Messenger · Cleanup",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Clutter Prompts",
+     "description": "Hide people suggestions, friend request cards, upsell banners, event prompts, business reply suggestions and the Reels badge.",
+     "category": "Messenger · Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Community Chat Suggestions",
+     "description": "Refuse suggested community chat lists.",
+     "category": "Messenger · Cleanup",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Extra Tabs",
+     "description": "Refuse the content of the People and Notifications tabs.",
+     "category": "Messenger · Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Facebook Button",
+     "description": "Remove the Facebook shortcut button from the top bar of the chat list.",
+     "category": "Messenger · Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Friend Cards",
+     "description": "Refuse friend request and people suggestion rows in the chat list and menu.",
+     "category": "Messenger · Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Games",
+     "description": "Refuse the game entry points in the composer, the chat list and the games tab.",
+     "category": "Messenger · Cleanup",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Inbox Promotions",
+     "description": "Remove growth prompts and quick-promotion cards from the chat list.",
+     "category": "Messenger · Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Inbox Subtabs",
+     "description": "Remove the row of inbox sub-tabs above the chat list.",
+     "category": "Messenger · Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Instants",
+     "description": "Refuse the Instants toolbar button, notifications and feature plugins.",
+     "category": "Messenger · Cleanup",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Mark as Read",
+     "description": "Remove the Mark as read entry from the chat list long-press menu.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Messages by Word",
+     "description": "Do not post a message notification that contains one of your words. The message stays in the chat.",
+     "category": "Messenger · Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Meta AI",
+     "description": "Hide the Meta AI floating button, toolbar button, tabs and menu entries. Existing Meta AI chats still open.",
+     "category": "Messenger · Meta AI",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide New Message Button",
+     "description": "Refuse the compose button in the chat list toolbar.",
+     "category": "Messenger · Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide QR Code",
+     "description": "Refuse the QR code toolbar button and menu entry.",
+     "category": "Messenger · Cleanup",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Quick Reaction Button",
+     "description": "Refuse the quick reaction button beside the composer.",
+     "category": "Messenger · Cleanup",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Read Receipts",
+     "description": "Stop reporting Seen to senders. Unread badges may stay, and marking a chat read by hand may not reach the sender or your other devices.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Status Bar",
+     "description": "Hide the system status bar on Messenger screens.",
+     "category": "Messenger · Display",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Stories Tray",
+     "description": "Remove the stories and notes row at the top of the chat list.",
+     "category": "Messenger · Inbox",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Story Interstitial Cards",
+     "description": "Refuse the friend and active-now cards shown between stories.",
+     "category": "Messenger · Cleanup",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Tab Bar",
+     "description": "Hides the whole bottom tab bar (Chats, People, Meta AI, Notifications, Menu). Individual tabs cannot be hidden: they are drawn as one container whose children are not separately addressable.",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hide Video Call Button",
+     "description": "Remove the video call and join call buttons from the chat header. Incoming calls are not changed.",
+     "category": "Messenger · Display",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Highest Refresh Rate",
+     "description": "Ask for the fastest refresh rate the screen offers at its current resolution. Uses more battery.",
+     "category": "Messenger · Display",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Hold Stories",
+     "description": "Stay on a story when it finishes instead of moving on. Taps and swipes still move.",
+     "category": "Messenger · Display",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Keep a Message Log",
+     "description": "Save the text of notified messages on this phone, so it stays readable after an unsend. Only messages that raised a notification are kept. Stored unencrypted in app-private storage.",
+     "category": "Messenger · Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Limit Installed App List",
+     "description": "Answer the app's installed-package queries with system and Meta apps only.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Open Chat List From Notifications",
+     "description": "Tapping a message notification opens the chat list instead of the chat.",
+     "category": "Messenger · Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Open Links Externally",
+     "description": "Open web links in your default browser, without the redirect wrapper and tracking parameters.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Plain Search Bar",
+     "description": "Replace the chat list search bar hint \"Ask Meta AI or search\" with the app's default search hint. The bar still opens search, and Meta AI answers inside search results are not removed.",
+     "category": "Messenger · Meta AI",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Quiet Mode",
+     "description": "Post message notifications on a silent channel. Calls are not changed.",
+     "category": "Messenger · Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Read-only Address Book",
+     "description": "Remove permission to write device contacts. Contact reads remain optional. Contact sync may be limited.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Remove Conflicting Permission Declarations",
+     "description": "Stop declaring the two permissions shared with other Meta apps, so a re-signed build can install beside them. Sharing data with those apps stops working.",
+     "category": "Messenger · Packaging",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Remove QuickSnap Entry Points",
+     "description": "Disable the QuickSnap widget reinstall receiver and any QuickSnap widget component still enabled. The in-app camera is unchanged.",
+     "category": "Messenger · Cleanup",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Save Played Voice Messages",
+     "description": "Keep a copy of each voice message you play in Music/Messenger voice. Android 10 and newer.",
+     "category": "Messenger · Media",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Save Viewed Stories",
+     "description": "Download the photo or video of each story you view to Pictures/Messenger stories.",
+     "category": "Messenger · Media",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Separate Install",
+     "description": "Experimental separate package for a merged APK. Cross-app sign-in, sharing and notifications may be unavailable.",
+     "category": "Messenger · Packaging",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Settings Screen",
+     "description": "Adds a second launcher icon, Messenger Patches, with switches for the hide and privacy tweaks so they can be turned on and off without re-patching.",
+     "category": "Messenger · Settings",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Silence Group Chats",
+     "description": "Post group chat notifications on a silent channel.",
+     "category": "Messenger · Notifications",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Spoof Version",
+     "description": "Change the version name and code shown to the system and to the server. A higher code blocks later stock updates.",
+     "category": "Messenger · Packaging",
+     "options": [
+      {
+       "key": "versionName",
+       "title": "Version name",
+       "description": "Letters, digits, dot, dash and underscore, up to 40 characters.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "591.1.0.72.94",
+       "values": null
+      },
+      {
+       "key": "versionCode",
+       "title": "Version code",
+       "description": "Integer from 1 to 2147483647.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "348119500",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Stop Device ID Sharing",
+     "description": "Disable the provider and receiver that exchange a family device ID with other Meta apps. Signing in from those apps may need a password again.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Stop Install Referrer",
+     "description": "Remove the Play install referrer permission and disable the referrer receiver, which ends install attribution. Check for startup errors after patching.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger Stop Nearby Scans",
+     "description": "Remove the local network and legacy Bluetooth permissions. Bluetooth connect for headsets stays. LAN discovery may stop.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    },
+    {
+     "name": "Messenger View Stories Anonymously",
+     "description": "Open stories without telling their author. Your own seen state is still kept on this phone.",
+     "category": "Messenger · Privacy",
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "anhtuan1402/aqua-patches",
+   "url": "https://github.com/anhtuan1402/aqua-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "anhtuan1402",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/anhtuan1402/aqua-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=anhtuan1402/aqua-patches",
+   "patches": [
+    {
+     "name": "Allow screenshots & screen recording",
+     "description": "Removes FLAG_SECURE restrictions on ephemeral, disappearing, View Once, Quicksnap, and video-call viewers so screenshots and screen recordings work freely. Supports live toggling in Settings.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Anonymous story viewing",
+     "description": "View Messenger Stories without sending seen receipts to the author (toggleable live in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Appear offline",
+     "description": "Stops Messenger from reporting your active status while keeping others' active dots visible (starts off; toggleable in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Check for patch updates",
+     "description": "Notifies you inside Messenger when a newer Aqua patch version is published on GitHub.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Confirm before calling",
+     "description": "Shows a confirmation dialog before placing a voice or video call in Messenger to prevent accidental taps.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Disable screenshot detection",
+     "description": "Prevent Messenger from detecting screenshots or screen recordings and notifying the other person in Vanish Mode or E2EE chats (toggleable live in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Blocks Messenger's in-app Play Core update prompts.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "External browser & clean links",
+     "description": "Opens links in your external browser, unwraps l.facebook.com redirect shims, and strips tracking parameters (fbclid, utm_*, mibextid).",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Hide Meta AI",
+     "description": "Hide the floating Meta AI Inbox button and Meta AI bottom navigation tabs (toggleable in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Hide Stories tray and extra tabs",
+     "description": "Optionally hide the top Stories / Notes / Active Now tray and extra bottom navigation tabs (Stories, Calls, People, Games) from Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Hide inbox ads and promos",
+     "description": "Hide Messenger Inbox ads, sponsored units, quick promotion banners, PYMK cards, and suggested community clutter (toggleable in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Hide read receipts",
+     "description": "Prevent Messenger from sending \"Seen\" read receipts when viewing conversations (toggleable live in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Hide typing indicator",
+     "description": "Prevent Messenger from broadcasting your \"Typing...\" status to others while composing (toggleable live in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Hold stories at the end",
+     "description": "Keeps a Messenger story on screen when it finishes instead of auto-advancing to the next one (starts off; toggleable in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Keep unsent messages",
+     "description": "Keeps messages on screen after someone unsends them, marked [unsent]. In E2EE chats it preserves text already shown in the chat or a notification (starts off; toggleable in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Liquid Glass navigation bar",
+     "description": "Enables Messenger's native floating pill bottom tab bar with real-time GPU frosted blur over chats (Android 12+) and automatic hide-on-scroll. Configurable in Aqua Settings.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Preview chat on long press",
+     "description": "Unlocks Messenger's native long-press chat preview in Inbox, E2EE, and Message Requests with smooth drag-to-scroll inside the preview without marking conversations as read.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Send original quality videos",
+     "description": "Skips Messenger video re-encoding and sends original video files up to 25 MB (toggleable in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@591.1.0.72.94",
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Bigger chat preview",
+     "description": "Gives the long-press chat preview 65% of the preview height without shrinking for long menus, and lets you scroll messages directly inside the preview. Supports live toggling in Settings.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mnhqngl/quang-patches",
+   "url": "https://github.com/mnhqngl/quang-patches",
+   "stars": 4,
+   "updated": "2026-11-07",
+   "author": "mnhqngl",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/mnhqngl/quang-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mnhqngl/quang-patches",
+   "patches": [
+    {
+     "name": "Change Photos picker package",
+     "description": "Nút Google Photos trong trình chọn ảnh/video của Messenger sẽ mở Google Photos bản Morphe.",
+     "default": true,
+     "options": [
+      {
+       "key": "photosPackage",
+       "title": "Package Photos (Morphe)",
+       "description": "Package name của Google Photos đã patch bằng Morphe trên máy bạn.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@575.0.0.0.1",
+      "com.facebook.orca@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix Photos picker button not opening",
+     "description": "Sửa lỗi bấm nút Photos trong khay ảnh không có phản ứng sau khi Messenger tải cấu hình từ server.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@575.0.0.0.1",
+      "com.facebook.orca@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove conflicting permission declarations",
+     "description": "Sửa lỗi INSTALL_FAILED_DUPLICATE_PERMISSION khi máy đã cài app Facebook.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@575.0.0.0.1",
+      "com.facebook.orca@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "csagataj2/morphe-patches",
+   "url": "https://github.com/csagataj2/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "csagataj2",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/csagataj2/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=csagataj2/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable typing indicator",
+     "description": "Disables the indicator while typing a message.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.orca@590.0.0.61.199"
+     ]
+    },
+    {
+     "name": "Hide Facebook buttons",
+     "description": "Hides buttons and shortcuts that open Facebook.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.orca@590.0.0.61.199"
+     ]
+    },
+    {
+     "name": "Hide inbox ads",
+     "description": "Hides ads in inbox.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.orca@590.0.0.61.199"
+     ]
+    },
+    {
+     "name": "Hide inbox stories and notes tray",
+     "description": "Hides the stories and notes horizontal tray at the top of the inbox.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.orca@590.0.0.61.199"
+     ]
+    },
+    {
+     "name": "Hide inbox subtabs",
+     "description": "Hides Home and Channels tabs between active now tray and chats.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.orca@590.0.0.61.199"
+     ]
+    },
+    {
+     "name": "Open links externally",
+     "description": "Always opens links in your default browser instead of the in-app browser, regardless of the in-app setting.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.orca@590.0.0.61.199"
+     ]
+    },
+    {
+     "name": "Remove Meta AI",
+     "description": "Removes UI elements related to Meta AI.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.facebook.orca@590.0.0.61.199"
+     ]
+    },
+    {
+     "name": "Spoof package version",
+     "description": "Sets a very high version code so the Play Store treats the app as already up to date and never offers an update.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "versionCode",
+       "title": "Version code",
+       "description": "The version code to set. Must be higher than the Play Store version to suppress updates. Defaults to the maximum value.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "2147483647",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.facebook.orca@590.0.0.61.199"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Just-a-lurker/messenger-morphe-patches",
+   "url": "https://github.com/Just-a-lurker/messenger-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-07",
+   "author": "Just-a-lurker",
+   "description": "Ad-removal, QuickSnap removal, and coexist patches for Messenger",
+   "changelogUrl": "https://raw.githubusercontent.com/Just-a-lurker/messenger-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Just-a-lurker/messenger-morphe-patches",
+   "patches": [
+    {
+     "name": "Block ad telemetry",
+     "description": "Stops Messenger's Limit Ad Tracking reports, advertiser-ID GraphQL uploads, Privacy Sandbox attribution pings, and ad impression lifecycle tracking.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Disable Audience Network",
+     "description": "Disables Audience Network components in Messenger's manifest so third-party ad SDK activities cannot start.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Hide business and marketing ads",
+     "description": "Disables Messenger marketing messages, business marketing messaging, Click-to-Messenger ad context banners, and professional-mode ad creation entry points.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Hide inbox and thread promotions",
+     "description": "Hides quick-promotion banners in Messenger's thread list and thread view, growth promotion units, Active Now and storage upsell banners, ad creation prompts, and Marketplace promos.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Install beside Meta's apps",
+     "description": "Lets stock Facebook, Facebook Lite, Business Suite and Workplace install and update beside this re-signed Messenger. Without it, Android refuses one of them because they share two permissions with Messenger. Works as soon as you patch it in, with no switch.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    },
+    {
+     "name": "Remove QuickSnap",
+     "description": "Removes Messenger's Locket-style ephemeral photo sharing (QuickSnap / Instants / S'more) from the inbox tray, corner peek, toolbar, home drawer, jewels, widgets, and push notifications.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@589.0.0.118.98"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Prophet1218/Facebook-patches",
+   "url": "https://github.com/Prophet1218/Facebook-patches",
+   "stars": 1,
+   "updated": "2026-12-15",
+   "author": "Prophet1218",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Prophet1218/Facebook-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Prophet1218/Facebook-patches",
+   "patches": [
+    {
+     "name": "Liquid glass tab bar",
+     "description": "Replaces the bottom tab bar with the floating liquid glass bar of the Lucent and Iris apps (refraction, colour-adapting edge light, spring capsule, magnifying drop on press). Use it together with HushMessenger, with its Floating tab bar turned on.",
+     "default": true,
+     "versions": [
+      "com.facebook.orca@590.0.0.61.199",
+      "com.facebook.orca@588.1.0.66.98",
+      "com.facebook.orca@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

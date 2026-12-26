@@ -1,0 +1,66 @@
+{
+ "package": "com.optimageeks.vehico_app",
+ "name": "Vehico",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Stops the app checking its Play Store licence, so the patched app can open. It does not unlock premium by itself.",
+     "default": true,
+     "versions": [
+      "com.optimageeks.vehico_app@1.2.38"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in with Google through MicroG-RE instead of Google Play services, so Google sign-in works in this patched build. MicroG-RE must be installed first. Push notifications and other Google services also go through MicroG-RE while this patch is on.",
+     "default": true,
+     "versions": [
+      "com.optimageeks.vehico_app@1.2.38"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops banner and interstitial ads from loading, including the Ad Manager banner.",
+     "default": true,
+     "versions": [
+      "com.optimageeks.vehico_app@1.2.38"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops Firebase analytics and crash reporting and removes the advertising ID permissions. Sign-in, push notifications and the rest of the app keep working.",
+     "default": true,
+     "versions": [
+      "com.optimageeks.vehico_app@1.2.38"
+     ]
+    },
+    {
+     "name": "Show Premium plan",
+     "description": "Makes the subscription screens report Premium: every parsed plan is typed Premium and the status and upgrade screens name the current plan Premium Plan. Display only; it does not unlock anything by itself and works alongside Unlock Premium. Server-side premium actions (a second vehicle, monthly reports, AI credits, vehicle sharing) are still refused by the server; unproven until phone-tested.",
+     "default": true,
+     "versions": [
+      "com.optimageeks.vehico_app@1.2.38"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Forces the local premium verdict to true at both leaf checks, so the paywall never shows and premium-gated screens unlock without a subscription. Server-side premium actions (a second vehicle, monthly reports, AI credits, vehicle sharing) are still refused by the server; unproven until phone-tested.",
+     "default": true,
+     "versions": [
+      "com.optimageeks.vehico_app@1.2.38"
+     ]
+    }
+   ]
+  }
+ ]
+}

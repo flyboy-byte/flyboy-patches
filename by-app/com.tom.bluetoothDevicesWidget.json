@@ -1,0 +1,50 @@
+{
+ "package": "com.tom.bluetoothDevicesWidget",
+ "name": "Bluetooth Audio Widget",
+ "bundles": [
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 19,
+   "updated": "2026-12-23",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "Clean up sidebar",
+     "description": "Hides the app wizard, Facebook, feedback and rate this app entries in the sidebar.",
+     "default": true,
+     "versions": [
+      "com.tom.bluetoothDevicesWidget@9.6.4"
+     ]
+    },
+    {
+     "name": "Disable in-app review",
+     "description": "Stops the Play Store rating card from appearing in the app.",
+     "default": true,
+     "versions": [
+      "com.tom.bluetoothDevicesWidget@9.6.4"
+     ]
+    },
+    {
+     "name": "Enable Pro",
+     "description": "Unlocks every premium feature behind the paywall, including ads removal.",
+     "default": true,
+     "versions": [
+      "com.tom.bluetoothDevicesWidget@9.6.4"
+     ]
+    },
+    {
+     "name": "Remove Firebase analytics",
+     "description": "Disables Firebase Analytics and Crashlytics event, screen and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.tom.bluetoothDevicesWidget@9.6.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

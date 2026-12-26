@@ -1,0 +1,34 @@
+{
+ "package": "com.fluidtouch.noteshelf3",
+ "name": "Noteshelf",
+ "bundles": [
+  {
+   "repo": "yosarso/yosarso-patches",
+   "url": "https://codeberg.org/yosarso/yosarso-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "yosarso",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/yosarso/yosarso-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=yosarso/yosarso-patches",
+   "patches": [
+    {
+     "name": "Force Premium",
+     "description": "Grant locally checked Noteshelf Premium feature access.",
+     "default": true,
+     "versions": [
+      "com.fluidtouch.noteshelf3@5.5.7"
+     ]
+    },
+    {
+     "name": "Restore PairIP-protected code",
+     "description": "Replaces PairIP's VM with the original code of the protected methods, restores the string constants and the S Pen libraries it encrypted, and removes PairIP. arm64 only.",
+     "default": true,
+     "versions": [
+      "com.fluidtouch.noteshelf3@5.5.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

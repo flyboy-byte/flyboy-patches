@@ -1,0 +1,40 @@
+{
+ "package": "pl.tablica",
+ "name": "OLX",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 30,
+   "updated": "2026-12-21",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps, just like adblocker - but for Android ⚠️ ONLY patches - no proprietary code, extracted or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Block telemetry",
+     "description": "Blocks the Ninja/Hydra event tracker and everything it forwards to (Braze, Firebase, Adjust, Facebook), Braze, New Relic, Gemius audience measurement, ACRA crash reports, Adjust, Firebase Analytics, Crashlytics and Performance.",
+     "default": true,
+     "versions": [
+      "pl.tablica@5.188.3",
+      "pl.tablica@5.189.0",
+      "pl.tablica@5.190.0",
+      "pl.tablica@5.191.4"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the advertising banners from the home feed, search results, ad pages and job offers, and blocks interstitial ads, in the native and the Flutter screens.",
+     "default": true,
+     "versions": [
+      "pl.tablica@5.188.3",
+      "pl.tablica@5.189.0",
+      "pl.tablica@5.190.0",
+      "pl.tablica@5.191.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

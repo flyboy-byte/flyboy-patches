@@ -1,0 +1,27 @@
+{
+ "package": "com.moodle.moodlemobile",
+ "name": "Moodle",
+ "bundles": [
+  {
+   "repo": "AlonResearch/moodle-browser-login-patch",
+   "url": "https://github.com/AlonResearch/moodle-browser-login-patch",
+   "stars": 2,
+   "updated": "2026-10-21",
+   "author": "AlonResearch",
+   "description": "Morphe patch to use system-browser login for Moodle Android 5.2.1, with server-side SSO requirements documented.",
+   "changelogUrl": "https://raw.githubusercontent.com/AlonResearch/moodle-browser-login-patch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AlonResearch/moodle-browser-login-patch",
+   "patches": [
+    {
+     "name": "Add browser login option",
+     "description": "Add a system-browser login button to first login and reconnect while preserving the site's normal login options.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.moodle.moodlemobile@5.2.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

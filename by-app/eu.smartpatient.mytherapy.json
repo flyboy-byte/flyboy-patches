@@ -1,0 +1,58 @@
+{
+ "package": "eu.smartpatient.mytherapy",
+ "name": "MyTherapy",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Bypasses the PairIP license check so the patched APK can launch normally.",
+     "default": true,
+     "versions": [
+      "eu.smartpatient.mytherapy@4.18.3"
+     ]
+    },
+    {
+     "name": "Disable all ads",
+     "description": "Blocks all ad formats (banner, native, interstitial, and rewarded), prevents ad SDK initialization, and skips ad consent prompts.",
+     "default": true,
+     "versions": [
+      "eu.smartpatient.mytherapy@4.18.3"
+     ]
+    },
+    {
+     "name": "Disable analytics and tracking",
+     "description": "Disables analytics, attribution, crash diagnostics, and advertising ID permissions.",
+     "default": true,
+     "versions": [
+      "eu.smartpatient.mytherapy@4.18.3"
+     ]
+    },
+    {
+     "name": "Local backup and restore",
+     "description": "Adds a Local Backup & Restore item to Settings to export/restore local .zip backups (with automatic rollback) and import official MyTherapy Archive CSV history.",
+     "default": true,
+     "versions": [
+      "eu.smartpatient.mytherapy@4.18.3"
+     ]
+    },
+    {
+     "name": "Unlock Plus benefits",
+     "description": "Unlocks local Plus benefits, including ad-free access, extended calendar history, and PDF export.",
+     "default": true,
+     "versions": [
+      "eu.smartpatient.mytherapy@4.18.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

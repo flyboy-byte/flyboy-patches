@@ -1,0 +1,106 @@
+{
+ "package": "com.sube.app",
+ "name": "SUBE",
+ "bundles": [
+  {
+   "repo": "kveld9/kveld-extra-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-extra-morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "kveld9",
+   "description": "Android patches for extra apps",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-extra-morphe-patches/raw/branch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-extra-morphe-patches",
+   "patches": [
+    {
+     "name": "Block Telemetry & Trackers",
+     "description": "Neutralizes Google AppMeasurement, Firebase Analytics, and Firebase Crashlytics event dispatchers at bytecode entrypoints.",
+     "default": true,
+     "versions": [
+      "com.sube.app@2.7.27"
+     ]
+    },
+    {
+     "name": "Bypass NFC Antenna Check",
+     "description": "Bypasses the NXP Mifare feature check so the app runs without it.",
+     "versions": [
+      "com.sube.app@2.7.27"
+     ]
+    },
+    {
+     "name": "Cut Firebase Manifest",
+     "description": "Disables Firebase Cloud Messaging services and instance ID receivers in AndroidManifest.xml. Breaks push notifications and FCM background delivery.",
+     "versions": [
+      "com.sube.app@2.7.27"
+     ]
+    },
+    {
+     "name": "Disable Firebase Entirely",
+     "description": "Cuts Firebase registration and messaging; breaks push notifications.",
+     "versions": [
+      "com.sube.app@2.7.27"
+     ]
+    },
+    {
+     "name": "Fix NFC Card Loop",
+     "description": "Keeps 7-byte cards active while fetching keys to stop repeated NFC detection loops on affected phones.",
+     "versions": [
+      "com.sube.app@2.7.27"
+     ]
+    },
+    {
+     "name": "SUBE Telemetry Manifest Purge",
+     "description": "Strips advertising permissions, disables measurement services, providers, and install receivers, and injects opt-out metadata flags in AndroidManifest.xml.",
+     "versions": [
+      "com.sube.app@2.7.27"
+     ]
+    },
+    {
+     "name": "Strip Optional Permissions",
+     "description": "Removes optional SUBE permissions you select, disabling the matching feature when stripped.",
+     "options": [
+      {
+       "key": "stripCamera",
+       "title": "Camera",
+       "description": "WARNING: Removes the camera permission; QR and barcode scanning (DNI QR reading, code scanning) stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripLocation",
+       "title": "Location access",
+       "description": "WARNING: Removes location permissions; the branch map and nearby-location search stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripNotifications",
+       "title": "Notifications",
+       "description": "WARNING: Removes the notification permission; trip status and service notifications stop being displayed.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripBiometrics",
+       "title": "Biometric unlock",
+       "description": "WARNING: Removes biometric permissions; fingerprint or face unlock may stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sube.app@2.7.27"
+     ]
+    }
+   ]
+  }
+ ]
+}

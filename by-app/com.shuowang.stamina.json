@@ -1,0 +1,79 @@
+{
+ "package": "com.shuowang.stamina",
+ "name": "Stamina Triathlon Training",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Neutralises PairIP's Play licence verification, so a re-signed build does not open the Play Store listing, show a licence error, or shut down on launch.",
+     "default": true,
+     "versions": [
+      "com.shuowang.stamina@1.24.2"
+     ]
+    },
+    {
+     "name": "Unlock Stamina Pro",
+     "description": "Unlocks Stamina Pro by injecting an active `pro` RevenueCat entitlement into the `CustomerInfo` map the React Native bridge already builds, and by no-opping the purchase sync that can fail on a re-signed build. RevenueCat's native paywall UI and the account's real server-side entitlement are left untouched.",
+     "default": true,
+     "versions": [
+      "com.shuowang.stamina@1.24.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables Stamina's PairIP / Play licence verification so the app runs after Morphe re-signs it. Restores the real Application class (com.shuowang.stamina.MainApplication).",
+     "default": true,
+     "versions": [
+      "com.shuowang.stamina@1.24.2"
+     ]
+    },
+    {
+     "name": "Debloat unused components",
+     "description": "Disables the unused Amazon IAP fallback receiver/activity bundled by RevenueCat and drops the unused SYSTEM_ALERT_WINDOW permission. Keeps DETECT_SCREEN_CAPTURE because expo-screen-capture requires it at startup.",
+     "default": true,
+     "versions": [
+      "com.shuowang.stamina@1.24.2"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Disables Facebook auto app events, manual event logging and advertiser-ID collection, neutralises PostHog session replay and points PostHog at a closed host, removes advertising-ID/AdServices/install-referrer permissions, and freezes Expo OTA updates so a later EAS update cannot replace the patched bundle or config.",
+     "default": true,
+     "versions": [
+      "com.shuowang.stamina@1.24.2"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds the native-themed Morphe settings screen opened from the launcher long-press shortcut and a bottom-right Morphe 'M' FAB, with Telegram updates, pause, backup/restore and diagnostics.",
+     "default": true,
+     "category": "Settings",
+     "versions": [
+      "com.shuowang.stamina@1.24.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

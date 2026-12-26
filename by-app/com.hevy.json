@@ -1,0 +1,123 @@
+{
+ "package": "com.hevy",
+ "name": "Hevy",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Hevy's on-device Pro gates, including advanced workout analytics. It does not remove the server-enforced routine limit, and anything Hevy serves only to subscribed accounts can stay locked.",
+     "default": true,
+     "versions": [
+      "com.hevy@3.1.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Block telemetry & trackers",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.hevy@3.6.0"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Pro features. Server features like Hevy Coach stay locked.",
+     "default": true,
+     "versions": [
+      "com.hevy@3.6.0"
+     ]
+    },
+    {
+     "name": "Start on the Workout tab",
+     "description": "Opens the Workout tab instead of Home when you start the app.",
+     "preRelease": true,
+     "versions": [
+      "com.hevy@3.6.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kveld9/kveld-extra-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-extra-morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "kveld9",
+   "description": "Android patches for extra apps",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-extra-morphe-patches/raw/branch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-extra-morphe-patches",
+   "patches": [
+    {
+     "name": "Block Trackers",
+     "description": "Blocks crash reporting, ad attribution and referral tracking.",
+     "default": true,
+     "versions": [
+      "com.hevy@3.6.2"
+     ]
+    },
+    {
+     "name": "Remove Extra Files",
+     "description": "Deletes tutorial videos, editor stickers and junk to shrink the app.",
+     "default": true,
+     "versions": [
+      "com.hevy@3.6.2"
+     ]
+    },
+    {
+     "name": "Stop Background Sync",
+     "description": "Stops background sync tasks and alarms that drain the battery.",
+     "default": true,
+     "versions": [
+      "com.hevy@3.6.2"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Pro features stored on the device (routines, folders, charts). Server-limited items may still need a subscription.",
+     "versions": [
+      "com.hevy@3.6.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Parideboy/macrofactor-patches",
+   "url": "https://github.com/Parideboy/macrofactor-patches",
+   "stars": 4,
+   "updated": "2026-12-22",
+   "author": "Parideboy",
+   "description": "Morphe patch bundle: Tovo Pro unlock with device-computed Statistiche, MacroFactor, MacroFactor Workouts, Hevy, Targapp",
+   "changelogUrl": "https://raw.githubusercontent.com/Parideboy/macrofactor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Parideboy/macrofactor-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Hevy's Pro features that run on the device, like unlimited routines and advanced workout analytics, by forcing the Pro store's offline grace-period flag. Features Hevy serves only to subscribed accounts can still stay locked.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

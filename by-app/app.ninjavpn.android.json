@@ -1,0 +1,129 @@
+{
+ "package": "app.ninjavpn.android",
+ "name": "Ninja VPN",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Ninja VPN premium.",
+     "default": true,
+     "versions": [
+      "app.ninjavpn.android@1.4.7"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Debloat manifest",
+     "description": "Disables the unused WorkManager, Room multi-instance and diagnostics components that Ninja VPN ships transitively through AdMob / Play Core. Keeps the VPN, billing and Firebase components the app actually uses.",
+     "default": true,
+     "category": "Debloat",
+     "versions": [
+      "app.ninjavpn.android@1.4.8"
+     ]
+    },
+    {
+     "name": "Disable prompts",
+     "description": "Skips the first-run consent sheet, the Play install-referrer read and the rating sheet. The referrer/rating values are also no longer attached to the edge manifest request.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "app.ninjavpn.android@1.4.8"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Turns off Google Analytics for Firebase measurement and DataTransport, applies the documented Firebase collection opt-outs, removes the install-referrer permission and stops Ninja VPN's own event upload. Core Firebase stays initialized.",
+     "default": true,
+     "category": "Trackers",
+     "versions": [
+      "app.ninjavpn.android@1.4.8"
+     ]
+    },
+    {
+     "name": "Hide Pro servers",
+     "description": "Removes servers the edge marks paid/Pro from the native home list. Controlled by the default-on \"Hide Pro servers\" Morphe switch (turn it off to show them again). Display filter only: Pro servers stay server-gated.",
+     "default": true,
+     "category": "Features",
+     "versions": [
+      "app.ninjavpn.android@1.4.8"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a native Morphe settings screen opened from a \"Morphe settings\" row at the top of the app's own settings sheet and the launcher long-press shortcut, with Ninja VPN runtime controls, recovery, backup/restore and diagnostics.",
+     "default": true,
+     "category": "Settings",
+     "versions": [
+      "app.ninjavpn.android@1.4.8"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the rewarded ad shown before a free VPN connect: disables the ad gate and preload, turns off AdMob's manifest components and strips the advertising-ID / AdServices permissions. Does not change any premium entitlement.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "app.ninjavpn.android@1.4.8"
+     ]
+    },
+    {
+     "name": "Server favourites & hidden",
+     "description": "Adds star/hide controls to every native server row, pins favourite servers in saved order and removes hidden servers. Managed from Morphe settings (feature switch, favourites, hidden servers, restore). Only reorders/filters the rendered list; premium flags are untouched.",
+     "default": true,
+     "category": "Features",
+     "versions": [
+      "app.ninjavpn.android@1.4.8"
+     ]
+    },
+    {
+     "name": "Subscription UI only (cosmetic)",
+     "description": "Shows Ninja VPN's local Subscription/Active UI state only: isPremium returns true, Premium$Mode.get resolves to PREMIUM and the upgrade-sheet gate is suppressed. This does not unlock a paid subscription: Play Billing tokens, server-gated paid datacenters and the Play Integrity protect exchange stay server-side.",
+     "default": true,
+     "versions": [
+      "app.ninjavpn.android@1.4.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "10kx/lustx-patches",
+   "url": "https://codeberg.org/10kx/lustx-patches",
+   "stars": 2,
+   "updated": "2026-12-26",
+   "author": "10kx",
+   "description": "mirror for github since my account [sqzass] got banned lol",
+   "changelogUrl": "https://codeberg.org/10kx/lustx-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=10kx/lustx-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Premium. Only some servers work.",
+     "default": true,
+     "versions": [
+      "app.ninjavpn.android@1.4.13"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "package": "com.bangla.keyboard.for.android",
+ "name": "Desh Bangla Keyboard",
+ "bundles": [
+  {
+   "repo": "sabbirexist/kodex-patches",
+   "url": "https://github.com/sabbirexist/kodex-patches",
+   "stars": 11,
+   "updated": "2026-11-22",
+   "author": "sabbirexist",
+   "description": "Morphe patch bundles maintained by Kodex!",
+   "changelogUrl": "https://raw.githubusercontent.com/sabbirexist/kodex-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabbirexist/kodex-patches",
+   "patches": [
+    {
+     "name": "Block tracking & analytics",
+     "description": "Stops the app from sending your data to Facebook.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.bangla.keyboard.for.android@17.6.8"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Removes the ads from keyboard.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.bangla.keyboard.for.android@17.6.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

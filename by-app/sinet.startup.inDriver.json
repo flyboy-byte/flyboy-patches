@@ -1,0 +1,28 @@
+{
+ "package": "sinet.startup.inDriver",
+ "name": "inDrive",
+ "bundles": [
+  {
+   "repo": "totsiaw/proxma-patches",
+   "url": "https://github.com/totsiaw/proxma-patches",
+   "stars": 32,
+   "updated": "2026-12-24",
+   "author": "totsiaw",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/totsiaw/proxma-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=totsiaw/proxma-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes inDrive's Google ads — the banner, the card shown during and after a ride, and the full-screen ones — by switching the app's own Google Ads enable flags off, so it never asks Google for an ad. Rides, chat, payments and inDrive's own promo codes keep working.",
+     "default": true,
+     "versions": [
+      "sinet.startup.inDriver@5.188.0",
+      "sinet.startup.inDriver@5.189.0",
+      "sinet.startup.inDriver@5.193.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

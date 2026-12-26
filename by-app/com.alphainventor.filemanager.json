@@ -1,0 +1,77 @@
+{
+ "package": "com.alphainventor.filemanager",
+ "name": "File Manager",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all File Manager premium features by bypassing the RSA license token verification.",
+     "default": true,
+     "versions": [
+      "com.alphainventor.filemanager@3.8.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dieroboter/morphe-patches",
+   "url": "https://github.com/dieroboter/morphe-patches",
+   "stars": 13,
+   "updated": "2026-12-26",
+   "author": "dieroboter",
+   "description": "Personal patch bundle for Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/dieroboter/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dieroboter/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable analytics and telemetry",
+     "description": "Stops the app's event reporting: its own analytics forwarder is no-oped, Firebase Analytics' user-ID setter is no-oped, and the developer crash reporter is never started. Firebase Analytics collection was already disabled by the developer; this removes the remaining plumbing. Remote Config is left running - it is the app's configuration channel, not an event pipeline.",
+     "default": true,
+     "versions": [
+      "com.alphainventor.filemanager@3.8.7"
+     ]
+    },
+    {
+     "name": "Hide premium section in settings",
+     "description": "Hides the Premium entry at the top of the Settings screen by setting it invisible whenever the settings screen refreshes. The Premium header and the Theme setting under it stay visible, premium stays unlocked, and the payment screen remains reachable from the main menu.",
+     "default": true,
+     "versions": [
+      "com.alphainventor.filemanager@3.8.7"
+     ]
+    },
+    {
+     "name": "Remove ad and tracking components",
+     "description": "Removes from the manifest: the AdMob and Firebase auto-init providers and Firebase's measurement and sessions components, so those SDKs do not start at app start; and the ad-tracking permissions (AD_ID, the Ad Services permissions and the install referrer permission).",
+     "default": true,
+     "versions": [
+      "com.alphainventor.filemanager@3.8.7"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Reports a valid Premium Basic license to the app: the license manager's verdict methods are made to answer yes, so premium features unlock and ads stop (the app serves no ads to licensed users). The billing code itself is untouched - nothing is purchased.",
+     "default": true,
+     "versions": [
+      "com.alphainventor.filemanager@3.8.7"
+     ]
+    },
+    {
+     "name": "microG support",
+     "description": "Routes Google Play services calls to Morphe MicroG so Google Drive sign-in works in the re-signed build. Only enable this if Morphe MicroG is installed and signed in to your Google account; without it, Google sign-in will not work at all. If the consent screen repeats when adding another Drive account, force-quit Morphe MicroG and try again.",
+     "versions": [
+      "com.alphainventor.filemanager@3.8.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

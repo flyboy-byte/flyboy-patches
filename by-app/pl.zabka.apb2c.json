@@ -1,0 +1,229 @@
+{
+ "package": "pl.zabka.apb2c",
+ "name": "Żappka",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 30,
+   "updated": "2026-12-21",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps, just like adblocker - but for Android ⚠️ ONLY patches - no proprietary code, extracted or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Block telemetry",
+     "description": "Blocks the Żabka CDP event pipeline (device, root, network and carrier data attached to every event), Sentry, AppsFlyer, Synerise event tracking, Firebase Analytics, Facebook app events and Google datatransport uploads.",
+     "default": true,
+     "versions": [
+      "pl.zabka.apb2c@4.50.0",
+      "pl.zabka.apb2c@4.51.2",
+      "pl.zabka.apb2c@4.52.1",
+      "pl.zabka.apb2c@4.53.2"
+     ]
+    },
+    {
+     "name": "Custom Google Maps key",
+     "description": "Replaces the app's Google Maps API key. The original key is locked to the developer's signing certificate, so maps stay grey in a re-signed app. Use a key you own that allows the app's package name and the SHA-1 of the key the patched app is signed with.",
+     "options": [
+      {
+       "key": "mapApiKey",
+       "title": "Google Maps API key",
+       "description": "A Maps SDK for Android key, starting with AIza.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.lidl.eci.lidlplus@17.13.6",
+      "com.lidl.eci.lidlplus@17.14.6",
+      "com.lidl.eci.lidlplus@17.14.7",
+      "com.lidl.eci.lidlplus@17.14.21",
+      "com.lidl.eci.lidlplus@17.14.23",
+      "com.lidl.eci.lidlplus@17.14.24",
+      "com.lidl.eci.lidlplus@17.14.25",
+      "pl.inpost.inmobile@4.23.1",
+      "pl.inpost.inmobile@4.24.0",
+      "pl.inpost.inmobile@4.25.0",
+      "pl.zabka.apb2c@4.50.0",
+      "pl.zabka.apb2c@4.51.2",
+      "pl.zabka.apb2c@4.52.1",
+      "pl.zabka.apb2c@4.53.2"
+     ]
+    },
+    {
+     "name": "Hide home carousels and stories",
+     "description": "Removes the hero banner carousel and its fallback photo at the top of the home feed, the autoplay/swipe banner carousels and the Instagram-style stories rows. Other home sections stay.",
+     "default": true,
+     "versions": [
+      "pl.zabka.apb2c@4.51.2",
+      "pl.zabka.apb2c@4.52.1",
+      "pl.zabka.apb2c@4.53.2"
+     ]
+    },
+    {
+     "name": "Hide home shortcuts",
+     "description": "Removes chosen tiles from the home shortcut grid (Strefa kuponów, Menu Żabki, ...). Pick the tiles to hide in the patch options; by default only the \"Strefa Gier Triki\" tile.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideTriki",
+       "title": "Hide \"Strefa Gier Triki\"",
+       "description": "Hides the \"Strefa Gier Triki\" shortcut tile (matches \"Triki\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideCouponZone",
+       "title": "Hide \"Strefa kuponów\"",
+       "description": "Hides the \"Strefa kuponów\" shortcut tile (matches \"Strefa kuponów\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideEverythingForZappsy",
+       "title": "Hide \"Wszystko za żappsy\"",
+       "description": "Hides the \"Wszystko za żappsy\" shortcut tile (matches \"Wszystko za żappsy\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideZabkaMenu",
+       "title": "Hide \"Menu Żabki\"",
+       "description": "Hides the \"Menu Żabki\" shortcut tile (matches \"Menu Żabki\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideZabkaOffer",
+       "title": "Hide \"Oferta Żabki\"",
+       "description": "Hides the \"Oferta Żabki\" shortcut tile (matches \"Oferta Żabki\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hidePartnerZone",
+       "title": "Hide \"Strefa Partnerów\"",
+       "description": "Hides the \"Strefa Partnerów\" shortcut tile (matches \"Strefa Partnerów\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideAlcostore",
+       "title": "Hide \"Alcostore w Żabce Jush!\"",
+       "description": "Hides the \"Alcostore w Żabce Jush!\" shortcut tile (matches \"Alcostore\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTaxi",
+       "title": "Hide \"Taxi\"",
+       "description": "Hides the \"Taxi\" shortcut tile (matches \"Taxi\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideParcels",
+       "title": "Hide \"Paczki w Żabce\"",
+       "description": "Hides the \"Paczki w Żabce\" shortcut tile (matches \"Paczki w Żabce\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideDelivery",
+       "title": "Hide \"Zakupy z dostawą\"",
+       "description": "Hides the \"Zakupy z dostawą\" shortcut tile (matches \"Zakupy z dostawą\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideBundles",
+       "title": "Hide \"Pakiety\"",
+       "description": "Hides the \"Pakiety\" shortcut tile (matches \"Pakiety\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideNano",
+       "title": "Hide \"Nano 24/7\"",
+       "description": "Hides the \"Nano 24/7\" shortcut tile (matches \"Nano 24/7\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideVendingMachines",
+       "title": "Hide \"Automaty vendingowe\"",
+       "description": "Hides the \"Automaty vendingowe\" shortcut tile (matches \"Automaty vendingowe\").",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "tiles",
+       "title": "Other tiles to hide",
+       "description": "Comma-separated words for tiles not listed above (for example tiles the server adds later). A shortcut tile is hidden when its text contains one of them (case-insensitive).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "pl.zabka.apb2c@4.51.2",
+      "pl.zabka.apb2c@4.52.1",
+      "pl.zabka.apb2c@4.53.2"
+     ]
+    },
+    {
+     "name": "Hide Żabka screen banner carousels",
+     "description": "Removes the large swipeable banner carousels (with pager dots, e.g. \"Sprawdź to!\") from the Żabka tab screens (Strefa Żabki, Menu Żabki). Other sections stay.",
+     "default": true,
+     "versions": [
+      "pl.zabka.apb2c@4.51.2",
+      "pl.zabka.apb2c@4.52.1",
+      "pl.zabka.apb2c@4.53.2"
+     ]
+    },
+    {
+     "name": "Spoof signing certificate",
+     "description": "Reports Żabka's original signing certificate to Firebase, so login works after the app is re-signed by patching.",
+     "default": true,
+     "versions": [
+      "pl.zabka.apb2c@4.50.0",
+      "pl.zabka.apb2c@4.51.2",
+      "pl.zabka.apb2c@4.52.1",
+      "pl.zabka.apb2c@4.53.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "package": "dev.netlob.spotistats",
+ "name": "stats.fm",
+ "bundles": [
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Turns off Google Analytics for Firebase, Crashlytics' crash reports, the Facebook SDK's automatic events, AppsFlyer and Sentry's error reports.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "dev.netlob.spotistats@2.18.0",
+      "dev.netlob.spotistats@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Stops the banners, native and full-screen ads from loading. Ads you start yourself for a reward still work. Paid features stay as they are.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "dev.netlob.spotistats@2.18.0",
+      "dev.netlob.spotistats@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide rating prompts",
+     "description": "Stops Google Play's \"rate this app\" window from opening inside the app.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "dev.netlob.spotistats@2.18.0",
+      "dev.netlob.spotistats@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve ads: the advertising ID and Android's ad services.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "dev.netlob.spotistats@2.18.0",
+      "dev.netlob.spotistats@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking (Firebase, Sentry, Revenew with AppsFlyer, Mixpanel, Rudderstack and its ad SDKs, and Facebook).",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "dev.netlob.spotistats@2.19.0"
+     ]
+    },
+    {
+     "name": "Fix Spotify login",
+     "description": "Makes Spotify login work in the patched app by signing in on Spotify's web page instead of the Spotify app.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "dev.netlob.spotistats@2.19.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the banner, native and app open ads, and the ad SDKs never start.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "dev.netlob.spotistats@2.19.0"
+     ]
+    },
+    {
+     "name": "Hide rating prompt",
+     "description": "Removes the \"Are you enjoying the app?\" dialog that asks to rate the app.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "dev.netlob.spotistats@2.19.0"
+     ]
+    },
+    {
+     "name": "Spoof device ID",
+     "description": "Replaces the device ID and model stats.fm sends with a random per-install ID and a generic phone model.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "dev.netlob.spotistats@2.19.0"
+     ]
+    },
+    {
+     "name": "Unlock stats without import",
+     "description": "Opens the stats, stream and minute sorting, custom date ranges and the plays and minutes in the 4 weeks and 6 months lists without an imported streaming history. They only count the streams stats.fm has synced, so those lists start short on a new account. Needs \"Unlock top albums\". Warning: stats.fm's server can see an account without an import asking for these stats.",
+     "category": "Premium",
+     "versions": [
+      "dev.netlob.spotistats@2.19.0"
+     ]
+    },
+    {
+     "name": "Unlock top albums",
+     "description": "Unlocks the top albums list. Until you import your streaming history, albums only count the streams stats.fm has synced, and Spotify's top tracks stay at 50. Warning: stats.fm's server can see a free account asking for top albums.",
+     "category": "Premium",
+     "versions": [
+      "dev.netlob.spotistats@2.19.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

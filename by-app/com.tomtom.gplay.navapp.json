@@ -1,0 +1,78 @@
+{
+ "package": "com.tomtom.gplay.navapp",
+ "name": "TomTom GO Navigation",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks TomTom GO premium features for the selected vehicle type.",
+     "default": true,
+     "options": [
+      {
+       "key": "vehicleType",
+       "title": "Vehicle type",
+       "description": "Choose which premium path to unlock.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "car",
+       "values": {
+        "Car": "car",
+        "Truck": "truck"
+       }
+      }
+     ],
+     "versions": [
+      "com.tomtom.gplay.navapp@3.6.320"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "georgewoodall82/tomtom-patches",
+   "url": "https://gitlab.com/georgewoodall82/tomtom-patches",
+   "stars": 2,
+   "updated": "",
+   "author": "georgewoodall82",
+   "description": "Morphe patches for TomTom GO / GO Expert: unlock the subscription, enable the full truck profile, and add My POIs folders.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=georgewoodall82/tomtom-patches",
+   "patches": [
+    {
+     "name": "My POIs",
+     "description": "Adds a \"My POIs\" screen to the main menu, under My Places: named folders of saved places, kept separate from My Places. Places can be added from My Places or from any point on the map (\"Add to My POIs\" button).",
+     "default": true,
+     "versions": [
+      "com.tomtom.gplay.navapp@3.6.326"
+     ]
+    },
+    {
+     "name": "Unlock Premium Subscription",
+     "description": "Forces TomTom's subscription checks to report an active paid plan, hides the trial timeline/paywall and removes the free-trial card.",
+     "default": true,
+     "versions": [
+      "com.tomtom.gplay.navapp@3.6.326",
+      "com.tomtom.gplay.navapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Truck Profile",
+     "description": "Enables the full truck vehicle profile (dimensions, weight, ADR, etc.) and stops the app from reverting it to a car profile.",
+     "default": true,
+     "versions": [
+      "com.tomtom.gplay.navapp@3.6.326",
+      "com.tomtom.gplay.navapp@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

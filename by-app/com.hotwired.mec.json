@@ -1,0 +1,53 @@
+{
+ "package": "com.hotwired.mec",
+ "name": "HotWired",
+ "bundles": [
+  {
+   "repo": "hfbauman/morphe-patches",
+   "url": "https://github.com/hfbauman/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-25",
+   "author": "hfbauman",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hfbauman/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hfbauman/morphe-patches",
+   "patches": [
+    {
+     "name": "Android Auto support",
+     "description": "Adds an Android Auto IoT CarAppService to control paired HotWired heated gear zones (Off, Low, Med, High, Max, and -1/+1 steps) directly from your Android Auto head unit.",
+     "default": true,
+     "versions": [
+      "com.hotwired.mec@1.1.4"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the HotWired package name (and optionally app label) so the patched app can be installed side-by-side with the official HotWired app.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "New Android package name (e.g. com.hotwired.mec.auto).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "com.hotwired.mec.auto",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Optional custom launcher/Android Auto label. Leave empty to keep the original name.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "HotWired Auto",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.hotwired.mec@1.1.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

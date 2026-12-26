@@ -1,0 +1,26 @@
+{
+ "package": "com.muzudre.jump.rope.training.challenges.jumprope",
+ "name": "Jump Rope Challenge",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all premium content by forcing every premium gate (\"true\"===this.state.premium) and every premium flag seed to true in the web bundle.",
+     "default": true,
+     "versions": [
+      "com.muzudre.jump.rope.training.challenges.jumprope@1.8.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

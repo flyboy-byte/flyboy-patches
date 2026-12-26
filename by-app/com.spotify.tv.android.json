@@ -1,0 +1,61 @@
+{
+ "package": "com.spotify.tv.android",
+ "name": "Spotify (TV)",
+ "bundles": [
+  {
+   "repo": "ethan-manny/spotify-tv-crossfade",
+   "url": "https://github.com/ethan-manny/spotify-tv-crossfade",
+   "stars": 6,
+   "updated": "2026-09-08",
+   "author": "ethan-manny",
+   "description": "Crossfade between songs for the Spotify TV app on Fire TV (Morphe patches)",
+   "changelogUrl": "https://raw.githubusercontent.com/ethan-manny/spotify-tv-crossfade/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ethan-manny/spotify-tv-crossfade",
+   "patches": [
+    {
+     "name": "Crossfade",
+     "description": "Crossfade between songs (0-12 s). Long-press Menu in the app to set the length.",
+     "default": true,
+     "versions": [
+      "com.spotify.tv.android@1.134.2"
+     ]
+    },
+    {
+     "name": "Debuggable build",
+     "description": "Marks the app debuggable: enables run-as access to app files and WebView remote inspection.",
+     "versions": [
+      "com.spotify.tv.android@1.134.2"
+     ]
+    },
+    {
+     "name": "Disable Amazon Appstore DRM",
+     "description": "Turns the Amazon Appstore (Kiwi) DRM lifecycle checks into no-ops so a re-signed APK runs.",
+     "default": true,
+     "versions": [
+      "com.spotify.tv.android@1.134.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "FISHYau/fishyau-morphe-patches",
+   "url": "https://github.com/FISHYau/fishyau-morphe-patches",
+   "stars": 1,
+   "updated": "2026-11-10",
+   "author": "FISHYau",
+   "description": "Independent Android patch collection compatible with Morphe; not affiliated with the Morphe project.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=FISHYau/fishyau-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Home previews",
+     "description": "Disables Home previews on Spotify TV 9.1.94.1926. Leaves account authentication and session handling unchanged; does not grant backend entitlements.",
+     "default": true,
+     "versions": [
+      "com.spotify.tv.android@9.1.94.1926"
+     ]
+    }
+   ]
+  }
+ ]
+}

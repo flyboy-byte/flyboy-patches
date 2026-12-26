@@ -1,0 +1,101 @@
+{
+ "package": "com.rawcam.app",
+ "name": "Native Camera",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable license check",
+     "description": "Disables the Play Store license check so the app starts.",
+     "default": true,
+     "versions": [
+      "com.rawcam.app@1.4.8"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks premium features.",
+     "default": true,
+     "versions": [
+      "com.rawcam.app@1.4.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium camera features and removes license verification.",
+     "default": true,
+     "versions": [
+      "com.rawcam.app@1.4",
+      "com.rawcam.app@1.4.1",
+      "com.rawcam.app@1.4.4",
+      "com.rawcam.app@1.4.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "franticg33k/morphe-patches",
+   "url": "https://github.com/franticg33k/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-22",
+   "author": "franticg33k",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/franticg33k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=franticg33k/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Forces the premium entitlement in Native Camera. Premium status is a local 'is_premium' SharedPreferences flag (in the 'rawcam_prefs' file) read on cold start into a StateFlow. Unlocks RAW DNG, 10-bit/HLG/UHDR video, custom boosted modes and the sub-40-Mbps bitrate cap. It also neutralizes PairIP's Play Store licensing (fired from both Application.attachBaseContext and LicenseContentProvider.onCreate, so a repacked copy no longer gets bounced to the Play Store paywall at launch).",
+     "default": true,
+     "versions": [
+      "com.rawcam.app@1.4",
+      "com.rawcam.app@1.4.2",
+      "com.rawcam.app@1.4.4",
+      "com.rawcam.app@1.4.5",
+      "com.rawcam.app@1.4.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "V4n1X/morphe-patches",
+   "url": "https://github.com/V4n1X/morphe-patches",
+   "stars": 19,
+   "updated": "2026-12-21",
+   "author": "V4n1X",
+   "description": "🍃 SoundCloud patches for Morphe (Enable Go, AMOLED theme, Disable analytics & consent popup)",
+   "changelogUrl": "https://raw.githubusercontent.com/V4n1X/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=V4n1X/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Native Camera Pro",
+     "description": "Unlocks the Native Camera Pro features (10-bit HLG video, Exposure Boost, custom bitrate and the premium experimental settings) by forcing the premium state on at startup. Billing answers cannot revoke it. The PairIP license check is disabled as well, so a re-signed build keeps running instead of being sent back to Play.",
+     "default": true,
+     "versions": [
+      "com.rawcam.app@1.4.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

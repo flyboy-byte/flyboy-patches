@@ -1,0 +1,329 @@
+{
+ "package": "com.teslacoilsw.launcher",
+ "name": "Nova Launcher",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Prime",
+     "description": "Unlocks Nova Launcher Prime by bypassing the static isPrime gate, forcing the runtime prime state to true on startup, and bypassing the subscription-active verification check.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@8.8.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 91,
+   "updated": "2026-12-24",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Remove Internet permission (Nova)",
+     "description": "Removes INTERNET permission from Nova Launcher and disables network-only entry points so Nova does not crash.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@7.0.58",
+      "com.teslacoilsw.launcher@8.0.8",
+      "com.teslacoilsw.launcher@8.8.8"
+     ]
+    },
+    {
+     "name": "Unlock Prime",
+     "description": "Unlocks Nova Launcher Prime by bypassing the static (isPrime) gate. WARNING: May cause crashes.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@7.0.58",
+      "com.teslacoilsw.launcher@8.0.8",
+      "com.teslacoilsw.launcher@8.8.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-22",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Disable Analytics & AD Tracking",
+     "description": "Turns off analytics, collection and removes the advertising-ID / ad-services permissions. Pair with \"Block Internet Patch\" to fully block trackers.",
+     "versions": [
+      "com.teslacoilsw.launcher@88600 (8.8.6)"
+     ]
+    },
+    {
+     "name": "Enable Prime",
+     "description": "Unlocks Nova Launcher Prime",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@88600 (8.8.6)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Prime",
+     "description": "Enable Nova Launcher Prime and app locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@88600 (8.8.6)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-26",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Stops Nova's telemetry and ad traffic at the source: the analytics consent gate that re-enables Firebase Analytics and Crashlytics, Amplitude (including Session Replay), the Novalytics raw-data upload, and the ad-mediation configuration fetch. Nothing the launcher does changes; for a fully offline launcher use the internet patch.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@90800 (9.0.8)"
+     ]
+    },
+    {
+     "name": "Enable Prime",
+     "description": "Unlocks Nova Launcher Prime by starting the app in the prime state and reporting an active subscription, so the settings and features gated on Prime are available.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@90800 (9.0.8)"
+     ]
+    },
+    {
+     "name": "Remove internet & tracking permissions",
+     "description": "Removes the INTERNET permission for an OS-enforced offline mode, together with the ad-tracking and licence-check permissions, and disables the Branch Search, Audience Network, FCM and Google Play Services measurement components.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@90800 (9.0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mich-de/openlauncher",
+   "url": "https://github.com/mich-de/openlauncher",
+   "stars": 14,
+   "updated": "2026-10-25",
+   "author": "mich-de",
+   "description": "OpenNova Launcher — High-performance, 0-tracker telemetry-free Android desktop experience. Morphe patch source with Nothing / Technical Minimal aesthetic.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=mich-de/openlauncher",
+   "patches": [
+    {
+     "name": "Unlock Prime",
+     "description": "Permanently unlocks all Nova Launcher Prime features without license checks or Google Play billing.",
+     "default": true,
+     "category": "Prime",
+     "versions": [
+      "com.teslacoilsw.launcher@8.1.1"
+     ]
+    },
+    {
+     "name": "Remove 14 Spyware & Ad Networks",
+     "description": "Completely excises Branch Metrics, ByteDance Pangle, APM Insight, Digital Turbine Ignite, Fyber Inneractive, Moloco, Liftoff Vungle, Meta Audience Network, Amplitude, Instabridge, Sentry, Novalytics, and invasive tracking permissions.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.teslacoilsw.launcher@8.1.1"
+     ]
+    },
+    {
+     "name": "Eliminate Paywall",
+     "description": "Permanently eliminates NovaPaywallActivity and inline Jetpack Compose subscription paywall dialogs.",
+     "default": true,
+     "category": "Prime",
+     "versions": [
+      "com.teslacoilsw.launcher@8.1.1"
+     ]
+    },
+    {
+     "name": "S24/S25 Hardware & Technical Minimal Theme",
+     "description": "Optimizes for 120Hz LTPO display fling physics, punch-hole camera cutout mode, and provides Nothing OS / Teenage Engineering dot-matrix styling and icon pack.",
+     "default": true,
+     "category": "UI & Hardware",
+     "versions": [
+      "com.teslacoilsw.launcher@8.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "HaiGH-Space/morphe-patches",
+   "url": "https://github.com/HaiGH-Space/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-26",
+   "author": "HaiGH-Space",
+   "description": "Custom patches for apps. Have an app you want patched? Open an issue! If you find these patches useful, consider giving the repo a star ⭐.",
+   "changelogUrl": "https://raw.githubusercontent.com/HaiGH-Space/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HaiGH-Space/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide Paywall",
+     "description": "Instantly finishes and hides NovaPaywallActivity.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@90100 (9.0.1)",
+      "com.teslacoilsw.launcher@90200 (9.0.2)",
+      "com.teslacoilsw.launcher@90301 (9.0.3)",
+      "com.teslacoilsw.launcher@90400 (9.0.4)"
+     ]
+    },
+    {
+     "name": "Unlock Nova Prime",
+     "description": "Unlocks Nova Prime features and premium options.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@90100 (9.0.1)",
+      "com.teslacoilsw.launcher@90200 (9.0.2)",
+      "com.teslacoilsw.launcher@90301 (9.0.3)",
+      "com.teslacoilsw.launcher@90400 (9.0.4)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "o0b/morphe-patches",
+   "url": "https://github.com/o0b/morphe-patches",
+   "stars": 5,
+   "updated": "2026-11-09",
+   "author": "o0b",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/o0b/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=o0b/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Bugsnag",
+     "description": "No-ops Bugsnag on Nova Launcher 8.1.6: both HTTP deliverers return DELIVERED so no payload ever leaves the device (queued error files are deleted as sent), and Nova's error-reporting flag is forced false — which also disables novalytics usage recording. The client still initializes; crash data stays local-only.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@81006 (8.1.6)"
+     ]
+    },
+    {
+     "name": "Disable Sesame integrations",
+     "description": "Disables Nova Launcher 8.1.6's Sesame third-party integrations (Spotify, OneDrive, Twitch, Slack, Discord, Dropbox, Deezer, GitHub): the integration ingest always returns 0 items, so no background or manual data pulls run and their APIs are never contacted. The Sesame engine and local search indexing continue to work.",
+     "versions": [
+      "com.teslacoilsw.launcher@81006 (8.1.6)"
+     ]
+    },
+    {
+     "name": "Disable Sesame search results",
+     "description": "Removes the bundled Sesame (Branch) deep-shortcut results from Nova Launcher's search on 8.1.6 by no-op'ing its results provider. Search still returns apps, contacts and settings.",
+     "versions": [
+      "com.teslacoilsw.launcher@81006 (8.1.6)"
+     ]
+    },
+    {
+     "name": "Unlock Prime",
+     "description": "Unlocks Nova Launcher Prime on 8.1.6 by forcing the runtime prime flags (Lzg/t1;->y / ->t) to true at every write — the settings initializer and the Prime-unlocker package-change handler.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@81006 (8.1.6)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "patapon888/morphe-patches",
+   "url": "https://github.com/patapon888/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-25",
+   "author": "patapon888",
+   "description": "Morphe patches for Google Daydream, Nova Launcher and Bejeweled Classic",
+   "changelogUrl": "https://raw.githubusercontent.com/patapon888/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=patapon888/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Prime",
+     "description": "Enable Nova Launcher Prime and app locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@90500 (9.0.5)"
+     ]
+    },
+    {
+     "name": "Open in bubble",
+     "description": "Requires root. Adds an \"Open in bubble\" long-press option that opens apps as Android 17 app bubbles. Can be toggled in Settings > Look & feel > Long-press Menu. Only for Nova Launcher 9.0.5 on Android 16+.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@90500 (9.0.5)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "springfurst/morphe-patches",
+   "url": "https://github.com/springfurst/morphe-patches",
+   "stars": 3,
+   "updated": "2026-11-15",
+   "author": "springfurst",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=springfurst/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Stops Nova's telemetry and ad-mediation network calls at the source: Amplitude (incl. Session Replay), the Novalytics raw-data upload, the ad-mediation config fetch, and the runtime re-enable of Firebase Analytics/Crashlytics (which would otherwise go through Google Play Services). Works with or without the Internet-removal patch; together they are defence in depth.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@89700 (8.9.7)"
+     ]
+    },
+    {
+     "name": "Enable Prime",
+     "description": "Unlocks Nova Launcher Prime by starting the app in the prime state and reporting an active subscription, so the settings and features gated on Prime are available. Also stops the Play-licence revocation that would otherwise strip Prime from a re-signed (patched) install.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@89700 (8.9.7)"
+     ]
+    },
+    {
+     "name": "Remove internet & tracking permissions",
+     "description": "Removes the INTERNET permission (OS-enforced offline mode: the core launcher — home, drawer, gestures, widgets, local backup/restore, local search — keeps working; weather, Nova Now promo cards, Sesame integrations, Nova AI and update checks simply stay empty) plus ad-tracking permissions (Ad ID, install referrer, licence check), and disables Branch Search, Audience Network, FCM and GMS measurement components.",
+     "default": true,
+     "versions": [
+      "com.teslacoilsw.launcher@89700 (8.9.7)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "package": "pt.impresapub.expresso",
+ "name": "Expresso",
+ "bundles": [
+  {
+   "repo": "70ny0/morphe-patches",
+   "url": "https://github.com/70ny0/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-24",
+   "author": "70ny0",
+   "description": "Mods for various Android apps",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=70ny0/morphe-patches",
+   "patches": [
+    {
+     "name": "Local profile",
+     "description": "Runs the app with a local profile on the device and a session it keeps accepting, opens the full article text and keeps the app and its WebView free of ad and tracker requests.",
+     "default": true,
+     "versions": [
+      "pt.impresapub.expresso@7.0.4"
+     ]
+    },
+    {
+     "name": "Remove Firebase and analytics",
+     "description": "Neutralises Firebase Analytics, Crashlytics, Messaging, Sessions, Installations, Remote Config and DataTransport, so no analytics, crash reports or push tokens are collected or sent.",
+     "default": true,
+     "versions": [
+      "pt.impresapub.expresso@7.0.4"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops Google Mobile Ads from starting and removes its components, the advertising ID permissions and the ad configuration from the app.",
+     "default": true,
+     "versions": [
+      "pt.impresapub.expresso@7.0.4"
+     ]
+    },
+    {
+     "name": "Remove consent prompt",
+     "description": "Stops the Didomi consent SDK from starting, so the cookie notice never shows and no consent state is collected.",
+     "default": true,
+     "versions": [
+      "pt.impresapub.expresso@7.0.4"
+     ]
+    },
+    {
+     "name": "Remove tracking",
+     "description": "Stops OneSignal, Gemius audience measurement, the Facebook SDK's event logging and ACRA crash reporting from starting, and removes their components.",
+     "default": true,
+     "versions": [
+      "pt.impresapub.expresso@7.0.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

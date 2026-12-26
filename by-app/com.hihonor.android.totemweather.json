@@ -1,0 +1,26 @@
+{
+ "package": "com.hihonor.android.totemweather",
+ "name": "Honor Weather",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable non-MagicOS ROM support",
+     "description": "Runs Honor Weather on non-Honor phones with forecasts from Open-Meteo.",
+     "default": true,
+     "versions": [
+      "com.hihonor.android.totemweather@18.1.2.311"
+     ]
+    }
+   ]
+  }
+ ]
+}

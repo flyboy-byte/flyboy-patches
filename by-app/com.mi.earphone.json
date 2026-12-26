@@ -1,0 +1,159 @@
+{
+ "package": "com.mi.earphone",
+ "name": "Xiaomi Earbuds",
+ "bundles": [
+  {
+   "repo": "kveld9/kveld-extra-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-extra-morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "kveld9",
+   "description": "Android patches for extra apps",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-extra-morphe-patches/raw/branch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-extra-morphe-patches",
+   "patches": [
+    {
+     "name": "Block Trackers",
+     "description": "Stops analytics and usage reporting.",
+     "default": true,
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    },
+    {
+     "name": "Device Privacy Guard",
+     "description": "Hides hardware IDs and lets Bluetooth work without location.",
+     "default": true,
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    },
+    {
+     "name": "Enable Features on Non-Xiaomi Phones",
+     "description": "Enables full features on Samsung, Pixel, and other non-Xiaomi phones.",
+     "default": true,
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    },
+    {
+     "name": "Offline Only",
+     "description": "Fully disconnects the app from the internet. Pair your earbuds first.",
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    },
+    {
+     "name": "Run on Rooted Devices",
+     "description": "Lets the app run on rooted phones and network tools without crashing.",
+     "default": true,
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    },
+    {
+     "name": "Safer Connections",
+     "description": "Blocks unencrypted traffic and disables certificate pinning.",
+     "default": true,
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    },
+    {
+     "name": "Show All Models",
+     "description": "Shows every earbud model for pairing.",
+     "default": true,
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    },
+    {
+     "name": "Skip Popups & Tutorials",
+     "description": "Skips startup agreements, tutorials, and promo banners.",
+     "default": true,
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    },
+    {
+     "name": "Stop Background Activity",
+     "description": "Stops persistent notifications and background battery drain.",
+     "default": true,
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    },
+    {
+     "name": "Strip Optional Permissions",
+     "description": "Removes optional Xiaomi Earbuds permissions you select, disabling the related capability when stripped.",
+     "options": [
+      {
+       "key": "stripAccounts",
+       "title": "Account access",
+       "description": "WARNING: Removes android.permission.AUTHENTICATE_ACCOUNTS, android.permission.GET_ACCOUNTS, android.permission.MANAGE_ACCOUNTS, and android.permission.USE_CREDENTIALS, breaking Xiaomi account sign-in and account-bound cloud features.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripExternalStorage",
+       "title": "External storage",
+       "description": "WARNING: Removes android.permission.READ_EXTERNAL_STORAGE and android.permission.WRITE_EXTERNAL_STORAGE, breaking importing or exporting firmware, logs and recordings to shared storage.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripNotifications",
+       "title": "Notifications",
+       "description": "WARNING: Removes android.permission.POST_NOTIFICATIONS, disabling connection and account notifications.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripOverlay",
+       "title": "Screen overlay access",
+       "description": "WARNING: Removes android.permission.SYSTEM_ALERT_WINDOW, breaking floating overlay features such as voice translation.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripSecureSettings",
+       "title": "Secure settings",
+       "description": "WARNING: Removes android.permission.WRITE_SECURE_SETTINGS, which may break system settings adjustments if the permission was granted through ADB.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    },
+    {
+     "name": "Unlock Sound Features",
+     "description": "Enables spatial audio and hearing features on all devices.",
+     "default": true,
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    },
+    {
+     "name": "Update Without Account",
+     "description": "Lets guests check and install earbud firmware updates.",
+     "default": true,
+     "versions": [
+      "com.mi.earphone@1.39.0i"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,385 @@
+{
+ "package": "cn.wps.moffice_eng",
+ "name": "WPS Office",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Enables app features locked behind the subscription paywall. Login is required and AI functionality is unavailable.",
+     "default": true,
+     "versions": [
+      "cn.wps.moffice_eng@18.24"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "HaiGH-Space/morphe-patches",
+   "url": "https://github.com/HaiGH-Space/morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-26",
+   "author": "HaiGH-Space",
+   "description": "Custom patches for apps. Have an app you want patched? Open an issue! If you find these patches useful, consider giving the repo a star ⭐.",
+   "changelogUrl": "https://raw.githubusercontent.com/HaiGH-Space/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HaiGH-Space/morphe-patches",
+   "patches": [
+    {
+     "name": "MicroG Support",
+     "description": "Support login via MicroG RE",
+     "default": true,
+     "versions": [
+      "cn.wps.moffice_eng@26.11.2"
+     ]
+    },
+    {
+     "name": "Unlock Premium & VIP",
+     "description": "Bypasses WPS Office premium and VIP checks to unlock all premium features.",
+     "default": true,
+     "options": [
+      {
+       "key": "bypassPrivilegeInterceptor",
+       "title": "Unlock premium tools (main switch)",
+       "description": "Answers every premium check with \"yes\".",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockPremiumIdentity",
+       "title": "Show a Pro account",
+       "description": "Shows your account as Premium, so upgrade banners and price cards go away.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockMemberLevel",
+       "title": "Open Pro menus",
+       "description": "Tells the app you have a Pro membership, which opens the menu entries locked behind it.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockPrivilegeChecks",
+       "title": "Pass ownership checks",
+       "description": "Answers \"do I own this?\" with yes, so premium fonts, templates and PDF tools open.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeAds",
+       "title": "Remove ads",
+       "description": "Tells the app you are ad-free, so banner and full-screen ads are never requested.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideOwnedPrivilegeDialog",
+       "title": "Hide the \"already a member\" popup",
+       "description": "Stops the popup that says you are already a WPS Premium user.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassAsyncPrivilegeChecks",
+       "title": "Hide the upgrade banner on tool pages",
+       "description": "Removes the storage and export-limit upsell banner shown above the tool pages.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "denyAiPrivileges",
+       "title": "Turn AI features off",
+       "description": "Answers every AI request as not owned. Use it only if an AI tool keeps loading forever.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "reportAdGateOffline",
+       "title": "Skip the ad pre-check",
+       "description": "Tells the app ads are off before it contacts the server, so those requests never start.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "passSignatureCheck",
+       "title": "Report the stock signature",
+       "description": "Only analytics reads this. It does not affect premium, ads or sign-in.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "cn.wps.moffice_eng@26.11.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ginDoki19/gin-patches",
+   "url": "https://gitlab.com/ginDoki19/gin-patches",
+   "stars": 4,
+   "updated": "",
+   "author": "ginDoki19",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=ginDoki19/gin-patches",
+   "patches": [
+    {
+     "name": "Google sign-in through MicroG RE",
+     "description": "Enables Google sign-in in WPS through Morphe MicroG RE 8+. A Google account is required.",
+     "options": [
+      {
+       "key": "spoofOriginalIdentity",
+       "title": "Use WPS identity for sign-in",
+       "description": "Lets Google recognize WPS during sign-in through Morphe MicroG RE 8+.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "routeGoogleServices",
+       "title": "Route Google services through MicroG",
+       "description": "Routes WPS Google service requests through Morphe MicroG RE 8+.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "forceGmsAvailability",
+       "title": "Enable Google services availability",
+       "description": "Lets WPS treat Morphe MicroG RE 8+ as available Google services.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "routePush",
+       "title": "Route notifications through MicroG",
+       "description": "Routes WPS push notifications through Morphe MicroG RE 8+.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "addMicrogQueries",
+       "title": "Allow WPS to find MicroG",
+       "description": "Lets WPS find Morphe MicroG RE 8+ on Android 11 and later.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "cn.wps.moffice_eng@26.12.1"
+     ]
+    },
+    {
+     "name": "Reduce WPS ad and promo clutter",
+     "description": "Blocks WPS ads and hides selected upgrade promotions by default in WPS Office 26.12.1. Sign-in and premium access remain separate.",
+     "default": true,
+     "options": [
+      {
+       "key": "suppressServerAds",
+       "title": "Block ads",
+       "description": "Blocks WPS ads. Does not change membership or sign-in.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideUpgradeTipsBar",
+       "title": "Hide storage and export prompts",
+       "description": "Hides storage and export upgrade prompts. Premium checks and other editor tips stay unchanged.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideMeCampaigns",
+       "title": "Hide Me-tab campaigns",
+       "description": "Hides campaign cards on the Me tab. The membership card and other Me-tab features stay visible.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideProUpgradeCards",
+       "title": "Hide Pro+ promotions",
+       "description": "Hides the Pro+ card on the Me page and the promo banner in the account drawer. Other account details stay visible.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "cn.wps.moffice_eng@26.12.1"
+     ]
+    },
+    {
+     "name": "Unlock premium features",
+     "description": "Unlocks selected premium tools and hides related upgrade prompts. Sign in to WPS first.",
+     "default": true,
+     "options": [
+      {
+       "key": "bypassPrivilegeInterceptor",
+       "title": "Unlock premium tools",
+       "description": "Turns on WPS premium checks. Leave this on to unlock the selected tools below.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockPremiumIdentity",
+       "title": "Show a Pro account",
+       "description": "Shows your account as Pro to hide upgrade and price prompts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockMemberLevel",
+       "title": "Open Pro menus",
+       "description": "Opens menu items reserved for Pro members.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockPrivilegeChecks",
+       "title": "Pass ownership checks",
+       "description": "Unlocks premium fonts, templates, and PDF tools.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeAds",
+       "title": "Remove ads",
+       "description": "Stops banner and full-screen ad requests.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideOwnedPrivilegeDialog",
+       "title": "Hide membership popup",
+       "description": "Hides the message saying you are already a WPS Premium user.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassAsyncPrivilegeChecks",
+       "title": "Hide tool-page upgrade banner",
+       "description": "Hides the storage and export upgrade banner above WPS tool pages.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassCompressedSharePrivilege",
+       "title": "Unlock Compress & Share",
+       "description": "Continues the Compress & Share flow past its client-side WPS Pro prompt; WPS cloud services may still require network access.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassScanEditorMembershipCallback",
+       "title": "Unlock scan editor tools",
+       "description": "Enables the scan editor's basic save and export features.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassScanPremiumEffectChecks",
+       "title": "Unlock premium scan effects",
+       "description": "Enables premium scan effects, including Remove Handwriting.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "denyAiPrivileges",
+       "title": "Limit AI premium access",
+       "description": "Blocks AI-related premium checks covered by this option; it does not disable every AI feature.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "reportAdGateOffline",
+       "title": "Skip the ad check",
+       "description": "Skips the ad-status check before WPS contacts its ad service.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "passSignatureCheck",
+       "title": "Use stock identity for analytics",
+       "description": "Affects analytics only; it does not change premium access, ads, or sign-in.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "cn.wps.moffice_eng@26.12.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

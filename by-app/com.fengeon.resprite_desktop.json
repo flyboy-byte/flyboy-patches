@@ -1,0 +1,37 @@
+{
+ "package": "com.fengeon.resprite_desktop",
+ "name": "Resprite",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks every premium feature, including the export limit, symmetry, outline, filters, text, timelapse and custom brushes.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideGetPremium",
+       "title": "Hide Get Premium",
+       "description": "Hides the Get Premium entry from Help > Support.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.fengeon.resprite_desktop@1.33.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

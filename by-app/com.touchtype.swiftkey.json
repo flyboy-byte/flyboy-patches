@@ -1,0 +1,359 @@
+{
+ "package": "com.touchtype.swiftkey",
+ "name": "Microsoft SwiftKey",
+ "bundles": [
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable cloud sign-in prompt",
+     "description": "Keeps the optional Microsoft cloud sign-in onboarding from replacing SwiftKey's launcher, so local keyboard setup and settings remain usable without an account. This does not sign in or unlock cloud sync and other account-backed features.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.13.5"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Stops SwiftKey's first-party telemetry records and uploads, Adjust attribution, Crashlytics, Firebase Sessions, legacy Google Analytics, and app exception reporting. Push messaging and the multipurpose job service stay enabled.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.13.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ElectroUndead/SwiftKey-GigaAM-Offline-Voice",
+   "url": "https://github.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice",
+   "stars": 4,
+   "updated": "2026-12-26",
+   "author": "ElectroUndead",
+   "description": "SwiftKey Reborn — Morphe patches for Microsoft SwiftKey: offline GigaAM voice (ONNX/GGUF/UK), Theme Studio, Layout Studio, Liquid Glass, Keys Cafe, 79 themes & custom layouts",
+   "changelogUrl": "https://raw.githubusercontent.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ElectroUndead/SwiftKey-GigaAM-Offline-Voice",
+   "patches": [
+    {
+     "name": "Capital I",
+     "description": "Adds an optional i / I button to capitalise the English pronoun I.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Clipboard with Mac",
+     "description": "Sends copied text to a paired Mac running SyncClipboard and puts text copied on the Mac into the phone clipboard while the keyboard is open. HTTPS with certificate pinning over Wi-Fi or Tailscale. Pair once in SwiftKey settings. Skips items marked as sensitive by Android.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Custom layouts (Tanh / Kirhe / space arrows)",
+     "description": "Author: ElectroUndead · source: https://github.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice\n\nAdds 29 custom layouts from the Tanh and 4PDA mod (17 Russian + 12 English: Kirhe RU, Kirhe (RU+EN), Kirhe EN, Kirhe (EN+RU) and variants with cursor arrows < > next to the space bar, Jazzuri, Kureichyk 9 keys, Llerik 8 keys, 4-row, symbols row, PC, as well as arrow versions, including stock Russian and QWERTY) as separate items in the SwiftKey layouts list, without replacing the stock ones.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Disable telemetry and tracking",
+     "description": "Stops first-level telemetry recording and upload, Adjust attribution, Crashlytics, Firebase Sessions, legacy Google Analytics and exception reports. Push notifications and the multi-purpose background service keep working.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Extra keyboard themes",
+     "description": "Adds full SwiftKey theme packs (66 extra themes, including Black Glossy Tight) and refreshes the theme list.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Extra symbols on layouts",
+     "description": "Adds extra long-press symbols to the standard layouts so you do not have to switch to the number/symbol panel. Russian: С — «», П — — –, Б — /, Ю — …, М — apostrophe and stress mark, К — © ®, Г and Ш — arrows, Р — ±, Й — °, О — ≈ ≠, А — • ✓. English (US): C — «», G — — –, V — apostrophe and stress mark, R — © ®, U and I — arrows, H — ±, Q — °, J — ≈ ≠, F — • ✓.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "GigaAM Ukrainian",
+     "description": "Adds Ukrainian CTC model selection, download and automatic switching by keyboard layout to GigaAM.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Hide space bar logo",
+     "description": "Removes the Microsoft SwiftKey wordmark on the space bar when fewer than two languages are installed (the usual case). The space bar stays empty; the language name on the space bar with two or more languages is untouched.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Hint watermarks",
+     "description": "Draws each key's long-press symbol as a large translucent watermark behind the letter, clipped to the key, instead of a small corner hint. Works with any theme and replaces the Long-press symbols setting.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Install alongside the original",
+     "description": "Changes the package name and app name so the patched version installs alongside the Play Store version.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name for the patched version. Must differ from the original so both versions can be installed side by side.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.touchtype.swiftkey.modded",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown in the launcher and the keyboard picker.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "SwiftKey (mod)",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Keep clipboard history forever",
+     "description": "Keeps local clipboard entries for longer than one hour until you delete them yourself. Pinning and manual deletion are preserved, and sorting of entries after weeks is fixed. No artificial limit on the number of entries is added; storage and memory are finite. It does not extend cloud clipboard history or restore already expired entries.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Key press ripple",
+     "description": "Sends a thin rainbow ring outwards from the edge of every pressed key.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Keys Cafe effects",
+     "description": "Adds selectable Keys Cafe style touch and swipe effects (sparks, ripple, bubbles, comet trail, neon glow) with live style switching in Mod settings.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Layout Studio (visual layout editor)",
+     "description": "Author: ElectroUndead · source: https://github.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice\n\nAdds the built-in visual Layout Studio inside Mod settings to edit keys, rows, widths, popups, and hints live without rebuilding the APK, with import/export support.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Legacy Arabic 123 layout",
+     "description": "Restores the legacy Arabic 123 layout: the letter و is third in the bottom row, and there is no separate ؤ key. Current layouts and the default selection are preserved. Select the restored layout in SwiftKey languages.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Offline GigaAM v4 voice input",
+     "description": "Author: ElectroUndead · source: https://github.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice\n\nAdds offline GigaAM v4 voice input (sherpa-onnx) to SwiftKey with a switch between GigaAM and the stock system voice input.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Pinned clipboard items on top",
+     "description": "Keeps pinned clipboard items above new copies in the SwiftKey clipboard. The order within each group can be changed. Works independently of infinite history.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Rainbow swipe trail",
+     "description": "The Flow swipe trail shimmers in all rainbow colours along its entire length, regardless of the theme.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Text editing panel",
+     "description": "Adds a 5x6 text editing overlay (cursor joystick, selection mode, copy/paste, case toggle) opened by swiping down on the spacebar, with a toggle in Mod settings.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Theme Studio (live style.json editor)",
+     "description": "Author: ElectroUndead · source: https://github.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice\n\nAdds Theme Studio inside Mod settings to edit SwiftKey themes on the fly without rebuilding the APK: font size and weight, key spacing, palette colors, secondary character alignment/visibility, plus style.json/.zip import and export.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Toolbar settings",
+     "description": "Adds a local toolbar editor to SwiftKey settings. Choose and reorder shortcuts; the item reorder button opens it. You can pick fewer or more shortcuts: the stock layout distributes the visible icons, and the More item stays available.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "Two-finger input",
+     "description": "Two-finger input mode: Nintype-style input (a port of its decoder) on SwiftKey letter keys — taps and swipes with either thumb, toggled by a button on the toolbar or in Settings → Mod settings. When off, stock SwiftKey.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    },
+    {
+     "name": "iOS key sounds",
+     "description": "Replaces the Blip sound profile in Settings → Sound & vibration → Sound profile with iOS-style key press sounds (from the mihz mod on 4PDA).",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.21.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "murilosimao/swiftkey-patch",
+   "url": "https://github.com/murilosimao/swiftkey-patch",
+   "stars": 3,
+   "updated": "2026-11-09",
+   "author": "murilosimao",
+   "description": "Incremental SwiftKey 9.13.19.3 patches: privacy, optional cloud prompt removal and a configurable toolbar.",
+   "changelogUrl": "https://raw.githubusercontent.com/murilosimao/swiftkey-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=murilosimao/swiftkey-patch",
+   "patches": [
+    {
+     "name": "Customise toolbar",
+     "description": "Adds a local toolbar editor to SwiftKey settings. Choose and reorder shortcuts; the native Reorder items button opens it too. Choose fewer or more shortcuts; native layout distributes visible icons and More options remains available.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.19.3"
+     ]
+    },
+    {
+     "name": "Disable cloud sign-in prompt",
+     "description": "Keeps the optional Microsoft cloud sign-in onboarding from replacing SwiftKey's launcher, so local keyboard setup and settings remain usable without an account. This does not sign in or unlock cloud sync and other account-backed features.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.19.3"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Stops SwiftKey's first-party telemetry records and uploads, Adjust attribution, Crashlytics, Firebase Sessions, legacy Google Analytics, and app exception reporting. Push messaging and the multipurpose job service stay enabled.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.19.3"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Kaysera/swiftkey-morphe-patches",
+   "url": "https://github.com/Kaysera/swiftkey-morphe-patches",
+   "stars": 2,
+   "updated": "2026-11-16",
+   "author": "Kaysera",
+   "description": "Morphe patches for Microsoft SwiftKey",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Kaysera/swiftkey-morphe-patches",
+   "patches": [
+    {
+     "name": "Gesture input: Disabled",
+     "description": "Adds a Disabled option to Gesture input, turning off both Flow and keyboard gestures.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.20.4",
+      "com.touchtype.swiftkey@9.13.19.3"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "M1zir/swiftkey-clipboard-patches",
+   "url": "https://github.com/M1zir/swiftkey-clipboard-patches",
+   "stars": 2,
+   "updated": "2026-12-09",
+   "author": "M1zir",
+   "description": "Morphe patches for SwiftKey, including persistent local clipboard history. Experimental; Android device validation pending.",
+   "changelogUrl": "https://raw.githubusercontent.com/M1zir/swiftkey-clipboard-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=M1zir/swiftkey-clipboard-patches",
+   "patches": [
+    {
+     "name": "Customise toolbar",
+     "description": "Adds a local toolbar editor to SwiftKey settings. Choose and reorder shortcuts; the native Reorder items button opens it too. Choose fewer or more shortcuts; native layout distributes visible icons and More options remains available.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.19.3"
+     ]
+    },
+    {
+     "name": "Disable cloud sign-in prompt",
+     "description": "Keeps the optional Microsoft cloud sign-in onboarding from replacing SwiftKey's launcher, so local keyboard setup and settings remain usable without an account. This does not sign in or unlock cloud sync and other account-backed features.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.19.3"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Stops SwiftKey's first-party telemetry records and uploads, Adjust attribution, Crashlytics, Firebase Sessions, legacy Google Analytics, and app exception reporting. Push messaging and the multipurpose job service stay enabled.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.19.3"
+     ]
+    },
+    {
+     "name": "Keep clipboard history forever",
+     "description": "Keeps local clipboard entries beyond one hour until you delete them. Preserves pinning and manual deletion, and fixes sorting of entries weeks apart. No artificial local history count limit is added; storage and memory remain finite. Does not extend cloud clipboard history or recover already expired entries.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.19.3"
+     ]
+    },
+    {
+     "name": "Keep pinned clipboard items at top",
+     "description": "Keeps pinned clips above new copies in SwiftKey's clipboard. You can still reorder clips within each group. Works independently of unlimited history.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.19.3"
+     ]
+    },
+    {
+     "name": "Mac clipboard sync",
+     "description": "Sends text you copy to a paired Mac running SyncClipboard, and puts text copied on the Mac on the phone's clipboard while the keyboard is open. Uses HTTPS with a pinned certificate key over Wi-Fi or Tailscale. Pair once in SwiftKey settings. Skips clips Android marks as sensitive.",
+     "versions": [
+      "com.touchtype.swiftkey@9.13.19.3"
+     ]
+    },
+    {
+     "name": "Restore Arabic 123 legacy layout",
+     "description": "Restores the Arabic 123 legacy arrangement with و as the third bottom-row letter and no separate ؤ key. Keeps the current layouts and default selection. Select the restored layout in SwiftKey Languages.",
+     "default": true,
+     "versions": [
+      "com.touchtype.swiftkey@9.13.19.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

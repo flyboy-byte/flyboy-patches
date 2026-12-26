@@ -1,0 +1,42 @@
+{
+ "package": "com.xiaomi.smarthome",
+ "name": "Xiaomi Home",
+ "bundles": [
+  {
+   "repo": "anhtuan1402/aqua-patches",
+   "url": "https://github.com/anhtuan1402/aqua-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "anhtuan1402",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/anhtuan1402/aqua-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=anhtuan1402/aqua-patches",
+   "patches": [
+    {
+     "name": "Bypass App Integrity Check",
+     "description": "Prevents Xiaomi Home from quitting after 3 seconds when the APK signature integrity check fails on re-signed builds.",
+     "default": true,
+     "versions": [
+      "com.xiaomi.smarthome@11.6.501 (experimental)"
+     ]
+    },
+    {
+     "name": "Suppress Region Mismatch Dialog",
+     "description": "Automatically dismisses the incompatible server/location warning dialog without forcing a server switch.",
+     "default": true,
+     "versions": [
+      "com.xiaomi.smarthome@11.6.501 (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock China Devices in All Regions",
+     "description": "Merges Mainland China devices and developer entries into all other regions (SG/VN/DE/US/RU/IN) and keeps them across online config syncs (Vevs-style single-app setup). Note: devices with hard server-side region locks still require China Mainland server.",
+     "default": true,
+     "versions": [
+      "com.xiaomi.smarthome@11.6.501 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

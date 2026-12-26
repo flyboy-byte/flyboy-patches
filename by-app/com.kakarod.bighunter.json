@@ -1,0 +1,86 @@
+{
+ "package": "com.kakarod.bighunter",
+ "name": "Big Hunter",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 85,
+   "updated": "2026-12-26",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Big Hunter Fake Purchase",
+     "description": "Tapping any store item grants the product immediately (via the game's own confirmed-purchase path -> native applyProduct) without opening Google Play billing. Entitlements persist across restarts.",
+     "default": true,
+     "versions": [
+      "com.kakarod.bighunter@3.1.2"
+     ]
+    },
+    {
+     "name": "Big Hunter PairIP License Bypass",
+     "description": "Disables the PairIP license check (installer verification + Google Play licensing service validation + paywall/exit dialog). Required for patched APKs — the original check fails on any non-Play signature and force-closes the app.",
+     "default": true,
+     "versions": [
+      "com.kakarod.bighunter@3.1.2"
+     ]
+    },
+    {
+     "name": "Big Hunter Remove Ads",
+     "description": "Interstitial ads are never shown (show() short-circuits via the ad-not-ready path on all three network bridges: AdMob, AppLovin, Unity Ads).",
+     "default": true,
+     "versions": [
+      "com.kakarod.bighunter@3.1.2"
+     ]
+    },
+    {
+     "name": "Big Hunter Rewards Without Ads",
+     "description": "Rewarded video requests grant the reward immediately via the game's own native rewardCallback() without loading or showing any ad (AdMob, AppLovin, Unity Ads).",
+     "default": true,
+     "versions": [
+      "com.kakarod.bighunter@3.1.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "durgesh0505/chiggi_morphe_patches",
+   "url": "https://github.com/durgesh0505/chiggi_morphe_patches",
+   "stars": 65,
+   "updated": "2026-11-09",
+   "author": "durgesh0505",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/durgesh0505/chiggi_morphe_patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=durgesh0505/chiggi_morphe_patches",
+   "patches": [
+    {
+     "name": "Bypass license check",
+     "description": "Stops the PairIP (Google Play) license check from redirecting a re-signed build to the Play Store (\"get this game from Play\") and killing the app. Forces LicenseClient.initializeLicenseCheck() to a no-op (no Play bind, no paywall) and neuters startPaywallActivity()/startErrorDialogActivity() as defense. Nothing outside com.pairip.* reads the license state, so gameplay is unaffected. Required for the re-signed offline build to launch at all.",
+     "default": true,
+     "versions": [
+      "com.kakarod.bighunter@3.1.1"
+     ]
+    },
+    {
+     "name": "Free in-app purchases",
+     "description": "Makes every in-app purchase free and unlimited. KKJPaymentGoogle.startPurchase(key) normally opens the Google Play billing flow; this redirects it straight to the native grant applyProduct(key), skipping payment. There is no client receipt check (verifyDeveloperPayload returns true) and no server validation, so the product is granted for real — consumables (coins) can be re-bought unlimitedly. NOTE: no money changes hands and nothing is sent to Google; this only works because the grant is client-side.",
+     "default": true,
+     "versions": [
+      "com.kakarod.bighunter@3.1.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Suppresses AppLovin MAX / AdMob / Unity ads. Interstitial show() becomes a no-op (only releases the native processing lock via stopProcess). Rewarded showWithReward() skips the ad but still fires the native rewardCallback() so reward-gated features (revive, bonus coins, etc.) keep working, then releases the lock. getIsReadyReward() is forced true so the reward button stays available without a preloaded ad. Unity's reward is not wired to a Java callback, so its showWithReward only skips the ad.",
+     "default": true,
+     "versions": [
+      "com.kakarod.bighunter@3.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

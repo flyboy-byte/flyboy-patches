@@ -1,0 +1,84 @@
+{
+ "package": "com.moh.nusukapp",
+ "name": "Nusuk",
+ "bundles": [
+  {
+   "repo": "Plyrs1/morphe-patches",
+   "url": "https://github.com/Plyrs1/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-19",
+   "author": "Plyrs1",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Plyrs1/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Plyrs1/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass Integrity Check",
+     "description": "Removes the device integrity block that shows \"For security reasons,\nNusuk can't run on this device.\" and kills the process. Neutralizes\nthe AppProtectionGuard lifecycle callbacks and the environment\nscanner. The app will then run on rooted devices, with USB debugging\nactive, and with Developer Options enabled.",
+     "default": true,
+     "versions": [
+      "com.moh.nusukapp@17.6.2",
+      "com.moh.nusukapp@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ItsArhamRiaz/PatchCore-Patches",
+   "url": "https://github.com/ItsArhamRiaz/PatchCore-Patches",
+   "stars": 2,
+   "updated": "2026-12-24",
+   "author": "ItsArhamRiaz",
+   "description": "A collection of custom Morphe patches for mostly apps that i use",
+   "changelogUrl": "https://raw.githubusercontent.com/ItsArhamRiaz/PatchCore-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ItsArhamRiaz/PatchCore-Patches",
+   "patches": [
+    {
+     "name": "Disable calendar permission sheet",
+     "description": "Hides the in-app calendar permission bottom sheet prompt.",
+     "default": true,
+     "versions": [
+      "com.moh.nusukapp@17.8.1",
+      "com.moh.nusukapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable exact alarm prompt",
+     "description": "Prevents Nusuk from redirecting to Android exact alarm or app info settings on every launch.",
+     "default": true,
+     "versions": [
+      "com.moh.nusukapp@17.8.1",
+      "com.moh.nusukapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable notification permission prompt",
+     "description": "Prevents Nusuk from repeatedly prompting to enable notifications on launch.",
+     "default": true,
+     "versions": [
+      "com.moh.nusukapp@17.8.1",
+      "com.moh.nusukapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable permission required sheet",
+     "description": "Hides the \"Permission Required\" bottom sheet prompting to open Settings.",
+     "default": true,
+     "versions": [
+      "com.moh.nusukapp@17.8.1",
+      "com.moh.nusukapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable root detection",
+     "description": "Forces Nusuk's root/device check to report an unrooted device and neutralizes the AppProtectionGuard block actions.",
+     "default": true,
+     "versions": [
+      "com.moh.nusukapp@17.8.1",
+      "com.moh.nusukapp@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

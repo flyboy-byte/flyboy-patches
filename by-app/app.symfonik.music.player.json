@@ -1,0 +1,165 @@
+{
+ "package": "app.symfonik.music.player",
+ "name": "Symfonium",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks all premium features.",
+     "default": true,
+     "versions": [
+      "app.symfonik.music.player@15.0.1",
+      "app.symfonik.music.player@15.1.0",
+      "app.symfonik.music.player@16.0.0",
+      "app.symfonik.music.player@14.0.0 TV",
+      "app.symfonik.music.player@15.1.0 TV"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Turns on Symfonium's paid features. The build ships as a public beta with a built-in trial, so this also prevents the expired-beta screen. The license is checked locally and the unlock does not require an account. Connecting Plex, Jellyfin and other media servers is untouched.",
+     "default": true,
+     "versions": [
+      "app.symfonik.music.player@14.1.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-22",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium",
+     "default": true,
+     "versions": [
+      "app.symfonik.music.player@16.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-26",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all premium features.",
+     "default": true,
+     "versions": [
+      "app.symfonik.music.player@16.0.0 TV"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "TgSeed/Morpheeeps",
+   "url": "https://github.com/TgSeed/Morpheeeps",
+   "stars": 3,
+   "updated": "2026-11-16",
+   "author": "TgSeed",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/TgSeed/Morpheeeps/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TgSeed/Morpheeeps",
+   "patches": [
+    {
+     "name": "Disable Crashlytics",
+     "description": "Makes the Crashlytics Firebase registrar report no components, so the SDK is never instantiated and its crash handler is never installed.",
+     "versions": [
+      "app.symfonik.music.player@15.1.0"
+     ]
+    },
+    {
+     "name": "Disable Firebase Analytics",
+     "description": "Makes every void method of FirebaseAnalytics return immediately, so no analytics event is recorded or uploaded. Getters and getInstance() are untouched.",
+     "versions": [
+      "app.symfonik.music.player@15.1.0"
+     ]
+    },
+    {
+     "name": "Disable LeakCanary",
+     "description": "Stops the bundled LeakCanary memory profiler from installing itself by making its ContentProvider onCreate() return false.",
+     "versions": [
+      "app.symfonik.music.player@15.1.0"
+     ]
+    },
+    {
+     "name": "Disable Matomo analytics",
+     "description": "Rewrites the Matomo collector URL so every analytics beacon targets an unroutable host. The Tracker is still constructed; nothing is ever delivered.",
+     "versions": [
+      "app.symfonik.music.player@15.1.0"
+     ]
+    },
+    {
+     "name": "Disable beta expiry tripwire",
+     "description": "Stops the app from randomly replacing the requested screen with the \"beta version has expired\" update wall.",
+     "versions": [
+      "app.symfonik.music.player@15.1.0"
+     ]
+    },
+    {
+     "name": "Force licensed state",
+     "description": "Makes the licence verdict always positive and rewrites stored trial/locked entitlement values to the purchased value, so premium features stay unlocked.",
+     "versions": [
+      "app.symfonik.music.player@15.1.0"
+     ]
+    },
+    {
+     "name": "Force purchased state",
+     "description": "Reports a purchased licence by forcing the purchase state to its success value wherever the app sets an error or not-started state.",
+     "versions": [
+      "app.symfonik.music.player@15.1.0"
+     ]
+    },
+    {
+     "name": "Hide trial card",
+     "description": "Stops the licence screen from showing the free-trial expiry card and its purchase button by never storing the trial end date the server reports.",
+     "versions": [
+      "app.symfonik.music.player@15.1.0"
+     ]
+    },
+    {
+     "name": "Remove third-party QR code service",
+     "description": "Points the share-as-QR image URL at a local placeholder so shared content is never sent to api.qrserver.com.",
+     "versions": [
+      "app.symfonik.music.player@15.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "package": "nl.uitzendinggemist",
+ "name": "NPO Start Android TV",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking (Android & Android TV - v48.2-2405)",
+     "description": "Stops NPO Tag/Topspin/DAM, STER targeting, Bitmovin/Sentry collection, Cast diagnostics and Google telemetry collection/uploads, including queued batches. Preserves playback, authentication and functional Cast controls.",
+     "default": true,
+     "versions": [
+      "nl.uitzendinggemist@1.48.2-2405",
+      "nl.uitzendinggemist@1.48.2-2405"
+     ]
+    },
+    {
+     "name": "Disable tracking (Android & Android TV - v48.2-2405)",
+     "description": "Stops NPO Tag/Topspin/DAM, STER targeting, Bitmovin/Sentry collection, Cast diagnostics and Google telemetry collection/uploads, including queued batches. Preserves playback, authentication and functional Cast controls.",
+     "default": true,
+     "versions": [
+      "nl.uitzendinggemist@1.48.2-2405",
+      "nl.uitzendinggemist@1.48.2-2405"
+     ]
+    },
+    {
+     "name": "Fix PairIP startup (Android & Android TV - v48.2-2405)",
+     "description": "Restores build-specific startup data, lifecycle helpers, authentication and media/network callbacks. Preserves genuine token and entitlement checks and retains other protected native callbacks.",
+     "default": true,
+     "versions": [
+      "nl.uitzendinggemist@1.48.2-2405",
+      "nl.uitzendinggemist@1.48.2-2405"
+     ]
+    },
+    {
+     "name": "Fix PairIP startup (Android & Android TV - v48.2-2405)",
+     "description": "Restores build-specific startup data, lifecycle helpers, authentication and media/network callbacks. Preserves genuine token and entitlement checks and retains other protected native callbacks.",
+     "default": true,
+     "versions": [
+      "nl.uitzendinggemist@1.48.2-2405",
+      "nl.uitzendinggemist@1.48.2-2405"
+     ]
+    },
+    {
+     "name": "Hide ads (Android & Android TV - v48.2-2405)",
+     "description": "Suppresses nullable preroll inputs and the optional IMA ad loader. Uses the player's existing content-only path while retaining real content, DRM, subtitles and player state.",
+     "default": true,
+     "versions": [
+      "nl.uitzendinggemist@1.48.2-2405",
+      "nl.uitzendinggemist@1.48.2-2405"
+     ]
+    },
+    {
+     "name": "Hide ads (Android & Android TV - v48.2-2405)",
+     "description": "Suppresses nullable preroll inputs and the optional IMA ad loader. Uses the player's existing content-only path while retaining real content, DRM, subtitles and player state.",
+     "default": true,
+     "versions": [
+      "nl.uitzendinggemist@1.48.2-2405",
+      "nl.uitzendinggemist@1.48.2-2405"
+     ]
+    }
+   ]
+  }
+ ]
+}

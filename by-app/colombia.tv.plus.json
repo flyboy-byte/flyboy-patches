@@ -1,0 +1,45 @@
+{
+ "package": "colombia.tv.plus",
+ "name": "TV Colombia Play",
+ "bundles": [
+  {
+   "repo": "stivencop414-bot/PatchLab",
+   "url": "https://github.com/stivencop414-bot/PatchLab",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "stivencop414-bot",
+   "description": "Community patches for various apps, compatible with Morphe. Improve privacy, customize features, and reduce ads.",
+   "changelogUrl": "https://raw.githubusercontent.com/stivencop414-bot/PatchLab/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=stivencop414-bot/PatchLab",
+   "patches": [
+    {
+     "name": "Block startup ads, banners and interstitials",
+     "description": "Blocks automatic app-open ads, display ads in app screens, interstitials, and client-side VAST prerolls.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "colombia.tv.plus@1016"
+     ]
+    },
+    {
+     "name": "Glass channel grid",
+     "description": "Gives channel cards one translucent surface, more legible labels, and a simpler loading indicator.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "colombia.tv.plus@1016"
+     ]
+    },
+    {
+     "name": "Open television on launch",
+     "description": "Opens the television section directly when the startup menu contains the TV, RadioHub, and GeoSky cards.",
+     "default": true,
+     "category": "Interaction",
+     "versions": [
+      "colombia.tv.plus@1016"
+     ]
+    }
+   ]
+  }
+ ]
+}

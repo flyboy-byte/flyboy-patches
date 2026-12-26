@@ -1,0 +1,80 @@
+{
+ "package": "com.easybrain.arrow.puzzle.game",
+ "name": "Arrow Puzzle",
+ "bundles": [
+  {
+   "repo": "durgesh0505/chiggi_morphe_patches",
+   "url": "https://github.com/durgesh0505/chiggi_morphe_patches",
+   "stars": 65,
+   "updated": "2026-11-09",
+   "author": "durgesh0505",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/durgesh0505/chiggi_morphe_patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=durgesh0505/chiggi_morphe_patches",
+   "patches": [
+    {
+     "name": "Change app name",
+     "description": "Changes the app name shown under the launcher icon. Set the desired name in the patch options.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the app icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Arrow Puzzle Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.easybrain.arrow.puzzle.game@1.7.0"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the app package name so the patched app installs alongside the original. Set the desired package name in the patch options. WARNING: this game ships native integrity/signing libraries; a renamed + re-signed package may trip a native tamper check. Disable this patch if the app crashes or closes on launch.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The new application package name (e.g. com.easybrain.arrow.puzzle.game.morphe).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.easybrain.arrow.puzzle.game.morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.easybrain.arrow.puzzle.game@1.7.0"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Stops Easybrain analytics event upload (Unity AnalyticsPlugin send + the central AnalyticsController collector). SDK init is left intact so ad removal stays stable. Does not disable deep GMS/Firebase auto-collection; pair with Remove AD_ID for advertising-id.",
+     "default": true,
+     "versions": [
+      "com.easybrain.arrow.puzzle.game@1.7.0"
+     ]
+    },
+    {
+     "name": "Remove AD_ID permission",
+     "description": "Removes the advertising-id and Ad Services (Privacy Sandbox) permissions so the device advertising id, Topics and Attribution signals cannot be read for ad tracking.",
+     "default": true,
+     "versions": [
+      "com.easybrain.arrow.puzzle.game@1.7.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ALL ads (banner, interstitial and rewarded) by neutering the Unity<->Android ad facade (com.easybrain.ads.unity.AdsPlugin): availability/show booleans return false, banner shows are no-ops and banner height is 0. The game treats every ad type as never ready. Note: rewarded ads are also removed, so watch-to-earn rewards no longer work.",
+     "default": true,
+     "versions": [
+      "com.easybrain.arrow.puzzle.game@1.7.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

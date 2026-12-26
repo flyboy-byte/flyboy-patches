@@ -1,0 +1,46 @@
+{
+ "package": "com.yazio.android",
+ "name": "YAZIO",
+ "bundles": [
+  {
+   "repo": "kondratjev/morphe-patches",
+   "url": "https://github.com/kondratjev/morphe-patches",
+   "stars": 49,
+   "updated": "2026-12-19",
+   "author": "kondratjev",
+   "description": "Morphe Manager patches for Android apps — premium unlock, remove ads, disable tracking & PairIP bypass (Lyfta, Lifesum, Yazio, FatSecret, Pillo, Parcels, Ornament)",
+   "changelogUrl": "https://raw.githubusercontent.com/kondratjev/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kondratjev/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all Yazio Pro features.",
+     "default": true,
+     "versions": [
+      "com.yazio.android@26.50.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "DasCarstel/yazio-patches",
+   "url": "https://github.com/DasCarstel/yazio-patches",
+   "stars": 2,
+   "updated": "2026-11-04",
+   "author": "DasCarstel",
+   "description": "Morphe patch bundle for YAZIO",
+   "changelogUrl": "https://raw.githubusercontent.com/DasCarstel/yazio-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=DasCarstel/yazio-patches",
+   "patches": [
+    {
+     "name": "Trust user certificates",
+     "description": "Akzeptiert benutzerinstallierte CA-Zertifikate. Nötig, um den API-Verkehr der App mit einem Proxy (mitmproxy) mitzuschneiden.",
+     "versions": [
+      "com.yazio.android@26.36.1",
+      "com.yazio.android@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

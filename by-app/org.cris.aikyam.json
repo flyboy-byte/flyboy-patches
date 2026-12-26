@@ -1,0 +1,63 @@
+{
+ "package": "org.cris.aikyam",
+ "name": "RailOne",
+ "bundles": [
+  {
+   "repo": "IMXEren/mix-patches",
+   "url": "https://gitlab.com/IMXEren/mix-patches",
+   "stars": 8,
+   "updated": "2026-12-25",
+   "author": "IMXEren",
+   "description": "Mix Patches",
+   "changelogUrl": "https://gitlab.com/IMXEren/mix-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=IMXEren/mix-patches",
+   "patches": [
+    {
+     "name": "Bypass developer options",
+     "description": "Bypasses app usb debugging, wireless debugging and developer options checks.",
+     "default": true,
+     "versions": [
+      "org.cris.aikyam@2.1.79"
+     ]
+    },
+    {
+     "name": "Bypass signature check",
+     "description": "Bypasses app anti-tampering protection so to work when signed by a different signature.",
+     "default": true,
+     "versions": [
+      "org.cris.aikyam@2.1.79"
+     ]
+    },
+    {
+     "name": "Bypass mandatory update",
+     "description": "Skips mandatory updates and ignores certificate pin mismatches. The server may detect the spoofed version and ban your account.",
+     "preRelease": true,
+     "versions": [
+      "org.cris.aikyam@2.1.79",
+      "org.cris.aikyam@2.1.86"
+     ]
+    },
+    {
+     "name": "Disable native kill checks",
+     "description": "Disables native data-wipe, anti-Frida, and crash routines in RailOne.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "org.cris.aikyam@2.1.79",
+      "org.cris.aikyam@2.1.86"
+     ]
+    },
+    {
+     "name": "Spoof UTS geofence location",
+     "description": "Shifts the location sent to UTS about 150–170 metres north and east and reports it as a normal GPS fix to avoid station and track booking restrictions.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "org.cris.aikyam@2.1.79",
+      "org.cris.aikyam@2.1.86"
+     ]
+    }
+   ]
+  }
+ ]
+}

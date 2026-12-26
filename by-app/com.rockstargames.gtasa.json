@@ -1,0 +1,239 @@
+{
+ "package": "com.rockstargames.gtasa",
+ "name": "GTA: SA (classic)",
+ "bundles": [
+  {
+   "repo": "RAZORRZR0/gtasa-de-morphe-patches",
+   "url": "https://github.com/RAZORRZR0/gtasa-de-morphe-patches",
+   "stars": 14,
+   "updated": "2026-12-14",
+   "author": "RAZORRZR0",
+   "description": "Morphe patches: AML mod loader and PC mod ports for GTA: San Andreas - Definitive Edition (Android)",
+   "changelogUrl": "https://raw.githubusercontent.com/RAZORRZR0/gtasa-de-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RAZORRZR0/gtasa-de-morphe-patches",
+   "patches": [
+    {
+     "name": "CLEO",
+     "description": "CLEO Android for 2.11 with CLEO 4, CLEO 5 and CLEO+ opcodes: runs .csa, .csi and PC .cs scripts from modloader/CLEO/. Swipe down for the script menu. Includes 14 ported SA scripts: cheats, car spawn, jetpack, flying, mission selector and more.",
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "Limit Adjuster",
+     "description": "Open Limit Adjuster: PC \"unlimited\" pool sizes, so big map and vehicle mods don't crash.",
+     "default": true,
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "Mod Loader",
+     "description": "Loads mods from folders in GTASA/modloader/ in internal storage (asks for All files access) or Android/data/com.rockstargames.gtasa/files/modloader/. Manage them in Options, Mod Loader.",
+     "default": true,
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "PC Loading Screen",
+     "description": "PC-style loading screens: the game's pictures in a random order, crossfading.",
+     "default": true,
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "PS2 Timecyc",
+     "description": "PS2 1.03 time cycle (sky, light, fog and water colours) and seabed. Made for SkyGFX.",
+     "default": true,
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "PerfBoost: 60 FPS",
+     "description": "Stops the game dropping to 30 FPS after a few minutes under 50 FPS.",
+     "default": true,
+     "options": [
+      {
+       "key": "frameLimiter",
+       "title": "Frame limiter",
+       "description": "Off: up to 60 FPS. On: 30 FPS. The game decides: as unpatched.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 0,
+       "values": {
+        "Off: up to 60 FPS": 0,
+        "On: 30 FPS, cooler and longer battery": 1,
+        "The game decides": -1
+       }
+      }
+     ],
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "PerfBoost: CPU boost",
+     "description": "Asks Android 13+ to raise CPU clocks when frames run late.",
+     "default": true,
+     "options": [
+      {
+       "key": "targetFps",
+       "title": "Target frame rate",
+       "description": "The frame rate to hold.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 60,
+       "values": {
+        "60 FPS": 60,
+        "45 FPS": 45,
+        "30 FPS": 30
+       }
+      }
+     ],
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "PerfBoost: Fast rendering",
+     "description": "Lock-free render queue, bulk RwIm3D drawing, car reflections every second frame. Benchmark: 41.7 to 68.8 FPS average.",
+     "default": true,
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "PerfOverlay",
+     "description": "RTSS-style overlay: FPS, frame time, lows, graph, CPU, GPU, RAM, battery and temperatures. Settings in PerfOverlay.ini.",
+     "options": [
+      {
+       "key": "position",
+       "title": "Position",
+       "description": "The corner of the screen the overlay sits in.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 0,
+       "values": {
+        "Top left, next to the radar": 0,
+        "Top right": 1,
+        "Bottom left": 2,
+        "Bottom right": 3
+       }
+      },
+      {
+       "key": "scale",
+       "title": "Text size",
+       "description": "Size of the overlay's text.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "1.0",
+       "values": {
+        "Small": "0.75",
+        "Normal": "1.0",
+        "Large": "1.5"
+       }
+      },
+      {
+       "key": "graph",
+       "title": "Frame time graph",
+       "description": "A bar per frame, so stutters show as spikes.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "system",
+       "title": "CPU, RAM, battery and temperature",
+       "description": "Off shows only FPS, frame time and lows.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "PerfOverlay: Benchmark",
+     "description": "At every start, flies from Grove Street to San Fierro and shows average FPS, 1% low and stutters. Saved to PerfOverlay/Benchmark.txt.",
+     "options": [
+      {
+       "key": "speed",
+       "title": "Speed",
+       "description": "Faster tests streaming harder.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 40,
+       "values": {
+        "Driving: 40 m/s, 144 km/h": 40,
+        "Fast: 80 m/s": 80,
+        "Walking pace: 10 m/s": 10
+       }
+      },
+      {
+       "key": "delay",
+       "title": "Start delay",
+       "description": "Seconds before the flight starts.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 15,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "Project Props",
+     "description": "Project Props 4: thousands of props across the map. Downloads 90 MB while patching (needs internet). Needs Limit Adjuster.",
+     "default": true,
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "Project2DFX",
+     "description": "Lamps and traffic lights visible to the horizon and a longer draw distance. Costs about 20% CPU; lower the distances in SALodLights.ini for more FPS.",
+     "default": true,
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "Real Traffic Fix",
+     "description": "Traffic with real physics: slows for cars, walls and slopes ahead, speeds up on free roads, honks less and keeps slow vehicles in the slow lane.",
+     "default": true,
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    },
+    {
+     "name": "SkyGFX",
+     "description": "PS2 shaders, lighting, sun, colour filter and glow (filter and glow need Effects on High). Settings in SkyGFX/skygfx.ini.",
+     "default": true,
+     "options": [
+      {
+       "key": "experimentalShadows",
+       "title": "Experimental shadows",
+       "description": "Real-time sun and moon shadows, and street lamps that light the world and cast shadows. Heavy on the GPU: lower FPS, more heat and battery drain, and a hot phone throttles. Needs OpenGL ES 3.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.rockstargames.gtasa@2.11.311"
+     ]
+    }
+   ]
+  }
+ ]
+}

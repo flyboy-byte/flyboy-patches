@@ -1,0 +1,26 @@
+{
+ "package": "com.screenzen",
+ "name": "ScreenZen",
+ "bundles": [
+  {
+   "repo": "warreth/morphe-patches",
+   "url": "https://github.com/warreth/morphe-patches",
+   "stars": 2,
+   "updated": "2026-11-12",
+   "author": "warreth",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/warreth/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=warreth/morphe-patches",
+   "patches": [
+    {
+     "name": "Add Vanadium and Cromite support",
+     "description": "Adds Vanadium and Cromite to the browsers whose address bar ScreenZen reads, so website blocking also works in those browsers.",
+     "default": true,
+     "versions": [
+      "com.screenzen@2.9.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

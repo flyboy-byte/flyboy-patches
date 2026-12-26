@@ -1,0 +1,36 @@
+{
+ "package": "com.sparkine.widgets",
+ "name": "Muviz Widgets",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Fix weather",
+     "description": "Loads weather and finds the current city in the weather widgets. Fetches weather from Open-Meteo and the current city from BigDataCloud.",
+     "default": true,
+     "versions": [
+      "com.sparkine.widgets@1.1.5.0",
+      "com.sparkine.widgets@1.1.7.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Pro widgets and styles and removes ads.",
+     "default": true,
+     "versions": [
+      "com.sparkine.widgets@1.1.5.0",
+      "com.sparkine.widgets@1.1.7.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

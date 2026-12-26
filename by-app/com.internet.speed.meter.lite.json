@@ -1,0 +1,42 @@
+{
+ "package": "com.internet.speed.meter.lite",
+ "name": "Internet Speed Meter Lite",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics and Sessions from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.internet.speed.meter.lite@1.7.0-lite"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ads and the prompts to allow them.",
+     "default": true,
+     "versions": [
+      "com.internet.speed.meter.lite@1.7.0-lite"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the notification dialog, smart notifications, themes, notification accent and the starting hour of the day. On a mount install, the quick overview has no per-app usage.",
+     "default": true,
+     "versions": [
+      "com.internet.speed.meter.lite@1.7.0-lite"
+     ]
+    }
+   ]
+  }
+ ]
+}

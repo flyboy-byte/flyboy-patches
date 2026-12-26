@@ -1,0 +1,42 @@
+{
+ "package": "com.mediafire.android",
+ "name": "MediaFire",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "AMOLED theme",
+     "description": "Makes dark mode pure black. Light mode stays the same.",
+     "default": true,
+     "versions": [
+      "com.mediafire.android@5.9.18"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the ads and upgrade pop-ups.",
+     "default": true,
+     "versions": [
+      "com.mediafire.android@5.9.18"
+     ]
+    },
+    {
+     "name": "Unlock premium features",
+     "description": "Turns on the premium options inside the app. Limits set by your MediaFire account still apply.",
+     "default": true,
+     "versions": [
+      "com.mediafire.android@5.9.18"
+     ]
+    }
+   ]
+  }
+ ]
+}

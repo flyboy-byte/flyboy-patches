@@ -1,0 +1,83 @@
+{
+ "package": "com.xodo.pdf.reader",
+ "name": "Xodo",
+ "bundles": [
+  {
+   "repo": "BholeyKaBhakt/android-patches-xtra",
+   "url": "https://github.com/BholeyKaBhakt/android-patches-xtra",
+   "stars": 100,
+   "updated": "2026-12-20",
+   "author": "BholeyKaBhakt",
+   "description": "Some android app patches (morphe)",
+   "changelogUrl": "https://raw.githubusercontent.com/BholeyKaBhakt/android-patches-xtra/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=BholeyKaBhakt/android-patches-xtra",
+   "patches": [
+    {
+     "name": "Disable Telemetry",
+     "default": true,
+     "versions": [
+      "com.xodo.pdf.reader@any (experimental)",
+      "com.xodo.pdf.reader@11.5.0",
+      "com.xodo.pdf.reader@11.3.2"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "default": true,
+     "versions": [
+      "com.xodo.pdf.reader@any (experimental)",
+      "com.xodo.pdf.reader@11.5.0",
+      "com.xodo.pdf.reader@11.3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.xodo.pdf.reader@11.2.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ginDoki19/gin-patches",
+   "url": "https://gitlab.com/ginDoki19/gin-patches",
+   "stars": 4,
+   "updated": "",
+   "author": "ginDoki19",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=ginDoki19/gin-patches",
+   "patches": [
+    {
+     "name": "Spoof Xodo APK signature",
+     "description": "Makes Xodo signature queries return the original certificate. Optional on version 11.4.0.",
+     "versions": [
+      "com.xodo.pdf.reader@11.4.0"
+     ]
+    },
+    {
+     "name": "Unlock Xodo PDF Pro",
+     "description": "Unlocks local Pro features and bypasses the self-signature check that can crash re-signed builds.",
+     "default": true,
+     "versions": [
+      "com.xodo.pdf.reader@11.4.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

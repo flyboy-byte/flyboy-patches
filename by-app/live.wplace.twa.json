@@ -1,0 +1,26 @@
+{
+ "package": "live.wplace.twa",
+ "name": "Wplace",
+ "bundles": [
+  {
+   "repo": "emberglazee/bourbon-patches",
+   "url": "https://github.com/emberglazee/bourbon-patches",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "emberglazee",
+   "description": "Community Morphe patch bundle: NetMonster premium unlock + license bypass; I Love Crosswords ad removal, free ad rewards and free coin/token packs; SD Maid SE Pro unlock (FOSS + Play); Wplace install-source spoof (skips the startup Play Store check). GPLv3.",
+   "changelogUrl": "https://raw.githubusercontent.com/emberglazee/bourbon-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=emberglazee/bourbon-patches",
+   "patches": [
+    {
+     "name": "Spoof install source (Wplace)",
+     "description": "Skips Wplace's startup \"get this app from Google Play\" check by reporting Google Play as the install source.",
+     "default": true,
+     "versions": [
+      "live.wplace.twa@1.0.33"
+     ]
+    }
+   ]
+  }
+ ]
+}

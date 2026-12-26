@@ -1,0 +1,36 @@
+{
+ "package": "com.gymbros.app",
+ "name": "Liftoff",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock customizations",
+     "description": "Unlocks themes, profile borders and profile banners.",
+     "default": true,
+     "versions": [
+      "com.gymbros.app@2.18.6",
+      "com.gymbros.app@2.18.7"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks rank analysis, bodygraph, full chart history and nutrition tools. Requires a Liftoff account.",
+     "default": true,
+     "versions": [
+      "com.gymbros.app@2.18.6",
+      "com.gymbros.app@2.18.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

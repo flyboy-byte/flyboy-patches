@@ -1,0 +1,38 @@
+{
+ "package": "com.cheq.retail",
+ "name": "CheQ",
+ "bundles": [
+  {
+   "repo": "WZSE/aapam-patches",
+   "url": "https://github.com/WZSE/aapam-patches",
+   "stars": 11,
+   "updated": "2026-12-26",
+   "author": "WZSE",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WZSE/aapam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WZSE/aapam-patches",
+   "patches": [
+    {
+     "name": "Disable Spying & Security Checks",
+     "description": "Removes RootBeer, installed-app spying (QUERY_ALL_PACKAGES & package probing), Developer Options alert, and App-Shield RASP monitoring (UI/input spying, screenshot blocking, and blocking threat dialogs).",
+     "default": true,
+     "options": [
+      {
+       "key": "asset-key-iv",
+       "title": "Asset DEX Key + IV (hex)",
+       "description": "48-byte hex key+IV (96 hex chars) for decrypting assets/image_cache_*.webp.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "fb5cc6f0ff6436280f51e1363bda8c9f26516ba45811ba73e7c584e25ab66651b3db70912a7ad7074afe58b357b13c6e",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.cheq.retail@5.2.9",
+      "com.cheq.retail@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

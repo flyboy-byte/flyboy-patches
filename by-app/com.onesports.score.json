@@ -1,0 +1,125 @@
+{
+ "package": "com.onesports.score",
+ "name": "AiScore",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks AiScore Premium Features in app.",
+     "default": true,
+     "versions": [
+      "com.onesports.score@4.2.7"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes ads.",
+     "default": true,
+     "versions": [
+      "com.onesports.score@4.3.3"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics and ad tracking.",
+     "default": true,
+     "versions": [
+      "com.onesports.score@4.3.3"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks VIP features and removes ads. Server data like predictions stays locked.",
+     "default": true,
+     "versions": [
+      "com.onesports.score@4.3.3"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Fixes push notifications (goal alerts).",
+     "default": true,
+     "versions": [
+      "com.onesports.score@4.3.3"
+     ]
+    },
+    {
+     "name": "Disable nags",
+     "description": "Removes the rating prompt and optional update prompts.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.onesports.score@4.3.5"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Hides the tabs you choose from the bottom bar.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideLive",
+       "title": "Hide Live",
+       "description": "Removes the Live tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTips",
+       "title": "Hide Tips",
+       "description": "Removes the Tips tab, and the World Cup tab that takes its place during the tournament.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideFavorites",
+       "title": "Hide Favorites",
+       "description": "Removes the Favorites tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideLeagues",
+       "title": "Hide Leagues",
+       "description": "Removes the Leagues tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.onesports.score@4.3.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

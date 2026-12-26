@@ -1,0 +1,136 @@
+{
+ "package": "com.ninegag.android.app",
+ "name": "9GAG",
+ "bundles": [
+  {
+   "repo": "jkennethcarino/adobo",
+   "url": "https://github.com/jkennethcarino/adobo",
+   "stars": 324,
+   "updated": "2026-12-25",
+   "author": "jkennethcarino",
+   "description": "Patches for Morphe to disable ads, trackers and analytics, remove Reddit ads everywhere, always open Gboard in incognito mode, and much more! ",
+   "changelogUrl": "https://raw.githubusercontent.com/jkennethcarino/adobo/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jkennethcarino/adobo",
+   "patches": [
+    {
+     "name": "Disable forced update dialog",
+     "description": "Disables the forced update dialog on an outdated app version.",
+     "versions": [
+      "com.ninegag.android.app@8.30.04",
+      "com.ninegag.android.app@8.29.08",
+      "com.ninegag.android.app@8.26.1",
+      "com.ninegag.android.app@8.25.1",
+      "com.ninegag.android.app@8.24.8"
+     ]
+    },
+    {
+     "name": "Remove 9GAG's ads, trackers, and analytics",
+     "description": "Removes ads, trackers, and analytics in the 9GAG app.",
+     "default": true,
+     "versions": [
+      "com.ninegag.android.app@8.30.04",
+      "com.ninegag.android.app@8.29.08",
+      "com.ninegag.android.app@8.26.1",
+      "com.ninegag.android.app@8.25.1",
+      "com.ninegag.android.app@8.24.8"
+     ]
+    },
+    {
+     "name": "Sanitize share links",
+     "description": "Removes the tracking query parameters from shared links.",
+     "default": true,
+     "versions": [
+      "com.ninegag.android.app@8.30.04",
+      "com.ninegag.android.app@8.29.08",
+      "com.ninegag.android.app@8.26.1",
+      "com.ninegag.android.app@8.25.1",
+      "com.ninegag.android.app@8.24.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Turns off Google Analytics for Firebase, Crashlytics' crash reports and the Facebook SDK's automatic events.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.ninegag.android.app@8.30.07",
+      "com.ninegag.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes signing in with Google and push notifications work through MicroG-RE instead of Google Play services. A patched app can't sign in with Google through Play services, because it is no longer signed by its maker. Needs MicroG-RE installed, with your Google account added to it; without it, every other way to sign in still works.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.ninegag.android.app@8.30.07",
+      "com.ninegag.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Google ads",
+     "description": "Stops Google's ads from loading, also the ones you watch for a reward. 9GAG's own ads and other networks' can still show. Paid features stay as they are.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.ninegag.android.app@8.30.07",
+      "com.ninegag.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve ads: the advertising ID and Android's ad services.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.ninegag.android.app@8.30.07",
+      "com.ninegag.android.app@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ggYasin/ggyasin-morphe-patches",
+   "url": "https://github.com/ggYasin/ggyasin-morphe-patches",
+   "stars": 13,
+   "updated": "2026-12-24",
+   "author": "ggYasin",
+   "description": "Morphe patches maintained by ggYasin",
+   "changelogUrl": "https://raw.githubusercontent.com/ggYasin/ggyasin-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ggYasin/ggyasin-morphe-patches",
+   "patches": [
+    {
+     "name": "Deactivate Firebase Analytics (9GAG)",
+     "description": "Optional: disables Firebase Analytics collection using its documented manifest setting. Does not remove Firebase services.",
+     "versions": [
+      "com.ninegag.android.app@8.30.07",
+      "com.ninegag.android.app@8.26.1",
+      "com.ninegag.android.app@8.23.0"
+     ]
+    },
+    {
+     "name": "Remove 9GAG ads, promoted posts and trackers",
+     "description": "Disables ad gates and bottom-banner initialization, filters promoted feed posts, and blocks listed ad/tracking hosts.",
+     "default": true,
+     "versions": [
+      "com.ninegag.android.app@8.30.07",
+      "com.ninegag.android.app@8.26.1",
+      "com.ninegag.android.app@8.23.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

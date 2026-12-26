@@ -1,0 +1,26 @@
+{
+ "package": "com.MustBeFun.FingerGunMotionGame",
+ "name": "FingerGun-MotionGame",
+ "bundles": [
+  {
+   "repo": "LWLupus/Lupus-WearOs-Patches",
+   "url": "https://github.com/LWLupus/Lupus-WearOs-Patches",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "LWLupus",
+   "description": "Wear OS app patches (premium unlocks) for Morphe, built by LWLupus",
+   "changelogUrl": "https://raw.githubusercontent.com/LWLupus/Lupus-WearOs-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=LWLupus/Lupus-WearOs-Patches",
+   "patches": [
+    {
+     "name": "Unlock VIP (Pro)",
+     "description": "Unlocks the one-time VIP purchase in FingerGun-MotionGame. The game treats the VIP product as owned, removes the Pro paywall and unlocks all VIP games. Requires the armeabi-v7a split that contains libil2cpp.so.",
+     "default": true,
+     "versions": [
+      "com.MustBeFun.FingerGunMotionGame@0.5.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

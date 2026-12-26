@@ -1,0 +1,89 @@
+{
+ "package": "com.noctuasoftware.stellarium_free",
+ "name": "Stellarium",
+ "bundles": [
+  {
+   "repo": "BholeyKaBhakt/android-patches-xtra",
+   "url": "https://github.com/BholeyKaBhakt/android-patches-xtra",
+   "stars": 100,
+   "updated": "2026-12-20",
+   "author": "BholeyKaBhakt",
+   "description": "Some android app patches (morphe)",
+   "changelogUrl": "https://raw.githubusercontent.com/BholeyKaBhakt/android-patches-xtra/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=BholeyKaBhakt/android-patches-xtra",
+   "patches": [
+    {
+     "name": "Install Extended (Deep Sky) Catalog",
+     "description": "Download or import the deep sky catalog. Long-press the app icon to open it again.",
+     "default": true,
+     "versions": [
+      "com.noctuasoftware.stellarium_free@any (experimental)",
+      "com.noctuasoftware.stellarium_free@1.17.0",
+      "com.noctuasoftware.stellarium_free@1.16.10",
+      "com.noctuasoftware.stellarium_free@1.16.9",
+      "com.noctuasoftware.stellarium_free@1.16.8"
+     ]
+    },
+    {
+     "name": "Unlock Plus",
+     "default": true,
+     "versions": [
+      "com.noctuasoftware.stellarium_free@any (experimental)",
+      "com.noctuasoftware.stellarium_free@1.17.0",
+      "com.noctuasoftware.stellarium_free@1.16.10",
+      "com.noctuasoftware.stellarium_free@1.16.9",
+      "com.noctuasoftware.stellarium_free@1.16.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "windwanderer/morphe-patches",
+   "url": "https://github.com/windwanderer/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-16",
+   "author": "windwanderer",
+   "description": "Repo for creating and releasing custom Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/windwanderer/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=windwanderer/morphe-patches",
+   "patches": [
+    {
+     "name": "Stellarium Extended Catalog",
+     "description": "Import a locally downloaded extended catalog ZIP instead of waiting for a Play Asset Delivery download that a sideloaded install can never receive. Nothing is downloaded and nothing is requested at launch; without a ZIP the app is unchanged. Enabled by default; turn it off in Expert mode if you do not want the ZIP entry.",
+     "default": true,
+     "versions": [
+      "com.noctuasoftware.stellarium_free@1.17.0",
+      "com.noctuasoftware.stellarium_free@1.16.8",
+      "com.noctuasoftware.stellarium_free@1.16.7",
+      "com.noctuasoftware.stellarium_free@1.16.5",
+      "com.noctuasoftware.stellarium_free@1.16.3"
+     ]
+    },
+    {
+     "name": "Stellarium Extended Catalog (ZIP support)",
+     "description": "Adds the \"open with\" and share-sheet entries that let Stellarium receive a locally downloaded extended catalog ZIP. Used by Stellarium Extended Catalog.",
+     "default": true,
+     "versions": [
+      "com.noctuasoftware.stellarium_free@1.17.0",
+      "com.noctuasoftware.stellarium_free@1.16.8",
+      "com.noctuasoftware.stellarium_free@1.16.7",
+      "com.noctuasoftware.stellarium_free@1.16.5",
+      "com.noctuasoftware.stellarium_free@1.16.3"
+     ]
+    },
+    {
+     "name": "Stellarium Premium",
+     "description": "Unlock Stellarium Plus by patching the native license checks, and skip the Play data pack request a sideloaded install cannot satisfy (arm64-v8a and armeabi-v7a).",
+     "default": true,
+     "versions": [
+      "com.noctuasoftware.stellarium_free@1.17.0",
+      "com.noctuasoftware.stellarium_free@1.16.8",
+      "com.noctuasoftware.stellarium_free@1.16.7",
+      "com.noctuasoftware.stellarium_free@1.16.5",
+      "com.noctuasoftware.stellarium_free@1.16.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

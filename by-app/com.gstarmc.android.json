@@ -1,0 +1,45 @@
+{
+ "package": "com.gstarmc.android",
+ "name": "DWG FastView",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Block telemetry",
+     "description": "Blocks the Umeng, ByteDance and ad network analytics endpoints.",
+     "default": true,
+     "versions": [
+      "com.gstarmc.android@5.20.0",
+      "com.gstarmc.android@5.21.0"
+     ]
+    },
+    {
+     "name": "Hide rating dialog",
+     "description": "Removes the prompt asking for a store review.",
+     "default": true,
+     "versions": [
+      "com.gstarmc.android@5.20.0",
+      "com.gstarmc.android@5.21.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the paid drawing, annotation and measurement tools, and removes ads.",
+     "default": true,
+     "versions": [
+      "com.gstarmc.android@5.20.0",
+      "com.gstarmc.android@5.21.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

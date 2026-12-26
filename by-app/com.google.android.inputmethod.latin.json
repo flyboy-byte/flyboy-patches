@@ -1,0 +1,3568 @@
+{
+ "package": "com.google.android.inputmethod.latin",
+ "name": "Gboard",
+ "bundles": [
+  {
+   "repo": "jkennethcarino/adobo",
+   "url": "https://github.com/jkennethcarino/adobo",
+   "stars": 324,
+   "updated": "2026-12-25",
+   "author": "jkennethcarino",
+   "description": "Patches for Morphe to disable ads, trackers and analytics, remove Reddit ads everywhere, always open Gboard in incognito mode, and much more! ",
+   "changelogUrl": "https://raw.githubusercontent.com/jkennethcarino/adobo/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jkennethcarino/adobo",
+   "patches": [
+    {
+     "name": "Always-incognito mode",
+     "description": "Always opens Gboard in incognito mode to disable typing history collection and personalization.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Enable OCR feature",
+     "description": "Enables the Scan Text feature to extract text from images and insert them into text fields.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Enable Undo feature",
+     "description": "Enables the undo feature to quickly undo or correct typing mistakes.",
+     "versions": []
+    },
+    {
+     "name": "Enable access points menu redesign",
+     "description": "Enables the redesign of the additional actions menu.",
+     "versions": []
+    },
+    {
+     "name": "Enable clipboard in incognito",
+     "description": "Enables clipboard support in incognito mode.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Enable extended clipboard history",
+     "description": "Enables extending the clipboard history expiration time.",
+     "versions": []
+    },
+    {
+     "name": "Enable key shape selection",
+     "description": "Enables an option to select a key shape from the theme.",
+     "versions": []
+    },
+    {
+     "name": "Enable voice typing in incognito",
+     "description": "Enables voice typing in incognito mode.",
+     "versions": []
+    },
+    {
+     "name": "Hide incognito icon",
+     "description": "Replaces the incognito icon from the toolbar with the normal access point icon. Incognito mode still applies to the current input session.",
+     "versions": []
+    },
+    {
+     "name": "Toggle feature flags",
+     "description": "Toggles Gboard feature flags to enable or disable experimental or hidden features.",
+     "options": [
+      {
+       "key": "featureFlags",
+       "title": "Feature flags",
+       "description": "The Gboard feature flags to toggle, such as experimental or hidden features.",
+       "required": true,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "enableFlags",
+       "title": "Enable feature flags",
+       "description": "Enables or disables all specified feature flags.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "lokesh-sparrow/loki-patches",
+   "url": "https://github.com/lokesh-sparrow/loki-patches",
+   "stars": 152,
+   "updated": "2026-12-24",
+   "author": "lokesh-sparrow",
+   "description": "Your apps. Your rules. Open-source Morphe patches for Android: less clutter, more privacy, and one Loki Patches menu in every app.",
+   "changelogUrl": "https://raw.githubusercontent.com/lokesh-sparrow/loki-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=lokesh-sparrow/loki-patches",
+   "patches": [
+    {
+     "name": "Clipboard history (Gboard)",
+     "description": "Keeps clips up to 30 days or forever, shows up to 500 and removes trackers from copied links. Copied passwords still go after 1 hour.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Incognito (Gboard)",
+     "description": "Keeps incognito on in the apps you pick, or in all apps: nothing typed there is learned or saved. Off to start. Voice typing is off in incognito.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Install next to the original (Gboard)",
+     "description": "Installs as a separate keyboard next to the Gboard that came with the phone, under a name of your choosing.",
+     "default": true,
+     "category": "Install",
+     "options": [
+      {
+       "key": "gboardAppName",
+       "title": "App name",
+       "description": "The name the patched copy shows in the keyboard picker and the app list.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Gboard (Loki)",
+       "values": null
+      },
+      {
+       "key": "gboardShowIcon",
+       "title": "Show in the app drawer",
+       "description": "Puts the copy in the app list with its own icon, next to the Gboard that came with the phone. Off by default: it is still chosen in Settings, System, Languages and input.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Pixel features (Gboard)",
+     "description": "Grammar check, Scan Text, Writing Tools and Rambler voice typing, as on a Pixel. Gboard reports a Pixel 9 Pro to Google (a switch turns this off).",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Pixel look (Gboard)",
+     "description": "Rounded keys, the Google Sans type face and bigger emoji in the candidate strip, as on a Pixel. Only how the keyboard draws itself changes.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Rambler auto-stop (Gboard)",
+     "description": "Rambler stops by itself after 3, 5, 10 or 20 seconds of silence. Off until you pick a time.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Signature check (Gboard)",
+     "description": "Tells Gboard it is Google's own build, so the Pixel-only features reach a patched copy. Only Gboard's check about itself is answered.",
+     "default": true,
+     "category": "Install",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-22",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Always incognito mode",
+     "description": "Always opens Gboard in incognito mode to disable typing-history collection and personalization, while keeping clipboard and voice typing working in incognito.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Block tracking and analytics",
+     "description": "Redirects Gboard's known tracking, analytics, and ad host to 0.0.0.0. Note: telemetry sent through Google Play Services is not affected; use the always-incognito patch for that.",
+     "options": [
+      {
+       "key": "isWildcard",
+       "title": "Wildcard blocking",
+       "description": "When enabled, an entry like \"example.com\" also blocks subdomains such as \"www.example.com\".",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs Gboard as a clone by appending \".clone\" to the package name (configurable), so it installs next to the stock Gboard. Changing an app's package name can lead to unexpected issues.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to rename the app to. \"Default\" appends \".clone\".",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Default",
+       "values": {
+        "Default": "Default"
+       }
+      },
+      {
+       "key": "updatePermissions",
+       "title": "Update permissions",
+       "description": "Update compatibility receiver permissions. Enabling this can fix installation errors, but can also break features in certain apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "updateOtherPermissions",
+       "title": "Update other permissions",
+       "description": "Update other permissions declared by the app. Enabling this can fix installation errors, but can also break features in certain apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "updateProviders",
+       "title": "Update content providers",
+       "description": "Update content provider URI authorities. Enabling this can fix installation errors, but can also break features in certain apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Disable telemetry & federated learning",
+     "description": "Forces Gboard's \"Improve Gboard\" / usage-statistics and federated-learning flags off at startup, regardless of the in-app settings, so your typing is not used for training or metrics. Best combined with the \"Network privacy\" patch.",
+     "versions": []
+    },
+    {
+     "name": "Network privacy",
+     "description": "Controls what Gboard is allowed to talk to. Choose a network level: block core telemetry, block ads & telemetry more aggressively (all typing features still work), or block all internet access.",
+     "options": [
+      {
+       "key": "gboardNetworkLevel",
+       "title": "Network level",
+       "description": "How much of Gboard's network access to cut. \"Telemetry only\" nulls the core analytics/logging hosts. \"Ads & telemetry\" is a wider deny-list of known ad, analytics, and federated-learning hosts — GIF search, cloud voice typing, stickers and translation keep working because their hosts are never touched. \"Block all internet\" removes network access entirely (which also disables GIFs and cloud voice typing).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "telemetry",
+       "values": {
+        "Block telemetry only": "telemetry",
+        "Block ads & telemetry (keeps GIFs & voice)": "lockdown",
+        "Block all internet": "block_all"
+       }
+      },
+      {
+       "key": "isWildcard",
+       "title": "Wildcard blocking",
+       "description": "When enabled, a blocked entry like \"example.com\" also covers subdomains such as \"sub.example.com\".",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Remove promotional banners",
+     "description": "Hides Gboard's in-keyboard promotional / \"try this feature\" banners by forcing their promo flags off. Does not disable the underlying features, only their nag banners.",
+     "versions": []
+    },
+    {
+     "name": "Toggle feature flags",
+     "description": "Turn Gboard features on with individual switches. Each switch maps to a Gboard feature flag; flip it on to enable that feature. Unknown or already-default flags are skipped safely.",
+     "options": [
+      {
+       "key": "gboardEmailSuggestions",
+       "title": "Email suggestions (from device accounts)",
+       "description": "On-device email autocomplete in email fields (flag: enable_email_provider_completion).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardAndroidAutofill",
+       "title": "Android Autofill in keyboard",
+       "description": "Show Android Autofill entries as a suggestion (flag: enable_autofill_ime_integration).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardNumberRow",
+       "title": "Number row",
+       "description": "Dedicated number row above the keyboard (flag: enable_number_row).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardFastAccessBar",
+       "title": "Fast access bar (symbols row)",
+       "description": "Quick-access symbols/tools row (flag: enable_fast_access_bar).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardGrammarChecker",
+       "title": "Grammar checker",
+       "description": "Grammar checking and suggestions (flag: enable_grammar_checker).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardMultilingualTyping",
+       "title": "Multilingual typing",
+       "description": "Type in multiple languages without switching (flag: enable_multilingual_typing).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardSettingsSearch",
+       "title": "Settings search",
+       "description": "Search bar in Gboard settings (flag: enable_settings_search).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardAiWritingTools",
+       "title": "AI writing tools",
+       "description": "Proofread / rewrite writing tools (flag: enable_writing_tools_v2).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardEmojify",
+       "title": "Emojify (text to emoji)",
+       "description": "Suggest emoji from your typed text (flag: enable_emojify).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardSemanticEmoji",
+       "title": "Semantic emoji search",
+       "description": "Smarter emoji search by meaning (flag: enable_semantic_emoji).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardEmojiKitchen",
+       "title": "Proactive Emoji Kitchen",
+       "description": "Emoji Kitchen sticker suggestions (flag: enable_proactive_emoji_kitchen).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardExpressionMoment",
+       "title": "Expression moment stickers",
+       "description": "Contextual expression/sticker moments (flag: enable_expression_moment).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardStickerPredictions",
+       "title": "Sticker predictions while typing",
+       "description": "Suggest stickers as you type (flag: enable_sticker_predictions_while_typing).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardDynamicArt",
+       "title": "Dynamic art stickers",
+       "description": "Dynamic art sticker creation (flag: enable_dynamic_art).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardTrendingGifs",
+       "title": "Trending GIFs",
+       "description": "Trending GIFs in the GIF search (flag: enable_tenor_trending_gifs).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardTextConversion",
+       "title": "Text conversion (CJK)",
+       "description": "On-the-spot text conversion for CJK input (flag: enable_text_conversion).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardSplitKeyboard",
+       "title": "Split keyboard (large tablet)",
+       "description": "Split keyboard layout on large tablets (flag: enable_split_keyboard_on_tablet_large).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "gboardCustomEnableFlags",
+       "title": "Custom flags to enable (advanced)",
+       "description": "Enter any Gboard flag name(s) to force on.",
+       "required": false,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [],
+       "values": null
+      },
+      {
+       "key": "gboardCustomDisableFlags",
+       "title": "Custom flags to disable (advanced)",
+       "description": "Enter any Gboard flag name(s) to force off.",
+       "required": false,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [],
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "ImNoammm/Noams-Morphe-Patches",
+   "url": "https://github.com/ImNoammm/Noams-Morphe-Patches",
+   "stars": 64,
+   "updated": "2026-12-26",
+   "author": "ImNoammm",
+   "description": "My Morphe patches for the apps I use, in one source for Morphe Manager.",
+   "changelogUrl": "https://raw.githubusercontent.com/ImNoammm/Noams-Morphe-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ImNoammm/Noams-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Access Points menu style",
+     "description": "Lets you switch between the new and legacy Access Points menu styles. Ported from jasonwu1994/Gboard-patches (GPLv3).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block Google IPC",
+     "description": "Routes every service bind/start, broadcast, activity launch, content-provider access and system-service lookup through a filter that drops anything addressed to Google apps, Google content providers or Google web hosts (GMS, Google app, Android System Intelligence, Google TTS, Play Store, Chrome). Also hands framework classes that bind internally (TextToSpeech) a filtering Context, forces the no-op text classifier and hides the system translation service.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Change emoji size",
+     "description": "Enables Gboard's emoji size setting. Ported from jasonwu1994/Gboard-patches (GPLv3).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clipboard Custom Character Limit",
+     "description": "Lets you set the maximum number of characters stored for each text clipboard item, with Gboard's stock 20,000-character limit as the default. Ported from jasonwu1994/Gboard-patches (GPLv3).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clipboard history",
+     "description": "Lets the No-Google settings keep clipboard items longer than Gboard's 1 hour, up to forever, and show more than its 5 latest copies, and adds a button that clears it. Set in No-Google settings → Clipboard.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Close Proactive Suggestions",
+     "description": "Shows a dismiss button in the proactive suggestions bar. Ported from jasonwu1994/Gboard-patches (GPLv3).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Dictionary downloads",
+     "description": "Adds switches for dictionaries, handwriting models and themes from Google to No-Google settings → Downloads (all off by default). Only English's dictionary comes with Gboard; with a switch on, Gboard's own downloader gets the other languages' dictionaries (word suggestions, autocorrect, emoji search, typing in Chinese, Japanese and Korean) and the models of Smart Compose and Grammar check, the handwriting models that writing with a stylus needs, or its landscape and gradient themes, through the network helper app (included), which for this can only reach those Google folders. With it off, a hint says so the first time something has no dictionary or model.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Google Play services",
+     "description": "Makes Gboard's Play services availability check always report SERVICE_MISSING, so GMS-backed code paths (Clearcut logging, Phenotype, federated learning, sign-in, feedback) are skipped instead of retried, and no notification asks to install them.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Enable Inline Autofill Suggestions",
+     "description": "Enables inline autofill suggestions in supported contexts. Ported from jasonwu1994/Gboard-patches (GPLv3).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Enable cursor trackpad mode",
+     "description": "Enables the long-press-spacebar trackpad, cursor lock mode, and the required scrub-move preference. Ported from jasonwu1994/Gboard-patches (GPLv3).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix signature self-check",
+     "description": "Gboard verifies that its own APK is signed by Google and refuses to start otherwise. This lets the check pass for Gboard's own package only; other packages are still checked, so no Google app is ever trusted by the patched keyboard.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "GIF providers",
+     "description": "Brings the GIF tab back without giving Gboard network access: Gboard's Tenor (Google) requests and GIF downloads are answered from the GIF sources chosen in No-Google settings (KLIPY, GIPHY, nekos.best, Wikimedia Commons, Openverse) through the separate network helper app (included: the GIF tab offers to install it), which can only reach those sites. Off until a GIF source is chosen. Your own stickers and GIFs can go in the tab too, without the helper. Emoji Kitchen works the same way, with a list of its mixes inside the keyboard and the pictures from Google. Off until turned on.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Grammar check",
+     "description": "Enables Gboard's Corrections & suggestions > Grammar check: blue lines under grammar mistakes in English, Spanish, French and Portuguese, with Gboard as Android's spell checker. Needs Dictionaries in No-Google settings → Downloads, which gets the models. Ported from jasonwu1994/Gboard-patches (GPLv3).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Key Shape Selection",
+     "description": "Enables the Key shape option inside theme details without forcing rounded keys by default. Ported from jasonwu1994/Gboard-patches (GPLv3).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keyboard extras",
+     "description": "Adds switches to No-Google settings → Keyboard for a language key that works right after typing, a swipe on the space bar that changes the language, a language remembered for each app, a floating keyboard in landscape, no space after a suggestion you pick, a calculator that answers a sum when you type =, quotes or brackets that go around the selected text, volume keys that move the cursor, more buttons for the toolbar (copy, cut, paste, select all, incognito, and no autocorrect in one app), a swipe down that closes the keyboard, endings for email addresses, a black background in dark mode, rounded top corners, a row of emojis in every app, keys without the small numbers and symbols and less space under the keyboard.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keyboard stays left-to-right",
+     "description": "Right-to-left languages (Hebrew, Arabic…) change only the letters on the keys: the toolbar, suggestions and keys are not mirrored and the keyboard's menus stay in the phone's language. Switched in No-Google settings → Keyboard.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Newest emojis",
+     "description": "Emojis that are newer than your phone's, in the apps that can show them. Gboard gets their pictures through Google Play services, here they come with the keyboard. A switch in No-Google settings → Keyboard offers them in every app.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "No-Google settings",
+     "description": "Adds a \"No-Google\" entry to Gboard's settings with switches for every runtime patch: blocking categories, Play services, GIF sources and the sticker tab, keyboard direction, offline voice typing (engine, model, threads, auto stop), offline translation (engine), model downloads and import, and a log of blocked calls.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Offline translation",
+     "description": "Replaces Google Translate in Gboard's translate panel with on-device models: Tencent Hy-MT (LLM, llama.cpp) for quality, with Firefox Translations (Bergamot, slimt) shown instantly while Hy-MT works; the panel's texts say so instead of naming Google Translate. Models are read from the app's models folder.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Offline voice typing",
+     "description": "Replaces Gboard's voice typing (Google servers / Google app) with on-device Whisper (whisper.cpp) in the keyboard's current language. Phrases are transcribed while you talk and typed when you tap Done; ACFT models only encode the recorded audio, so they are several times faster. Models are downloaded in No-Google settings (through the network helper app) or copied into the app's models folder. No-Google settings can instead hand the mic to Google voice typing (Speech Services by Google, offline), as stock Gboard does when the phone is offline, or to the FUTO Voice Input app (installed separately).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Original Gboard behavior",
+     "description": "Google's servers tell the original Gboard how to behave: how it reads swipes and taps, when it corrects an earlier word, which emojis it suggests. This Gboard can't ask them, so those settings are built in.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Package rename",
+     "description": "Renames the package so the patched keyboard installs alongside (instead of over) the system Gboard, which keeps Google's signature. Also drops split-APK requirements so a merged APK installs on its own.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of the patched keyboard.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.nogoogle.inputmethod.latin",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Launcher / keyboard list name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Gboard (no Google)",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Pinned clipboard items first",
+     "description": "Lets the No-Google settings show the pinned items at the top of Gboard's clipboard, above the recent ones. Turned on in No-Google settings → Clipboard.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Quick Insert",
+     "description": "Enables the Quick Insert panel and toolbar access point. Ported from jasonwu1994/Gboard-patches (GPLv3).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Google components",
+     "description": "Removes receivers and services that Play services, Phenotype or Pixel apps call into, the federated-learning (Brella) training and example-store services, the exported web debug bridge, Google package visibility <queries>, Google metadata, and disables Android cloud backup (which uploads app data to Google Drive).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove network access",
+     "description": "Removes the INTERNET permission (plus account and Google-service permissions). Without it the kernel refuses to create any network socket for the app, so neither Gboard's Java code nor its native libraries can reach any server. Language packs, GIFs, stickers, cloud voice typing and other online features stop working.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Runtime feature toggles",
+     "description": "Lets the No-Google settings turn off Gboard features that only work through Google servers (GIF and sticker suggestions, Assistant voice, proofread…), hide the GIF, sticker and emoticon tabs, and keep Gboard in incognito mode everywhere (with the clipboard still working).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Smart Compose",
+     "description": "Adds a switch for Gboard's Smart Compose: gray text that finishes your sentence in English, in most apps on Android 14 and up and in a few chat apps before that. Needs Dictionaries in No-Google settings → Downloads, which gets the model. Ported from jasonwu1994/Gboard-patches (GPLv3).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Space bar row height",
+     "description": "Lets the No-Google settings make the keyboard's bottom row, the one with the space bar, shorter, so the keyboard takes less of the screen. Set in No-Google settings → Keyboard.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Top Toolbar Item Count",
+     "description": "Lets you customize the top toolbar item count. Ported from jasonwu1994/Gboard-patches (GPLv3).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JZ6/Flexboard",
+   "url": "https://github.com/JZ6/Flexboard",
+   "stars": 46,
+   "updated": "2026-10-09",
+   "author": "JZ6",
+   "description": "Morphe patches for gboard to improve your life",
+   "changelogUrl": "https://raw.githubusercontent.com/JZ6/Flexboard/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JZ6/Flexboard",
+   "patches": [
+    {
+     "name": "Bigger Toolbar",
+     "description": "Raises how many icons Gboard's toolbar can hold — five on a stock build — to 12, so Flexboard's hotkeys and text action buttons fit alongside Gboard's own. How many actually show stays yours, set by dragging them in Gboard's toolbar settings. Force-stop Gboard afterwards: a cached keyboard view can go on showing the old capacity.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Bypass Gboard Signature",
+     "description": "Bypass Gboard's own startup signature check without changing other callers.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Crash reporter (debug)",
+     "description": "For debugging. After a keyboard crash, the error is saved and copied to your clipboard the next time the keyboard starts, so it can be pasted into a bug report. This replaces whatever was on the clipboard. Off by default.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Enable Rambler",
+     "description": "Exposes Google Rambler — Gboard's agentic dictation, which rewrites what you say into composed text — as a choice in Voice settings. It is not switched on for you: the feature uses a Google server, has its own quota and asks for consent, so picking it is left to you.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Hidden Features",
+     "description": "Turns on two finished Gboard features that a resigned build can never receive: grammar check, and a close control on the chips Gboard offers unprompted. Their flags are delivered per app signature, so resigning the APK means they never arrive and stay off. Both are confirmed working on a device; five other flags were tried and dropped.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Install as Gboard Clone",
+     "description": "Rename the package to dev.jz6.com.google.android.inputmethod.latin so the patched build installs alongside the official Gboard instead of replacing it.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Modern keypress haptics",
+     "description": "Uses Android's haptic primitives for keypresses — the crisp tick the rest of the system uses — instead of a plain buzz. Gboard has the code and disables it with an impossible minimum Android version; this removes that. Devices whose vibrator cannot do primitives are unaffected, because Gboard's own hardware check still runs. Note that it changes what the vibration strength slider means, from milliseconds to intensity.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Suggested Settings",
+     "description": "Turns on flick keys for symbols, touch & hold keys for numbers, suggestion strip, grammar check and smart replies, and turns off block offensive words and word suggestions. Written once as defaults, so each can still be changed in Gboard's own settings. Grammar check is the switch, not the feature: the row only exists on a resigned build if Hidden Features is applied too.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Swipe Left to Delete",
+     "description": "Swipe left anywhere on the keyboard to delete the previous word, and swipe right to restore it. Uses Gboard's word-scrub engine; anywhere swipes have a one-word default cap, while deliberate backspace swipes keep Gboard's uncapped behaviour.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Swipe Right to Undo",
+     "description": "Swipe right after deleting to put the words back — the swipe starts on the Delete key, or anywhere when Swipe Left to Delete is also applied. Uses Gboard's own undo, which already records what a delete swipe removed.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Swipe up to undo autocorrect",
+     "description": "Swipe up on the keyboard to undo the last autocorrection: the word you typed comes back, as with Gboard's own undo autocorrect on backspace. It works right after the correction, before you type anything else; otherwise the swipe does nothing. The key you swiped on is not typed.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Text Action Buttons",
+     "description": "Add Select all, Copy and Paste buttons to the toolbar above the keyboard, so each is one tap instead of opening Gboard's text editing panel first. Registered natively, so drag-to-reorder through the toolbar customize page persists. These three share the toolbar with Gboard's own icons and with Toolbar Hotkeys. Bigger Toolbar, which is applied unless you deselect it, raises the ceiling from five to twelve; without it, five is all the bar can hold.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Toolbar Hotkeys",
+     "description": "Adds eight configurable hotkey slots to Gboard's toolbar — each commits a text of your choice on tap. A slot appears when its text is set; when cleared it hides at the next toolbar rebuild (rotate, switch IME, or restart — there's no mid-session un-register). Text and icon edits apply on the next keyboard open. The slots share the toolbar with Gboard's own icons: Bigger Toolbar, which is applied unless you deselect it, makes room for twelve, but on a stock ceiling of five not all eight fit.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Vibration Slider Everywhere",
+     "description": "Forces Gboard to show its own vibration strength slider on every device, rather than deferring to the system haptic settings page, so the strength is adjustable instead of being fixed by whichever rollout the device landed in.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 40,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Disable Bluetooth voice routing",
+     "description": "Treats every Bluetooth audio device as an unusable car device so Gboard voice typing keeps using the built-in microphone.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Offline-only voice typing & telemetry reduction",
+     "description": "On Gboard 18.5.4.993608717 arm/arm64, routes core voice typing only through the on-device\nrecognizers and returns no recognizer when a local provider/model is unavailable (no\nonline fallback). Disables Agentic Dictation's server/batch retry path, reduces selected\nmetrics/telemetry and disables app backup. INTERNET and unrelated network features are\nretained; this is best-effort telemetry reduction, not a guarantee of zero Google traffic.\n\nRequires the appropriate offline speech model/provider to be installed. Without one,\nvoice typing is unavailable by design. Agentic Dictation is disabled.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-armeabi-v7a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bin0culars/bin0culars-patches",
+   "url": "https://github.com/bin0culars/bin0culars-patches",
+   "stars": 39,
+   "updated": "2026-12-20",
+   "author": "bin0culars",
+   "description": "Patches for my favourite apps to improve the quality of life; especially on a tablet.",
+   "changelogUrl": "https://raw.githubusercontent.com/bin0culars/bin0culars-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bin0culars/bin0culars-patches",
+   "patches": [
+    {
+     "name": "Beep when voice typing stops",
+     "description": "Plays a short sound when Gboard stops listening.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Calmer Rambler animations",
+     "description": "Turns off Rambler's moving dots, colour glow and toolbar animations.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Gives Gboard its own package name so the patched keyboard installs next to the stock Gboard. Always applied. Don't also use \"Clone app\".",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name of the patched Gboard. Each patched copy on one phone needs its own name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.google.android.inputmethod.latin.bin0culars",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Compact Rambler toolbar",
+     "description": "Uses Rambler's smaller toolbar with an overflow menu.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Custom keyboard height",
+     "description": "Sets the keyboard height in portrait and landscape beyond Gboard's own steps.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Don't keep Rambler voice clips",
+     "description": "Stops Gboard keeping Rambler voice recordings on the device for model training.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Enter key on the voice toolbar",
+     "description": "Adds the Enter/action key to the voice typing toolbar.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Free cursor",
+     "description": "Turns on Gboard's free cursor: hold the space bar and move the cursor in any direction.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Full keyboard option",
+     "description": "Shows Gboard's own option for a full keyboard with Esc, Tab, Ctrl and arrow keys.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Grammar check",
+     "description": "Turns on Gboard's grammar checker.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Hide Gboard tips and promos",
+     "description": "Hides Gboard's tips, promo banners and feature tooltips.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Hide Rambler promos",
+     "description": "Hides Rambler voice typing promo banners, surveys and tooltips.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Keep Rambler clean-up on undo",
+     "description": "Undoing Rambler's clean-up keeps it available so you can switch back.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Keep manual capitals",
+     "description": "Autocorrect keeps capital letters you typed yourself.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Keyboard width in landscape",
+     "description": "Makes the keyboard narrower when the screen is sideways, with space on both sides.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Longer clipboard history",
+     "description": "Lets Gboard keep clipboard history for up to a week.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "No Emoji Kitchen suggestions while typing",
+     "description": "Stops Gboard suggesting Emoji Kitchen stickers as you type.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Paste as plain text chip",
+     "description": "Adds a paste as plain text suggestion for formatted text you copied.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Physical keyboard auto-capitalization",
+     "description": "Shows Gboard's auto-capitalization setting for physical keyboards.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Rambler correction settings",
+     "description": "Shows Gboard's hidden Rambler settings for learning and clearing your corrections.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Rambler custom instructions",
+     "description": "Give Rambler standing instructions, such as British spelling or no emoji.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Rambler toolbar at the cursor",
+     "description": "Shows Rambler's toolbar next to where you're typing instead of at the top of the keyboard.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Rambler voice correction list",
+     "description": "Shows Rambler's hidden voice correction list setting, with import and export.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Rounded keyboard corners",
+     "description": "Rounds the top corners of the keyboard.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Seamless voice typing",
+     "description": "Shows Gboard's hidden option to start voice typing when the keyboard opens.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Split keyboard width",
+     "description": "Sets how wide the split keyboard is on tablets and foldables.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Swipe down on space to hide",
+     "description": "Swipe down on the space bar to hide the keyboard.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Toolbar icon count",
+     "description": "Sets how many icons fit on Gboard's top toolbar.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Touch and hold for numbers option",
+     "description": "Shows Gboard's hidden switch for touch & hold keys for numbers.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Trackpad key in split keyboard",
+     "description": "Adds a trackpad key in the gap of the split keyboard.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Turn on Rambler",
+     "description": "Turns on Rambler, Gboard's Gemini-powered voice typing, on phones that don't get it yet. Google's server may still refuse it.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Voice typing auto-punctuation",
+     "description": "Turns on automatic punctuation from Google's voice typing server.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "lunar-os/coloros17-gboard-patches",
+   "url": "https://github.com/lunar-os/coloros17-gboard-patches",
+   "stars": 29,
+   "updated": "2026-12-17",
+   "author": "lunar-os",
+   "description": "Patches that turn Gboard into ColorOS 17's China ROM exclusive Breeno Keybaord. ",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=lunar-os/coloros17-gboard-patches",
+   "patches": [
+    {
+     "name": "ColorOS 17 UI & Glass",
+     "description": "Transforms Gboard with ColorOS 17 frosted glass backdrop blur, luminous top/bottom contour glow, dynamic wallpaper Monet Enter accent, 120fps spring key press & neighbor glow animations, minimal monochrome key popups, ColorOS icons & typography, full sub-panel glass theming, optional O-Haptics, and a live customization screen. Works standalone or stacked alongside jasonwu1994/Gboard-patches.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Package Rename",
+     "description": "Renames Gboard's package and display name so it installs side-by-side alongside preinstalled system Gboard on non-root devices. Disable if root-mounting or using another Package Rename patch.",
+     "default": true,
+     "options": [
+      {
+       "key": "package_name",
+       "title": "Package name",
+       "description": "Custom package name for side-by-side installation. Set to com.google.android.inputmethod.latin to keep the original package name.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "dev.coloros17.gboard",
+       "values": null
+      },
+      {
+       "key": "app_display_name",
+       "title": "App display name",
+       "description": "Display name shown in the Android keyboard picker and app list.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Gboard ColorOS 17",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "AI Writing Tools",
+     "description": "Enables Gboard's Writing tools: rewrite and tone changes on selected text, with an optional shared Gemma provider for Proofread, local writing, completion and grammar.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "AMOLED dark keyboard",
+     "description": "Turns Gboard's dark keyboard background pure black instead of Google's grey, including the dynamic theme that follows the wallpaper. There is no separate AMOLED tile: choose Dynamic Color in Gboard → Theme, tap Apply, then use Android's dark theme. Light mode and the light theme stay unchanged.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Add Gboard Signature Bypass",
+     "description": "Bypass Gboard's own APK signature whitelist so a patched, re-signed Gboard can use features that verify the signer, such as themes.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Advanced voice typing (NGA)",
+     "description": "Enables Gboard's NGA dictation capabilities, consolidated speech-stack features and long-form dictation. Availability depends on Gboard's recognizer eligibility.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Beta features (18.8)",
+     "description": "Unlocks five new Gboard 18.8 features that are off by default: plain-text quick-paste chip, floating clipboard chip, invisible floating-keyboard resizing, the Emoji2 provider and the swipe-to-remove confirmation.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Block Gboard telemetry",
+     "description": "Stops the identified Clearcut, Play services client metrics and Tenor share-report submissions and disables stock Translate. Local AI Translate, GIF search, downloads and user-initiated feedback remain available.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs Gboard under its own package name, alongside the stock Gboard that most phones have built in. On by default, because a patched copy cannot replace the built-in Gboard.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name that differs from com.google.android.inputmethod.latin.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.inputmethod.latin",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Clipboard Enhancements",
+     "description": "Enhance clipboard retention time, item count limit, preview lines, countdown/creation time labels, order index, and column count.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Cursor trackpad mode",
+     "description": "Long-press the space bar to use cursor trackpad and lock modes.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Custom Symbols",
+     "description": "Adds a themed toolbar palette with 11 symbol categories for English keyboard layouts.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Custom Theme",
+     "description": "Import custom ZIP themes from Gboard's own theme screen and browse ready-made theme packs, downloaded on demand and verified by checksum. Adds the INTERNET permission.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Changes Gboard's app name and launcher icon. Choose the Parakeet icon (default), Gboard's original icon or one of five other designs. The name also appears in Android's keyboard list.",
+     "default": true,
+     "options": [
+      {
+       "key": "customName",
+       "title": "App name",
+       "description": "Name shown in the launcher, Android's keyboard list and app information. Leave empty to keep Gboard.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Gboard Parakeet/Rambler",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Launcher icon applied when patching.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "parakeet",
+       "values": {
+        "Parakeet (default)": "parakeet",
+        "Original Gboard": "original",
+        "3D keys": "glossy_3d",
+        "Classic blue": "classic_blue",
+        "Colourful G": "colourful",
+        "Cartoon outline": "cartoon",
+        "Soft light": "soft_light"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Enable Inline Autofill Suggestions",
+     "description": "Enable Gboard's inline autofill receiver for password managers such as Bitwarden. Requires Android 11+ and an enabled autofill service.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Enable OCR / Scan Text",
+     "description": "Enables Gboard's Scan Text camera entry point and runs it with an OCR engine bundled in the patch, so it works without Play Services. Latin text only.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Frosted Glass",
+     "description": "Add live background blur and custom theme transparency to the keyboard, with separate background and key opacity and an option to extend into the navigation bar. Blur needs Android 12 or newer.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "G Logo on Spacebar",
+     "description": "Show a built-in icon or your own PNG, WebP, or JPEG on the spacebar. Keep its original colors or choose a single color, adjust its size, and hide the language label.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Grammar Checker",
+     "description": "Enables Gboard's native grammar-check setting and spelling suggestions on Android 12 or later.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Hidden flags (18.8)",
+     "description": "Adds a Hidden flags screen that forces individual Gboard 18.8 flags through Gboard's own override store: app-specific word biasing, the app-specific suggestion bar and the square search radius.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Incognito Mode Toggle",
+     "description": "Add an Incognito toggle to the Access Point toolbar and configure clipboard and voice typing availability while Incognito mode is active.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Key Shape Selection",
+     "description": "Enables Gboard's Key shape option in theme details, so a theme's keys can follow the theme's own shape instead of being forced square.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Long-Press Editing Shortcuts",
+     "description": "Adds Select all, Undo, Copy, Cut, Paste and Redo to letter menus, with per-key placement.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Parakeet personal dictionary",
+     "description": "Lets Parakeet voice typing spell the names and words in the Voice dictionary's voice correction list, including contact names added there. Parakeet favours them while listening and corrects a sound-alike spelling only when a second listen agrees. Switch it on or off under Parakeet voice typing; it needs a 2 MB spelling download. Requires Parakeet voice typing and Rambler personal dictionary.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Parakeet voice typing",
+     "description": "Uses the speech model selected in Local Model Host through Binder while preserving Gboard's native microphone and dictation UI. Choose Parakeet, Nemotron Streaming or Whisper Tiny and download/enable the model in the host. Gboard can use separately authorized contact names for local dictation with Parakeet Ultra.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler app context",
+     "description": "Rambler also receives the name of the app you dictate in and the text field's hint, so it can match the tone of a chat, an e-mail or a search, and custom instructions can depend on the app. This tells Google which app you are typing in. Requires Rambler voice typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler automatic retry (18.8)",
+     "description": "Lets Rambler retry eligible recognition errors automatically using the audio from the current dictation. Rambler may send that audio to Google again.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler contact names",
+     "description": "Adds your contacts' names to Rambler's voice correction list, so Rambler spells them right. Names you delete from the list are not added again; new contacts are added the next time Rambler starts. Needs Gboard's contacts access, which Gboard asks for when you switch on Contact names. Requires Rambler personal dictionary.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler cursor-aware editing",
+     "description": "Rambler also sees the text after the cursor, so spoken edits reach the whole text and dictating in the middle of a text fits in. With text selected, only the selection is sent, so a spoken edit such as \"make this more formal\" applies to it, and the result is selected again for the next edit. Requires Rambler voice typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler custom instructions",
+     "description": "Adds Custom instructions to Gboard settings → Voice typing → Rambler. Your text is added to Rambler's own instructions, not a replacement for them: Rambler receives it with every dictation and follows it for style only, such as spelling, punctuation, vocabulary and tone. For example: \"Write every number in digits.\" Requires Rambler voice typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler personal dictionary",
+     "description": "Adds Voice dictionary to Gboard settings → Voice typing, with Gboard's voice correction list: names and words you add, import or export, which Rambler receives with every dictation so it spells them right. Requires Rambler voice typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler stop after silence",
+     "description": "Rambler stops by itself after 3 seconds without speech and keeps the text, as when you tap ✓. Change the time (3, 5, 8 or 10 seconds) or switch it off under Gboard settings → Voice typing → Rambler → Stop after silence. Requires Rambler voice typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler toolbar & revert extras (18.8)",
+     "description": "Adds the overflow button to the floating Rambler toolbar, keeps rewritten text when you revert a transcript, and passes edit history on the Jetson Lite path.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler voice typing",
+     "description": "Adds Google's Rambler to Gboard settings → Voice typing, as a choice next to Standard voice typing, which Parakeet voice typing renames to Parakeet. Rambler sends your speech to Google's servers, which turn it into finished text and carry out spoken edits. Standard (Parakeet) stays the default.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rounded Keyboard Panel",
+     "description": "Customize which corners of the keyboard panel are rounded, and set the top and bottom radii separately. Applies to whichever theme is active.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Shift + Backspace Forward Delete",
+     "description": "Hold Shift and press Backspace to delete the next character.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Simple Calculator",
+     "description": "Type an expression and show a scrollable equation plus its answer in Gboard's suggestion row.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Smart Compose",
+     "description": "Expose Text correction > Smart Compose and enable its client-side suggestions. Language, model and app eligibility still apply.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Toolbar Editing Buttons",
+     "description": "Add Select All, Copy, Cut and Paste to the menu.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Top Toolbar Item Count",
+     "description": "Adds a setting for three to eight items in Gboard's top toolbar.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Use Bluetooth microphone",
+     "description": "Shows Gboard's Voice typing → Use Bluetooth microphone setting so dictation can capture from a paired headset. Routing stays Gboard's own decision.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Web Clipboard",
+     "description": "Add the phone-hosted Web Clipboard with browser sync, pairing, and a Quick Settings Tile.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JacksonJones2003/immersive-keyboard-patches",
+   "url": "https://github.com/JacksonJones2003/immersive-keyboard-patches",
+   "stars": 17,
+   "updated": "2026-10-31",
+   "author": "JacksonJones2003",
+   "description": "Immersive Keyboard: a patch for use with Morphe that lets Gboard draw under the camera cutout in landscape",
+   "changelogUrl": "https://raw.githubusercontent.com/JacksonJones2003/immersive-keyboard-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JacksonJones2003/immersive-keyboard-patches",
+   "patches": [
+    {
+     "name": "Emoji Key On Right",
+     "description": "Moves the dedicated emoji key from the left of the spacebar to just left of the enter / search key.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Glass Panel",
+     "description": "Turns the translucent keyboard panel into glass. On vivo OriginOS it uses the system's own glass material, with real refraction, rim light and dispersion; elsewhere it draws lit edges and a sheen. Keys are left as they are. Works on top of Translucent Bottom Bar and Frosted Glass. Floating popups, like the keyboard switcher shown with a hardware keyboard, get the same glass. Keeps Frosted Glass's Seamless Nav Bar off, which conflicts with it.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Glass Press Effect",
+     "description": "Adds vivo-style liquid glass touch feedback: a soft light blooms out from your finger across the keyboard background, and the keys around your finger dip and spring back with a small wobble while the rest of the keyboard stays still. When glide typing, the dip follows your finger. Floating popups light up the same way.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Immersive Keyboard",
+     "description": "Extends the keyboard under the camera cutout in landscape instead of leaving an empty strip beside it.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Key Mapper Watchdog",
+     "description": "Uses Shizuku to restart Key Mapper's Expert Mode system bridge when it stops, or holds no input device, which shows up in Key Mapper as \"Trigger device not connected!\". Expert Mode stopped on purpose comes back too. Gboard asks for Shizuku access the first time it runs. Lets Gboard run shell commands, so only use it if you want this.",
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Theme Follows Dark Mode",
+     "description": "Adds a \"Light & dark pair\" menu to the top of Gboard's Themes screen. Choose a theme for light mode and one for dark mode, and the keyboard switches between them when the system dark mode changes. It can switch the wallpaper between a light and a dark image too.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Translucent Bottom Bar",
+     "description": "Makes the bar under the keyboard (behind the globe and close buttons) match the keyboard's color, opacity and blur, for use with transparent themes such as Frosted Glass.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.0.3.954559732-release-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kveld9/kveld-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-morphe-patches",
+   "stars": 10,
+   "updated": "2026-12-24",
+   "author": "kveld9",
+   "description": "Morphe patches for Brave, Gboard Lite and TikTok",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-morphe-patches",
+   "patches": [
+    {
+     "name": "Block App Hijacking",
+     "description": "Protects against other apps hijacking Gboard and removes debug tools.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Block Trackers",
+     "description": "Stops background metrics, event logging, and crash reporting.",
+     "default": true,
+     "options": [
+      {
+       "key": "blockAdwordsHost",
+       "title": "Block ad servers",
+       "description": "Also blocks Google ad servers. Turn off to keep them.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Disable Cloud Backup",
+     "description": "Keeps keyboard data off Google Drive backups.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Disable Play Services",
+     "description": "Runs without Google Play services. Also turns off inline Translate.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Install Alongside Original",
+     "description": "Installs a second copy alongside the original Gboard.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageSuffix",
+       "title": "Package name suffix",
+       "description": "Suffix appended to the package name (e.g. clone).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "clone",
+       "values": null
+      },
+      {
+       "key": "appLabel",
+       "title": "App display name",
+       "description": "Custom display name for the cloned app. Leave empty for default.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Keyboard Settings",
+     "description": "Adds a settings screen inside Gboard: theme, vibration, clipboard and more.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Offline Only",
+     "description": "Fully disconnects Gboard. Download dictionaries first.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Remove Extra Files",
+     "description": "Stubs tutorial GIFs and Lottie animations and replaces embedded license texts.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Remove Permissions",
+     "description": "Removes permissions you pick below.",
+     "options": [
+      {
+       "key": "stripContacts",
+       "title": "Contacts",
+       "description": "Removes contact access (no contact name suggestions).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripAudio",
+       "title": "Microphone",
+       "description": "Removes microphone access (no voice dictation).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripMedia",
+       "title": "Photos & files",
+       "description": "Removes photo access (no custom image themes).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripUserDictionary",
+       "title": "Dictionary sync",
+       "description": "Removes system dictionary access.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripCrossProfile",
+       "title": "Work profile link",
+       "description": "Separates work and personal profiles.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Remove Translate Limit",
+     "description": "Removes the character limit for inline translation.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Stop Background Sync",
+     "description": "Stops background downloads and sync to save battery.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Stop Remote Updates",
+     "description": "Stops Google from changing settings remotely.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-lite_release-armeabi-v7a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "archivesteak/Quest",
+   "url": "https://github.com/archivesteak/Quest",
+   "stars": 8,
+   "updated": "2026-10-14",
+   "author": "archivesteak",
+   "description": "Morphe patches for Pinterest and Gboard",
+   "changelogUrl": "https://raw.githubusercontent.com/archivesteak/Quest/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=archivesteak/Quest",
+   "patches": [
+    {
+     "name": "Change app name",
+     "description": "Changes the name of the app, so it can be told apart from the preinstalled Gboard.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name of the app, shown in the app list and the list of keyboards.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Gboard Quest",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.4.1.985164140-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the package name of the app, so it can be installed next to the preinstalled Gboard.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name of the patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.google.android.inputmethod.latin.quest",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.4.1.985164140-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Remove clipboard length limit",
+     "description": "Adds an option to keep copied text of any length in the clipboard, instead of cutting it off after 20,000 characters.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.4.1.985164140-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Use KLIPY for GIFs",
+     "description": "Adds an option to get GIFs and stickers from KLIPY instead of Tenor.",
+     "default": true,
+     "options": [
+      {
+       "key": "klipyApiKey",
+       "title": "KLIPY API key",
+       "description": "The key to use, from partner.klipy.com. Defaults to Quest's key. Can also be set in Gboard's settings under Quest.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "23k31oV30GDo9uhFRpMoq8kNBhtMmifHpS6vf3AFaLp7hC1XM4N8WPj8yY2Xhhue",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.4.1.985164140-release-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "anhtuan1402/aqua-patches",
+   "url": "https://github.com/anhtuan1402/aqua-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "anhtuan1402",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/anhtuan1402/aqua-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=anhtuan1402/aqua-patches",
+   "patches": [
+    {
+     "name": "Clipboard Custom Character Limit",
+     "description": "Overrides Gboard's text_clip_item_char_limit flag using the limit configured in Aqua Settings inside Gboard.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "ColorOS 17 UI & Glass",
+     "description": "Transforms Gboard with ColorOS 17 frosted glass backdrop blur, luminous top/bottom contour glow, dynamic wallpaper Monet Enter accent, 120fps spring key press & neighbor glow animations, minimal monochrome key popups, ColorOS icons & typography, full sub-panel glass theming, optional O-Haptics, and a live customization screen. Works standalone or stacked alongside jasonwu1994/Gboard-patches.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Gboard Signature Bypass",
+     "description": "Bypasses Gboard's internal APK signature whitelist check so renamed or re-signed builds work properly.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Package Rename",
+     "description": "Renames Gboard's package and display name so it installs side-by-side alongside preinstalled system Gboard on non-root devices. Disable if root-mounting or using another Package Rename patch.",
+     "default": true,
+     "options": [
+      {
+       "key": "package_name",
+       "title": "Package name",
+       "description": "Custom package name for side-by-side installation. Set to com.google.android.inputmethod.latin to keep the original package name.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "dev.coloros17.gboard",
+       "values": null
+      },
+      {
+       "key": "app_display_name",
+       "title": "App display name",
+       "description": "Display name shown in the Android keyboard picker and app list.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Gboard ColorOS 17",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "official-Arvind/Jigar-Morphe",
+   "url": "https://github.com/official-Arvind/Jigar-Morphe",
+   "stars": 6,
+   "updated": "2026-12-22",
+   "author": "official-Arvind",
+   "description": "🧩 Android patches for LinkedIn, Google Photos, Chess.com, Truecaller, Splitwise, ChatGPT, Gboard, Voidcaller & more. Ad-free, Pro unlocks, AMOLED themes and one unified menu for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/official-Arvind/Jigar-Morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=official-Arvind/Jigar-Morphe",
+   "patches": [
+    {
+     "name": "Clipboard history (Gboard)",
+     "description": "Keeps clips up to 30 days or forever, shows up to 1000 and removes trackers from copied links. Copied passwords still go after 1 hour.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Incognito (Gboard)",
+     "description": "Keeps incognito on in the apps you pick, or in all apps: nothing typed there is learned or saved. Off to start. Voice typing is off in incognito.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Install next to the original (Gboard)",
+     "description": "Installs as a separate keyboard next to the Gboard that came with the phone, under a name of your choosing.",
+     "default": true,
+     "category": "Install",
+     "options": [
+      {
+       "key": "gboardAppName",
+       "title": "App name",
+       "description": "The name the patched copy shows in the keyboard picker and the app list.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Gboard (Jigar)",
+       "values": null
+      },
+      {
+       "key": "gboardShowIcon",
+       "title": "Show in the app drawer",
+       "description": "Puts the copy in the app list with its own icon, next to the Gboard that came with the phone. Off by default: it is still chosen in Settings, System, Languages and input.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Pixel features (Gboard)",
+     "description": "Grammar check, Scan Text, Writing Tools and Rambler voice typing, as on a Pixel. Gboard reports a Pixel 9 Pro to Google (a switch turns this off).",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Pixel look (Gboard)",
+     "description": "Rounded keys, the Google Sans type face and bigger emoji in the candidate strip, as on a Pixel. Only how the keyboard draws itself changes.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Rambler auto-stop (Gboard)",
+     "description": "Rambler stops by itself after 3, 5, 10 or 20 seconds of silence. Off until you pick a time.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Signature check (Gboard)",
+     "description": "Tells Gboard it is Google's own build, so the Pixel-only features reach a patched copy. Only Gboard's check about itself is answered.",
+     "default": true,
+     "category": "Install",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kabukabu-a11y/force-tv-patches",
+   "url": "https://github.com/kabukabu-a11y/force-tv-patches",
+   "stars": 5,
+   "updated": "2026-12-17",
+   "author": "kabukabu-a11y",
+   "description": "Morphe patches that make any Android app treat your device as an Android TV",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=kabukabu-a11y/force-tv-patches",
+   "patches": [
+    {
+     "name": "Gboard TV",
+     "description": "Apply to the leanback (Android TV) build of Gboard (version ending in -tv_release), not the phone build: makes its TV keyboard UI installable and usable on phones and tablets, renamed to \"Gboard TV\". The package name stays the same, so it replaces the regular Gboard unless combined with the Clone app patch.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@14.5.08.646428777-tv_release-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "markpaul099/gboard-gifs-extended",
+   "url": "https://github.com/markpaul099/gboard-gifs-extended",
+   "stars": 5,
+   "updated": "2026-12-17",
+   "author": "markpaul099",
+   "description": "Morphe patches for Gboard: Google Images GIF search with SafeSearch settings, custom app name and package name.",
+   "changelogUrl": "https://raw.githubusercontent.com/markpaul099/gboard-gifs-extended/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=markpaul099/gboard-gifs-extended",
+   "patches": [
+    {
+     "name": "Change app name",
+     "description": "Changes the name shown in the launcher and the keyboard list.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown in the launcher and the keyboard list.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Gboard GIFs",
+       "values": {
+        "Default": "Gboard GIFs"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the package name so the patched Gboard can be installed next to the original.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name of the patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.google.android.inputmethod.latin.gifsextended",
+       "values": {
+        "Default": "com.google.android.inputmethod.latin.gifsextended"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "GIFs Extended settings",
+     "description": "Adds a GIFs Extended entry to Gboard's settings with the GIF search switches.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Google Images GIF Search",
+     "description": "Searches GIFs on Google Images, with Tenor as a fallback. SafeSearch can be switched in GIFs Extended settings (on by default).",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Mlkem/Morphe",
+   "url": "https://github.com/Mlkem/Morphe",
+   "stars": 5,
+   "updated": "2026-12-23",
+   "author": "Mlkem",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Mlkem/Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mlkem/Morphe",
+   "patches": [
+    {
+     "name": "Disable Gboard floating and one-handed modes",
+     "description": "Suppresses long-press popups containing one-handed mode, including holding Enter, and prevents automatic, toolbar and restored floating or one-handed keyboard activation. Select alongside your usual Gboard patches on the original Gboard APK. Preserves normal and split modes. Phone testing pending.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@18.6.10.1002251336-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@18.6.7.1002251336-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@18.8.2.1022711984-beta-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "CasketPizza/MorphePatches",
+   "url": "https://github.com/CasketPizza/MorphePatches",
+   "stars": 4,
+   "updated": "2026-12-16",
+   "author": "CasketPizza",
+   "description": "Casket Pizza's oven for baking Morphe patches. 😘🤌",
+   "changelogUrl": "https://raw.githubusercontent.com/CasketPizza/MorphePatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CasketPizza/MorphePatches",
+   "patches": [
+    {
+     "name": "AI Writing Tools",
+     "description": "Enables Gboard's Writing tools: rewrite and tone changes on selected text, with an optional shared Gemma provider for Proofread, local writing, completion and grammar.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "AMOLED dark keyboard",
+     "description": "Turns Gboard's dark keyboard background pure black instead of Google's grey, including the dynamic theme that follows the wallpaper. There is no separate AMOLED tile: choose Dynamic Color in Gboard → Theme, tap Apply, then use Android's dark theme. Light mode and the light theme stay unchanged.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Add Gboard Signature Bypass",
+     "description": "Bypass Gboard's own APK signature whitelist so a patched, re-signed Gboard can use features that verify the signer, such as themes.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Advanced voice typing (NGA)",
+     "description": "Enables Gboard's NGA dictation capabilities, consolidated speech-stack features and long-form dictation. Availability depends on Gboard's recognizer eligibility.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Beta features (18.8)",
+     "description": "Unlocks five new Gboard 18.8 features that are off by default: plain-text quick-paste chip, floating clipboard chip, invisible floating-keyboard resizing, the Emoji2 provider and the swipe-to-remove confirmation.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Block Gboard telemetry",
+     "description": "Stops the identified Clearcut, Play services client metrics and Tenor share-report submissions and disables stock Translate. Local AI Translate, GIF search, downloads and user-initiated feedback remain available.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs Gboard under its own package name, alongside the stock Gboard that most phones have built in. On by default, because a patched copy cannot replace the built-in Gboard.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name that differs from com.google.android.inputmethod.latin.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "app.morphe.android.inputmethod.latin",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Clipboard Enhancements",
+     "description": "Enhance clipboard retention time, item count limit, preview lines, countdown/creation time labels, order index, and column count.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Cursor trackpad mode",
+     "description": "Long-press the space bar to use cursor trackpad and lock modes.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Custom Symbols",
+     "description": "Adds a themed toolbar palette with 11 symbol categories for English keyboard layouts.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Custom Theme",
+     "description": "Import custom ZIP themes from Gboard's own theme screen and browse ready-made theme packs, downloaded on demand and verified by checksum. Adds the INTERNET permission.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Changes Gboard's app name and launcher icon. Choose the Parakeet icon (default), Gboard's original icon or one of five other designs. The name also appears in Android's keyboard list.",
+     "default": true,
+     "options": [
+      {
+       "key": "customName",
+       "title": "App name",
+       "description": "Name shown in the launcher, Android's keyboard list and app information. Leave empty to keep Gboard.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Gboard Parakeet/Rambler",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Launcher icon applied when patching.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "parakeet",
+       "values": {
+        "Parakeet (default)": "parakeet",
+        "Original Gboard": "original",
+        "3D keys": "glossy_3d",
+        "Classic blue": "classic_blue",
+        "Colourful G": "colourful",
+        "Cartoon outline": "cartoon",
+        "Soft light": "soft_light"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Enable Inline Autofill Suggestions",
+     "description": "Enable Gboard's inline autofill receiver for password managers such as Bitwarden. Requires Android 11+ and an enabled autofill service.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Enable OCR / Scan Text",
+     "description": "Enables Gboard's Scan Text camera entry point and runs it with an OCR engine bundled in the patch, so it works without Play Services. Latin text only.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Frosted Glass",
+     "description": "Add live background blur and custom theme transparency to the keyboard, with separate background and key opacity and an option to extend into the navigation bar. Blur needs Android 12 or newer.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "G Logo on Spacebar",
+     "description": "Show a built-in icon or your own PNG, WebP, or JPEG on the spacebar. Keep its original colors or choose a single color, adjust its size, and hide the language label.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Grammar Checker",
+     "description": "Enables Gboard's native grammar-check setting and spelling suggestions on Android 12 or later.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Hidden flags (18.8)",
+     "description": "Adds a Hidden flags screen that forces individual Gboard 18.8 flags through Gboard's own override store: app-specific word biasing, the app-specific suggestion bar and the square search radius.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Incognito Mode Toggle",
+     "description": "Add an Incognito toggle to the Access Point toolbar and configure clipboard and voice typing availability while Incognito mode is active.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Key Shape Selection",
+     "description": "Enables Gboard's Key shape option in theme details, so a theme's keys can follow the theme's own shape instead of being forced square.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Long-Press Editing Shortcuts",
+     "description": "Adds Select all, Undo, Copy, Cut, Paste and Redo to letter menus, with per-key placement.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Parakeet personal dictionary",
+     "description": "Lets Parakeet voice typing spell the names and words in the Voice dictionary's voice correction list, including contact names added there. Parakeet favours them while listening and corrects a sound-alike spelling only when a second listen agrees. Switch it on or off under Parakeet voice typing; it needs a 2 MB spelling download. Requires Parakeet voice typing and Rambler personal dictionary.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Parakeet voice typing",
+     "description": "Uses the speech model selected in Local Model Host through Binder while preserving Gboard's native microphone and dictation UI. Choose Parakeet, Nemotron Streaming or Whisper Tiny and download/enable the model in the host. Gboard can use separately authorized contact names for local dictation with Parakeet Ultra.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler app context",
+     "description": "Rambler also receives the name of the app you dictate in and the text field's hint, so it can match the tone of a chat, an e-mail or a search, and custom instructions can depend on the app. This tells Google which app you are typing in. Requires Rambler voice typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler automatic retry (18.8)",
+     "description": "Lets Rambler retry eligible recognition errors automatically using the audio from the current dictation. Rambler may send that audio to Google again.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler contact names",
+     "description": "Adds your contacts' names to Rambler's voice correction list, so Rambler spells them right. Names you delete from the list are not added again; new contacts are added the next time Rambler starts. Needs Gboard's contacts access, which Gboard asks for when you switch on Contact names. Requires Rambler personal dictionary.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler cursor-aware editing",
+     "description": "Rambler also sees the text after the cursor, so spoken edits reach the whole text and dictating in the middle of a text fits in. With text selected, only the selection is sent, so a spoken edit such as \"make this more formal\" applies to it, and the result is selected again for the next edit. Requires Rambler voice typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler custom instructions",
+     "description": "Adds Custom instructions to Gboard settings → Voice typing → Rambler. Your text is added to Rambler's own instructions, not a replacement for them: Rambler receives it with every dictation and follows it for style only, such as spelling, punctuation, vocabulary and tone. For example: \"Write every number in digits.\" Requires Rambler voice typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler personal dictionary",
+     "description": "Adds Voice dictionary to Gboard settings → Voice typing, with Gboard's voice correction list: names and words you add, import or export, which Rambler receives with every dictation so it spells them right. Requires Rambler voice typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler stop after silence",
+     "description": "Rambler stops by itself after 3 seconds without speech and keeps the text, as when you tap ✓. Change the time (3, 5, 8 or 10 seconds) or switch it off under Gboard settings → Voice typing → Rambler → Stop after silence. Requires Rambler voice typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler toolbar & revert extras (18.8)",
+     "description": "Adds the overflow button to the floating Rambler toolbar, keeps rewritten text when you revert a transcript, and passes edit history on the Jetson Lite path.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rambler voice typing",
+     "description": "Adds Google's Rambler to Gboard settings → Voice typing, as a choice next to Standard voice typing, which Parakeet voice typing renames to Parakeet. Rambler sends your speech to Google's servers, which turn it into finished text and carry out spoken edits. Standard (Parakeet) stays the default.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Rounded Keyboard Panel",
+     "description": "Customize which corners of the keyboard panel are rounded, and set the top and bottom radii separately. Applies to whichever theme is active.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Shift + Backspace Forward Delete",
+     "description": "Hold Shift and press Backspace to delete the next character.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Simple Calculator",
+     "description": "Type an expression and show a scrollable equation plus its answer in Gboard's suggestion row.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Smart Compose",
+     "description": "Expose Text correction > Smart Compose and enable its client-side suggestions. Language, model and app eligibility still apply.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Toolbar Editing Buttons",
+     "description": "Add Select All, Copy, Cut and Paste to the menu.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Top Toolbar Item Count",
+     "description": "Adds a setting for three to eight items in Gboard's top toolbar.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Use Bluetooth microphone",
+     "description": "Shows Gboard's Voice typing → Use Bluetooth microphone setting so dictation can capture from a paired headset. Routing stays Gboard's own decision.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    },
+    {
+     "name": "Web Clipboard",
+     "description": "Add the phone-hosted Web Clipboard with browser sync, pairing, and a Quick Settings Tile.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.0.1022711984-beta-armeabi-v7a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "twelvehouse/gboard-ios-style-jp-en-morphe-patches",
+   "url": "https://github.com/twelvehouse/gboard-ios-style-jp-en-morphe-patches",
+   "stars": 4,
+   "updated": "2026-11-26",
+   "author": "twelvehouse",
+   "description": "Unofficial Morphe patches for Gboard: iOS-style layouts for the Japanese flick (12-key) and English keyboards.",
+   "changelogUrl": "https://raw.githubusercontent.com/twelvehouse/gboard-ios-style-jp-en-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=twelvehouse/gboard-ios-style-jp-en-morphe-patches",
+   "patches": [
+    {
+     "name": "Change package name",
+     "description": "Installs the patched Gboard as a separate app next to the stock Gboard, which is usually a system app that cannot be replaced by an APK with another signature.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name of the patched Gboard.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.google.android.inputmethod.latin.iosflick",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.6.3.1002251336-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.11.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.10.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.9.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.6.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Immediate globe key",
+     "description": "Lets the globe key switch languages right after typing on the letter keyboards, as it does on iOS. Gboard otherwise ignores it for half a second after a key is typed.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.6.3.1002251336-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.11.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.10.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.9.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.6.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "iOS QWERTY layout",
+     "description": "Puts the globe key of the letter keyboards at the bottom left, where it is on the Japanese 12-key keyboards, and lays out the English symbol keyboard like the iOS \"123\" and \"#+=\" pages. Gboard's number row setting keeps working.",
+     "default": true,
+     "options": [
+      {
+       "key": "bottomLeftKeys",
+       "title": "Bottom left keys",
+       "description": "The order of the globe key and the ?123 key at the bottom left of the letter keyboards. The ABC key of the English symbol keyboard takes the place of the ?123 key.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "globeFirst",
+       "values": {
+        "Globe / ?123": "globeFirst",
+        "?123 / Globe": "symbolFirst"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.6.3.1002251336-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.11.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.10.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.9.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.6.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "iOS flick layout",
+     "description": "Changes the Japanese 12-key keyboard to the layout of iOS with \"flick only\" enabled: 123, ABC and あいう keys and the globe key on the left, and backspace, space and a two-row enter key on the right.",
+     "default": true,
+     "options": [
+      {
+       "key": "markActiveModeKey",
+       "title": "Mark the active mode key",
+       "description": "Makes the 123, ABC or あいう key of the keyboard that is shown pill-shaped, like the globe key. Turn it off to keep all three keys rectangular.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.6.3.1002251336-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.11.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.10.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.9.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.6.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "eggmasonvalue/gboard-voicefirst",
+   "url": "https://github.com/eggmasonvalue/gboard-voicefirst",
+   "stars": 2,
+   "updated": "2026-12-21",
+   "author": "eggmasonvalue",
+   "description": "A new input method paradigm (voice-first keyboard) : Morphe patches for stock Gboard — Rambler in Standard Voice Toolbar, Full Transcript chip, Auto-Collapse pill, Cloud/On-device dictation selector, voice-corrections learning",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=eggmasonvalue/gboard-voicefirst",
+   "patches": [
+    {
+     "name": "Auto-Collapse to Voice-First Pill",
+     "description": "Automatically opens Gboard into the collapsed voice-first toolbar whenever a normal text field opens and starts Rambler dictation immediately (hot mic, no tap on the mic needed), skipping passwords, PINs, numbers, emails, and URIs.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-beta-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Cloud/Local Dictation Backend",
+     "description": "Adds a native Cloud/On-device selector pair to Rambler voice typing settings (stock pref_key_ad_backend_override: 1=S3 cloud, 3=MUSE_LITE on-device via AICore) and enables on-device Lite model download/offline fallback. Defaults to Cloud.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-beta-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Faithful Mode",
+     "description": "Faithful Mode (default ON) for Rambler: sends a Smart Verbatim directive in the Cloud session Bundle to preserve exact wording and full detail while cleaning only pure filler words and applying local self-corrections. Adds a toggle switch in Rambler voice typing settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-beta-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Full Transcript Suggestion Chip",
+     "description": "Surfaces Gboard's native momentary 'Full transcript' chip whenever Rambler AI altered what you said, backed by universal ThreadLocal raw-ASR segment capture.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-beta-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Package Rename",
+     "description": "Rename Gboard to com.topgboard.voicefirst (Gboard Voice) for side-by-side non-root install.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-beta-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Rambler in Standard Voice Toolbar",
+     "description": "Routes Rambler into Gboard's rich Standard Voice Toolbar (with drag handle, keyboard toggle, contextual suggestions, backspace, and horizontal Action key) and restores the minimize button on the full-keyboard Rambler bar.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-beta-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Voice-First Phenotype & Flags",
+     "description": "Restores stock Gboard baseline Phenotype flags on renamed packages and enables Rambler + Voice Toolbar Action button flags.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-beta-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "jaydenluuuu-sys/line-font-patches",
+   "url": "https://github.com/jaydenluuuu-sys/line-font-patches",
+   "stars": 2,
+   "updated": "2026-12-11",
+   "author": "jaydenluuuu-sys",
+   "description": "Custom font patch for LINE. Compatible with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/jaydenluuuu-sys/line-font-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jaydenluuuu-sys/line-font-patches",
+   "patches": [
+    {
+     "name": "Custom emoji font",
+     "description": "Draws the emoji of Gboard's emoji picker with an emoji font file from your device, for example a color emoji font converted for Android. Only Gboard's own emoji change; other apps keep the system emoji, and Emoji Kitchen stickers stay as they are.",
+     "options": [
+      {
+       "key": "fontPath",
+       "title": "Emoji font file",
+       "description": "File path of a color emoji .ttf, .otf or .ttc font on this device. Tap the file button next to the field to pick it from internal storage or Downloads, or type it, for example /storage/emulated/0/Download/Twemoji.Mozilla.ttf. It must be in a format Android can draw (CBDT/CBLC or COLR), not Apple's sbix .ttc. The patcher needs permission to read the file.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "richomeless/Gboard-learn-patch",
+   "url": "https://github.com/richomeless/Gboard-learn-patch",
+   "stars": 2,
+   "updated": "2026-12-24",
+   "author": "richomeless",
+   "description": "🧠 Gboard that actually learns you. Remembers every word you type and suggests it after 1–2 letters, with Arabic-smart matching (tashkeel & alef-aware) plus English. 🔒 100% on-device, nothing ever leaves your phone. 🌐 Per-app keyboard language. SwiftKey-style smarts, as a Morphe patch.",
+   "changelogUrl": "https://raw.githubusercontent.com/richomeless/Gboard-learn-patch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=richomeless/Gboard-learn-patch",
+   "patches": [
+    {
+     "name": "Auto unblock microphone",
+     "description": "When you tap Gboard's voice typing key, unblocks the microphone through Shizuku (cmd sensor_privacy) and blocks it again 90 seconds after voice typing ends, or shortly after the keyboard closes. If the keyboard drops right after a voice session aborts, it is reopened once automatically. Needs Shizuku running and Gboard allowed in Shizuku.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "English digits on Arabic keyboard",
+     "description": "The Arabic keyboard shows and types English digits (123) instead of Arabic-Indic digits (١٢٣), and the Arabic-Indic digit becomes the first long-press alternative of the key. Covers the number row, the symbols page and the digits on the top letter row. Can be turned off under \"LW patch\" in Gboard settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Learn typed words",
+     "description": "Gboard remembers the words you type (Arabic and English), stores them only on the phone, and suggests them first, ahead of Gboard's own suggestions, from the first letters once you have typed a word twice.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Learned words backup",
+     "description": "Adds a \"Learned words\" screen (under \"LW patch\" in Gboard settings) to export the words learned by \"Learn typed words\" to a file, import them back (merged, nothing is lost) and view them.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "OTP auto copy",
+     "description": "Adds an \"OTP auto copy\" screen (under \"LW patch\" in Gboard settings): pick the apps whose notifications Gboard watches, and it copies the verification code to the clipboard as plain text, shown normally. Years, birth dates, addresses, order numbers and amounts are not mistaken for codes. Gboard needs notification access.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Per-app keyboard language",
+     "description": "Adds an \"App keyboard language\" screen (under \"LW patch\" in Gboard settings): pick, for each installed app, which of your Gboard languages the keyboard switches to when it opens there (or Default to leave it). Apps set to Default get the previous language back.",
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ZarakiTweaks/zboard-gboard-patches",
+   "url": "https://github.com/ZarakiTweaks/zboard-gboard-patches",
+   "stars": 2,
+   "updated": "2026-12-25",
+   "author": "ZarakiTweaks",
+   "description": "100% offline, Morphe patch fork for Gboard — frosted glass, OnePlus spring motion & O-Haptics, inline calculator, custom fonts & emoji packs, and Z-Board Tweaks.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=ZarakiTweaks/zboard-gboard-patches",
+   "patches": [
+    {
+     "name": "Z-Board Tweaks & Glass",
+     "description": "Transforms Gboard with Z-Board frosted glass backdrop blur, luminous top/bottom contour glow, dynamic wallpaper Monet Enter accent, 120fps spring key press & neighbor glow animations, minimal monochrome key popups, Z-Board icons & typography, full sub-panel glass theming, optional O-Haptics, and a live customization screen. Works standalone or stacked alongside jasonwu1994/Gboard-patches.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Package Rename",
+     "description": "Renames Gboard's package and display name so it installs side-by-side alongside preinstalled system Gboard on non-root devices. Disable if root-mounting or using another Package Rename patch.",
+     "default": true,
+     "options": [
+      {
+       "key": "package_name",
+       "title": "Package name",
+       "description": "Custom package name for side-by-side installation. Set to com.google.android.inputmethod.latin to keep the original package name.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "com.zboard.gboard",
+       "values": null
+      },
+      {
+       "key": "app_display_name",
+       "title": "App display name",
+       "description": "Display name shown in the Android keyboard picker and app list.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Gboard Z-Board",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Blaise0707/Banphimmode",
+   "url": "https://github.com/Blaise0707/Banphimmode",
+   "stars": 1,
+   "updated": "2026-12-26",
+   "author": "Blaise0707",
+   "description": "morphe-patches, gboard, vietnamese, telex.",
+   "changelogUrl": "https://raw.githubusercontent.com/Blaise0707/Banphimmode/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Blaise0707/Banphimmode",
+   "patches": [
+    {
+     "name": "Add Gboard Signature Bypass",
+     "description": "Bắt buộc phải có để Gboard đã vá chạy được.\nBypass Gboard signature whitelist checks and force them to pass.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Clipboard Custom Character Limit",
+     "description": "Bảng nhớ tạm: đổi số ký tự tối đa của mỗi mục.\nCustomize the maximum character count for each text clipboard item.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Clipboard Enhancements",
+     "description": "Bảng nhớ tạm: giữ lâu hơn, lưu nhiều hơn, chọn tất cả để xoá, số cột, số dòng xem trước.\nClipboard retention time, item limit, select all, preview lines, labels and columns.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Enable cursor trackpad mode",
+     "description": "Giữ phím cách để di con trỏ như iPhone, hoặc để đổi ngôn ngữ, tuỳ chọn.\nHold the space bar to move the cursor or to switch languages.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Enable split keyboard",
+     "description": "Bàn phím chia đôi.\nEnable the split keyboard layout.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Image Stickers",
+     "description": "Biến ảnh của bạn thành sticker và gửi ngay từ bàn phím.\nTurn your own images into stickers and send them from the keyboard.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Language Key",
+     "description": "Giữ phím phẩy cạnh phím cách để đổi ngôn ngữ hoặc mở sticker, tuỳ chọn.\nHold the comma key to switch languages or open your stickers.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Package Rename",
+     "description": "Đổi tên gói và tên app để cài song song với Gboard gốc.\nRename the package to a configurable name (default dev.jason.com...latin) and allow a custom app name so it can be installed alongside the official Gboard.",
+     "default": true,
+     "options": [
+      {
+       "key": "app_display_name",
+       "title": "Tên app / App name",
+       "description": "",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Gboard Việt+",
+       "values": {
+        "Gboard": "Gboard",
+        "Gboard Dev": "Gboard Dev",
+        "Gboard Patches": "Gboard Patches",
+        "Gboard Mod": "Gboard Mod",
+        "GboardWu": "GboardWu",
+        "Gboard Việt+": "Gboard Việt+"
+       }
+      },
+      {
+       "key": "package_name",
+       "title": "Tên gói / Package name",
+       "description": "Để mặc định là được. Chọn com.google.android.inputmethod.latin thì không cài song song với Gboard gốc được.\nMust be a valid Android package name. Choosing the official package com.google.android.inputmethod.latin changes only the app name and keeps the package, so it cannot be installed alongside the official Gboard. Packages renamed by other tools are not supported.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "dev.jason.com.google.android.inputmethod.latin",
+       "values": {
+        "dev.jason.com.google.android.inputmethod.latin": "dev.jason.com.google.android.inputmethod.latin",
+        "com.google.android.inputmethod.latin": "com.google.android.inputmethod.latin"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Shake to Undo",
+     "description": "Lắc máy khi đang gõ để hoàn tác hoặc làm lại.\nShake the phone while typing to undo or redo.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Text Shortcuts",
+     "description": "Gõ tắt: tự thay cụm viết tắt bằng câu đầy đủ khi bấm cách.\nReplace typed shortcuts by their full text automatically.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Vietnamese Telex Swipe",
+     "description": "Vuốt đủ phím Telex (nhuw ra như), tự sửa ưo thành ươ, giữ dấu khi kéo dài chữ.\nSwipe whole Telex spellings, complete ươ, keep the marks on stretched words.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.8.3.1022711984-release-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "francescobonello88-cell/gboard-patches",
+   "url": "https://github.com/francescobonello88-cell/gboard-patches",
+   "stars": 1,
+   "updated": "2026-12-04",
+   "author": "francescobonello88-cell",
+   "description": "Morphe patches for Gboard: Minecraft font and Liquid glass keyboard",
+   "changelogUrl": "https://raw.githubusercontent.com/francescobonello88-cell/gboard-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=francescobonello88-cell/gboard-patches",
+   "patches": [
+    {
+     "name": "Liquid glass keyboard",
+     "description": "Turns the keyboard surface into frosted glass: a see-through panel with a hairline border and rounder corners, so the app behind the keyboard shows through.",
+     "default": true,
+     "options": [
+      {
+       "key": "glassTint",
+       "title": "Glass tint",
+       "description": "Colour and opacity of the glass. The first two digits are the opacity in hex, so 59 is about a third see-through and B3 is about 70% opaque.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#59FFFFFF",
+       "values": null
+      },
+      {
+       "key": "glassBorder",
+       "title": "Border colour",
+       "description": "Colour of the hairline border around the keyboard surface.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#8AFFFFFF",
+       "values": null
+      },
+      {
+       "key": "glassCorner",
+       "title": "Corner radius",
+       "description": "How round the corners of the keyboard surface are.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "28dp",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@15.5.8.766552071-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@15.5.8.766552071-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Minecraft font",
+     "description": "Shows the keyboard and its suggestions in the Minecraftia pixel font instead of Google Sans Text.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@15.5.8.766552071-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@15.5.8.766552071-lite_release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "leverageinventions/GboardTweaks",
+   "url": "https://github.com/leverageinventions/GboardTweaks",
+   "stars": 1,
+   "updated": "2026-12-13",
+   "author": "leverageinventions",
+   "description": "Morphe patches for Gboard: SwipeSelection, KeyShortcut and Favemoji.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=leverageinventions/GboardTweaks",
+   "patches": [
+    {
+     "name": "Favemoji",
+     "description": "Pins your favorite emojis in Gboard's Recent Emojis tab in exact order, renames Recent Emoji to Favorite Emoji when active, and optionally keeps Emoji Kitchen collapsed at the top.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "KeyShortcut",
+     "description": "Standalone A-Z long-press editing suite plus dynamic 0-9 number key snippets (★₀-★₉) configured via Tweaks.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "SwipeSelection",
+     "description": "Swipe horizontally across the keyboard (including the Emoji panel) to move the cursor linearly, tap emoji category headers or empty grid areas for Space, and drag from Shift/Delete for granular selection.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "MannyMor112/geniusboard",
+   "url": "https://github.com/MannyMor112/geniusboard",
+   "stars": 1,
+   "updated": "2026-12-23",
+   "author": "MannyMor112",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=MannyMor112/geniusboard",
+   "patches": [
+    {
+     "name": "GeniusBoard LLM",
+     "description": "Injects LLM autocomplete and autocorrect (OpenAI browser OAuth sign-in, direct Gemini/Claude API keys, or optional Termux backend) into Gboard's native suggestion bar with a native settings row.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Install side-by-side (GeniusBoard)",
+     "description": "Renames Gboard's package, permissions, provider authorities, and app label so GeniusBoard installs alongside stock Gboard without root.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "New package name for side-by-side installation.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "com.google.android.inputmethod.latin.genius",
+       "values": null
+      },
+      {
+       "key": "appLabel",
+       "title": "App label",
+       "description": "Display name shown in Android keyboard settings.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "GeniusBoard",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@any (experimental)",
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "n3xyr/nexyr-morphe-patches",
+   "url": "https://github.com/n3xyr/nexyr-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "n3xyr",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/n3xyr/nexyr-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=n3xyr/nexyr-morphe-patches",
+   "patches": [
+    {
+     "name": "Shift + delete deletes a word",
+     "description": "While Shift is held, the delete key deletes the word before the cursor (or the selected text) instead of one letter, and keeps deleting words while held. Shift stays as it was. Can be turned off on the \"nexyr patches\" page in Gboard's settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Trackpad Shift selection",
+     "description": "Adds a Shift key to the cursor trackpad (long press on the space bar). Hold it with one finger while the other moves the cursor to select text from where Shift went down. Turns the trackpad on by itself: no other patch needed. Can be turned off on the \"nexyr patches\" page in Gboard's settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Trackpad sensitivity",
+     "description": "Turns on Gboard's cursor trackpad and tunes it: how fast it moves the cursor, a cursor that follows the finger, opening it from a swipe after a set distance, holding ?123 as a trackpad key, and keeping the cursor on the first and last lines. The values here are the defaults of the \"nexyr patches\" page in Gboard's settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "speed",
+       "title": "Cursor speed",
+       "description": "Cursor speed in percent of Gboard's (100). Lower moves the cursor less for the same finger movement.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 45,
+       "values": null
+      },
+      {
+       "key": "start",
+       "title": "Start distance",
+       "description": "Finger travel before the cursor starts moving, in percent of one cursor step (of Gboard's first step when linear movement is off).",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 20,
+       "values": null
+      },
+      {
+       "key": "linear",
+       "title": "Linear movement",
+       "description": "The cursor follows the finger: the same speed whether the finger moves slowly or fast, no movement lost between two cursor steps, diagonal moves kept, no stop at word ends, and the cursor scrolls by itself only at the very edge of the screen. Off: Gboard's trackpad as it is.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "activationDistance",
+       "title": "Activation distance",
+       "description": "Finger travel in mm on the space bar that opens the trackpad, with no waiting time. 0 keeps Gboard's rule: the finger has to keep moving for about 150 ms.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 1,
+       "values": null
+      },
+      {
+       "key": "anyKey",
+       "title": "Start from any key",
+       "description": "A swipe that starts on any key but Shift opens the trackpad, not only one on the space bar, the arrows or delete.\n\n⚠ Warning: with this on, glide typing (writing words by sliding the finger over the letters) no longer works: the slide opens the trackpad instead.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "holdSymbols",
+       "title": "Trackpad while ?123 is held",
+       "description": "Hold ?123 (ABC on the symbols keyboard): another finger moves the cursor. Lifting that finger keeps the trackpad open; lifting ?123 closes it. Sliding the ?123 finger up onto Shift selects text. A tap on ?123 still switches keyboards.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "edgeLines",
+       "title": "Keep the cursor on the first and last lines",
+       "description": "Moving up on the first line (down on the last) does not send the cursor to the start (end) of the text, unless the finger keeps going that way for about three lines.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.5.4.993608717-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "zipzopzippy/gboard-morphe-patch",
+   "url": "https://github.com/zipzopzippy/gboard-morphe-patch",
+   "stars": 1,
+   "updated": "2026-12-22",
+   "author": "zipzopzippy",
+   "description": "GBoard APK patch via Morphe application patcher to limit all network communication and Google Play Service calls from GBoard, for a privacy friendly version of GBoard.",
+   "changelogUrl": "https://raw.githubusercontent.com/zipzopzippy/gboard-morphe-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zipzopzippy/gboard-morphe-patch",
+   "patches": [
+    {
+     "name": "Enable feature flags",
+     "description": "Switches on Gboard features that are off by default and normally enabled remotely by Google, which the network guard prevents. By default: Scan text and inline autofill suggestions (password manager suggestions in the suggestion strip).",
+     "default": true,
+     "options": [
+      {
+       "key": "enabledFlags",
+       "title": "Flags to enable",
+       "description": "Names of Gboard boolean flags whose default is set to true.",
+       "required": false,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [
+        "enable_ocr",
+        "enable_device_intelligence"
+       ],
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.6.10.1002251336-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Network guard",
+     "description": "Blocks all network requests from Gboard except for hosts in an allowlist. Adds a 'Network access' screen to Gboard settings to allow blocked hosts and Play services requests with a checkbox and view a request log. Emoji Kitchen, GIFs, stickers, language packs, translation and offline voice packs are allowed by default.",
+     "default": true,
+     "options": [
+      {
+       "key": "allowedRules",
+       "title": "Default allowlist",
+       "description": "Rules allowed out of the box (editable later inside Gboard settings). Each rule is a host ('example.com'), a wildcard host ('*.example.com'), or a host with a path prefix ('example.com/some/path/').",
+       "required": false,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [
+        "*.gstatic.com",
+        "tenor.googleapis.com",
+        "*.tenor.com",
+        "media.tenor.co",
+        "media.googleusercontent.com",
+        "sticker-pa.googleapis.com",
+        "translation.googleapis.com",
+        "dl.google.com/android/voice/gboard/"
+       ],
+       "values": null
+      },
+      {
+       "key": "allowedPlayServicesActions",
+       "title": "Default Play services allowlist",
+       "description": "Play services actions Gboard may still connect to when Play services hand-offs are blocked. A trailing * matches a prefix.",
+       "required": false,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [],
+       "values": null
+      },
+      {
+       "key": "blockPlayServices",
+       "title": "Block Play services hand-offs",
+       "description": "Also refuse Gboard's connections to Google Play services (logging, config sync, ...), except for actions allowed in Gboard settings. Play services' own traffic is not affected.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockByDefault",
+       "title": "Enable blocking by default",
+       "description": "If disabled, the guard starts switched off until enabled in Gboard settings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.6.10.1002251336-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    },
+    {
+     "name": "Offline voice typing",
+     "description": "Lets Gboard's on-device speech recognizer work for all languages it has speech packs for (not just English (US)), and prefers it over Google's online recognizer. Can be switched in Gboard settings > Network access.",
+     "default": true,
+     "options": [
+      {
+       "key": "preferOfflineVoice",
+       "title": "Prefer offline voice typing",
+       "description": "Skip Google's online speech recognizer by default (changeable later in Gboard settings).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.inputmethod.latin@18.6.10.1002251336-release-arm64-v8a",
+      "com.google.android.inputmethod.latin@18.8.4.1022711984-release-arm64-v8a (experimental)",
+      "com.google.android.inputmethod.latin@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

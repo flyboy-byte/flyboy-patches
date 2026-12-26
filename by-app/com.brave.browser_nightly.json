@@ -1,0 +1,264 @@
+{
+ "package": "com.brave.browser_nightly",
+ "name": "Brave Nightly",
+ "bundles": [
+  {
+   "repo": "dh6k/morphe-patches",
+   "url": "https://github.com/dh6k/morphe-patches",
+   "stars": 93,
+   "updated": "2026-12-18",
+   "author": "dh6k",
+   "description": "Open-source Morphe patch source for Android browsers (Brave, Quetta, Titanium): privacy, performance, and user-control patches. ~28k release downloads.",
+   "changelogUrl": "https://raw.githubusercontent.com/dh6k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dh6k/morphe-patches",
+   "patches": [
+    {
+     "name": "Brave AMOLED theme",
+     "description": "Patch-time AMOLED dark theme (issue #21): rewrites Brave dark chrome surfaces to pure black (or a custom opaque hex). Raised surfaces — buttons, cards, sheets and the Material You container ladder — can take their own surface color instead of one flat black, so the UI keeps an elevation step like Material 3. Optional text and accent colors (defaults keep Brave's #f0f2ff / #737ade). Forces Material You dynamic colors off in bytecode (the pref is non-persistent) and overrides system neutral night roles on Android 12+; leaving that force off keeps the Material You roles and low-lStar selectors untouched. Apply Dark theme in Brave to see it. Does not change web content force-dark, NTP theme collections, or add a runtime color picker. Default off.",
+     "options": [
+      {
+       "key": "backgroundColor",
+       "title": "AMOLED background",
+       "description": "Opaque hex for window backgrounds and the rest of dark chrome. Use #000000 for pure black OLED. Example elevated near-black: #0a0a0a.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "textColor",
+       "title": "Text color",
+       "description": "Opaque hex for text and icon ink (primary/secondary/muted). Brave dark default: #f0f2ff.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#f0f2ff",
+       "values": null
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "Opaque hex for Brave accent (toggles, links, highlights). Default: #737ade. Status coral/orange is left alone.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#737ade",
+       "values": null
+      },
+      {
+       "key": "disableDynamicColors",
+       "title": "Disable Material You dynamic colors",
+       "description": "Force Brave's wallpaper dynamic colors off so AMOLED surfaces are not replaced by system palette roles. The settings switch stays clickable but readers always return off. Turning this off also stops the Material You role rewrite, so the wallpaper palette survives.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "surfaceUsesBackground",
+       "title": "Surfaces use the background color",
+       "description": "ON: buttons, cards and sheets share the AMOLED background — one flat black, the original behaviour. OFF: raised surfaces take the surface color below instead, keeping the brighter elevation step Material 3 uses.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "surfaceColor",
+       "title": "Surface / button color",
+       "description": "Opaque hex for raised surfaces — buttons, cards, sheets and the Material You container ladder. Only applied when 'Surfaces use the background color' is off. #1e2029 is Brave's own dark container tone.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#1e2029",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave AMOLED theme",
+     "description": "Patch-time AMOLED dark theme (issue #21): rewrites Brave dark chrome surfaces to pure black (or a custom opaque hex). Raised surfaces — buttons, cards, sheets and the Material You container ladder — can take their own surface color instead of one flat black, so the UI keeps an elevation step like Material 3. Optional text and accent colors (defaults keep Brave's #f0f2ff / #737ade). Forces Material You dynamic colors off in bytecode (the pref is non-persistent) and overrides system neutral night roles on Android 12+; leaving that force off keeps the Material You roles and low-lStar selectors untouched. Apply Dark theme in Brave to see it. Does not change web content force-dark, NTP theme collections, or add a runtime color picker. Default off.",
+     "options": [
+      {
+       "key": "backgroundColor",
+       "title": "AMOLED background",
+       "description": "Opaque hex for window backgrounds and the rest of dark chrome. Use #000000 for pure black OLED. Example elevated near-black: #0a0a0a.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#000000",
+       "values": null
+      },
+      {
+       "key": "textColor",
+       "title": "Text color",
+       "description": "Opaque hex for text and icon ink (primary/secondary/muted). Brave dark default: #f0f2ff.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#f0f2ff",
+       "values": null
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "Opaque hex for Brave accent (toggles, links, highlights). Default: #737ade. Status coral/orange is left alone.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#737ade",
+       "values": null
+      },
+      {
+       "key": "disableDynamicColors",
+       "title": "Disable Material You dynamic colors",
+       "description": "Force Brave's wallpaper dynamic colors off so AMOLED surfaces are not replaced by system palette roles. The settings switch stays clickable but readers always return off. Turning this off also stops the Material You role rewrite, so the wallpaper palette survives.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "surfaceUsesBackground",
+       "title": "Surfaces use the background color",
+       "description": "ON: buttons, cards and sheets share the AMOLED background — one flat black, the original behaviour. OFF: raised surfaces take the surface color below instead, keeping the brighter elevation step Material 3 uses.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "surfaceColor",
+       "title": "Surface / button color",
+       "description": "Opaque hex for raised surfaces — buttons, cards, sheets and the Material You container ladder. Only applied when 'Surfaces use the background color' is off. #1e2029 is Brave's own dark container tone.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#1e2029",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave NTP four-column tiles",
+     "description": "Experimental version-unpinned patch (issue #24): keeps the new-tab pinned and most-visited tiles in a four-column grid that extends downwards, the same layout Brave uses with no background image, and keeps that layout when a background image is enabled. Neutralizes the \"brave.new_tab_page.show_background_image\" gate in the NTP builder that otherwise forces the tiles into a single horizontally scrolling row. Default off.",
+     "versions": [
+      "com.brave.browser@any (experimental)",
+      "com.brave.browser@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave NTP four-column tiles",
+     "description": "Experimental version-unpinned patch (issue #24): keeps the new-tab pinned and most-visited tiles in a four-column grid that extends downwards, the same layout Brave uses with no background image, and keeps that layout when a background image is enabled. Neutralizes the \"brave.new_tab_page.show_background_image\" gate in the NTP builder that otherwise forces the tiles into a single horizontally scrolling row. Default off.",
+     "versions": [
+      "com.brave.browser@any (experimental)",
+      "com.brave.browser@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave Origin",
+     "description": "Unlocks Brave Origin and enables feature toggle controls.",
+     "default": true,
+     "versions": [
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave Origin",
+     "description": "Unlocks Brave Origin and enables feature toggle controls.",
+     "default": true,
+     "versions": [
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave Startup Performance Optimization",
+     "description": "Optimizes startup time and eliminates background CPU/disk overhead by disabling unused OEM carrier partner customizations. Marks PartnerBrowserCustomizations initialized without SharedPreferences/ContentResolver/ThreadPool/timeout work, drains init callbacks immediately, and forces partner homepage and incognito lockdown gates closed.",
+     "default": true,
+     "versions": [
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Brave Startup Performance Optimization",
+     "description": "Optimizes startup time and eliminates background CPU/disk overhead by disabling unused OEM carrier partner customizations. Marks PartnerBrowserCustomizations initialized without SharedPreferences/ContentResolver/ThreadPool/timeout work, drains init callbacks immediately, and forces partner homepage and incognito lockdown gates closed.",
+     "default": true,
+     "versions": [
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom NTP wallpaper",
+     "description": "Alpha experimental version-unpinned patch (issue #13): forces the Brave new-tab background to a custom PNG chosen at patch time. Rewrites the Java ambient wallpaper catalog (BackgroundImage drawable resource id) and makes wallpaper callbacks use it instead of native branded/URL images. IMPORTANT: crop the image to your current screen resolution first, then select that file in the patch options. Brave's New tab page settings only toggle \"Show background images\". Default off.",
+     "options": [
+      {
+       "key": "customWallpaper",
+       "title": "Custom NTP wallpaper",
+       "description": "PNG wallpaper used as the Brave new-tab background. Crop it to your current screen resolution first, then select that file here. 480-8192 px on each side, maximum 8 MiB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@any (experimental)",
+      "com.brave.browser@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom NTP wallpaper",
+     "description": "Alpha experimental version-unpinned patch (issue #13): forces the Brave new-tab background to a custom PNG chosen at patch time. Rewrites the Java ambient wallpaper catalog (BackgroundImage drawable resource id) and makes wallpaper callbacks use it instead of native branded/URL images. IMPORTANT: crop the image to your current screen resolution first, then select that file in the patch options. Brave's New tab page settings only toggle \"Show background images\". Default off.",
+     "options": [
+      {
+       "key": "customWallpaper",
+       "title": "Custom NTP wallpaper",
+       "description": "PNG wallpaper used as the Brave new-tab background. Crop it to your current screen resolution first, then select that file here. 480-8192 px on each side, maximum 8 MiB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.brave.browser@any (experimental)",
+      "com.brave.browser@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_beta@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)",
+      "com.brave.browser_nightly@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

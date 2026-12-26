@@ -1,0 +1,26 @@
+{
+ "package": "com.wolt.android",
+ "name": "Wolt",
+ "bundles": [
+  {
+   "repo": "C4vla/cavla-patches",
+   "url": "https://github.com/C4vla/cavla-patches",
+   "stars": 1,
+   "updated": "2026-10-08",
+   "author": "C4vla",
+   "description": "Morphe patches for Android (universal + Wolt). Add as a source in Morphe Manager.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=C4vla/cavla-patches",
+   "patches": [
+    {
+     "name": "Export cart",
+     "description": "Adds an Export action to the Wolt cart that saves the current cart (item, quantity, price) to a CSV file in Downloads.",
+     "default": true,
+     "versions": [
+      "com.wolt.android@26.40.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

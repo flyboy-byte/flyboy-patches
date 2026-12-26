@@ -1,0 +1,97 @@
+{
+ "package": "ht.nct",
+ "name": "NCT",
+ "bundles": [
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 30,
+   "updated": "2026-12-26",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Disable analytics / telemetry",
+     "description": "Disables the app's log uploader plus Firebase Analytics, Crashlytics, Sessions and Facebook event collection.",
+     "default": true,
+     "versions": [
+      "ht.nct@8.5.04"
+     ]
+    },
+    {
+     "name": "Download without login",
+     "description": "Opens the download quality chooser for login-gated songs while signed out instead of showing the login sheet. Save downloaded files as song title - author - quality instead of a random URL/ID filename.",
+     "default": true,
+     "versions": [
+      "ht.nct@8.5.04"
+     ]
+    },
+    {
+     "name": "Fix Facebook login",
+     "description": "Forces Facebook Login to use the web-view flow so login works after repackaging with a different signing key.",
+     "default": true,
+     "versions": [
+      "ht.nct@8.5.04"
+     ]
+    },
+    {
+     "name": "MicroG-RE support",
+     "description": "Redirects Google Play Services and Credential Manager to MicroG-RE (or a custom GmsCore vendor group ID) with package and signature spoofing so Google Sign-In works on re-signed builds without Google Play services. Requires a MicroG provider app to be installed. Applied at APK build time (not runtime-toggleable).",
+     "options": [
+      {
+       "key": "gmsCoreVendorGroupId",
+       "title": "GmsCore vendor group ID",
+       "description": "Package prefix of the installed GmsCore / MicroG provider (e.g. app.revanced -> app.revanced.android.gms).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.revanced",
+       "values": {
+        "MicroG-RE (app.revanced)": "app.revanced",
+        "Vanced microG (com.mgoogle)": "com.mgoogle",
+        "Upstream microG (org.microg)": "org.microg"
+       }
+      },
+      {
+       "key": "spoofedSignatureSha1",
+       "title": "Original signing certificate SHA-1",
+       "description": "SHA-1 of NCT's original signing certificate, presented by MicroG for Google Sign-In.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "fe810b09d43113f8a5265c4a47efae26e9ad0dfe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "ht.nct@8.5.04"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes cold and hot splash ads and in-app banner ads, including Facebook and mediation banners.",
+     "default": true,
+     "versions": [
+      "ht.nct@8.5.04"
+     ]
+    },
+    {
+     "name": "Save downloads to internal storage",
+     "description": "Saves downloaded songs, videos and lyrics to shared internal storage (/storage/emulated/0/NhacCuaTui) instead of app-private storage and requests the storage permission needed to write there.",
+     "default": true,
+     "versions": [
+      "ht.nct@8.5.04"
+     ]
+    },
+    {
+     "name": "Unlock VIP",
+     "description": "Unlocks paid VIP and base VIP features and reports a far-future VIP expiry.",
+     "default": true,
+     "versions": [
+      "ht.nct@8.5.04"
+     ]
+    }
+   ]
+  }
+ ]
+}

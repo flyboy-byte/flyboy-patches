@@ -1,0 +1,42 @@
+{
+ "package": "com.gmail.jmartindev.timetune",
+ "name": "TimeTune",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable nags",
+     "description": "Hides the support-the-developer heart and prompt.",
+     "default": true,
+     "versions": [
+      "com.gmail.jmartindev.timetune@5.6.3"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics.",
+     "default": true,
+     "versions": [
+      "com.gmail.jmartindev.timetune@5.6.3"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks TimeTune Premium locally.",
+     "default": true,
+     "versions": [
+      "com.gmail.jmartindev.timetune@5.6.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

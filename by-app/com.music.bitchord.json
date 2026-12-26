@@ -1,0 +1,65 @@
+{
+ "package": "com.music.bitchord",
+ "name": "BitChord",
+ "bundles": [
+  {
+   "repo": "Hexclyde/bitchord-morphe-patches",
+   "url": "https://github.com/Hexclyde/bitchord-morphe-patches",
+   "stars": 51,
+   "updated": "2026-11-10",
+   "author": "Hexclyde",
+   "description": "Morphe patches for BitChord: play music from your own Telegram channels and more add-ons. Free, on-device.",
+   "changelogUrl": "https://raw.githubusercontent.com/Hexclyde/bitchord-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Hexclyde/bitchord-morphe-patches",
+   "patches": [
+    {
+     "name": "Install as Bitchord+",
+     "description": "Installs next to your regular BitChord as Bitchord+, or under a name you choose.",
+     "default": true,
+     "options": [
+      {
+       "key": "installationName",
+       "title": "Installation name",
+       "description": "The app name on your home screen, up to 80 characters. Leave blank for Bitchord+. A name containing Telegram must include Unofficial Telegram.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.music.bitchord@1.8.1 (experimental)"
+     ]
+    },
+    {
+     "name": "Unofficial Telegram music",
+     "description": "Search and play audio from your own Telegram channels, right on your phone. Android 8 or newer.",
+     "default": true,
+     "options": [
+      {
+       "key": "telegramApplicationId",
+       "title": "Telegram application API ID",
+       "description": "Leave at 0 and enter your API ID in the app after installing.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 0,
+       "values": null
+      },
+      {
+       "key": "telegramApplicationHash",
+       "title": "Telegram application API hash",
+       "description": "Leave empty and enter your API hash in the app after installing.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.music.bitchord@1.8.1 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

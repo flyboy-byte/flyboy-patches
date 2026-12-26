@@ -1,0 +1,34 @@
+{
+ "package": "com.pioneerdj.WeDJ",
+ "name": "WeDJ",
+ "bundles": [
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 30,
+   "updated": "2026-12-26",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Disable analytics / telemetry",
+     "description": "Stops WeDJ's Mobylog tracker from uploading usage events.",
+     "default": true,
+     "versions": [
+      "com.pioneerdj.WeDJ@1.1.4.5"
+     ]
+    },
+    {
+     "name": "Unlock unlimited playback",
+     "description": "Unlocks Unlimited Playback and removes the free-version track limit.",
+     "default": true,
+     "versions": [
+      "com.pioneerdj.WeDJ@1.1.4.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

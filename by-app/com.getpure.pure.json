@@ -1,0 +1,90 @@
+{
+ "package": "com.getpure.pure",
+ "name": "Pure",
+ "bundles": [
+  {
+   "repo": "victorshx/pure-patches",
+   "url": "https://github.com/victorshx/pure-patches",
+   "stars": 1,
+   "updated": "2026-12-23",
+   "author": "victorshx",
+   "description": "Victorshx Patches - patches for Pure for Morphe",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=victorshx/pure-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Stops usage tracking, advertising attribution and crash reports. Links that open the app through an advertising campaign no longer work.",
+     "default": true,
+     "versions": [
+      "com.getpure.pure@3.39.583"
+     ]
+    },
+    {
+     "name": "Disable rating prompt",
+     "description": "Stops the app from asking you to rate it.",
+     "default": true,
+     "versions": [
+      "com.getpure.pure@3.39.583"
+     ]
+    },
+    {
+     "name": "Disable update prompt",
+     "description": "Hides the in-app prompt to install a newer version from Google Play.",
+     "default": true,
+     "versions": [
+      "com.getpure.pure@3.39.583"
+     ]
+    },
+    {
+     "name": "Facebook sign-in support",
+     "description": "Lets Facebook sign in work on a re-signed copy by using the browser instead of the Facebook app.",
+     "default": true,
+     "versions": [
+      "com.getpure.pure@3.39.583"
+     ]
+    },
+    {
+     "name": "Hide promotions",
+     "description": "Hides promotional cards in the feed, banners above the chat list, gift and call suggestions, and promotional pop-ups.",
+     "default": true,
+     "versions": [
+      "com.getpure.pure@3.39.583"
+     ]
+    },
+    {
+     "name": "Hide typing status",
+     "description": "Stops telling your chat partner when you are typing or recording.",
+     "default": true,
+     "versions": [
+      "com.getpure.pure@3.39.583"
+     ]
+    },
+    {
+     "name": "Notification support",
+     "description": "Restores push notifications on a patched copy when you run a microG setup in place of Google Play services.",
+     "default": true,
+     "versions": [
+      "com.getpure.pure@3.39.583"
+     ]
+    },
+    {
+     "name": "Settings screen",
+     "description": "Adds a Victorshx Patches button in settings to turn individual patches on or off.",
+     "default": true,
+     "versions": [
+      "com.getpure.pure@3.39.583"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Treats your account as fully subscribed inside the app. Features the server checks again on its side may still stay limited.",
+     "default": true,
+     "versions": [
+      "com.getpure.pure@3.39.583"
+     ]
+    }
+   ]
+  }
+ ]
+}

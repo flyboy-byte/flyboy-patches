@@ -1,0 +1,60 @@
+{
+ "package": "com.daraz.android",
+ "name": "Daraz",
+ "bundles": [
+  {
+   "repo": "franticg33k/morphe-patches",
+   "url": "https://github.com/franticg33k/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-22",
+   "author": "franticg33k",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/franticg33k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=franticg33k/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove Notification Prompt",
+     "description": "Removes the POST_NOTIFICATIONS permission dialog by neutralising PostNotificationPermission.c, the single static entry that raises it.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Remove Order-List Ads",
+     "description": "Removes the Chameleon 'advertisement' tile from the Daraz orders tab by neutralising the delegate that builds it, so the ad view is never created.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Remove PopLayer Popups",
+     "description": "Disables every Alibaba PopLayer campaign popup (launch, PDP, maintab) by flipping PopLayer.isValidActivity to return false, the gate every pop consults.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Remove Splash Ads",
+     "description": "Removes the first-party Mars splash ads from Daraz. Every splash funnel ends in SplashPresenterImpl.onCreateSplashUI; a guard there checks MaterialVO.isAd() and, for ads, takes the app's own onSplashStop early return so no ad UI is ever created. Brand (non-ad) splashes are left intact.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Show Real Price On PDP",
+     "description": "The PDP pricemask price getter reads the promo price; its \"priceText\" source literal is swapped to \"originalPriceText\" so the visible price is the real one.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Show Real Price On Search",
+     "description": "SRP cells render the promo price as the main price; the DX parser's \"priceShow\" source literal is swapped to \"originalPriceShow\" so the main price is the real one.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

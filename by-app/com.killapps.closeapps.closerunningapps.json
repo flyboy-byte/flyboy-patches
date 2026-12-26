@@ -1,0 +1,50 @@
+{
+ "package": "com.killapps.closeapps.closerunningapps",
+ "name": "App Killer",
+ "bundles": [
+  {
+   "repo": "Delroy09/appkiller-patches",
+   "url": "https://github.com/Delroy09/appkiller-patches",
+   "stars": 7,
+   "updated": "2026-12-06",
+   "author": "Delroy09",
+   "description": "morphe patches for App Killer",
+   "changelogUrl": "https://raw.githubusercontent.com/Delroy09/appkiller-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Delroy09/appkiller-patches",
+   "patches": [
+    {
+     "name": "Dark mode & Material You",
+     "description": "Applies a dark theme with dynamic Android 12+ colors or AMOLED surfaces.",
+     "default": true,
+     "options": [
+      {
+       "key": "themeMode",
+       "title": "Theme mode",
+       "description": "Choose wallpaper-based Material You colors or a pure black AMOLED theme.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "material_you",
+       "values": {
+        "Material You (Dynamic)": "material_you",
+        "AMOLED Dark": "amoled"
+       }
+      }
+     ],
+     "versions": [
+      "com.killapps.closeapps.closerunningapps@1.0.63",
+      "com.killapps.closeapps.closerunningapps@any (experimental)"
+     ]
+    },
+    {
+     "name": "Strip all ads",
+     "description": "Disables App Killer ads, cross-promotion, and upgrade and rating prompts.",
+     "default": true,
+     "versions": [
+      "com.killapps.closeapps.closerunningapps@1.0.63",
+      "com.killapps.closeapps.closerunningapps@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

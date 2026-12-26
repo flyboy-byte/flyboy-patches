@@ -1,0 +1,111 @@
+{
+ "package": "com.nfo.me.android",
+ "name": "Me",
+ "bundles": [
+  {
+   "repo": "ReemX/morphe-me-patches",
+   "url": "https://github.com/ReemX/morphe-me-patches",
+   "stars": 6,
+   "updated": "2026-11-16",
+   "author": "ReemX",
+   "description": "Morphe patches for the Me caller-ID app (com.nfo.me.android): hide ads + disable interstitials",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=ReemX/morphe-me-patches",
+   "patches": [
+    {
+     "name": "Disable interstitial ads",
+     "description": "Skips full-screen interstitial ads (including the one on launch). Calls the app's own \"no ad, continue\" callback so navigation is unaffected.",
+     "default": true,
+     "versions": [
+      "com.nfo.me.android@7.17.47",
+      "com.nfo.me.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes all inline banner and native ads (call log, contacts, dialer, caller pop-up, profiles, menu, etc.) by neutering the ad host views.",
+     "default": true,
+     "versions": [
+      "com.nfo.me.android@7.17.47",
+      "com.nfo.me.android@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "HTTPS1121/morphe-me-patches",
+   "url": "https://github.com/HTTPS1121/morphe-me-patches",
+   "stars": 1,
+   "updated": "2026-12-23",
+   "author": "HTTPS1121",
+   "description": "Morphe patches for the Me caller-ID app (com.nfo.me.android): hide ads + disable interstitials",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=HTTPS1121/morphe-me-patches",
+   "patches": [
+    {
+     "name": "Disable permission nags",
+     "description": "Stops the \"Caller ID will not be shown\" notification and the \"permissions are missing\" warnings, so Me runs quietly with only the permissions you chose to grant.",
+     "default": true,
+     "versions": [
+      "com.nfo.me.android@7.22.5",
+      "com.nfo.me.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable pop-ups",
+     "description": "Drops every pop-up queued on the main screen: cloud-backup prompt, caller-ID and Wear promos, \"notify your contacts\", upsells.",
+     "default": true,
+     "versions": [
+      "com.nfo.me.android@7.22.5",
+      "com.nfo.me.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes all ads: banners, native ads, interstitials, app-open and rewarded ads, in every screen and the caller pop-up. Does not unlock Me Pro features.",
+     "default": true,
+     "versions": [
+      "com.nfo.me.android@7.22.5",
+      "com.nfo.me.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock close caller ID after answering",
+     "description": "Makes the \"close caller-ID window after answering\" settings toggle work without Me Pro, so you can turn it on or off yourself; the stored choice is respected. Also removes the Pro paywall popup that appears when tapping locked features. Pro itself is not unlocked, and the bubble/full-close behavior choice is unchanged.",
+     "default": true,
+     "versions": [
+      "com.nfo.me.android@7.22.5",
+      "com.nfo.me.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock driving mode",
+     "description": "Makes Driving Mode work without Me Pro: the Settings toggle stays on instead of reverting with a paywall popup, and the Quick Settings tile is available and toggles driving mode instead of opening the Pro screen. Your on/off choice is saved as the app designed. Pro itself is not unlocked.",
+     "default": true,
+     "versions": [
+      "com.nfo.me.android@7.22.5",
+      "com.nfo.me.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock spam shield",
+     "description": "Makes the Spam Shield (AutoShield) level picker in Settings > Block work without Me Pro: pick Off, Confirmed spam only, or Aggressive yourself; the choice is saved and the shield is never auto-disabled for not having Pro. Pro itself is not unlocked. Note the spam verdict comes from Me's server, so blocking depends on the server answering for your account.",
+     "default": true,
+     "versions": [
+      "com.nfo.me.android@7.22.5",
+      "com.nfo.me.android@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock unknown call summary toggle",
+     "description": "Makes the \"calls from unknown numbers\" call-summary settings toggle work without Me Pro, so you can turn the post-call summary for numbers that are not saved contacts on or off yourself; the choice is respected and does not expire after 7 days, and the paywall banner for this toggle is removed. Call summary for contacts is unchanged and Pro itself is not unlocked.",
+     "default": true,
+     "versions": [
+      "com.nfo.me.android@7.22.5",
+      "com.nfo.me.android@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

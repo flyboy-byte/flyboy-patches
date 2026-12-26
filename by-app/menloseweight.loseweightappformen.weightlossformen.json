@@ -1,0 +1,70 @@
+{
+ "package": "menloseweight.loseweightappformen.weightlossformen",
+ "name": "Lose Weight App for Men",
+ "bundles": [
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-22",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Lose Weight App for Men Premium. Use with Spoof App Signature",
+     "default": true,
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.37"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "binolus/bino-morphe-patch",
+   "url": "https://github.com/binolus/bino-morphe-patch",
+   "stars": 1,
+   "updated": "2026-12-26",
+   "author": "binolus",
+   "description": "Custom Morphe patches for supported apps",
+   "changelogUrl": "https://raw.githubusercontent.com/binolus/bino-morphe-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=binolus/bino-morphe-patch",
+   "patches": [
+    {
+     "name": "Bypass certificate checks",
+     "description": "Makes the app's signature checks see the original signing certificate.",
+     "default": true,
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.45"
+     ]
+    },
+    {
+     "name": "Bypass native signature check",
+     "description": "Disables the native liblpcore signature check so the repatched APK can decrypt its resources.",
+     "default": true,
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.45"
+     ]
+    },
+    {
+     "name": "Google login via MicroG-RE",
+     "description": "Routes Google sign-in to MicroG-RE (supports both the app.revanced.android.gms and app.morphe.android.gms packages). Requires MicroG-RE installed and signed in.",
+     "default": true,
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.45"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium features and removes ads by forcing the premium check to true.",
+     "default": true,
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.45"
+     ]
+    }
+   ]
+  }
+ ]
+}

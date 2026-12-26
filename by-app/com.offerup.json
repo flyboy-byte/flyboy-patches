@@ -1,0 +1,26 @@
+{
+ "package": "com.offerup",
+ "name": "OfferUp",
+ "bundles": [
+  {
+   "repo": "jaredcat/morphe-patches",
+   "url": "https://github.com/jaredcat/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-12",
+   "author": "jaredcat",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/jaredcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jaredcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide Ads",
+     "description": "Hides Google, Nimbus, Moloco, Liftoff, in-feed promo tiles, Inbox banners, and the Go Premium bar. Note: patching OfferUp breaks the listing map embed (Maps API key is tied to the Play Store signature).",
+     "default": true,
+     "versions": [
+      "com.offerup@2026.38.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

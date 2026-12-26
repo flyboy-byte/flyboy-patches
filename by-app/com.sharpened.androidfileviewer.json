@@ -1,0 +1,42 @@
+{
+ "package": "com.sharpened.androidfileviewer",
+ "name": "Android File Viewer",
+ "bundles": [
+  {
+   "repo": "NotknownnA/KnownnPatches",
+   "url": "https://github.com/NotknownnA/KnownnPatches",
+   "stars": 3,
+   "updated": "2026-12-25",
+   "author": "NotknownnA",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/NotknownnA/KnownnPatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=NotknownnA/KnownnPatches",
+   "patches": [
+    {
+     "name": "Bypass PairIP protection",
+     "description": "Neutralizes the PairIP anti-tamper and VM layer so the re-signed app starts and runs.",
+     "default": true,
+     "versions": [
+      "com.sharpened.androidfileviewer@5.2.1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables Firebase Analytics events and Crashlytics exception reporting.",
+     "default": true,
+     "versions": [
+      "com.sharpened.androidfileviewer@5.2.1"
+     ]
+    },
+    {
+     "name": "Enable Pro",
+     "description": "Unlocks the Pro subscription features locally.",
+     "default": true,
+     "versions": [
+      "com.sharpened.androidfileviewer@5.2.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

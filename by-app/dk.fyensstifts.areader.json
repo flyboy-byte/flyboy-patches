@@ -1,0 +1,51 @@
+{
+ "package": "dk.fyensstifts.areader",
+ "name": "Fyens Stiftstidende",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Disables banner, interstitial and WebView ads.",
+     "default": true,
+     "versions": [
+      "dk.nordjyske.reader@8.0.21",
+      "dk.fyensstifts.areader@15.32",
+      "dk.aasmain.areader@15.32",
+      "dk.jydskevestkystenmain.areader@15.32"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, crash reporting and session collection.",
+     "default": true,
+     "versions": [
+      "dk.nordjyske.reader@8.0.21",
+      "dk.fyensstifts.areader@15.32",
+      "dk.aasmain.areader@15.32",
+      "dk.jydskevestkystenmain.areader@15.32"
+     ]
+    },
+    {
+     "name": "Unlock articles",
+     "description": "Treats every article as entitled and shows what the app downloaded.",
+     "default": true,
+     "versions": [
+      "dk.nordjyske.reader@8.0.21",
+      "dk.fyensstifts.areader@15.32",
+      "dk.aasmain.areader@15.32",
+      "dk.jydskevestkystenmain.areader@15.32"
+     ]
+    }
+   ]
+  }
+ ]
+}

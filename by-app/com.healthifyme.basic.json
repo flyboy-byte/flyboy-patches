@@ -1,0 +1,78 @@
+{
+ "package": "com.healthifyme.basic",
+ "name": "HealthifyMe",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass Root Detection",
+     "description": "Removes the root-detection block so the app can be used on rooted devices.",
+     "default": true,
+     "versions": [
+      "com.healthifyme.basic@v32.0"
+     ]
+    },
+    {
+     "name": "Disable update nags",
+     "description": "Disables the hard force-update screen and the soft Play Core update prompt, so the app no longer blocks or asks for updates. Users may miss security updates.",
+     "default": true,
+     "versions": [
+      "com.healthifyme.basic@v32.0"
+     ]
+    },
+    {
+     "name": "Remove analytics",
+     "description": "Stops Firebase Analytics and CleverTap event reporting, AppsFlyer attribution and property/UID collection, and Facebook automatic app events/advertiser-ID collection. CleverTap push/in-app initialisation is disabled by default (an option keeps CleverTap campaigns with events still off); first-party HME analytics is optionally blocked. Crash reporting and Branch deep links are kept.",
+     "default": true,
+     "options": [
+      {
+       "key": "keepCleverTapCampaigns",
+       "title": "Keep CleverTap push/in-app campaigns",
+       "description": "Initialises CleverTap and keeps login/profile, location, FCM token, lifecycle callbacks and push rendering so CleverTap push/in-app campaigns work, while still disabling the CleverTap event funnel. Note: CleverTap then still receives identity/profile data, location and device token.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "blockHmeAnalytics",
+       "title": "Block first-party HME analytics",
+       "description": "Also disables the app's own analytics uploads to analytics.healthifyme.com by forcing the hme_analytics_enabled preference check off. Off by default to keep existing behaviour.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.healthifyme.basic@v32.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium and freemium features in the app, including the full macro and micronutrient breakdown, dashboard freemium card locks, locked-state CTAs (e.g. \"Unlock Macros\"), expired-trial tag chips, Insights upsell banners and \"out of free Suggestions\" cards, the SnapHome expired-trial banner, and the meal/calorie-budget editor and budget edit lock states, and the food-log \"Unlock Suggestions\" meal-suggestion lock. Server-delivered content such as diet plans, coaching, and AI features may still require a real subscription.",
+     "default": true,
+     "versions": [
+      "com.healthifyme.basic@v32.0"
+     ]
+    },
+    {
+     "name": "Unlock premium workouts",
+     "description": "Unlocks the client-side premium workout locks: workout categories, workout sets, workout details, and the workout set detail response are always treated as unlocked, so lock badges and paywall overlays are removed. Media playback and workout content may still be gated by the server.",
+     "default": true,
+     "versions": [
+      "com.healthifyme.basic@v32.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

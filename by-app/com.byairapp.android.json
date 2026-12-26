@@ -1,0 +1,71 @@
+{
+ "package": "com.byairapp.android",
+ "name": "byAir",
+ "bundles": [
+  {
+   "repo": "franticg33k/morphe-patches",
+   "url": "https://github.com/franticg33k/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-22",
+   "author": "franticg33k",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/franticg33k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=franticg33k/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Online Pro",
+     "description": "Experimental companion patch that keeps byAir's online Pro status from being downgraded: forces the pro-status sync to always persist isSubscriber = true into the local user table, so a later RevenueCat refresh or a failed network round-trip cannot turn Pro back off.",
+     "versions": [
+      "com.byairapp.android@2.41.0",
+      "com.byairapp.android@2.42.0"
+     ]
+    },
+    {
+     "name": "Enable Pro",
+     "description": "Unlocks byAir Pro: forces the RevenueCat entitlement to \"subscriber\" and marks the local user as a subscriber, which is what the pro banner, flight-details and flight-time gates read.",
+     "default": true,
+     "versions": [
+      "com.byairapp.android@2.41.0",
+      "com.byairapp.android@2.42.0"
+     ]
+    },
+    {
+     "name": "Remove Update Prompt",
+     "description": "Removes byAir's forced-update screen (\"Pack up for Update! 🚀\" / \"Update Now\") by pinning its version gate to \"no update required\". byAir fetches a server-side minimum version code on launch and, if your build is older, blocks the whole app behind a non-dismissible screen whose only action opens Google Play. With the gate closed a patched older build keeps running and never calls the min-version endpoint, so you no longer have to re-patch every time byAir ships a release.",
+     "default": true,
+     "versions": [
+      "com.byairapp.android@2.41.0",
+      "com.byairapp.android@2.42.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "early.egg3707/ee-morphe-patches",
+   "url": "https://gitlab.com/early.egg3707/ee-morphe-patches",
+   "stars": 6,
+   "updated": "2026-08-08",
+   "author": "early.egg3707",
+   "description": "",
+   "changelogUrl": "https://gitlab.com/early.egg3707/ee-morphe-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=early.egg3707/ee-morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Online Pro",
+     "description": "Experimental companion patch that keeps byAir's online Pro gates open without forcing the crash-prone global entitlement refresh path.",
+     "versions": [
+      "com.byairapp.android@2.36.0"
+     ]
+    },
+    {
+     "name": "Enable Pro",
+     "description": "Suppresses the main byAir paywall, unlock banners, and local user gating without forcing the shared entitlement path globally.",
+     "default": true,
+     "versions": [
+      "com.byairapp.android@2.36.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

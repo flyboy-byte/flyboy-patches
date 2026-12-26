@@ -1,0 +1,30 @@
+{
+ "package": "com.ysy.app.firewall",
+ "name": "NetWall",
+ "bundles": [
+  {
+   "repo": "vippium/brokenn-patches",
+   "url": "https://github.com/vippium/brokenn-patches",
+   "stars": 19,
+   "updated": "2026-12-23",
+   "author": "vippium",
+   "description": "🥀 Brokenn patches for apps I love",
+   "changelogUrl": "https://raw.githubusercontent.com/vippium/brokenn-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vippium/brokenn-patches",
+   "patches": [
+    {
+     "name": "Bypass integrity checks",
+     "description": "Bypasses the app's integrity checks so it runs on a re-signed build.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks all features locked behind the subscription paywall.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "package": "com.myfitnesspal.android",
+ "name": "MyFitnessPal",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes ads.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.50.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics, crash reporting and attribution.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.50.0"
+     ]
+    },
+    {
+     "name": "Enable Premium+",
+     "description": "Unlocks Premium+ features.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.50.0"
+     ]
+    },
+    {
+     "name": "Compact food diary",
+     "description": "Makes the rows of the food diary lower, so more fits on the screen.",
+     "preRelease": true,
+     "versions": [
+      "com.myfitnesspal.android@26.50.0"
+     ]
+    },
+    {
+     "name": "Disable streak popups",
+     "description": "Removes the streak celebration popups.",
+     "preRelease": true,
+     "versions": [
+      "com.myfitnesspal.android@26.50.0"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Hides the tabs you choose from the bottom bar.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hidePlan",
+       "title": "Hide Plan",
+       "description": "Removes the Plan tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideProgress",
+       "title": "Hide Progress",
+       "description": "Removes the Progress tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCoach",
+       "title": "Hide Coach",
+       "description": "Removes the Coach tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.myfitnesspal.android@26.50.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Premium+",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.31.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "btraas/btraas-morphe-patches",
+   "url": "https://github.com/btraas/btraas-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-24",
+   "author": "btraas",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/btraas/btraas-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=btraas/btraas-morphe-patches",
+   "patches": [
+    {
+     "name": "Allow side-by-side install",
+     "description": "Renames permissions and providers that conflict with the original app, so the patched app can be installed next to it. Includes \"Clone app\", which changes the package name. Facebook sharing and sign-in will not work.",
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Classic dashboard",
+     "description": "Adds an option to show the dashboard from before April 2026, replacing the Today tab.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Classic diary",
+     "description": "Adds an option to show the diary in the classic layout from before April 2026: \"Goal - Food + Exercise = Remaining\" etc.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Custom app name",
+     "description": "Changes the app name shown on the home screen and in the app drawer.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name of the app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "MFP Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Custom weekly goal",
+     "description": "Adds options to enter a custom weekly goal, such as losing 1.25 lb per week, to the Weekly Goal pop-up and the Welcome back screen's Goal pace.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Customize Today tab",
+     "description": "Adds options to show, hide and reorder the sections of the Today tab.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Customize tab bar",
+     "description": "Adds options to show or hide tab bar items, and a Diary tab that opens the full diary.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Fix Goals screen crash",
+     "description": "Fixes a crash when opening Goals (Manage my goals) while today's goals are not yet saved on the phone, such as on a new account.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Uses GmsCore (microG) instead of Google Play services, so Google sign-in works in the patched app. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Goal weight date",
+     "description": "Adds an optional goal weight date row to the Goals screen, saved on the device.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Adds an option to hide ads.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Hide premium promotions",
+     "description": "Adds an option to hide premium pop-ups shown at launch and after registration, promo cards and nudges.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Hide recipe suggestions",
+     "description": "Adds an option to hide recipe suggestions, such as \"Need more protein?\".",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Prevent double logging",
+     "description": "Ignores a second tap on a quick log + button within 2 seconds, so an item isn't logged twice by accident.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Undo quick log",
+     "description": "After a quick log with a + button, shows Undo for a few seconds to remove the item again.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Weight change",
+     "description": "Shows the estimated weekly weight change for the selected time range above the weight chart, and the change since the previous entry on each weight entry: green toward the goal weight, red away from it.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    },
+    {
+     "name": "Weight chart",
+     "description": "Adds options for the number of labels and grid lines on the measurements screen's weight chart, and an optional goal weight date, drawn as a dashed goal line.",
+     "default": true,
+     "versions": [
+      "com.myfitnesspal.android@26.46.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "package": "com.gingerlabs.notability",
+ "name": "Notability",
+ "bundles": [
+  {
+   "repo": "yosarso/yosarso-patches",
+   "url": "https://codeberg.org/yosarso/yosarso-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "yosarso",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/yosarso/yosarso-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=yosarso/yosarso-patches",
+   "patches": [
+    {
+     "name": "Force Pro tier",
+     "description": "Report Pro tier and grant local feature access",
+     "default": true,
+     "versions": [
+      "com.gingerlabs.notability@1.14.10"
+     ]
+    },
+    {
+     "name": "Use local guest session",
+     "description": "Opens the local library offline without a Notability account.",
+     "default": true,
+     "versions": [
+      "com.gingerlabs.notability@1.14.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

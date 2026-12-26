@@ -1,0 +1,26 @@
+{
+ "package": "me.inakitajes.calisteniapp",
+ "name": "Calisteniapp",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Calisteniapp Pro",
+     "description": "Unlocks Calisteniapp Pro by redirecting the Pro flag of the Dart AOT snapshot (libapp.so) from the locked pool object to the unlocked one. arm64-v8a only; the stock snapshot words are verified before patching.",
+     "default": true,
+     "versions": [
+      "me.inakitajes.calisteniapp@26.11.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

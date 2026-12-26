@@ -1,0 +1,34 @@
+{
+ "package": "com.mind.quiz.brain.out",
+ "name": "Brain Out",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics, Firebase Sessions and Adjust from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.mind.quiz.brain.out@3.5.3"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner, native, interstitial, splash and rewarded ads. Actions that waited on an ad run immediately.",
+     "default": true,
+     "versions": [
+      "com.mind.quiz.brain.out@3.5.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

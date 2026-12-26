@@ -1,0 +1,25 @@
+{
+ "package": "app.wuplay.androidtv",
+ "name": "Wuplay Android TV",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Publish selected catalog channels",
+     "description": "Choose which default-profile Home catalogs to publish in Settings > Catalogs > TV channels. Publishes Android TV preview channels with artwork and Wuplay links; requires Android TV 8 or later.",
+     "versions": [
+      "app.wuplay.androidtv@0.9.4-beta"
+     ]
+    }
+   ]
+  }
+ ]
+}

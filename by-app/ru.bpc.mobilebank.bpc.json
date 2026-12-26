@@ -1,0 +1,45 @@
+{
+ "package": "ru.bpc.mobilebank.bpc",
+ "name": "BaridiMob",
+ "bundles": [
+  {
+   "repo": "RabehX/rabehx-patches",
+   "url": "https://github.com/RabehX/rabehx-patches",
+   "stars": 14,
+   "updated": "2026-11-23",
+   "author": "RabehX",
+   "description": "Free-time patches for apps",
+   "changelogUrl": "https://raw.githubusercontent.com/RabehX/rabehx-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RabehX/rabehx-patches",
+   "patches": [
+    {
+     "name": "Bypass certificate checks",
+     "description": "Bypasses certificate pinning so intercepted TLS connections are accepted.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "ru.bpc.mobilebank.bpc@1.29.1"
+     ]
+    },
+    {
+     "name": "Disable analytics and crash reporting",
+     "description": "Disables analytics and crash reporting while keeping push notifications.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "ru.bpc.mobilebank.bpc@1.29.1"
+     ]
+    },
+    {
+     "name": "Disable root detection",
+     "description": "Disables the rooted-device check so the app runs on rooted devices.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "ru.bpc.mobilebank.bpc@1.29.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

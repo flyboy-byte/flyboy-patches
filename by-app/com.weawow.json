@@ -1,0 +1,26 @@
+{
+ "package": "com.weawow",
+ "name": "Weawow",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock donation",
+     "description": "Forces h0() to return \"yes\" so donate dialog never shows and providers unlock.",
+     "default": true,
+     "versions": [
+      "com.weawow@7.1.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

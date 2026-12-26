@@ -1,0 +1,188 @@
+{
+ "package": "eu.darken.sdmse",
+ "name": "SD Maid 2/SE",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks SD Maid SE Pro features.",
+     "default": true,
+     "versions": [
+      "eu.darken.sdmse@2.0.3-rc0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Paresh-Maheshwari/paresh-patches",
+   "url": "https://gitlab.com/Paresh-Maheshwari/paresh-patches",
+   "stars": 76,
+   "updated": "2026-11-01",
+   "author": "Paresh-Maheshwari",
+   "description": "Morphe patches",
+   "changelogUrl": "https://gitlab.com/Paresh-Maheshwari/paresh-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=Paresh-Maheshwari/paresh-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks SD Maid SE Pro features — full history, scheduled operations, extra options, custom rules.",
+     "default": true,
+     "versions": [
+      "eu.darken.sdmse@1.7.3-rc0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kveld9/kveld-extra-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-extra-morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "kveld9",
+   "description": "Android patches for extra apps",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-extra-morphe-patches/raw/branch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-extra-morphe-patches",
+   "patches": [
+    {
+     "name": "Strip Optional Permissions",
+     "description": "Removes optional SD Maid SE permissions you select, disabling the matching feature when stripped.",
+     "options": [
+      {
+       "key": "stripNotifications",
+       "title": "Notifications",
+       "description": "WARNING: Removes the notification permission; scheduled-cleaning results and low-storage warnings stop being displayed.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripUsageStats",
+       "title": "Usage statistics",
+       "description": "WARNING: Removes the usage-access declaration; app usage filters and usage-based analysis stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripSecureSettings",
+       "title": "Secure settings writes",
+       "description": "WARNING: Removes the secure-settings permission; automation actions that change system settings through Shizuku or ADB stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripShizuku",
+       "title": "Shizuku access",
+       "description": "WARNING: Removes the Shizuku permission; privileged operations that run through Shizuku stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripPorter",
+       "title": "Porter integration",
+       "description": "WARNING: Removes the Porter permission; the Porter-based setup integration stops working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripDeletePackages",
+       "title": "App removal",
+       "description": "WARNING: Removes the package-deletion request permission; uninstalling apps from App Control stops working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "eu.darken.sdmse@2.3.0-rc0"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks SD Maid SE Pro features.",
+     "default": true,
+     "versions": [
+      "eu.darken.sdmse@2.3.0-rc0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "gggg-unit/sdmaid-se-morphe-patch",
+   "url": "https://github.com/gggg-unit/sdmaid-se-morphe-patch",
+   "stars": 4,
+   "updated": "2026-10-21",
+   "author": "gggg-unit",
+   "description": "Version-independent Morphe patch for SD Maid SE FOSS",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=gggg-unit/sdmaid-se-morphe-patch",
+   "patches": [
+    {
+     "name": "Unlock Pro (FOSS)",
+     "description": "Unlocks SD Maid SE Pro features in the official GitHub FOSS APK.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "10kx/lustx-patches",
+   "url": "https://codeberg.org/10kx/lustx-patches",
+   "stars": 2,
+   "updated": "2026-12-26",
+   "author": "10kx",
+   "description": "mirror for github since my account [sqzass] got banned lol",
+   "changelogUrl": "https://codeberg.org/10kx/lustx-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=10kx/lustx-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Pro.",
+     "default": true,
+     "versions": [
+      "eu.darken.sdmse@2.2.3-rc0",
+      "eu.darken.sdmse@2.3.0-rc0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "emberglazee/bourbon-patches",
+   "url": "https://github.com/emberglazee/bourbon-patches",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "emberglazee",
+   "description": "Community Morphe patch bundle: NetMonster premium unlock + license bypass; I Love Crosswords ad removal, free ad rewards and free coin/token packs; SD Maid SE Pro unlock (FOSS + Play); Wplace install-source spoof (skips the startup Play Store check). GPLv3.",
+   "changelogUrl": "https://raw.githubusercontent.com/emberglazee/bourbon-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=emberglazee/bourbon-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro (SD Maid SE)",
+     "description": "Unlocks SD Maid SE Pro in both the GitHub FOSS and Google Play builds.",
+     "default": true,
+     "versions": [
+      "eu.darken.sdmse@2.3.0-rc0"
+     ]
+    }
+   ]
+  }
+ ]
+}

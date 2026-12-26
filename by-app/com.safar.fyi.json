@@ -1,0 +1,34 @@
+{
+ "package": "com.safar.fyi",
+ "name": "Safar",
+ "bundles": [
+  {
+   "repo": "totsiaw/proxma-patches",
+   "url": "https://github.com/totsiaw/proxma-patches",
+   "stars": 32,
+   "updated": "2026-12-24",
+   "author": "totsiaw",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/totsiaw/proxma-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=totsiaw/proxma-patches",
+   "patches": [
+    {
+     "name": "Bypass license verification",
+     "description": "Bypasses Google Play's PairIP license check so a re-signed Safar build runs instead of being blocked by the \"Get this app from Play\" paywall or a \"Something went wrong\" dialog.",
+     "default": true,
+     "versions": [
+      "com.safar.fyi@3.0.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes Safar's AdMob banner, interstitial and app-open ads by stubbing the react-native-google-mobile-ads load funnels (no ad is requested, so none renders). User-initiated rewarded ads are left working.",
+     "default": true,
+     "versions": [
+      "com.safar.fyi@3.0.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

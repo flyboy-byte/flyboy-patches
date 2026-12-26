@@ -1,0 +1,26 @@
+{
+ "package": "com.medisafe.android.client",
+ "name": "Medisafe",
+ "bundles": [
+  {
+   "repo": "kondratjev/morphe-patches",
+   "url": "https://github.com/kondratjev/morphe-patches",
+   "stars": 49,
+   "updated": "2026-12-19",
+   "author": "kondratjev",
+   "description": "Morphe Manager patches for Android apps — premium unlock, remove ads, disable tracking & PairIP bypass (Lyfta, Lifesum, Yazio, FatSecret, Pillo, Parcels, Ornament)",
+   "changelogUrl": "https://raw.githubusercontent.com/kondratjev/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kondratjev/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all premium features.",
+     "default": true,
+     "versions": [
+      "com.medisafe.android.client@9.53.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "package": "com.blackpanther.ninjaarashi2",
+ "name": "Ninja Arashi 2",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 85,
+   "updated": "2026-12-26",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Free Ad Rewards",
+     "description": "Every \"watch an ad\" button pays out immediately without playing an ad: the main-menu gift grants 100 diamonds and the in-level revive button revives you. Works offline. The gift can be claimed repeatedly — the cooldown and availability checks are removed.",
+     "default": true,
+     "versions": [
+      "com.blackpanther.ninjaarashi2@2.0"
+     ]
+    },
+    {
+     "name": "Free In-App Purchases",
+     "description": "Every shop and artifact button grants its item directly instead of opening Google Play billing: Remove Ads, the four diamond packs (1 / 2 / 5 / 10) and the eight artifact-grid items. No payment sheet appears, the grant runs the game's own success handler, and the purchase is saved normally.",
+     "versions": [
+      "com.blackpanther.ninjaarashi2@2.0"
+     ]
+    },
+    {
+     "name": "Remove Ads",
+     "description": "Removes every ad from the game: banners, interstitials, the app-open ad and the rewarded-video prompts are all suppressed in native code, so the ad SDK is never asked to display anything. Works offline and needs no purchase.",
+     "default": true,
+     "versions": [
+      "com.blackpanther.ninjaarashi2@2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

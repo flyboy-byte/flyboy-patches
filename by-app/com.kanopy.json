@@ -1,0 +1,58 @@
+{
+ "package": "com.kanopy",
+ "name": "Kanopy",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 40,
+   "updated": "2026-12-26",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Block analytics & tracking",
+     "description": "Stops Firebase Analytics, Mux Data, Sentry, and Mapbox telemetry.",
+     "category": "Privacy",
+     "versions": [
+      "com.kanopy@6.32.0",
+      "com.kanopy@6.33.0"
+     ]
+    },
+    {
+     "name": "Hide prompts and pop-ups",
+     "description": "Hides the prompts and pop-ups you choose in the patch options.",
+     "default": true,
+     "category": "Interface",
+     "options": [
+      {
+       "key": "rating",
+       "title": "Rating prompt",
+       "description": "Stops the app's rating dialog and the Google Play rating prompt.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.kanopy@6.32.0",
+      "com.kanopy@6.33.0"
+     ]
+    },
+    {
+     "name": "Hide survey",
+     "description": "Removes \"Take Our Survey\" from the More tab.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.kanopy@6.32.0",
+      "com.kanopy@6.33.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

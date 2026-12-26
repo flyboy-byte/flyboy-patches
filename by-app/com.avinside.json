@@ -1,0 +1,153 @@
+{
+ "package": "com.avinside",
+ "name": "365 Pay",
+ "bundles": [
+  {
+   "repo": "ihatenodejs/aidans-patches",
+   "url": "https://github.com/ihatenodejs/aidans-patches",
+   "stars": 16,
+   "updated": "2026-11-25",
+   "author": "ihatenodejs",
+   "description": "My Morphe patches and APK decompilation suite",
+   "changelogUrl": "https://raw.githubusercontent.com/ihatenodejs/aidans-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ihatenodejs/aidans-patches",
+   "patches": [
+    {
+     "name": "Display Cutout Adaptation",
+     "description": "Dynamically adjusts header height and top padding on devices with camera cutouts or tall status bars so location selectors and action icons clear the camera hole.",
+     "default": true,
+     "category": "General",
+     "versions": [
+      "com.avinside@10.2605.0",
+      "com.avinside@10.2606.1"
+     ]
+    },
+    {
+     "name": "Remove Ads",
+     "description": "Removes in-app promotional message campaigns and popups (OneSignal In-App Messages), neutralizes in-app review and rating prompts, and zeroes Google Play and Huawei Advertising IDs.",
+     "default": true,
+     "category": "Ads",
+     "options": [
+      {
+       "key": "removeInAppMessages",
+       "title": "Remove In-App Messages",
+       "description": "Suppresses OneSignal promotional campaigns and marketing message displays.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeReviewPrompts",
+       "title": "Remove Review Prompts",
+       "description": "Neutralizes Google Play in-app review and rating prompts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "zeroAdvertisingId",
+       "title": "Zero Advertising ID",
+       "description": "Spoofs Google Play and Huawei Advertising ID (AAID) with zeroes and forces limit ad tracking enabled.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.avinside@10.2605.0",
+      "com.avinside@10.2606.1"
+     ]
+    },
+    {
+     "name": "Remove Tracking",
+     "description": "Neutralizes diagnostic telemetry, event logging, and user tracking (Firebase Analytics, Crashlytics, Instana APM, Branch Metrics, and OneSignal session and outcome tracking).",
+     "default": true,
+     "category": "Privacy",
+     "options": [
+      {
+       "key": "disableFirebaseAnalytics",
+       "title": "Disable Firebase Analytics",
+       "description": "Blocks React Native Firebase Analytics and Google Play AppMeasurement event tracking.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableCrashlytics",
+       "title": "Disable Firebase Crashlytics",
+       "description": "Neutralizes Firebase Crashlytics crash reporting and diagnostic logging.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableInstana",
+       "title": "Disable Instana APM",
+       "description": "Neutralizes Instana End-User Monitoring (EUM) and background telemetry workers.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableBranch",
+       "title": "Disable Branch Metrics",
+       "description": "Neutralizes Branch Metrics attribution and event tracking.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "disableOneSignalTracking",
+       "title": "Disable OneSignal Telemetry",
+       "description": "Blocks OneSignal custom events, session outcomes, tags, and location tracking.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.avinside@10.2605.0",
+      "com.avinside@10.2606.1"
+     ]
+    },
+    {
+     "name": "Unlock Developer Tools",
+     "description": "Exposes the internal developer and diagnostics screen (Environment Settings) with a single Welcome Screen logo tap, and allows booting directly with Debug Messages or Demo Mode enabled.",
+     "category": "Developer",
+     "options": [
+      {
+       "key": "startWithDebugMessages",
+       "title": "Start with Debug Messages",
+       "description": "Initializes application state with Debug Messages enabled upon startup.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "startInDemoMode",
+       "title": "Start in Demo Mode",
+       "description": "Initializes application state with Demo Mode enabled upon startup.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.avinside@10.2605.0",
+      "com.avinside@10.2606.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

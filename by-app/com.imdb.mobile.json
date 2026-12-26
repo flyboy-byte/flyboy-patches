@@ -1,0 +1,174 @@
+{
+ "package": "com.imdb.mobile",
+ "name": "IMDb",
+ "bundles": [
+  {
+   "repo": "jkennethcarino/adobo",
+   "url": "https://github.com/jkennethcarino/adobo",
+   "stars": 324,
+   "updated": "2026-12-25",
+   "author": "jkennethcarino",
+   "description": "Patches for Morphe to disable ads, trackers and analytics, remove Reddit ads everywhere, always open Gboard in incognito mode, and much more! ",
+   "changelogUrl": "https://raw.githubusercontent.com/jkennethcarino/adobo/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jkennethcarino/adobo",
+   "patches": [
+    {
+     "name": "Remove IMDb's ads, trackers, and analytics",
+     "description": "Removes ads, trackers, and analytics in the IMDb app.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Disable Improve your suggestions dialog",
+     "description": "Prevents the \"Improve your suggestions\" rating dialog from being shown.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Disable app rating dialog",
+     "description": "Prevents the \"Like the IMDb app?\" rating dialog from being shown.",
+     "default": true,
+     "preRelease": true,
+     "versions": []
+    },
+    {
+     "name": "Disable forced update dialog",
+     "description": "Disables the forced update dialog on an outdated app version.",
+     "preRelease": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Stops the third-party trackers: comScore audience measurement, Branch attribution, the AWS Pinpoint analytics and endpoint SDK, the Amazon clickstream and the Play install-referrer lookup. Push notifications still come through Braze. Browsing, search and your watchlist aren't touched.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.imdb.mobile@9.3.7.109370600",
+      "com.imdb.mobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Braze",
+     "description": "Stops the Braze (Appboy) marketing SDK from starting. This also turns off Braze push notifications (with Block tracking on, IMDb then sends no push notifications at all), content cards and in-app messages, so it is off by default; turn it on only if you don't want Braze at all.",
+     "category": "Privacy",
+     "versions": [
+      "com.imdb.mobile@9.3.7.109370600",
+      "com.imdb.mobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes signing in with Google (and push notifications) work through MicroG-RE instead of Google Play services. A patched app can't use Play services, because it is no longer signed by IMDb. Needs MicroG-RE (app.revanced.android.gms) installed, with your Google account added to it; without it the app says once that MicroG-RE is missing.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.imdb.mobile@9.3.7.109370600",
+      "com.imdb.mobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides IMDb's own \"Sponsored\" banners (on the home screen, title pages, search and the video feed) and the video ads before trailers, and doesn't start the ad networks (Amazon Publisher Services and Google Ad Manager). IMDb is free with no paid ad-removal tier, so nothing you pay for is unlocked.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.imdb.mobile@9.3.7.109370600",
+      "com.imdb.mobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide rating prompt",
+     "description": "Hides the \"Like the IMDb app?\" dialog that asks you to rate the app on Google Play.",
+     "default": true,
+     "category": "App",
+     "versions": [
+      "com.imdb.mobile@9.3.7.109370600",
+      "com.imdb.mobile@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve advertising and tracking: the advertising ID, Android's ad services (ad ID, attribution and topics), the Play install referrer, the phone-state read and Amazon's metrics collection. With the ad and tracking patches on, nothing in the app uses them.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.imdb.mobile@9.3.7.109370600",
+      "com.imdb.mobile@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-26",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Stops the third-party trackers: comScore audience measurement, Branch attribution, the AWS Pinpoint analytics and endpoint SDK, the Amazon clickstream and the Play install-referrer lookup. Push notifications still come through Braze. Browsing, search and your watchlist aren't touched.",
+     "default": true,
+     "versions": [
+      "com.imdb.mobile@9.3.8.109380300"
+     ]
+    },
+    {
+     "name": "Disable Braze",
+     "description": "Stops the Braze (Appboy) marketing SDK from starting. This also turns off Braze push notifications (with Block tracking on, IMDb then sends no push notifications at all), content cards and in-app messages, so it is off by default; turn it on only if you don't want Braze at all.",
+     "versions": [
+      "com.imdb.mobile@9.3.8.109380300"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes signing in with Google (and push notifications) work through Morphe MicroG instead of Google Play services. A patched app can't use Play services, because it is no longer signed by IMDb. Needs Morphe MicroG 8.0 or newer (app.morphe.android.gms) installed, with your Google account added to it; without it the app says once that Morphe MicroG is missing.",
+     "default": true,
+     "versions": [
+      "com.imdb.mobile@9.3.8.109380300"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides IMDb's own \"Sponsored\" banners (on the home screen, title pages, search and the video feed) and the video ads before trailers, and doesn't start the ad networks (Amazon Publisher Services and Google Ad Manager). IMDb is free with no paid ad-removal tier, so nothing you pay for is unlocked.",
+     "default": true,
+     "versions": [
+      "com.imdb.mobile@9.3.8.109380300"
+     ]
+    },
+    {
+     "name": "Hide rating prompt",
+     "description": "Hides the \"Like the IMDb app?\" dialog that asks you to rate the app on Google Play.",
+     "default": true,
+     "versions": [
+      "com.imdb.mobile@9.3.8.109380300"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve advertising and tracking: the advertising ID, Android's ad services (ad ID, attribution and topics), the Play install referrer, the phone-state read and Amazon's metrics collection. With the ad and tracking patches on, nothing in the app uses them.",
+     "default": true,
+     "versions": [
+      "com.imdb.mobile@9.3.8.109380300"
+     ]
+    }
+   ]
+  }
+ ]
+}

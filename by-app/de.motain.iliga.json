@@ -1,0 +1,373 @@
+{
+ "package": "de.motain.iliga",
+ "name": "OneFootball",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Clean shared links",
+     "description": "Removes tracking from shared links.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.155.0"
+     ]
+    },
+    {
+     "name": "Default match tab",
+     "description": "Opens match pages on the tab you choose.",
+     "options": [
+      {
+       "key": "matchTab",
+       "title": "Match tab",
+       "description": "The tab match pages open on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "LINE_UP",
+       "values": {
+        "Ticker": "TICKER",
+        "Line-up": "LINE_UP",
+        "Stats": "LIVE_STATISTICS",
+        "Table": "TABLE",
+        "Head-to-head": "H2H"
+       }
+      }
+     ],
+     "versions": [
+      "de.motain.iliga@15.155.0"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.155.0"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Disables the rating prompt.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.155.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, attribution and crash reporting.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.155.0"
+     ]
+    },
+    {
+     "name": "Exact times",
+     "description": "Shows real dates and times instead of times like \"5m ago\".",
+     "versions": [
+      "de.motain.iliga@15.155.0"
+     ]
+    },
+    {
+     "name": "Hide betting content",
+     "description": "Hides the betting cards.",
+     "versions": [
+      "de.motain.iliga@15.155.0"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Hides the tabs you choose from the bottom bar.",
+     "options": [
+      {
+       "key": "hideGamesHub",
+       "title": "Hide Games hub",
+       "description": "Removes the Games hub tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideTv",
+       "title": "Hide TV",
+       "description": "Removes the TV tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideFlicks",
+       "title": "Hide Flicks",
+       "description": "Removes the Flicks tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideMarketplace",
+       "title": "Hide Marketplace",
+       "description": "Removes the Marketplace tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "de.motain.iliga@15.155.0"
+     ]
+    },
+    {
+     "name": "Default team and competition tabs",
+     "description": "Opens team and competition pages on the tab you choose.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "teamTab",
+       "title": "Team tab",
+       "description": "The tab team pages open on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "MATCHES",
+       "values": {
+        "App default": "STOCK",
+        "Matches": "MATCHES",
+        "Season": "SEASON",
+        "Stats": "STATS",
+        "Squad": "SQUAD",
+        "Transfers": "TRANSFERS"
+       }
+      },
+      {
+       "key": "competitionTab",
+       "title": "Competition tab",
+       "description": "The tab competition pages open on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "TABLE",
+       "values": {
+        "App default": "STOCK",
+        "Matchday": "MATCHDAY",
+        "Table": "TABLE",
+        "Knockout": "KNOCKOUT",
+        "Stats": "STATS",
+        "Teams": "TEAMS",
+        "News": "NEWS"
+       }
+      }
+     ],
+     "versions": [
+      "de.motain.iliga@15.156.1"
+     ]
+    },
+    {
+     "name": "Hide team and competition tabs",
+     "description": "Hides the tabs you choose on team and competition pages.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideTeamMatches",
+       "title": "Hide Matches (team)",
+       "description": "Removes the Matches tab from team pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTeamSeason",
+       "title": "Hide Season (team)",
+       "description": "Removes the Season tab from team pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTeamStats",
+       "title": "Hide Stats (team)",
+       "description": "Removes the Stats tab from team pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTeamOfficial",
+       "title": "Hide Official (team)",
+       "description": "Removes the Official tab from team pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideTeamSquad",
+       "title": "Hide Squad (team)",
+       "description": "Removes the Squad tab from team pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTeamTransfers",
+       "title": "Hide Transfers (team)",
+       "description": "Removes the Transfers tab from team pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTeamShop",
+       "title": "Hide Shop (team)",
+       "description": "Removes the Shop tab from team pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideCompetitionTable",
+       "title": "Hide Table (competition)",
+       "description": "Removes the Table tab from competition pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCompetitionOfficial",
+       "title": "Hide Official (competition)",
+       "description": "Removes the Official tab from competition pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideCompetitionKnockout",
+       "title": "Hide Knockout (competition)",
+       "description": "Removes the Knockout tab from competition pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCompetitionTransfers",
+       "title": "Hide Transfers (competition)",
+       "description": "Removes the Transfers tab from competition pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCompetitionNews",
+       "title": "Hide News (competition)",
+       "description": "Removes the News tab from competition pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCompetitionStats",
+       "title": "Hide Stats (competition)",
+       "description": "Removes the Stats tab from competition pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCompetitionTeams",
+       "title": "Hide Teams (competition)",
+       "description": "Removes the Teams tab from competition pages.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "de.motain.iliga@15.156.1"
+     ]
+    },
+    {
+     "name": "Start tab",
+     "description": "Opens the app on the tab you choose.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "startTab",
+       "title": "Start tab",
+       "description": "The tab the app opens on. Keep TV visible in Hide main tabs, or the app can open on Home instead.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "MATCHES",
+       "values": {
+        "Matches": "MATCHES",
+        "TV": "TV"
+       }
+      }
+     ],
+     "versions": [
+      "de.motain.iliga@15.156.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "TorbenStriegel/morphe-patches-custom",
+   "url": "https://github.com/TorbenStriegel/morphe-patches-custom",
+   "stars": 9,
+   "updated": "2026-11-22",
+   "author": "TorbenStriegel",
+   "description": "Custom Morphe patches (Weather&Radar, Skat). Built from the official Morphe patches template.",
+   "changelogUrl": "https://raw.githubusercontent.com/TorbenStriegel/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TorbenStriegel/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Disables banner, interstitial, native, app-open and rewarded ads.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.145.0",
+      "de.motain.iliga@15.148.0"
+     ]
+    },
+    {
+     "name": "Hide match FanShop promotions",
+     "description": "Hides the FanShop product carousel on the match overview.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.145.0",
+      "de.motain.iliga@15.148.0"
+     ]
+    },
+    {
+     "name": "Hide match betting odds",
+     "description": "Disables bookmaker betting cards and odds on the match overview while retaining match predictions.",
+     "default": true,
+     "versions": [
+      "de.motain.iliga@15.145.0",
+      "de.motain.iliga@15.148.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

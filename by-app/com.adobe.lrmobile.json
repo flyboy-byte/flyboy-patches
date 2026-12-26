@@ -1,0 +1,115 @@
+{
+ "package": "com.adobe.lrmobile",
+ "name": "Lightroom Mobile",
+ "bundles": [
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 91,
+   "updated": "2026-12-24",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Bypass Play installer / integrity check",
+     "description": "Skips client checks that force a Play Store reinstall after sideload (getInstallerPackageName / integrity / redirect-to-playstore). Soft-success on 12.0.x.",
+     "default": true,
+     "versions": [
+      "com.adobe.lrmobile@12.0.11",
+      "com.adobe.lrmobile@12.0.02",
+      "com.adobe.lrmobile@12.0.0 (experimental)",
+      "com.adobe.lrmobile@9.1.1 (experimental)"
+     ]
+    },
+    {
+     "name": "Bypass force update (Lightroom)",
+     "description": "Skips client force-update / outdated checks that block export. Soft-success.",
+     "default": true,
+     "versions": [
+      "com.adobe.lrmobile@12.0.11",
+      "com.adobe.lrmobile@12.0.02",
+      "com.adobe.lrmobile@12.0.0 (experimental)",
+      "com.adobe.lrmobile@9.1.1 (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Lightroom Premium",
+     "description": "Forces local premium / paid entitlement checks so exports and paid tools unlock offline. Cloud AI quotas may still apply. Soft-success.",
+     "default": true,
+     "versions": [
+      "com.adobe.lrmobile@12.0.11",
+      "com.adobe.lrmobile@12.0.02",
+      "com.adobe.lrmobile@12.0.0 (experimental)",
+      "com.adobe.lrmobile@9.1.1 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Hide Premium promotions",
+     "description": "12.0.11 ONLY (APKMirror/Play build). patches for those.\n\nHides upsell banners and 'go premium' buttons so the app shows only your tools.",
+     "default": true,
+     "versions": [
+      "com.adobe.lrmobile@12.0.11"
+     ]
+    },
+    {
+     "name": "Hide Premium promotions (Samsung Store 12.1.02)",
+     "description": "Samsung Galaxy Store build ONLY (12.1.02). Hides upsell banners and 'go premium' buttons so the app shows only your tools.",
+     "default": true,
+     "versions": [
+      "com.adobe.lrmobile@12.1.02"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "12.0.11 ONLY (APKMirror/Play build).\nUnlocks premium features so paid tools and filters are available for free.\n\nNOTE: \"Recommended Presets\" tab shows \"Service unavailable\" & \"Generative edits (Remove tool)\" crash on save because Adobe's server detects the modified app.",
+     "default": true,
+     "versions": [
+      "com.adobe.lrmobile@12.0.11"
+     ]
+    },
+    {
+     "name": "Unlock premium (Samsung Store 12.1.02)",
+     "description": "Samsung Galaxy Store build ONLY (12.1.02, Adobe-signed, no PairIP). Unlocks premium features so paid tools and filters are available for free.",
+     "default": true,
+     "versions": [
+      "com.adobe.lrmobile@12.1.02"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock premium features",
+     "description": "Enables app features locked behind the subscription paywall. Requirements: arm64-v8a, strict apk version",
+     "default": true,
+     "versions": [
+      "com.adobe.lrmobile@11.5.31"
+     ]
+    }
+   ]
+  }
+ ]
+}

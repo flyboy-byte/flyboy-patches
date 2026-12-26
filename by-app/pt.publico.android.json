@@ -1,0 +1,36 @@
+{
+ "package": "pt.publico.android",
+ "name": "Público",
+ "bundles": [
+  {
+   "repo": "70ny0/morphe-patches",
+   "url": "https://github.com/70ny0/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-24",
+   "author": "70ny0",
+   "description": "Mods for various Android apps",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=70ny0/morphe-patches",
+   "patches": [
+    {
+     "name": "Local profile",
+     "description": "Runs the app with a local profile on the device and an anonymous API session, opens full article text and print-edition covers, restores the back button and keeps the app and its WebView free of ad and tracker requests.",
+     "default": true,
+     "versions": [
+      "pt.publico.android@3.5.0",
+      "pt.publico.android@3.5.2"
+     ]
+    },
+    {
+     "name": "Remove Firebase and analytics",
+     "description": "Neutralises Firebase Analytics, Crashlytics, Messaging, In-App Messaging, Sessions and DataTransport, so no analytics, crash reports or push tokens are collected or sent.",
+     "default": true,
+     "versions": [
+      "pt.publico.android@3.5.0",
+      "pt.publico.android@3.5.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

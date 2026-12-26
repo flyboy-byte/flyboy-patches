@@ -1,0 +1,569 @@
+{
+ "package": "org.mozilla.firefox",
+ "name": "Firefox",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "DNS filter",
+     "description": "Forces a family-safe DNS filter and locks the browser's Secure DNS setting.",
+     "options": [
+      {
+       "key": "dohUrl",
+       "title": "DNS-over-HTTPS resolver",
+       "description": "The https address of the DNS-over-HTTPS resolver the browser must use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "https://doh.cleanbrowsing.org/doh/family-filter/",
+       "values": {
+        "CleanBrowsing Family": "https://doh.cleanbrowsing.org/doh/family-filter/",
+        "CleanBrowsing Adult": "https://doh.cleanbrowsing.org/doh/adult-filter/",
+        "Cloudflare for Families": "https://family.cloudflare-dns.com/dns-query",
+        "AdGuard Family": "https://family.adguard-dns.com/dns-query"
+       }
+      },
+      {
+       "key": "customDohUrl",
+       "title": "Custom DNS-over-HTTPS resolver",
+       "description": "Optional. Your own https address, for example a NextDNS address (https://dns.nextdns.io/<id>). When filled in it replaces the resolver chosen above; leave it empty to use that one.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "dohMode",
+       "title": "Mode",
+       "description": "Strict never uses the normal DNS, so nothing loads while the resolver is unreachable. Fallback is easier to get around.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "strict",
+       "values": {
+        "Strict (no browsing when the resolver is down)": "strict",
+        "Fallback (use the normal DNS when the resolver is down)": "fallback"
+       }
+      }
+     ],
+     "versions": [
+      "org.mozilla.firefox@162.0.1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables telemetry and crash report uploads.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.1"
+     ]
+    },
+    {
+     "name": "Enable about:config",
+     "description": "Enables about:config.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.1"
+     ]
+    },
+    {
+     "name": "Hide promotional prompts",
+     "description": "Hides default browser, rating and promo prompts.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.1"
+     ]
+    },
+    {
+     "name": "Hide sponsored content",
+     "description": "Hides sponsored shortcuts, stories and suggestions.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.1"
+     ]
+    },
+    {
+     "name": "Keep background tabs loaded",
+     "description": "Experimental: keeps background tabs loaded so they reload less often. Uses more memory.",
+     "versions": [
+      "org.mozilla.firefox@162.0.1"
+     ]
+    },
+    {
+     "name": "Unlock secret settings",
+     "description": "Unlocks the hidden debug settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.1"
+     ]
+    },
+    {
+     "name": "Enable OLED theme",
+     "description": "Adds the app's own pure black theme, Darkest, to Settings > Customize.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.2"
+     ]
+    },
+    {
+     "name": "Hide built-in VPN",
+     "description": "Hides the built-in VPN and its promo while the VPN is off.",
+     "preRelease": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.2"
+     ]
+    },
+    {
+     "name": "Scroll with volume keys",
+     "description": "Scrolls the page with the volume keys while no sound is playing.",
+     "preRelease": true,
+     "versions": [
+      "com.brave.browser@1.101.68",
+      "com.lemurbrowser.exts@2.7.6.049",
+      "org.mozilla.firefox@162.0.2"
+     ]
+    },
+    {
+     "name": "Strip tracking parameters",
+     "description": "Removes tracking parameters from links you copy or share.",
+     "preRelease": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.2",
+      "org.mozilla.focus@162.0.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 40,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Block Firefox telemetry",
+     "description": "IronFox-style hardening: Glean, Nimbus, Sentry and Adjust never start; Mozilla-side suggestion, sponsored and study traffic is cut while browsing; and the telemetry toggles read OFF. Browsing, Sync and add-ons keep working; local-only suggestions stay untouched.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@158.0.2",
+      "org.mozilla.firefox@160.0"
+     ]
+    },
+    {
+     "name": "DNS filter",
+     "description": "Routes every lookup through a family-safe DNS-over-HTTPS resolver and pins the Secure DNS setting.",
+     "options": [
+      {
+       "key": "firefoxDohUrl",
+       "title": "DNS-over-HTTPS resolver",
+       "description": "The https address of the DNS-over-HTTPS resolver the browser must use.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "https://doh.cleanbrowsing.org/doh/family-filter/",
+       "values": {
+        "CleanBrowsing Family": "https://doh.cleanbrowsing.org/doh/family-filter/",
+        "CleanBrowsing Adult": "https://doh.cleanbrowsing.org/doh/adult-filter/",
+        "Cloudflare for Families": "https://family.cloudflare-dns.com/dns-query",
+        "AdGuard Family": "https://family.adguard-dns.com/dns-query"
+       }
+      },
+      {
+       "key": "firefoxCustomDohUrl",
+       "title": "Custom DNS-over-HTTPS resolver",
+       "description": "Optional. Your own https address, for example a NextDNS address (https://dns.nextdns.io/<id>). When filled in it replaces the resolver chosen above; leave it empty to use that one.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "firefoxDohMode",
+       "title": "Mode",
+       "description": "Strict never uses the normal DNS, so nothing loads while the resolver is unreachable. Fallback is easier to get around.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "strict",
+       "values": {
+        "Strict (no browsing when the resolver is down)": "strict",
+        "Fallback (use the normal DNS when the resolver is down)": "fallback"
+       }
+      }
+     ],
+     "versions": [
+      "org.mozilla.firefox@158.0.2",
+      "org.mozilla.firefox@160.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Stops Glean telemetry, usage pings, Adjust attribution, crash uploads and experiment downloads before anything leaves the device.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@158.0.2",
+      "org.mozilla.firefox@160.0"
+     ]
+    },
+    {
+     "name": "Enable about:config",
+     "description": "Unblocks the about:config configuration page in release builds.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@158.0.2",
+      "org.mozilla.firefox@160.0"
+     ]
+    },
+    {
+     "name": "Hide promotional prompts",
+     "description": "Removes the default-browser, rating and in-app promotion prompts.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@158.0.2",
+      "org.mozilla.firefox@160.0"
+     ]
+    },
+    {
+     "name": "Hide sponsored content",
+     "description": "Removes sponsored shortcuts, stories and sponsored address-bar suggestions.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@158.0.2",
+      "org.mozilla.firefox@160.0"
+     ]
+    },
+    {
+     "name": "Improve startup performance",
+     "description": "Removes two cold-start chores that only feed metrics and experiments: the startup-metrics coroutine and the forced Nimbus fetch after first paint. Launch does less work; browser features are unchanged.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@158.0.2",
+      "org.mozilla.firefox@160.0"
+     ]
+    },
+    {
+     "name": "Keep background tabs loaded",
+     "description": "Experimental: holds background tab processes at background priority so they reload less often, at the cost of extra memory.",
+     "versions": [
+      "org.mozilla.firefox@158.0.2",
+      "org.mozilla.firefox@160.0"
+     ]
+    },
+    {
+     "name": "Unlock secret settings",
+     "description": "Reveals the hidden debug menu and the developer screens it gates.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@158.0.2",
+      "org.mozilla.firefox@160.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "d0nj/morphe-patches",
+   "url": "https://github.com/d0nj/morphe-patches",
+   "stars": 20,
+   "updated": "2026-12-15",
+   "author": "d0nj",
+   "description": "my personal morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/d0nj/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=d0nj/morphe-patches",
+   "patches": [
+    {
+     "name": "Firefox Nightly app name",
+     "description": "Renames the app to Firefox Nightly, or to a name of your own.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown under the icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Firefox Nightly",
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Firefox Nightly icon",
+     "description": "Swaps the launcher icon for the Nightly one.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Firefox Nightly in-app logo",
+     "description": "Swaps the logo and wordmark shown inside the app.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "ByXuXy88/xuxy-browser-patches",
+   "url": "https://github.com/ByXuXy88/xuxy-browser-patches",
+   "stars": 2,
+   "updated": "2026-12-09",
+   "author": "ByXuXy88",
+   "description": "Independent Android browser patches compatible with Morphe. Choose and combine patches individually.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=ByXuXy88/xuxy-browser-patches",
+   "patches": [
+    {
+     "name": "Always show Quit",
+     "description": "Adds an exit panel with persistent choices, Cancel, Quit without deleting and Delete and quit. No browsing data is deleted before confirmation.",
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    },
+    {
+     "name": "Custom app name",
+     "description": "Changes the label on your device. Does not change the app package or release channel.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown under the icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Firefox",
+       "values": null
+      }
+     ],
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables telemetry and crash report uploads.",
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    },
+    {
+     "name": "Enable about:config",
+     "description": "Enables about:config.",
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    },
+    {
+     "name": "Enable native OLED theme",
+     "description": "Shows Firefox’s built-in darkest OLED theme in Customize. Makes the normal homepage backdrop and optional panels black when selected, preserving wallpapers and other themes.",
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    },
+    {
+     "name": "Hide built-in Firefox VPN",
+     "description": "Hides Firefox VPN from the menu, menu customization and Settings. Turn off Firefox VPN before applying. Does not change Android VPN.",
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    },
+    {
+     "name": "Hide promotional prompts",
+     "description": "Hides default browser, rating and promo prompts.",
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    },
+    {
+     "name": "Hide sponsored content",
+     "description": "Hides sponsored shortcuts, stories and suggestions.",
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    },
+    {
+     "name": "Opera-style bottom navigation",
+     "description": "Adds a native toolbar editor with direct links to Downloads, History, Bookmarks and optional Quit. Menu stays fixed.",
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    },
+    {
+     "name": "Organize home shortcuts",
+     "description": "Adds folders with native folder icons and persistent ordering to Firefox's native home shortcuts. Long press a pinned shortcut and choose Edit to organize it. Original shortcuts and bookmarks are not rewritten.",
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    },
+    {
+     "name": "Top address bar with bottom controls",
+     "description": "Places the address and search bar at the top using Firefox's native expanded layout; the customizable navigation controls stay at the bottom.",
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    },
+    {
+     "name": "Unlock secret settings",
+     "description": "Unlocks the hidden debug settings.",
+     "versions": [
+      "org.mozilla.firefox@161.0.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dusk-beep/morphe-patch",
+   "url": "https://github.com/dusk-beep/morphe-patch",
+   "stars": 2,
+   "updated": "2026-12-20",
+   "author": "dusk-beep",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/dusk-beep/morphe-patch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dusk-beep/morphe-patch",
+   "patches": [
+    {
+     "name": "DNS filter",
+     "description": "Forces a custom DNS-over-HTTPS resolver in strict mode.",
+     "options": [
+      {
+       "key": "customDohUrl",
+       "title": "Custom DNS-over-HTTPS resolver",
+       "description": "Required HTTPS DNS resolver URL, e.g. https://dns.nextdns.io/your-id",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "org.mozilla.firefox@any (experimental)",
+      "org.mozilla.firefox@160.0",
+      "org.mozilla.firefox@162.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Enable about:config",
+     "description": "Enables the about:config page.",
+     "versions": [
+      "org.mozilla.firefox@any (experimental)",
+      "org.mozilla.firefox@160.0",
+      "org.mozilla.firefox@162.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Protect LeechBlock NG",
+     "description": "Protects LeechBlock NG from disabling, uninstalling and losing private browsing access.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@any (experimental)",
+      "org.mozilla.firefox@160.0",
+      "org.mozilla.firefox@162.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove bloat",
+     "description": "Disables telemetry and crash-report uploads, sponsored-content fetching and the Nimbus message worker, so their background services stop holding memory and waking up.",
+     "versions": [
+      "org.mozilla.firefox@any (experimental)",
+      "org.mozilla.firefox@160.0",
+      "org.mozilla.firefox@162.0 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "RainbowGravity/firefox-accent-patches",
+   "url": "https://github.com/RainbowGravity/firefox-accent-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "RainbowGravity",
+   "description": "Morphe patches for Firefox for Android: Material You system colors or a custom accent instead of purple",
+   "changelogUrl": "https://raw.githubusercontent.com/RainbowGravity/firefox-accent-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RainbowGravity/firefox-accent-patches",
+   "patches": [
+    {
+     "name": "Custom accent color",
+     "description": "Replaces the purple accent color of Firefox with a color of your choice, in the light, dark and private themes.",
+     "default": true,
+     "options": [
+      {
+       "key": "systemColors",
+       "title": "Use Material You colors",
+       "description": "On Android 12 and newer, take the colors from the system palette, like the system settings do: they follow the wallpaper or the colors picked in the system settings, without patching again (Settings > Customize > Update colors restarts Firefox with them). Settings > Customize > Colors picks another palette or color strength for Firefox. Can be turned off in Firefox: Settings > Customize > Material You colors. The accent color below is used on older Android versions and when turned off.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "The color as #RRGGBB. Its hue and saturation are used; the lightness of every tone of the Firefox palette is kept, so text stays readable in light and dark themes. The default keeps the original colors of Firefox.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#764EDD",
+       "values": {
+        "Firefox (original purple)": "#764EDD",
+        "Blue": "#2F6FE4",
+        "Teal": "#00897B",
+        "Green": "#2E8B3E",
+        "Orange": "#E8590C",
+        "Red": "#D32F2F",
+        "Pink": "#D81B60",
+        "Gray": "#6B6B76"
+       }
+      },
+      {
+       "key": "tintSurfaces",
+       "title": "Tint surfaces",
+       "description": "Also recolor the violet-tinted grays of backgrounds and text, including the dark violet background of private browsing and the homepage gradient. With system colors, backgrounds, surfaces and the page loading background follow the neutral system palette, like the system settings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "keepPurpleTabGroup",
+       "title": "Keep tab group colors",
+       "description": "Keep the colors of tab groups as they are: the 'purple' group stays purple. If disabled, the purple and gray groups follow the theme colors.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "org.mozilla.firefox@any (experimental)",
+      "org.mozilla.firefox@162.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "xneonnick/super-duper-octo-enigma",
+   "url": "https://github.com/xneonnick/super-duper-octo-enigma",
+   "stars": 1,
+   "updated": "2026-12-15",
+   "author": "xneonnick",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/xneonnick/super-duper-octo-enigma/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=xneonnick/super-duper-octo-enigma",
+   "patches": [
+    {
+     "name": "Play audio during calls",
+     "description": "Lets videos play with sound while a phone or VoIP call is active.",
+     "default": true,
+     "versions": [
+      "com.sec.android.app.sbrowser@any (experimental)",
+      "org.mozilla.firefox@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

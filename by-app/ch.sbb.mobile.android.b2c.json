@@ -1,0 +1,42 @@
+{
+ "package": "ch.sbb.mobile.android.b2c",
+ "name": "SBB Mobile",
+ "bundles": [
+  {
+   "repo": "henr1klmb/henr1k-patches",
+   "url": "https://github.com/henr1klmb/henr1k-patches",
+   "stars": 7,
+   "updated": "2026-11-17",
+   "author": "henr1klmb",
+   "description": "Custom patches for multiple Apps",
+   "changelogUrl": "https://raw.githubusercontent.com/henr1klmb/henr1k-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=henr1klmb/henr1k-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Disables multiple ad types.",
+     "default": true,
+     "versions": [
+      "ch.sbb.mobile.android.b2c@12.27.0.87.master"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Disables Tracking and Analytics.",
+     "default": true,
+     "versions": [
+      "ch.sbb.mobile.android.b2c@12.27.0.87.master"
+     ]
+    },
+    {
+     "name": "Enable screenshots",
+     "description": "Allows taking screenshots and screen recordings.",
+     "default": true,
+     "versions": [
+      "ch.sbb.mobile.android.b2c@12.27.0.87.master"
+     ]
+    }
+   ]
+  }
+ ]
+}

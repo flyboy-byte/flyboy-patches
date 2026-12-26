@@ -1,0 +1,26 @@
+{
+ "package": "cz.programm.dpmp.mojepmdp",
+ "name": "Moje PMDP",
+ "bundles": [
+  {
+   "repo": "salivo/moje-pmdp-patches",
+   "url": "https://github.com/salivo/moje-pmdp-patches",
+   "stars": 1,
+   "updated": "2026-12-15",
+   "author": "salivo",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=salivo/moje-pmdp-patches",
+   "patches": [
+    {
+     "name": "Use Android location instead of Google Play Services",
+     "description": "Replaces the app's vendored RxLocation library (which wraps Google Play Services' old GoogleApiClient-based Fused Location Provider) with a drop-in implementation backed by the system android.location.LocationManager (GPS + network providers). Used by the connection/stop/departure search screens to prefill the user's current location. Works without Play Services installed, at the cost of being somewhat less precise than the fused provider.",
+     "default": true,
+     "versions": [
+      "cz.programm.dpmp.mojepmdp@1.0.175"
+     ]
+    }
+   ]
+  }
+ ]
+}

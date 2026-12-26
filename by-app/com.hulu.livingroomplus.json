@@ -1,0 +1,64 @@
+{
+ "package": "com.hulu.livingroomplus",
+ "name": "Hulu",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/tv-stream-patches",
+   "url": "https://github.com/semicoloncolonel/tv-stream-patches",
+   "stars": 20,
+   "updated": "2026-12-26",
+   "author": "semicoloncolonel",
+   "description": "Patches for Android TV streaming apps",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/tv-stream-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/tv-stream-patches",
+   "patches": [
+    {
+     "name": "Block analytics & tracking (experimental)",
+     "description": "Blocks the app's analytics and tracking requests (Hulu telemetry, Conviva, and Adobe) through an in-process native hook, with no root. Functional traffic is untouched.",
+     "category": "Privacy",
+     "versions": [
+      "com.hulu.livingroomplus@C59F39CFP3.10.33"
+     ]
+    },
+    {
+     "name": "Skip ads (experimental)",
+     "description": "Removes the ads Hulu stitches into its on-demand videos, through an in-process native hook, with no root. It removed the ad breaks from an on-demand episode in testing, but it has not been tested widely and may not remove every ad. It only removes explicit ad periods, so it does not affect ad-free content. Live broadcast commercials are part of the broadcast and still play. Sign in with the activation code at hulu.com/activate.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.hulu.livingroomplus@C59F39CFP3.10.33"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "gittermaster/hulu-tv-adblock-patch",
+   "url": "https://github.com/gittermaster/hulu-tv-adblock-patch",
+   "stars": 2,
+   "updated": "2026-12-09",
+   "author": "gittermaster",
+   "description": "This a adblocking patch for the hulu tv app that is installed via the Morphe App. https://github.com/morpheapp",
+   "changelogUrl": "https://raw.githubusercontent.com/gittermaster/hulu-tv-adblock-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=gittermaster/hulu-tv-adblock-patch",
+   "patches": [
+    {
+     "name": "Block analytics & tracking (experimental)",
+     "description": "Blocks the app's analytics and tracking requests (Hulu telemetry, Conviva, and Adobe) through an in-process native hook, with no root. Functional traffic is untouched.",
+     "category": "Privacy",
+     "versions": [
+      "com.hulu.livingroomplus@C59F39CFP3.10.33 (experimental)"
+     ]
+    },
+    {
+     "name": "Skip ads (experimental)",
+     "description": "Removes the ads Hulu stitches into its on-demand videos, through an in-process native hook, with no root. It removed the ad breaks from an on-demand episode in testing, but it has not been tested widely and may not remove every ad. It only removes explicit ad periods, so it does not affect ad-free content. Live broadcast commercials are part of the broadcast and still play. Sign in with the activation code at hulu.com/activate.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.hulu.livingroomplus@C59F39CFP3.10.33 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

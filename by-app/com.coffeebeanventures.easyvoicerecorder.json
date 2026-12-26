@@ -1,0 +1,26 @@
+{
+ "package": "com.coffeebeanventures.easyvoicerecorder",
+ "name": "Easy Voice Recorder",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks all Pro features locally. Note: downloading the transcription model does not work.",
+     "default": true,
+     "versions": [
+      "com.coffeebeanventures.easyvoicerecorder@3.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

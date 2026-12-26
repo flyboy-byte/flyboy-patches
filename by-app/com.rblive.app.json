@@ -1,0 +1,45 @@
+{
+ "package": "com.rblive.app",
+ "name": "RBTV+",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable P2P sharing",
+     "description": "Stops the app from sharing your connection with other viewers while you watch.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.rblive.app@3.0.324"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Turns off Firebase Analytics, Crashlytics, Performance and Sessions.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.rblive.app@3.0.324"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the ad link that opens in the browser before a match plays.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.rblive.app@3.0.324"
+     ]
+    }
+   ]
+  }
+ ]
+}

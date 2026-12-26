@@ -1,0 +1,703 @@
+{
+ "package": "com.soundcloud.android",
+ "name": "SoundCloud",
+ "bundles": [
+  {
+   "repo": "kondratjev/morphe-patches",
+   "url": "https://github.com/kondratjev/morphe-patches",
+   "stars": 49,
+   "updated": "2026-12-19",
+   "author": "kondratjev",
+   "description": "Morphe Manager patches for Android apps — premium unlock, remove ads, disable tracking & PairIP bypass (Lyfta, Lifesum, Yazio, FatSecret, Pillo, Parcels, Ornament)",
+   "changelogUrl": "https://raw.githubusercontent.com/kondratjev/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kondratjev/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Disables SoundCloud's analytics.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Disable consent popup",
+     "description": "Disables the OneTrust consent/cookies popup on first launch.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Enable SoundCloud Go",
+     "description": "Enables SoundCloud Go premium features.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Ignore device limit",
+     "description": "Skips the device registration handshake at sign-in and ignores the past-limit state, so signing in on a new device is not refused and an existing session is not revoked on configuration refresh. This install stays unregistered in SoundCloud's device list.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Changes the default dark theme to use true blacks for AMOLED screens.",
+     "versions": [
+      "com.soundcloud.android@2026.08.26-release"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables SoundCloud's telemetry system.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.08.26-release"
+     ]
+    },
+    {
+     "name": "Enable SoundCloud Go",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.08.26-release"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "V4n1X/morphe-patches",
+   "url": "https://github.com/V4n1X/morphe-patches",
+   "stars": 19,
+   "updated": "2026-12-21",
+   "author": "V4n1X",
+   "description": "🍃 SoundCloud patches for Morphe (Enable Go, AMOLED theme, Disable analytics & consent popup)",
+   "changelogUrl": "https://raw.githubusercontent.com/V4n1X/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=V4n1X/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Changes the default dark theme to use true blacks for AMOLED screens.",
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release",
+      "com.soundcloud.android@2026.08.26-release",
+      "com.soundcloud.android@2026.09.23-release (experimental)",
+      "com.soundcloud.android@2026.11.20-release"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Disables SoundCloud's analytics.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release",
+      "com.soundcloud.android@2026.08.26-release",
+      "com.soundcloud.android@2026.09.23-release (experimental)",
+      "com.soundcloud.android@2026.11.20-release"
+     ]
+    },
+    {
+     "name": "Disable consent popup",
+     "description": "Disables the OneTrust consent/cookies popup and collapses banner views.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release",
+      "com.soundcloud.android@2026.08.26-release",
+      "com.soundcloud.android@2026.09.23-release (experimental)",
+      "com.soundcloud.android@2026.11.20-release"
+     ]
+    },
+    {
+     "name": "Enable SoundCloud Go",
+     "description": "Enables the local SoundCloud Go plan controls and the offline_sync, no_audio_ads and hq_audio feature switches, hides Go upsells and fan plan-transition screens, and disables client ad requests and display placements. SoundCloud's servers still decide which streams, downloads and audio quality the account may fetch: high-bitrate audio and encrypted offline copies require a real Go+ subscription.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release",
+      "com.soundcloud.android@2026.08.26-release",
+      "com.soundcloud.android@2026.09.23-release (experimental)",
+      "com.soundcloud.android@2026.11.20-release"
+     ]
+    },
+    {
+     "name": "Material You dynamic theme",
+     "description": "Applies Android 12+ Material You dynamic accent colors from the system wallpaper palette.",
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release",
+      "com.soundcloud.android@2026.08.26-release",
+      "com.soundcloud.android@2026.09.23-release (experimental)",
+      "com.soundcloud.android@2026.11.20-release"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Stops SoundCloud's TrackingHandler from storing and dispatching analytics events. Other tracking SDKs and online services remain active.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release"
+     ]
+    },
+    {
+     "name": "Disable consent popup",
+     "description": "Uses SoundCloud's no-op consent controller to skip the OneTrust popup. Does not grant consent or disable tracking; select Disable analytics separately.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release"
+     ]
+    },
+    {
+     "name": "Enable SoundCloud Go",
+     "description": "Enables local Go+ plan controls and the offline_sync, no_audio_ads and hq_audio feature switches from the /configuration response, hides Go upsells and consumer-plan transition screens, and disables client ad requests and display placements. SoundCloud's servers still decide which streams, downloads and audio quality the account may fetch: high-bitrate audio and encrypted offline copies stay tied to a real Go+ subscription.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release"
+     ]
+    },
+    {
+     "name": "Home in Android Auto",
+     "description": "Fills the car Home tab with regular cover tiles from the phone's Home, using the app's existing account. Tracks, mixes and artists play; playlists and albums open. Publishes the real playback queue for Up next, with queue item selection. Falls back to SoundCloud's original car Home if the phone Home cannot load.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release"
+     ]
+    },
+    {
+     "name": "Ignore device limit",
+     "description": "SoundCloud signs in on up to ten devices: the /configuration response marks the device authorized or not, and only the app itself enforces that -- a new sign-in that is marked unauthorized never finishes, the server can also refuse the registration request outright, and a configuration refresh signs an existing device out and revokes its token. This patch skips the registration call at sign-in and ignores the unauthorized state, so signing in and staying signed in no longer depend on it. The install then stays unregistered in SoundCloud's device list, and if the servers ever enforce the count beyond these handshakes, the patch cannot help.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "2kshoka/morphe-patches",
+   "url": "https://github.com/2kshoka/morphe-patches",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "2kshoka",
+   "description": "A collection of patches focused on UI design, QoL improvements, privacy, and customization, with support for Russian localization.",
+   "changelogUrl": "https://raw.githubusercontent.com/2kshoka/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=2kshoka/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED theme & colors",
+     "description": "Customizes dark theme backgrounds (true black AMOLED or any hex color), static accent colors, and optional Android 12+ Material You dynamic wallpaper accents.",
+     "default": true,
+     "category": "Interface",
+     "options": [
+      {
+       "key": "darkBackgroundColor",
+       "title": "Dark theme background color",
+       "description": "Hex color (#RRGGBB or #AARRGGBB) for dark theme surfaces, dialogs, bottom navigation bar, and mini-player footer.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#000000",
+       "values": {
+        "Pure black (AMOLED)": "#000000",
+        "Charcoal": "#121212",
+        "Midnight blue": "#0B1020",
+        "Deep violet": "#130D1F",
+        "Dark emerald": "#0A1714",
+        "Warm espresso": "#18110E"
+       }
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "Hex color (#RRGGBB or #AARRGGBB) for SoundCloud accent controls and waveform progress. Used as fallback on Android 9-11 when Material You is enabled.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#FF5500",
+       "values": {
+        "SoundCloud Orange (default)": "#FF5500",
+        "Crimson": "#DC143C",
+        "Blue": "#1E90FF",
+        "Green": "#32CD32",
+        "Purple": "#8A2BE2",
+        "Pink": "#FF69B4",
+        "Cyan": "#00BCD4",
+        "Gold": "#FFB300"
+       }
+      },
+      {
+       "key": "materialYouAccents",
+       "title": "Material You accents (Android 12+)",
+       "description": "Applies Android 12+ dynamic wallpaper palette (Monet) to accent controls, links, and waveform progress. Overrides the static accent color on API 31+.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Advanced audio settings",
+     "description": "Adds a studio audio panel to track menus with a 10-band EQ, real-time logarithmic FFT spectrum, preset carousel, independent Speed & Pitch, stereo/reverb DSP, overlapping crossfade, A-B loop with waveform handles, lossless/MP3 export, loudness normalization, enhancement chain, and A/B comparison.",
+     "default": true,
+     "category": "Playback & Features",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Stops SoundCloud's TrackingHandler from storing and dispatching analytics events. Other tracking SDKs and online services remain active.",
+     "default": true,
+     "category": "Ads & Privacy",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Disable consent popup",
+     "description": "Uses SoundCloud's no-op consent controller to skip the OneTrust popup. Does not grant consent or disable tracking; select Disable analytics separately.",
+     "default": true,
+     "category": "Ads & Privacy",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Download tracks from anywhere",
+     "description": "Adds native offline download buttons to Artist Top Tracks, User Likes/Reposts, and Artist All Tracks.",
+     "default": true,
+     "category": "Playback & Features",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Dynamic cover theme",
+     "description": "Dynamically themes SoundCloud's Compose design system, bars, comments, scrims, and player gradient smoothly from the playing track's cover art.",
+     "category": "Interface",
+     "options": [
+      {
+       "key": "gradientStyle",
+       "title": "Gradient style",
+       "description": "Controls how strongly the cover art colors tint dark theme surfaces and gradients.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "full",
+       "values": {
+        "Full gradient": "full",
+        "AMOLED fade (black bottom)": "amoled",
+        "Subtle tint": "subtle"
+       }
+      },
+      {
+       "key": "transitionSpeed",
+       "title": "Transition speed",
+       "description": "Duration of the smooth color crossfade when switching tracks.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "650",
+       "values": {
+        "Fast (350 ms)": "350",
+        "Smooth (650 ms)": "650",
+        "Slow (1100 ms)": "1100"
+       }
+      },
+      {
+       "key": "tintLightMode",
+       "title": "Tint light theme",
+       "description": "Apply soft pastel cover tints when SoundCloud uses the light theme.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "waitForPlayback",
+       "title": "Keep default theme until playback",
+       "description": "Wait until the first track plays before fading from the default or AMOLED background into the cover colors.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Enable SoundCloud Go",
+     "description": "Enables client-side Go+ UI flags and standard-quality (SQ) offline track/playlist caching. High-quality audio streaming (HQ / 256kbps AAC) and high-quality downloads do NOT work because stream quality entitlements are enforced server-side.",
+     "default": true,
+     "category": "Ads & Privacy",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Glass player widget",
+     "description": "Redesigns SoundCloud's home screen player widget with dark glassmorphism, rounded artwork, minimalist controls, and adaptive colors extracted from the current track cover.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Hide Cast icon",
+     "description": "Hides SoundCloud's Cast button in both the toolbar menu and standalone media route views.",
+     "category": "Interface",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Hide Message icon",
+     "description": "Hides SoundCloud's direct message / inbox icon on user profile headers and the top toolbar.",
+     "category": "Interface",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Hide plus icon",
+     "description": "Hides SoundCloud's Plus (+) create/upload button from the bottom navigation bar.",
+     "category": "Interface",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Home in Android Auto",
+     "description": "Fills the car Home tab with regular cover tiles from the phone's Home, using the app's existing account. Tracks, mixes and artists play; playlists and albums open. Publishes the real playback queue for Up next, with queue item selection. Falls back to SoundCloud's original car Home if the phone Home cannot load.",
+     "default": true,
+     "category": "Playback & Features",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Japanese language",
+     "description": "Adds support for Japanese UI resources and known server-provided interface labels, preserves content titles, and enables Japanese in app locale selection.",
+     "category": "Languages",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Liquid glass tab bar",
+     "description": "Replaces SoundCloud's bottom navigation bar and mini-player with a full-width Liquid Glass bar featuring real-time backdrop blur, refraction, RGB dispersion, swipe-down Play Next and long-press track menu.",
+     "category": "Interface",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Realtime miniplayer audio visualizer",
+     "description": "Real-time audio visualizer using Fast Fourier Transform frequency analysis to react to music, bass, and rhythm. Works standalone on the stock mini-player and integrated with Liquid glass tab bar.",
+     "category": "Interface",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Remove ads and upsells",
+     "description": "Stops SoundCloud from requesting audio/display ads and hides Go upsell prompts. Does not change the account's plan, features or entitlements.",
+     "default": true,
+     "category": "Ads & Privacy",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Russian language",
+     "description": "Adds support for Russian UI resources and known server-provided interface labels, preserves content titles, and enables russian in app locale selection.",
+     "category": "Languages",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Sleep timer in track menu",
+     "description": "Adds a customizable sleep timer to SoundCloud with a circular time selector, fade-out timer, saved presets, and one-tap controls to start, stop, or extend playback time.",
+     "default": true,
+     "category": "Playback & Features",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Smooth Waveform",
+     "description": "Fixes 2 FPS waveform stuttering during playback by keeping 60 FPS ProgressAnimator active across power-saving/animation scales and increasing ExoPlayer progress polling from 500ms to 100ms.",
+     "default": true,
+     "category": "Playback & Features",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Synced Lyrics Overlay",
+     "description": "Swipe up on the player to open interactive synced lyrics (LRCLIB + Lyrically) with cover blur, waveform animation, Google romanization, 0.1s sync offset, slowed/speed-up sync, and built-in LRC editor.",
+     "default": true,
+     "category": "Playback & Features",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    },
+    {
+     "name": "Vietnamese language",
+     "description": "Adds support for Vietnamese UI resources and known server-provided interface labels, preserves content titles, and enables Vietnamese in app locale selection.",
+     "category": "Languages",
+     "versions": [
+      "com.soundcloud.android@2026.12.04-release"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "CasketPizza/MorphePatches",
+   "url": "https://github.com/CasketPizza/MorphePatches",
+   "stars": 4,
+   "updated": "2026-12-16",
+   "author": "CasketPizza",
+   "description": "Casket Pizza's oven for baking Morphe patches. 😘🤌",
+   "changelogUrl": "https://raw.githubusercontent.com/CasketPizza/MorphePatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CasketPizza/MorphePatches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Stops SoundCloud's TrackingHandler from storing and dispatching analytics events. Other tracking SDKs and online services remain active.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release"
+     ]
+    },
+    {
+     "name": "Disable consent popup",
+     "description": "Uses SoundCloud's no-op consent controller to skip the OneTrust popup. Does not grant consent or disable tracking; select Disable analytics separately.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release"
+     ]
+    },
+    {
+     "name": "Enable SoundCloud Go",
+     "description": "Enables local Go+ plan controls and the offline_sync, no_audio_ads and hq_audio feature switches from the /configuration response, hides Go upsells and consumer-plan transition screens, and disables client ad requests and display placements. SoundCloud's servers still decide which streams, downloads and audio quality the account may fetch: high-bitrate audio and encrypted offline copies stay tied to a real Go+ subscription.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release"
+     ]
+    },
+    {
+     "name": "Home in Android Auto",
+     "description": "Fills the car Home tab with regular cover tiles from the phone's Home, using the app's existing account. Tracks, mixes and artists play; playlists and albums open. Publishes the real playback queue for Up next, with queue item selection. Falls back to SoundCloud's original car Home if the phone Home cannot load.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release"
+     ]
+    },
+    {
+     "name": "Ignore device limit",
+     "description": "SoundCloud signs in on up to ten devices: the /configuration response marks the device authorized or not, and only the app itself enforces that -- a new sign-in that is marked unauthorized never finishes, the server can also refuse the registration request outright, and a configuration refresh signs an existing device out and revokes its token. This patch skips the registration call at sign-in and ignores the unauthorized state, so signing in and staying signed in no longer depend on it. The install then stays unregistered in SoundCloud's device list, and if the servers ever enforce the count beyond these handshakes, the patch cannot help.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.11.02-release"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "longthree1/morphe-patches",
+   "url": "https://github.com/longthree1/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-04",
+   "author": "longthree1",
+   "description": "SoundClound Việt Hóa",
+   "changelogUrl": "https://raw.githubusercontent.com/longthree1/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=longthree1/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Changes dark theme surfaces, the bottom navigation bar, and the mini-player footer to true black (#000000) for AMOLED screens while preserving SoundCloud orange accents.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Stops SoundCloud's TrackingHandler from storing and dispatching analytics events. Other tracking SDKs and online services remain active.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    },
+    {
+     "name": "Disable consent popup",
+     "description": "Uses SoundCloud's no-op consent controller to skip the OneTrust popup. Does not grant consent or disable tracking; select Disable analytics separately.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    },
+    {
+     "name": "Enable SoundCloud Go",
+     "description": "Enables client-side Go+ UI flags and standard-quality (SQ) offline track/playlist caching. High-quality audio streaming (HQ / 256kbps AAC) and high-quality downloads do NOT work because stream quality entitlements are enforced server-side.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    },
+    {
+     "name": "Hide Cast icon",
+     "description": "Hides SoundCloud's Cast button in both the toolbar menu and standalone media route views.",
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    },
+    {
+     "name": "Hide Message icon",
+     "description": "Hides SoundCloud's direct message / inbox icon on user profile headers and the top toolbar.",
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    },
+    {
+     "name": "Home in Android Auto",
+     "description": "Fills the car Home tab with regular cover tiles from the phone's Home, using the app's existing account. Tracks, mixes and artists play; playlists and albums open. Publishes the real playback queue for Up next, with queue item selection. Falls back to SoundCloud's original car Home if the phone Home cannot load.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    },
+    {
+     "name": "Remove ads and upsells",
+     "description": "Stops SoundCloud from requesting audio/display ads and hides Go upsell prompts. Does not change the account's plan, features or entitlements.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    },
+    {
+     "name": "Vietnamese language",
+     "description": "Adds Vietnamese UI resources and known server-provided interface labels, preserves content titles, and enables Tiếng Việt in app locale selection.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "10kx/lustx-patches",
+   "url": "https://codeberg.org/10kx/lustx-patches",
+   "stars": 2,
+   "updated": "2026-12-26",
+   "author": "10kx",
+   "description": "mirror for github since my account [sqzass] got banned lol",
+   "changelogUrl": "https://codeberg.org/10kx/lustx-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=10kx/lustx-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "True black dark theme for AMOLED screens.",
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    },
+    {
+     "name": "Change accent color",
+     "description": "Changes the accent color.",
+     "default": true,
+     "options": [
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "Accent color preset or custom hex.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#670000",
+       "values": {
+        "#DC143C": "Crimson",
+        "#FF5500": "SoundCloud Orange",
+        "#1E90FF": "Blue",
+        "#32CD32": "Green",
+        "#8A2BE2": "Purple",
+        "#FF69B4": "Pink"
+       }
+      }
+     ],
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    },
+    {
+     "name": "Unlock SoundCloud Go",
+     "description": "Unlocks Go downloads and removes ads. Quality stays locked.",
+     "default": true,
+     "versions": [
+      "com.soundcloud.android@2026.12.03-release"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "warleysr/soundcloud-patches",
+   "url": "https://github.com/warleysr/soundcloud-patches",
+   "stars": 1,
+   "updated": "2026-12-20",
+   "author": "warleysr",
+   "description": "Custom Morphe patches for SoundCloud (YouTube-style double-tap to seek)",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=warleysr/soundcloud-patches",
+   "patches": [
+    {
+     "name": "Double-tap to seek",
+     "description": "Adds YouTube-style double-tap on the left/right side of the player to rewind or fast-forward, accumulating time on consecutive taps.",
+     "default": true,
+     "options": [
+      {
+       "key": "seekSeconds",
+       "title": "Seek duration (seconds)",
+       "description": "Number of seconds to rewind or fast-forward per tap.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 10,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.soundcloud.android@2026.12.04-beta"
+     ]
+    }
+   ]
+  }
+ ]
+}

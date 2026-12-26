@@ -1,0 +1,53 @@
+{
+ "package": "jp.co.shueisha.mangaplus",
+ "name": "Manga Plus",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Deluxe",
+     "description": "Unlocks the Deluxe subscription.",
+     "default": true,
+     "versions": [
+      "jp.co.shueisha.mangaplus@2.7.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kiraio-moe/Lain-Patches",
+   "url": "https://github.com/kiraio-moe/Lain-Patches",
+   "stars": 79,
+   "updated": "2026-08-20",
+   "author": "kiraio-moe",
+   "description": "Morphe patches ✨",
+   "changelogUrl": "https://raw.githubusercontent.com/kiraio-moe/Lain-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kiraio-moe/Lain-Patches",
+   "patches": [
+    {
+     "name": "Bypass Reading Limitation",
+     "description": "Bypass 'First Time Free' read limitation for all languages. Only affect 'Standard/Deluxe' plan titles, exclusive 'Deluxe' plan titles are server-driven.",
+     "default": true,
+     "versions": [
+      "jp.co.shueisha.mangaplus@2.4.1"
+     ]
+    },
+    {
+     "name": "Enable Deluxe Plan",
+     "description": "Enable Deluxe plan badge on settings. Bypass the 'First Time Free' read limitation only for English language on 'Standard/Deluxe' plan titles. Other languages aren't affected.",
+     "versions": [
+      "jp.co.shueisha.mangaplus@2.4.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

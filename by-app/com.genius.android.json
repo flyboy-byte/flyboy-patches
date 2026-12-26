@@ -1,0 +1,72 @@
+{
+ "package": "com.genius.android",
+ "name": "Genius",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking (Firebase, Mixpanel, comScore, MediaLab Analytics, and Facebook).",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.genius.android@8.3.0.5506"
+     ]
+    },
+    {
+     "name": "Fix Spotify login",
+     "description": "Makes Spotify login work in the patched app by signing in on Spotify's web page instead of the Spotify app.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.genius.android@8.3.0.5506"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes \"Sign in with Google\" work by signing in through microG RE (GmsCore) instead of Google Play services. Needs microG RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.genius.android@8.3.0.5506"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the sticky banner, inline feed and search ads, video pre-roll ads, and disables ad SDKs.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.genius.android@8.3.0.5506"
+     ]
+    },
+    {
+     "name": "Material You",
+     "description": "Uses your wallpaper's colors (Android 12+).",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.genius.android@8.3.0.5506"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.genius.android@8.3.0.5506"
+     ]
+    }
+   ]
+  }
+ ]
+}

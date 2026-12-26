@@ -1,0 +1,119 @@
+{
+ "package": "com.sec.android.gallery3d",
+ "name": "Samsung Gallery",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Change package name",
+     "description": "Installs next to Samsung's own Gallery on Galaxy phones.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Must be a valid Android package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.samsunggallery",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sec.android.gallery3d@15.9.01.7"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off Samsung Analytics and crash reports.",
+     "default": true,
+     "versions": [
+      "com.sec.android.gallery3d@15.9.01.7"
+     ]
+    },
+    {
+     "name": "Enable non-One UI ROM support",
+     "description": "Makes Samsung Gallery installable and usable on non-One UI ROMs.",
+     "default": true,
+     "versions": [
+      "com.sec.android.gallery3d@15.9.01.7"
+     ]
+    },
+    {
+     "name": "Extract text",
+     "description": "Brings back Extract text with an on-device text recognizer.",
+     "default": true,
+     "versions": [
+      "com.sec.android.gallery3d@15.9.01.7"
+     ]
+    },
+    {
+     "name": "Navigation bar tabs",
+     "description": "Adds Videos, Favorites and Recent to the navigation bar.",
+     "options": [
+      {
+       "key": "videos",
+       "title": "Videos",
+       "description": "Shows a Videos tab.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "favorites",
+       "title": "Favorites",
+       "description": "Shows a Favorites tab.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "recent",
+       "title": "Recent",
+       "description": "Shows a Recent tab.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sec.android.gallery3d@15.9.01.7"
+     ]
+    },
+    {
+     "name": "Remove Google services",
+     "description": "Turns off Google Maps and Play services location; maps and places are hidden.",
+     "versions": [
+      "com.sec.android.gallery3d@15.9.01.7"
+     ]
+    },
+    {
+     "name": "Search by content",
+     "description": "Finds photos by what's in them, such as dogs, food or credit cards, with an on-device model.",
+     "default": true,
+     "versions": [
+      "com.sec.android.gallery3d@15.9.01.7"
+     ]
+    },
+    {
+     "name": "Stop remote updates",
+     "description": "Ignores policies pushed from Samsung's servers.",
+     "default": true,
+     "versions": [
+      "com.sec.android.gallery3d@15.9.01.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

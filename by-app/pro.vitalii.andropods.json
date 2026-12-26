@@ -1,0 +1,54 @@
+{
+ "package": "pro.vitalii.andropods",
+ "name": "AndroPods",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks AndroPods Pro: voice call integration, assistant control, ear detection auto-pause/resume, and all premium preferences.",
+     "default": true,
+     "versions": [
+      "pro.vitalii.andropods@1.5.30"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dawidd612/dudeks-morphe-patches",
+   "url": "https://github.com/dawidd612/dudeks-morphe-patches",
+   "stars": 6,
+   "updated": "2026-11-06",
+   "author": "dawidd612",
+   "description": "App patches by Dudek, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/dawidd612/dudeks-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dawidd612/dudeks-morphe-patches",
+   "patches": [
+    {
+     "name": "Play Store Fix",
+     "description": "Removes the Google Play installation check that blocks patched APKs at startup.",
+     "default": true,
+     "versions": [
+      "pro.vitalii.andropods@1.5.30"
+     ]
+    },
+    {
+     "name": "Premium",
+     "description": "Enables Pro features, including after a purchase status refresh.",
+     "default": true,
+     "versions": [
+      "pro.vitalii.andropods@1.5.30"
+     ]
+    }
+   ]
+  }
+ ]
+}

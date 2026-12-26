@@ -1,0 +1,343 @@
+{
+ "package": "com.Slack",
+ "name": "Slack",
+ "bundles": [
+  {
+   "repo": "ingoau/huddlefm",
+   "url": "https://github.com/ingoau/huddlefm",
+   "stars": 17,
+   "updated": "2026-11-22",
+   "author": "ingoau",
+   "description": "Music player for Slack Huddles",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=ingoau/huddlefm",
+   "patches": [
+    {
+     "name": "HuddleFM",
+     "description": "Adds HuddleFM to huddles: a now playing card above the bottom bar, its controls in More Options, and its song in Android's media controls. Works with or without Slick Android.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.11.30.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "3kh0/slick-morphe",
+   "url": "https://github.com/3kh0/slick-morphe",
+   "stars": 13,
+   "updated": "2026-12-26",
+   "author": "3kh0",
+   "description": "Native Slick mods for Slack on Android via Morphe",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=3kh0/slick-morphe",
+   "patches": [
+    {
+     "name": "Anonymize file names",
+     "description": "Randomize file names in upload metadata.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Appearance",
+     "description": "AMOLED theme, black sheets and workspace title.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Block telemetry",
+     "description": "Block Slack usage events, performance traces and Sentry reports.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Cache cleaner",
+     "description": "Manage disposable image and video caches.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Character counter",
+     "description": "Show the character count in the composer.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Clear URLs",
+     "description": "Strip tracking parameters from pasted links.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Copy message details",
+     "description": "Copy raw text and Slack IDs from timestamps.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Copy reacted",
+     "description": "Long-press a reaction count to copy user IDs.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Custom font",
+     "description": "Use Lexend or your own TTF/OTF.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Feature flags",
+     "description": "Override Slack features and experiments.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Fix blank emoji names",
+     "description": "Prevent profile crashes caused by blank emoji names.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Huddle noise suppression",
+     "description": "Enable Amazon Voice Focus noise suppression in huddles.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Last seen",
+     "description": "Track the latest message activity observed for each person.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Local time",
+     "description": "Show the sender's local time beside timestamps.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Message logger",
+     "description": "Keep deleted messages and edit history visible.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Nicknames",
+     "description": "Set private workspace nicknames from profile menus.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Show pronouns",
+     "description": "Show pronouns beside message timestamps.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Silent typing",
+     "description": "Do not send typing indicators.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Slick Android",
+     "description": "All Slick features, including telemetry blocking. Select this alone. Use only one Slick source.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    },
+    {
+     "name": "Who reacted",
+     "description": "Show reaction participants beside reaction counts.",
+     "versions": [
+      "com.Slack@26.12.30.0",
+      "com.Slack@26.12.20.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "HagiaHaya/morphe-patches",
+   "url": "https://github.com/HagiaHaya/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "HagiaHaya",
+   "description": "Patches for the Wykop.pl app, for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/HagiaHaya/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HagiaHaya/morphe-patches",
+   "patches": [
+    {
+     "name": "Anonymize file names",
+     "description": "Adds an option to upload files under a random name, keeping the extension, so the name does not reveal anything about the file or the device.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block telemetry",
+     "description": "Adds an option to block the usage tracking, performance traces and crash reports Slack sends to its servers and to Sentry.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    },
+    {
+     "name": "Feature flags",
+     "description": "Adds a screen to the patch settings to turn the feature flags of Slack on or off, which can enable features and experiments Slack has not released yet.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix Google sign-in",
+     "description": "Fixes signing in with Google staying on a loading button after choosing the account.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Allows signing in with Google and receiving notifications by using MicroG-RE instead of Google Play services.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide history limit banner",
+     "description": "Hides the banner at the start of conversations that says messages older than 90 days are hidden on the free plan and offers a Pro trial.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep message history",
+     "description": "Keeps a copy of the messages Slack loads on the device, and shows the copies where the server hides older messages, such as after 90 days on the free plan. Only the messages loaded while the patched app is used are kept. Long press the app icon and choose \"Search archive\" to search the copies, or \"Message archive\" to turn it off, export or delete them.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    },
+    {
+     "name": "Message logger",
+     "description": "Adds options to keep the messages others delete, marked as deleted, and to show the earlier versions of the messages others edit below them. Patch settings list them in a message log.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    },
+    {
+     "name": "Nicknames",
+     "description": "Adds a screen to the patch settings to give other members nicknames, which Slack shows instead of their names, only on this device.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    },
+    {
+     "name": "Sanitize links",
+     "description": "Adds an option to remove tracking parameters, such as utm_source or fbclid, from the links in the messages you send.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    },
+    {
+     "name": "Silent typing",
+     "description": "Adds an option to not show others that you are typing, while still showing when they are.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    },
+    {
+     "name": "Standard Markdown",
+     "description": "Adds an option to format messages as you type standard Markdown, such as **bold**, *italic*, ~~strikethrough~~ and [text](link), instead of Slack markup.",
+     "default": true,
+     "versions": [
+      "com.Slack@26.12.20.0",
+      "com.Slack@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "oyste/morphe-patches",
+   "url": "https://github.com/oyste/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "oyste",
+   "description": "Oyste Patches for Morphe Manager • Create custom emoji inside Slack for Android",
+   "changelogUrl": "https://raw.githubusercontent.com/oyste/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=oyste/morphe-patches",
+   "patches": [
+    {
+     "name": "Create custom emoji",
+     "description": "Shows Slack’s native Add custom emoji action when a search in the emoji picker has no matches.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Install alongside Slack",
+     "description": "Installs Slack Emoji as a separate app, keeping the original Slack and its data. Sign in separately.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

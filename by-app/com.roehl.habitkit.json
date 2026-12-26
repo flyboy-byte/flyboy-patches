@@ -1,0 +1,79 @@
+{
+ "package": "com.roehl.habitkit",
+ "name": "HabitKit",
+ "bundles": [
+  {
+   "repo": "Paresh-Maheshwari/paresh-patches",
+   "url": "https://gitlab.com/Paresh-Maheshwari/paresh-patches",
+   "stars": 76,
+   "updated": "2026-11-01",
+   "author": "Paresh-Maheshwari",
+   "description": "Morphe patches",
+   "changelogUrl": "https://gitlab.com/Paresh-Maheshwari/paresh-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=Paresh-Maheshwari/paresh-patches",
+   "patches": [
+    {
+     "name": "HabitKit Premium",
+     "description": "Unlocks all premium features.",
+     "default": true,
+     "versions": [
+      "com.roehl.habitkit@1.15.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "darkbyteprojects/darkbyte-patches",
+   "url": "https://github.com/darkbyteprojects/darkbyte-patches",
+   "stars": 5,
+   "updated": "2026-12-26",
+   "author": "darkbyteprojects",
+   "description": "Custom morphe patches for android apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/darkbyteprojects/darkbyte-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=darkbyteprojects/darkbyte-patches",
+   "patches": [
+    {
+     "name": "MicroG support",
+     "description": "Redirects Google Play Services and Credential Manager to Morphe MicroG (or a custom GmsCore vendor group ID) so Google Sign-In works on re-signed builds — needed for HabitKit's Google Drive backup/restore.",
+     "default": true,
+     "options": [
+      {
+       "key": "gmsCoreVendorGroupId",
+       "title": "GmsCore vendor group ID",
+       "description": "Package prefix of the installed GmsCore / MicroG provider (e.g. app.morphe -> app.morphe.android.gms).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe",
+       "values": {
+        "Morphe MicroG (app.morphe)": "app.morphe",
+        "ReVanced microG (app.revanced)": "app.revanced",
+        "Vanced microG (com.mgoogle)": "com.mgoogle",
+        "Upstream microG (org.microg)": "org.microg"
+       }
+      },
+      {
+       "key": "spoofedSignatureSha1",
+       "title": "Original signing certificate SHA-1",
+       "description": "SHA-1 of HabitKit's original Play-signed certificate, presented by MicroG for Google Sign-In.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "e99936cd53ce81341729bdd0b608e29e299dc332",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.roehl.habitkit@1.19.5"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks lifetime subscription.",
+     "default": true,
+     "versions": [
+      "com.roehl.habitkit@1.19.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

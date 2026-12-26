@@ -1,0 +1,104 @@
+{
+ "package": "com.wynauto.wyn",
+ "name": "WYN",
+ "bundles": [
+  {
+   "repo": "ShindouAris/morphe-patches",
+   "url": "https://github.com/ShindouAris/morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-21",
+   "author": "ShindouAris",
+   "description": "Various patches for driving apps that i made ;)",
+   "changelogUrl": "https://raw.githubusercontent.com/ShindouAris/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ShindouAris/morphe-patches",
+   "patches": [
+    {
+     "name": "Add microG-RE support for WYN",
+     "description": "Uses official MicroG-RE for Google sign-in, location and Firebase push. Requires MicroG-RE 7.4.0 or newer signed by Morphe.",
+     "category": "microG-RE",
+     "versions": [
+      "com.wynauto.wyn@2.3.0"
+     ]
+    },
+    {
+     "name": "Add original microG support for WYN",
+     "description": "Uses system microG on ROMs that permit signature spoofing for WYN. Keeps the com.wynauto.wyn package name.",
+     "category": "microG",
+     "versions": [
+      "com.wynauto.wyn@2.3.0"
+     ]
+    },
+    {
+     "name": "WYN Allow Mock GPS",
+     "description": "Lets WYN process Android mock GPS fixes for route and alert testing.",
+     "versions": [
+      "com.wynauto.wyn@2.3.0"
+     ]
+    },
+    {
+     "name": "WYN No Ads",
+     "description": "Stops Google Mobile Ads and AppLovin ad requests. Rewarded ads are unavailable.",
+     "versions": [
+      "com.wynauto.wyn@2.3.0"
+     ]
+    },
+    {
+     "name": "WYN Share Alerts",
+     "description": "Shares WYN's speed, speed limit and road alerts from its floating window or Android Auto with Maps Mod after permission is granted.",
+     "versions": [
+      "com.wynauto.wyn@2.3.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "svenit/duoauto-patches",
+   "url": "https://github.com/svenit/duoauto-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "svenit",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/svenit/duoauto-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=svenit/duoauto-patches",
+   "patches": [
+    {
+     "name": "Add microG-RE support for WYN",
+     "description": "Uses official MicroG-RE for Google sign-in, location and Firebase push. Requires MicroG-RE 7.4.0 or newer signed by Morphe.",
+     "category": "microG-RE",
+     "versions": [
+      "com.wynauto.wyn@2.3.0"
+     ]
+    },
+    {
+     "name": "Add original microG support for WYN",
+     "description": "Uses system microG on ROMs that permit signature spoofing for WYN. Keeps the com.wynauto.wyn package name.",
+     "category": "microG",
+     "versions": [
+      "com.wynauto.wyn@2.3.0"
+     ]
+    },
+    {
+     "name": "WYN Allow Mock GPS",
+     "description": "Lets WYN process Android mock GPS fixes for route and alert testing.",
+     "versions": [
+      "com.wynauto.wyn@2.3.0"
+     ]
+    },
+    {
+     "name": "WYN No Ads",
+     "description": "Stops Google Mobile Ads and AppLovin ad requests. Rewarded ads are unavailable.",
+     "versions": [
+      "com.wynauto.wyn@2.3.0"
+     ]
+    },
+    {
+     "name": "WYN Share Alerts",
+     "description": "Shares WYN's speed, speed limit and road alerts from its floating window or Android Auto with Maps Mod after permission is granted.",
+     "versions": [
+      "com.wynauto.wyn@2.3.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

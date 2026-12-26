@@ -1,0 +1,34 @@
+{
+ "package": "net.mediaarea.mediainfo",
+ "name": "MediaInfo",
+ "bundles": [
+  {
+   "repo": "dieroboter/morphe-patches",
+   "url": "https://github.com/dieroboter/morphe-patches",
+   "stars": 13,
+   "updated": "2026-12-26",
+   "author": "dieroboter",
+   "description": "Personal patch bundle for Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/dieroboter/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dieroboter/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove premium references",
+     "description": "Removes the visible premium branding: the Subscribe / Manage subscription entry is deleted from the main screen's menu, and the Premium section over the Preferences settings is removed outright (its settings move up into the plain list). The settings themselves stay, and the subscribe screen remains in the app but is no longer reachable.",
+     "default": true,
+     "versions": [
+      "net.mediaarea.mediainfo@26.12"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks MediaInfo's premium (the dark theme and subscriber features). The subscription verdict is a purely local Play Billing result held by the app's billing manager; this patch makes that verdict permanently 'subscribed'. No account or server is involved - the app has neither.",
+     "default": true,
+     "versions": [
+      "net.mediaarea.mediainfo@26.12"
+     ]
+    }
+   ]
+  }
+ ]
+}

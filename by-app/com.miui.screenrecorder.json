@@ -1,0 +1,56 @@
+{
+ "package": "com.miui.screenrecorder",
+ "name": "Xiaomi Screen Recorder",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable non-HyperOS ROM support",
+     "description": "Makes Xiaomi Screen Recorder installable and usable on non-Xiaomi ROMs.",
+     "default": true,
+     "versions": [
+      "com.miui.screenrecorder@4.16.2.9.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "FluffyDiscord/miui-screen-recorder-fps-unlock",
+   "url": "https://github.com/FluffyDiscord/miui-screen-recorder-fps-unlock",
+   "stars": 3,
+   "updated": "2026-10-26",
+   "author": "FluffyDiscord",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/FluffyDiscord/miui-screen-recorder-fps-unlock/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=FluffyDiscord/miui-screen-recorder-fps-unlock",
+   "patches": [
+    {
+     "name": "Mark tile icon",
+     "description": "Cuts an \"H\" into the camera of the Screen Recorder tile icon.",
+     "default": true,
+     "versions": [
+      "com.miui.screenrecorder@4.15.3.5.0",
+      "com.miui.screenrecorder@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock high frame rates",
+     "description": "Adds 120, 144, 165 and 185 fps, encodes every new screen frame with its own timestamp, and installs the recorder as a separate app next to the stock one.",
+     "default": true,
+     "versions": [
+      "com.miui.screenrecorder@4.15.3.5.0",
+      "com.miui.screenrecorder@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

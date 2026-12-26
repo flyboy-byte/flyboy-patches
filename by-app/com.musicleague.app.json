@@ -1,0 +1,91 @@
+{
+ "package": "com.musicleague.app",
+ "name": "Music League",
+ "bundles": [
+  {
+   "repo": "Mlkem/Morphe",
+   "url": "https://github.com/Mlkem/Morphe",
+   "stars": 5,
+   "updated": "2026-12-23",
+   "author": "Mlkem",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Mlkem/Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mlkem/Morphe",
+   "patches": [
+    {
+     "name": "Disable Expo updates and backup restore",
+     "description": "Forces the app to use the bundled local Hermes asset instead of cached Expo OTA updates or restored app data.",
+     "versions": [
+      "com.musicleague.app@1.4.9",
+      "com.musicleague.app@1.4.11 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable ad SDK manifest components",
+     "description": "Disables bundled ad mediation components and removes ad identifier/ad services permissions.",
+     "versions": [
+      "com.musicleague.app@2.0.0 (experimental)",
+      "com.musicleague.app@1.4.11 (experimental)",
+      "com.musicleague.app@1.4.9"
+     ]
+    },
+    {
+     "name": "Disable ad and promo remote config",
+     "description": "Blackholes ad/paywall/reward feature-flag keys and remote promo payload keys so the app cannot enable ad or upsell surfaces from remote config.",
+     "versions": [
+      "com.musicleague.app@1.4.9",
+      "com.musicleague.app@1.4.11 (experimental)"
+     ]
+    },
+    {
+     "name": "Extract native libraries for merged XAPK",
+     "description": "Fixes the 1.4.11 missing-components startup path by requiring Android to extract bundled native libraries to disk. Does not bypass integrity or premium checks.",
+     "default": true,
+     "versions": [
+      "com.musicleague.app@1.4.9",
+      "com.musicleague.app@1.4.11 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide tab bar ad banner and reserved space",
+     "description": "Hide the native tab bar banner and collapse the page space reserved for it.",
+     "versions": [
+      "com.musicleague.app@2.0.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Neutralize bundled ad unit IDs and premium banners",
+     "description": "Replaces bundled ad unit IDs and premium/reward banner copy in the Hermes bundle with same-length non-serving/blank values while leaving the AdMob app ID intact.",
+     "versions": [
+      "com.musicleague.app@1.4.9",
+      "com.musicleague.app@1.4.11 (experimental)"
+     ]
+    },
+    {
+     "name": "Neutralize premium and reward-ad prompts",
+     "description": "Force-removes the remaining premium/reward banner strings from the bundled Hermes asset.",
+     "versions": [
+      "com.musicleague.app@1.4.9",
+      "com.musicleague.app@1.4.11 (experimental)"
+     ]
+    },
+    {
+     "name": "Pin local Expo config",
+     "description": "Neutralizes Expo OTA update configuration in the bundled Expo config so the APK prefers local bundled assets.",
+     "versions": [
+      "com.musicleague.app@1.4.9",
+      "com.musicleague.app@1.4.11 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Music League ad card container",
+     "description": "Experimental 1.4.11 fix for the empty home-screen ad card. Returns null from AdsCard to remove its container and spacing; opt in after backing up app data.",
+     "versions": [
+      "com.musicleague.app@1.4.9",
+      "com.musicleague.app@1.4.11 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

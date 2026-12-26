@@ -1,0 +1,63 @@
+{
+ "package": "io.jagat.lite",
+ "name": "Jagat",
+ "bundles": [
+  {
+   "repo": "pnam-ng/pnamng-jagat-patchs",
+   "url": "https://github.com/pnam-ng/pnamng-jagat-patchs",
+   "stars": 1,
+   "updated": "2026-11-24",
+   "author": "pnam-ng",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=pnam-ng/pnamng-jagat-patchs",
+   "patches": [
+    {
+     "name": "Chặn quảng cáo (Block Ads)",
+     "description": "Triệt tiêu toàn bộ quảng cáo TopOn, ScreenAdActivity, nạp video nền, banner và startup ads trong Jagat.",
+     "default": true,
+     "versions": [
+      "io.jagat.lite@6.8.4",
+      "io.jagat.lite@any (experimental)"
+     ]
+    },
+    {
+     "name": "Chỉnh sửa vị trí & Đóng băng toạ độ (Ghost Mode)",
+     "description": "Cho phép đóng băng toạ độ thực tế (Freeze) hoặc ghi đè toạ độ giả lập (Mock Location) ẩn danh.",
+     "default": true,
+     "versions": [
+      "io.jagat.lite@6.8.4",
+      "io.jagat.lite@any (experimental)"
+     ]
+    },
+    {
+     "name": "Sửa lỗi bản đồ trắng (Fix Blank Maps)",
+     "description": "Khắc phục triệt để lỗi không tải được bản đồ (nền bản đồ trắng tinh) do lệch chữ ký ứng dụng trên thiết bị chưa root. Tự động giả lập chứng chỉ phát hành gốc của Jagat cho Google Maps SDK.",
+     "default": true,
+     "versions": [
+      "io.jagat.lite@6.8.4",
+      "io.jagat.lite@any (experimental)"
+     ]
+    },
+    {
+     "name": "Sửa lỗi đăng nhập Facebook (Fix Facebook Login)",
+     "description": "Khắc phục lỗi 'Invalid key hash' khi đăng nhập Facebook, tự động giả lập mã hash gốc của Jagat và chuyển hướng đăng nhập an toàn qua trình duyệt.",
+     "default": true,
+     "versions": [
+      "io.jagat.lite@6.8.4",
+      "io.jagat.lite@any (experimental)"
+     ]
+    },
+    {
+     "name": "Tối ưu pin & Giảm tải nền (Battery Optimization)",
+     "description": "Tự động hạn chế GPS polling liên tục khi tắt màn hình, tối ưu tần suất của LongTimeLocWorker.",
+     "default": true,
+     "versions": [
+      "io.jagat.lite@6.8.4",
+      "io.jagat.lite@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

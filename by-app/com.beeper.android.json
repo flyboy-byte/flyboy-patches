@@ -1,0 +1,148 @@
+{
+ "package": "com.beeper.android",
+ "name": "Beeper",
+ "bundles": [
+  {
+   "repo": "CharlesAttend/beeper-morphe-patch",
+   "url": "https://github.com/CharlesAttend/beeper-morphe-patch",
+   "stars": 3,
+   "updated": "2026-11-06",
+   "author": "CharlesAttend",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/CharlesAttend/beeper-morphe-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CharlesAttend/beeper-morphe-patch",
+   "patches": [
+    {
+     "name": "Hide transcribe button",
+     "description": "Hides the transcribe button below voice messages in chats. Existing transcriptions and auto-transcribe are not changed.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.63.0"
+     ]
+    },
+    {
+     "name": "Inbox order option",
+     "description": "Adds an \"Oldest first\" item to the menu of the inbox title. When it is on, the main inbox shows the oldest chats first. Pinned chats and the other spaces keep their order.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.63.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "markgyoni/beeper-patches",
+   "url": "https://github.com/markgyoni/beeper-patches",
+   "stars": 1,
+   "updated": "2026-12-25",
+   "author": "markgyoni",
+   "description": "Morphe patches for the Beeper Android app",
+   "changelogUrl": "https://raw.githubusercontent.com/markgyoni/beeper-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=markgyoni/beeper-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off the Sentry crash reports and the RudderStack usage analytics.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Hide merge suggestions",
+     "description": "Hides the card in chats that suggests to merge the chat with another one. Chats can still be merged by hand.",
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Hide rating and update popups",
+     "description": "Hides the \"Rate Beeper\" and Google Play update popups in the inbox. Popups about sync, verification and the recovery code are kept.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Hide transcribe button",
+     "description": "Hides the transcribe button below voice messages in chats. Existing transcriptions and auto-transcribe are not changed.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Inbox order option",
+     "description": "Adds an \"Oldest first\" item to the menu of the inbox title. When it is on, the main inbox shows the oldest chats first. Pinned chats and the other spaces keep their order.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Developer tools",
+     "description": "Adds a switch that shows the internal developer tools of Beeper in its settings. It is off by default, because some of the tools can delete data.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Disable usage analytics",
+     "description": "Turns off the RudderStack usage analytics. Crash reports are still sent to Beeper.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Edit history",
+     "description": "Adds a switch that saves the old text when a message is edited. Tap the \"Edited\" label of a message to see it. It is off by default. Only works for edits that arrive while it is on.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Google login",
+     "description": "Makes \"Continue with Google\" work in the patched app. Needs MicroG 8 or newer from Morphe. Notifications and everything else still use Google Play services.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Hide upgrade banners",
+     "description": "Hides the subscription warning in the inbox, the \"Upgrade for more\" text when you add chat accounts, and the Incognito Mode trial advert. It does not change what your plan includes.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Keep deleted messages",
+     "description": "Adds switches that keep the text of messages that others delete, and of disappearing messages. Both are off by default. Only works for messages that are removed while the patch is on.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a \"Morphe\" page at the bottom of the Beeper settings, where the other patches can be turned on and off. Without this patch, the other patches use their default settings.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "package": "com.wispr.flowapp",
+ "name": "Wispr Flow",
+ "bundles": [
+  {
+   "repo": "XBadFellaX/BadFella-Patches",
+   "url": "https://github.com/XBadFellaX/BadFella-Patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "XBadFellaX",
+   "description": "Community app patches by BadFella.",
+   "changelogUrl": "https://raw.githubusercontent.com/XBadFellaX/BadFella-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=XBadFellaX/BadFella-Patches",
+   "patches": [
+    {
+     "name": "Dark mode",
+     "description": "Enables dark theme and replaces hard-coded light surfaces and text colors with a dark palette.",
+     "default": true,
+     "versions": [
+      "com.wispr.flowapp@2.9.0",
+      "com.wispr.flowapp@2.9.1"
+     ]
+    },
+    {
+     "name": "Play Store install source",
+     "description": "Reports the app as installed from the Play Store, so the bundled Play licensing check accepts a re-signed build.",
+     "default": true,
+     "versions": [
+      "com.wispr.flowapp@2.9.0",
+      "com.wispr.flowapp@2.9.1"
+     ]
+    },
+    {
+     "name": "Unlimited words",
+     "description": "Removes the free-plan weekly word limit, so dictation keeps working past the quota.",
+     "default": true,
+     "versions": [
+      "com.wispr.flowapp@2.9.0",
+      "com.wispr.flowapp@2.9.1"
+     ]
+    },
+    {
+     "name": "Unlock Pro status",
+     "description": "Makes Wispr Flow report an active Pro subscription.",
+     "default": true,
+     "versions": [
+      "com.wispr.flowapp@2.9.0",
+      "com.wispr.flowapp@2.9.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "v4inwald/wispr-flow-patches",
+   "url": "https://github.com/v4inwald/wispr-flow-patches",
+   "stars": 2,
+   "updated": "2026-11-16",
+   "author": "v4inwald",
+   "description": "Patches for the Wispr Flow Android app: reverse-engineering evidence, a standalone smali pipeline, and the two hooks that make a re-signed build run",
+   "changelogUrl": "https://raw.githubusercontent.com/v4inwald/wispr-flow-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=v4inwald/wispr-flow-patches",
+   "patches": [
+    {
+     "name": "Play Store install source",
+     "description": "Reports the app as installed from the Play Store, so the bundled Play licensing check accepts a re-signed build.",
+     "default": true,
+     "versions": [
+      "com.wispr.flowapp@2.8.7"
+     ]
+    },
+    {
+     "name": "Unlimited words",
+     "description": "Removes the free-plan weekly word limit, so dictation keeps working past the quota.",
+     "default": true,
+     "versions": [
+      "com.wispr.flowapp@2.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ryan-c-official/morphe-patches",
+   "url": "https://github.com/ryan-c-official/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-26",
+   "author": "ryan-c-official",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/ryan-c-official/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ryan-c-official/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable license check",
+     "description": "Removes the PairIP licence check from the app's Application shell com.pairip.application.Application. The app no longer binds to the Play licensing service or terminates itself when the Play Store is missing, so it runs on de-Googled devices and emulators without Play services.",
+     "default": true,
+     "versions": [
+      "com.wispr.flowapp@2.9.0",
+      "com.wispr.flowapp@2.9.1"
+     ]
+    },
+    {
+     "name": "Voice input method",
+     "description": "Registers Wispr Flow as a system Voice Input method, so it appears in Settings -> Voice input. Selecting it makes the dictation bubble appear when a keyboard mic is pressed.",
+     "default": true,
+     "versions": [
+      "com.wispr.flowapp@2.9.0",
+      "com.wispr.flowapp@2.9.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

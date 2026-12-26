@@ -1,0 +1,30 @@
+{
+ "package": "com.mb.android",
+ "name": "Emby",
+ "bundles": [
+  {
+   "repo": "XBadFellaX/BadFella-Patches",
+   "url": "https://github.com/XBadFellaX/BadFella-Patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "XBadFellaX",
+   "description": "Community app patches by BadFella.",
+   "changelogUrl": "https://raw.githubusercontent.com/XBadFellaX/BadFella-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=XBadFellaX/BadFella-Patches",
+   "patches": [
+    {
+     "name": "Emby client unlock",
+     "description": "Enables local in-app feature gates using Kirlif's observed approach. Does not grant server Premiere entitlements.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Emby remove Firebase and DataTransport",
+     "description": "Removes Firebase/DataTransport SDK classes and manifest components. Disables Firebase push messaging; keeps Cast and billing libraries.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

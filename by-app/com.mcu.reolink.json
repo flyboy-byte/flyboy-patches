@@ -1,0 +1,244 @@
+{
+ "package": "com.mcu.reolink",
+ "name": "Reolink",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Change package name",
+     "description": "Installs Reolink under its own package name, alongside the Reolink from the Play Store. On by default, because a patched copy cannot update the Play Store Reolink.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name that differs from com.mcu.reolink.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.mcu.reolink",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Changes Reolink's app name and launcher icon. Defaults to \"Reolink AA\" with the Reolink AA icon; Reolink's original icon is also available.",
+     "default": true,
+     "options": [
+      {
+       "key": "customName",
+       "title": "App name",
+       "description": "Name shown in the launcher, on the car screen and in app information. Leave empty to keep Reolink.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Reolink AA",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Launcher icon applied when patching.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "aa",
+       "values": {
+        "Reolink AA (default)": "aa",
+        "Original Reolink": "original"
+       }
+      }
+     ],
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    },
+    {
+     "name": "Custom layout for Android Auto",
+     "description": "On a car screen, shows Reolink's phone layout across the whole width: the overview and the camera page with its controls, Playback and Quick reply. Full screen still shows the video alone, and Back returns from it and then to the overview, without rotating. Applies on every screen other than the phone's own, whichever car host shows it. Nothing changes on the phone.",
+     "default": true,
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    },
+    {
+     "name": "Doorbell calls through Android Auto",
+     "description": "Experimental. Presents doorbell rings as native Telecom audio calls for Android Auto's Answer, Reject, Hang up and mute controls. Keeps the visitor connection inside Reolink without opening a video screen. Needs microphone permission; real car audio acceptance is pending.",
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    },
+    {
+     "name": "Fix push notification registration",
+     "description": "Uses Reolink's original Firebase installation identity so the re-signed app can register for push notifications, also with a changed package name. Keeps Android's installed identity and native FCM delivery.",
+     "default": true,
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    },
+    {
+     "name": "Parked app for Android Auto",
+     "description": "Declares Reolink a parked video app, so Android Auto and car hosts like DriveDeck list it on the car screen by themselves. Android Auto still needs Unknown sources in its developer settings for a patched app.",
+     "default": true,
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "CasketPizza/MorphePatches",
+   "url": "https://github.com/CasketPizza/MorphePatches",
+   "stars": 4,
+   "updated": "2026-12-16",
+   "author": "CasketPizza",
+   "description": "Casket Pizza's oven for baking Morphe patches. 😘🤌",
+   "changelogUrl": "https://raw.githubusercontent.com/CasketPizza/MorphePatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CasketPizza/MorphePatches",
+   "patches": [
+    {
+     "name": "Change package name",
+     "description": "Installs Reolink under its own package name, alongside the Reolink from the Play Store. On by default, because a patched copy cannot update the Play Store Reolink.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name that differs from com.mcu.reolink.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "app.morphe.mcu.reolink",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Changes Reolink's app name and launcher icon. Defaults to \"Reolink AA\" with the Reolink AA icon; Reolink's original icon is also available.",
+     "default": true,
+     "options": [
+      {
+       "key": "customName",
+       "title": "App name",
+       "description": "Name shown in the launcher, on the car screen and in app information. Leave empty to keep Reolink.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Reolink AA",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Launcher icon applied when patching.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "aa",
+       "values": {
+        "Reolink AA (default)": "aa",
+        "Original Reolink": "original"
+       }
+      }
+     ],
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    },
+    {
+     "name": "Custom layout for Android Auto",
+     "description": "On a car screen, shows Reolink's phone layout across the whole width: the overview and the camera page with its controls, Playback and Quick reply. Full screen still shows the video alone, and Back returns from it and then to the overview, without rotating. Applies on every screen other than the phone's own, whichever car host shows it. Nothing changes on the phone.",
+     "default": true,
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    },
+    {
+     "name": "Doorbell calls through Android Auto",
+     "description": "Experimental. Presents doorbell rings as native Telecom audio calls for Android Auto's Answer, Reject, Hang up and mute controls. Keeps the visitor connection inside Reolink without opening a video screen. Needs microphone permission; real car audio acceptance is pending.",
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    },
+    {
+     "name": "Fix push notification registration",
+     "description": "Uses Reolink's original Firebase installation identity so the re-signed app can register for push notifications, also with a changed package name. Keeps Android's installed identity and native FCM delivery.",
+     "default": true,
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    },
+    {
+     "name": "Parked app for Android Auto",
+     "description": "Declares Reolink a parked video app, so Android Auto and car hosts like DriveDeck list it on the car screen by themselves. Android Auto still needs Unknown sources in its developer settings for a patched app.",
+     "default": true,
+     "versions": [
+      "com.mcu.reolink@4.64.3.20261023"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Woyken/reolink-morphe-patches",
+   "url": "https://github.com/Woyken/reolink-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "Woyken",
+   "description": "Personal Morphe patches for Reolink and Phone by Google: PiP fixes, quieter live view, and silent call recording announcements",
+   "changelogUrl": "https://raw.githubusercontent.com/Woyken/reolink-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Woyken/reolink-morphe-patches",
+   "patches": [
+    {
+     "name": "Fix PiP after lock",
+     "description": "Keeps the PiP stream alive when the screen is locked and makes the expand button reopen the live player after unlocking, instead of dismissing the window.",
+     "default": true,
+     "versions": [
+      "com.mcu.reolink@4.65.4.20261130"
+     ]
+    },
+    {
+     "name": "Hide Cloud Events",
+     "description": "Removes the Cloud Events button and its notification dot from the live view bottom bar. Cloud recording itself is untouched; this only removes the shortcut.",
+     "default": true,
+     "versions": [
+      "com.mcu.reolink@4.65.4.20261130"
+     ]
+    },
+    {
+     "name": "Hide Tap to Talk",
+     "description": "Removes the large Tap to Talk microphone and label from the live view. Two-way audio is not otherwise changed.",
+     "default": true,
+     "versions": [
+      "com.mcu.reolink@4.65.4.20261130"
+     ]
+    },
+    {
+     "name": "Hide alarm bell",
+     "description": "Removes the manual-alarm bell button from the PlayerV2 live view top bar.",
+     "default": true,
+     "versions": [
+      "com.mcu.reolink@4.65.4.20261130"
+     ]
+    },
+    {
+     "name": "Keep awake in PiP",
+     "description": "Prevents the screen from timing out while the picture-in-picture window exists.",
+     "default": true,
+     "versions": [
+      "com.mcu.reolink@4.65.4.20261130"
+     ]
+    }
+   ]
+  }
+ ]
+}

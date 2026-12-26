@@ -1,0 +1,101 @@
+{
+ "package": "com.goodreads",
+ "name": "Goodreads",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Custom font",
+     "description": "Lets you use your system font or a font file you pick for the app's text, in the Settings screen under Theme.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.goodreads@2.78.0 Build 4"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.goodreads@2.78.0 Build 4"
+     ]
+    },
+    {
+     "name": "Fix sign-in",
+     "description": "Makes signing in work in the patched app.",
+     "default": true,
+     "category": "Fix",
+     "versions": [
+      "com.goodreads@2.78.0 Build 4"
+     ]
+    },
+    {
+     "name": "Hide Help button",
+     "description": "Removes the Help button from the More menu.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.goodreads@2.78.0 Build 4"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes banner, feed, search, book page and web page ads.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.goodreads@2.78.0 Build 4"
+     ]
+    },
+    {
+     "name": "Material 3 Expressive",
+     "description": "Rounds cards, covers, buttons and sheets, fills the search bar, marks the open tab with a pill and turns shelves, reading activity, genres, the book page and profiles into cards and the More menu into filled tiles.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.goodreads@2.78.0 Build 4"
+     ]
+    },
+    {
+     "name": "Material You",
+     "description": "Uses your wallpaper's colors (Android 12+).",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.goodreads@2.78.0 Build 4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Disables all ads contained within the UI.",
+     "default": true,
+     "versions": [
+      "com.goodreads@2.75.0 Build 3"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "package": "com.newstargames.newstarsoccer",
+ "name": "New Star Soccer",
+ "bundles": [
+  {
+   "repo": "legendsciber/morphe-patches",
+   "url": "https://github.com/legendsciber/morphe-patches",
+   "stars": 23,
+   "updated": "2026-12-22",
+   "author": "legendsciber",
+   "description": "legendsciber's Patches - Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/legendsciber/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=legendsciber/morphe-patches",
+   "patches": [
+    {
+     "name": "New Star Soccer Free IAP",
+     "description": "Every shop item is granted instantly and free when bought, without launching Google Play billing.",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.34"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Convert IAP items to Star Bux",
+     "description": "Converts real-money boots, Super NRG drinks, and Pro/Expert agents and trainers into Star Bux purchases in both modern and classic UI, and replaces the dead Buy Bux redirect with an in-game insufficient-funds banner.",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.35"
+     ]
+    },
+    {
+     "name": "Disable Google Play Games",
+     "description": "Disables broken Google Play Games auto-sign-in on re-signed APKs and hides the dead Play Games button on the Career screen (modern and classic UI).",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.35"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Blocks interstitial and promo ads and hides the \"Games we like\" button while keeping opt-in rewarded videos.",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.35"
+     ]
+    },
+    {
+     "name": "Disable analytics and tracking",
+     "description": "Disables analytics, startup telemetry, and advertising ID permissions.",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.35"
+     ]
+    },
+    {
+     "name": "Disable remote config and cloud overrides",
+     "description": "Blocks remote config and cached DLC overrides so local patches are never overwritten, and speeds up startup.",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.35"
+     ]
+    },
+    {
+     "name": "Disable retention notifications",
+     "description": "Prevents the game from scheduling local \"come back and play\" reminder notifications whenever it goes to the background.",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.35"
+     ]
+    },
+    {
+     "name": "Enhanced replays and MP4/GIF export",
+     "description": "Adds a Replay Studio button during goal replays to customize playback speed, loop, slow-mo overlays, all-chance replays, and export clean HUD-free MP4 videos or animated GIFs.",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.35"
+     ]
+    },
+    {
+     "name": "Fix text input backspace",
+     "description": "Fixes backspace when typing names in the game by using the in-game keyboard, which has a working delete button.",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.35"
+     ]
+    },
+    {
+     "name": "Retro season selector",
+     "description": "Prompts to choose a historical club database (2011–2026) bundled in the APK whenever you start a new career. Existing careers are unaffected.",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.35"
+     ]
+    },
+    {
+     "name": "Save backup and restore",
+     "description": "Adds a Backup button to the Career screen (modern and classic UI) to export and restore your full save via the system file picker, with automatic rollback protection.",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.35"
+     ]
+    },
+    {
+     "name": "Unlock Pro features",
+     "description": "Unlocks the Pro license, ad removal, pitches/weather, and special balls locally.",
+     "default": true,
+     "versions": [
+      "com.newstargames.newstarsoccer@4.35"
+     ]
+    }
+   ]
+  }
+ ]
+}

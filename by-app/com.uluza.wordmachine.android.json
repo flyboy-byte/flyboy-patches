@@ -1,0 +1,34 @@
+{
+ "package": "com.uluza.wordmachine.android",
+ "name": "Word Finder",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics and Firebase Sessions from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.uluza.wordmachine.android@2.4.1+fdc365c4"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner, full-screen and rewarded video ads, the ad consent form, Market offers, the Rate App entry and the review prompt. Start on the Ghost Mode page opens Ghost Mode for 15 minutes without a video. Restore Purchases replaces Market in the menu.",
+     "default": true,
+     "versions": [
+      "com.uluza.wordmachine.android@2.4.1+fdc365c4"
+     ]
+    }
+   ]
+  }
+ ]
+}

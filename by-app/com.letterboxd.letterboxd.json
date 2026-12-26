@@ -1,0 +1,419 @@
+{
+ "package": "com.letterboxd.letterboxd",
+ "name": "Letterboxd",
+ "bundles": [
+  {
+   "repo": "RookieEnough/De-Vanced",
+   "url": "https://github.com/RookieEnough/De-Vanced",
+   "stars": 1408,
+   "updated": "2026-12-26",
+   "author": "RookieEnough",
+   "description": "ReVanced patches, migrated to Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/RookieEnough/De-Vanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RookieEnough/De-Vanced",
+   "patches": [
+    {
+     "name": "Hide ads",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Unlock app icons",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "mvaishak/letterboxd-morphe-patches",
+   "url": "https://github.com/mvaishak/letterboxd-morphe-patches",
+   "stars": 40,
+   "updated": "2026-12-24",
+   "author": "mvaishak",
+   "description": "Theming and quality-of-life patches for Letterboxd on Android, built for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/mvaishak/letterboxd-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mvaishak/letterboxd-morphe-patches",
+   "patches": [
+    {
+     "name": "Adult posters",
+     "description": "Add a switch in Letterboxd Mods to show unblurred adult film posters.",
+     "versions": [
+      "com.letterboxd.letterboxd@3.6.7",
+      "com.letterboxd.letterboxd@3.6.9",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.15"
+     ]
+    },
+    {
+     "name": "Appearance",
+     "description": "Choose OLED black, accent colours, and navigation styles in Letterboxd Mods. Requires Android 12+.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Automatic translation",
+     "description": "Translate reviews and comments into your language, manually or as you scroll.",
+     "versions": [
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.15"
+     ]
+    },
+    {
+     "name": "Custom artwork",
+     "description": "Choose posters, backdrops, and title logos from TMDB or image URLs.",
+     "default": true,
+     "versions": [
+      "com.letterboxd.letterboxd@3.5.4",
+      "com.letterboxd.letterboxd@3.5.6",
+      "com.letterboxd.letterboxd@3.6.7",
+      "com.letterboxd.letterboxd@3.6.9",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.15"
+     ]
+    },
+    {
+     "name": "Denser poster grid",
+     "description": "Reduce poster spacing for larger, closer grids.",
+     "default": true,
+     "options": [
+      {
+       "key": "density",
+       "title": "Grid density",
+       "description": "How tightly posters are packed.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "compact",
+       "values": {
+        "Cozy (near default)": "cozy",
+        "Compact": "compact",
+        "Dense": "dense"
+       }
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Film release alerts",
+     "description": "Set reminders for upcoming film releases from the film page.",
+     "default": true,
+     "versions": [
+      "com.letterboxd.letterboxd@3.6.7",
+      "com.letterboxd.letterboxd@3.6.9",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.15"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Remove advertising banners throughout the app.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide sponsored content",
+     "description": "Hide the sponsored Spotlight trailer on Home. Adjustable in Letterboxd Mods.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "IMDb film details",
+     "description": "Adds Trivia, Parents Guide, Technical Specs, and Soundtrack tabs to film pages.",
+     "versions": [
+      "com.letterboxd.letterboxd@3.6.7",
+      "com.letterboxd.letterboxd@3.6.9",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.15"
+     ]
+    },
+    {
+     "name": "Letterboxd Mods",
+     "description": "Open your Profile tab, then press and hold the settings gear at the top. Includes list copying, app icons, smoother credits, and adjustable stars and rating haptics.",
+     "default": true,
+     "options": [
+      {
+       "key": "revealStyle",
+       "title": "Cover",
+       "description": "Initial rating cover. You can change the cover and reveal animation later in Letterboxd Mods.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "panel",
+       "values": {
+        "Frosted panel": "panel",
+        "Tap-to-show link": "link",
+        "Shimmer (Telegram-style)": "shimmer",
+        "Tap to burst": "burst"
+       }
+      }
+     ],
+     "versions": [
+      "com.letterboxd.letterboxd@3.6.7",
+      "com.letterboxd.letterboxd@3.6.9",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.15"
+     ]
+    },
+    {
+     "name": "Material You theme",
+     "description": "Use wallpaper colours on Android 12+. Replaces OLED and navigation bar colour controls.",
+     "versions": []
+    },
+    {
+     "name": "Profile badge",
+     "description": "Choose a badge for your profile. Only visible on this device.",
+     "versions": [
+      "com.letterboxd.letterboxd@3.6.7",
+      "com.letterboxd.letterboxd@3.6.9",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.15"
+     ]
+    },
+    {
+     "name": "Where to Watch",
+     "description": "Show streaming offers for your selected services and country.",
+     "default": true,
+     "versions": [
+      "com.letterboxd.letterboxd@3.6.7",
+      "com.letterboxd.letterboxd@3.6.9",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.15"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ethanm6/letterboxd-stremio-morphe-patch",
+   "url": "https://github.com/ethanm6/letterboxd-stremio-morphe-patch",
+   "stars": 10,
+   "updated": "2026-10-17",
+   "author": "ethanm6",
+   "description": "Morphe patches for the Letterboxd app: Stremio/Nuvio button, hide video store, hide where-to-watch row, and hide Spotlight ad promos",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=ethanm6/letterboxd-stremio-morphe-patch",
+   "patches": [
+    {
+     "name": "Add Stremio button",
+     "description": "Adds a purple Stremio button directly below the trailer button on film pages, styled identically to it. Takes the trailer button's position when there is no trailer. Opens the film directly in the Stremio app or web player.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide Spotlight Ad",
+     "description": "Hides the sponsored \"Spotlight\" ad card on the home feed. Can be toggled independently of the other patches.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide Video Store",
+     "description": "Hides the \"Rent from Letterboxd Video Store\" banner on film pages, the video store carousel row on the home feed, and the \"Letterboxd Video Store\" row in the search page's \"Browse by\" list. Can be toggled independently of the other patches.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide Where to Watch",
+     "description": "Hides the \"Where to watch\" streaming-service icon row on film pages. Can be toggled independently of the other patches.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "kim20598/hakim-morphe-patches",
+   "url": "https://github.com/kim20598/hakim-morphe-patches",
+   "stars": 8,
+   "updated": "2026-10-04",
+   "author": "kim20598",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/kim20598/hakim-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kim20598/hakim-morphe-patches",
+   "patches": [
+    {
+     "name": "Appearance",
+     "description": "In-app appearance controls, adjustable from the Letterboxd Mods screen without re-patching: a dark surface theme (Pure Black / Purple / Midnight Blue), a custom accent colour (presets or any hex), and the bottom-navigation selected style. Applied at runtime via resource overlays on Android 12 and later. Needs the \"Mod settings\" patch. If the separate \"Material You theme\" patch is also applied, its OLED and nav-bar-match switches are disabled here automatically — the two theming systems can't run at once.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Brighter Watched-by stars",
+     "description": "Other people's star ratings in a film's \"Watched by\" row use a very dark grey (#445566) that is hard to read, especially on a black theme. This switches them to the lighter grey (#99AABB) the rest of the app already uses for other people's ratings. A small legibility fix, on by default.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Custom poster (local)",
+     "description": "Adds \"Custom poster\", \"Custom backdrop\", and \"Use as profile backdrop\" rows to a film's action sheet. Custom images are stored locally, applied instantly, persist across navigation, and are included in Mod settings export/import. Also unlocks all Pro app icons (a purely local toggle).",
+     "versions": []
+    },
+    {
+     "name": "Denser poster grid",
+     "description": "Tightens the spacing around posters in grids so they render larger and closer together. Does not change the number of columns.",
+     "default": true,
+     "options": [
+      {
+       "key": "density",
+       "title": "Grid density",
+       "description": "How tightly posters are packed.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "compact",
+       "values": {
+        "Cozy (near default)": "cozy",
+        "Compact": "compact",
+        "Dense": "dense"
+       }
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Force Patron (local)",
+     "description": "Makes the app treat your own account as Patron locally, so Patron-only screens and pickers appear. Purely cosmetic — the server still knows the real tier, so anything that saves (posters, backdrops) or fetches Patron-only data will not actually work. Off by default.",
+     "versions": []
+    },
+    {
+     "name": "Hide ads",
+     "description": "Stops the Google AdMob banners shown to free accounts from loading anywhere in the app. On by default.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Material You theme",
+     "description": "Repaints Letterboxd's dark chrome — window background, surfaces, cards, the top bar, tab strip, bottom nav and sheets — from the device's Material You palette on Android 12+ (no effect below). No accent or OLED options here; those live in the \"Mod settings\" screen — but that screen's \"Pure black (OLED)\" and \"Match bottom nav\" switches turn themselves off while this patch is applied, since it already repaints those surfaces on its own. No effect on Jetpack Compose screens.",
+     "versions": []
+    },
+    {
+     "name": "Mod settings",
+     "description": "HOW TO OPEN: long-press the settings gear on your profile tab. — This adds a \"Letterboxd Mods\" screen that collects the other patches' options (theme, accent, hide ratings, hide video store, hide where to watch, open in player, match bottom nav, etc.) so you can change them inside the app instead of re-patching. Some changes apply immediately, others after a restart, and you'll be prompted either way.",
+     "default": true,
+     "options": [
+      {
+       "key": "revealStyle",
+       "title": "Cover",
+       "description": "How the hidden rating is covered, before you've changed it from the Mods screen. 'Frosted panel' is an opaque panel with an eye glyph; 'Tap-to-show link' is a plain text link under the section title; 'Shimmer' is a continuously animating particle field; 'Tap to burst' is a static particle field that scatters when tapped. The Mods screen also has a separate \"Reveal animation\" (default / crumble / confetti) that changes how tapping any of the three opaque covers disappears, independent of which one you pick here.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "panel",
+       "values": {
+        "Frosted panel": "panel",
+        "Tap-to-show link": "link",
+        "Shimmer (Telegram-style)": "shimmer",
+        "Tap to burst": "burst"
+       }
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Theme (baked in)",
+     "description": "Bakes a dark surface theme directly into the APK at patch time. Works on every Android version, including below 12 where the runtime \"Appearance\" theme picker can't run. Changing theme later requires re-patching.",
+     "options": [
+      {
+       "key": "theme",
+       "title": "Theme",
+       "description": "Which surface theme to bake into the APK.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "stock",
+       "values": {
+        "Stock (Letterboxd's own colours)": "stock",
+        "Pure Black (OLED)": "oled",
+        "Purple": "purple",
+        "Midnight Blue": "midnight"
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "feixiangdao/letterboxd-stremio-nuvio-morphe-patch",
+   "url": "https://github.com/feixiangdao/letterboxd-stremio-nuvio-morphe-patch",
+   "stars": 3,
+   "updated": "2026-09-29",
+   "author": "feixiangdao",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=feixiangdao/letterboxd-stremio-nuvio-morphe-patch",
+   "patches": [
+    {
+     "name": "Add Stremio + Nuvio buttons",
+     "description": "Adds separate Stremio and Nuvio buttons to Letterboxd film pages. Both open the current film directly using its IMDb ID.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "trvnce/letterboxd-patches",
+   "url": "https://github.com/trvnce/letterboxd-patches",
+   "stars": 2,
+   "updated": "2026-12-22",
+   "author": "trvnce",
+   "description": "Letterboxd patches for Bardo (Plex client). Compatible with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/trvnce/letterboxd-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=trvnce/letterboxd-patches",
+   "patches": [
+    {
+     "name": "Bardo bridge",
+     "description": "Permite a Bardo usar Letterboxd con tu sesión: leer notas, amigos, reseñas y tu diario, y actualizar tu watchlist y tu diario. Solo responde a Bardo (comprueba su firma).",
+     "default": true,
+     "versions": [
+      "com.letterboxd.letterboxd@any (experimental)",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.7"
+     ]
+    },
+    {
+     "name": "Bardo buttons",
+     "description": "Añade a la ficha de película el logo de Bardo junto al botón de tráiler (abre la película en Bardo: la ficha del servidor si está en Plex, o la de Descubrir).",
+     "default": true,
+     "versions": [
+      "com.letterboxd.letterboxd@any (experimental)",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.7"
+     ]
+    },
+    {
+     "name": "Bardo recently added",
+     "description": "Añade al inicio una fila «Recién llegado a Bardo» con las últimas películas de tu servidor (en el hueco del Video Store). Bardo solo deja ids de TMDB en el puente; los pósters son los de Letterboxd. Necesita «Bardo bridge».",
+     "default": true,
+     "versions": [
+      "com.letterboxd.letterboxd@any (experimental)",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.7"
+     ]
+    },
+    {
+     "name": "Bardo watchlist filter",
+     "description": "En los filtros de una watchlist, «Service» ofrece Bardo (con su logo): deja solo las películas que están en tu servidor (según lo que Bardo deja en el puente). Necesita «Bardo bridge».",
+     "default": true,
+     "versions": [
+      "com.letterboxd.letterboxd@any (experimental)",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.7"
+     ]
+    },
+    {
+     "name": "Bardo where to watch",
+     "description": "Añade el logo de Bardo a «Dónde verlo» cuando la película está en tu servidor (según lo que Bardo deja en el puente). El distintivo OWN sigue siendo el de Letterboxd.",
+     "default": true,
+     "versions": [
+      "com.letterboxd.letterboxd@any (experimental)",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.7"
+     ]
+    },
+    {
+     "name": "Hide Video Store",
+     "description": "Oculta el Video Store de Letterboxd: el banner de alquiler de la ficha, el carrusel del inicio y la fila de «Browse by» del buscador.",
+     "default": true,
+     "versions": [
+      "com.letterboxd.letterboxd@any (experimental)",
+      "com.letterboxd.letterboxd@3.6.14",
+      "com.letterboxd.letterboxd@3.6.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

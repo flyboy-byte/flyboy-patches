@@ -1,0 +1,42 @@
+{
+ "package": "com.greycastel.waypoint",
+ "name": "Waypoint",
+ "bundles": [
+  {
+   "repo": "0x11DFE/morphe-patches",
+   "url": "https://github.com/0x11DFE/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-02",
+   "author": "0x11DFE",
+   "description": "Patches for use with Morphe by 0x11DFE",
+   "changelogUrl": "https://raw.githubusercontent.com/0x11DFE/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=0x11DFE/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Empties com.pairip.licensecheck.LicenseClient.checkLicense so PairIP does not kill the re-signed APK. Works on any app that ships this class.",
+     "default": true,
+     "versions": [
+      "com.greycastel.waypoint@1.10.1"
+     ]
+    },
+    {
+     "name": "Skip Waypoint onboarding paywall",
+     "description": "Skips the paywall after the tutorial: it runs the app's own free-choice handler (completeOnboarding, then home) and renders nothing. Fails cleanly when the bundle changes.",
+     "default": true,
+     "versions": [
+      "com.greycastel.waypoint@1.10.1"
+     ]
+    },
+    {
+     "name": "Unlock Waypoint Pro",
+     "description": "Unlocks Waypoint Pro. The getCustomerInfo bridge and the hybridcommon mapper report a fake active lifetime entitlement (waypoint_lifetime), so it works even when api.revenuecat.com is unreachable.",
+     "default": true,
+     "versions": [
+      "com.greycastel.waypoint@1.10.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

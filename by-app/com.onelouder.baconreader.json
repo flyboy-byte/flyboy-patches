@@ -1,0 +1,659 @@
+{
+ "package": "com.onelouder.baconreader",
+ "name": "BaconReader",
+ "bundles": [
+  {
+   "repo": "wchill/patcheddit",
+   "url": "https://github.com/wchill/patcheddit",
+   "stars": 888,
+   "updated": "2026-12-20",
+   "author": "wchill",
+   "description": "Morphe patches for reddit apps",
+   "changelogUrl": "https://raw.githubusercontent.com/wchill/patcheddit/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=wchill/patcheddit",
+   "patches": [
+    {
+     "name": "BaconReader Morphe settings",
+     "description": "Adds a Morphe settings menu for included patches, with exception and fatal crash log viewers.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix Redgifs API",
+     "description": "Fetches a fresh Redgifs API token so Redgifs videos load.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix broken markdown links",
+     "description": "Repairs malformed user and subreddit links while preserving code and ordinary links.",
+     "default": true,
+     "category": "Links",
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix comment video links",
+     "description": "Restores native playback of Reddit videos embedded in comments.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix escaped URLs",
+     "description": "Fixes URLs broken by backslash-escaped punctuation in Reddit posts and comments.",
+     "default": true,
+     "category": "Links",
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Log exceptions",
+     "description": "Logs reported errors and fatal crashes, viewable in Morphe settings.",
+     "default": true,
+     "category": "Diagnostics",
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Permanently disable NSFW",
+     "description": "Adds an NSFW lock that cannot be turned off in app settings. Does not activate it automatically.",
+     "category": "Content filtering",
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Prefer high refresh rate",
+     "description": "Requests a high display refresh rate on adaptive-refresh devices.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Reddit API fixes",
+     "description": "Restores Reddit API access and login with the fixes required by this app.",
+     "default": true,
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Leave empty to use the RedReader 1.27 default. Custom values must contain exactly 22 letters, digits, underscores or hyphens.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.27",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Restores saved OAuth options from before 2.3.0. Includes Reddit API fixes. Launch the updated app once to save these values in its API settings before deselecting this patch.",
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Leave empty to use the RedReader 1.27 default. Custom values must contain exactly 22 letters, digits, underscores or hyphens.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader 1.27's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.27",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Universal content filtering",
+     "description": "Adds configurable local filters for posts and comment branches.",
+     "default": true,
+     "category": "Content filtering",
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "brealorg/breal-morphe-patches",
+   "url": "https://github.com/brealorg/breal-morphe-patches",
+   "stars": 107,
+   "updated": "2026-10-24",
+   "author": "brealorg",
+   "description": "Archived. Unofficial Morphe patch bundle (Boost frozen at 1.12.12). Boost is officially back: github.com/rubenmayayo/boost-for-reddit",
+   "changelogUrl": "https://raw.githubusercontent.com/brealorg/breal-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=brealorg/breal-morphe-patches",
+   "patches": [
+    {
+     "name": "Fix Redgifs API",
+     "description": "Fetches a fresh Redgifs API token so Redgifs videos load.",
+     "default": true,
+     "category": "Media",
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Modify login WebView",
+     "description": "Adjusts the Reddit login page to prevent sign-in problems.",
+     "default": true,
+     "category": "Login & API",
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Restores functionality of the app by using custom client ID.",
+     "default": true,
+     "category": "Login & API",
+     "options": [
+      {
+       "key": "client-id",
+       "title": "OAuth client ID",
+       "description": "The Reddit OAuth client ID. Refer to Patcheddit documentation for more information on what to put here.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "redirect-uri",
+       "title": "Redirect URI",
+       "description": "The Reddit OAuth redirect URI. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader's redirect URI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "user-agent",
+       "title": "User agent",
+       "description": "The app's user agent. Refer to Patcheddit documentation for more information on what to put here. Default value is RedReader's user agent.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.25.1",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JoanComasFdz/baconreader-morphe-patches",
+   "url": "https://github.com/JoanComasFdz/baconreader-morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-25",
+   "author": "JoanComasFdz",
+   "description": "Morphe patches to bring BaconReader back to love",
+   "changelogUrl": "https://raw.githubusercontent.com/JoanComasFdz/baconreader-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoanComasFdz/baconreader-morphe-patches",
+   "patches": [
+    {
+     "name": "Account colors",
+     "description": "Lets you pick a color for each account in the menu, and shows the color of the account in use as a line under the toolbars.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Christmas theme",
+     "description": "Puts a Santa hat and snow on the toolbars from December 1 to January 6, and Santa's sleigh crosses the bottom of the screen every two minutes.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Clearer quotes",
+     "description": "Draws quotes in comments and posts with a thicker line set apart from the text, in a color you pick, the color of user names by default.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Disable feedback popup",
+     "description": "Disables the \"Please take a few moments to provide feedback about BaconReader\" popup.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Disable final release announcement",
+     "description": "Disables the \"FINAL RELEASE ANNOUNCEMENT!\" popup that says goodbye when the app starts.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Disable unavailable sidebar",
+     "description": "Disables \"View Sidebar\" on Front Page, All, Popular, Friends and multireddits, which have no sidebar.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Embed comment images",
+     "description": "Adds options to show GIFs, image links, Imgur albums and emotes in comments and posts as images, play videos uploaded in comments and video links, show bare YouTube links with the video title and thumbnail, and show bare X and Bluesky links as the post.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Export and import settings",
+     "description": "Adds Export settings and Import settings to the patches' settings, which save BaconReader's settings, the patches' settings and the accounts' colors to a YAML file, and restore them from it.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix Imgur API",
+     "description": "Fixes Imgur albums and galleries not loading, and image uploads in comments and posts failing.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix Open in Browser and Share",
+     "description": "Makes \"Open in Browser\" and \"Share\" in BaconReader's browser use the page it shows, not the first one.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix Reddit links",
+     "description": "Opens Reddit's share links, and links to galleries, to videos, to posts without their subreddit and to posts on a user's profile, in the app instead of its browser.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix Redgifs API",
+     "description": "Fixes Redgifs media not loading by using temporary Redgifs API tokens.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix empty saved files",
+     "description": "Fixes saving media to the device also creating an empty file.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix list thumbnails",
+     "description": "Fixes empty thumbnails in the post list, shows a preview as thumbnail for link posts and crossposted galleries and as image in the card of galleries, and blurs the thumbnails of NSFW and spoiler posts.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix load more comments",
+     "description": "Makes \"load more comments\" load the hidden comments again.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix lost post votes",
+     "description": "Fixes votes on a post disappearing from the post list when made while its comments load.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix meme templates",
+     "description": "Fixes the meme templates of the drawing screen not loading, with Imgflip's most used templates.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix slide show",
+     "description": "Fits each post of the Slide Show View to the screen, and lets a post's long text scroll in it.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Fix unread messages",
+     "description": "Turns the orange inbox envelope back to normal when the last unread message is marked as read, marks as read the unread messages the inbox doesn't show, and removes \"Mark unread\", which Reddit no longer supports.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Flair filter",
+     "description": "Adds a \"Flair\" button to the sort bar of subreddits, to show only the posts with the chosen flairs.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Full screen post videos",
+     "description": "Adds a full screen button to the video of a post's detail view, as on videos in comments.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Hide formatted spoilers",
+     "description": "Hides spoilers (>!...!<) that contain formatting, links or code behind the spoiler box, instead of showing them in plain sight.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Imgur proxy",
+     "description": "Adds a setting to load Imgur's images through a proxy, such as DuckDuckGo's, where Imgur is blocked.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Improve post media loading",
+     "description": "Shows a progress bar, the downloaded size and, by a setting, a still preview while post media and gallery images load, uses small previews for the thumbnails of galleries, shows a message instead of a broken page when a RedGIFs video was deleted, plays Reddit videos by their DASH playlist, which Reddit's newer videos have instead of an HLS one, shows the details of why media failed to load, and adds options for which link post pages run JavaScript.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Inbox comment reply screen",
+     "description": "Opens the comment reply screen, with the replied comment or message, when replying from the inbox, instead of the plain \"Send message\" form.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Keep replies to blocked users",
+     "description": "Shows the replies to a blocked user's comment, under a placeholder for the comment.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Load more comments",
+     "description": "Adds options to load up to 500 comments when opening a post instead of about 200, and to load the \"load more comments\" with few replies automatically.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Markdown editor",
+     "description": "Makes the text box of comments, replies, edits, messages and text posts as big as possible, adds a bar with Reddit's formats and a character counter above it, and shows the formatting while typing.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Open web pages in the browser",
+     "description": "Adds a setting that opens links to web pages in your own browser, while images, galleries and videos keep opening in BaconReader.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Prompt to open Reddit links",
+     "description": "Android does not allow the app to open Reddit links by itself. Asks once to set them up, and adds an option to open the \"Open by default\" screen.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Reddit chat",
+     "description": "Adds Chat to the menu, next to the Inbox, which shows Reddit's chat from its mobile website on the main screen. The chat messages Reddit also sends to the inbox are counted next to Chat and notified as chat messages instead.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Remove Log out",
+     "description": "Removes \"Log out\", which logs out of every account at once, from the menu's accounts.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Remove Random feeds",
+     "description": "Removes Random and My Random from the feed list. Reddit removed r/random and r/myrandom in December 2024, so they never load.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Remove awards",
+     "description": "Removes the award icons, \"Give Award\" and \"View Award Details\". Reddit's API no longer reports awards, and giving them used Reddit's discontinued coins.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Save RedGIFs videos",
+     "description": "Adds \"Save to Device\" to RedGIFs videos, which BaconReader only saved to the Reddit profile, and saves their HD video under RedGIFs' own name.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Save videos with sound",
+     "description": "Adds the sound to Reddit videos saved with \"Save to device\", which were saved without it.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Search comments",
+     "description": "Adds a search button to the sort bar of posts, to find, highlight and jump between the comments with a text or user name, or show only those comments.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Select text",
+     "description": "Adds \"Select text\" to the menus of posts and comments, which shows their text in a dialog where any part of it can be selected and copied.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Show request errors",
+     "description": "Shows the actual error when a Reddit request fails, instead of the message saying that BaconReader stopped working in July 2023.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Show tables",
+     "description": "Shows tables in comments and posts as a grid instead of \"header: value\" lines. Wide tables can be expanded and scrolled sideways, and links in tables can be tapped.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Show user avatars",
+     "description": "Adds an option to show the author's avatar before the name in comments, as on Reddit's website, and always shows each account's avatar before its name in the drawer.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Spoof client",
+     "description": "Makes logging in to Reddit work again by using another Reddit app's client ID.",
+     "default": true,
+     "options": [
+      {
+       "key": "clientId",
+       "title": "Application client ID",
+       "description": "The client ID of an \"Installed app\" from https://www.reddit.com/prefs/apps.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "yH0aTnJEt6qUgGn835B4vg",
+       "values": null
+      },
+      {
+       "key": "redirectUri",
+       "title": "Application redirect URI",
+       "description": "The redirect URI of that Reddit app. Empty keeps BaconReader's own, http://baconreader.com/auth.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "redreader://rr_oauth_redir",
+       "values": null
+      },
+      {
+       "key": "userAgent",
+       "title": "Application user agent",
+       "description": "The user agent of that Reddit app, ideally. Empty keeps BaconReader's own.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "org.quantumbadger.redreader/1.25.1",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Subreddit wikis",
+     "description": "Adds Wiki to a subreddit's sidebar and \"View Wiki\" to the post list's menu, which open the subreddit's wiki in BaconReader's browser. Links in a wiki open as they do in a comment, and \"Find in page\" finds a text in the wiki.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Swipe through albums",
+     "description": "Goes to the next or previous image of a Reddit gallery or an Imgur album with a swipe left or right.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Text post icon",
+     "description": "Replaces the expand button of text posts in the post list, which looks like a video play button, with a page icon and a chevron that flips when the text is expanded.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Video autoplay in detail view",
+     "description": "Adds a setting to stop videos, such as v.redd.it videos, from loading and playing by themselves in a post's detail view: the post shows its preview image, and a tap on it plays the video.",
+     "default": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    },
+    {
+     "name": "Open subreddit from sidebar",
+     "description": "Adds an \"Open subreddit\" button to a subreddit's sidebar, which a search for a subreddit shows too, to open its posts in BaconReader.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.onelouder.baconreader@6.1.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

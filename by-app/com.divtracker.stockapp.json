@@ -1,0 +1,50 @@
+{
+ "package": "com.divtracker.stockapp",
+ "name": "Dividend Tracker: Stock Market",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Stops the app checking its Play Store licence, so the patched app can open. It does not unlock premium by itself.",
+     "default": true,
+     "versions": [
+      "com.divtracker.stockapp@1.37.1"
+     ]
+    },
+    {
+     "name": "Show managed subscription in paywall",
+     "description": "Makes the paywall report the subscription as active instead of offering a new purchase: the button reads MANAGE PLAN or RENEW IN GOOGLE PLAY with the Your subscription is active recap, and tapping it opens the Play Store manage-subscriptions page instead of starting a purchase. It does not create a real subscription, and it does not change the trial banner or the Settings row subtitle.",
+     "default": true,
+     "versions": [
+      "com.divtracker.stockapp@1.37.1"
+     ]
+    },
+    {
+     "name": "Show owned Premium plan in paywall",
+     "description": "Makes the paywall present Premium Yearly as the plan already owned, the way it does for a real Premium Yearly subscriber: the Premium trial banner and the limited-time offer card go away, and the Premium Yearly card loses its RECOMMENDED badge and struck-through original price and shows as the current plan instead. It is display only, it does not create a real subscription, and no renew date is shown because the account has none.",
+     "default": true,
+     "versions": [
+      "com.divtracker.stockapp@1.37.1"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Forces the premium funnel to always report the Premium level, so on-device premium surfaces unlock (dashboard premium cards and charts, position details, automatic backup). The paywall may still show as not subscribed, and premium data served by the backend may still be refused for a free account, because the server tier itself is unchanged.",
+     "default": true,
+     "versions": [
+      "com.divtracker.stockapp@1.37.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

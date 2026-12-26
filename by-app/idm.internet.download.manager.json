@@ -1,0 +1,285 @@
+{
+ "package": "idm.internet.download.manager",
+ "name": "1DM",
+ "bundles": [
+  {
+   "repo": "lokesh-sparrow/loki-patches",
+   "url": "https://github.com/lokesh-sparrow/loki-patches",
+   "stars": 152,
+   "updated": "2026-12-24",
+   "author": "lokesh-sparrow",
+   "description": "Your apps. Your rules. Open-source Morphe patches for Android: less clutter, more privacy, and one Loki Patches menu in every app.",
+   "changelogUrl": "https://raw.githubusercontent.com/lokesh-sparrow/loki-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=lokesh-sparrow/loki-patches",
+   "patches": [
+    {
+     "name": "Remove 1DM+ promotions",
+     "description": "Removes the Install 1DM+ banner, the Install Shoppers Search button and the offer strip under the tabs.",
+     "default": true,
+     "versions": [
+      "idm.internet.download.manager@20.0",
+      "idm.internet.download.manager@21.0"
+     ]
+    },
+    {
+     "name": "Remove ads (1DM)",
+     "description": "Removes the ads in 1DM: banners, full-screen ads and the prompts that offer a reward for watching one.",
+     "default": true,
+     "versions": [
+      "idm.internet.download.manager@20.0",
+      "idm.internet.download.manager@21.0"
+     ]
+    },
+    {
+     "name": "Rename to IDM+",
+     "description": "Shows the app as IDM+ instead of 1DM, in the launcher and everywhere inside the app.",
+     "versions": [
+      "idm.internet.download.manager@20.0",
+      "idm.internet.download.manager@21.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide ads",
+     "description": "Stops the banners, native and full-screen ads from loading. Ads you start yourself for a reward still work. Paid features stay as they are.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "idm.internet.download.manager@21.0",
+      "idm.internet.download.manager@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve ads: the advertising ID and Android's ad services.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "idm.internet.download.manager@21.0",
+      "idm.internet.download.manager@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shuhaibnc/morphe-patches",
+   "url": "https://github.com/shuhaibnc/morphe-patches",
+   "stars": 25,
+   "updated": "2026-12-05",
+   "author": "shuhaibnc",
+   "description": "🐈‍⬛ Patches for niche apps",
+   "changelogUrl": "https://raw.githubusercontent.com/shuhaibnc/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=shuhaibnc/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock PiP and Bg Play Features in Youtube",
+     "description": "Unlocks picture-in-picture mode and background play features in Youtube.",
+     "default": true,
+     "versions": [
+      "idm.internet.download.manager@20.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dunecache/oyasumi-patches",
+   "url": "https://github.com/dunecache/oyasumi-patches",
+   "stars": 22,
+   "updated": "2026-11-14",
+   "author": "dunecache",
+   "description": "Morphe patches for ADM (com.dv.adm): ad suppression, rating prompt removal, and download/torrent limit tweaks.",
+   "changelogUrl": "https://raw.githubusercontent.com/dunecache/oyasumi-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dunecache/oyasumi-patches",
+   "patches": [
+    {
+     "name": "Disable home screen ads",
+     "description": "Keep 1DM's home screen banner from loading, rotating, or rendering, including the built-in \"install 1DM+\" banner ad.",
+     "default": true,
+     "versions": [
+      "idm.internet.download.manager@18.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes ads (Appodeal mediation and the direct Amazon ads path), hides the app's own rotating promo bars (the bottom house-promo bar and the downloads-screen VPN/Telegram offer strip) and the green \"Upgrade to 1DM+\" bar in the settings drawer. Does NOT unlock 1DM+ features — 1DM+ is a separate paid app and its features are not in this app.",
+     "default": true,
+     "versions": [
+      "idm.internet.download.manager@20.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "official-Arvind/Jigar-Morphe",
+   "url": "https://github.com/official-Arvind/Jigar-Morphe",
+   "stars": 6,
+   "updated": "2026-12-22",
+   "author": "official-Arvind",
+   "description": "🧩 Android patches for LinkedIn, Google Photos, Chess.com, Truecaller, Splitwise, ChatGPT, Gboard, Voidcaller & more. Ad-free, Pro unlocks, AMOLED themes and one unified menu for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/official-Arvind/Jigar-Morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=official-Arvind/Jigar-Morphe",
+   "patches": [
+    {
+     "name": "Remove 1DM+ promotions",
+     "description": "Removes the Install 1DM+ banner, the Install Shoppers Search button and the offer strip under the tabs.",
+     "default": true,
+     "versions": [
+      "idm.internet.download.manager@20.0"
+     ]
+    },
+    {
+     "name": "Remove ads (1DM)",
+     "description": "Removes the ads in 1DM: banners, full-screen ads and the prompts that offer a reward for watching one.",
+     "default": true,
+     "versions": [
+      "idm.internet.download.manager@20.0"
+     ]
+    },
+    {
+     "name": "Rename to IDM+",
+     "description": "Shows the app as IDM+ instead of 1DM, in the launcher and everywhere inside the app.",
+     "versions": [
+      "idm.internet.download.manager@20.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ginDoki19/gin-patches",
+   "url": "https://gitlab.com/ginDoki19/gin-patches",
+   "stars": 4,
+   "updated": "",
+   "author": "ginDoki19",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=ginDoki19/gin-patches",
+   "patches": [
+    {
+     "name": "Preset browser settings",
+     "description": "Sets Brave as the default search engine on fresh installs. You can change it anytime in 1DM.",
+     "options": [
+      {
+       "key": "searchEngine",
+       "title": "Search engine",
+       "description": "Fresh-install fallback for normal and incognito browsing. Saved or imported choices are not overwritten.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "brave",
+       "values": {
+        "Brave": "brave",
+        "Google": "google",
+        "DuckDuckGo": "duckduckgo",
+        "DuckDuckGo Lite": "duckduckgo-lite",
+        "Bing": "bing",
+        "StartPage": "startpage",
+        "StartPage Mobile": "startpage-mobile",
+        "Yahoo": "yahoo",
+        "Yahoo Japan": "yahoo-japan",
+        "Yandex": "yandex",
+        "Yandex (Russian)": "yandex-russian",
+        "Baidu": "baidu",
+        "AOL": "aol"
+       }
+      },
+      {
+       "key": "searchSuggestions",
+       "title": "Search suggestions",
+       "description": "Fresh-install fallback for normal and incognito browsing. Match uses the selected provider when 1DM supports it, otherwise None.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "match",
+       "values": {
+        "Match search engine": "match",
+        "Brave": "brave",
+        "Google": "google",
+        "DuckDuckGo": "duckduckgo",
+        "Baidu": "baidu",
+        "Yahoo": "yahoo",
+        "Yahoo Japan": "yahoo-japan",
+        "AOL": "aol",
+        "None": "none"
+       }
+      },
+      {
+       "key": "reverseImageSearch",
+       "title": "Search by image",
+       "description": "Fresh-install fallback for normal and incognito browsing. Brave and DuckDuckGo are not supported by 1DM for reverse image search.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "google",
+       "values": {
+        "Google": "google",
+        "Bing": "bing",
+        "Yandex": "yandex",
+        "SauceNAO": "saucenao",
+        "Sogou": "sogou",
+        "TinEye": "tineye"
+       }
+      }
+     ],
+     "versions": [
+      "idm.internet.download.manager@21.0"
+     ]
+    },
+    {
+     "name": "Remove ads and promotions",
+     "description": "Suppresses ads, promotions and server notifications while retaining download notifications.",
+     "default": true,
+     "versions": [
+      "idm.internet.download.manager@21.0"
+     ]
+    },
+    {
+     "name": "Suppress browser setup prompts",
+     "description": "Suppresses browser setup prompts and add-to-home suggestions without changing saved settings.",
+     "versions": [
+      "idm.internet.download.manager@21.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "x00rb/PatchAnuku",
+   "url": "https://github.com/x00rb/PatchAnuku",
+   "stars": 2,
+   "updated": "2026-10-17",
+   "author": "x00rb",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/x00rb/PatchAnuku/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=x00rb/PatchAnuku",
+   "patches": [
+    {
+     "name": "Disable Ads",
+     "description": "Disables Appodeal, Amazon, Smaato and NewBannerView ad controllers in IDM.",
+     "default": true,
+     "versions": [
+      "idm.internet.download.manager@18.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

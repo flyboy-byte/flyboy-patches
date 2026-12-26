@@ -1,0 +1,804 @@
+{
+ "package": "com.google.android.GoogleCamera",
+ "name": "Pixel Camera",
+ "bundles": [
+  {
+   "repo": "Akshayykadam/Pixel-Camera",
+   "url": "https://github.com/Akshayykadam/Pixel-Camera",
+   "stars": 394,
+   "updated": "2026-12-10",
+   "author": "Akshayykadam",
+   "description": "Unlock newer Google Pixel camera features on older Pixel devices. This project brings Pixel 11’s next-generation Camera Looks to Pixel 6–10 with no root required, plus 10x zoom, 10-bit Ultra HDR, and Pro controls for non-Pro devices.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Akshayykadam/Pixel-Camera",
+   "patches": [
+    {
+     "name": "Pixel Camera 1.1.6",
+     "description": "Complete signed 1.1.6 feature set for the full Pixel Camera 11.3 APKM.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Gamer92000/pixelcamera-patches",
+   "url": "https://github.com/Gamer92000/pixelcamera-patches",
+   "stars": 8,
+   "updated": "2026-07-26",
+   "author": "Gamer92000",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Gamer92000/pixelcamera-patches",
+   "patches": [
+    {
+     "name": "Run Add Me without the EdgeTPU",
+     "description": "Makes Add Me load its CPU models instead of the Tensor EdgeTPU models. Without this, Add Me crashes the app instantly in any renamed or re-signed build, because the EdgeTPU allowlist rejects it and the app aborts instead of falling back. Add Me becomes slower. Disable only if the original package name and signature are preserved.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@10.4.117.936816638.14"
+     ]
+    },
+    {
+     "name": "Use third-party gallery",
+     "description": "Allows the Pixel Camera thumbnail to open captured media in the system-default gallery instead of requiring Google Photos.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@10.4.117.936816638.14"
+     ]
+    },
+    {
+     "name": "Use third-party gallery on lock screen",
+     "description": "Also opens lock screen captures in the system-default gallery. Third-party galleries do not implement Android's secure review contract, so the gallery may show your entire library above the lock screen.",
+     "versions": [
+      "com.google.android.GoogleCamera@10.4.117.936816638.14"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "0xJohnnyboy/morphe-patches",
+   "url": "https://github.com/0xJohnnyboy/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-13",
+   "author": "0xJohnnyboy",
+   "description": "Various patches for android",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=0xJohnnyboy/morphe-patches",
+   "patches": [
+    {
+     "name": "Replace Google Photos with Immich",
+     "description": "Adds a setting to open the Pixel Camera thumbnail in Immich.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.1.040.982810059.19",
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Kekimurus/GCamVBoost",
+   "url": "https://github.com/Kekimurus/GCamVBoost",
+   "stars": 2,
+   "updated": "2026-10-22",
+   "author": "Kekimurus",
+   "description": "Pixel Camera patches for Morphe: Video Boost",
+   "changelogUrl": "https://raw.githubusercontent.com/Kekimurus/GCamVBoost/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Kekimurus/GCamVBoost",
+   "patches": [
+    {
+     "name": "Clone Google Camera",
+     "description": "Changes the package name (default com.google.android.GoogleCameraEng) so the patched app installs next to the stock Google Camera. Renames provider authorities and custom permissions in the manifest and the matching strings in code.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name for the cloned app. Must differ from any Google Camera already installed.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.google.android.GoogleCameraEng",
+       "values": null
+      },
+      {
+       "key": "appLabel",
+       "title": "App name",
+       "description": "Optional launcher name for the clone, for example \"Camera Eng\". Leave empty to keep the original name.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "renameCodeReferences",
+       "title": "Rename package name in code",
+       "description": "Replaces hard-coded references to the old package name in code, so internal intents open the clone instead of the stock app.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Fix Magic Capture crash",
+     "description": "Bypasses EdgeTPU JNI native initialization in Magic Capture and falls back to CPU scoring to prevent SIGABRT crashes on non-stock signatures.",
+     "default": true,
+     "options": [
+      {
+       "key": "patchAddMeEdgeTpu",
+       "title": "Also fix Add Me (All-In) EdgeTPU crash",
+       "description": "Makes Add Me use its CPU models instead of the EdgeTPU ones, which crash (SIGABRT) on re-signed builds.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Fix MediaProvider invalid column crash",
+     "description": "Prevents IllegalArgumentException crashes on file_name and restore_path columns when saving Video Boost or querying MediaStore without stock Google Photos signatures.",
+     "default": true,
+     "options": [
+      {
+       "key": "stripContentValuesPut",
+       "title": "Strip file_name and restore_path from ContentValues",
+       "description": "Neutralizes ContentValues.put() calls for proprietary file_name and restore_path columns.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "remapStandardColumns",
+       "title": "Remap columns to standard MediaStore equivalents",
+       "description": "Replaces file_name with _display_name and restore_path with relative_path in query projections and Cursor lookups.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Fix launcher app shortcuts",
+     "description": "Updates static launcher shortcuts (Take a selfie, Take a video) in shortcuts.xml so they target the modified package instead of throwing 'App isn't installed'.",
+     "default": true,
+     "options": [
+      {
+       "key": "targetPackageName",
+       "title": "Target package name",
+       "description": "The package name that launcher shortcut intents should open. Leave empty to use the app's own package name (recommended).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Video Boost shortcuts",
+     "description": "Adds two launcher shortcuts that open video mode with Video Boost on or off (\"Video VB On\" and \"Video VB Off\" by default).",
+     "default": true,
+     "options": [
+      {
+       "key": "onLabel",
+       "title": "Video Boost on label",
+       "description": "Name of the shortcut that opens video mode with Video Boost on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Video VB On",
+       "values": null
+      },
+      {
+       "key": "offLabel",
+       "title": "Video Boost off label",
+       "description": "Name of the shortcut that opens video mode with Video Boost off.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Video VB Off",
+       "values": null
+      },
+      {
+       "key": "keepOriginalVideoShortcut",
+       "title": "Keep original Video shortcut",
+       "description": "Also keep the stock \"Video\" shortcut. Most launchers only show the first 4 shortcuts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Video Boost startup state",
+     "description": "Controls Video Boost when the camera opens: remember the last setting (default), always on, or always off. Video Boost can still be switched on and off as usual.",
+     "default": true,
+     "options": [
+      {
+       "key": "mode",
+       "title": "Video Boost on launch",
+       "description": "What Video Boost is set to when the camera opens. Launcher shortcuts from \"Video Boost shortcuts\" override this.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "remember",
+       "values": {
+        "Remember last setting": "remember",
+        "Always on": "on",
+        "Always off (stock)": "off"
+       }
+      },
+      {
+       "key": "rememberDefaultOn",
+       "title": "First launch: Video Boost on",
+       "description": "With \"Remember last setting\", whether Video Boost starts on before it has ever been changed.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "sofianeO1/euthopiar-patches",
+   "url": "https://github.com/sofianeO1/euthopiar-patches",
+   "stars": 2,
+   "updated": "2026-12-20",
+   "author": "sofianeO1",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sofianeO1/euthopiar-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sofianeO1/euthopiar-patches",
+   "patches": [
+    {
+     "name": "AI enhance",
+     "description": "Dopo HDR+ passa la foto a una rete neurale (Real-ESRGAN compatta, BSD-3) sulla GPU, che toglie il rumore residuo e rende più netti i bordi (sulla NPU Hexagon, o GPU/CPU se la NPU non va); poi la mescola con l'originale e sovrascrive la foto. Con lo zoom digitale da 3x in su ricostruisce i dettagli del ritaglio (zoom AI). Allunga l'elaborazione di qualche secondo (l'anello di \"Processing animation\" aspetta anche l'AI). Le foto migliorate perdono Ultra HDR e Motion Photo. Serve l'installazione normale.",
+     "default": true,
+     "options": [
+      {
+       "key": "strength",
+       "title": "Forza del miglioramento AI",
+       "description": "Quanto del risultato AI mescolare con la foto di HDR+, da 1 a 100.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 50,
+       "values": {
+        "Leggera": 30,
+        "Media": 50,
+        "Forte": 75,
+        "Massima": 100
+       }
+      },
+      {
+       "key": "accelerator",
+       "title": "Acceleratore AI",
+       "description": "Dove far girare l'AI. Se l'acceleratore scelto non funziona si passa da solo al successivo (NPU -> GPU -> CPU). La NPU usa le librerie Qualcomm QNN già presenti nel telefono.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 0,
+       "values": {
+        "NPU Hexagon (più veloce)": 0,
+        "GPU Adreno": 1,
+        "CPU": 2
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "AI frame alignment (Almond)",
+     "description": "Attiva Almond, l'allineamento AI dei fotogrammi di HDR+, con il modello per CPU/GPU invece di quello per la TPU dei Pixel. Aiuta a unire più fotogrammi quando c'è movimento (più dettaglio, meno fantasmi). È l'unica fase AI di Google per le foto che non richiede la TPU. Può allungare l'elaborazione.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Allow OpenCL library",
+     "description": "Dichiara nel manifest la libreria OpenCL del telefono (libOpenCL.so, GPU Adreno), così Android la rende visibile alla fotocamera e HDR+ può usare la GPU: elaborazione delle foto più veloce.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Allow unknown devices",
+     "description": "Fa avviare HDR+ anche sui telefoni non Pixel: quando non trova il profilo di tuning del telefono, la libreria usa un profilo generico invece di fermarsi (come nelle build interne ENG di Google). Risolve il crash all'avvio \"Gcam.g() on a null object reference\" / \"Unknown device code\".",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "CPU-only HDR+",
+     "description": "Fa elaborare HDR+ sulla CPU invece che sui chip Google (TPU/GXP), assenti sugli altri telefoni. Con l'opzione \"Fasi AI\" spenta disattiva anche le fasi AI (foto più semplici ma più stabili).",
+     "default": true,
+     "options": [
+      {
+       "key": "aiStages",
+       "title": "Fasi AI (sperimentale)",
+       "description": "Lascia attive le fasi AI di HDR+ (riduzione rumore, nitidezza, grana, contrasto), che provano a girare sulla GPU invece che sulla TPU dei Pixel. Disattiva se la fotocamera si blocca durante lo scatto.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Device white balance",
+     "description": "Usa per le foto HDR+ il bilanciamento del bianco calcolato dal telefono (lo stesso della fotocamera OnePlus) invece di quello del tuning generico, che rende le foto troppo calde/gialle.",
+     "default": true,
+     "options": [
+      {
+       "key": "neutral",
+       "title": "Correzione verso il neutro",
+       "description": "Quanto togliere la dominante calda (giallo-arancio) del bianco del driver, da 0 a 100. Con valori più alti le foto diventano più fredde, come quelle della fotocamera OnePlus.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 60,
+       "values": {
+        "Spenta (bianco del driver)": 0,
+        "Leggera": 30,
+        "Media": 60,
+        "Forte": 100
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Exposure diagnostics",
+     "description": "Diagnostica: scrive nel log (tag EuthopiarFrame) i dati di esposizione che HDR+ riceve per ogni fotogramma (tempo di esposizione, guadagni, sensore). Serve a capire perché l'esposizione esce sbagliata.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix RAW buffers",
+     "description": "La Pixel Camera chiede i fotogrammi RAW del sensore anche come texture GPU, combinazione che il telefono rifiuta (\"Failed to allocate ... format 37\"): HDR+ non riceve fotogrammi e la foto non viene salvata. Questa patch toglie l'uso GPU solo dai buffer RAW.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Force CPU frame merge",
+     "description": "Unisce i fotogrammi di HDR+ sulla CPU. Sui telefoni Qualcomm la fusione su GPU fallisce e HDR+ usa un solo fotogramma, con foto impastate e senza dettagli. Modifica libgcastartup.so (solo arm64): serve l'installazione normale, non montata.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Frame quality crash fix",
+     "description": "Evita il crash a 5x (libsmartcapture_native, thread frame-qual): i fotogrammi con il piano colore vuoto non vengono più passati al modulo Google che valuta i fotogrammi.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "ISP develop",
+     "description": "Sviluppa il RAW fuso da HDR+ sul chip d'immagine Snapdragon (Spectra ISP, servizio offline Qualcomm) con la taratura OnePlus, invece che con lo sviluppo di HDR+. Si accende da SF patches (\"Sviluppo sul chip d'immagine\"); serve il root. Per ora solo foto 1x a piena risoluzione.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Interface size",
+     "description": "Rimpicciolisce l'interfaccia della fotocamera (pulsanti, testi, cursori) se sembra troppo grande sul tuo schermo. Cambia solo la fotocamera, non il resto del telefono.",
+     "default": true,
+     "options": [
+      {
+       "key": "scale",
+       "title": "Dimensione interfaccia",
+       "description": "Percentuale rispetto alla dimensione normale. Più basso = interfaccia più piccola.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 85,
+       "values": {
+        "100% (originale)": 100,
+        "90%": 90,
+        "85%": 85,
+        "80%": 80,
+        "75%": 75
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "OnePlus zoom ratio",
+     "description": "Prepara lo \"zoom come OnePlus\": tutte le impostazioni delle richieste di scatto passano da un controllo che, se l'opzione è accesa in SF patches, trasforma il ritaglio dello zoom in zoom ratio (come fa l'app OnePlus), così il driver sceglie l'obiettivo e ritaglia la tele correttamente. Spenta di default: senza l'opzione attiva non cambia niente.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "OpenCL diagnostics",
+     "description": "Diagnostica: all'avvio prova a caricare OpenCL e scrive nel log (tag EuthopiarOpenCL) il motivo esatto se il telefono lo rifiuta. Se il caricamento riesce, la libreria resta disponibile per HDR+.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "OpenCL fallback",
+     "description": "Carica OpenCL (GPU Adreno) quando la fotocamera lo usa prima di averlo inizializzato, così l'elaborazione può usare la GPU. Se OpenCL non è proprio disponibile, la fotocamera continua senza invece di chiudersi (SIGSEGV a indirizzo 0). Modifica libgcastartup.so (solo arm64). Richiede l'installazione normale, non montata.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Physical camera colors",
+     "description": "HDR+ usa i dati di colore veri dell'obiettivo che scatta (principale, grandangolo o tele) invece di quelli generici della camera logica 0: matrice colore, ordine dei filtri, livelli. Toglie la dominante giallo-verde e il rosso/blu invertito della tele. Si spegne da SF patches.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Processing animation",
+     "description": "Toccando l'anteprima mentre la foto è ancora in elaborazione (HDR+ o AI), apre la foto in stile Google Foto con un luccichio e la scritta \"Elaborazione…\"; quando è pronta compare la versione finale con una dissolvenza. Sostituisce il toast \"Elaborazione in corso\". Richiede l'APK già patchato con le patch Pixel Camera di Akshayykadam.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "SF patches settings",
+     "description": "Aggiunge la schermata \"SF patches\" (icona nel cassetto delle app) per accendere, spegnere e regolare le patch Euthopiar senza ripatchare: AI, forza, acceleratore, zoom AI, bianco, ritaglio della tele, animazione. Si può comandare anche da shell con am start e degli extra (vedi la descrizione nel codice).",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip ARM GPU import",
+     "description": "Con OpenCL attivo, HDR+ prova a passare i fotogrammi alla GPU con una funzione che esiste solo sulle GPU dei Pixel (clImportMemoryARM) e si chiude (crash in MergeThread). Questa patch la salta: l'unione dei fotogrammi torna sulla CPU, il resto può usare la GPU. Modifica libgcastartup.so (solo arm64).",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip Aion check",
+     "description": "Evita la chiusura all'avvio \"aion_context ... Check failed: valid_\" sui telefoni non Pixel: senza la libreria dei buffer dei Pixel (lib_aion_buffer.so) la fotocamera continua invece di fermarsi. Modifica libgcastartup.so (solo arm64).",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip missing Pixel request keys",
+     "description": "Le impostazioni fotocamera riservate ai Pixel che la Pixel Camera invia nelle richieste (stabilizzazione, AWB manuale, modalità speciali...) sugli altri telefoni non esistono: invece di chiudersi con \"Failed to start OneCamera\" (mirino nero) l'app le salta.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Snapdragon session mode",
+     "description": "Permette di aprire la fotocamera nella modalità del driver Snapdragon usata dall'app OnePlus (0x8001, modalità foto), dall'interruttore \"Sessione come OnePlus\" in SF patches. Spento di default.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Tolerate missing Pixel camera keys",
+     "description": "Le impostazioni fotocamera riservate ai Pixel (\"experimental keys\", es. bilanciamento del bianco manuale) sugli altri telefoni non esistono e restano vuote: invece di chiudersi con \"Failed to start OneCamera\" l'app le considera semplicemente non disponibili.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    },
+    {
+     "name": "Use logical camera results",
+     "description": "Il OnePlus riporta i risultati degli scatti con l'ID della fotocamera logica (0) invece di quello dell'obiettivo fisico usato. La fotocamera usa i dati dell'obiettivo che sta scattando (o, se non è indicato, quello principale), così HDR+ riceve i dati di calibrazione di un obiettivo vero e può elaborare e salvare le foto.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1025013078.20",
+      "com.google.android.GoogleCamera@any (experimental)",
+      "com.google.android.GoogleCameraEng@11.3.038.1025013078.20",
+      "com.google.android.GoogleCameraEng@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Leoo0x1/morphe-patches",
+   "url": "https://github.com/Leoo0x1/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-16",
+   "author": "Leoo0x1",
+   "description": "Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Leoo0x1/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Leoo0x1/morphe-patches",
+   "patches": [
+    {
+     "name": "Block telemetry and AI hosts",
+     "description": "Adds a network security config with an empty trust anchor for ClientTracing, C2PA registration/timestamping, Camera Coach (Pixel Daimon) and Google Analytics hosts, so TLS connections to them fail inside the camera app. Other destinations, including Aratea model downloads, are not affected.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1034874806.21"
+     ]
+    },
+    {
+     "name": "Disable Camera Coach",
+     "description": "Disables Pixel Camera's Camera Coach (Gemini / Pixel Daimon) at its master feature flag: the Phenotype key is renamed so the shipped config cannot override it, and its default is changed from true to false. The Coach guidance UI and its AI request paths stay off.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1034874806.21"
+     ]
+    },
+    {
+     "name": "Disable Content Credentials (C2PA)",
+     "description": "Forces Pixel Camera's C2PA Content Credentials feature gate off, so the app no longer provisions hardware-backed keys, requests C2PA certificates or timestamps from Google, or embeds Content Credentials metadata in captured media.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1034874806.21"
+     ]
+    },
+    {
+     "name": "Disable Google Primes telemetry",
+     "description": "Stops Pixel Camera's Google Primes stack from initialising its metric collectors, logging network and app events, transmitting Clearcut metric snapshots (including lifeboat crash uploads) and capturing native crashes. The camera still captures and processes photos normally.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1034874806.21"
+     ]
+    },
+    {
+     "name": "Disable app backup",
+     "description": "Turns off Android backup and removes Pixel Camera's custom backup agent, so its settings, databases and serialised camera data can no longer be uploaded through cloud backup or copied during device transfer.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1034874806.21"
+     ]
+    },
+    {
+     "name": "Disable optional background components",
+     "description": "Disables legacy Google Analytics v4, the Compose preview debug activity, retail-demo and Pact camera servers, Wear remote control, the Sideline camera-HAL updater and KeepAlive prewarm jobs. Wear remote shutter, Google Photos camera-server integration and retail-demo mode stop working; the camera itself is unaffected.",
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1034874806.21"
+     ]
+    },
+    {
+     "name": "Harden exported components",
+     "description": "Stops other apps from accessing Pixel Camera's exported debug providers, Pact camera server, Wear remote control, ProcessingBoost/retail demo services and store marketing deep-link alias. The components keep working inside the app.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1034874806.21"
+     ]
+    },
+    {
+     "name": "Open gallery instead of Google Photos",
+     "description": "Makes the thumbnail and review-photo buttons open the system image gallery instead of requiring Google Photos. A plain implicit VIEW intent with MIME type image/jpeg shows Android's Open-with resolver with Just once / Always, remembers the chosen gallery, and opens the gallery's all-media browser with photos and videos, so the Photos required dialog no longer appears.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1034874806.21"
+     ]
+    },
+    {
+     "name": "Remove privacy-invasive permissions",
+     "description": "Removes 19 permissions Pixel Camera only needs for geotagging, nearby Wi-Fi/local network features, Wear casting, the Sideline HAL updater, Primes storage metrics, Camera Coach (AICore) and C2PA timestamps. Camera, microphone and media permissions stay so the app still opens and captures normally.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.3.038.1034874806.21"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "matteomorganti/pixel10pro-camera-patches",
+   "url": "https://github.com/matteomorganti/pixel10pro-camera-patches",
+   "stars": 1,
+   "updated": "2026-11-25",
+   "author": "matteomorganti",
+   "description": "Morphe patches for Pixel Camera 11.1.040 on the Pixel 10 Pro: Pixel 11 features (Camera Looks, Quick Access, Creator Suite), fixes, and Morphe Google Photos integration.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=matteomorganti/pixel10pro-camera-patches",
+   "patches": [
+    {
+     "name": "Camera Looks Backport",
+     "description": "Enables Google Pixel 11's 13 signature Camera Looks (Sauce & Tomte including Flat, Buffalo, Dijon) on Pixel 6 through Pixel 10, fixes Portrait Mode blur on all cameras, and resolves Pixel 10 photo saving.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.1.040.982810059.19"
+     ]
+    },
+    {
+     "name": "Permanent Portrait Mode Fix",
+     "description": "Fixes front camera total blur and rear camera flat/bokeh-less portraits by routing portrait processing to Google's pure-TFLite monocular depth pipeline across all cameras.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.1.040.982810059.19"
+     ]
+    },
+    {
+     "name": "Pixel 10 Photo Saving Fix",
+     "description": "Resolves Pixel 10 & Pro 12MP photos not saving by disabling failing Flare Removal (ceftazidime) and Eclipse AE, mapping binned RAW stream dimensions, and guarding telephoto streams.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.1.040.982810059.19"
+     ]
+    },
+    {
+     "name": "Pixel Camera Clone (Non-Root)",
+     "description": "Changes package identifier to com.google.android.GoogleCamera.morphe to allow side-by-side installation alongside stock Camera.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name to use for the cloned app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.google.android.GoogleCamera.morphe",
+       "values": {
+        "com.google.android.GoogleCamera.morphe": "com.google.android.GoogleCamera.morphe"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.GoogleCamera@11.1.040.982810059.19"
+     ]
+    },
+    {
+     "name": "Pixel Camera Creator Suite",
+     "description": "Enables Teleprompter HUD (Biotite), Live Audio VU Meter (Mica), and Social Framing Guides (Slate).",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.1.040.982810059.19"
+     ]
+    },
+    {
+     "name": "Use Morphe Google Photos",
+     "description": "Makes Pixel Camera open captured media in Google Photos patched with Morphe (renamed package) instead of the stock Google Photos, including lock screen (secure) review. Do not combine with \"Use third-party gallery\".",
+     "default": true,
+     "options": [
+      {
+       "key": "photosPackageName",
+       "title": "Google Photos package name",
+       "description": "Package name of the patched Google Photos installed on the device. Check it in Morphe Manager or with: adb shell pm list packages photos",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": {
+        "Morphe Google Photos": "app.morphe.android.apps.photos",
+        "ReVanced Google Photos": "app.revanced.android.photos"
+       }
+      },
+      {
+       "key": "photosMarsAuthority",
+       "title": "Google Photos mars provider authority",
+       "description": "Authority of the patched Photos' mars content provider. Leave empty to use \"<package name>.api.mars\", which is what Morphe's Photos patch produces.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.GoogleCamera@11.1.040.982810059.19"
+     ]
+    },
+    {
+     "name": "Use third-party gallery",
+     "description": "Allows the Pixel Camera thumbnail to open captured media in the system-default gallery instead of requiring Google Photos.",
+     "versions": [
+      "com.google.android.GoogleCamera@11.1.040.982810059.19"
+     ]
+    },
+    {
+     "name": "Use third-party gallery on lock screen",
+     "description": "Also opens lock screen captures in the system-default gallery. Third-party galleries do not implement Android's secure review contract, so the gallery may show your entire library above the lock screen.",
+     "versions": [
+      "com.google.android.GoogleCamera@11.1.040.982810059.19"
+     ]
+    },
+    {
+     "name": "Viewfinder Quick Access Controls",
+     "description": "Enables customizable Left/Right viewfinder quick-access shortcut slots, interactive Brightness & Shadow tick-slider with tap-focus guards, smooth shadow curve, and Camera Looks quick-access items.",
+     "default": true,
+     "versions": [
+      "com.google.android.GoogleCamera@11.1.040.982810059.19"
+     ]
+    }
+   ]
+  }
+ ]
+}

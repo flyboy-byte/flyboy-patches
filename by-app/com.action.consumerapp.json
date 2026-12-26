@@ -1,0 +1,45 @@
+{
+ "package": "com.action.consumerapp",
+ "name": "Action",
+ "bundles": [
+  {
+   "repo": "janowakps/morphe-patches-action",
+   "url": "https://github.com/janowakps/morphe-patches-action",
+   "stars": 2,
+   "updated": "2026-10-18",
+   "author": "janowakps",
+   "description": "Morphe patches for Action app (Dark Mode)",
+   "changelogUrl": "https://raw.githubusercontent.com/janowakps/morphe-patches-action/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=janowakps/morphe-patches-action",
+   "patches": [
+    {
+     "name": "Dark Mode",
+     "description": "Forces dark mode throughout the Action app by overriding the core Jetpack Compose color palette and customer card QR code.",
+     "default": true,
+     "versions": [
+      "com.action.consumerapp@1.133.0",
+      "com.action.consumerapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Dark Splash Screen",
+     "description": "Forces dark window and splash screen backgrounds in styles.xml to eliminate the white flash on app startup.",
+     "default": true,
+     "versions": [
+      "com.action.consumerapp@1.133.0",
+      "com.action.consumerapp@any (experimental)"
+     ]
+    },
+    {
+     "name": "Weekly Deals Sorting",
+     "description": "Adds bidirectional sorting options with interactive chips for Weekly Deals, keeps native filtering/sorting untouched on 'New' and category pages, increases initial deals page limit to 120, and fixes badge label clipping.",
+     "default": true,
+     "versions": [
+      "com.action.consumerapp@1.133.0",
+      "com.action.consumerapp@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

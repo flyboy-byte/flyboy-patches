@@ -1,0 +1,53 @@
+{
+ "package": "com.android.contacts",
+ "name": "OnePlus Contacts",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Change package name",
+     "description": "Installs next to the phone's own Contacts app under its own package name.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Must be a valid Android package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.opluscontacts",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.android.contacts@16.80.15"
+     ]
+    },
+    {
+     "name": "Enable non-ColorOS ROM support",
+     "description": "Runs OnePlus Contacts on non-ColorOS ROMs; your default phone app still handles calls.",
+     "default": true,
+     "versions": [
+      "com.android.contacts@16.80.15"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops usage statistics to OPPO's statistics service on OPPO, OnePlus and realme phones.",
+     "default": true,
+     "versions": [
+      "com.android.contacts@16.80.15"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "package": "com.dcinside.app.android",
+ "name": "dcinside",
+ "bundles": [
+  {
+   "repo": "AmpleReVanced/revanced-patches",
+   "url": "https://github.com/AmpleReVanced/revanced-patches",
+   "stars": 211,
+   "updated": "2026-12-11",
+   "author": "naijun0403",
+   "description": "Morphe patches for DCinside and other Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/AmpleReVanced/revanced-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AmpleReVanced/revanced-patches",
+   "patches": [
+    {
+     "name": "Add notification shortcut",
+     "description": "Adds a notification shortcut button above quick write in the post list.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Add settings",
+     "description": "Adds a Morphe settings entry to the DCInside settings screen.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Add settings resources",
+     "description": "Adds Morphe settings resources to the app.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Adjust image download menu",
+     "description": "Moves the image download menu buttons upward by adding bottom padding.",
+     "options": [
+      {
+       "key": "bottomPadding",
+       "title": "Bottom padding",
+       "description": "Bottom padding in dp for the image download menu. The original value is 10dp.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 180,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Bypass getText",
+     "description": "Bypasses the integrity check for getText.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Appends \".revanced\" to the package name by default. For DCinside only",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The name of the package to rename the app to.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Default",
+       "values": {
+        "Default": "Default"
+       }
+      },
+      {
+       "key": "updatePermissions",
+       "title": "Update permissions",
+       "description": "Update compatibility receiver permissions. Enabling this can fix installation errors, but this can also break features in certain apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "updateProviders",
+       "title": "Update providers",
+       "description": "Update provider names declared by the app. Enabling this can fix installation errors, but this can also break features in certain apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Customize app branding (name and icon)",
+     "options": [
+      {
+       "key": "customName",
+       "title": "Custom app name",
+       "description": "Custom app name",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "customIcon",
+       "title": "Custom app icon",
+       "description": "            App icon source.\n\n            Special values:\n            - Original: Keep the original app icon.\n            - Bundled: Use the bundled icon from patches/src/main/resources/custom-branding.\n\n            Any other value is treated as a folder path with custom DCinside launcher icons.\n\n            A custom icon folder must contain one or more of the following directories:\n            - mipmap-mdpi\n- mipmap-hdpi\n- mipmap-xhdpi\n- mipmap-xxhdpi\n- mipmap-xxxhdpi\n\n            Each icon directory must contain exactly one launcher icon file:\n            - ic_launcher.png\n- ic_launcher.webp\n\n            The expected launcher icon sizes are:\n            - mipmap-mdpi: 48x48 px\n- mipmap-hdpi: 72x72 px\n- mipmap-xhdpi: 96x96 px\n- mipmap-xxhdpi: 144x144 px\n- mipmap-xxxhdpi: 192x192 px\n\n            Optionally, you can provide a notification icon as either:\n            - drawable/ic_symbol.xml\n            - drawable-<dpi>/ic_symbol.png or ic_symbol.webp with sizes:\n            - drawable-mdpi: 24x24 px\n- drawable-hdpi: 36x36 px\n- drawable-xhdpi: 48x48 px\n- drawable-xxhdpi: 72x72 px\n- drawable-xxxhdpi: 96x96 px",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Original",
+       "values": {
+        "Original": "Original",
+        "Bundled": "Bundled"
+       }
+      }
+     ],
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Dimens Patch",
+     "description": "reassigns ad_minimum_height to 0dp to remove ads from the app.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Disable Comment Ad",
+     "description": "Disables the comment ad in the app.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Disable DCCon loading",
+     "description": "Adds settings to block DCCon image loading in posts and replies.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Disable Image Ad",
+     "description": "Disables the image ad in the app.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Disable ad controller",
+     "description": "Disables the ad controller that manages ads in the app.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Disable update check",
+     "description": "Disables the app's update check.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Filter recently viewed posts by gallery",
+     "description": "Adds a gallery filter below the recently viewed posts filters, which narrows the list down to the posts of a single gallery.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Gallery watch mode",
+     "description": "Keeps gallery auto-refresh active, highlights newly arrived posts, and optionally alerts with sound or vibration while the gallery is open.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Hide DC official notices",
+     "description": "Hides official DCInside operator notices from gallery notice lists.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Hide Main Ad",
+     "description": "Hides the main ad in the app.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Hide home components",
+     "description": "Adds settings to hide selected DCInside home screen components.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Hide mini gallery cover image",
+     "description": "Adds a setting to hide the mini gallery cover image above post lists.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Hide post list page indicators",
+     "description": "Adds a setting to hide the Page N indicators between pages in post lists.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Register settings activity",
+     "description": "Registers the Morphe settings activity in the app manifest.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Render big DCCon as normal size",
+     "description": "Adds a setting to render big DCCon at normal DCCon size.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Restore old post icons",
+     "description": "Adds a setting to restore DCInside 4.7.x post list and read footer icons.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Show author identifier",
+     "description": "Adds options to show the author identifier next to the nickname in posts, post lists, comments, and the recently-viewed posts list. The recently-viewed list only shows it for posts opened after this patch is installed.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Show live best on home",
+     "description": "Shows real-time best posts instead of recommended posts on the home screen.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    },
+    {
+     "name": "Spoof Signature",
+     "description": "Spoofs the app signature to bypass integrity checks.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.30"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Lumi-01/dcinside-personal-patches",
+   "url": "https://github.com/Lumi-01/dcinside-personal-patches",
+   "stars": 1,
+   "updated": "2026-12-02",
+   "author": "Lumi-01",
+   "description": "Experimental DC Inside personal patches for Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/Lumi-01/dcinside-personal-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Lumi-01/dcinside-personal-patches",
+   "patches": [
+    {
+     "name": "DC Inside personal clean-up",
+     "description": "Disable app ad loaders and keep the locally signed build usable.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "글 목록 페이지 표시 설정",
+     "description": "앱의 Morphe 설정에서 글 목록과 검색 결과의 Page N 표시를 숨길 수 있습니다.",
+     "versions": [
+      "com.dcinside.app.android@5.3.6",
+      "com.dcinside.app.android@5.3.18",
+      "com.dcinside.app.android@5.3.21",
+      "com.dcinside.app.android@5.3.27"
+     ]
+    },
+    {
+     "name": "디시 앱 업데이트 안내 설정",
+     "description": "디시 앱 자체 업데이트 안내를 Morphe 설정에서 끄거나 켭니다.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "앱 안에서 홈 화면 설정",
+     "description": "앱의 Morphe 설정에서 홈 화면 영역을 각각 숨길 수 있습니다.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.6",
+      "com.dcinside.app.android@5.3.18",
+      "com.dcinside.app.android@5.3.21",
+      "com.dcinside.app.android@5.3.27"
+     ]
+    },
+    {
+     "name": "작성자 아이디·IP 정보",
+     "description": "앱의 Morphe 설정에서 계정 아이디와 내장 IP 대역표의 추정 정보를 표시합니다.",
+     "default": true,
+     "versions": [
+      "com.dcinside.app.android@5.3.6",
+      "com.dcinside.app.android@5.3.18",
+      "com.dcinside.app.android@5.3.21",
+      "com.dcinside.app.android@5.3.27"
+     ]
+    }
+   ]
+  }
+ ]
+}

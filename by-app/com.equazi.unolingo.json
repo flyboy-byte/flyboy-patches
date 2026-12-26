@@ -1,0 +1,115 @@
+{
+ "package": "com.equazi.unolingo",
+ "name": "Unolingo",
+ "bundles": [
+  {
+   "repo": "slyakot/slyakot-patches",
+   "url": "https://gitlab.com/slyakot/slyakot-patches",
+   "stars": 0,
+   "updated": "2026-12-26",
+   "author": "slyakot",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/slyakot/slyakot-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=slyakot/slyakot-patches",
+   "patches": [
+    {
+     "name": "Autosave progress",
+     "description": "Saves each move, deletion, hint and audit, including replay progress, without waiting for the game to close.",
+     "default": true,
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Backup and restore progress",
+     "description": "Adds export and restore to Settings. Save puzzle progress and replay history as a local JSON file using the Android file picker.",
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Dark theme",
+     "description": "Uses dark slate backgrounds, high-contrast puzzle squares and light lettering, with separate alternate hint colors.",
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables Firebase Analytics, Crashlytics and Performance Monitoring initialization and Unolingo event reporting.",
+     "default": true,
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Fix next puzzle navigation",
+     "description": "Wraps around to unfinished puzzles, preferring the same difficulty before moving to another level.",
+     "default": true,
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Hide shop and purchase prompts",
+     "description": "Hides Shop and Get more puzzles buttons and removes the store prompt at the end of the puzzle list.",
+     "default": true,
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Puzzle filters",
+     "description": "Filters the puzzle list by series, introductory or bonus pack, and progress including completed puzzles.",
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Random puzzle",
+     "description": "Adds a random unfinished puzzle picker to the difficulty list. Choose any difficulty or a specific star rating.",
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Remove promotional content",
+     "description": "Hides the Facebook and referral buttons, Other applications in Settings, and automatic rating reminders.",
+     "default": true,
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Skip confirmation dialogs",
+     "description": "Applies Hint and Audit immediately. Their normal time penalties still apply. Reset and other confirmations are unchanged.",
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Skip introductory screens",
+     "description": "Skips release announcements and the difficulty, gameplay and shop tutorials. Manual help stays available.",
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Undo and redo",
+     "description": "Adds Undo and Redo above the board for the current play session. Hint and audit penalties are retained.",
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    },
+    {
+     "name": "Unlock all puzzles",
+     "description": "Unlocks all 1,472 puzzles in Unolingo 1.9.8 (Series 1-9 and the bonus puzzles). The app already bundles every puzzle in its internal catalog but only copies a pack into the playable puzzle list after it is bought, so this marks every pack as purchased and makes every catalog puzzle playable. Existing puzzle progress is kept.",
+     "default": true,
+     "versions": [
+      "com.equazi.unolingo@1.9.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

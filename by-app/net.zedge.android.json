@@ -1,0 +1,125 @@
+{
+ "package": "net.zedge.android",
+ "name": "Zedge Wallpapers & Ringtones",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 40,
+   "updated": "2026-12-26",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Block analytics & tracking",
+     "description": "Stops the app's analytics, session replay, and attribution services.",
+     "category": "Privacy",
+     "versions": [
+      "net.zedge.android@9.46.1"
+     ]
+    },
+    {
+     "name": "Disable Pairip VM protection",
+     "description": "Lets the re-signed app start by restoring the strings and methods the native Pairip VM hid, then skipping the VM.",
+     "default": true,
+     "category": "Setup",
+     "versions": [
+      "net.zedge.android@9.46.1"
+     ]
+    },
+    {
+     "name": "Disable Pairip license check",
+     "description": "Lets the re-signed app start by passing Pairip's license check and skipping its error dialog.",
+     "default": true,
+     "category": "Setup",
+     "versions": [
+      "net.zedge.android@9.46.1"
+     ]
+    },
+    {
+     "name": "Force local entitlement",
+     "description": "Forces the local ad-free / Zedge Plus entitlement flags on-device.",
+     "versions": [
+      "net.zedge.android@9.46.1"
+     ]
+    },
+    {
+     "name": "Hide upsells and prompts",
+     "description": "Hides the Zedge Plus pop-ups, button, and card, the rating prompt, and marketing messages. Choose them in the patch options. Does not unlock paid content.",
+     "default": true,
+     "category": "Interface",
+     "options": [
+      {
+       "key": "paywalls",
+       "title": "Zedge Plus pop-ups",
+       "description": "The Zedge Plus paywall that opens on its own, such as after onboarding.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "plusButton",
+       "title": "Zedge Plus button and card",
+       "description": "The Zedge Plus button next to the credits counter, and the Zedge Plus card in My Zedge.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "rating",
+       "title": "Rating prompt",
+       "description": "Zedge's prompt that asks you to rate the app.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "marketing",
+       "title": "Marketing messages",
+       "description": "In-app marketing messages and CleverTap marketing notifications.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "promotions",
+       "title": "Promotions",
+       "description": "The sweepstakes and influencer promotions.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "net.zedge.android@9.46.1"
+     ]
+    },
+    {
+     "name": "Opt out of Huq data collection",
+     "description": "Skips the Huq data collection screen, answers it with an opt-out, and stops the Huq SDK.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "net.zedge.android@9.46.1"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Removes the app-open ad, the interstitials, and the banner and native ads. Keeps rewarded ads.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "net.zedge.android@9.46.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

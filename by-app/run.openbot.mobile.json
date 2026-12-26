@@ -1,0 +1,28 @@
+{
+ "package": "run.openbot.mobile",
+ "name": "OpenBot",
+ "bundles": [
+  {
+   "repo": "zimza1abim/kanye-morphe-patches",
+   "url": "https://github.com/zimza1abim/kanye-morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "zimza1abim",
+   "description": "Custom fonts and small fixes for Android browsers, note apps, OpenBot and Bitwarden, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/zimza1abim/kanye-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zimza1abim/kanye-morphe-patches",
+   "patches": [
+    {
+     "name": "OpenBot custom font",
+     "description": "Follow the system font or choose an installed device font in Settings > Appearance > Font.",
+     "default": true,
+     "versions": [
+      "run.openbot.mobile@1.4.15",
+      "run.openbot.mobile@1.4.18",
+      "run.openbot.mobile@1.4.19"
+     ]
+    }
+   ]
+  }
+ ]
+}

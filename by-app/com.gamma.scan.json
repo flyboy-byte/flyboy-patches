@@ -1,0 +1,45 @@
+{
+ "package": "com.gamma.scan",
+ "name": "QR & Barcode Scanner",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.gamma.scan@2.2.227",
+      "com.gamma.scan@2.2.229"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Disables banner, interstitial, and native ads, and removes the Remove ads row from the side menu.",
+     "default": true,
+     "versions": [
+      "com.gamma.scan@2.2.227",
+      "com.gamma.scan@2.2.229"
+     ]
+    },
+    {
+     "name": "Remove rating prompt",
+     "description": "Removes the \"How do you like this app?\" dialog.",
+     "default": true,
+     "versions": [
+      "com.gamma.scan@2.2.227",
+      "com.gamma.scan@2.2.229"
+     ]
+    }
+   ]
+  }
+ ]
+}

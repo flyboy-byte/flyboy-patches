@@ -1,0 +1,26 @@
+{
+ "package": "com.discovery.discoveryplus.firetv",
+ "name": "Discovery Plus",
+ "bundles": [
+  {
+   "repo": "roboroads/morphe-patches",
+   "url": "https://github.com/roboroads/morphe-patches",
+   "stars": 2,
+   "updated": "2026-11-12",
+   "author": "roboroads",
+   "description": "Roboroads' collection of Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/roboroads/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=roboroads/morphe-patches",
+   "patches": [
+    {
+     "name": "Auto-skip ads",
+     "description": "Automatically skips all ads, including pre-roll and mid-roll breaks, and hides ad overlays and pause ads. Ads are stitched into the stream, so a fraction of a second of a pre-roll may still show.",
+     "default": true,
+     "versions": [
+      "com.discovery.discoveryplus.firetv@22.0.0.67"
+     ]
+    }
+   ]
+  }
+ ]
+}

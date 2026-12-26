@@ -1,0 +1,141 @@
+{
+ "package": "com.xiaomi.wearable",
+ "name": "Mi Fitness",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Crashlytics",
+     "description": "Adds firebase_crashlytics_collection_enabled=false to the manifest so Crashlytics does not collect crash reports even when Firebase is initialized for push messaging. The keepCrashlytics option (default off) skips the manifest edit so stock Crashlytics collection stays enabled. For standard non-root re-signed installs only (unavailable on root mount installs); signature-gated Xiaomi account and system services remain unavailable.",
+     "default": true,
+     "options": [
+      {
+       "key": "keepCrashlytics",
+       "title": "Keep Firebase Crashlytics",
+       "description": "Skip the manifest edit so Crashlytics collects crash reports as stock whenever FirebaseApp is initialized (including for FCM push). Privacy: crash and ANR reports are uploaded to Firebase Crashlytics. Off by default, which adds firebase_crashlytics_collection_enabled=false.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    },
+    {
+     "name": "Fix device connection (local core)",
+     "description": "Forces the app's bundled local wear-core instead of the remote com.xiaomi.mi_connect_service system service, which rejects the re-signed build's signature and leaves the Device tab Connect button a silent no-op. For standard non-root re-signed installs only (unavailable on root mount installs); signature-gated Xiaomi account and system services remain unavailable.",
+     "default": true,
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    },
+    {
+     "name": "Remove analytics and telemetry",
+     "description": "Stops the app's Firebase Analytics event and user-property reporting, disables the Xiaomi OneTrack SDK and DFX log upload pipeline, skips the MiWearTrack wrapper init (local hardening), and skips Sentry initialization. Firebase is still initialized for FCM push; Crashlytics is handled by the separate Disable Crashlytics patch. Options keepFirebaseAnalytics, keepOneTrack and keepSentry independently skip each group to keep the stock behavior (all off by default). For standard non-root re-signed installs only (unavailable on root mount installs); signature-gated Xiaomi account and system services remain unavailable.",
+     "default": true,
+     "options": [
+      {
+       "key": "keepFirebaseAnalytics",
+       "title": "Keep Firebase Analytics",
+       "description": "Skip the Firebase Analytics facade patches (report, init, setCommonProperty) so the app's Firebase Analytics event and user-property reporting stays stock. FCM push still works; Crashlytics is still governed by the separate Disable Crashlytics patch. Privacy: sends app usage events and health/demographic user properties to Google.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "keepOneTrack",
+       "title": "Keep Xiaomi OneTrack and DFX telemetry",
+       "description": "Skip forcing OneTrack.isDisable, the DfxTrack.initOneTrack early return and the MiWearTrack.init early return, restoring stock OneTrack event tracking and DFX/FDS log uploads. Privacy: sends device and health events plus DFX logs to Xiaomi.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "keepSentry",
+       "title": "Keep Sentry crash reporting",
+       "description": "Skip the ExceptionCapture.initExceptionMonitor early return so Sentry initializes manually as stock (auto-init remains off via manifest io.sentry.auto-init=false). Privacy: sends exception/ANR reports with sendDefaultPii=true to Xiaomi's cn/sg Sentry DSNs.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    },
+    {
+     "name": "Unlock membership (client-side)",
+     "description": "Forces the client-side membership entitlement checks (VipInfo.getActive() to true and MembershipHelperImpl.getVipInfo to a synthetic active VipInfo) so local VIP gates treat the account as an active member. Client-side gate bypass only: server-side memberships, paid watch faces, VIP courses and ECG/AI entitlements are not unlocked. For standard non-root re-signed installs only (unavailable on root mount installs); signature-gated Xiaomi account and system services remain unavailable.",
+     "default": true,
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    },
+    {
+     "name": "Use app-local Xiaomi account (non-root login)",
+     "description": "Switches the app from the system Xiaomi account service to its bundled app-local Xiaomi account stack and login UI (Xiaomi ID/password, phone/OTP, SNS over HTTPS), because standard non-root re-signed builds are refused a system service token (ERROR_APP_PERMISSION_FORBIDDEN). Verified on device (3.60.0i) to restore the login token, profile nickname/avatar and cloud sync; requires signing in again once after patching. Local band sync and health data keep working. For standard non-root re-signed installs only (unavailable on root mount installs).",
+     "default": true,
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "d3vv3/mifitness-patches",
+   "url": "https://github.com/d3vv3/mifitness-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "d3vv3",
+   "description": "Morphe patches for Xiaomi Mi Fitness",
+   "changelogUrl": "https://raw.githubusercontent.com/d3vv3/mifitness-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=d3vv3/mifitness-patches",
+   "patches": [
+    {
+     "name": "Enable calendar sync",
+     "description": "Enables syncing the phone calendar to the watch on phones that are not made by Xiaomi.",
+     "default": true,
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    },
+    {
+     "name": "Enable camera settings",
+     "description": "Shows the camera settings page to connect the remote camera shutter of watches that hide it.",
+     "default": true,
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    },
+    {
+     "name": "Fix login",
+     "description": "Fixes login for the patched app, which is no longer signed by Xiaomi.",
+     "default": true,
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    },
+    {
+     "name": "Force English locale",
+     "description": "Forces the watch to use the English locale.",
+     "versions": [
+      "com.xiaomi.wearable@3.60.0i"
+     ]
+    }
+   ]
+  }
+ ]
+}

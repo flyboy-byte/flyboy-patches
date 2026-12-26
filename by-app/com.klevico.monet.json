@@ -1,0 +1,169 @@
+{
+ "package": "com.klevico.monet",
+ "name": "Monet",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all Monet Launcher premium features by forcing the billing cache to always report premium as active.",
+     "default": true,
+     "versions": [
+      "com.klevico.monet@v1.0.76"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Increase displayed cards limit",
+     "description": "Raises the Displayed cards maximum of media rows from 20 to 100.",
+     "default": true,
+     "versions": [
+      "com.klevico.monet@1.1.6",
+      "com.klevico.monet@1.1.8"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Monet Premium.",
+     "default": true,
+     "versions": [
+      "com.klevico.monet@1.1.6",
+      "com.klevico.monet@1.1.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Individual Nuvio catalog rows",
+     "description": "Choose individual published catalogs in Monet's Content picker, with the publisher's identity and refresh independent of Recommendations. Requires a catalog publisher such as NuvioTV. Enable only one catalog source patch; enabling both fails by design.",
+     "versions": [
+      "com.klevico.monet@1.1.1"
+     ]
+    },
+    {
+     "name": "Individual Wuplay catalog rows",
+     "description": "Choose individual published Wuplay catalogs in Monet's Content picker, with Wuplay icons and refresh independent of Recommendations. Requires Wuplay's catalog publisher. Enable only one catalog source patch; enabling both fails by design.",
+     "versions": [
+      "com.klevico.monet@1.1.1"
+     ]
+    },
+    {
+     "name": "Unlimited displayed cards",
+     "description": "Remove the 20-card limit from Displayed Cards. Add -10, +10 and Max to the original themed picker, preserving its layout and single-card steps.",
+     "versions": [
+      "com.klevico.monet@1.1.1"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Monet's local premium features. Billing and license storage stay native; only the local evaluator's false return changes.",
+     "default": true,
+     "versions": [
+      "com.klevico.monet@1.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Santodan/santodan-patches",
+   "url": "https://github.com/Santodan/santodan-patches",
+   "stars": 10,
+   "updated": "2026-12-03",
+   "author": "Santodan",
+   "description": "Some patches made with AI for Morphe-Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Santodan/santodan-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Santodan/santodan-patches",
+   "patches": [
+    {
+     "name": "Monet - Individual Nuvio catalog rows",
+     "description": "Select individual NuvioTV catalogs in the app's content picker, with Nuvio icons and refresh independent of Recommendations.",
+     "versions": [
+      "com.klevico.monet@1.0.97",
+      "com.klevico.monet@1.1.0",
+      "com.klevico.monet@1.1.1",
+      "com.klevico.monet@1.1.2"
+     ]
+    },
+    {
+     "name": "Monet - Unlimited displayed cards",
+     "description": "Remove the 20-card limit from Displayed Cards. Add -10, +10 and Max to the original themed picker, preserving its layout and single-card steps.",
+     "versions": [
+      "com.klevico.monet@1.0.97",
+      "com.klevico.monet@1.1.0",
+      "com.klevico.monet@1.1.1",
+      "com.klevico.monet@1.1.2"
+     ]
+    },
+    {
+     "name": "Monet - Unlock premium",
+     "description": "Original premium unlock from Doom's Patches, updated here for Monet 1.1.2. Unlock local premium features. Select only one Monet premium patch.",
+     "versions": [
+      "com.klevico.monet@1.0.97",
+      "com.klevico.monet@1.1.0",
+      "com.klevico.monet@1.1.1",
+      "com.klevico.monet@1.1.2"
+     ]
+    },
+    {
+     "name": "Monet - Unlock premium (Experimental, any version)",
+     "description": "Original premium unlock from Doom's Patches, verified on Monet 1.1.2. No version restriction; validates billing ownership and evaluator semantics, not obfuscated names, flags, field order or branch layout. Future layouts may still be unsupported. Select only one Monet premium patch.",
+     "versions": [
+      "com.klevico.monet@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "AbShaheen184/Media-Patches",
+   "url": "https://github.com/AbShaheen184/Media-Patches",
+   "stars": 3,
+   "updated": "2026-12-24",
+   "author": "AbShaheen184",
+   "description": "Morphe patches for multimedia apps, few added and updated, more coming soon,",
+   "changelogUrl": "https://raw.githubusercontent.com/AbShaheen184/Media-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AbShaheen184/Media-Patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks all Premium features in Monet.",
+     "default": true,
+     "versions": [
+      "com.klevico.monet@1.1.2",
+      "com.klevico.monet@1.1.6",
+      "com.klevico.monet@1.1.9",
+      "com.klevico.monet@1.1.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

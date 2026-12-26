@@ -1,0 +1,73 @@
+{
+ "package": "com.getliner.liner",
+ "name": "Liner",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Block JavaScript analytics upload",
+     "description": "Statically redirects Liner's JavaScript Amplitude analytics upload URL to an .invalid endpoint inside the Hermes bundle. This is a client-side privacy trade-off and a static change (cannot be undone by Pause or the runtime telemetry switch); keep it off unless you want all Amplitude JS uploads blocked.",
+     "versions": [
+      "com.getliner.liner@26.45.0"
+     ]
+    },
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables Liner's PairIP / Play licence verification, including the custom-trial and repeated-check paths, and restores the real MainApplication class so the PairIP attachBaseContext wrapper no longer runs. This build has no PairIP VM. The patch is a re-signing compatibility measure, not a premium or quota override.",
+     "default": true,
+     "versions": [
+      "com.getliner.liner@26.45.0"
+     ]
+    },
+    {
+     "name": "Disable Velocity ads",
+     "description": "Prevents Liner's Velocity native-ad SDK from initializing and from loading native ads, so search-result ad slots stay empty without network requests; switchable from Morphe settings at runtime. Search, chat and all non-ad content are preserved.",
+     "default": true,
+     "versions": [
+      "com.getliner.liner@26.45.0"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Stops Liner's Sentry crash/event reporting, Airbridge attribution and Firebase Analytics event logging, native Analytics collection metadata and measurement upload components; switchable from Morphe settings at runtime. Chat, sign-in, notifications and widgets are preserved.",
+     "default": true,
+     "versions": [
+      "com.getliner.liner@26.45.0"
+     ]
+    },
+    {
+     "name": "Google Sign-In support",
+     "description": "Enables native GmsCore sign-in compatibility for Liner after re-signing: original-certificate metadata, package visibility and account permissions. Liner's classic Google Sign-In flow is answered by the installed MicroG accounts. Google and Liner server-side account checks still apply.",
+     "default": true,
+     "versions": [
+      "com.getliner.liner@26.45.0"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a long-press launcher shortcut opening Morphe Settings: telemetry and ads controls plus patch information, styled with Liner's own theme. No home-screen icon is added. Static compatibility changes remain built in; Liner server-side subscriptions and quotas still apply.",
+     "default": true,
+     "versions": [
+      "com.getliner.liner@26.45.0"
+     ]
+    },
+    {
+     "name": "Strip ad identifiers",
+     "description": "Removes the advertising-ID, AdServices attribution and install-referrer permissions and their receivers from Liner. This is a static change: repatching is required to restore it.",
+     "default": true,
+     "versions": [
+      "com.getliner.liner@26.45.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "package": "app.margins.margins",
+ "name": "Margins",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide home cards",
+     "description": "Hides Search by Vibes, You Might Also Like and Book clubs from the Home tab. Each card has its own option. Disables OTA updates.",
+     "default": true,
+     "options": [
+      {
+       "key": "hideSearchByVibes",
+       "title": "Hide Search by Vibes",
+       "description": "Hides the Search by Vibes card from the Home tab.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideYouMightAlsoLike",
+       "title": "Hide You Might Also Like",
+       "description": "Hides the You Might Also Like card from the Home tab.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideBookClubs",
+       "title": "Hide Book clubs",
+       "description": "Hides the Book clubs card from the Home tab.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "app.margins.margins@2026.11.12"
+     ]
+    },
+    {
+     "name": "Unlock member",
+     "description": "Unlocks Member color themes and extra days for logging past reading sessions.",
+     "default": true,
+     "versions": [
+      "app.margins.margins@2026.11.12"
+     ]
+    }
+   ]
+  }
+ ]
+}

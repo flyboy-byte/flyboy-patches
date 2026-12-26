@@ -1,0 +1,49 @@
+{
+ "package": "net.simplyadvanced.ltediscovery",
+ "name": "LTE Discovery",
+ "bundles": [
+  {
+   "repo": "jzl1/morphe-patches",
+   "url": "https://github.com/jzl1/morphe-patches",
+   "stars": 5,
+   "updated": "2026-11-12",
+   "author": "jzl1",
+   "description": "Patches for some apps I use myself.",
+   "changelogUrl": "https://raw.githubusercontent.com/jzl1/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jzl1/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable emulator check",
+     "description": "Allows LTE Discovery to run on virtual Android devices by forcing the single Build.*-based emulator predicate to false. Opt-in; only needed on emulators.",
+     "versions": [
+      "net.simplyadvanced.ltediscovery@7.6.33",
+      "net.simplyadvanced.ltediscovery@7.6.34",
+      "net.simplyadvanced.ltediscovery@7.6.35",
+      "net.simplyadvanced.ltediscovery@7.6.36"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Pro and Pro Plus features by forcing the two client-side BillingEntitlements predicates to true. Also disables Google PairIP App Licensing so the repackaged build can start.",
+     "default": true,
+     "versions": [
+      "net.simplyadvanced.ltediscovery@7.6.33",
+      "net.simplyadvanced.ltediscovery@7.6.34",
+      "net.simplyadvanced.ltediscovery@7.6.35",
+      "net.simplyadvanced.ltediscovery@7.6.36"
+     ]
+    },
+    {
+     "name": "Unlock Pro Plus / Donate",
+     "description": "Marks the Pro Plus / Donate (e6) tier as owned. It does not add any feature beyond Pro Plus - the only visible effect is the 'Pro Plus / Donate' label and the supporter badge. Requires Unlock Pro. Disabled by default.",
+     "versions": [
+      "net.simplyadvanced.ltediscovery@7.6.33",
+      "net.simplyadvanced.ltediscovery@7.6.34",
+      "net.simplyadvanced.ltediscovery@7.6.35",
+      "net.simplyadvanced.ltediscovery@7.6.36"
+     ]
+    }
+   ]
+  }
+ ]
+}

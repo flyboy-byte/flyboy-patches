@@ -1,0 +1,44 @@
+{
+ "package": "com.adrienmaciel.bramskeyboard",
+ "name": "Brams Keyboard",
+ "bundles": [
+  {
+   "repo": "XBadFellaX/BadFella-Patches",
+   "url": "https://github.com/XBadFellaX/BadFella-Patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "XBadFellaX",
+   "description": "Community app patches by BadFella.",
+   "changelogUrl": "https://raw.githubusercontent.com/XBadFellaX/BadFella-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=XBadFellaX/BadFella-Patches",
+   "patches": [
+    {
+     "name": "Brams Keyboard GmsCore support",
+     "description": "Routes Google sign-in and Firebase Auth through Morphe MicroG (or legacy microG RE) instead of Google Play services. Requires MicroG installed.",
+     "default": true,
+     "options": [
+      {
+       "key": "gmsCoreVendor",
+       "title": "GmsCore vendor namespace",
+       "description": "Package prefix of the MicroG provider to route Google Play services calls to.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe",
+       "values": {
+        "Morphe MicroG 8.0+ (app.morphe.android.gms)": "app.morphe",
+        "MicroG RE / ReVanced GmsCore (app.revanced.android.gms)": "app.revanced"
+       }
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Brams Keyboard Pro and points",
+     "description": "Unlocks local Brams Pass / Brams Pass One (Pro) features and max Brams Points, and neutralizes PairIP license checks. Server-side Firebase wallet/sync remains server-controlled.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

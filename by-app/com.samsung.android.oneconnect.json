@@ -1,0 +1,121 @@
+{
+ "package": "com.samsung.android.oneconnect",
+ "name": "SmartThings",
+ "bundles": [
+  {
+   "repo": "neoKushan/smortthings",
+   "url": "https://github.com/neoKushan/smortthings",
+   "stars": 31,
+   "updated": "2026-12-08",
+   "author": "neoKushan",
+   "description": "Morphe patch: show a Samsung device's LocalThings OwnerPSK on its Edit screen (PoC)",
+   "changelogUrl": "https://raw.githubusercontent.com/neoKushan/smortthings/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=neoKushan/smortthings",
+   "patches": [
+    {
+     "name": "Allow install on Samsung phones",
+     "description": "Removes duplicate permission declarations that block installing the patched app on Samsung phones (INSTALL_FAILED_DUPLICATE_PERMISSION). Enable this only if the install fails on a Samsung device; it is unnecessary on non-Samsung phones.",
+     "versions": [
+      "com.samsung.android.oneconnect@1.8.55.6",
+      "com.samsung.android.oneconnect@1.8.54.23",
+      "com.samsung.android.oneconnect@1.8.52.23",
+      "com.samsung.android.oneconnect@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block Samsung telemetry (experimental)",
+     "description": "EXPERIMENTAL — opt-in. Stops the app's Samsung analytics and diagnostic telemetry from leaving the device: null-routes the Samsung Analytics (di.atlas.samsung.com) collector and no-ops the DiagMonAgent diagnostic writer. Events are no longer uploaded. Off by default; network-level blocking is more thorough. Please report whether the app still works.",
+     "versions": [
+      "com.samsung.android.oneconnect@1.8.55.6",
+      "com.samsung.android.oneconnect@1.8.54.23",
+      "com.samsung.android.oneconnect@1.8.52.23",
+      "com.samsung.android.oneconnect@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix device discovery on Samsung phones",
+     "description": "Stops device discovery from crashing in the patched app on Samsung phones. The re-signed app is denied a Samsung AllShare framework field during discovery, which throws an uncaught error and kills the discovery thread so no devices are found. This skips the AllShare/DLNA bind (which can't work in a re-signed app regardless), letting OCF discovery and onboarding complete. Harmless on non-Samsung phones.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.oneconnect@1.8.55.6",
+      "com.samsung.android.oneconnect@1.8.54.23",
+      "com.samsung.android.oneconnect@1.8.52.23",
+      "com.samsung.android.oneconnect@any (experimental)"
+     ]
+    },
+    {
+     "name": "Install alongside SmartThings (experimental)",
+     "description": "EXPERIMENTAL — opt-in. Installs the patched app next to the stock SmartThings so you keep the official app (for SmartTag etc.) and use this copy only to read a device's LocalThings OwnerPSK. Renames the application id, launcher name/icon, process identity and the in-dex provider authorities so the clone installs, launches, signs in and syncs devices alongside stock. The device control web-plugin may not work on non-Samsung phones; read the key from the device's Edit screen (long-press the device -> Edit). Please report results.",
+     "options": [
+      {
+       "key": "clonePackageName",
+       "title": "Clone application id",
+       "description": "The application id for the renamed copy so it installs next to stock SmartThings. Must be a valid, unused Android package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.smortthings.clone",
+       "values": null
+      },
+      {
+       "key": "cloneAppName",
+       "title": "Clone app name",
+       "description": "The launcher name shown for the renamed copy, so it is distinguishable from stock SmartThings on the home screen.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Smortthings",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.samsung.android.oneconnect@1.8.55.6",
+      "com.samsung.android.oneconnect@1.8.54.23",
+      "com.samsung.android.oneconnect@1.8.52.23",
+      "com.samsung.android.oneconnect@any (experimental)"
+     ]
+    },
+    {
+     "name": "LocalThings Owner PSK in device settings",
+     "description": "Shows a device's OwnerPSK (for Home Assistant LocalThings) on its Edit screen, extracted locally via the app's own key store. Tested on HW-Q950A / SmartThings 1.8.54.23, 1.8.52.23.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.oneconnect@1.8.55.6",
+      "com.samsung.android.oneconnect@1.8.54.23",
+      "com.samsung.android.oneconnect@1.8.52.23",
+      "com.samsung.android.oneconnect@any (experimental)"
+     ]
+    },
+    {
+     "name": "Use web login on Samsung phones",
+     "description": "Lets the re-signed app sign in and open devices on a Samsung phone: forces the non-Samsung web Samsung Account login and skips Samsung signature-protected calls the re-signed app can't make. Enable it alongside \"Allow install on Samsung phones\" if login fails or devices crash on open. Unnecessary on non-Samsung phones.",
+     "versions": [
+      "com.samsung.android.oneconnect@1.8.55.6",
+      "com.samsung.android.oneconnect@1.8.54.23",
+      "com.samsung.android.oneconnect@1.8.52.23",
+      "com.samsung.android.oneconnect@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "LinkSheet/morphe-patches",
+   "url": "https://github.com/LinkSheet/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "LinkSheet",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/LinkSheet/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=LinkSheet/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass 'Unsupported browser' error",
+     "description": "Bypasses the 'Unsupported browser' error that the Samsung-app launched login page shows by spoofing the launching browser to be Chrome",
+     "default": true,
+     "versions": [
+      "com.samsung.android.oneconnect@1.8.54.23",
+      "com.sec.android.app.shealth@7.2.0.063"
+     ]
+    }
+   ]
+  }
+ ]
+}

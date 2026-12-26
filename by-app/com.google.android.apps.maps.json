@@ -1,0 +1,3391 @@
+{
+ "package": "com.google.android.apps.maps",
+ "name": "Google Maps",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "120 refresh rate",
+     "description": "Lifts the 60 Hz limit Maps puts on itself, on the app and on the map, so it can run at your screen's full refresh rate (such as 120 Hz), with an option to hold it to 60 Hz while navigating instead. Uses more battery, most of all while navigating. Off by default: switch it on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Account sheet cleanup",
+     "description": "Removes the \"More from this app\" label from the account sheet, and keeps the sheet open when you come back from Settings or Customization or tap \"Your profile\", instead of dropping back to the map.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Add microG-RE support",
+     "description": "Builds microG Maps, a separate app that signs in to your Google account through microG-RE (MicroG-RE or ReVanced GmsCore). Not for root installs; for original microG, use Add original microG support.",
+     "category": "microG-RE",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Add original microG support",
+     "description": "Signs in through original microG on ROMs with signature spoofing. Keeps Maps' own package name; allow signature spoofing for it.",
+     "category": "microG",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Any media app",
+     "description": "Navigation's Default media app (Settings > Navigation) offers every music and podcast app that works with Android Auto, such as Poweramp, also where Google switches media controls off. Spotify connects like the other apps; YouTube Music only connects to Google's own Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Avoid Flock cameras",
+     "description": "Steers driving directions around Flock cameras: when Google's route passes one, a camera-free way is worked out with BRouter, an OpenStreetMap router, and Maps asks Google again for a route through it, so Google still times and navigates the trip, and keeps it through reroutes. A detour longer than half again the distance is dropped. Off until turned on in Waze & external data source, with Flock cameras; your route's start and end go to brouter.de. Trips with stops are left as they are.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Better offline maps",
+     "description": "Reworks the offline area picker: zooming out really selects more instead of being shrunk to Google's size cap, the box can be resized by dragging its edges and corners, a large area is split into several downloads whose true total size is shown, and areas already downloaded are drawn on the map. Can be turned off on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "AMOLED-black theme. Pins Maps' own dark mode and its separate navigation colour scheme, and remaps colour resources, drawable fills and draw-time paints so no surface is left grey.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Blue pin",
+     "description": "Chromium-coloured flat map pin on every in-app product logo and the search bar's leading icon.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Bypass Play Services checks",
+     "description": "Makes Maps' bundled Play services signature and availability checks always pass, so it runs re-signed and with Play services disabled or absent, and lets it load tiles, search and routing by sending Google's own package and certificate in the identity headers the Maps backend checks. Where Play services or Android Auto rejects the re-signed app, Maps degrades instead of crashing. Also skips Google's \"isn't Play Protect certified\" page, and with no Play services at all uses Android's own Cronet so the map still loads.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Sets the launcher and in-app app name.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the launcher icon and in the app switcher. Left at Ungoogled Maps, Add microG-RE support names the app microG Maps instead.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Ungoogled Maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs alongside stock Google Maps under its own package name. On by default, because stock Maps comes built into most phones and cannot be replaced by a patched copy.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name. Left at org.ungoogled.android.apps.maps, Add microG-RE support installs under org.ungoogled.android.apps.maps.microg instead and Add original microG support keeps com.google.android.apps.maps.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.android.apps.maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Customization screen",
+     "description": "Adds a Customization row under Settings on the account sheet and at the top of Settings, with switches for the patches here that can be turned back off inside the app.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Don't duck media for voice guidance",
+     "description": "Navigation's spoken prompts no longer take audio focus, so music and podcasts keep their volume instead of being ducked or paused. Off by default.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Flock cameras",
+     "description": "Puts Flock and other license plate reader cameras on the map, from OpenStreetMap -- the cameras DeFlock's volunteers map -- and chimes and shows a note when one is coming up ahead. Off until turned on in Waze & external data source, a row on the account sheet, because it downloads the ones near you from an OpenStreetMap server, over the same area as the speed cameras.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Follow playing media",
+     "description": "Navigation's media controls show what any app is playing (needs notification access).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Hide ads and clutter",
+     "description": "Hides promoted map pins (on the map, in search results and along a route) and \"Sponsored\" search results, Gemini's AI summaries (\"Know before you go\" and the review summary), the row of businesses under an address on its place sheet, the home tab's Explore feed, the Explore / Contribute / You tabs and the share sheet Maps opens on a screenshot. Each can be switched back on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Hide reviews",
+     "description": "Removes the Reviews tab and review quotes (\"Related to your search\", the place's own review snippets) from place sheets, keeping the rating and its star row. Off by default.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Legacy icon",
+     "description": "Uses the flat multicolour pin Maps had before the 2025 gradient icon as the launcher icon and on the screen Maps opens with. With Add microG-RE support, microG's C sits in the pin's circle.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Light map",
+     "description": "Adds a Customization switch that keeps the map light while Maps' menus are dark.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Location provider toggle",
+     "description": "Adds a Location source choice to the Customization screen: Android's own location providers, microG-RE's or Google Play services' fused provider. With Android, neither is ever asked for a location. A source that is missing or disabled is never used, so location keeps working without it. Also keeps the network (Wi-Fi/cell) provider registered when no fused provider answers, instead of GPS only, so a fix does not go stale indoors.",
+     "default": true,
+     "options": [
+      {
+       "key": "useFusedProvider",
+       "title": "Default to Play services location",
+       "description": "The location source Maps starts with. On: the fused provider -- Google Play services', or microG-RE's in microG Maps -- whenever it is installed and enabled, Android's own providers otherwise. Off: Android's own providers. Can be changed later on the Customization screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Map region",
+     "description": "Adds a Customization option to pick the country the map's names and borders are shown for.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Media panel can be closed",
+     "description": "Navigation's media button stays above the media controls, so they can be closed again; the lowered sheet ends right below them and the row of media apps scrolls.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Offline saved places",
+     "description": "Save places without a Google account, kept only on the phone: Save opens Maps' own \"Place saved\" sheet (Want to go, Travel plans, Starred places, Favorites, your own lists, a note), and a \"Local saved\" row on the account sheet rebuilds Maps' You tab -- your recent places, your lists and labels (Home, Work, your own) -- with export and import (backup file, KML, Google Takeout's saved lists and Saved Places.json, several files or the whole Takeout .zip at once). It also has a Timeline: where the phone has been, grouped into days and visits, kept only on the phone, with GPX export. Recording is off until switched on there; it shows a notification while it runs. With Add microG-RE support, Maps' own Save keeps syncing to your account and Local saved instead copies the account's saved lists to the phone (Pull from Google account).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Power saving mode",
+     "description": "Brings the Pixel-only power saving mode to every phone: while driving with navigation, press the power button and Maps shows only key information such as the next turn on a black screen. Turn it on or off in Settings > Navigation > Power saving mode. Pixels that have it built in keep Google's own version unless Power saving mode is turned on in Power Saving Options, a row on the account sheet under Customization, which also has: a navigation button that opens the power saving screen without locking the phone, switching to it by itself when idle, the normal screen near turns, a speedometer on it, a lower frame rate, and its black map in navigation or all over Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Proxy",
+     "description": "Adds a Proxy screen to Customization that sends Maps' own traffic, map data included, through an HTTP proxy -- for example Orbot's (127.0.0.1:8118) to use Tor. Map data never falls back to a direct connection: if the proxy stops, Maps stops loading. Needs a recent Play services network engine (Cronet); Maps warns when it cannot take the proxy.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Rectangle shapes",
+     "description": "Squares off rounded corners across the UI, including the two round navigation buttons.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove permissions",
+     "description": "Removes permissions that only serve Google-account features or Google's data collection: background location, physical activity, contacts, microphone (voice search stops working), camera (Lens and Live View stop working), car speed, advertising ID, push messages and Google services settings. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove sign-in prompts",
+     "description": "Removes Google's sign-in prompts: the first-launch \"Make it your map\" page, the search screen's \"Tired of typing?\" card and the account sheet's \"Sign in\" pill. Tapping \"Your profile\" (or the pill, where it still shows) answers with a \"Can't sign in\" toast instead of nothing. With Add microG-RE support, which signs in, only the first-launch page and the card go.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Points the Firebase Installations and Play services compliance check-ins at an unresolvable host, turns Firebase Analytics off, stops every ad impression and click ping from being sent, and deregisters Google's logging, performance-monitoring, survey and Location History libraries and the on-device federated-learning services. With Add microG-RE support, Firebase Installations and Location History are left alone, so Timeline, account sync and push messages keep working.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Review counts in navigation search",
+     "description": "Places found while navigating show their review count next to the rating.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Speed cameras",
+     "description": "Chimes and shows a note when a speed or red light camera is coming up ahead, and puts the cameras on the map, from OpenStreetMap. Off until turned on in Waze & external data source, a row on the account sheet, because it downloads the cameras near you from an OpenStreetMap server -- an area you choose there, about 25 to 175 km across.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Speeding chime",
+     "description": "Plays a chime when your speed passes the speed limit during navigation, as Waze does. Maps itself only turns its speedometer red. When it chimes is chosen in Waze & external data source, a row on the account sheet.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Trim account menu",
+     "description": "Removes Your Timeline, Location sharing, Your data in Maps and Help & feedback from the account sheet. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Waze alerts",
+     "description": "Shows the alerts a Waze on the same phone is tracking -- police to begin with, and any of crashes, hazards, traffic jams, closures and speed cameras -- as pins on the map, with a chime and a note as one comes up ahead. Off until turned on in Waze & external data source. Waze has to be patched with Share alerts with Maps, signed in and open; in the background is enough.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "WhatsApp button",
+     "description": "Adds a WhatsApp action next to Call on a business's place sheet, shown only when WhatsApp or WhatsApp Business is installed.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Zoom controls in navigation",
+     "description": "Adds +, − and reset tiles during turn-by-turn that change the navigation zoom while the camera keeps following the car.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "fangkampanat/google-maps-automotive-patches",
+   "url": "https://github.com/fangkampanat/google-maps-automotive-patches",
+   "stars": 45,
+   "updated": "2026-12-26",
+   "author": "fangkampanat",
+   "description": "Google Maps Automotive for MicroG-RE on BYD head units",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=fangkampanat/google-maps-automotive-patches",
+   "patches": [
+    {
+     "name": "3D buildings",
+     "description": "Adds Maps' own 3D buildings to the map layers. Google hides them in this app. The cluster map shows them only when you turn them on.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "BYD GPS interval",
+     "description": "On BYD DiLink 3 (Android 10), asks for GPS every 500 ms instead of every 100 ms. The car delivers a fix every 500 ms either way.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "BYD battery (EV)",
+     "description": "Feeds the BYD battery into Maps' EV routing (battery on arrival, chargers). On by default on DiLink 3 cars with BYD's energy tables, unless the car's own data is too far from the table; off on DiLink 5. A Settings row turns it on or off and sets the battery to arrive with at charging stops and at the destination, whether Maps adds charging stops by itself, and the car's fastest DC charging for the charging times (Auto learns it from the car's DC charges). By default Maps also sends the battery percentage and this car's energy model to your Google account, so Google Maps on your phone can show the battery; a switch there turns that off.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "BYD location flicker fix",
+     "description": "Holds back BYD's brief location off/on flips for up to 3 s, so Maps does not flash its location lockout.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "BYD motion sensors",
+     "description": "On BYD cars with the Dolphin's, the Seal's or the Sealion 7's motion sensors, Maps' dead reckoning between GPS fixes uses the car's gyroscope, accelerometer and speed (on DiLink 3 the speed needs BYD battery on). Tested on a Dolphin, a Seal and a Sealion 7.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "BYD navigation volume",
+     "description": "Plays Maps' spoken directions on BYD's navigation volume instead of the media volume.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Battery icon",
+     "description": "Shows the battery on arrival and at chargers as a horizontal battery with the percentage inside, green, yellow or red by level, where Maps shows the percentage beside its battery icon (guidance card, stops, search results). On BYD the map also shows the car's speed and battery in a bottom corner. A Battery icon row in Settings switches back to Maps' icon, moves the speed and battery to the top or turns them off.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Charging networks and station details",
+     "description": "Turns on parts of Maps that Google keeps off on some cars: choosing your charging networks (EV payment filters in Settings), the networks a station takes, and how to find the charger, with photos. Each shows only where Google has the data.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Even map motion",
+     "description": "Shows the map's frames at even intervals, so the map and the floating window move with fewer small jerks. A frame may come up to 0.03 s later.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Floating Maps window",
+     "description": "Shows the next turn, the map and the arrival time in a small window at the bottom right during guidance, when the camera, another app or Home covers Maps. Tap the window to open Maps; drag it to move it, or drag its top-left corner to resize it. On BYD it shows only in D; after P, R or N it comes back after 30 s in D. It needs \"Display over other apps\"; its Settings row opens that page, turns the window on or off, keeps it off Home and sets its size and opacity.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Google Maps Automotive for MicroG-RE",
+     "description": "Runs Google Maps for Android Automotive on Android 10 with Morphe MicroG 8.0.0, named \"Maps\" unless the App name option says otherwise. Adds display size, language, driver side and day/night color settings, a problem report, an update check and a safe mode. The cluster map uses the main map's colors and satellite layer.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name in the launcher and the app list. Up to 30 letters, digits, spaces and - _ . ' & ( ) + ! : characters, starting with a letter or digit. The problem report's launcher entry is \"Report\" and this name. Phone Maps is called Maps too: pick Maps Car to tell them apart.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Maps",
+       "values": {
+        "Maps": "Maps",
+        "Maps Car": "Maps Car"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Google account switch",
+     "description": "Choose which Morphe MicroG account Maps uses, in a Google account row in Settings. Another app signed with your key, or adb, can switch it with the broadcast app.morphe.mapsautomotive.SWITCH_ACCOUNT or app.morphe.android.apps.maps.automotive.SWITCH_ACCOUNT sent to Maps' package.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Home and Work shortcuts",
+     "description": "Turns the third and fourth icons under the search box into Home and Work, but keeps a charging or gas station icon there. Tap Home or Work to start the route to the place saved in your Google account.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Location in the background",
+     "description": "On Android 10, keeps Maps' GPS working while another app covers Maps during guidance or with Maps in a launcher's frame, with a notification. A switch in the Position and arrow row in Settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Navigation speech",
+     "description": "Lets Maps use the head unit's text-to-speech voice for spoken directions when Google's online voice has none ready, so you hear street names instead of short canned prompts.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Position priority",
+     "description": "Starts Maps' position and guidance threads at a higher CPU priority, so the arrow doesn't fall behind while another app keeps the head unit busy. A switch in the Position and arrow row in Settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Search card starts collapsed",
+     "description": "The home screen's search card opens collapsed to the search box; the chevron expands it.",
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Send to car",
+     "description": "Lets phone Maps send a trip to the head unit through Morphe MicroG (push routes, the notification service identity and maps.app.goo.gl links). A sent trip opens on the display Maps is on, so Maps stays in a launcher's map frame. Adds a Send to car row in Settings: a status check and the car's name in phone Maps (default \"Vehicle 1\").",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Smooth arrow",
+     "description": "Stops the arrow from jumping back while driving or stopping: it aims at where the car is now, not where a late position put it. A switch in the Position and arrow row in Settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Speed limits",
+     "description": "Shows Maps' own speed limit sign also without guidance, on every road where Google's map data has a limit. Google turns it on for this app only in some countries.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Stuck position fix",
+     "description": "Keeps Maps from starting at an old place: with a good GPS fix it leaves out the position it saved when the car last stopped. If the arrow still stays more than 200 m from GPS while the car is parked, Maps works out its position again.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Traffic delay and trip bar",
+     "description": "While navigating, shows \"(+N min)\" after the travel time when traffic adds to it, and a trip progress bar in the trip box or beside the map. Slow stretches and long waits are orange or red on the bar and on the route line. Off by default: turn each part on in the Traffic delay and trip bar row in Settings. Tested on a Dolphin and a Seal.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Tunnel arrow",
+     "description": "In tunnels, keeps the arrow normal (no grey arrow, no \"Searching for GPS\") for up to 3 minutes while Maps gets the car's speed from BYD motion sensors. A switch in the Position and arrow row in Settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Tunnel rhythm",
+     "description": "Without GPS (tunnels), Maps places the arrow about every second instead of every 1.5-2 s. A switch in the Position and arrow row in Settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Vehicle icon",
+     "description": "Adds a Vehicle icon row to Settings: a BYD car, or Google's 3D car, SUV or truck, on the map instead of the arrow. The arrow stays until you choose one, and whenever Maps can't show the icon.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Zoom buttons",
+     "description": "Hides the + and - buttons beside the map and moves the arrival time card to the edge, so more of the map shows. The Zoom buttons row in Settings brings the buttons back or leaves the card where it was.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "fangkampanat/gmaps-patches",
+   "url": "https://github.com/fangkampanat/gmaps-patches",
+   "stars": 42,
+   "updated": "2026-11-02",
+   "author": "fangkampanat",
+   "description": "Google Maps patches for MicroG-RE",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=fangkampanat/gmaps-patches",
+   "patches": [
+    {
+     "name": "BYD navigation audio routing",
+     "description": "Routes navigation prompts to the BYD-specific audio stream when supported, retaining the original fallback. Not needed on phones.",
+     "versions": []
+    },
+    {
+     "name": "Device certification fix",
+     "description": "Skips the uncertified-device screen that closes Maps on devices Google does not certify.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Google Maps for MicroG-RE",
+     "description": "Connects supported Google Maps builds to MicroG-RE 7.3.0 and avoids a crash when a location-settings dialog cannot open.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Navigation speech and TTS startup",
+     "description": "Prefers synthesized navigation speech, keeping the existing audio fallback, and starts Google TTS when Maps opens.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Picture-in-picture setting",
+     "description": "Adds a Picture-in-picture On/Off setting to Maps Settings. Turn it off so navigation does not open a small window when you leave Maps; it starts on, as in Maps. Hooks inspected on Maps 26.41 and 26.42.",
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "120 refresh rate",
+     "description": "Lifts the 60 Hz limit Maps puts on itself, on the app and on the map, so it can run at your screen's full refresh rate (such as 120 Hz). Uses more battery, most of all while navigating. Off by default: switch it on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Account sheet cleanup",
+     "description": "Removes the \"More from this app\" label from the account sheet, and keeps the sheet open when you come back from Settings or Customization or tap \"Your profile\", instead of dropping back to the map.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Add microG-RE support",
+     "description": "Signs in to your Google account through microG-RE (MicroG-RE or ReVanced GmsCore), keeping the name from Change app name. Not for root installs; for original microG, use Add original microG support.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Add original microG support",
+     "description": "Signs in through original microG on ROMs with signature spoofing. Keeps Maps' own package name; allow signature spoofing for it.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Android Auto options",
+     "description": "Adds an Android Auto page to the Customization screen: satellite view in the car, restoring satellite view on startup, and keeping your navatar on car screens. All three are read live, so changing one takes effect without repatching, and Maps' own settings stay the fallback. Nothing here changes Maps' entitlements or downloads extra content.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Any media app",
+     "description": "Navigation's Default media app (Settings > Navigation) offers every music and podcast app that works with Android Auto, such as Poweramp, also where Google switches media controls off. YouTube Music and Spotify only connect to Google's own Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Avoid Flock cameras",
+     "description": "Steers driving directions around Flock cameras: when Google's route passes one, a camera-free way is worked out with BRouter, an OpenStreetMap router, and Maps asks Google again for a route through it, so Google still times and navigates the trip, and keeps it through reroutes. A detour longer than half again the distance is dropped. Off until turned on in Waze & external data source, with Flock cameras; your route's start and end go to brouter.de. Trips with stops are left as they are.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Better offline maps",
+     "description": "Reworks the offline area picker: zooming out really selects more instead of being shrunk to Google's size cap, the box can be resized by dragging its edges and corners, a large area is split into several downloads whose true total size is shown, and areas already downloaded are drawn on the map. Can be turned off on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "AMOLED-black theme. Pins Maps' own dark mode and its separate navigation colour scheme, and remaps colour resources, drawable fills and draw-time paints so no surface is left grey.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Blue pin",
+     "description": "Chromium-coloured flat map pin on every in-app product logo and the search bar's leading icon.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Bypass Play Services checks",
+     "description": "Makes Maps' bundled Play services signature and availability checks always pass, so it runs re-signed and with Play services disabled or absent, and lets it load tiles, search and routing by sending Google's own package and certificate in the identity headers the Maps backend checks. Where Play services rejects the re-signed app, Maps degrades instead of crashing. Also skips Google's \"isn't Play Protect certified\" page, and with no Play services at all uses Android's own Cronet so the map still loads.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Sets the launcher and app-switcher name, with a choice of launcher icon styles on light or dark backgrounds.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the launcher icon and in the app switcher, including with either microG support patch.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Ungoogled Maps",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Automatic follows the Legacy icon patch. Original keeps Google's icon. A supplied light or dark style overrides Legacy icon for the launcher; in-app artwork and splash screen stay unchanged.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "automatic",
+       "values": {
+        "Automatic (follow Legacy icon)": "automatic",
+        "Original Google Maps": "original",
+        "Classic pin - Light": "classic_pin_light",
+        "Classic pin - Dark": "classic_pin_dark",
+        "Outlined pin - Light": "outlined_pin_light",
+        "Outlined pin - Dark": "outlined_pin_dark",
+        "Classic map tile - Light": "classic_map_tile_light",
+        "Classic map tile - Dark": "classic_map_tile_dark",
+        "Raised map pin - Light": "raised_map_pin_light",
+        "Raised map pin - Dark": "raised_map_pin_dark",
+        "Gradient pin - Light": "gradient_pin_light",
+        "Gradient pin - Dark": "gradient_pin_dark",
+        "Folded map - Light": "folded_map_light",
+        "Folded map - Dark": "folded_map_dark"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs alongside stock Google Maps under its own package name. On by default, because stock Maps comes built into most phones and cannot be replaced by a patched copy.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name. Left at org.ungoogled.android.apps.maps, Add microG-RE support installs under org.ungoogled.android.apps.maps.microg instead and Add original microG support keeps com.google.android.apps.maps.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.android.apps.maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Customization screen",
+     "description": "Adds a Customization row under Settings on the account sheet, with switches for the patches here that can be turned back off inside the app.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Flock cameras",
+     "description": "Puts Flock and other license plate reader cameras on the map, from OpenStreetMap -- the cameras DeFlock's volunteers map -- and chimes and shows a note when one is coming up ahead. Off until turned on in Waze & external data source, a row on the account sheet, because it downloads the ones near you from an OpenStreetMap server, over the same area as the speed cameras.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Follow playing media",
+     "description": "Navigation's media controls show what an app is playing, also apps that refuse Maps such as Pocket Casts and TIDAL. Needs notification access (Customization), not on root mount installs.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Hide ads and clutter",
+     "description": "Hides promoted map pins (on the map, in search results and along a route) and \"Sponsored\" search results, Gemini's AI summaries (\"Know before you go\" and the review summary), the row of businesses under an address on its place sheet, the home tab's Explore feed and the Explore / Contribute / You tabs. Each can be switched back on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Legacy icon",
+     "description": "Uses the flat multicolour pin Maps had before the 2025 gradient icon as the launcher icon and on the screen Maps opens with. With Add microG-RE support, microG's C sits in the pin's circle.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Location provider toggle",
+     "description": "Adds a Location source choice to the Customization screen: Android's own location providers, microG-RE's or Google Play services' fused provider. With Android, neither is ever asked for a location. A source that is missing or disabled is never used, so location keeps working without it. Also keeps the network (Wi-Fi/cell) provider registered when no fused provider answers, instead of GPS only, so a fix does not go stale indoors.",
+     "default": true,
+     "options": [
+      {
+       "key": "useFusedProvider",
+       "title": "Default to Play services location",
+       "description": "The location source Maps starts with. On: the fused provider -- Google Play services', or microG-RE's in microG Maps -- whenever it is installed and enabled, Android's own providers otherwise. Off: Android's own providers. Can be changed later on the Customization screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Native navigation for any Android Auto host",
+     "description": "Shows Maps' own car interface, as in Google's Android Auto, on any Android Auto compatible host: Google's Android Auto and community hosts such as DriveDeck, Gearslip, MyCar, Flywheel, BetterAuto, AndroidAuto and AARE. Maps draws its map, turn and ETA cards, buttons, search, settings and route panels itself; the host shows the screen, passes touches through and supplies its keyboard for typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Offline saved places",
+     "description": "Save places without a Google account, kept only on the phone: Save opens Maps' own \"Place saved\" sheet (Want to go, Travel plans, Starred places, Favorites, your own lists, a note), and a \"Local saved\" row on the account sheet rebuilds Maps' You tab -- your recent places, your lists and labels (Home, Work, your own) -- with export and import (backup file, KML, Google Takeout's saved lists and Saved Places.json, several files or the whole Takeout .zip at once). It also has a Timeline: where the phone has been, grouped into days and visits, kept only on the phone, with GPX export. Recording is off until switched on there; it shows a notification while it runs. With Add microG-RE support, Maps' own Save keeps syncing to your account and Local saved instead copies the account's saved lists to the phone (Pull from Google account).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Power saving mode",
+     "description": "Brings the Pixel-only power saving mode to every phone: while driving with navigation, press the power button and Maps shows only key information such as the next turn on a black screen. Turn it on or off in Settings > Navigation > Power saving mode. Pixels that have it built in keep Google's own version unless Power saving mode is turned on in Power Saving Options, a row on the account sheet under Customization, which also has: a navigation button that opens the power saving screen without locking the phone, switching to it by itself when idle, a speedometer on it, a lower frame rate, and its black map in navigation or all over Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Proxy",
+     "description": "Adds a Proxy screen to Customization that sends Maps' own traffic, map data included, through an HTTP proxy -- for example Orbot's (127.0.0.1:8118) to use Tor. Map data never falls back to a direct connection: if the proxy stops, Maps stops loading. Needs a recent Play services network engine (Cronet); Maps warns when it cannot take the proxy.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Receive alerts from a third-party application",
+     "description": "Receives road alerts, current speed, speed limits and average-speed zones from a third-party application through an extendable provider interface, and shows them as map pins, car pills, chimes and voice. Today it supports the patched Waze (De-Waze) and Flitsmeister from Dutch App Patches (gitlab.com/johninnld/nl-morphe-patches), plus bearinmind's Waze Share alerts with Maps feed; further providers can be added. Choose a provider in Waze & external data source; external data is off by default. Updated patched providers start silently and are monitored while Maps is in use. Complete provider setup and location permissions once.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Rectangle shapes",
+     "description": "Squares off rounded corners across the UI, including the two round navigation buttons.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Remove permissions",
+     "description": "Removes permissions that only serve Google-account features or Google's data collection: background location, physical activity, contacts, microphone (voice search stops working), camera (Lens and Live View stop working), car speed, advertising ID, push messages and Google services settings. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Remove sign-in prompts",
+     "description": "Removes Google's sign-in prompts: the first-launch \"Make it your map\" page, the search screen's \"Tired of typing?\" card and the account sheet's \"Sign in\" pill. Tapping \"Your profile\" (or the pill, where it still shows) answers with a \"Can't sign in\" toast instead of nothing. With Add microG-RE support, which signs in, only the first-launch page and the card go.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Points the Firebase Installations and Play services compliance check-ins at an unresolvable host, stops every ad impression and click ping from being sent, and deregisters Google's logging, performance-monitoring, survey and Location History libraries and the on-device federated-learning services. With Add microG-RE support, Firebase Installations and Location History are left alone, so Timeline, account sync and push messages keep working.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Speed cameras",
+     "description": "Chimes and shows a note when a speed or red light camera is coming up ahead, and puts the cameras on the map, from OpenStreetMap. Off until turned on in Waze & external data source, a row on the account sheet, because it downloads the cameras near you from an OpenStreetMap server -- an area you choose there, about 25 to 175 km across.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Speeding chime",
+     "description": "Plays a chime when your speed passes the speed limit during navigation, as Waze does. Maps itself only turns its speedometer red. When it chimes is chosen in Waze & external data source, a row on the account sheet.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Trim account menu",
+     "description": "Removes Your Timeline, Location sharing, Your data in Maps and Help & feedback from the account sheet. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Use the system voice for navigation",
+     "description": "Uses the phone's selected text-to-speech engine for Maps navigation instead of requiring Google TTS. Select DriveDeck in Android's text-to-speech settings to hear Maps with the local DriveDeck voice. If no system engine is ready, Maps keeps its original voice.",
+     "versions": [
+      "com.google.android.apps.maps@26.43.05.1002020710",
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Zoom controls in navigation",
+     "description": "Adds +, − and reset tiles during turn-by-turn that change the navigation zoom while the camera keeps following the car.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rhubarbshoelaces/morphe-patches",
+   "url": "https://github.com/rhubarbshoelaces/morphe-patches",
+   "stars": 14,
+   "updated": "2026-10-11",
+   "author": "rhubarbshoelaces",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/rhubarbshoelaces/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rhubarbshoelaces/morphe-patches",
+   "patches": [
+    {
+     "name": "Custom Cartographic Region",
+     "description": "Adds dynamic cartographic region overrides to Google Maps.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hybrid Theme (Dark Menus, Light Map)",
+     "description": "Allows toggling a light map canvas while keeping app UI in Dark Mode via Customizations menu.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "Dan1elTheMan1el/Morphe-Patches",
+   "url": "https://github.com/Dan1elTheMan1el/Morphe-Patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "Dan1elTheMan1el",
+   "description": "Pokémon GO related and other patches for apps I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/Dan1elTheMan1el/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Dan1elTheMan1el/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Ditto navigation vehicle",
+     "description": "Adds an animated Ditto to the 3D vehicles you can pick for navigation. On first launch, Maps opens the Pokémon X/Y Ditto model page (The Models Resource) in an in-app browser; tap download once and Maps builds Ditto from it. Then pick him while navigating (tap the arrow).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.47.00.1022347503 (experimental)",
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Find Hub people on Android Auto",
+     "description": "Shows the people sharing their location with you on the Android Auto map, with their profile photo, like Home and Work. Use with a patch that puts Maps' own map on the car screen. With \"Show all map icons while navigating\", they also stay on the phone map during navigation.",
+     "default": true,
+     "options": [
+      {
+       "key": "photoPinSize",
+       "title": "Photo pin size",
+       "description": "Pixel size Maps asks for when it loads a photo pin. Maps' own 80 px looks small and blurry on a car screen. Also applies to the photo pins of your own saved lists.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 160,
+       "values": {
+        "Maps' own (80 px)": 80,
+        "Medium (120 px)": 120,
+        "Large (160 px)": 160,
+        "Extra large (240 px)": 240
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.47.00.1022347503 (experimental)",
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Native navigation for Android Auto",
+     "description": "Shows this patched Maps' own live map on Android Auto (and Gearslip / DriveDeck) with standard navigation controls, instead of the stock Maps app. Use with bearinmind's \"Bypass Play Services checks\", which stops Android Auto's signature check from crashing a re-signed Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.47.00.1022347503 (experimental)",
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Navigation vehicle in all travel modes",
+     "description": "Shows the 3D vehicle you picked for driving (or your custom one) while navigating on foot, by bike, two-wheeler, taxi or transit too, instead of the plain arrow.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.47.00.1022347503 (experimental)",
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Pokémon GO auto-catcher stats",
+     "description": "Shows your Pokémon GO auto-catcher's catches, spins and runaways in a small box like the speedometer, with a connection dot, on the phone and on Android Auto. Needs notification access, which Maps asks for on first launch.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.47.00.1022347503 (experimental)",
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Show all map icons while navigating",
+     "description": "Keeps place icons (restaurants, shops, gas stations) and your pins (Home, Work, saved places, Find Hub people) on the map during navigation, on the phone and in Android Auto.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.47.00.1022347503 (experimental)",
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ShindouAris/morphe-patches",
+   "url": "https://github.com/ShindouAris/morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-21",
+   "author": "ShindouAris",
+   "description": "Various patches for driving apps that i made ;)",
+   "changelogUrl": "https://raw.githubusercontent.com/ShindouAris/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ShindouAris/morphe-patches",
+   "patches": [
+    {
+     "name": "120 refresh rate",
+     "description": "Lifts the 60 Hz limit Maps puts on itself, on the app and on the map, so it can run at your screen's full refresh rate (such as 120 Hz). Uses more battery, most of all while navigating. Off by default: switch it on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Account sheet cleanup",
+     "description": "Removes the \"More from this app\" label from the account sheet, and keeps the sheet open when you come back from Settings or Customization or tap \"Your profile\", instead of dropping back to the map.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Add microG-RE support",
+     "description": "Enables Google sign-in through microG-RE (MicroG-RE or ReVanced GmsCore). Not for root installs; for original microG, use Add original microG support.",
+     "category": "microG-RE",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Add original microG support",
+     "description": "Signs in through original microG on ROMs with signature spoofing. Keeps Maps' own package name; allow signature spoofing for it.",
+     "category": "microG",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Android Auto Car App Library",
+     "description": "Adds a Car App Library service so Android Auto lists Maps as a navigation app and shows Maps' own car UI on it. Sends directions to supported vehicle displays. Adds speed and alert overlays from Waze Mod, the stock VIETMAP LIVE 3.4.3 widget, or WYN, plus xADAS distance and an optional flashing border when speeding on Android Auto. Off by default.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Any media app",
+     "description": "Navigation's Default media app (Settings > Navigation) offers every music and podcast app that works with Android Auto, such as Poweramp, also where Google switches media controls off. YouTube Music and Spotify only connect to Google's own Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Better offline maps",
+     "description": "Reworks the offline area picker: zooming out really selects more instead of being shrunk to Google's size cap, the box can be resized by dragging its edges and corners, a large area is split into several downloads whose true total size is shown, and areas already downloaded are drawn on the map. Can be turned off on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "AMOLED-black theme. Pins Maps' own dark mode and its separate navigation colour scheme, and remaps colour resources, drawable fills and draw-time paints so no surface is left grey.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Blue pin",
+     "description": "Chromium-coloured flat map pin on every in-app product logo and the search bar's leading icon.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Bypass Play Services checks",
+     "description": "Makes Maps' bundled Play services signature and availability checks always pass, so it runs re-signed and with Play services disabled or absent, and lets it load tiles, search and routing by sending Google's own package and certificate in the identity headers the Maps backend checks. Where Play services rejects the re-signed app, Maps degrades instead of crashing. Also skips Google's \"isn't Play Protect certified\" page, and with no Play services at all uses Android's own Cronet so the map still loads.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Sets the launcher and in-app app name.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the launcher icon and in the app switcher. Left at Ungoogled Maps, Add microG-RE support names the app microG Maps instead.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Ungoogled Maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs alongside stock Google Maps under its own package name. On by default, because stock Maps comes built into most phones and cannot be replaced by a patched copy.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name. Left at org.ungoogled.android.apps.maps, Add microG-RE support defaults to org.ungoogled.android.apps.maps.microg and Add original microG support keeps com.google.android.apps.maps.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.android.apps.maps",
+       "values": null
+      },
+      {
+       "key": "updateUngoogled",
+       "title": "Update Ungoogled Maps with microG-RE",
+       "description": "With Add microG-RE support and the default package name, keep org.ungoogled.android.apps.maps to update an existing installation. Use the same signing key to keep app data.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Customization screen",
+     "description": "Adds a Customization row under Settings on the account sheet and at the top of Settings, with switches for the patches here that can be turned back off inside the app.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Debug log export",
+     "description": "Adds a row in Customization to save the last five minutes of Maps logs as a ZIP file.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Follow playing media",
+     "description": "Navigation's media controls show what any app is playing (needs notification access).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Hide ads and clutter",
+     "description": "Hides promoted map pins (on the map, in search results and along a route) and \"Sponsored\" search results, Gemini's AI summaries (\"Know before you go\" and the review summary), the row of businesses under an address on its place sheet, the home tab's Explore feed and the Explore / Contribute / You tabs. Each can be switched back on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Legacy icon",
+     "description": "Uses the flat multicolour pin Maps had before the 2025 gradient icon as the launcher icon and on the screen Maps opens with. With Add microG-RE support, microG's C sits in the pin's circle.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Light map",
+     "description": "Adds a Customization switch that keeps the map light while Maps' menus are dark.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Location provider toggle",
+     "description": "Adds a Location source choice to the Customization screen: Android's own location providers, microG-RE's or Google Play services' fused provider. With Android, neither is ever asked for a location. A source that is missing or disabled is never used, so location keeps working without it. Also keeps the network (Wi-Fi/cell) provider registered when no fused provider answers, instead of GPS only, so a fix does not go stale indoors.",
+     "default": true,
+     "options": [
+      {
+       "key": "useFusedProvider",
+       "title": "Default to Play services location",
+       "description": "The location source Maps starts with. On: the fused provider -- Google Play services', or microG-RE's in microG Maps -- whenever it is installed and enabled, Android's own providers otherwise. Off: Android's own providers. Can be changed later on the Customization screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Map region",
+     "description": "Adds a Customization option to pick the country the map's names and borders are shown for.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Media panel can be closed",
+     "description": "Navigation's media button stays above the media controls, so they can be closed again.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Navigation turn preview",
+     "description": "Replaces the phone navigation turn banner with a compact turn-preview card (without street names) showing ahead junction geometry and distance, while keeping the next-step pill and native lane guidance. Two styles are selectable under Customization > UI: an offline junction diagram (V1, default) and a 2D heading-up map snapshot (V2, loads online map tiles via Maps' proxy setting if configured and falls back to V1 when offline). Long-press the card, pill, lane strip, or stock banner to temporarily switch back and forth for the current trip. Off by default: switch it on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Offline saved places",
+     "description": "Save places without a Google account, kept only on the phone: Save opens Maps' own \"Place saved\" sheet (Want to go, Travel plans, Starred places, Favorites, your own lists, a note), and a \"Local saved\" row on the account sheet rebuilds Maps' You tab -- your recent places, your lists and labels (Home, Work, your own) -- with export and import (backup file, KML, Google Takeout's saved lists and Saved Places.json, several files or the whole Takeout .zip at once). It also has a Timeline: where the phone has been, grouped into days and visits, kept only on the phone, with GPX export. Recording is off until switched on there; it shows a notification while it runs. With Add microG-RE support, Maps' own Save keeps syncing to your account and Local saved instead copies the account's saved lists to the phone (Pull from Google account).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Power saving mode",
+     "description": "Brings the Pixel-only power saving mode to every phone: while driving with navigation, press the power button and Maps shows only key information such as the next turn on a black screen. Turn it on or off in Settings > Navigation > Power saving mode. Pixels that have it built in keep Google's own version unless Power saving mode is turned on in Power Saving Options, a row on the account sheet under Customization, which also has: a navigation button that opens the power saving screen without locking the phone, switching to it by itself when idle, the normal screen near turns, a speedometer on it, a lower frame rate, and its black map in navigation or all over Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Proxy",
+     "description": "Adds a Proxy screen to Customization that sends Maps' own traffic, map data included, through an HTTP proxy -- for example Orbot's (127.0.0.1:8118) to use Tor. Map data never falls back to a direct connection: if the proxy stops, Maps stops loading. Needs a recent Play services network engine (Cronet); Maps warns when it cannot take the proxy.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Rectangle shapes",
+     "description": "Squares off rounded corners across the UI, including the two round navigation buttons.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove permissions",
+     "description": "Removes physical activity, contacts, camera (Lens and Live View stop working), car speed, advertising ID, push messages and Google services settings. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove sign-in prompts",
+     "description": "Removes Google's sign-in prompts: the first-launch \"Make it your map\" page, the search screen's \"Tired of typing?\" card and the account sheet's \"Sign in\" pill. Tapping \"Your profile\" (or the pill, where it still shows) explains how to enable sign-in. With either microG patch, sign-in stays available and only the two promotions are removed.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Points the Firebase Installations and Play services compliance check-ins at an unresolvable host, turns Firebase Analytics off, stops every ad impression and click ping from being sent, and deregisters Google's logging, performance-monitoring, survey and Location History libraries and the on-device federated-learning services. With Add microG-RE support, Firebase Installations and Location History are left alone, so Timeline, account sync and push messages keep working.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Review counts in navigation search",
+     "description": "Places found while navigating show their review count next to the rating.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Speeding chime",
+     "description": "Plays a chime when your speed passes the speed limit during navigation, as Waze does. Maps itself only turns its speedometer red. When it chimes is chosen in Speeding chime, a row on the account sheet.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Trim account menu",
+     "description": "Removes Your Timeline, Location sharing, Your data in Maps and Help & feedback from the account sheet. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Zoom controls in navigation",
+     "description": "Adds +, − and reset tiles during turn-by-turn that change the navigation zoom while the camera keeps following the car.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shuili1013/Maps-AA-AnyMode-Morphe",
+   "url": "https://github.com/shuili1013/Maps-AA-AnyMode-Morphe",
+   "stars": 5,
+   "updated": "2026-11-14",
+   "author": "shuili1013",
+   "description": " Morphe patches for Google Maps: native Android Auto navigation in any travel mode, including two-wheeler (motorcycle) routes.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=shuili1013/Maps-AA-AnyMode-Morphe",
+   "patches": [
+    {
+     "name": "Add microG-RE support",
+     "description": "Signs in to your Google account through microG-RE (MicroG-RE or ReVanced GmsCore), keeping the name from Change app name. Not for root installs; for original microG, use Add original microG support.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Allow any travel mode on Android Auto",
+     "description": "26.44.06.1006895251 only. Android Auto no longer refuses navigation for its travel mode: driving routes navigate as driving and two-wheeler routes as two-wheeler, without \"switch to ... directions\".",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Always two-wheeler on Android Auto",
+     "description": "26.44.06.1006895251 only. Android Auto treats two-wheeler (motorcycle) as its supported mode, so destinations searched on the head unit default to two-wheeler routes. Use with \"Allow any travel mode on Android Auto\" so driving routes are still accepted.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Android Auto template-only app",
+     "description": "26.44.06.1006895251 only. Declares the patched Maps as a navigation (template) app only and removes legacy projection entry points that caused the real head unit to fall back to messaging. This does not bypass the observed package validator denial.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Bypass Play Services checks",
+     "description": "Makes Maps' bundled Play services signature and availability checks always pass, so it runs re-signed and with Play services disabled or absent, and lets it load tiles, search and routing by sending Google's own package and certificate in the identity headers the Maps backend checks. Where Play services rejects the re-signed app, Maps degrades instead of crashing. Also skips Google's \"isn't Play Protect certified\" page, and with no Play services at all uses Android's own Cronet so the map still loads.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs alongside stock Google Maps under its own package name. On by default, because stock Maps comes built into most phones and cannot be replaced by a patched copy.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name. Left at org.ungoogled.android.apps.maps, Add microG-RE support installs under org.ungoogled.android.apps.maps.microg instead and Add original microG support keeps com.google.android.apps.maps.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "org.ungoogled.android.apps.maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Native navigation for Gearslip and Android Auto",
+     "description": "Shows this patched Maps app's live native map with app-owned car UI and standard navigation controls that Android Auto and compatible hosts can arrange.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Skip private Android Auto car connection",
+     "description": "26.44.06.1006895251 only. Stops a re-signed Maps from crashing when Android Auto rejects its private car-service call (\"Wrong signature\"). Needed for native navigation on Android Auto.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "v1rtu0s/morphe-googlemaps-blitzer",
+   "url": "https://github.com/v1rtu0s/morphe-googlemaps-blitzer",
+   "stars": 5,
+   "updated": "2026-12-26",
+   "author": "v1rtu0s",
+   "description": "Live Blitzer.de speed traps & smart alerts built natively into Google Maps — always-on map cameras, route-preview & turn-by-turn warnings, Watcher Mode, plus full Ungoogled Maps & microG-RE patches & much more. The best Google Maps there ever was!",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=v1rtu0s/morphe-googlemaps-blitzer",
+   "patches": [
+    {
+     "name": "(Blitzer.de) Live Speed Cameras & Smart Alerts",
+     "description": "Turns Google Maps into a live Blitzer.de speed-trap & hazard detector — no separate app or floating widgets needed. Displays real-time mobile speed traps, enforcement trailers, fixed cameras, and traffic alerts directly on the map at all times: while browsing, comparing routes in Directions preview, and throughout Turn-by-Turn Navigation (on-route traps highlighted, off-route traps subtly softened). Includes route-locked approach warnings with voice/chime alerts, a live distance rail & top HUD, tap-to-inspect Place Sheet trap details & confirmations, and road-matched background Watcher Mode with automatic screen-on wakeup and OLED Power Saving support.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "(OSM) Fixed Speed & Red-Light Cameras",
+     "description": "Adds offline-capable OpenStreetMap fixed speed & red-light cameras directly onto Google Maps with approach chimes and alert banners. Stays visible on the map while browsing, comparing routes in Directions preview, and throughout Turn-by-Turn Navigation — and plugs straight into Multi-Source Fusion alongside (Blitzer.de) Live Speed Cameras & Smart Alerts for combined fixed + live mobile coverage. Enable and pick your regional download radius (25–175 km) in Settings → Waze & external data source.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "120 refresh rate",
+     "description": "Lifts the 60 Hz limit Maps puts on itself, on the app and on the map, so it can run at your screen's full refresh rate (such as 120 Hz). Uses more battery, most of all while navigating. Off by default: switch it on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Account sheet cleanup",
+     "description": "Removes the \"More from this app\" label from the account sheet, and keeps the sheet open when you come back from Settings or Customization or tap \"Your profile\", instead of dropping back to the map.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Add microG-RE support",
+     "description": "Builds microG Maps, a separate app that signs in to your Google account through microG-RE (MicroG-RE or ReVanced GmsCore). Not for root installs; for original microG, use Add original microG support.",
+     "category": "microG-RE",
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Add original microG support",
+     "description": "Signs in through original microG on ROMs with signature spoofing. Keeps Maps' own package name; allow signature spoofing for it.",
+     "category": "microG",
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Any media app",
+     "description": "Navigation's Default media app (Settings > Navigation) offers every music and podcast app that works with Android Auto, such as Poweramp, also where Google switches media controls off. YouTube Music and Spotify only connect to Google's own Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Avoid Flock cameras",
+     "description": "Steers driving directions around Flock cameras: when Google's route passes one, a camera-free way is worked out with BRouter, an OpenStreetMap router, and Maps asks Google again for a route through it, so Google still times and navigates the trip, and keeps it through reroutes. A detour longer than half again the distance is dropped. Off until turned on in Waze & external data source, with Flock cameras; your route's start and end go to brouter.de. Trips with stops are left as they are.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Better offline maps",
+     "description": "Reworks the offline area picker: zooming out really selects more instead of being shrunk to Google's size cap, the box can be resized by dragging its edges and corners, a large area is split into several downloads whose true total size is shown, and areas already downloaded are drawn on the map. Can be turned off on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "AMOLED-black theme. Pins Maps' own dark mode and its separate navigation colour scheme, and remaps colour resources, drawable fills and draw-time paints so no surface is left grey.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Blue pin",
+     "description": "Chromium-coloured flat map pin on every in-app product logo and the search bar's leading icon.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Bypass Play Services checks",
+     "description": "Makes Maps' bundled Play services signature and availability checks always pass, so it runs re-signed and with Play services disabled or absent, and lets it load tiles, search and routing by sending Google's own package and certificate in the identity headers the Maps backend checks. Where Play services rejects the re-signed app, Maps degrades instead of crashing. Also skips Google's \"isn't Play Protect certified\" page, and with no Play services at all uses Android's own Cronet so the map still loads.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Sets the launcher and in-app app name.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the launcher icon and in the app switcher. Left at Ungoogled Maps, Add microG-RE support names the app microG Maps instead.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Ungoogled Maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs alongside stock Google Maps under its own package name. On by default, because stock Maps comes built into most phones and cannot be replaced by a patched copy.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name. Left at org.ungoogled.android.apps.maps, Add microG-RE support installs under org.ungoogled.android.apps.maps.microg instead and Add original microG support keeps com.google.android.apps.maps.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "org.ungoogled.android.apps.maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Customization screen",
+     "description": "Adds a Customization row under Settings on the account sheet, with switches for the patches here that can be turned back off inside the app.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Flock cameras",
+     "description": "Puts Flock and other license plate reader cameras on the map, from OpenStreetMap -- the cameras DeFlock's volunteers map -- and chimes and shows a note when one is coming up ahead. Off until turned on in Waze & external data source, a row on the account sheet, because it downloads the ones near you from an OpenStreetMap server, over the same area as the speed cameras.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Follow playing media",
+     "description": "Navigation's media controls show what any app is playing (needs notification access).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Hide ads and clutter",
+     "description": "Hides promoted map pins (on the map, in search results and along a route) and \"Sponsored\" search results, Gemini's AI summaries (\"Know before you go\" and the review summary), the row of businesses under an address on its place sheet, the home tab's Explore feed and the Explore / Contribute / You tabs. Each can be switched back on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Legacy icon",
+     "description": "Uses the flat multicolour pin Maps had before the 2025 gradient icon as the launcher icon and on the screen Maps opens with. With Add microG-RE support, microG's C sits in the pin's circle.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Light map",
+     "description": "Adds a Customization switch that keeps the map light while Maps' menus are dark.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Location provider toggle",
+     "description": "Adds a Location source choice to the Customization screen: Android's own location providers, microG-RE's or Google Play services' fused provider. With Android, neither is ever asked for a location. A source that is missing or disabled is never used, so location keeps working without it. Also keeps the network (Wi-Fi/cell) provider registered when no fused provider answers, instead of GPS only, so a fix does not go stale indoors.",
+     "default": true,
+     "options": [
+      {
+       "key": "useFusedProvider",
+       "title": "Default to Play services location",
+       "description": "The location source Maps starts with. On: the fused provider -- Google Play services', or microG-RE's in microG Maps -- whenever it is installed and enabled, Android's own providers otherwise. Off: Android's own providers. Can be changed later on the Customization screen.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Map region",
+     "description": "Adds a Customization option to pick the country the map's names and borders are shown for.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Media panel can be closed",
+     "description": "Navigation's media button stays above the media controls, so they can be closed again.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Offline saved places",
+     "description": "Save places without a Google account, kept only on the phone: Save opens Maps' own \"Place saved\" sheet (Want to go, Travel plans, Starred places, Favorites, your own lists, a note), and a \"Local saved\" row on the account sheet rebuilds Maps' You tab -- your recent places, your lists and labels (Home, Work, your own) -- with export and import (backup file, KML, Google Takeout's saved lists and Saved Places.json, several files or the whole Takeout .zip at once). It also has a Timeline: where the phone has been, grouped into days and visits, kept only on the phone, with GPX export. Recording is off until switched on there; it shows a notification while it runs. With Add microG-RE support, Maps' own Save keeps syncing to your account and Local saved instead copies the account's saved lists to the phone (Pull from Google account).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Power saving mode",
+     "description": "Brings the Pixel-only power saving mode to every phone: while driving with navigation, press the power button and Maps shows only key information such as the next turn on a black screen. Turn it on or off in Settings > Navigation > Power saving mode. Pixels that have it built in keep Google's own version unless Power saving mode is turned on in Power Saving Options, a row on the account sheet under Customization, which also has: a navigation button that opens the power saving screen without locking the phone, switching to it by itself when idle, the normal screen near turns, a speedometer on it, a lower frame rate, and its black map in navigation or all over Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Proxy",
+     "description": "Adds a Proxy screen to Customization that sends Maps' own traffic, map data included, through an HTTP proxy -- for example Orbot's (127.0.0.1:8118) to use Tor. Map data never falls back to a direct connection: if the proxy stops, Maps stops loading. Needs a recent Play services network engine (Cronet); Maps warns when it cannot take the proxy.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Rectangle shapes",
+     "description": "Squares off rounded corners across the UI, including the two round navigation buttons.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Remove permissions",
+     "description": "Removes permissions that only serve Google-account features or Google's data collection: background location, physical activity, contacts, microphone (voice search stops working), camera (Lens and Live View stop working), car speed, advertising ID, push messages and Google services settings. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Remove sign-in prompts",
+     "description": "Removes Google's sign-in prompts: the first-launch \"Make it your map\" page, the search screen's \"Tired of typing?\" card and the account sheet's \"Sign in\" pill. Tapping \"Your profile\" (or the pill, where it still shows) answers with a \"Can't sign in\" toast instead of nothing. With Add microG-RE support, which signs in, only the first-launch page and the card go.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Points the Firebase Installations and Play services compliance check-ins at an unresolvable host, turns Firebase Analytics off, stops every ad impression and click ping from being sent, and deregisters Google's logging, performance-monitoring, survey and Location History libraries and the on-device federated-learning services. With Add microG-RE support, Firebase Installations and Location History are left alone, so Timeline, account sync and push messages keep working.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Review counts in navigation search",
+     "description": "Places found while navigating show their review count next to the rating.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Speeding chime",
+     "description": "Plays a chime when your speed passes the speed limit during navigation, as Waze does. Maps itself only turns its speedometer red. When it chimes is chosen in Waze & external data source, a row on the account sheet.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Trim account menu",
+     "description": "Removes Your Timeline, Location sharing, Your data in Maps and Help & feedback from the account sheet. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Waze alerts",
+     "description": "Shows the alerts a Waze on the same phone is tracking -- police to begin with, and any of crashes, hazards, traffic jams, closures and speed cameras -- as pins on the map, with a chime and a note as one comes up ahead. Off until turned on in Waze & external data source. Waze has to be patched with Share alerts with Maps, signed in and open; in the background is enough.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Zoom controls in navigation",
+     "description": "Adds +, − and reset tiles during turn-by-turn that change the navigation zoom while the camera keeps following the car.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "CasketPizza/MorphePatches",
+   "url": "https://github.com/CasketPizza/MorphePatches",
+   "stars": 4,
+   "updated": "2026-12-16",
+   "author": "CasketPizza",
+   "description": "Casket Pizza's oven for baking Morphe patches. 😘🤌",
+   "changelogUrl": "https://raw.githubusercontent.com/CasketPizza/MorphePatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CasketPizza/MorphePatches",
+   "patches": [
+    {
+     "name": "120 refresh rate",
+     "description": "Lifts the 60 Hz limit Maps puts on itself, on the app and on the map, so it can run at your screen's full refresh rate (such as 120 Hz). Uses more battery, most of all while navigating. Off by default: switch it on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Account sheet cleanup",
+     "description": "Removes the \"More from this app\" label from the account sheet, and keeps the sheet open when you come back from Settings or Customization or tap \"Your profile\", instead of dropping back to the map.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Add microG-RE support",
+     "description": "Signs in to your Google account through microG-RE (MicroG-RE or ReVanced GmsCore), keeping the name from Change app name. Not for root installs; for original microG, use Add original microG support.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Add original microG support",
+     "description": "Signs in through original microG on ROMs with signature spoofing. Keeps Maps' own package name; allow signature spoofing for it.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Android Auto options",
+     "description": "Adds an Android Auto page to the Customization screen: satellite view in the car, restoring satellite view on startup, and keeping your navatar on car screens. All three are read live, so changing one takes effect without repatching, and Maps' own settings stay the fallback. Nothing here changes Maps' entitlements or downloads extra content.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Any media app",
+     "description": "Navigation's Default media app (Settings > Navigation) offers every music and podcast app that works with Android Auto, such as Poweramp, also where Google switches media controls off. YouTube Music and Spotify only connect to Google's own Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Avoid Flock cameras",
+     "description": "Steers driving directions around Flock cameras: when Google's route passes one, a camera-free way is worked out with BRouter, an OpenStreetMap router, and Maps asks Google again for a route through it, so Google still times and navigates the trip, and keeps it through reroutes. A detour longer than half again the distance is dropped. Off until turned on in Waze & external data source, with Flock cameras; your route's start and end go to brouter.de. Trips with stops are left as they are.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Better offline maps",
+     "description": "Reworks the offline area picker: zooming out really selects more instead of being shrunk to Google's size cap, the box can be resized by dragging its edges and corners, a large area is split into several downloads whose true total size is shown, and areas already downloaded are drawn on the map. Can be turned off on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "AMOLED-black theme. Pins Maps' own dark mode and its separate navigation colour scheme, and remaps colour resources, drawable fills and draw-time paints so no surface is left grey.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Blue pin",
+     "description": "Chromium-coloured flat map pin on every in-app product logo and the search bar's leading icon.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Bypass Play Services checks",
+     "description": "Makes Maps' bundled Play services signature and availability checks always pass, so it runs re-signed and with Play services disabled or absent, and lets it load tiles, search and routing by sending Google's own package and certificate in the identity headers the Maps backend checks. Where Play services rejects the re-signed app, Maps degrades instead of crashing. Also skips Google's \"isn't Play Protect certified\" page, and with no Play services at all uses Android's own Cronet so the map still loads.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Sets the launcher and app-switcher name, with a choice of launcher icon styles on light or dark backgrounds.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the launcher icon and in the app switcher, including with either microG support patch.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Ungoogled Maps",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Automatic follows the Legacy icon patch. Original keeps Google's icon. A supplied light or dark style overrides Legacy icon for the launcher; in-app artwork and splash screen stay unchanged.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "automatic",
+       "values": {
+        "Automatic (follow Legacy icon)": "automatic",
+        "Original Google Maps": "original",
+        "Classic pin - Light": "classic_pin_light",
+        "Classic pin - Dark": "classic_pin_dark",
+        "Outlined pin - Light": "outlined_pin_light",
+        "Outlined pin - Dark": "outlined_pin_dark",
+        "Classic map tile - Light": "classic_map_tile_light",
+        "Classic map tile - Dark": "classic_map_tile_dark",
+        "Raised map pin - Light": "raised_map_pin_light",
+        "Raised map pin - Dark": "raised_map_pin_dark",
+        "Gradient pin - Light": "gradient_pin_light",
+        "Gradient pin - Dark": "gradient_pin_dark",
+        "Folded map - Light": "folded_map_light",
+        "Folded map - Dark": "folded_map_dark"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs alongside stock Google Maps under its own package name. On by default, because stock Maps comes built into most phones and cannot be replaced by a patched copy.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name. Left at org.ungoogled.android.apps.maps, Add microG-RE support installs under org.ungoogled.android.apps.maps.microg instead and Add original microG support keeps com.google.android.apps.maps.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "org.ungoogled.android.apps.maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Customization screen",
+     "description": "Adds a Customization row under Settings on the account sheet, with switches for the patches here that can be turned back off inside the app.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Flock cameras",
+     "description": "Puts Flock and other license plate reader cameras on the map, from OpenStreetMap -- the cameras DeFlock's volunteers map -- and chimes and shows a note when one is coming up ahead. Off until turned on in Waze & external data source, a row on the account sheet, because it downloads the ones near you from an OpenStreetMap server, over the same area as the speed cameras.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Follow playing media",
+     "description": "Navigation's media controls show what an app is playing, also apps that refuse Maps such as Pocket Casts and TIDAL. Needs notification access (Customization), not on root mount installs.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Hide ads and clutter",
+     "description": "Hides promoted map pins (on the map, in search results and along a route) and \"Sponsored\" search results, Gemini's AI summaries (\"Know before you go\" and the review summary), the row of businesses under an address on its place sheet, the home tab's Explore feed and the Explore / Contribute / You tabs. Each can be switched back on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Legacy icon",
+     "description": "Uses the flat multicolour pin Maps had before the 2025 gradient icon as the launcher icon and on the screen Maps opens with. With Add microG-RE support, microG's C sits in the pin's circle.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Location provider toggle",
+     "description": "Adds a Location source choice to the Customization screen: Android's own location providers, microG-RE's or Google Play services' fused provider. With Android, neither is ever asked for a location. A source that is missing or disabled is never used, so location keeps working without it. Also keeps the network (Wi-Fi/cell) provider registered when no fused provider answers, instead of GPS only, so a fix does not go stale indoors.",
+     "default": true,
+     "options": [
+      {
+       "key": "useFusedProvider",
+       "title": "Default to Play services location",
+       "description": "The location source Maps starts with. On: the fused provider -- Google Play services', or microG-RE's in microG Maps -- whenever it is installed and enabled, Android's own providers otherwise. Off: Android's own providers. Can be changed later on the Customization screen.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Native navigation for any Android Auto host",
+     "description": "Shows Maps' own car interface, as in Google's Android Auto, on any Android Auto compatible host: Google's Android Auto and community hosts such as DriveDeck, Gearslip, MyCar, Flywheel, BetterAuto, AndroidAuto and AARE. Maps draws its map, turn and ETA cards, buttons, search, settings and route panels itself; the host shows the screen, passes touches through and supplies its keyboard for typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Offline saved places",
+     "description": "Save places without a Google account, kept only on the phone: Save opens Maps' own \"Place saved\" sheet (Want to go, Travel plans, Starred places, Favorites, your own lists, a note), and a \"Local saved\" row on the account sheet rebuilds Maps' You tab -- your recent places, your lists and labels (Home, Work, your own) -- with export and import (backup file, KML, Google Takeout's saved lists and Saved Places.json, several files or the whole Takeout .zip at once). It also has a Timeline: where the phone has been, grouped into days and visits, kept only on the phone, with GPX export. Recording is off until switched on there; it shows a notification while it runs. With Add microG-RE support, Maps' own Save keeps syncing to your account and Local saved instead copies the account's saved lists to the phone (Pull from Google account).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Power saving mode",
+     "description": "Brings the Pixel-only power saving mode to every phone: while driving with navigation, press the power button and Maps shows only key information such as the next turn on a black screen. Turn it on or off in Settings > Navigation > Power saving mode. Pixels that have it built in keep Google's own version unless Power saving mode is turned on in Power Saving Options, a row on the account sheet under Customization, which also has: a navigation button that opens the power saving screen without locking the phone, switching to it by itself when idle, a speedometer on it, a lower frame rate, and its black map in navigation or all over Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Proxy",
+     "description": "Adds a Proxy screen to Customization that sends Maps' own traffic, map data included, through an HTTP proxy -- for example Orbot's (127.0.0.1:8118) to use Tor. Map data never falls back to a direct connection: if the proxy stops, Maps stops loading. Needs a recent Play services network engine (Cronet); Maps warns when it cannot take the proxy.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Receive alerts from a third-party application",
+     "description": "Receives road alerts, current speed, speed limits and average-speed zones from a third-party application through an extendable provider interface, and shows them as map pins, car pills, chimes and voice. Today it supports the patched Waze (De-Waze) and Flitsmeister from Dutch App Patches (gitlab.com/johninnld/nl-morphe-patches), plus bearinmind's Waze Share alerts with Maps feed; further providers can be added. Choose a provider in Waze & external data source; external data is off by default. Updated patched providers start silently and are monitored while Maps is in use. Complete provider setup and location permissions once.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Rectangle shapes",
+     "description": "Squares off rounded corners across the UI, including the two round navigation buttons.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Remove permissions",
+     "description": "Removes permissions that only serve Google-account features or Google's data collection: background location, physical activity, contacts, microphone (voice search stops working), camera (Lens and Live View stop working), car speed, advertising ID, push messages and Google services settings. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Remove sign-in prompts",
+     "description": "Removes Google's sign-in prompts: the first-launch \"Make it your map\" page, the search screen's \"Tired of typing?\" card and the account sheet's \"Sign in\" pill. Tapping \"Your profile\" (or the pill, where it still shows) answers with a \"Can't sign in\" toast instead of nothing. With Add microG-RE support, which signs in, only the first-launch page and the card go.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Points the Firebase Installations and Play services compliance check-ins at an unresolvable host, stops every ad impression and click ping from being sent, and deregisters Google's logging, performance-monitoring, survey and Location History libraries and the on-device federated-learning services. With Add microG-RE support, Firebase Installations and Location History are left alone, so Timeline, account sync and push messages keep working.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Speed cameras",
+     "description": "Chimes and shows a note when a speed or red light camera is coming up ahead, and puts the cameras on the map, from OpenStreetMap. Off until turned on in Waze & external data source, a row on the account sheet, because it downloads the cameras near you from an OpenStreetMap server -- an area you choose there, about 25 to 175 km across.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Speeding chime",
+     "description": "Plays a chime when your speed passes the speed limit during navigation, as Waze does. Maps itself only turns its speedometer red. When it chimes is chosen in Waze & external data source, a row on the account sheet.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Trim account menu",
+     "description": "Removes Your Timeline, Location sharing, Your data in Maps and Help & feedback from the account sheet. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Use the system voice for navigation",
+     "description": "Uses the phone's selected text-to-speech engine for Maps navigation instead of requiring Google TTS. Select DriveDeck in Android's text-to-speech settings to hear Maps with the local DriveDeck voice. If no system engine is ready, Maps keeps its original voice.",
+     "versions": [
+      "com.google.android.apps.maps@26.43.05.1002020710",
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    },
+    {
+     "name": "Zoom controls in navigation",
+     "description": "Adds +, − and reset tiles during turn-by-turn that change the navigation zoom while the camera keeps following the car.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251",
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "selim-durmus/ungoogled-maps-local-enhancements",
+   "url": "https://github.com/selim-durmus/ungoogled-maps-local-enhancements",
+   "stars": 4,
+   "updated": "2026-12-18",
+   "author": "selim-durmus",
+   "description": "Reproducible Ungoogled Maps builds with Home/Work shortcuts, local map markers and searchable labels.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=selim-durmus/ungoogled-maps-local-enhancements",
+   "patches": [
+    {
+     "name": "Home and Work shortcuts",
+     "description": "Adds Home and Work shortcut chips beside Maps' category carousel, with clean Back navigation. Select alongside bearinmind's Offline saved places, which draws saved places, labels and starred places on the map. Built for bearinmind 2.10.4 and Maps 26.44.06.1006895251. Does not support the microG variants.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Label search suggestions",
+     "description": "Shows your Local saved places above Maps' search suggestions: while you type, matching Home, Work and labels, saved places (by name, note or category) and recent places. Nothing is added while the search box is empty. Case and accents are ignored and nothing is sent to Google. Tap one to open the place, or in directions to set the stop being edited. Select alongside bearinmind's Offline saved places. Built for bearinmind 2.10.4 and Maps 26.44.06.1006895251. Does not support the microG variants.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bartlomiejfornalczyk/morphe-patches",
+   "url": "https://github.com/bartlomiejfornalczyk/morphe-patches",
+   "stars": 3,
+   "updated": "2026-10-19",
+   "author": "bartlomiejfornalczyk",
+   "description": "Morphe Patches for Google Maps and YouTube Music that enable music player during navigation",
+   "changelogUrl": "https://raw.githubusercontent.com/bartlomiejfornalczyk/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bartlomiejfornalczyk/morphe-patches",
+   "patches": [
+    {
+     "name": "Add microG support",
+     "description": "Builds microG Maps, a separate app (org.ungoogled.android.apps.maps.microg) that signs in to your Google account through microG: saved places and lists, Timeline, location sharing, contributions and push messages. Remove sign-in prompts, Trim account menu and Remove permissions are left out of this build, Offline saved places keeps only its Local saved screen, which copies your account's saved lists to the phone (Pull from Google account), and its icon carries microG's C. Needs microG: MicroG-RE or ReVanced GmsCore. Not for root (mount) installs.",
+     "category": "microG",
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Allow Morphe YouTube Music mini player",
+     "description": "Enables YouTube Music and modded media apps as the navigation mini player.",
+     "default": true,
+     "options": [
+      {
+       "key": "targetPackage",
+       "title": "YouTube Music package name",
+       "description": "Package name of your modded YouTube Music app.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.youtube.music",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Allow Morphe YouTube Music package visibility",
+     "description": "Adds package queries and permission to AndroidManifest.xml for full media apps visibility.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "AMOLED-black theme. Pins Maps' own dark mode and its separate navigation colour scheme, and remaps colour resources, drawable fills and draw-time paints so no surface is left grey.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Bypass Play Services checks",
+     "description": "Makes Maps' bundled Play services signature and availability checks always pass, so it runs re-signed and with Play services disabled or absent, and lets it load tiles, search and routing by sending Google's own package and certificate in the identity headers the Maps backend checks. Where Play services rejects the re-signed app, Maps degrades instead of crashing.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs alongside stock Google Maps under its own package name and adds MicroG spoofing.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Customization screen",
+     "description": "Adds a Customization row under Settings on the account sheet, with switches for the patches here that can be turned back off inside the app.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Elevate right navigation buttons",
+     "description": "Elevates the right-side navigation buttons (Search, Sound, Report, Media) above the media player and bottom panel during turn-by-turn navigation in portrait mode.",
+     "default": true,
+     "options": [
+      {
+       "key": "elevationDp",
+       "title": "Elevation (dp)",
+       "description": "Height in dp to elevate the right navigation buttons above the media player.",
+       "required": false,
+       "type": "kotlin.Int",
+       "default": 165,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Location provider toggle",
+     "description": "Adds a Location source choice to the Customization screen: Android's own location providers, microG's (microg Services) or Google Play services' fused provider. With Android, neither is ever asked for a location. A source that is missing or disabled is never used, so location keeps working without it. Also keeps the network (Wi-Fi/cell) provider registered when no fused provider answers, instead of GPS only, so a fix does not go stale indoors.",
+     "default": true,
+     "options": [
+      {
+       "key": "useFusedProvider",
+       "title": "Default to Play services location",
+       "description": "The location source Maps starts with. On: the fused provider -- Google Play services', or microG's in microG Maps -- whenever it is installed and enabled, Android's own providers otherwise. Off: Android's own providers. Can be changed later on the Customization screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Power saving mode",
+     "description": "Brings the Pixel-only power saving mode to every phone: while driving with navigation, press the power button and Maps shows only key information such as the next turn on a black screen. Turn it on or off in Settings > Navigation > Power saving mode. Pixels that have it built in keep Google's own version unless Power saving mode is turned on in Power Saving Options, a row on the account sheet under Customization, which also has: a navigation button that opens the power saving screen without locking the phone, switching to it by itself when idle, a speedometer on it, a lower frame rate, and its black map in navigation or all over Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Remove permissions",
+     "description": "Removes permissions that only serve Google-account features or Google's data collection: background location, physical activity, contacts, microphone (voice search stops working), camera (Lens and Live View stop working), car speed, advertising ID, push messages and Google services settings. Left out with Add microG support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Points the Firebase Installations and Play services compliance check-ins at an unresolvable host, stops every ad impression and click ping from being sent, and deregisters Google's logging, performance-monitoring, survey and Location History libraries and the on-device federated-learning services.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Restore map data",
+     "description": "Lets a re-signed Maps load tiles, search and routing, by sending Google's own package and certificate.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    },
+    {
+     "name": "Zoom controls in navigation",
+     "description": "Adds +, − and reset tiles during turn-by-turn that change the navigation zoom while the camera keeps following the car.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.36.04.973607363"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyperstown/maps-patches",
+   "url": "https://github.com/hyperstown/maps-patches",
+   "stars": 3,
+   "updated": "2026-10-26",
+   "author": "hyperstown",
+   "description": "Patches for Google Maps to work without Google Play services, for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/hyperstown/maps-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyperstown/maps-patches",
+   "patches": [
+    {
+     "name": "GmsCore support",
+     "description": "Allows Google Maps to run without root and without Google Play services, by using MicroG-RE under a different package name.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name of the patched app. It must differ from the original Google Maps package name. Changing it later installs a separate app instead of updating the existing one.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.42.02.997557324",
+      "com.google.android.apps.maps@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "darkfakinaway69/byd-app-morphe-patches",
+   "url": "https://github.com/darkfakinaway69/byd-app-morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-24",
+   "author": "darkfakinaway69",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/darkfakinaway69/byd-app-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=darkfakinaway69/byd-app-morphe-patches",
+   "patches": [
+    {
+     "name": "Android 10 support",
+     "description": "Lets Google Maps Automotive 26.11 run on Android 10 (BYD DiLink 3) and up. Maps calls Android 11 and 12 features without checking; on Android 10 each gets a replacement. Newer Android is unchanged.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Assistant button",
+     "description": "Maps' own Gemini button opens the BYD Destroyer Assistant. Maps shows that button, in its Gemini look, while the assistant app is installed. It is the last of Maps' round buttons, below the compass.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "BYD GPS stability",
+     "description": "Fixes two GPS problems of BYD head units in Google Maps Automotive: Maps asks for GPS at the rate the car really gives it (every 500 ms on DiLink 3, measured on other BYDs) instead of every 100 ms, and BYD's brief location off/on flips no longer flash Maps' \"Turn on location\" screen. Works with the BYD Destroyer 05, Dolphin and Seal. Based on fangkampanat's BYD GPS interval and BYD location flicker fix.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "BYD battery planner",
+     "description": "Maps' own electric-car planner (battery on arrival, charging) with the car's battery and battery size from BYD Destroyer Services. For plug-in hybrids (DM-i) the battery on arrival stops at the level the car keeps, and Maps adds no charging stops unless chosen. The search card's shortcut shows fuel or charging stations, as chosen. Off, EV or Hybrid in BYD Settings → EV/Hybrid. Don't use it with another patch that feeds Maps the battery.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "BYD navigation voice volume",
+     "description": "Maps speaks directions on the BYD head unit's navigation volume instead of the media volume, so turning the music down no longer makes Maps quiet. Other head units keep Maps' own volume. Based on fangkampanat's BYD navigation volume.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "BYD vehicle icon",
+     "description": "Your vehicle instead of the arrow while navigating, as phone Maps offers it: Google's 3D car, truck or SUV, chosen in BYD Settings → Vehicle icon (the arrow until chosen). Maps downloads the model from Google once.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Display size",
+     "description": "Lets you choose Maps' display density (dpi) for Maps only, in Settings → BYD Settings → Display size: smaller text and buttons and more map, or the system's size. Based on fangkampanat's UI density.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Live card: Car info",
+     "description": "Adds the car's battery, fuel, fuel use, distance and more to the Live card on the map. Needs the BYD Destroyer Services app. Turn it on in BYD Settings, Live cards.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Live card: Now playing",
+     "description": "Shows the song playing in YouTube Music or Spotify on the map, with its buttons and lyrics. Also patch the music app with \"Live card: Now playing support\".",
+     "default": true,
+     "options": [
+      {
+       "key": "lyrics",
+       "title": "Lyrics",
+       "description": "Show the song's lyrics on the large card.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "musicApps",
+       "title": "Music apps",
+       "description": "Leave empty for YouTube Music and Spotify. For other apps, type their package names (not their names), separated by commas, e.g. com.google.android.apps.youtube.music, com.spotify.music. With more than one, the card shows the app that is playing.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "MicroG-RE support",
+     "description": "Lets Google Maps Automotive run without Google Play services, using MicroG-RE (app.revanced.android.gms) for sign-in, location and traffic. The app becomes app.morphe.android.apps.maps by default, so it installs next to stock Maps (Package name option). MicroG-RE must be installed.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name under the app's icon. Stock Google Maps Automotive says \"Google Maps\"; this patch names it \"Maps\" unless you choose otherwise.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Maps",
+       "values": {
+        "Maps": "Maps",
+        "Google Maps": "Google Maps"
+       }
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Renamed (app.morphe.android.apps.maps, the default, the way Morphe renames YouTube Music): installs next to stock Maps. Original (com.google.android.apps.maps): replaces it; uninstall Google's Maps first, as the signature differs.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "app.morphe.android.apps.maps",
+       "values": {
+        "app.morphe.android.apps.maps (renamed, default)": "app.morphe.android.apps.maps",
+        "com.google.android.apps.maps (original)": "com.google.android.apps.maps"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Navigation voice engine",
+     "description": "Speaks directions with the text-to-speech app you pick, such as SherpaTTS, instead of Google's TTS app, which Maps otherwise requires. Adds Settings → Voice engine to choose and test it.",
+     "default": true,
+     "options": [
+      {
+       "key": "voiceEngine",
+       "title": "Voice engine",
+       "description": "The text-to-speech app that speaks directions: \"system\" for Android's default engine (or the first installed one where the head unit sets none), or the package name of any installed TTS app. Maps' Settings → Voice engine can change it later.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "system",
+       "values": {
+        "System default (or the only installed engine)": "system",
+        "SherpaTTS": "org.woheller69.ttsengine",
+        "RHVoice": "com.github.olga_yakovleva.rhvoice.android",
+        "eSpeak NG": "com.reecedunn.espeak",
+        "Google Speech Services (no change)": "maps"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Patch log",
+     "description": "For the developer only: don't select it unless the developer asks you to. Adds a \"Maps log\" icon. From it you can turn on a log of what Maps and its patches do (and crashes), view it, and save it to the Download folder to check problems.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    },
+    {
+     "name": "Saved Home and Work",
+     "description": "\"Navigate home\" and \"Navigate to work\" from other apps, such as the BYD Destroyer Assistant, go to your saved Home or Work, instead of searching for places called \"Home\" or \"Work\" when Maps hasn't loaded your saved places yet.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.11.300005.E"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Johnnycyan/waze-morphe-patches",
+   "url": "https://github.com/Johnnycyan/waze-morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-01",
+   "author": "Johnnycyan",
+   "description": "Waze patches from nl-morphe-patches + system TTS, auto-synced and verified",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Johnnycyan/waze-morphe-patches",
+   "patches": [
+    {
+     "name": "ElevenLabs voice for navigation",
+     "description": "Speaks navigation instructions with an ElevenLabs voice. Adds an \"ElevenLabs voice\" entry to Maps' navigation settings under Sound & voice for the API key, voice and model. Maps' own voice speaks whenever ElevenLabs is off, not configured or unreachable.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.47.00.1022347503"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kennyric/byd-maps-patches",
+   "url": "https://github.com/kennyric/byd-maps-patches",
+   "stars": 2,
+   "updated": "2026-11-23",
+   "author": "kennyric",
+   "description": "Morphe patch bundle: BYD battery and range in Google Maps' navigation card",
+   "changelogUrl": "https://raw.githubusercontent.com/kennyric/byd-maps-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kennyric/byd-maps-patches",
+   "patches": [
+    {
+     "name": "120 refresh rate",
+     "description": "Lifts the 60 Hz limit Maps puts on itself, on the app and on the map, so it can run at your screen's full refresh rate (such as 120 Hz). Uses more battery, most of all while navigating. Off by default: switch it on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Account sheet cleanup",
+     "description": "Removes the \"More from this app\" label from the account sheet, and keeps the sheet open when you come back from Settings or Customization or tap \"Your profile\", instead of dropping back to the map.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Add microG-RE support",
+     "description": "Signs in to your Google account through microG-RE (MicroG-RE or ReVanced GmsCore), keeping the name from Change app name. Not for root installs; for original microG, use Add original microG support.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Add original microG support",
+     "description": "Signs in through original microG on ROMs with signature spoofing. Keeps Maps' own package name; allow signature spoofing for it.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Any media app",
+     "description": "Navigation's Default media app (Settings > Navigation) offers every music and podcast app that works with Android Auto, such as Poweramp, also where Google switches media controls off. YouTube Music and Spotify only connect to Google's own Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Avoid Flock cameras",
+     "description": "Steers driving directions around Flock cameras: when Google's route passes one, a camera-free way is worked out with BRouter, an OpenStreetMap router, and Maps asks Google again for a route through it, so Google still times and navigates the trip, and keeps it through reroutes. A detour longer than half again the distance is dropped. Off until turned on in Waze & external data source, with Flock cameras; your route's start and end go to brouter.de. Trips with stops are left as they are.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "BYD battery and range in the navigation card",
+     "description": "Appends the vehicle's state of charge and remaining electric range, published by byd-open-remote, to the time-and-distance status line of the navigation card.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "BYD label probe in the navigation card",
+     "description": "Verification only: prefixes every text of the navigation card (status line, step distance, road cue, next-step instruction) with a short token and the view's resource id, so the vehicle figures can be placed on the view that actually reaches the car screen.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Better offline maps",
+     "description": "Reworks the offline area picker: zooming out really selects more instead of being shrunk to Google's size cap, the box can be resized by dragging its edges and corners, a large area is split into several downloads whose true total size is shown, and areas already downloaded are drawn on the map. Can be turned off on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "AMOLED-black theme. Pins Maps' own dark mode and its separate navigation colour scheme, and remaps colour resources, drawable fills and draw-time paints so no surface is left grey.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Blue pin",
+     "description": "Chromium-coloured flat map pin on every in-app product logo and the search bar's leading icon.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Bypass Play Services checks",
+     "description": "Makes Maps' bundled Play services signature and availability checks always pass, so it runs re-signed and with Play services disabled or absent, and lets it load tiles, search and routing by sending Google's own package and certificate in the identity headers the Maps backend checks. Where Play services rejects the re-signed app, Maps degrades instead of crashing. Also skips Google's \"isn't Play Protect certified\" page, and with no Play services at all uses Android's own Cronet so the map still loads.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Sets the launcher and app-switcher name, with a choice of launcher icon styles on light or dark backgrounds.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the launcher icon and in the app switcher, including with either microG support patch.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Ungoogled Maps",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Automatic follows the Legacy icon patch. Original keeps Google's icon. A supplied light or dark style overrides Legacy icon for the launcher; in-app artwork and splash screen stay unchanged.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "automatic",
+       "values": {
+        "Automatic (follow Legacy icon)": "automatic",
+        "Original Google Maps": "original",
+        "Classic pin - Light": "classic_pin_light",
+        "Classic pin - Dark": "classic_pin_dark",
+        "Outlined pin - Light": "outlined_pin_light",
+        "Outlined pin - Dark": "outlined_pin_dark",
+        "Classic map tile - Light": "classic_map_tile_light",
+        "Classic map tile - Dark": "classic_map_tile_dark",
+        "Raised map pin - Light": "raised_map_pin_light",
+        "Raised map pin - Dark": "raised_map_pin_dark",
+        "Gradient pin - Light": "gradient_pin_light",
+        "Gradient pin - Dark": "gradient_pin_dark",
+        "Folded map - Light": "folded_map_light",
+        "Folded map - Dark": "folded_map_dark"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs alongside stock Google Maps under its own package name. On by default, because stock Maps comes built into most phones and cannot be replaced by a patched copy.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name. Left at org.ungoogled.android.apps.maps, Add microG-RE support installs under org.ungoogled.android.apps.maps.microg instead and Add original microG support keeps com.google.android.apps.maps.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.android.apps.maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Customization screen",
+     "description": "Adds a Customization row under Settings on the account sheet, with switches for the patches here that can be turned back off inside the app.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Flock cameras",
+     "description": "Puts Flock and other license plate reader cameras on the map, from OpenStreetMap -- the cameras DeFlock's volunteers map -- and chimes and shows a note when one is coming up ahead. Off until turned on in Waze & external data source, a row on the account sheet, because it downloads the ones near you from an OpenStreetMap server, over the same area as the speed cameras.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Follow playing media",
+     "description": "Navigation's media controls show what an app is playing, also apps that refuse Maps such as Pocket Casts and TIDAL. Needs notification access (Customization), not on root mount installs.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Hide ads and clutter",
+     "description": "Hides promoted map pins (on the map, in search results and along a route) and \"Sponsored\" search results, Gemini's AI summaries (\"Know before you go\" and the review summary), the row of businesses under an address on its place sheet, the home tab's Explore feed and the Explore / Contribute / You tabs. Each can be switched back on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Legacy icon",
+     "description": "Uses the flat multicolour pin Maps had before the 2025 gradient icon as the launcher icon and on the screen Maps opens with. With Add microG-RE support, microG's C sits in the pin's circle.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Location provider toggle",
+     "description": "Adds a Location source choice to the Customization screen: Android's own location providers, microG-RE's or Google Play services' fused provider. With Android, neither is ever asked for a location. A source that is missing or disabled is never used, so location keeps working without it. Also keeps the network (Wi-Fi/cell) provider registered when no fused provider answers, instead of GPS only, so a fix does not go stale indoors.",
+     "default": true,
+     "options": [
+      {
+       "key": "useFusedProvider",
+       "title": "Default to Play services location",
+       "description": "The location source Maps starts with. On: the fused provider -- Google Play services', or microG-RE's in microG Maps -- whenever it is installed and enabled, Android's own providers otherwise. Off: Android's own providers. Can be changed later on the Customization screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Native navigation for any Android Auto host",
+     "description": "Shows Maps' own car interface, as in Google's Android Auto, on any Android Auto compatible host: Google's Android Auto and community hosts such as DriveDeck, Gearslip, MyCar, Flywheel, BetterAuto, AndroidAuto and AARE. Maps draws its map, turn and ETA cards, buttons, search, settings and route panels itself; the host shows the screen, passes touches through and supplies its keyboard for typing.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Offline saved places",
+     "description": "Save places without a Google account, kept only on the phone: Save opens Maps' own \"Place saved\" sheet (Want to go, Travel plans, Starred places, Favorites, your own lists, a note), and a \"Local saved\" row on the account sheet rebuilds Maps' You tab -- your recent places, your lists and labels (Home, Work, your own) -- with export and import (backup file, KML, Google Takeout's saved lists and Saved Places.json, several files or the whole Takeout .zip at once). It also has a Timeline: where the phone has been, grouped into days and visits, kept only on the phone, with GPX export. Recording is off until switched on there; it shows a notification while it runs. With Add microG-RE support, Maps' own Save keeps syncing to your account and Local saved instead copies the account's saved lists to the phone (Pull from Google account).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Power saving mode",
+     "description": "Brings the Pixel-only power saving mode to every phone: while driving with navigation, press the power button and Maps shows only key information such as the next turn on a black screen. Turn it on or off in Settings > Navigation > Power saving mode. Pixels that have it built in keep Google's own version unless Power saving mode is turned on in Power Saving Options, a row on the account sheet under Customization, which also has: a navigation button that opens the power saving screen without locking the phone, switching to it by itself when idle, a speedometer on it, a lower frame rate, and its black map in navigation or all over Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Proxy",
+     "description": "Adds a Proxy screen to Customization that sends Maps' own traffic, map data included, through an HTTP proxy -- for example Orbot's (127.0.0.1:8118) to use Tor. Map data never falls back to a direct connection: if the proxy stops, Maps stops loading. Needs a recent Play services network engine (Cronet); Maps warns when it cannot take the proxy.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Receive alerts from a third-party application",
+     "description": "Receives road alerts, current speed, speed limits and average-speed zones from a third-party application through an extendable provider interface, and shows them as map pins, car pills, chimes and voice. Today it supports the patched Waze (De-Waze) and Flitsmeister from Dutch App Patches (gitlab.com/johninnld/nl-morphe-patches), plus bearinmind's Waze Share alerts with Maps feed; further providers can be added. Choose a provider in Waze & external data source; external data is off by default. Updated patched providers start silently and are monitored while Maps is in use. Complete provider setup and location permissions once.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Rectangle shapes",
+     "description": "Squares off rounded corners across the UI, including the two round navigation buttons.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove permissions",
+     "description": "Removes permissions that only serve Google-account features or Google's data collection: background location, physical activity, contacts, microphone (voice search stops working), camera (Lens and Live View stop working), car speed, advertising ID, push messages and Google services settings. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove sign-in prompts",
+     "description": "Removes Google's sign-in prompts: the first-launch \"Make it your map\" page, the search screen's \"Tired of typing?\" card and the account sheet's \"Sign in\" pill. Tapping \"Your profile\" (or the pill, where it still shows) answers with a \"Can't sign in\" toast instead of nothing. With Add microG-RE support, which signs in, only the first-launch page and the card go.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Points the Firebase Installations and Play services compliance check-ins at an unresolvable host, stops every ad impression and click ping from being sent, and deregisters Google's logging, performance-monitoring, survey and Location History libraries and the on-device federated-learning services. With Add microG-RE support, Firebase Installations and Location History are left alone, so Timeline, account sync and push messages keep working.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Speed cameras",
+     "description": "Chimes and shows a note when a speed or red light camera is coming up ahead, and puts the cameras on the map, from OpenStreetMap. Off until turned on in Waze & external data source, a row on the account sheet, because it downloads the cameras near you from an OpenStreetMap server -- an area you choose there, about 25 to 175 km across.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Speeding chime",
+     "description": "Plays a chime when your speed passes the speed limit during navigation, as Waze does. Maps itself only turns its speedometer red. When it chimes is chosen in Waze & external data source, a row on the account sheet.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Trim account menu",
+     "description": "Removes Your Timeline, Location sharing, Your data in Maps and Help & feedback from the account sheet. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Use the system voice for navigation",
+     "description": "Uses the phone's selected text-to-speech engine for Maps navigation instead of requiring Google TTS. Select DriveDeck in Android's text-to-speech settings to hear Maps with the local DriveDeck voice. If no system engine is ready, Maps keeps its original voice.",
+     "versions": [
+      "com.google.android.apps.maps@26.43.05.1002020710",
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Zoom controls in navigation",
+     "description": "Adds +, − and reset tiles during turn-by-turn that change the navigation zoom while the camera keeps following the car.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BatteryPlug/maps-ev-patches",
+   "url": "https://github.com/BatteryPlug/maps-ev-patches",
+   "stars": 1,
+   "updated": "2026-12-13",
+   "author": "BatteryPlug",
+   "description": "Maps EV: Morphe patches for Google Maps 26.44.06 (EV battery on arrival, charging stops, Android Auto)",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=BatteryPlug/maps-ev-patches",
+   "patches": [
+    {
+     "name": "Add microG-RE support",
+     "description": "Signs in to your Google account through microG-RE (MicroG-RE or ReVanced GmsCore), keeping the name from Change app name. Not for root installs; for original microG, use Add original microG support.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Allow any travel mode on Android Auto",
+     "description": "26.44.06.1006895251 only. Android Auto no longer refuses navigation for its travel mode: driving routes navigate as driving and two-wheeler routes as two-wheeler, without \"switch to ... directions\".",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Always two-wheeler on Android Auto",
+     "description": "26.44.06.1006895251 only. Android Auto treats two-wheeler (motorcycle) as its supported mode, so destinations searched on the head unit default to two-wheeler routes. Use with \"Allow any travel mode on Android Auto\" so driving routes are still accepted.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Avenger EV battery bridge",
+     "description": "26.44.06.1006895251 only. Receives the Jeep Avenger battery level and energy model from the companion app (broadcast it.jeep.avenger.EV_STATE) and feeds them into Maps' EV routing in manual-battery (VemZero) mode, which is forced on, so Maps shows the battery on arrival and plans charging stops.",
+     "default": true,
+     "options": [
+      {
+       "key": "token",
+       "title": "Companion token (required)",
+       "description": "Private shared secret, at least 16 characters (letters, digits, - _ .). Maps ignores EV_STATE broadcasts whose \"token\" extra differs. Use a random value and set the same in the companion app.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "forceVemZero",
+       "title": "Force VemZero mode",
+       "description": "Old plan (manual-battery mode): force isCarVemZeroModeEnabled on and keep our VEM in the VemZero source. Off by default: the live-VEM mode (GATES.md G1) is used instead.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Bypass Play Services checks",
+     "description": "Makes Maps' bundled Play services signature and availability checks always pass, so it runs re-signed and with Play services disabled or absent, and lets it load tiles, search and routing by sending Google's own package and certificate in the identity headers the Maps backend checks. Where Play services rejects the re-signed app, Maps degrades instead of crashing. Also skips Google's \"isn't Play Protect certified\" page, and with no Play services at all uses Android's own Cronet so the map still loads.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs alongside stock Google Maps under its own package name. On by default, because stock Maps comes built into most phones and cannot be replaced by a patched copy.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name. Left at org.ungoogled.android.apps.maps, Add microG-RE support installs under org.ungoogled.android.apps.maps.microg instead and Add original microG support keeps com.google.android.apps.maps.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "org.ungoogled.android.apps.maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Maps EV branding",
+     "description": "Labels the app \"Maps EV\" and badges the Maps icon with a green EV pill.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Native navigation for Gearslip and Android Auto",
+     "description": "Shows this patched Maps app's live native map with app-owned car UI and standard navigation controls that Android Auto and compatible hosts can arrange.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Skip private Android Auto car connection",
+     "description": "26.44.06.1006895251 only. Stops a re-signed Maps from crashing when Android Auto rejects its private car-service call (\"Wrong signature\"). Needed for native navigation on Android Auto.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "svenit/duoauto-patches",
+   "url": "https://github.com/svenit/duoauto-patches",
+   "stars": 1,
+   "updated": "2026-12-17",
+   "author": "svenit",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/svenit/duoauto-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=svenit/duoauto-patches",
+   "patches": [
+    {
+     "name": "120 refresh rate",
+     "description": "Lifts the 60 Hz limit Maps puts on itself, on the app and on the map, so it can run at your screen's full refresh rate (such as 120 Hz). Uses more battery, most of all while navigating. Off by default: switch it on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Account sheet cleanup",
+     "description": "Removes the \"More from this app\" label from the account sheet, and keeps the sheet open when you come back from Settings or Customization or tap \"Your profile\", instead of dropping back to the map.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Add microG-RE support",
+     "description": "Builds microG Maps, a separate app that signs in to your Google account through microG-RE (MicroG-RE or ReVanced GmsCore). Not for root installs; for original microG, use Add original microG support.",
+     "category": "microG-RE",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Add original microG support",
+     "description": "Signs in through original microG on ROMs with signature spoofing. Keeps Maps' own package name; allow signature spoofing for it.",
+     "category": "microG",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Android Auto Car App Library",
+     "description": "Adds a Car App Library service so Android Auto lists Maps as a navigation app and shows Maps' own car UI on it. Sends directions to supported vehicle displays. Adds speed and alert overlays from Waze Mod, the stock VIETMAP LIVE 3.4.3 widget, or WYN, plus an optional flashing border when speeding on Android Auto. Off by default.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Any media app",
+     "description": "Navigation's Default media app (Settings > Navigation) offers every music and podcast app that works with Android Auto, such as Poweramp, also where Google switches media controls off. YouTube Music and Spotify only connect to Google's own Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Better offline maps",
+     "description": "Reworks the offline area picker: zooming out really selects more instead of being shrunk to Google's size cap, the box can be resized by dragging its edges and corners, a large area is split into several downloads whose true total size is shown, and areas already downloaded are drawn on the map. Can be turned off on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "AMOLED-black theme. Pins Maps' own dark mode and its separate navigation colour scheme, and remaps colour resources, drawable fills and draw-time paints so no surface is left grey.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Blue pin",
+     "description": "Chromium-coloured flat map pin on every in-app product logo and the search bar's leading icon.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Bypass Play Services checks",
+     "description": "Makes Maps' bundled Play services signature and availability checks always pass, so it runs re-signed and with Play services disabled or absent, and lets it load tiles, search and routing by sending Google's own package and certificate in the identity headers the Maps backend checks. Where Play services rejects the re-signed app, Maps degrades instead of crashing. Also skips Google's \"isn't Play Protect certified\" page, and with no Play services at all uses Android's own Cronet so the map still loads.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Sets the launcher and in-app app name.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the launcher icon and in the app switcher.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Maps Pro",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs alongside stock Google Maps under its own package name. On by default, because stock Maps comes built into most phones and cannot be replaced by a patched copy.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name to install under. Must be a valid Android package name. Left at org.ungoogled.android.apps.maps, Add microG-RE support installs under org.ungoogled.android.apps.maps.microg instead and Add original microG support keeps com.google.android.apps.maps.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.android.apps.maps",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Customization screen",
+     "description": "Adds a Customization row under Settings on the account sheet and at the top of Settings, with switches for the patches here that can be turned back off inside the app.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Debug log export",
+     "description": "Adds a row in Customization to save the last minute of Maps logs as a ZIP file.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Follow playing media",
+     "description": "Navigation's media controls show what any app is playing (needs notification access).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Hide ads and clutter",
+     "description": "Hides promoted map pins (on the map, in search results and along a route) and \"Sponsored\" search results, Gemini's AI summaries (\"Know before you go\" and the review summary), the row of businesses under an address on its place sheet, the home tab's Explore feed and the Explore / Contribute / You tabs. Each can be switched back on on the Customization screen.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Legacy icon",
+     "description": "Uses the flat multicolour pin Maps had before the 2025 gradient icon as the launcher icon and on the screen Maps opens with. With Add microG-RE support, microG's C sits in the pin's circle.",
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Light map",
+     "description": "Adds a Customization switch that keeps the map light while Maps' menus are dark.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Location provider toggle",
+     "description": "Adds a Location source choice to the Customization screen: Android's own location providers, microG-RE's or Google Play services' fused provider. With Android, neither is ever asked for a location. A source that is missing or disabled is never used, so location keeps working without it. Also keeps the network (Wi-Fi/cell) provider registered when no fused provider answers, instead of GPS only, so a fix does not go stale indoors.",
+     "default": true,
+     "options": [
+      {
+       "key": "useFusedProvider",
+       "title": "Default to Play services location",
+       "description": "The location source Maps starts with. On: the fused provider -- Google Play services', or microG-RE's in microG Maps -- whenever it is installed and enabled, Android's own providers otherwise. Off: Android's own providers. Can be changed later on the Customization screen.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Map region",
+     "description": "Adds a Customization option to pick the country the map's names and borders are shown for.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Media panel can be closed",
+     "description": "Navigation's media button stays above the media controls, so they can be closed again.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Offline saved places",
+     "description": "Save places without a Google account, kept only on the phone: Save opens Maps' own \"Place saved\" sheet (Want to go, Travel plans, Starred places, Favorites, your own lists, a note), and a \"Local saved\" row on the account sheet rebuilds Maps' You tab -- your recent places, your lists and labels (Home, Work, your own) -- with export and import (backup file, KML, Google Takeout's saved lists and Saved Places.json, several files or the whole Takeout .zip at once). It also has a Timeline: where the phone has been, grouped into days and visits, kept only on the phone, with GPX export. Recording is off until switched on there; it shows a notification while it runs. With Add microG-RE support, Maps' own Save keeps syncing to your account and Local saved instead copies the account's saved lists to the phone (Pull from Google account).",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Power saving mode",
+     "description": "Brings the Pixel-only power saving mode to every phone: while driving with navigation, press the power button and Maps shows only key information such as the next turn on a black screen. Turn it on or off in Settings > Navigation > Power saving mode. Pixels that have it built in keep Google's own version unless Power saving mode is turned on in Power Saving Options, a row on the account sheet under Customization, which also has: a navigation button that opens the power saving screen without locking the phone, switching to it by itself when idle, the normal screen near turns, a speedometer on it, a lower frame rate, and its black map in navigation or all over Maps.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Proxy",
+     "description": "Adds a Proxy screen to Customization that sends Maps' own traffic, map data included, through an HTTP proxy -- for example Orbot's (127.0.0.1:8118) to use Tor. Map data never falls back to a direct connection: if the proxy stops, Maps stops loading. Needs a recent Play services network engine (Cronet); Maps warns when it cannot take the proxy.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Rectangle shapes",
+     "description": "Squares off rounded corners across the UI, including the two round navigation buttons.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove permissions",
+     "description": "Removes physical activity, contacts, camera (Lens and Live View stop working), car speed, advertising ID, push messages and Google services settings. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove sign-in prompts",
+     "description": "Removes Google's sign-in prompts: the first-launch \"Make it your map\" page, the search screen's \"Tired of typing?\" card and the account sheet's \"Sign in\" pill. Tapping \"Your profile\" (or the pill, where it still shows) answers with a \"Can't sign in\" toast instead of nothing. With Add microG-RE support, which signs in, only the first-launch page and the card go.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Points the Firebase Installations and Play services compliance check-ins at an unresolvable host, turns Firebase Analytics off, stops every ad impression and click ping from being sent, and deregisters Google's logging, performance-monitoring, survey and Location History libraries and the on-device federated-learning services. With Add microG-RE support, Firebase Installations and Location History are left alone, so Timeline, account sync and push messages keep working.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Review counts in navigation search",
+     "description": "Places found while navigating show their review count next to the rating.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Speeding chime",
+     "description": "Plays a chime when your speed passes the speed limit during navigation, as Waze does. Maps itself only turns its speedometer red. When it chimes is chosen in Speeding chime, a row on the account sheet.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Trim account menu",
+     "description": "Removes Your Timeline, Location sharing, Your data in Maps and Help & feedback from the account sheet. Left out with Add microG-RE support, whose account features need them.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    },
+    {
+     "name": "Zoom controls in navigation",
+     "description": "Adds +, − and reset tiles during turn-by-turn that change the navigation zoom while the camera keeps following the car.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.maps@26.44.06.1006895251"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "thititongumpun/c5-patches",
+   "url": "https://github.com/thititongumpun/c5-patches",
+   "stars": 1,
+   "updated": "2026-12-21",
+   "author": "thititongumpun",
+   "description": "Morphe patches for the C5 head unit (Maps, fork of gmaps-patches v1.2.2)",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=thititongumpun/c5-patches",
+   "patches": [
+    {
+     "name": "Density override",
+     "description": "Draws Maps at a fixed density (240 dpi on the 160 dpi C5 head unit, like the car's JStore build).",
+     "default": true,
+     "options": [
+      {
+       "key": "dpi",
+       "title": "Density (dpi)",
+       "description": "Density Maps is drawn at.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 240,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Google Maps for MicroG-RE",
+     "description": "Connects supported Google Maps builds to MicroG-RE 7.6.1 and prefers synthesized navigation speech with the existing audio fallback.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Navigation info to C5 App",
+     "description": "Builds Maps' navinfo feed on every navigation and broadcasts it to app.ojapp (steps, maneuvers, lanes).",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

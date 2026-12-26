@@ -1,0 +1,221 @@
+{
+ "package": "ir.ilmili.telegraph",
+ "name": "Graph Messenger",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics and AppMetrica from collecting and sending usage data.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.2.2.2"
+     ]
+    },
+    {
+     "name": "Keep timed media",
+     "description": "Stops photos, videos and voice messages with a timer from self-destructing after you open them. Media Telegram's servers already deleted can't be restored.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.2.2.2"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner, interstitial, native, app open and rewarded ads, Graph's own promotions, Telegram sponsored messages and the proxy sponsor channel.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.2.2.2"
+     ]
+    },
+    {
+     "name": "Remove forced update",
+     "description": "Removes the dialog that blocks the app when Graph marks this version unsupported.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.2.2.2"
+     ]
+    },
+    {
+     "name": "Remove restrictions",
+     "description": "Allows copying, forwarding, saving and screenshots in chats and channels that restrict them.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.2.2.2"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Graph Premium and Telegram Premium features in the client. Features Telegram's servers meter still need a Premium account.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.2.2.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Anti-delete messages",
+     "description": "Keeps messages that other people delete, while your own deletes still work.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Anti-screenshot notification",
+     "description": "Blocks screenshot notifications from being sent to the other user.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block Graph servers",
+     "description": "Stops the app contacting graphmessenger.com, which sends ads, forced-update warnings and recommended chats.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Bypass channel restrictions",
+     "description": "Allows opening, viewing and forwarding content from restricted and sensitive channels.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Download speed boost",
+     "description": "Uses larger download chunks and more parallel connections to speed up downloads.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Ghost mode",
+     "description": "Hides your online status and keeps messages unread until you reply in the chat. Adds an on/off switch in Settings > Chat.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide typing indicator",
+     "description": "Hides your typing indicator from other users in all chats.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep timed media",
+     "description": "Stops photos, videos and voice messages with a timer from self-destructing after you open them.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Telegraph ads",
+     "description": "Removes sponsored messages, video ads and the sponsored proxy.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove Telegraph trackers",
+     "description": "Stops hidden services from collecting how you use the app and from sending crash/usage reports.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove forced update",
+     "description": "Removes the blocking dialog shown when Graph marks the installed version as outdated.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove restrictions",
+     "description": "Allows copying, forwarding, saving and screenshots in restricted chats and channels.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove third-party ad SDKs",
+     "description": "Blocks ad networks built into the app by other companies.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Telegraph Premium",
+     "description": "Pretends your account is Premium inside the app. Premium-only features that Telegram checks on its own computers still need a real Premium account.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Use normal paste",
+     "description": "Lets you paste copied text normally, including formatted text, instead of the app's special paste handling.",
+     "default": true,
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    },
+    {
+     "name": "Voice to music",
+     "description": "Plays voice notes in the full music player with a seek bar and background playback.",
+     "versions": [
+      "ir.ilmili.telegraph@13.4.6.2",
+      "ir.ilmili.telegraph@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

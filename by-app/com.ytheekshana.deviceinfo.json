@@ -1,0 +1,117 @@
+{
+ "package": "com.ytheekshana.deviceinfo",
+ "name": "DeviceInfo",
+ "bundles": [
+  {
+   "repo": "mben25/morphe-patches",
+   "url": "https://github.com/mben25/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-24",
+   "author": "mben25",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/mben25/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mben25/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED Dark Theme",
+     "description": "Makes the dark theme pure black for every theme color and for \"Use system colors\": window, cards and lists become #000000, while dialogs and menus stay near-black so they remain visible.",
+     "versions": [
+      "com.ytheekshana.deviceinfo@3.4.5.2",
+      "com.ytheekshana.deviceinfo@3.4.4.7",
+      "com.ytheekshana.deviceinfo@3.4.4.0"
+     ]
+    },
+    {
+     "name": "Disable All Telemetry",
+     "description": "Disables all analytics and telemetry: Firebase Analytics, Crashlytics, Sessions, Installations and Transport auto-registration, and the AdServices / Advertising ID attribution surface.",
+     "versions": [
+      "com.ytheekshana.deviceinfo@3.4.5.2",
+      "com.ytheekshana.deviceinfo@3.4.4.7",
+      "com.ytheekshana.deviceinfo@3.4.4.0"
+     ]
+    },
+    {
+     "name": "Hide Privacy Policy Link",
+     "description": "Removes the \"Privacy Policy\" link from the About section of the Settings screen.",
+     "versions": [
+      "com.ytheekshana.deviceinfo@3.4.5.2",
+      "com.ytheekshana.deviceinfo@3.4.4.7",
+      "com.ytheekshana.deviceinfo@3.4.4.0"
+     ]
+    },
+    {
+     "name": "Hide Remove Ads Button",
+     "description": "Removes the \"Remove Ads\" entry from the main overflow menu and the \"Remove Ads\" / \"Donate\" button from the About screen.",
+     "versions": [
+      "com.ytheekshana.deviceinfo@3.4.5.2",
+      "com.ytheekshana.deviceinfo@3.4.4.7",
+      "com.ytheekshana.deviceinfo@3.4.4.0"
+     ]
+    },
+    {
+     "name": "Hide Support Us Section",
+     "description": "Removes the \"Support Us\" preference category (Rate Us, Donate / Remove Ads) from the Settings screen.",
+     "versions": [
+      "com.ytheekshana.deviceinfo@3.4.5.2",
+      "com.ytheekshana.deviceinfo@3.4.4.7",
+      "com.ytheekshana.deviceinfo@3.4.4.0"
+     ]
+    },
+    {
+     "name": "Remove AdServices Attribution",
+     "description": "Removes the ACCESS_ADSERVICES_ATTRIBUTION / ACCESS_ADSERVICES_AD_ID permissions and the android.ext.adservices uses-library entry, so the Privacy Sandbox AdServices APIs are never touched.",
+     "versions": [
+      "com.ytheekshana.deviceinfo@3.4.5.2",
+      "com.ytheekshana.deviceinfo@3.4.4.7",
+      "com.ytheekshana.deviceinfo@3.4.4.0"
+     ]
+    },
+    {
+     "name": "Remove Advertising ID",
+     "description": "Removes the Google Play Services Advertising ID permission.",
+     "versions": [
+      "com.ytheekshana.deviceinfo@3.4.5.2",
+      "com.ytheekshana.deviceinfo@3.4.4.7",
+      "com.ytheekshana.deviceinfo@3.4.4.0"
+     ]
+    },
+    {
+     "name": "Remove All Ads",
+     "description": "Turns on the app's own ad-free flag so no native or interstitial ad is ever requested or shown on any screen (dashboard, Wi-Fi/app analyzer, sensors, battery, memory, tools, or automatic tests), which also hides the \"Remove ads\" promo cards, and removes the Facebook Audience Network mediation SDK's auto-initializing ContentProvider so it never starts.",
+     "versions": [
+      "com.ytheekshana.deviceinfo@3.4.5.2",
+      "com.ytheekshana.deviceinfo@3.4.4.7",
+      "com.ytheekshana.deviceinfo@3.4.4.0"
+     ]
+    },
+    {
+     "name": "Remove Donate Screen",
+     "description": "Removes every way into the Donate screen (Settings \"Donate (Remove Ads)\", the overflow-menu and About-screen \"Remove Ads\" buttons) and makes the screen close itself immediately if anything still opens it.",
+     "versions": [
+      "com.ytheekshana.deviceinfo@3.4.5.2",
+      "com.ytheekshana.deviceinfo@3.4.4.7",
+      "com.ytheekshana.deviceinfo@3.4.4.0"
+     ]
+    },
+    {
+     "name": "Remove Facebook Audience Network Initialization",
+     "description": "Removes the manifest-declared ContentProvider that auto-initializes the Facebook Audience Network mediation SDK on every app start.",
+     "versions": [
+      "com.ytheekshana.deviceinfo@3.4.5.2",
+      "com.ytheekshana.deviceinfo@3.4.4.7",
+      "com.ytheekshana.deviceinfo@3.4.4.0"
+     ]
+    },
+    {
+     "name": "Remove Firebase Component Discovery",
+     "description": "Removes the Firebase ComponentDiscoveryService, which is how Analytics, Crashlytics, Sessions, Installations, and Transport auto-register themselves on startup.",
+     "versions": [
+      "com.ytheekshana.deviceinfo@3.4.5.2",
+      "com.ytheekshana.deviceinfo@3.4.4.7",
+      "com.ytheekshana.deviceinfo@3.4.4.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

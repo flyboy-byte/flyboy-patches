@@ -1,0 +1,90 @@
+{
+ "package": "com.nianticlabs.campfire",
+ "name": "Campfire",
+ "bundles": [
+  {
+   "repo": "Dan1elTheMan1el/Morphe-Patches",
+   "url": "https://github.com/Dan1elTheMan1el/Morphe-Patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "Dan1elTheMan1el",
+   "description": "Pokémon GO related and other patches for apps I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/Dan1elTheMan1el/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Dan1elTheMan1el/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Account switcher",
+     "description": "Keeps multiple accounts signed in. Long-press your profile picture in the tab bar, or use the button under Add Friends, to switch accounts or add another.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "Live chat reconnect",
+     "description": "Shows new messages in an open chat without leaving and re-entering it: checks for new messages every few seconds and reconnects the real-time connection when it drops.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "Map post age filter",
+     "description": "Adds a filter button on the map to only show posts from the past 24 hours, 12 hours, hour or 10 minutes.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "Mark up photos before posting",
+     "description": "Adds an edit button to catch cards and other shared photos, to draw, highlight, add arrows or text, or blur parts of the picture before posting it.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "Material You Theme",
+     "description": "Uses Android 12+ wallpaper-derived Material You colors throughout Campfire, with a dark theme that follows the system. Keeps success/warning/danger and game-brand colors.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "Open game links directly",
+     "description": "Opens Pokémon GO (and other game) links straight in the game instead of going through the AppsFlyer OneLink redirect page.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip external link dialog",
+     "description": "Opens external links right away instead of asking for confirmation first.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    },
+    {
+     "name": "microG-RE support (Google sign-in)",
+     "description": "Routes Google Play Services to Morphe MicroG 8.0+ (app.morphe.android.gms) so Google sign-in and push notifications work on the re-signed app. Install Morphe MicroG, add your account there and enable Cloud Messaging.",
+     "default": true,
+     "versions": [
+      "com.nianticlabs.campfire@2026.42.1",
+      "com.nianticlabs.campfire@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

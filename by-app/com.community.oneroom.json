@@ -1,0 +1,222 @@
+{
+ "package": "com.community.oneroom",
+ "name": "MovieBox",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Copy debug info",
+     "description": "Adds a Debug info button to the player's top bar and, with Save downloads to phone, a Copy debug info row to Save to phone in Downloads. The report copies app, device and network details plus the source and server of each stream and download quality, leaves out IP addresses and opens the share sheet.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Removes update prompts and forced updates.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03"
+     ]
+    },
+    {
+     "name": "Hide BuzzBox",
+     "description": "Removes the BuzzBox tabs from the bottom navigation bar and the home screen.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03"
+     ]
+    },
+    {
+     "name": "Hide Home categories and rows",
+     "description": "Hides the home screen categories and rows you pick in the patches menu.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03"
+     ]
+    },
+    {
+     "name": "Hide Midnight tab",
+     "description": "Removes the Midnight 18+ tab from the home screen.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03"
+     ]
+    },
+    {
+     "name": "Hide permanent notification",
+     "description": "Hides the permanent notification.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03"
+     ]
+    },
+    {
+     "name": "Reduce background activity",
+     "description": "Stops the push poller, the network report and the notification refresh service from waking MovieBox in the background. Downloads keep running.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ads.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03"
+     ]
+    },
+    {
+     "name": "Save downloads to phone",
+     "description": "Adds Save to phone to Downloads. It copies finished movies and episodes to Movies/MovieBox, where any video player can open them.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03"
+     ]
+    },
+    {
+     "name": "Spoof idle data sharing",
+     "description": "Tells MovieBox servers that Idle Data Sharing is on while the proxy service behind it never loads, so no one else's traffic goes through your connection.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium, unlimited playback time, unlimited downloads, every resolution and the Laboratory menu, and removes membership offers. Adds a limit for website download connections.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "AbShaheen184/Media-Patches",
+   "url": "https://github.com/AbShaheen184/Media-Patches",
+   "stars": 3,
+   "updated": "2026-12-24",
+   "author": "AbShaheen184",
+   "description": "Morphe patches for multimedia apps, few added and updated, more coming soon,",
+   "changelogUrl": "https://raw.githubusercontent.com/AbShaheen184/Media-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=AbShaheen184/Media-Patches",
+   "patches": [
+    {
+     "name": "Disable update prompts",
+     "description": "Removes update prompts and forced updates.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03",
+      "com.community.oneroom@4.0.04.1127.03",
+      "com.community.oneroom@4.0.05.1214.03"
+     ]
+    },
+    {
+     "name": "Hide BuzzBox",
+     "description": "Removes the BuzzBox tabs from the bottom navigation bar and the home screen.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03",
+      "com.community.oneroom@4.0.04.1127.03",
+      "com.community.oneroom@4.0.05.1214.03"
+     ]
+    },
+    {
+     "name": "Hide Midnight tab",
+     "description": "Removes the Midnight 18+ tab from the home screen.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03",
+      "com.community.oneroom@4.0.04.1127.03",
+      "com.community.oneroom@4.0.05.1214.03"
+     ]
+    },
+    {
+     "name": "Hide permanent notification",
+     "description": "Hides the permanent notification.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03",
+      "com.community.oneroom@4.0.04.1127.03",
+      "com.community.oneroom@4.0.05.1214.03"
+     ]
+    },
+    {
+     "name": "Reduce background activity",
+     "description": "Stops the push poller, the network report and the notification refresh service from waking MovieBox in the background. Downloads keep running.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03",
+      "com.community.oneroom@4.0.04.1127.03",
+      "com.community.oneroom@4.0.05.1214.03"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ads.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03",
+      "com.community.oneroom@4.0.04.1127.03",
+      "com.community.oneroom@4.0.05.1214.03"
+     ]
+    },
+    {
+     "name": "Save downloads to phone",
+     "description": "Adds Save to phone to Downloads. It copies finished movies and episodes to Movies/MovieBox, where any video player can open them.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03",
+      "com.community.oneroom@4.0.04.1127.03",
+      "com.community.oneroom@4.0.05.1214.03"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium, unlimited playback time, unlimited downloads, every resolution and the Laboratory menu, and removes membership offers.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.1020.03",
+      "com.community.oneroom@4.0.04.1127.03",
+      "com.community.oneroom@4.0.05.1214.03"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rudrakshrajpurohit417/rj-patches",
+   "url": "https://gitlab.com/rudrakshrajpurohit417/rj-patches",
+   "stars": 2,
+   "updated": "",
+   "author": "rudrakshrajpurohit417",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/rudrakshrajpurohit417/rj-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=rudrakshrajpurohit417/rj-patches",
+   "patches": [
+    {
+     "name": "MovieBox Premium",
+     "description": "Unlocks full VIP access, 1080p/4K playback and downloads, and eliminates all in-app ads and splash screens.",
+     "default": true,
+     "versions": [
+      "com.community.oneroom@4.0.03.0930.03",
+      "com.community.oneroom@4.0.03.0922.03",
+      "com.community.oneroom@4.0.03.0918.03",
+      "com.community.oneroom@4.0.03",
+      "com.community.oneroom@4.0.02"
+     ]
+    }
+   ]
+  }
+ ]
+}

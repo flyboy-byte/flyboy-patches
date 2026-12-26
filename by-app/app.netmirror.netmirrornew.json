@@ -1,0 +1,50 @@
+{
+ "package": "app.netmirror.netmirrornew",
+ "name": "NetMirror",
+ "bundles": [
+  {
+   "repo": "henr1klmb/henr1k-patches",
+   "url": "https://github.com/henr1klmb/henr1k-patches",
+   "stars": 7,
+   "updated": "2026-11-17",
+   "author": "henr1klmb",
+   "description": "Custom patches for multiple Apps",
+   "changelogUrl": "https://raw.githubusercontent.com/henr1klmb/henr1k-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=henr1klmb/henr1k-patches",
+   "patches": [
+    {
+     "name": "Custom icon",
+     "description": "Changes the app name and optionally replaces the launcher icon.",
+     "default": true,
+     "options": [
+      {
+       "key": "customAppName",
+       "title": "App name",
+       "description": "Custom name displayed on the home screen.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "NetMirror",
+       "values": null
+      },
+      {
+       "key": "customIconPath",
+       "title": "Custom icon PNG path (optional)",
+       "description": "Absolute path to a square PNG file to replace all launcher icons.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Disables Tracking and Analytics.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

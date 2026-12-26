@@ -1,0 +1,54 @@
+{
+ "package": "se.hedekonsult.sparkle",
+ "name": "Sparkle TV",
+ "bundles": [
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-26",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Sparkle's Google Analytics for Firebase event reporting, keeps Crashlytics and Firebase Sessions collection off even when \"Send diagnostic information\" is enabled, and removes the advertising-ID and Play installer-attribution permissions. Playback, EPG, billing and the rest of the app keep working.",
+     "default": true,
+     "versions": [
+      "se.hedekonsult.sparkle@2.4.1"
+     ]
+    },
+    {
+     "name": "Enable Plus",
+     "description": "Unlocks the Plus subscription features, including DVR, timeshift, multiview, VOD (movies & series), multi-source setup and channel/category editing.",
+     "default": true,
+     "versions": [
+      "se.hedekonsult.sparkle@2.4.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "HSlightsteel/slight-patches",
+   "url": "https://github.com/HSlightsteel/slight-patches",
+   "stars": 5,
+   "updated": "2026-08-16",
+   "author": "HSlightsteel",
+   "description": "Morphe patches for Android apps by Slight",
+   "changelogUrl": "https://raw.githubusercontent.com/HSlightsteel/slight-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HSlightsteel/slight-patches",
+   "patches": [
+    {
+     "name": "Unlock Plus",
+     "description": "Unlocks Sparkle TV's Plus features without purchase, including DVR recording, timeshift, multiview, VOD (movies & series), multi-source setup, and custom channel/category editing.",
+     "default": true,
+     "versions": [
+      "se.hedekonsult.sparkle@2.3.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

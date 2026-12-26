@@ -1,0 +1,78 @@
+{
+ "package": "mega.privacy.android.app",
+ "name": "MEGA",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks all Pro features.",
+     "default": true,
+     "versions": [
+      "mega.privacy.android.app@16.12(262370820)(dcdf0a7f27)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "Block tracking",
+     "description": "Turns off Google Analytics for Firebase and Crashlytics' crash reports.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "mega.privacy.android.app@16.16(263310231)(c5321e722c)",
+      "mega.privacy.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Stops Google's ads from loading, also the ones you watch for a reward. Paid features stay as they are.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "mega.privacy.android.app@16.16(263310231)(c5321e722c)",
+      "mega.privacy.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide rating prompts",
+     "description": "Stops Google Play's \"rate this app\" window from opening inside the app.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "mega.privacy.android.app@16.16(263310231)(c5321e722c)",
+      "mega.privacy.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes the permissions that only serve ads: the advertising ID and Android's ad services.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "mega.privacy.android.app@16.16(263310231)(c5321e722c)",
+      "mega.privacy.android.app@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "package": "pl.neptis.yanosik.mobi.android",
+ "name": "Yanosik",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Removes ads and enables the floating widget, dynamic island, route editing and tab customization. Points, quests and rankings are not included.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.10.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 30,
+   "updated": "2026-12-21",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps, just like adblocker - but for Android ⚠️ ONLY patches - no proprietary code, extracted or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Block Yanosik telemetry",
+     "description": "Blocks analytics, crash reporting, usage statistics, the notiOne SDK and Wi-Fi/cell tower data collection. Location reporting for POI alerts and traffic keeps working.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.8.1",
+      "pl.neptis.yanosik.mobi.android@26.9.0",
+      "pl.neptis.yanosik.mobi.android@26.10.0",
+      "pl.neptis.yanosik.mobi.android@26.11.0"
+     ]
+    },
+    {
+     "name": "Bypass Android Auto certificate checks",
+     "description": "Bypasses the Car App Library host certificate validation so Yanosik works on Android Auto.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.8.1",
+      "pl.neptis.yanosik.mobi.android@26.9.0",
+      "pl.neptis.yanosik.mobi.android@26.10.0",
+      "pl.neptis.yanosik.mobi.android@26.11.0"
+     ]
+    },
+    {
+     "name": "Home screen dark mode",
+     "description": "Makes the home screen, user profile settings and achievements follow the system light or dark theme.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.8.1",
+      "pl.neptis.yanosik.mobi.android@26.9.0",
+      "pl.neptis.yanosik.mobi.android@26.10.0",
+      "pl.neptis.yanosik.mobi.android@26.11.0"
+     ]
+    },
+    {
+     "name": "Remove Yanosik ads",
+     "description": "Removes banner ads, splash/start adverts, voice adverts, sponsored map and route POIs and \"Enable PRO\" upsells, and selects the ad-free map style.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.8.1",
+      "pl.neptis.yanosik.mobi.android@26.9.0",
+      "pl.neptis.yanosik.mobi.android@26.10.0",
+      "pl.neptis.yanosik.mobi.android@26.11.0"
+     ]
+    },
+    {
+     "name": "Remove Yanosik radio",
+     "description": "Removes the built-in Radio Yanosik from the main screen and the map button, and stops its player, so the app no longer takes over the media controls (the player stays on 26.8.1 and 26.9.0).",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.8.1",
+      "pl.neptis.yanosik.mobi.android@26.9.0",
+      "pl.neptis.yanosik.mobi.android@26.10.0",
+      "pl.neptis.yanosik.mobi.android@26.11.0"
+     ]
+    },
+    {
+     "name": "Remove map settings button",
+     "description": "Removes the settings cog button from the map.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.11.0"
+     ]
+    },
+    {
+     "name": "Tiny map shelf",
+     "description": "Leaves only a floating search box at the bottom of the map.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.11.0"
+     ]
+    },
+    {
+     "name": "Unlock Yanosik PRO",
+     "description": "Reports an active premium entitlement and unlocks the PRO-only settings (view after launch, floating icon).",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.8.1",
+      "pl.neptis.yanosik.mobi.android@26.9.0",
+      "pl.neptis.yanosik.mobi.android@26.10.0",
+      "pl.neptis.yanosik.mobi.android@26.11.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "cfels/vibe-patches",
+   "url": "https://github.com/cfels/vibe-patches",
+   "stars": 3,
+   "updated": "2026-10-12",
+   "author": "cfels",
+   "description": "an largely vibed patches for apks feat. Codex",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=cfels/vibe-patches",
+   "patches": [
+    {
+     "name": "Less tracking",
+     "description": "Cuts down on analytics, ad reports, location targeting, Wi-Fi/app scans and crash uploads. Also blocks RevenueCat, so purchases and subscription syncing stop working. Maps and login still go online and may send your location or identifiers.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0"
+     ]
+    },
+    {
+     "name": "Local PRO",
+     "description": "Unlocks the app's local PRO settings and hides the Switch to PRO toggle. Doesn't create a purchase or unlock server-only perks.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0"
+     ]
+    },
+    {
+     "name": "No banner ads",
+     "description": "Removes banners from the map, navigation and home screen, including the empty ad space. Road alerts and route controls stay.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0"
+     ]
+    },
+    {
+     "name": "No startup ads",
+     "description": "Skips ads when Yanosik opens, including cached ones. Normal startup messages and account checks still work.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0"
+     ]
+    },
+    {
+     "name": "No voice ads",
+     "description": "Mutes sponsored audio and spoken ads. Directions and road warnings still play.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0"
+     ]
+    },
+    {
+     "name": "Vibe settings & less PRO spam",
+     "description": "Adds a saved dark mode toggle for home, sidebar, login, search and maps (on by default). The home PRO shortcut opens Vibe settings instead. Hides upgrade cards, closes the PRO page and removes donation prompts from settings. Direct donation and voucher pages still work.",
+     "default": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0"
+     ]
+    },
+    {
+     "name": "Disable startup ad campaigns",
+     "description": "Skips the ad campaigns shown when you open Yanosik, even ones already saved on your phone. Normal startup messages and account checks stay as they are.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Stops Yanosik's usage analytics, ad statistics and location targeting, Wi-Fi/app scans, ProxiCloud tracking, Notinote sample uploads, Firebase analytics and crash uploads, and Facebook app events. Online navigation and account requests still send the data they need; this isn't an offline mode or a network-wide blocker.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable voice ads",
+     "description": "Mutes sponsored voice ads and spoken ad campaigns so they don't interrupt your drive. You still get navigation directions and road warnings, with the same audio controls.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide banner ads",
+     "description": "Gets rid of banner ads on the map, during navigation and on the dashboard, including ad placeholders. Keeps road alerts and route controls in place.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Override local PRO checks",
+     "description": "Keeps local PRO mode on and opens up the PRO settings. Hides the Switch to PRO toggle. Purchases and server-side perks aren't changed.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Suppress Premium promotions",
+     "description": "Replaces the home PRO shortcut with your Vibe Patched icon that does nothing when tapped. Hides PRO promo cards and the sidebar upgrade card, and closes the PRO page. Donation and voucher pages stay available.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "pl.neptis.yanosik.mobi.android@26.9.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

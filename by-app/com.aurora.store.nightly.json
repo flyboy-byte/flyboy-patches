@@ -1,0 +1,38 @@
+{
+ "package": "com.aurora.store.nightly",
+ "name": "Aurora Store (Nightly)",
+ "bundles": [
+  {
+   "repo": "inotia00/aurora-patches",
+   "url": "https://gitlab.com/inotia00/aurora-patches",
+   "stars": 2,
+   "updated": "2026-12-25",
+   "author": "inotia00",
+   "description": "Patch sample for Aurora Store",
+   "changelogUrl": "https://gitlab.com/inotia00/aurora-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=inotia00/aurora-patches",
+   "patches": [
+    {
+     "name": "MicroG support",
+     "description": "Allow sign-in via Morphe MicroG.",
+     "default": true,
+     "options": [
+      {
+       "key": "microGAccountType",
+       "title": "MicroG account type",
+       "description": "The account type is a unique string token that corresponds to an authenticator and the valid domain for that account. Do not change this option, if you do not know what you are doing.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe",
+       "values": {
+        "Morphe MicroG 8+": "app.morphe",
+        "MicroG-RE 7.6.2": "app.revanced"
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

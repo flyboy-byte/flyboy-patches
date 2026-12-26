@@ -1,0 +1,34 @@
+{
+ "package": "com.channel4.ondemand",
+ "name": "Channel 4",
+ "bundles": [
+  {
+   "repo": "henr1klmb/henr1k-patches",
+   "url": "https://github.com/henr1klmb/henr1k-patches",
+   "stars": 7,
+   "updated": "2026-11-17",
+   "author": "henr1klmb",
+   "description": "Custom patches for multiple Apps",
+   "changelogUrl": "https://raw.githubusercontent.com/henr1klmb/henr1k-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=henr1klmb/henr1k-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Disables pre-roll, mid-roll video and other ads.",
+     "default": true,
+     "versions": [
+      "com.channel4.ondemand@9.8.1"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Disables Tracking and Analytics.",
+     "default": true,
+     "versions": [
+      "com.channel4.ondemand@9.8.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

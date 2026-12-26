@@ -1,0 +1,1972 @@
+{
+ "package": "com.locket.Locket",
+ "name": "Locket Widget",
+ "bundles": [
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 121,
+   "updated": "2026-12-26",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Locket 3D LUT Photo Grading",
+     "description": "Apply a local 3D .cube file with a standard input range and a grid of up to 33 points per axis.",
+     "default": true,
+     "category": "03 · Creative FX & Film Lab",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Account Export & ZIP Media Saver",
+     "description": "Request an account export in Locket settings and save supported media from a ZIP you select. Archive contents depend on Locket.",
+     "default": true,
+     "category": "04 · Feed, Captions & Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Aurora Control Hub",
+     "description": "Installs an exclusive native Settings entry, dynamic launcher shortcut, Aurora v6.0 Hub (222+ languages & .kxprof backup), and opt-in floating pill (default OFF).",
+     "default": true,
+     "category": "01 · Core & Aurora Hub",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Black System Bars",
+     "description": "Request black status and navigation bars where Android allows it.",
+     "default": true,
+     "category": "06 · Appearance & Speed",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Camera Grid and Level",
+     "description": "Show a rule-of-thirds grid and a tilt indicator.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Camera JPEG Size Limit",
+     "description": "Limit camera JPEGs to 1600 pixels on the longest side.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Locket Camera Model for JPEG Copies",
+     "description": "Add a camera model label to a new JPEG copy from Studio.",
+     "default": true,
+     "category": "03 · Creative FX & Film Lab",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Camera Zoom Stops",
+     "description": "Cycle through configured zoom ratios within the camera's available range.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Locket Caption Templates",
+     "description": "Choose a preset caption to copy to the clipboard.",
+     "default": true,
+     "category": "04 · Feed, Captions & Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Copy Current Time",
+     "description": "Add the current time with seconds to the caption menu.",
+     "default": true,
+     "category": "04 · Feed, Captions & Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Custom Launcher Label",
+     "description": "Changes the launcher label while preserving Locket’s package for sign-in. A differently signed APK cannot update the Play Store installation.",
+     "category": "06 · Appearance & Speed",
+     "options": [
+      {
+       "key": "clonePackageName",
+       "title": "Package mode",
+       "description": "Keep com.locket.Locket for sign-in. The diagnostic mode creates an isolated .x0r build without working sign-in on 2.6.2.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "com.locket.Locket",
+       "values": null
+      },
+      {
+       "key": "customLabel",
+       "title": "Launcher label",
+       "description": "Custom application name displayed under the Locket icon on your launcher.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Locket X0R",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Custom Quick Emoji Reactions",
+     "description": "Edit the default emoji list in the reaction menu. Reopen Locket to reload.",
+     "default": true,
+     "category": "04 · Feed, Captions & Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Email Sign-In Unlocker",
+     "description": "Keeps direct Email sign-in visible alongside phone authentication on Locket login screens.",
+     "default": true,
+     "category": "01 · Core & Aurora Hub",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Film Strip Poster",
+     "description": "Arrange 2 to 4 selected photos in a vertical film strip.",
+     "default": true,
+     "category": "03 · Creative FX & Film Lab",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Film Tones",
+     "description": "Apply warm film or monochrome tones to a photo copy.",
+     "default": true,
+     "category": "03 · Creative FX & Film Lab",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Forced-Update Bypass",
+     "description": "Skips mandatory version-wall prompts on patched Locket builds so updates never lock out the app.",
+     "default": true,
+     "category": "01 · Core & Aurora Hub",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Gallery Photo Studio",
+     "description": "Preview a gallery photo and save a JPEG copy up to 2048 px. No automatic posting.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Hardware Button Zoom",
+     "description": "Zoom the live camera with the phone's volume buttons.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Locket History Catch Up",
+     "description": "Use the native Catch Up viewer when available.",
+     "default": true,
+     "category": "04 · Feed, Captions & Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Horizontal Photo Flip",
+     "description": "Mirror the selected photo horizontally in the studio.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket JPEG Metadata Cleanup",
+     "description": "Remove EXIF data and comments when encoding JPEG images.",
+     "default": true,
+     "category": "05 · Privacy & Security",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket JPEG Quality",
+     "description": "Use the JPEG compression quality selected in advanced settings.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Limit Analytics",
+     "description": "Block selected analytics services at startup.",
+     "default": true,
+     "category": "05 · Privacy & Security",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Live Flag Lab",
+     "description": "Adjusts supported camera, history and widget display flags locally when Locket next reads them.",
+     "default": true,
+     "category": "01 · Core & Aurora Hub",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Local Date Stamp",
+     "description": "Add the current local date to the photo copy.",
+     "default": true,
+     "category": "03 · Creative FX & Film Lab",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Local Gold & Upsell Blocker",
+     "description": "Enables local Gold UI perks and celebrity star badge while hiding subscription upsell prompts.",
+     "default": true,
+     "category": "04 · Feed, Captions & Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Local PIN Prompt",
+     "description": "Ask for the configured PIN when returning to Locket.",
+     "default": true,
+     "category": "05 · Privacy & Security",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Manual Cache Cleanup",
+     "description": "Adds a button to clear temporary cache files from Locket settings.",
+     "default": true,
+     "category": "06 · Appearance & Speed",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Moment Recall & Deleted Vault",
+     "description": "Archives recalled moments and unsent chat messages locally so deleted memories stay viewable.",
+     "default": true,
+     "category": "04 · Feed, Captions & Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Monthly Media ZIP",
+     "description": "Archive local photos and videos by month.",
+     "default": true,
+     "category": "04 · Feed, Captions & Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Multi-Window Support",
+     "description": "Requests resizable activities and removes the maximum aspect ratio constraint.",
+     "default": true,
+     "category": "01 · Core & Aurora Hub",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Music Captions",
+     "description": "Show the music option in the native caption editor.",
+     "default": true,
+     "category": "04 · Feed, Captions & Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Mute Camera Sounds",
+     "description": "Mute camera sounds played through Android media sound controls.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Nimbus Startup Control",
+     "description": "Prevent the Nimbus advertising service from starting.",
+     "default": true,
+     "category": "04 · Feed, Captions & Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Notification Quiet Hours",
+     "description": "Suppress notifications during the hours set in advanced settings.",
+     "default": true,
+     "category": "05 · Privacy & Security",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Offline Caption Phrases",
+     "description": "Translate common captions between English and Vietnamese.",
+     "default": true,
+     "category": "04 · Feed, Captions & Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Photo Brightness",
+     "description": "Lighten or darken a copy of a photo in the studio.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Photo Drawing",
+     "description": "Draw with your finger on a photo copy in the studio.",
+     "default": true,
+     "category": "03 · Creative FX & Film Lab",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Photo Upload Size",
+     "description": "Show the local photo size in bytes before a new upload.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Locket Play Store Update Shield",
+     "description": "Raises the APK version code to discourage automatic replacement by the Play Store.",
+     "category": "07 · Widget & Packaging",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Pocket Shutter Protection",
+     "description": "Block camera taps when the proximity sensor detects a cover.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Locket Private Photo Draft",
+     "description": "Save one photo draft on this device. Saving again replaces it.",
+     "default": true,
+     "category": "03 · Creative FX & Film Lab",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Private Widget Placeholder",
+     "description": "Replace the next widget update with a private placeholder until disabled and refreshed.",
+     "default": true,
+     "category": "07 · Widget & Packaging",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Profile Contact Mask",
+     "description": "Hide phone and email on the profile screen.",
+     "default": true,
+     "category": "05 · Privacy & Security",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Locket Quick Tile & Shortcut Launcher",
+     "description": "Registers a Quick Settings tile and dynamic launcher shortcut for 1-tap Locket Aurora Hub access.",
+     "default": true,
+     "category": "07 · Widget & Packaging",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Refresh Rate and Keep Awake",
+     "description": "Request the selected refresh rate, keep the screen on and mute touch feedback.",
+     "default": true,
+     "category": "06 · Appearance & Speed",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Screen Fill Light",
+     "description": "Draw a warm light around the edges of the screen.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Screen and Notification Privacy",
+     "description": "Restrict screenshots and mark public notifications as private.",
+     "default": true,
+     "category": "05 · Privacy & Security",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Shorter Shutter Delay",
+     "description": "Skip the optional wait before capture. Focus can be less stable.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Silent Video Copy",
+     "description": "Save an MP4 copy of a selected video without its audio track.",
+     "default": true,
+     "category": "03 · Creative FX & Film Lab",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Stealth Moment & Chat Ghost",
+     "description": "Suppresses moment view and typing beacons and supports private Only-Me journal posting.",
+     "default": true,
+     "category": "05 · Privacy & Security",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Studio Share Sheet",
+     "description": "Save a JPEG copy and open the Android share sheet.",
+     "default": true,
+     "category": "03 · Creative FX & Film Lab",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Text Size",
+     "description": "Apply the text scale selected in advanced settings.",
+     "default": true,
+     "category": "06 · Appearance & Speed",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Two-Photo Collage",
+     "description": "Place a second photo beside the first in the studio.",
+     "default": true,
+     "category": "03 · Creative FX & Film Lab",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Ultra-Wide Lens",
+     "description": "Request the separate ultra-wide lens on supported devices.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Video Upload Size",
+     "description": "Show the local video size in bytes before a new upload.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Locket Viewfinder Rotation",
+     "description": "Allow the viewfinder to follow screen rotation.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Volume Key Countdown",
+     "description": "Uses either volume key in Locket to display a 3-second countdown without taking a photo.",
+     "default": true,
+     "category": "02 · Camera & Capture Studio",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    },
+    {
+     "name": "Locket Widget Image Styling",
+     "description": "Round widget photo corners or dim photos at night on their next update.",
+     "default": true,
+     "category": "07 · Widget & Packaging",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Locket Widget Refresh & Battery Guard",
+     "description": "Limit repeated updates separately for each home widget while battery saver is active.",
+     "default": true,
+     "category": "07 · Widget & Packaging",
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.6.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 30,
+   "updated": "2026-12-26",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Account data export",
+     "description": "Enables Locket's built-in account data export in Privacy settings. Applies after restart.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Account switcher",
+     "description": "Adds an Accounts screen to Locket Extra to add, switch and remove Locket accounts on one phone. Each account keeps its own login and local data. Switching restarts Locket.",
+     "default": true,
+     "category": "System",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "All History share destinations",
+     "description": "Offers every share destination (WhatsApp, Telegram, Messenger, Line, KakaoTalk, Zalo, Instagram and more) when sharing from History. Applies after restart.",
+     "default": true,
+     "category": "History",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Allow multi-window mode",
+     "description": "Enables split-screen and pop-up/freeform windows for Locket by marking the app resizeable in AndroidManifest.xml, removing MainActivity's aspect-ratio caps, and handling resize and density configuration changes without restarting the activity. Keeps MainActivity in portrait by default while allowing split-screen/pop-up resizing (switch Orientation to follow system Auto-Rotate if you want landscape). Camera layouts may look cramped in very small windows. Applied at APK build time (not runtime-toggleable).",
+     "category": "System",
+     "options": [
+      {
+       "key": "orientationMode",
+       "title": "Orientation",
+       "description": "Android screenOrientation value applied to MainActivity.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "portrait",
+       "values": {
+        "Keep portrait (Recommended)": "portrait",
+        "Sensor portrait (allows upside-down)": "sensorPortrait",
+        "Follow system Auto-Rotate (landscape)": "unspecified"
+       }
+      }
+     ],
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Always-on flash (hold icon)",
+     "description": "Hold the viewfinder flash icon to latch continuous rear CameraX LED torch or front-camera 100% screen brightness boost, with 1-tap off and automatic safety cleanup on review, camera flip, leaving camera, or backgrounding.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "App biometric lock",
+     "description": "Locks Locket behind fingerprint, face, or device PIN after a timeout in the background. Off by default; enable it in Locket Extra.",
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Auto-save sent moments",
+     "description": "Copies every photo moment you send into DCIM/Locket. Controlled by a Locket Extra switch (off by default).",
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Battery caption",
+     "description": "Adds a battery level caption card, and {battery} for custom captions.",
+     "default": true,
+     "category": "Captions",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Bypass Play Integrity",
+     "description": "Skips the doomed Play Integrity exchange on modified builds by answering App Check token requests with the placeholder token, and resolves friendship status through fetchUserV2 when no App Check token is available. Server-enforced endpoints such as sending friend requests still require a valid verdict.",
+     "default": true,
+     "category": "Network",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Bypass Play Integrity for username search",
+     "description": "When App Check is unavailable, resolves username search through Locket's public profile page and fetchUserV2 instead of the gated search callable. Search results still appear on modified builds; adding the friend still uses the normal App Check protected endpoint.",
+     "default": true,
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Bypass SSL pinning",
+     "description": "Trusts user certificates and disables OkHttp certificate pinning for TLS inspection.",
+     "category": "Network",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Bypass reCAPTCHA gates",
+     "description": "Skips client-side reCAPTCHA for signup, friend requests, group membership, username actions and account export. Server-side verification may still apply. Applies after restart.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Camera Styles",
+     "description": "Adds film, digital, instant and specialty camera effects (including a live Fisheye preview warp), picked from the small button in the preview's bottom-left corner or Locket Extra. Preview framing on front/rear cameras still needs on-device verification.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Camera brightness boost",
+     "description": "Raises screen brightness to full while Locket is open (selfie fill-light / QR helper). A Locket Extra switch controls it.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Camera grid overlay",
+     "description": "Draws a rule-of-thirds composition grid over the camera viewfinder. A Locket Extra switch controls it.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Camera level line",
+     "description": "Shows a thin horizon line that turns yellow when the phone is level. It is never in the photo.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Camera orientation rotation",
+     "description": "Rotates camera controls and captured photo orientation when holding the phone sideways while keeping the screen in portrait. Applies after restart.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Camera timer",
+     "description": "Arms a 3s, 5s, or 10s self-timer from the viewfinder drawer or Locket Extra. Tapping the main shutter starts a cancellable countdown before capturing. Controlled by a Locket Extra switch (off by default).",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Camera zoom picker",
+     "description": "Shows Locket's native Compose camera zoom button on every device. Tapping it cycles through 0.5x, 1x, 2x, 3x and 5x (limited to the zoom range your camera reports), wrapping back to the first ratio after the highest; pinch-to-zoom still works continuously.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Cap camera photo resolution",
+     "description": "Caps Locket's default camera photo output at 1440x1920 instead of the sensor's full resolution. An explicit camera-config resolution still wins.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Chat long-press preview",
+     "description": "Hold on a conversation in the Chat list to preview messages in a popup without opening the chat or marking it as seen.",
+     "default": true,
+     "category": "Chat",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Clamp camera zoom to hardware range",
+     "description": "Clamps every camera zoom request to the active lens's reported minimum and maximum so an out-of-range level cannot freeze the preview.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Install Locket alongside the original with separate app data. Use a unique package name for each clone. Some sign-in methods and app links may not work.",
+     "category": "Expert",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Use a unique Android package name. Keep it unchanged to update an existing clone.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.locket.Locket.morphe",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown in the launcher for every Locket icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Locket Clone",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Compact camera layout for cover screens",
+     "description": "Adapts the camera screen to short cover-screen viewports: the preview moves to the left and the capture buttons stack in a side rail so they stay on-screen. Tall screens are unchanged.",
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Config editor",
+     "description": "Lets you toggle and edit any hidden feature-config (Remote Config) value inside Locket Extra → Debug. Your overrides are applied on top of all other toggles and take effect after restart; with none set, stock values are used.",
+     "default": true,
+     "category": "Debug",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Crop & rotate photos",
+     "description": "Adds a Crop button to the photo review screen with rotate and straighten.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Custom captions studio",
+     "description": "Adds a Custom Captions Studio in Locket Extra to design up to 16 custom emoji and 2/3-stop gradient caption cards merged into the caption picker.",
+     "default": true,
+     "category": "Captions",
+     "options": [
+      {
+       "key": "customCaptions",
+       "title": "Initial custom caption cards",
+       "description": "Optional semicolon-separated emoji|text|#from|#to[|#mid[|#text]] cards preloaded into the studio.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Custom font",
+     "description": "Replaces Locket's text with a system font or imported .ttf/.otf font file chosen in Locket Extra. Keeps Proxima Soft until you pick a font; applies after restart.",
+     "category": "Appearance",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Custom friend nicknames",
+     "description": "Lets you set custom display nicknames for friends in Locket Extra.",
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Custom home screen widget",
+     "description": "Hides captions, sender avatar, badges/streak, or decorative frames on the home-screen widget, and optionally adds a frosted privacy blur. Configure in Locket Extra.",
+     "category": "Widget",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Custom quick reactions",
+     "description": "Replaces the quick-reaction row with your own emojis, chosen in Locket Extra. Applies after restart.",
+     "category": "Chat",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Data saver",
+     "description": "Lowers outgoing upload thumbnail size and quality to save mobile data (overrides HQ Thumbnails while on). Applies after restart. Toggleable in Locket Extra.",
+     "category": "Network",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Default quick reaction",
+     "description": "Chooses which emoji appears first in the quick-reaction row. Applies after restart.",
+     "category": "Chat",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Default to back camera",
+     "description": "Starts the camera with the rear lens when Locket opens. A Locket Extra switch can start with the front camera instead.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Disable History ads",
+     "description": "Forces Locket's History feed ads off. A Locket Extra switch can allow them again.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Disable Play Store auto-updates",
+     "description": "Sets manifest android:versionCode to Int.MAX_VALUE so Google Play never overwrites patched Locket, while returning the genuine versionCode inside the app. Applied at APK build time (not runtime-toggleable).",
+     "category": "System",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Disable all telemetry",
+     "description": "Disables Amplitude, AppsFlyer and Sentry telemetry. The Locket Extra switch can turn Amplitude and AppsFlyer back on; Sentry auto-start stays off while this patch is applied.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Disable daily reminders",
+     "description": "Stops Locket's scheduled daily reminder notifications. Applies after restart.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Disable haptic feedback",
+     "description": "Turns off vibration feedback on taps and gestures in Locket. A Locket Extra switch controls it.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Disable store review prompts",
+     "description": "Stops Locket asking you to review it on the Play Store. Applies after restart.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Double-tap widget to like",
+     "description": "Double-tap the photo on the home-screen widget to send a yellow heart without opening Locket. A single tap opens Locket about 0.3 seconds later. A Locket Extra switch controls it.",
+     "default": true,
+     "category": "Widget",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Dual camera",
+     "description": "Adds a viewfinder tool that takes one photo with the back and front cameras, with a small picture you can move or swap. Photos only.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Enable unsend message",
+     "description": "Shows Undo Send for your own chat messages within Locket's 24-hour window. A Locket Extra switch can turn it off. Experimental: the server must accept the unsend.",
+     "default": true,
+     "category": "Chat",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Extended zoom tap stops",
+     "description": "Cycles the viewfinder zoom button live through extended zoom tap stops (default 0.5, 1, 2, 3), configurable in Locket Extra.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Extra caption presets",
+     "description": "Adds decorative caption cards with emoji, gradient colours and text colours (Fit check, Coffee run, Weekend, Good vibes and more) to the caption picker.",
+     "default": true,
+     "category": "Captions",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Faster camera shutter",
+     "description": "Adds a Locket Extra switch between fast preview-frame capture and a full photo. The switch overrides Remote Config camera flags; fast capture may miss focus/exposure and loses HDR or low-light quality.",
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Faster photo fallback",
+     "description": "Uses speed-first capture and a Locket Extra JPEG-quality setting when Locket's camera config omits the photo tuning, so its validation fallback does not run the slower balanced pipeline.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Fit photos uncropped",
+     "description": "Optional toggle that keeps full portrait/landscape gallery photos inside a 1:1 blurred backdrop instead of the forced square centre-crop when sending a Moment.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Fix history swipe stall",
+     "description": "Fixes rapid upward swipes in History stalling or stopping by disabling overscroll stretch on the outer Camera/History pager, tightening settle springs (815.67f on the outer pager, 1500f critically damped on the History pager), raising the nested-scroll pre-fling deadzone, and letting mid-settle catches pass through without freezing momentum.",
+     "default": true,
+     "category": "History",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Fix reactions in History",
+     "description": "Adds the from_memory flag to reactions sent from History so they register for the recipient.",
+     "default": true,
+     "category": "Fixes",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Flashlight toggle",
+     "description": "Keeps the LED torch on while the camera is open. Controlled by a Locket Extra switch (off by default).",
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Force-silent shutter",
+     "description": "Silences the camera shutter sound, including regions where Android forces the click (for example Japan and Korea).",
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Fresher friend & profile cache",
+     "description": "Refreshes friends and profiles in 1 hour instead of 1-7 days. Applies after restart.",
+     "default": true,
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Friend last locket timestamp",
+     "description": "Tracks and displays the date and relative time ago of your friends' latest Lockets.",
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Friend list username, UID & user info",
+     "description": "Shows each friend's username and UID on a second line in the friend list. Tap a friend to copy it, or long-press for full user info.",
+     "default": true,
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Friends-of-friends suggestions",
+     "description": "Shows people your friends know in the friends list so you can add new friends. Applies after restart.",
+     "default": true,
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Full-res avatar viewer & save",
+     "description": "Long-press any profile avatar to preview it in full resolution, save it to Pictures/Locket, or copy its URL. Toggleable in Locket Extra.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Ghost mode for Lockets",
+     "description": "Stops Locket from reporting that you viewed a friend's Locket, with a live manual Mark-as-Viewed eye button in the History pill. Off by default; enable it in Locket Extra. Takes effect immediately.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Ghost mode for chat",
+     "description": "Stops Locket from telling the other person that you read their chat messages, with a live manual Mark-as-Read eye button in the Chat header. Off by default; enable it in Locket Extra. Takes effect immediately.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Gold colour",
+     "description": "Changes the Gold theme accent to another colour from Locket's own palette. Choose the colour in Locket Extra. Applies after restart.",
+     "category": "Appearance",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Groups heartbeat (data saver)",
+     "description": "Sets the Groups websocket heartbeat to 5 minutes instead of 30 seconds, saving data and battery. Applies after restart.",
+     "default": true,
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Hide Gold subscribe button",
+     "description": "Hides the Subscribe-to-Gold button in menus. Applies after restart.",
+     "default": true,
+     "category": "Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Hide Locket in recents",
+     "description": "Adds a Privacy switch to hide Locket from the recents/overview screen.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Hide UI clutter & prompts",
+     "description": "Hides Gold upsell prompts and History friend-suggestion cards.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Hide birthday prompt",
+     "description": "Stops the automatic \"When is your birthday?\" bottom sheet on app launch while keeping manual birthday editing in Profile.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Hide email & phone in settings",
+     "description": "Masks your display name, email address, and phone number on the stock settings screen with placeholder bullets. Controlled by a Locket Extra switch (off by default).",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Hide rewarded referral popups",
+     "description": "Stops rewarded-referral popups from appearing. Applies after restart.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Hide tips & discovery popups",
+     "description": "Hides caption tips, the username tip, QR discovery tooltips and feature-discovery popups. Applies after restart.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "High refresh rate (120Hz)",
+     "description": "Uses the highest display refresh rate while Locket is open. A Locket Extra switch controls it.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "High-quality JPEG thumbnails",
+     "description": "Uploads 1440px JPEG thumbnails at 92% quality instead of WebP. Applies after restart.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "History search, filters & bookmarks",
+     "description": "Adds live History & Grid search/filters (caption, overlay, friend, media type, date range), an offline Bookmarks Vault, and floating Viewfinder & History quick-action pills.",
+     "default": true,
+     "category": "History",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Keep deleted Lockets",
+     "description": "Keeps Moments that are already cached in History after they are deleted. Deleted media that was not cached may not load.",
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Keep holiday captions",
+     "description": "Keeps holiday and other dated Remote Config captions available outside their date window. Applies after restart.",
+     "default": true,
+     "category": "Captions",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Keep screen awake",
+     "description": "Keeps the screen on while Locket is open. A Locket Extra switch can turn it off.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Keep unsent messages",
+     "description": "Keeps the cached text of a chat message after the sender unsends it. The sender still sees the message removed.",
+     "category": "Chat",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Larger History cache & pages",
+     "description": "Fetches 48 moments per History page, caches 12 months of journal and batches friend lookups. Applies after restart.",
+     "default": true,
+     "category": "History",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Longer video recording",
+     "description": "Allows the configured video lengths (30 seconds standard, 60 seconds with Gold) on Locket 2.6.2 instead of capping recordings at 10 seconds.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Low-data mode",
+     "description": "On mobile data and hotspots, video Lockets show their still picture and load only when you tap Play. Photos are unaffected because Locket serves them in one size. Turn it on in Locket Extra.",
+     "default": true,
+     "category": "Network",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Microphone toggle",
+     "description": "Adds a microphone mute toggle inside the viewfinder drawer to record the next video with or without sound.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Mirror front camera",
+     "description": "Mirrors the front camera preview and photo. Turn off to keep the unmirrored camera. Applies after restart.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Moment drafts",
+     "description": "Saves captured photo and video moments locally so you can reload them into the post-capture composer later. Manage saved drafts in Locket Extra.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Monthly Rewind 24/7",
+     "description": "Shows the yearly Rewind in December and keeps the monthly recap available in every other month. Server availability still applies. Applies after restart.",
+     "default": true,
+     "category": "History",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Music caption",
+     "description": "Brings back the Now Playing caption card on Android. Applies after restart.",
+     "default": true,
+     "category": "Captions",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Notification privacy shield",
+     "description": "Silences push notifications (no sender or message previews) while on; widget updates pause too. Controlled by a Locket Extra switch (off by default).",
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Pin friends & groups",
+     "description": "Long-press a friend, or hold a chat, to pin them. Pinned friends and groups come first in the friend list, send row, History friend picker and chats. A Locket Extra switch controls it.",
+     "default": true,
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Privacy Choices setting",
+     "description": "Shows the Privacy Choices row in Locket settings. Applies after restart.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Private upload (Only me)",
+     "description": "Adds an Only me choice to the send row. The Locket is uploaded to your own History and sent to nobody. It is still stored on Locket's servers. A Locket Extra switch controls it.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Pure black for OLED screens",
+     "description": "Applies pure #000000 black backgrounds to dark surfaces and system bars for OLED displays. Toggleable in Locket Extra.",
+     "category": "Appearance",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "QR code scanner",
+     "description": "Enables Locket's built-in QR scanner and profile QR share sheet. Scan a Locket invite QR from the camera to add that friend. Applies after restart.",
+     "default": true,
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Quick Settings tile",
+     "description": "Registers a Quick Settings 'Locket Snap' tile that opens the camera.",
+     "default": true,
+     "category": "System",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Quick snap",
+     "description": "Instagram-style instant capture: pressing the shutter immediately sends the Locket without stopping on the review screen. Toggleable in Locket Extra.",
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Raise friend limit",
+     "description": "Raises the client-side friend cap from 20 to 1000. The server limit may still apply. Applies after restart.",
+     "default": true,
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Record video",
+     "description": "Shows Locket's video camera mode and records clips with audio without Locket Gold, up to the maximum recording time chosen in Locket Extra (1-60 seconds, default 60). A Locket Extra switch can turn it off and a slider sets the video bitrate.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Remote Config explorer",
+     "description": "Shows the captured native feature-configuration (Remote Config) snapshot inside Locket Extra, including Extra overrides.",
+     "default": true,
+     "category": "Debug",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Remove share watermarks",
+     "description": "Strips Locket overlays when sharing images. A Locket Extra switch can turn it off.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Screenshot privacy",
+     "description": "Lets you screenshot and screen-record Locket. Clears FLAG_SECURE and disables Sentry screenshot capture. Live switch.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Show Locket Gold badge",
+     "description": "Shows your Gold badge in the account menu and profile on this device without a subscription. Toggle from Locket Extra or the in-app Gold badge switch.",
+     "default": true,
+     "category": "Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Show email login",
+     "description": "Keeps the email sign-in and sign-up options visible even when Locket's Remote Config selects a phone-only login screen. Applies after restart.",
+     "default": true,
+     "category": "Fixes",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Show usernames in friend lists",
+     "description": "Shows a person's username under their name in search results and friend suggestions, so the right account is easier to pick.",
+     "default": true,
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Skip redundant video crop",
+     "description": "Copies a video that already matches the crop size instead of re-encoding it, caps the remaining Media3 transcode so uploads stay under Locket's 6 MiB Storage limit, and removes the video length limit when sending. Video size can be changed in Locket Extra; the maximum recording time only caps camera clips. An optional toggle fits videos uncropped inside the square instead of centre-cropping.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Spoof Firebase signing certificate",
+     "description": "Uses the original signing-certificate SHA-1 for Firebase requests after repackaging.",
+     "default": true,
+     "category": "Network",
+     "options": [
+      {
+       "key": "originalCertSha1",
+       "title": "Original Firebase SHA-1",
+       "description": "SHA-1 of Locket's original signing certificate, sent as X-Android-Cert.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "187A27D3D7364A044307F56E66230F973DCCD5B7",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Spoof location (weather)",
+     "description": "Reports custom coordinates to the weather/location overlays, so weather and place names show for the spoofed location. Set coordinates in Locket Extra.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Spoof streak",
+     "description": "Shows a custom streak day count instead of the real one on the widget, profile/journal and streak ring, including offline. Set the count in Locket Extra. Display only; the server streak is unchanged.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Spoof time",
+     "description": "Freezes the app-level clock (time overlay, weather timestamps, caches) at a custom date/time set in Locket Extra. Display/data only; the device clock and server time are unchanged.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Streak & nudge silencer",
+     "description": "Silences daily streak reminder nudges. Off by default in Locket Extra.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Strip upload metadata",
+     "description": "Adds a live switch to strip JPEG metadata and MP4/MOV GPS tags before local file uploads.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Thumbnail and cache cleaner",
+     "description": "Adds a one-tap thumbnail and media cache cleaner with live size reporting to Locket Extra.",
+     "category": "Debug",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Ultrawide camera",
+     "description": "Enables the standalone ultrawide lens mode where the device offers one. Applies after restart.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Unlimited captions",
+     "description": "Raises the Moment caption character limit from 200 to 1000 and the multi-line limit from 4 to 100 lines.",
+     "default": true,
+     "category": "Captions",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Unlock Catch Up deck",
+     "description": "Shows the Catch Up swipe deck for moments you missed. Applies after restart.",
+     "default": true,
+     "category": "History",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Unlock Groups, Rollcall & Birthday",
+     "description": "Enables Groups chat and creation, Rollcall and Birthday frames that are otherwise gated off.",
+     "default": true,
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Unlock Locket Gold",
+     "description": "Treats the account as a Locket Gold subscriber and removes the paywall.",
+     "default": true,
+     "category": "Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Unlock all caption overlays",
+     "description": "Enables every caption overlay kind (polls, weather, location, review, streak, star sign and more). Applies after restart.",
+     "default": true,
+     "category": "Captions",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Unlock all gated features",
+     "description": "Unlocks every RemoteConfig-gated feature that is switched off, including gates added by future Locket updates. Ads, telemetry, debug and kill-switch keys are left alone, and specific Locket Extra toggles still win. Controlled by a Locket Extra switch (off by default, like stock).",
+     "default": true,
+     "category": "Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Unmute video playback",
+     "description": "Plays Locket videos with sound instead of muting them.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Unsend any message",
+     "description": "Shows Undo Send for your own chat messages even after Locket's 24-hour window. This is a build-time change, so pausing Locket Extra does not restore the 24-hour limit. Experimental: the server may still refuse older messages.",
+     "category": "Chat",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Upload failure notifications",
+     "description": "Notifies you when a moment upload fails. Applies after restart.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Upload motion photos as videos",
+     "description": "Optional toggle that extracts the embedded video from a user-uploaded gallery motion (live) photo and sends it through the video pipeline instead of a still photo. Requires the gallery videos patch. Known issue: still uploads still photo on some devices/versions; conversion is being investigated.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Upload size debug",
+     "description": "Shows the size of the file being uploaded as a toast and in logcat. Useful for checking photo/video compression before sending. Off by default; enable it in Locket Extra.",
+     "category": "Debug",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Upload videos from camera roll",
+     "description": "Lets Locket's gallery button pick videos and sends them through the recorded-video crop, preview and upload pipeline.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Username suggestions",
+     "description": "Shows username suggestions while claiming a username. Applies after restart.",
+     "default": true,
+     "category": "Friends",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "VIP auto-save",
+     "description": "Automatically archives incoming photos and videos from starred VIP friends into configurable custom per-person folders (e.g. Pictures/image/<FriendName>) with persistent deduplication.",
+     "default": true,
+     "category": "History",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Viewfinder tool drawer",
+     "description": "Adds a collapsible bottom-right camera viewfinder tool drawer (Grid, Timer, Mic, Drafts) rendered natively in Jetpack Compose.",
+     "default": true,
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Volume key zoom",
+     "description": "Volume up/down step through zoom stops while the camera is open. Controlled by a Locket Extra switch (off by default).",
+     "category": "Camera",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Widget friends",
+     "description": "Lets you choose which friends can appear on the home-screen widget. A Locket from anyone else leaves the current photo in place. Choose friends in Locket Extra.",
+     "default": true,
+     "category": "Widget",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Widget refresh interval",
+     "description": "Changes how often the home-screen widget polls for new Lockets. Choose the interval in Locket Extra. Applies after restart.",
+     "category": "Widget",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Year of the Horse icon",
+     "description": "Enables the seasonal Year of the Horse app icon. Applies after restart.",
+     "default": true,
+     "category": "Gold",
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Double-tap a Locket to like",
+     "description": "Double-tap a friend's Locket in History to send a yellow heart.",
+     "default": true,
+     "category": "History",
+     "preRelease": true,
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Front flash color",
+     "description": "Lets you choose the color of the screen light used as flash by the front camera. Off by default, which keeps Locket's white.",
+     "default": true,
+     "category": "Camera",
+     "preRelease": true,
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Streak keeper",
+     "description": "Optional toggle that sends one blank photo to yourself only on a day without a Locket, to keep your streak. Nobody else receives it, but it is in your own History and on Locket's servers. Off by default.",
+     "default": true,
+     "category": "Camera",
+     "preRelease": true,
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    },
+    {
+     "name": "Upload motion photos as still photos",
+     "description": "Optional toggle that always sends the still picture of a gallery motion (live) photo, never its video. It turns off \"Upload motion photos as videos\".",
+     "default": true,
+     "category": "Camera",
+     "preRelease": true,
+     "versions": [
+      "com.locket.Locket@2.6.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "anhtuan1402/aqua-patches",
+   "url": "https://github.com/anhtuan1402/aqua-patches",
+   "stars": 7,
+   "updated": "2026-12-26",
+   "author": "anhtuan1402",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/anhtuan1402/aqua-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=anhtuan1402/aqua-patches",
+   "patches": [
+    {
+     "name": "60s video recording",
+     "description": "Unlocks video recording up to 60 seconds and safely guards RECORD_AUDIO permission.",
+     "default": true,
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.5.2"
+     ]
+    },
+    {
+     "name": "Film filters & live preview",
+     "description": "Adds iOS-style Film & Lens filters with GLES2 live viewfinder preview, silent shutter, and high-quality capture grading.",
+     "default": true,
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.5.2"
+     ]
+    },
+    {
+     "name": "Ghost mode (Lockets & Chat)",
+     "description": "Prevents sending viewed/read receipts for Lockets and group chats (configurable in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.5.2"
+     ]
+    },
+    {
+     "name": "Hide Locket ads & telemetry",
+     "description": "Removes History ads and upsell clutter, and blocks Sentry screenshot/telemetry capture.",
+     "default": true,
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.5.2"
+     ]
+    },
+    {
+     "name": "Keep deleted Lockets",
+     "description": "Prevents Locket from purging deleted moments from your local History cache.",
+     "default": true,
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.5.2"
+     ]
+    },
+    {
+     "name": "Live WebP frames & Photobooth",
+     "description": "Adds 363 on-demand cached WebP frames (40 curated + 323 Elingo across 9 themes), 5 animated themes, offline beauty/makeup, and exact-cell Photobooth mode.",
+     "default": true,
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.5.2"
+     ]
+    },
+    {
+     "name": "No-crop photo fit",
+     "description": "Allows uploading full uncropped photos with a blurred background fit instead of forcing a square crop.",
+     "default": true,
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.5.2"
+     ]
+    },
+    {
+     "name": "Remove share watermarks",
+     "description": "Removes the Locket watermark from shared photos and videos (configurable in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.5.2"
+     ]
+    },
+    {
+     "name": "Scrub EXIF metadata",
+     "description": "Strips GPS location and device EXIF metadata from photos before uploading.",
+     "default": true,
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.5.2"
+     ]
+    },
+    {
+     "name": "Unlock Locket Gold & Pro Features",
+     "description": "Unlocks Locket Gold, Gold badge, 60s video config, all overlays, catch-up, all share destinations, and Year of the Horse icon (configurable in Aqua Settings).",
+     "default": true,
+     "versions": [
+      "com.locket.Locket@2.6.2",
+      "com.locket.Locket@2.5.2"
+     ]
+    },
+    {
+     "name": "Ad-Free & Privacy Suite",
+     "description": "Removes History ads and upsell clutter, blocks telemetry/Sentry screenshots, enables Ghost mode (Lockets & Chat), EXIF scrubbing, watermark removal, screenshot privacy, and keeping deleted Lockets (configurable in Aqua Settings).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.locket.Locket@2.5.2"
+     ]
+    },
+    {
+     "name": "Camera Pro, Film Filters & Photobooth",
+     "description": "Unlocks 60s video recording, high-quality captures, silent shutter, no-crop photo fit, GLES2 live Film & Lens filters, and iOS-style viewfinder Photobooth.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.locket.Locket@2.5.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

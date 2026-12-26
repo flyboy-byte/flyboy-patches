@@ -1,0 +1,42 @@
+{
+ "package": "com.mi.android.globalFileexplorer",
+ "name": "Mi File Manager",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Permission prompt on start",
+     "description": "Shows the \"All files access\" permission dialog when the app starts and opens the app's own settings page.",
+     "default": true,
+     "versions": [
+      "com.mi.android.globalFileexplorer@V1-250221"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes native, interstitial and consent-dialog ads and stops the ad SDKs from starting.",
+     "default": true,
+     "versions": [
+      "com.mi.android.globalFileexplorer@V1-250221"
+     ]
+    },
+    {
+     "name": "Run on non-Xiaomi devices",
+     "description": "Lets the app install and run outside MIUI/HyperOS: forces the Global build flow, uses the standard Android storage permission and removes the dependency on Xiaomi framework classes.",
+     "default": true,
+     "versions": [
+      "com.mi.android.globalFileexplorer@V1-250221"
+     ]
+    }
+   ]
+  }
+ ]
+}

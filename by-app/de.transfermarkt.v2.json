@@ -1,0 +1,136 @@
+{
+ "package": "de.transfermarkt.v2",
+ "name": "Transfermarkt",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "de.transfermarkt.v2@4.4.1"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Disables the rating prompt.",
+     "default": true,
+     "versions": [
+      "de.transfermarkt.v2@4.4.1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics and tracking.",
+     "default": true,
+     "versions": [
+      "de.transfermarkt.v2@4.4.1"
+     ]
+    },
+    {
+     "name": "AMOLED black",
+     "description": "Makes the dark theme pure black on OLED screens.",
+     "preRelease": true,
+     "versions": [
+      "de.transfermarkt.v2@4.4.2"
+     ]
+    },
+    {
+     "name": "Default start tab",
+     "description": "Opens the app on the tab you choose.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "startTab",
+       "title": "Start tab",
+       "description": "The tab the app opens on. If you hide it too, its page still opens but has no button.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "competitions",
+       "values": {
+        "Competitions": "competitions",
+        "Statistics": "statistics",
+        "Rumours and transfers": "rumors-and-transfers"
+       }
+      }
+     ],
+     "versions": [
+      "de.transfermarkt.v2@4.4.2"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Disables the optional update prompt.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "de.transfermarkt.v2@4.4.2"
+     ]
+    },
+    {
+     "name": "Hide main tabs",
+     "description": "Hides the tabs you choose from the bottom bar.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideCompetitions",
+       "title": "Hide Competitions",
+       "description": "Removes the Competitions tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideStatistics",
+       "title": "Hide Statistics",
+       "description": "Removes the Statistics tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideRumors",
+       "title": "Hide Rumours and transfers",
+       "description": "Removes the Rumours and transfers tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCompare",
+       "title": "Hide Compare",
+       "description": "Removes the Compare tab from the bottom bar.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "de.transfermarkt.v2@4.4.2"
+     ]
+    },
+    {
+     "name": "Open Home on My club",
+     "description": "Opens Home on My club instead of News; choose your club in the app first.",
+     "preRelease": true,
+     "versions": [
+      "de.transfermarkt.v2@4.4.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

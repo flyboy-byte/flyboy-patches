@@ -1,0 +1,26 @@
+{
+ "package": "net.relaxio.sleepo",
+ "name": "Sleepa",
+ "bundles": [
+  {
+   "repo": "jackblk/morphe-patches",
+   "url": "https://github.com/jackblk/morphe-patches",
+   "stars": 3,
+   "updated": "2026-08-26",
+   "author": "jackblk",
+   "description": "just my personal morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/jackblk/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jackblk/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Sleepa premium: removes ads and unlocks all premium sounds and features by forcing the app's premium check to always report purchased.",
+     "default": true,
+     "versions": [
+      "net.relaxio.sleepo@4.3.0(135)"
+     ]
+    }
+   ]
+  }
+ ]
+}

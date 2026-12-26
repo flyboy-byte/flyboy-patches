@@ -1,0 +1,36 @@
+{
+ "package": "de.gmx.mobile.android.mail",
+ "name": "GMX Mail",
+ "bundles": [
+  {
+   "repo": "RookieEnough/De-Vanced",
+   "url": "https://github.com/RookieEnough/De-Vanced",
+   "stars": 1408,
+   "updated": "2026-12-26",
+   "author": "RookieEnough",
+   "description": "ReVanced patches, migrated to Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/RookieEnough/De-Vanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RookieEnough/De-Vanced",
+   "patches": [
+    {
+     "name": "Force enable FreePhone",
+     "description": "Enables the FreePhone menu in the navigation drawer even on devices that do not support eSIM.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide Premium upgrade button",
+     "description": "Hides the Premium upgrade button in the navigation drawer.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides sponsored ads.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "package": "com.hamrobazar.android",
+ "name": "Hamrobazar",
+ "bundles": [
+  {
+   "repo": "VoidPanther0/voidpanther-patches",
+   "url": "https://github.com/VoidPanther0/voidpanther-patches",
+   "stars": 3,
+   "updated": "2026-12-25",
+   "author": "VoidPanther0",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/VoidPanther0/voidpanther-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=VoidPanther0/voidpanther-patches",
+   "patches": [
+    {
+     "name": "Bypass Hamrobazar certificate chain checks",
+     "description": "Returns the original certificate chain from the app trust-manager wrapper so strict client-side chain checks do not reject connections. Server-side checks are unaffected.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Disable Hamrobazar AppMeasurement components",
+     "description": "Disables the Google Analytics AppMeasurement receiver and services, so queued events are not uploaded.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Disable Hamrobazar Crashlytics collection",
+     "description": "Disables Crashlytics collection through manifest metadata; crash reporting stops.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Disable Hamrobazar Crashlytics registrar",
+     "description": "Returns an empty component list from the Crashlytics registrar so Crashlytics services are not registered.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Disable Hamrobazar Firebase Analytics collection",
+     "description": "Disables Firebase Analytics collection and automatic screen reporting through manifest metadata.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Disable Hamrobazar Firebase Analytics screen reporting",
+     "description": "Disables Firebase Analytics screen reporting by returning early from setCurrentScreen.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Disable Hamrobazar Firebase Remote Config fetch",
+     "description": "Short-circuits Firebase Remote Config network fetch so remote flags fall back to cached or default values.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Disable Hamrobazar Google Analytics ad ID collection",
+     "description": "Disables Google Analytics advertising ID and SSAID collection through manifest metadata.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Disable Hamrobazar home ad models",
+     "description": "Forces home banner, in-between, and roadblock ad lists to empty and clears the ad-loading flag in the home state model.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Hide Hamrobazar roadblock ad screen",
+     "description": "Skips rendering the roadblock ad screen so ad interstitial UI is not shown.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Remove Hamrobazar advertising ID permissions",
+     "description": "Removes Google advertising ID and ad services permissions from the manifest. Ads and telemetry endpoints are unaffected.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Spoof Hamrobazar emulator device state",
+     "description": "Forces the client-side emulator flag to false so emulator checks do not trigger UI or telemetry gates.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    },
+    {
+     "name": "Spoof Hamrobazar rooted device state",
+     "description": "Forces the client-side rooted-device flag to false so root checks do not trigger UI or telemetry gates.",
+     "versions": [
+      "com.hamrobazar.android@5.0.14"
+     ]
+    }
+   ]
+  }
+ ]
+}

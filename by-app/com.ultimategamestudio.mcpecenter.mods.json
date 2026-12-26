@@ -1,0 +1,62 @@
+{
+ "package": "com.ultimategamestudio.mcpecenter.mods",
+ "name": "Mods AddOns for Minecraft PE",
+ "bundles": [
+  {
+   "repo": "Alastor-Kaneki/Morphe-Patches",
+   "url": "https://github.com/Alastor-Kaneki/Morphe-Patches",
+   "stars": 18,
+   "updated": "2026-10-15",
+   "author": "Alastor-Kaneki",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Alastor-Kaneki/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Alastor-Kaneki/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Custom download folder",
+     "description": "Adds a native Android folder picker, a Download folder app shortcut and automatic saving of downloaded add-ons to the selected folder.",
+     "default": true,
+     "versions": [
+      "com.ultimategamestudio.mcpecenter.mods@2.5.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Preserve premium entitlement",
+     "description": "Keeps an already-observed premium entitlement stable across local preference migrations without granting premium to a fresh install.",
+     "default": true,
+     "versions": [
+      "com.ultimategamestudio.mcpecenter.mods@2.5.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Disables app-open, banner, native, interstitial and rewarded ad loading while keeping the app UI flow intact.",
+     "default": true,
+     "versions": [
+      "com.ultimategamestudio.mcpecenter.mods@2.5.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Rename package",
+     "description": "Changes the Android package ID and updates the app-specific provider/permission references used for Minecraft imports.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Android package ID for the patched app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.ultimategamestudio.mcpecenter.mods.morphe",
+       "values": {
+        "Default": "com.ultimategamestudio.mcpecenter.mods.morphe"
+       }
+      }
+     ],
+     "versions": [
+      "com.ultimategamestudio.mcpecenter.mods@2.5.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

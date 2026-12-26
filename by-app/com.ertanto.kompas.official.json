@@ -1,0 +1,88 @@
+{
+ "package": "com.ertanto.kompas.official",
+ "name": "KOMPAS.com",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.ertanto.kompas.official@9.8.7",
+      "com.ertanto.kompas.official@9.8.9"
+     ]
+    },
+    {
+     "name": "Fix push notifications",
+     "description": "Makes breaking news notifications arrive in the patched app. Without microG RE, turn GmsCore support off.",
+     "default": true,
+     "category": "Fix",
+     "versions": [
+      "com.ertanto.kompas.official@9.8.7",
+      "com.ertanto.kompas.official@9.8.9"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes \"Login dengan Google\" work by signing in through microG RE (GmsCore) instead of Google Play services. Needs microG RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.ertanto.kompas.official@9.8.7",
+      "com.ertanto.kompas.official@9.8.9"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes banner, feed, video and full-screen ads.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.ertanto.kompas.official@9.8.7",
+      "com.ertanto.kompas.official@9.8.9"
+     ]
+    },
+    {
+     "name": "Hide rating prompt",
+     "description": "Removes the \"Beri rating aplikasi Kompas.com\" sheet that asks to rate the app.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.ertanto.kompas.official@9.8.7",
+      "com.ertanto.kompas.official@9.8.9"
+     ]
+    },
+    {
+     "name": "Stop autoplay",
+     "description": "Stops the videos in the \"Video Pilihan\" block under an article from playing on their own. They play when tapped.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.ertanto.kompas.official@9.8.7",
+      "com.ertanto.kompas.official@9.8.9"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.ertanto.kompas.official@9.8.7",
+      "com.ertanto.kompas.official@9.8.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

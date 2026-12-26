@@ -1,0 +1,74 @@
+{
+ "package": "pl.edu.vulcan.hebe.ce",
+ "name": "eduVULCAN",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 30,
+   "updated": "2026-12-21",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps, just like adblocker - but for Android ⚠️ ONLY patches - no proprietary code, extracted or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Block eduVULCAN telemetry",
+     "description": "Blocks Firebase Analytics, Crashlytics, Performance and Sessions, plus the built-in Mnemos usage tracker. Push notifications and Firebase Remote Config keep working.",
+     "default": true,
+     "versions": [
+      "pl.edu.vulcan.hebe.ce@26.08.00 (G)",
+      "pl.edu.vulcan.hebe.ce@26.09.00 (G)",
+      "pl.edu.vulcan.hebe.ce@26.09.01 (G)"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Reports an active Premium capability on every student account and removes the premium lock overlays. Billing and the store stay available.",
+     "default": true,
+     "versions": [
+      "pl.edu.vulcan.hebe.ce@26.08.00 (G)",
+      "pl.edu.vulcan.hebe.ce@26.09.00 (G)",
+      "pl.edu.vulcan.hebe.ce@26.09.01 (G)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WunderWungiel/morphe-patches",
+   "url": "https://github.com/WunderWungiel/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-25",
+   "author": "WunderWungiel",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WunderWungiel/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WunderWungiel/morphe-patches",
+   "patches": [
+    {
+     "name": "Add pull-to-refresh",
+     "description": "Pull down to refresh Messages, Attendance (week), school announcements, Grades, Homework, Exams, praises/remarks, Calendar and lesson plan.",
+     "default": true,
+     "versions": [
+      "pl.edu.vulcan.hebe.ce@26.09.02 (G)"
+     ]
+    },
+    {
+     "name": "Load messages from the web portal",
+     "description": "Loads messages through the web portal so they work without a subscription. Requires saving the portal login in the app.",
+     "default": true,
+     "versions": [
+      "pl.edu.vulcan.hebe.ce@26.09.02 (G)"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium features and removes purchase prompts.",
+     "default": true,
+     "versions": [
+      "pl.edu.vulcan.hebe.ce@26.09.02 (G)"
+     ]
+    }
+   ]
+  }
+ ]
+}

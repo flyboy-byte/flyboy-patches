@@ -1,0 +1,78 @@
+{
+ "package": "com.appgenix.bizcal",
+ "name": "Business Calendar 2",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads and the \"ads or Pro\" dialog.",
+     "default": true,
+     "versions": [
+      "com.appgenix.bizcal@2.56.0"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Disables the rating prompt.",
+     "default": true,
+     "versions": [
+      "com.appgenix.bizcal@2.56.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, crash reporting and sale promo notifications.",
+     "default": true,
+     "versions": [
+      "com.appgenix.bizcal@2.56.0"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Pro features.",
+     "default": true,
+     "versions": [
+      "com.appgenix.bizcal@2.56.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "o0b/morphe-patches",
+   "url": "https://github.com/o0b/morphe-patches",
+   "stars": 5,
+   "updated": "2026-11-09",
+   "author": "o0b",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/o0b/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=o0b/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Disables Firebase completely (init provider, analytics, Crashlytics, Remote Config wiring, install UUID), turns off the sale promo push notifications, and prevents Fyber's crash handler from installing at process start.",
+     "default": true,
+     "versions": [
+      "com.appgenix.bizcal@2.55.6"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Business Calendar 2 Pro by forcing the complete pro status and the force-pro override to return true, routing every feature gate to the full package (7) without touching billing.",
+     "default": true,
+     "versions": [
+      "com.appgenix.bizcal@2.55.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

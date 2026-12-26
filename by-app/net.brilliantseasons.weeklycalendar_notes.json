@@ -1,0 +1,34 @@
+{
+ "package": "net.brilliantseasons.weeklycalendar_notes",
+ "name": "Weekly Calendar",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics, Firebase Sessions and Play Billing diagnostics from sending usage data.",
+     "default": true,
+     "versions": [
+      "net.brilliantseasons.weeklycalendar_notes@1.31"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks all color categories, statuses and progress levels, event times, longer recurrences, search, sorting, app themes, 24-hour format, and note export and import. Removes the rating dialog and the Rate menu item.",
+     "default": true,
+     "versions": [
+      "net.brilliantseasons.weeklycalendar_notes@1.31"
+     ]
+    }
+   ]
+  }
+ ]
+}

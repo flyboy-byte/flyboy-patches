@@ -1,0 +1,56 @@
+{
+ "package": "de.mobilesoftwareag.clevertanken",
+ "name": "clever-tanken",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics, Facebook and Netcheck from collecting usage and network data. Skips the consent screen without accepting anything, and hides the Netcheck request and switch.",
+     "default": true,
+     "versions": [
+      "de.mobilesoftwareag.clevertanken@8.5.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Shows the map and its price markers through MicroG. Requires MicroG 7, or MicroG 8 if selected in the options. It must match the device's architecture. The position dot also needs MicroG to have precise location access all the time. Price alerts keep using Google Play Services.",
+     "default": true,
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "7",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "de.mobilesoftwareag.clevertanken@8.5.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ads from the station lists and news, sponsored pins from the map, the ad-free offer, recommended apps and rating requests.",
+     "default": true,
+     "versions": [
+      "de.mobilesoftwareag.clevertanken@8.5.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

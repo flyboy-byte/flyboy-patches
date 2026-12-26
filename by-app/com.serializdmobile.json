@@ -1,0 +1,45 @@
+{
+ "package": "com.serializdmobile",
+ "name": "Serializd",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics and the Playwire advertising SDK from collecting usage data and the advertising ID.",
+     "default": true,
+     "versions": [
+      "com.serializdmobile@1.1002",
+      "com.serializdmobile@1.1003"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ad placements and the advertising consent prompt.",
+     "default": true,
+     "versions": [
+      "com.serializdmobile@1.1002",
+      "com.serializdmobile@1.1003"
+     ]
+    },
+    {
+     "name": "Sharpen launcher icon",
+     "description": "Sharpens the default launcher icon. Alternate icons are unchanged.",
+     "default": true,
+     "versions": [
+      "com.serializdmobile@1.1002",
+      "com.serializdmobile@1.1003"
+     ]
+    }
+   ]
+  }
+ ]
+}

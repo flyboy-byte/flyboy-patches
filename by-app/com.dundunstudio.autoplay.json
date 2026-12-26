@@ -1,0 +1,88 @@
+{
+ "package": "com.dundunstudio.autoplay",
+ "name": "DoDo Music",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.dundunstudio.autoplay@2.0.14",
+      "com.dundunstudio.autoplay@2.0.17",
+      "com.dundunstudio.autoplay@2.0.18",
+      "com.dundunstudio.autoplay@2.0.20",
+      "com.dundunstudio.autoplay@2.0.24",
+      "com.dundunstudio.autoplay@2.0.27"
+     ]
+    },
+    {
+     "name": "Fix song playback",
+     "description": "Lets songs play in the patched app, instead of hanging on \"loading\".",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "com.dundunstudio.autoplay@2.0.14",
+      "com.dundunstudio.autoplay@2.0.17",
+      "com.dundunstudio.autoplay@2.0.18",
+      "com.dundunstudio.autoplay@2.0.20",
+      "com.dundunstudio.autoplay@2.0.24",
+      "com.dundunstudio.autoplay@2.0.27"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes \"Sign in with Google\" work by signing in through microG RE (GmsCore) instead of Google Play services, so your collection and playlists saved to your Google account come back. Needs microG RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.dundunstudio.autoplay@2.0.14",
+      "com.dundunstudio.autoplay@2.0.17",
+      "com.dundunstudio.autoplay@2.0.18",
+      "com.dundunstudio.autoplay@2.0.20",
+      "com.dundunstudio.autoplay@2.0.24",
+      "com.dundunstudio.autoplay@2.0.27"
+     ]
+    },
+    {
+     "name": "Premium unlock",
+     "description": "Unlocks premium and removes ads. Also keeps the license check from closing the app.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "com.dundunstudio.autoplay@2.0.14",
+      "com.dundunstudio.autoplay@2.0.17",
+      "com.dundunstudio.autoplay@2.0.18",
+      "com.dundunstudio.autoplay@2.0.20",
+      "com.dundunstudio.autoplay@2.0.24",
+      "com.dundunstudio.autoplay@2.0.27"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.dundunstudio.autoplay@2.0.14",
+      "com.dundunstudio.autoplay@2.0.17",
+      "com.dundunstudio.autoplay@2.0.18",
+      "com.dundunstudio.autoplay@2.0.20",
+      "com.dundunstudio.autoplay@2.0.24",
+      "com.dundunstudio.autoplay@2.0.27"
+     ]
+    }
+   ]
+  }
+ ]
+}

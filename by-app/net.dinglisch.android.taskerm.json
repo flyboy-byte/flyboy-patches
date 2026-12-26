@@ -1,0 +1,75 @@
+{
+ "package": "net.dinglisch.android.taskerm",
+ "name": "Tasker",
+ "bundles": [
+  {
+   "repo": "lokesh-sparrow/loki-patches",
+   "url": "https://github.com/lokesh-sparrow/loki-patches",
+   "stars": 152,
+   "updated": "2026-12-24",
+   "author": "lokesh-sparrow",
+   "description": "Your apps. Your rules. Open-source Morphe patches for Android: less clutter, more privacy, and one Loki Patches menu in every app.",
+   "changelogUrl": "https://raw.githubusercontent.com/lokesh-sparrow/loki-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=lokesh-sparrow/loki-patches",
+   "patches": [
+    {
+     "name": "Unlock Tasker",
+     "description": "Unlocks all of Tasker's paid features with no trial timer, even offline. Buy Tasker if you rely on it.",
+     "default": true,
+     "versions": [
+      "net.dinglisch.android.taskerm@6.7.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "official-Arvind/Jigar-Morphe",
+   "url": "https://github.com/official-Arvind/Jigar-Morphe",
+   "stars": 6,
+   "updated": "2026-12-22",
+   "author": "official-Arvind",
+   "description": "🧩 Android patches for LinkedIn, Google Photos, Chess.com, Truecaller, Splitwise, ChatGPT, Gboard, Voidcaller & more. Ad-free, Pro unlocks, AMOLED themes and one unified menu for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/official-Arvind/Jigar-Morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=official-Arvind/Jigar-Morphe",
+   "patches": [
+    {
+     "name": "Unlock Tasker",
+     "description": "Unlocks all of Tasker's paid features with no trial timer, even offline. Buy Tasker if you rely on it.",
+     "default": true,
+     "versions": [
+      "net.dinglisch.android.taskerm@6.7.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kinoosaki/Kinos-Patches",
+   "url": "https://github.com/kinoosaki/Kinos-Patches",
+   "stars": 3,
+   "updated": "2026-11-21",
+   "author": "kinoosaki",
+   "description": "Kino's Patches - a Morphe patch source for Tasker",
+   "changelogUrl": "https://raw.githubusercontent.com/kinoosaki/Kinos-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kinoosaki/Kinos-Patches",
+   "patches": [
+    {
+     "name": "Enable Full Version",
+     "description": "Unlocks the full version.",
+     "default": true,
+     "versions": [
+      "net.dinglisch.android.taskerm@6.7.8",
+      "net.dinglisch.android.taskerm@6.7.9"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Lets you sign in with Google through MicroG RE.",
+     "versions": [
+      "net.dinglisch.android.taskerm@6.7.8",
+      "net.dinglisch.android.taskerm@6.7.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "package": "net.quetta.browser",
+ "name": "Quetta Browser",
+ "bundles": [
+  {
+   "repo": "dh6k/morphe-patches",
+   "url": "https://github.com/dh6k/morphe-patches",
+   "stars": 93,
+   "updated": "2026-12-18",
+   "author": "dh6k",
+   "description": "Open-source Morphe patch source for Android browsers (Brave, Quetta, Titanium): privacy, performance, and user-control patches. ~28k release downloads.",
+   "changelogUrl": "https://raw.githubusercontent.com/dh6k/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dh6k/morphe-patches",
+   "patches": [
+    {
+     "name": "Block Quetta bundled extension installation",
+     "description": "Blocks bundled extension installation/reinstallation on arm64-v8a APKs (the framework does not enforce ABI restrictions). Does not remove copies already present in existing profiles. Takes effect immediately on clean installs.",
+     "default": true,
+     "versions": [
+      "net.quetta.browser@any (experimental)"
+     ]
+    },
+    {
+     "name": "Force highest refresh rate",
+     "description": "Quetta-adapted experimental version-unpinned patch: forces Chromium WindowAndroid to pick the highest-refresh Display mode by writing Float.MAX_VALUE into setPreferredRefreshRate(F) and the structural nearest-mode worker (getRefreshRate + getModeId + Window.setAttributes). Validated statically on Quetta 2.0.5 base APK; may increase battery usage; ambiguous targets fail closed.",
+     "versions": [
+      "net.quetta.browser@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "weird-aftertaste/quetta-privacy-patches",
+   "url": "https://github.com/weird-aftertaste/quetta-privacy-patches",
+   "stars": 4,
+   "updated": "2026-11-01",
+   "author": "weird-aftertaste",
+   "description": "Privacy patches, APK rebuilding tools, and DNS blocklists for Quetta Browser",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=weird-aftertaste/quetta-privacy-patches",
+   "patches": [
+    {
+     "name": "Disable update and push endpoints",
+     "description": "Points the component update and push registration hosts at a non-resolvable domain. Component and ad-block list updates stop, and push notifications do not arrive.",
+     "versions": [
+      "net.quetta.browser@2.2.0"
+     ]
+    },
+    {
+     "name": "Harden network security config",
+     "description": "Disables cleartext traffic in base and domain configurations and drops trust in user-installed CAs.",
+     "versions": [
+      "net.quetta.browser@2.2.0"
+     ]
+    },
+    {
+     "name": "Remove QUERY_ALL_PACKAGES",
+     "description": "Drops android.permission.QUERY_ALL_PACKAGES from the manifest. May degrade installed-app detection.",
+     "versions": [
+      "net.quetta.browser@2.2.0"
+     ]
+    },
+    {
+     "name": "Strip analytics endpoints",
+     "description": "Points usage reporting, crash reporting and telemetry beacon hosts at a non-resolvable domain, so they cannot be uploaded.",
+     "versions": [
+      "net.quetta.browser@2.2.0"
+     ]
+    },
+    {
+     "name": "Strip analytics endpoints from native libraries",
+     "description": "Rewrites analytics and crash reporting hosts in lib*.so, which bytecode patches cannot reach.",
+     "versions": [
+      "net.quetta.browser@2.2.0"
+     ]
+    },
+    {
+     "name": "Strip update and push endpoints from native libraries",
+     "description": "Rewrites update and push hosts in lib*.so, which bytecode patches cannot reach.",
+     "versions": [
+      "net.quetta.browser@2.2.0"
+     ]
+    },
+    {
+     "name": "Strip vendor endpoints from native libraries",
+     "description": "Rewrites Quetta vendor endpoints in lib*.so, which bytecode patches cannot reach.",
+     "versions": [
+      "net.quetta.browser@2.2.0"
+     ]
+    },
+    {
+     "name": "Strip vendor tracking endpoints",
+     "description": "Points the favicon proxy, start page, video sniffing and share link hosts at a non-resolvable domain. Site icons and start page suggestions stop loading.",
+     "versions": [
+      "net.quetta.browser@2.2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

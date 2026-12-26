@@ -1,0 +1,104 @@
+{
+ "package": "com.google.android.apps.books",
+ "name": "Google Play Books",
+ "bundles": [
+  {
+   "repo": "sevenzip2/books-piko",
+   "url": "https://github.com/sevenzip2/books-piko",
+   "stars": 3,
+   "updated": "2026-12-15",
+   "author": "sevenzip2",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=sevenzip2/books-piko",
+   "patches": [
+    {
+     "name": "Attributed copy fallback",
+     "description": "Keeps permitted copies unchanged. When copying is blocked, enables copying with the book title, authors and a Play Books link appended.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.books@2026.11.13.0 (401521)",
+      "com.google.android.apps.books@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom reader font",
+     "description": "Replaces the fonts of the EPUB reader with a TTF/OTF you pick on the device (Settings > Ebook reading > Custom font, or open/share a font file with Play Books). Optionally forces it over publisher fonts while keeping bold, italic and monospace text.",
+     "default": true,
+     "options": [
+      {
+       "key": "fontSettingsLauncherShortcut",
+       "title": "Font settings launcher shortcut",
+       "description": "Also adds a \"Books 글꼴\" launcher icon. The font settings are always available in Play Books under Settings > Ebook reading > Custom font.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "bundledFontPath",
+       "title": "Bundled font file",
+       "description": "Optional path to a TTF/OTF file to embed in the APK. It is used until a font is picked on the device.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.books@2026.11.13.0 (401521)",
+      "com.google.android.apps.books@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore account type (extended)",
+     "description": "Experimental. Also rewrites the remaining Account(name, \"com.google\") constructions of the app (uploads, collections, support pages, background sync) to the GmsCore account type. \"GmsCore support\" alone was verified to sign in and open the library.",
+     "versions": [
+      "com.google.android.apps.books@2026.11.13.0 (401521)",
+      "com.google.android.apps.books@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Lets a re-signed Play Books sign in through GmsCore (ReVanced GmsCore / microG) without root. Only the account, token and account picker paths are redirected; every other Google Play services API keeps talking to the installed Play services.",
+     "default": true,
+     "options": [
+      {
+       "key": "gmsCoreVendorGroupId",
+       "title": "GmsCore vendor group ID",
+       "description": "Prefix of the GmsCore build to use. The GmsCore package is <vendor>.android.gms and its account type is <vendor>.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "app.revanced",
+       "values": {
+        "ReVanced GmsCore": "app.revanced"
+       }
+      },
+      {
+       "key": "spoofedPackageSignature",
+       "title": "Spoofed package signature",
+       "description": "SHA-1 certificate digest GmsCore reports to Google for OAuth.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "38918a453d07199354f8b19af05ec6562ced5788",
+       "values": null
+      },
+      {
+       "key": "microgReCompatibility",
+       "title": "MicroG RE compatibility",
+       "description": "Turn on when using MicroG RE 7.5.0 (including 7.5.0-dev.1 and 7.5.1-dev.1); 7.4.x and 7.6.0-dev.1 or later do not need it. MicroG RE 7.5.0 issues tokens for Play services instead of Play Books when the spoofed signature is Google's shared key, which breaks library sync and shelves. The signature is written in upper case, which MicroG RE does not recognize as Play services but still sends as the same key. Leave off for ReVanced GmsCore. After installing, restart MicroG RE (or the phone): it keeps the old signature until then.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.books@2026.11.13.0 (401521)",
+      "com.google.android.apps.books@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "package": "com.flightradar24free",
+ "name": "Flightradar24",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Business Premium",
+     "description": "Unlocks Business-tier features in Flightradar24: ad-free experience, weather layers, ATC routes, 3D view, flight history playback, and unlimited saved locations.",
+     "default": true,
+     "versions": [
+      "com.flightradar24free@11.16.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "arandomhooman/hoomans-morphe-patches",
+   "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
+   "stars": 295,
+   "updated": "2026-12-25",
+   "author": "arandomhooman",
+   "description": "Patches for morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/arandomhooman/hoomans-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=arandomhooman/hoomans-morphe-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes the ads in Flightradar24. The Gold map layers, flight history, and 3D view are produced on Flightradar24's servers and still need a subscription.",
+     "default": true,
+     "versions": [
+      "com.flightradar24free@11.6.1"
+     ]
+    },
+    {
+     "name": "Unlock aircraft data",
+     "description": "Shows the squawk code and vertical speed in the flight detail panel instead of the \"Unlock feature\" lock. Both values are already in the live feed the app receives, so this only stops hiding them. The Gold map layers, flight history, and 3D view come from Flightradar24's servers and still need a subscription.",
+     "default": true,
+     "versions": [
+      "com.flightradar24free@11.6.1"
+     ]
+    },
+    {
+     "name": "Use your own Maps API key [REQUIRED]",
+     "description": "Required for the map to load. Patching breaks Flightradar24's built-in Google Maps key, so you have to supply your own from a free Google Cloud project. In this patch's option, create a project, enable Maps SDK for Android, turn on billing, make an API key, and paste it in (leaving it unrestricted is easiest). Remove ads and Unlock aircraft data both pull this in, so the map keeps working with either.",
+     "default": true,
+     "options": [
+      {
+       "key": "mapsApiKey",
+       "title": "Google Maps API key",
+       "description": "Your own Google Maps Android API key (free). In the Google Cloud Console: create a project, enable \"Maps SDK for Android\", and turn on billing for the project (Maps needs a billing account, but normal use stays inside the free monthly credit). Then under Credentials create an API key and paste it here. Easiest is to leave the key unrestricted. If you do restrict it, set Application restrictions to Android apps and add package com.flightradar24free with the SHA-1 of the certificate your patched build is signed with (read it from the patched APK). A blank map means the key is empty, restricted to a different cert, or its project is missing \"Maps SDK for Android\" or billing.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.flightradar24free@11.6.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "jagjordi/morphe-patches",
+   "url": "https://github.com/jagjordi/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-02",
+   "author": "jagjordi",
+   "description": "Jordi's Morphe patches: Flightradar24 Business unlock that also works without an account",
+   "changelogUrl": "https://raw.githubusercontent.com/jagjordi/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jagjordi/morphe-patches",
+   "patches": [
+    {
+     "name": "Bookmarks without account",
+     "description": "Stores bookmarks on the device when no Flightradar24 account is signed in, so aircraft, flights, airports and locations can be bookmarked without creating an account. Flight details for bookmarked aircraft and flights come from the public Flightradar24 search endpoint. With an account signed in the server bookmarks are used as before.",
+     "default": true,
+     "versions": [
+      "com.flightradar24free@11.12.0"
+     ]
+    },
+    {
+     "name": "Open data for premium fields",
+     "description": "Fills the aircraft panel fields that the Flightradar24 server withholds from non-subscribers using open data: extended Mode S values (IAS, TAS, Mach, outside air temperature, GPS altitude and wind) from the adsb.lol and adsb.fi public APIs, serial number and aircraft age from the OpenSky Network aircraft database, and the flight information region from VATSpy boundaries. The aircraft and FIR data are downloaded once a month from a GitHub release. Values the server does send are never replaced.",
+     "default": true,
+     "options": [
+      {
+       "key": "openDataBaseUrl",
+       "title": "Open data bundle URL",
+       "description": "Base URL that serves aircraft.db.gz and firs.json.gz. Defaults to the weekly build published as the open-data prerelease of jagjordi/morphe-patches.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "https://github.com/jagjordi/morphe-patches/releases/download/open-data/",
+       "values": null
+      },
+      {
+       "key": "adsbApiUrl",
+       "title": "ADS-B aggregator URL",
+       "description": "Base URL of a readsb style v2 API, queried as <url><hex>. Defaults to api.adsb.lol; opendata.adsb.fi is tried as a fallback.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "https://api.adsb.lol/v2/hex/",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.flightradar24free@11.12.0"
+     ]
+    },
+    {
+     "name": "Open weather radar",
+     "description": "Draws the precipitation radar layers (global, North American and Australian) from RainViewer's public radar tiles when Flightradar24 does not issue weather credentials to the account. Layers that have no open source (satellite cloud, forecast wind, icing, turbulence and lightning) are left as they are.",
+     "default": true,
+     "options": [
+      {
+       "key": "radarIndexUrl",
+       "title": "Radar index URL",
+       "description": "RainViewer weather maps index that lists the current radar frames.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "https://api.rainviewer.com/public/weather-maps.json",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.flightradar24free@11.12.0"
+     ]
+    },
+    {
+     "name": "Unlock Business Premium",
+     "description": "Unlocks Business-tier features in Flightradar24: ad-free experience, weather layers, ATC routes, 3D view, flight history playback, unlimited saved locations and the country of registration. Works with or without a Flightradar24 account. Serial number and aircraft age stay locked because the server never sends them to non-subscribers.",
+     "default": true,
+     "options": [
+      {
+       "key": "mapsApiKey",
+       "title": "Google Maps API key",
+       "description": "Optional. A Google Maps Android API key to inject into the app manifest if the map stays blank after patching. Leave empty to keep the original key.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.flightradar24free@11.12.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

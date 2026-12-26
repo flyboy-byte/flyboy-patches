@@ -1,0 +1,42 @@
+{
+ "package": "com.jndapp.nothing.widgets.pack",
+ "name": "Everything Widgets",
+ "bundles": [
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 40,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Remove tracking & analytics",
+     "description": "Kills Facebook auto-init and OneSignal, and opts Firebase Crashlytics/Performance/Analytics out of collection at boot, in Everything Widgets. Widget functionality is unaffected; OneSignal push notifications stop.",
+     "default": true,
+     "versions": [
+      "com.jndapp.nothing.widgets.pack@2.1.014 (experimental)"
+     ]
+    },
+    {
+     "name": "Spoof Play Store signature",
+     "description": "Forces the Google license (Pairip) verdict branch to LICENSED and neutralizes the license payload's signature verification, so the patched/re-signed Everything Widgets build always passes store validation.",
+     "default": true,
+     "versions": [
+      "com.jndapp.nothing.widgets.pack@2.1.014 (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Bypasses the Google license (Pairip) purchase check of the paid Everything Widgets app: the app runs fully without a Play purchase. Donation SKUs are cosmetic and untouched.",
+     "default": true,
+     "versions": [
+      "com.jndapp.nothing.widgets.pack@2.1.014 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

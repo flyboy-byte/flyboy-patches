@@ -1,0 +1,204 @@
+{
+ "package": "com.instructure.candroid",
+ "name": "Canvas Student",
+ "bundles": [
+  {
+   "repo": "ihatenodejs/aidans-patches",
+   "url": "https://github.com/ihatenodejs/aidans-patches",
+   "stars": 16,
+   "updated": "2026-11-25",
+   "author": "ihatenodejs",
+   "description": "My Morphe patches and APK decompilation suite",
+   "changelogUrl": "https://raw.githubusercontent.com/ihatenodejs/aidans-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ihatenodejs/aidans-patches",
+   "patches": [
+    {
+     "name": "Change App Icon",
+     "description": "Recolors the Canvas launcher icon and optionally replaces its foreground with a custom PNG. The colors also theme the launch splash screen and the signed-out Canvas logo when changed. The image is an adaptive-icon foreground, so launchers mask it to their icon shape; keep artwork inside the central safe area of a 432x432 PNG.",
+     "category": "Customization",
+     "options": [
+      {
+       "key": "foregroundColor",
+       "title": "Foreground Color",
+       "description": "Color of the original launcher foreground vector (#RRGGBB or opaque #AARRGGBB). Also tints the monochrome icon vector and, when changed from the default, the splash logo, animated loader, and signed-out Canvas logo.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#E62429",
+       "values": null
+      },
+      {
+       "key": "backgroundColor",
+       "title": "Background Color",
+       "description": "Adaptive icon background color (#RRGGBB or opaque #AARRGGBB).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#FFFFFF",
+       "values": null
+      },
+      {
+       "key": "splashBackgroundColor",
+       "title": "Splash Background Color",
+       "description": "Splash screen background color used when Theme Splash Screen is enabled (#RRGGBB or opaque #AARRGGBB). Independent of the launcher icon background.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#FFFFFF",
+       "values": null
+      },
+      {
+       "key": "themeSplashScreen",
+       "title": "Theme Splash Screen",
+       "description": "Applies the splash background color to the Android 12+ system splash and the legacy splash window, and the foreground color to the splash logo and animated loader, when each differs from its default.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "themeLandingLogo",
+       "title": "Theme Signed-Out Logo",
+       "description": "Tints the Canvas mark on the signed-out landing page with the foreground color when it differs from the default.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "customForeground",
+       "title": "Custom Foreground Image",
+       "description": "Optional square PNG used as the adaptive icon foreground. The launcher masks the image to its icon shape, so keep artwork inside the central safe area.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instructure.candroid@8.12.0"
+     ]
+    },
+    {
+     "name": "Change App Name",
+     "description": "Replaces the launcher label shown under the app icon. In-app text is unchanged.",
+     "category": "Customization",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App Name",
+       "description": "Launcher label shown under the app icon.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Canvas",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instructure.candroid@8.12.0"
+     ]
+    },
+    {
+     "name": "Clone App",
+     "description": "Changes the package name so this build installs alongside the original Canvas Student. The clone has separate app data. Re-signed or cloned App Links, push notifications, and package/certificate-bound services may not work; verify login, sharing, and document viewing.",
+     "category": "Customization",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Clone Package Name",
+       "description": "Android package name for the clone. It must contain at least two segments and must differ from com.instructure.candroid.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "com.instructure.candroid.morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instructure.candroid@8.12.0"
+     ]
+    },
+    {
+     "name": "Disable AI Study Tools",
+     "description": "Hides Study Tools and stops page content from being sent to Instructure's AI study-assist endpoint.",
+     "category": "Privacy",
+     "versions": [
+      "com.instructure.candroid@8.12.0"
+     ]
+    },
+    {
+     "name": "Fix PDF Viewer Crash",
+     "description": "Stops the document viewer from aborting when opening any PDF. Nutrient's license grants form viewing and filling but not form editing, yet the native library applies its editing-only license assertion to view-path calls such as form field loading, so the process is killed.",
+     "default": true,
+     "category": "General",
+     "options": [
+      {
+       "key": "removeEvaluationWatermark",
+       "title": "Remove Evaluation Watermark",
+       "description": "Blanks the native 'For Evaluation Purposes Only' watermark. A cloned package's bundle identifier does not match the bundled Nutrient license, so the SDK stamps the watermark over every document.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instructure.candroid@8.12.0"
+     ]
+    },
+    {
+     "name": "Remove Tracking and Analytics",
+     "description": "Neutralizes behavioral tracking (Pendo SDK session recordings, guides, and click tracking), student surveillance telemetry (Pandata pageview recording, time-spent counters, and background upload worker), first-party app analytics (ScreenView processors, offline analytics, token logging), crash reporting (Firebase Crashlytics), and in-app rating prompts.",
+     "default": true,
+     "category": "Privacy",
+     "options": [
+      {
+       "key": "removeCrashlyticsCollection",
+       "title": "Disable Crashlytics Collection",
+       "description": "Sets the Firebase Crashlytics collection manifest flag to false and removes the Crashlytics NDK registrar. The existing Java Crashlytics method stubs remain active.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instructure.candroid@8.12.0"
+     ]
+    },
+    {
+     "name": "Show Remote Config Editor",
+     "description": "Adds the hidden Remote Config editor to Settings, allowing Firebase remote-config overrides and experimental flags to be inspected and changed.",
+     "category": "Developer",
+     "versions": [
+      "com.instructure.candroid@8.12.0"
+     ]
+    },
+    {
+     "name": "Unlock Notebook and Offline Content",
+     "description": "Forces the client-side Notebook and Offline Content environment feature flags on, regardless of the institution's rollout. Server support is still required for content sync.",
+     "category": "Features",
+     "options": [
+      {
+       "key": "enableNotebook",
+       "title": "Enable Notebook",
+       "description": "Forces FeatureFlagProvider.notebookEnabled to return true.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "enableOfflineContent",
+       "title": "Enable Offline Content",
+       "description": "Forces FeatureFlagProvider.offlineEnabled to return true.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.instructure.candroid@8.12.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "package": "com.cerdillac.proccd",
+ "name": "ProCCD",
+ "bundles": [
+  {
+   "repo": "andrewliang25/morphe-patches",
+   "url": "https://github.com/andrewliang25/morphe-patches",
+   "stars": 197,
+   "updated": "2026-12-24",
+   "author": "andrewliang25",
+   "description": "Andrew's Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/andrewliang25/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=andrewliang25/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass signature check",
+     "description": "Stops the app from closing at start-up on a re-signed (standalone) install. Turn this off for a Root Mount (module) install, which keeps the original signature.",
+     "default": true,
+     "versions": [
+      "com.cerdillac.proccd@5.5.0"
+     ]
+    },
+    {
+     "name": "Bypass unofficial check",
+     "description": "Stops the app from showing the \"unofficial version\" warning when its code is patched. The check runs on both a re-signed install and a Root Mount (module) install.",
+     "default": true,
+     "versions": [
+      "com.cerdillac.proccd@5.5.0"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Stops usage events, crash reports, the device info upload and the search text report. Downloads, purchases and AI features keep working.",
+     "default": true,
+     "versions": [
+      "com.cerdillac.proccd@5.5.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the banner and full-screen ads. The ad SDKs do not start.",
+     "default": true,
+     "versions": [
+      "com.cerdillac.proccd@5.5.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the premium features. The in-app purchase flow is not needed.",
+     "default": true,
+     "versions": [
+      "com.cerdillac.proccd@5.5.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

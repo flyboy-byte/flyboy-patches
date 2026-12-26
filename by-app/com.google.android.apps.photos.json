@@ -1,0 +1,3260 @@
+{
+ "package": "com.google.android.apps.photos",
+ "name": "Google Photos",
+ "bundles": [
+  {
+   "repo": "RookieEnough/De-Vanced",
+   "url": "https://github.com/RookieEnough/De-Vanced",
+   "stars": 1408,
+   "updated": "2026-12-26",
+   "author": "RookieEnough",
+   "description": "ReVanced patches, migrated to Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/RookieEnough/De-Vanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RookieEnough/De-Vanced",
+   "patches": [
+    {
+     "name": "Enable DCIM folders backup control",
+     "description": "Disables always on backup for the Camera and other DCIM folders, allowing you to control backup for each folder individually. This will make the app default to having no folders backed up.",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030128190",
+      "com.google.android.apps.photos@7.92.0.977185651"
+     ]
+    },
+    {
+     "name": "Fix selected account persistence",
+     "description": "Prevents Google Photos from clearing the selected account after cold start when using MicroG.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030128190",
+      "com.google.android.apps.photos@7.92.0.977185651"
+     ]
+    },
+    {
+     "name": "MicroG support",
+     "description": "Allows the app to work without root by using a different package name when patched using a GmsCore instead of Google Play Services.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030128190",
+      "com.google.android.apps.photos@7.92.0.977185651"
+     ]
+    },
+    {
+     "name": "Spoof features",
+     "description": "Spoofs the device to enable Google Pixel exclusive features, including unlimited storage.",
+     "default": true,
+     "options": [
+      {
+       "key": "featuresToEnable",
+       "title": "Features to enable",
+       "description": "Google Pixel exclusive features to enable. Features up to Pixel XL enable the unlimited storage feature.",
+       "required": true,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [
+        "com.google.android.apps.photos.NEXUS_PRELOAD",
+        "com.google.android.apps.photos.nexus_preload"
+       ],
+       "values": null
+      },
+      {
+       "key": "featuresToDisable",
+       "title": "Features to disable",
+       "description": "Google Pixel exclusive features to disable.Features after Pixel XL may have to be disabled for unlimited storage depending on the device.",
+       "required": true,
+       "type": "kotlin.collections.List<kotlin.String>",
+       "default": [
+        "com.google.android.apps.photos.PIXEL_2017_PRELOAD",
+        "com.google.android.apps.photos.PIXEL_2018_PRELOAD",
+        "com.google.android.apps.photos.PIXEL_2019_MIDYEAR_PRELOAD",
+        "com.google.android.apps.photos.PIXEL_2019_PRELOAD",
+        "com.google.android.feature.PIXEL_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2017_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2018_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2019_MIDYEAR_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2019_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2020_MIDYEAR_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2020_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2021_MIDYEAR_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2021_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2022_MIDYEAR_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2022_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2023_MIDYEAR_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2023_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2024_MIDYEAR_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2024_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2025_MIDYEAR_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2025_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2026_MIDYEAR_EXPERIENCE",
+        "com.google.android.feature.PIXEL_2026_EXPERIENCE"
+       ],
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030128190",
+      "com.google.android.apps.photos@7.92.0.977185651"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Makes Google Photos dark surfaces true black.",
+     "versions": [
+      "com.google.android.apps.photos@7.98.0.1007591100"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs Google Photos beside the system Photos app by changing package, permissions, providers, and app name.",
+     "default": true,
+     "options": [
+      {
+       "key": "googlePhotosPackageName",
+       "title": "Package name",
+       "description": "Package name for the cloned Google Photos app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": null
+      },
+      {
+       "key": "googlePhotosAppName",
+       "title": "App name",
+       "description": "Launcher name for the cloned Google Photos app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Photos Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@7.98.0.1007591100"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Adds an option to replace the Google Photos launcher icon.",
+     "options": [
+      {
+       "key": "customIcon",
+       "title": "Custom icon",
+       "description": "Folder containing a Morphe adaptive icon set.\n\nSupported density folders:\n- mipmap-mdpi\n- mipmap-hdpi\n- mipmap-xhdpi\n- mipmap-xxhdpi\n- mipmap-xxxhdpi\n\nEach included density folder must contain:\n- morphe_adaptive_background_custom.png\n- morphe_adaptive_foreground_custom.png\n\nOptional themed icon:\n- drawable/morphe_adaptive_monochrome_custom.xml",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@7.98.0.1007591100"
+     ]
+    },
+    {
+     "name": "Enable DCIM folders backup control",
+     "description": "Allows controlling Camera and other DCIM folder backup individually.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@7.98.0.1007591100"
+     ]
+    },
+    {
+     "name": "Fix DCIM folder classification",
+     "description": "Prevents non-Camera DCIM folders from being grouped as Camera.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@7.98.0.1007591100"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Adds MicroG/GmsCore support metadata for Google Photos.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@7.98.0.1007591100"
+     ]
+    },
+    {
+     "name": "Spoof features",
+     "description": "Spoofs selectable Pixel Photos build and feature flags.",
+     "default": true,
+     "options": [
+      {
+       "key": "googlePhotosSpoofProfile",
+       "title": "Pixel profile",
+       "description": "Device profile used for Build fields and Pixel feature levels.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "pixel_xl",
+       "values": {
+        "Pixel XL - unlimited original quality": "pixel_xl",
+        "Pixel - unlimited original quality": "pixel",
+        "Pixel 2 - storage saver": "pixel_2",
+        "Pixel 3 XL - storage saver": "pixel_3_xl",
+        "Pixel 3a XL - storage saver": "pixel_3a_xl",
+        "Pixel 4 XL - storage saver": "pixel_4_xl",
+        "Pixel 4a - storage saver": "pixel_4a",
+        "Pixel 5 - storage saver": "pixel_5",
+        "Pixel 5a - storage saver": "pixel_5a",
+        "Pixel 6 Pro - feature gates only": "pixel_6_pro",
+        "Pixel 6a - feature gates only": "pixel_6a",
+        "Pixel 7 - feature gates only": "pixel_7",
+        "Pixel 7 Pro - feature gates only": "pixel_7_pro",
+        "Pixel 7a - feature gates only": "pixel_7a",
+        "Pixel 8 - feature gates only": "pixel_8",
+        "Pixel 8 Pro - Video Boost": "pixel_8_pro",
+        "Pixel 8a - feature gates only": "pixel_8a",
+        "Pixel 9 - AI editing": "pixel_9",
+        "Pixel 9 Pro - AI editing": "pixel_9_pro",
+        "Pixel 9 Pro XL - AI editing": "pixel_9_pro_xl",
+        "Pixel 9a - AI editing": "pixel_9a",
+        "Pixel 10 Pro XL - latest Pixel AI": "pixel_10_pro_xl"
+       }
+      },
+      {
+       "key": "googlePhotosAndroidVersion",
+       "title": "Android version",
+       "description": "Optionally spoof Build.VERSION fields. Follow profile uses the selected Pixel's matching Android version.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "none",
+       "values": {
+        "Do not spoof Android version": "none",
+        "Follow Pixel profile": "follow_profile",
+        "Nougat 7.1.2": "nougat_7_1_2",
+        "Oreo 8.1.0": "oreo_8_1_0",
+        "Pie 9.0": "pie_9_0",
+        "Q 10.0": "q_10_0",
+        "R 11.0": "r_11_0",
+        "S 12.0": "s_12_0",
+        "Android 13": "android_13",
+        "Android 14": "android_14",
+        "Android 15": "android_15",
+        "Android 16": "android_16",
+        "Android 17": "android_17"
+       }
+      },
+      {
+       "key": "googlePhotosOverrideRomFeatureLevels",
+       "title": "Override ROM feature levels",
+       "description": "Force newer Pixel feature flags off when the selected profile should not have them.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@7.98.0.1007591100"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Add microG-RE support",
+     "description": "Builds microG Photos, a separate app next to the built-in Photos that signs in through microG-RE. Not for root installs.",
+     "category": "microG-RE",
+     "options": [
+      {
+       "key": "keepIconAndName",
+       "title": "Keep Photos's icon and name",
+       "description": "No microG badge on the icon and no \"microG\" in the name. Still a separate app.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package microG Photos installs under. Must be a valid Android package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.android.apps.photos.microg",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.1.0.1016919706"
+     ]
+    },
+    {
+     "name": "Hide AI",
+     "description": "Hides Ask Photos, Gemini, Help me edit, Magic Editor, Remix and the other generative tools.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.1.0.1016919706"
+     ]
+    },
+    {
+     "name": "Hide promos",
+     "description": "Hides Google One storage offers, backup nags, print offers and \"try this\" promos.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.1.0.1016919706"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops Firebase Analytics, logging, surveys and promo fetches.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.1.0.1016919706"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Akash-Sriram/morphe-google-photos",
+   "url": "https://github.com/Akash-Sriram/morphe-google-photos",
+   "stars": 207,
+   "updated": "2026-12-12",
+   "author": "Akash-Sriram",
+   "description": "Morphe Patches for Google Photos and Android Apps",
+   "changelogUrl": "https://raw.githubusercontent.com/Akash-Sriram/morphe-google-photos/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Akash-Sriram/morphe-google-photos",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Makes Google Photos dark surfaces true black while keeping light mode untouched.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Auto-download AI models",
+     "description": "Auto-seeds Gemini Nano, Magic Eraser, and MDD editing models so on-device AI tools work without Play Store MDD waits. Leave off for stock on-demand downloads, or enable with bypass mode for manual control in Morphe Settings.",
+     "options": [
+      {
+       "key": "bypass-auto-download",
+       "title": "Bypass auto-download (manual only)",
+       "description": "Skip automatic background downloads and ModelDownloadManager overrides on startup, keeping AI & ML Model Manager available in Morphe Settings for manual installs.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Customizes the Google Photos app name, and optionally replaces launcher icon and in-app logos with custom branding (violet / teal / indigo / slate pinwheel, hand-drawn style).",
+     "options": [
+      {
+       "key": "app-name",
+       "title": "Application name",
+       "description": "The application name displayed on the launcher and system.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Morphe Google Photos",
+       "values": null
+      },
+      {
+       "key": "change-icon",
+       "title": "Change launcher icon & branding",
+       "description": "Replaces the launcher icon, in-app logos, and collapsing pinwheel animation with custom Morphe branding. Turn off to keep the stock Google Photos icons.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "DCIM & backup folder control",
+     "description": "Prevents Camera/DCIM folders from auto-backing up unless enabled, restores independent Camera folder backup controls & upload status badges, and optionally adds the 'Upload photos only' toggle inside Morphe Settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "decouple-dcim",
+       "title": "Decouple DCIM folders by default",
+       "description": "Treats DCIM subdirectories separately from Camera backup by default. Disable for stock Camera inheritance (e.g. burst camera subfolders); can also be toggled in Morphe Settings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "photos-only-backup",
+       "title": "Upload photos only control",
+       "description": "Controls whether automatic backup skips videos. Default keeps stock backup (photos + videos) while exposing the 'Upload photos only' toggle inside Morphe Settings.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "toggle-off",
+       "values": {
+        "In Morphe Settings (OFF by default)": "toggle-off",
+        "In Morphe Settings (ON by default)": "toggle-on",
+        "Disabled (Stock)": "disabled"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "External storage & USB media scanner",
+     "description": "High-speed 2-phase USB pendrive & external storage media scanner for Google Photos with built-in SAF folder picker UI in Photos Settings, instant replug restore, passthrough zero-overhead default mode, LRU SAF cache, and >200MB video support.",
+     "default": true,
+     "options": [
+      {
+       "key": "bypass200MbLimit",
+       "title": "Bypass 200MB backup file size limit",
+       "description": "Raises scanner max file size to 10 GiB and replaces hardcoded 200 MiB (209715200L) DEX constants if present.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "alwaysMirrorMediaStore",
+       "title": "Always mirror native MediaStore",
+       "description": "Off (recommended): zero-overhead passthrough until a USB/SAF/custom folder is added. On: always mirror MediaStore (for broken OS MediaStore devices).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "customScanRoots",
+       "title": "Custom scan folders (optional)",
+       "description": "Semicolon- or newline-separated absolute directory paths to scan directly (e.g., /storage/usb0/DVR).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Floating tab bar",
+     "description": "Enables Floating Menu Bar style switching (Stock / Compact / Minimal), adjustable both at patch time and inside Morphe Settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "default-mode",
+       "title": "Default floating bar style",
+       "description": "Select the initial navigation bar style before or without Morphe Settings customization.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "stock",
+       "values": {
+        "Stock (Classic text labels)": "stock",
+        "Compact (Unselected tabs as icons)": "compact",
+        "Minimal (Icon only)": "icon_only"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Enables GmsCore / MicroG support and renames package for non-root installs. Leave enabled for standard non-root installs; disable only for rooted system installs using genuine Google Play Services.",
+     "default": true,
+     "options": [
+      {
+       "key": "package-name",
+       "title": "Package name",
+       "description": "Select a preset or tap the field to type a custom package name. Presets: Morphe default (app.morphe.android.apps.photos), Official (com.google.android.apps.photos), Clone (app.morphe.android.apps.photos.clone).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": {
+        "Morphe default": "app.morphe.android.apps.photos",
+        "Official package": "com.google.android.apps.photos",
+        "Clone variant": "app.morphe.android.apps.photos.clone"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Google Photos toolkit",
+     "description": "Enables the Native Media Toolkit, Safe Offload, Storage Cleaner, and resumable Batch Export Queue inside Morphe Settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds the in-app Morphe Settings hub inside Google Photos Settings, including diagnostics, session logs, and shared settings screens for other Morphe patches.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Phenotype flag manager",
+     "description": "Enables the in-app Phenotype Flag Manager, curated feature flag presets (Ultra Pixel, Modern UI, Editor), and automatic curated flag overrides on startup.",
+     "default": true,
+     "options": [
+      {
+       "key": "apply-curated-presets",
+       "title": "Apply curated flag presets on startup",
+       "description": "Automatically enables curated UI, AI Search, and Editor flag bundles on startup. Turn off to keep stock flags until applied manually in Morphe Settings -> Curated Flag Presets.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Remove telemetry & analytics",
+     "description": "Strips AD_ID permission and Primes/Install analytics receivers and disables HTTP/Firebase telemetry metadata while keeping backups and notifications working.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Restore Made for You & creation downloads",
+     "description": "Restores the Made for You carousel in the Create tab and enables local saving of Creations and Stories without cloud upload.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Share privacy & EXIF scrubber",
+     "description": "Strips tracking parameters (utm_*, fbclid, gclid, si, igsh) from shared links and losslessly scrubs GPS, EXIF, XMP, IPTC, and Motion Photo trailers on outgoing JPEG shares.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Spoof features",
+     "description": "Spoofs a Pixel XL / Pixel 5 device identity for unlimited Google Photos backup, includes Exynos video encoder compatibility fixes, and works standalone with Auto profile selection.",
+     "default": true,
+     "options": [
+      {
+       "key": "default-profile",
+       "title": "Default backup profile",
+       "description": "Select the default spoofing profile used by Google Photos when Morphe Settings is omitted or unchanged.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "auto",
+       "values": {
+        "Auto (Follows backup quality)": "auto",
+        "Hybrid (Pixel XL 4K + Pixel 10 AI)": "hybrid-4k-ai",
+        "Pixel XL (Original quality)": "pixel-xl",
+        "Pixel 5 (Storage saver)": "pixel-5",
+        "Original device (Disabled)": "original"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Story fonts & Memory carousel",
+     "description": "Fetches Google Sans story fonts on demand for Skottie rendering and enables the organic scrapbook Memory carousel styling and typography.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Timeline folder filter",
+     "description": "Adds per-folder allowlist / blocklist filtering in Morphe Settings to customize which local device folders appear in the main Photos timeline.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "lokesh-sparrow/loki-patches",
+   "url": "https://github.com/lokesh-sparrow/loki-patches",
+   "stars": 152,
+   "updated": "2026-12-24",
+   "author": "lokesh-sparrow",
+   "description": "Your apps. Your rules. Open-source Morphe patches for Android: less clutter, more privacy, and one Loki Patches menu in every app.",
+   "changelogUrl": "https://raw.githubusercontent.com/lokesh-sparrow/loki-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=lokesh-sparrow/loki-patches",
+   "patches": [
+    {
+     "name": "Backup doctor (Google Photos)",
+     "description": "Lists every photo and video on the phone that is not backed up and why, with Retry and Back up now.",
+     "category": "Library tools",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clean shares (Google Photos)",
+     "description": "Photos you share go out without location and camera details, like MIUI's share. Your originals are not changed.",
+     "category": "Library tools",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support (Google Photos)",
+     "description": "Google sign-in and backup work through MicroG-RE instead of Google Play services. MicroG-RE must be signed in to the same Google account.",
+     "default": true,
+     "category": "Setup",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Install next to the original (Google Photos)",
+     "description": "Installs as a separate app next to the original Photos. Needs GmsCore support to sign in; turn backup off in the original Photos.",
+     "default": true,
+     "category": "Setup",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Only real camera photos count as Camera",
+     "description": "Only DCIM/Camera counts as Camera, so screenshots and other DCIM folders become normal folders you choose to back up.",
+     "default": true,
+     "category": "Backup",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Removable storage (Google Photos)",
+     "description": "Photos on an SD card or USB drive show in Photos but are not backed up, unless you switch it on in Loki settings.",
+     "category": "Backup",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Storage audit (Google Photos)",
+     "description": "Shows what is free or charged in your library and moves charged items you pick to free storage.",
+     "category": "Library tools",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlimited backup (Pixel XL)",
+     "description": "Backs up original-quality photos for free by reporting the phone as a Pixel XL. Creations Google makes on its servers still use your storage.",
+     "default": true,
+     "category": "Backup",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 121,
+   "updated": "2026-12-26",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "120Hz gallery refresh & keep viewer awake",
+     "description": "Negotiates max 90/120/144Hz gallery refresh rate (with 30s thermal/battery guard) and keeps the screen awake in full-screen photo/video viewer.",
+     "default": true,
+     "category": "02 · Viewer & Display",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "AMOLED pure black dark theme",
+     "description": "Dynamic semantic-luminance pure #000000 dark surfaces, bars, and gallery backdrops while leaving Light Mode untouched.",
+     "default": true,
+     "category": "02 · Viewer & Display",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Biometric & PBKDF2 PIN app lock",
+     "description": "Protects Google Photos with fail-closed BiometricPrompt (BIOMETRIC_STRONG) and salted PBKDF2-100k PIN lock with exponential lockout and Predictive Back trap.",
+     "default": true,
+     "category": "04 · Privacy & Security",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clean share, EXIF scrub, link sanitizer & profiles",
+     "description": "Losslessly auto-scrubs GPS/EXIF/XMP/IPTC & Motion trailers on JPEG Share, strips utm_*/fbclid/gclid/igsh tracking params from shared links, adds 1-tap Share Profiles (Original/Privacy/Compact/Copyright), and bridges Auto-Geo upload stamping.",
+     "default": true,
+     "category": "04 · Privacy & Security",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom app name & launcher icons",
+     "description": "[Opt-In • 6 Icons] • Custom Launcher Display Label (default: Photos Aurora) • 6 Vector Adaptive Icons (Stock, Prism, AMOLED Black, Emerald, Cyber Indigo, Stealth) with Material You monochrome & live switching",
+     "category": "05 · MicroG & System",
+     "options": [
+      {
+       "key": "appName",
+       "title": "Custom application label",
+       "description": "Display name shown on the launcher and Android Recents.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Photos Aurora",
+       "values": null
+      },
+      {
+       "key": "iconPreset",
+       "title": "Initial launcher icon preset",
+       "description": "Uses the official Google Photos logo by default, plus 5 sleek rounded-pinwheel adaptive presets switchable live inside Photos Aurora.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "stock",
+       "values": {
+        "Stock Pinwheel (Default)": "stock",
+        "KazeXor Prism Aperture": "prism",
+        "AMOLED Pure Black": "amoled",
+        "Emerald Optical": "emerald",
+        "Cyber Indigo": "indigo",
+        "Stealth Gallery": "stealth"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Customize bottom nav, floating dock & Story fonts",
+     "description": "[5 Tabs + Dock + Fonts] • Selectively Hide Ask, Create, Updates, Collections, or Search Tabs • Native FloatingTabBarLayout pill styling & StoryViewActivity custom typography live",
+     "default": true,
+     "category": "03 · Clean, AI & Promos",
+     "options": [
+      {
+       "key": "hideAskTab",
+       "title": "Hide 'Ask' (AI) tab",
+       "description": "Hides the Ask Photos AI tab from the bottom navigation bar.",
+       "required": true,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideCreateTab",
+       "title": "Hide 'Create' tab",
+       "description": "Hides the Create tab from the bottom navigation bar.",
+       "required": true,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideUpdatesTab",
+       "title": "Hide 'Updates / Sharing' tab",
+       "description": "Hides the Updates/Sharing tab from the bottom navigation bar.",
+       "required": true,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "DCIM Camera roll & per-folder backup control",
+     "description": "Keeps Screenshots and third-party DCIM subfolders out of mandatory Camera backup, unlocks individual cloud backup toggles for every subfolder inside DCIM, and fixes LocalMedia inCameraFolder classification.",
+     "default": true,
+     "category": "01 · Camera & Local Media",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore / MicroG-RE support",
+     "description": "[2 Features] • Routes Google Play Services accounts, auth, Phenotype/MDD, push actions & signature checks through MicroG-RE / Morphe GmsCore for non-root sign-in • Preserves active MicroG account across cold restarts & guards Android 16–17 Dynamite certificate crashes",
+     "default": true,
+     "category": "05 · MicroG & System",
+     "options": [
+      {
+       "key": "microgVariant",
+       "title": "MicroG runtime variant",
+       "description": "Choose MicroG-RE (app.revanced.android.gms) or Morphe GmsCore (app.morphe.android.gms) for non-root phones, or Original MicroG on signature-spoofing custom ROMs.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "microg_re",
+       "values": {
+        "MicroG-RE / ReVanced GmsCore (Non-Root — Recommended)": "microg_re",
+        "Morphe GmsCore (app.morphe.android.gms)": "morphe_gms",
+        "Original MicroG ROM (Signature-Spoofing ROMs)": "original_microg"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide AI & Gemini tools",
+     "description": "[6 Features] • Live Toggleable Hiding of Ask Photos • Gemini Integration • Help Me Edit • Magic Editor • Remix & Photo-to-Video • Generative Create Tools",
+     "default": true,
+     "category": "03 · Clean, AI & Promos",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Google One, storage & print store promos",
+     "description": "Hides Google One upgrade banners, backup nags, winback offers, account storage upsells, and photo-book/print store promotional cards while preserving real storage-full and legal notices.",
+     "default": true,
+     "category": "03 · Clean, AI & Promos",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Memories nags & top stories carousel",
+     "description": "Suppresses 'Try this' launch cards, Creations promo tips, and optionally hides the top Memories stories carousel on the main photo grid.",
+     "default": true,
+     "category": "03 · Clean, AI & Promos",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Immich and WebDAV Configuration Preview",
+     "description": "Checks the saved endpoint format and selects Immich or WebDAV locally. This preview does not upload or back up photos.",
+     "default": true,
+     "category": "05 · MicroG & System",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Install beside stock Photos (Clone)",
+     "description": "[Opt-In] • Renames package, all provider authorities (Samsung media-sync, Locked Folder, CleanShare), permissions, task affinities & DEX literals for side-by-side install (requires GmsCore / MicroG-RE support)",
+     "category": "05 · MicroG & System",
+     "options": [
+      {
+       "key": "clonePackageName",
+       "title": "Clone package name",
+       "description": "Target Android package name for side-by-side install alongside preinstalled stock Google Photos.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "com.google.android.apps.photos.x0r",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Lift 200 MiB media cap to 10 GiB (4K)",
+     "description": "Raises legacy 200 MiB client-side media size thresholds to 10 GiB so large 4K/60fps local videos back up smoothly.",
+     "default": true,
+     "category": "01 · Camera & Local Media",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Live EXIF & camera info viewer HUD",
+     "description": "Adds a compact viewer EXIF chip showing resolution, megapixels, camera lens, aperture, ISO, shutter speed, GPS risk, and 1-tap Clean Share.",
+     "default": true,
+     "category": "02 · Viewer & Display",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Local face clustering & private album filters",
+     "description": "Enables on-device local face clustering, private & shared album face filtering, union cluster filters, and auto-crop face detection directly on device. [Off by default, toggle live in Aurora X0R]",
+     "default": true,
+     "category": "01 · Camera & Local Media",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Local, SD card & USB OTG media scanner",
+     "description": "[2 Features] • Relaxes ContentResolverWrapper local read bottlenecks • Unlocks removable SD card & USB OTG StorageVolume checks + zero-root 2-phase SAF scanner",
+     "default": true,
+     "category": "01 · Camera & Local Media",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "MX-style edge brightness & volume viewer gestures",
+     "description": "Vertical drag along the outer-left edge adjusts brightness and outer-right edge adjusts volume in full-screen viewer without conflicting with zoom or swipe.",
+     "default": true,
+     "category": "02 · Viewer & Display",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Photos Aurora Settings Hub",
+     "description": "[28 Quick Studios] • Aurora v5.1 Spatial Glass Hub (222+ langs/17 RTL, Dual When ON/OFF cards, 1-Tap Smart Scenarios & Undo, Safe Mode, Crash Flight Recorder, Update Radar, .kxprof Backup) • Universal Capture Location Engine (JPEG/MP4/PNG/WebP/GIF) & Real-Time Auto-Geo Upload Interceptor • Hardware Target-MB Video Compressor (MediaCodec + Keep GPS) • Storage Hygiene (3-Zone SHA-256 Duplicates, dHash Blur/Similar, Corrupt Sweeper, Heavy Videos, System Trash) • Privacy Mosaic & CCCD Watermark • RAW .dng Orphan Guard • Photos Wrapped • 4-Corner PDF Doc Scanner • 8x A/B Loupe • Target-KB Compressor & Stitcher • Takeout JSON->EXIF & GPS Home-Leak Auditor • .nomedia Shield & Batch Renamer • Motion & Ultra HDR Lab • Batch EXIF Date Fixer & Film Frames • Local AES-256 .kxv Vault + Decoy PIN • HEIC->JPEG / Mute / .m4a / 4K Frame Grabber • Backup Dry-Run & MicroG Health Monitor",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "options": [
+      {
+       "key": "defaultLanguage",
+       "title": "Default settings language",
+       "description": "Initial language for the Photos Aurora in-app Aurora v5.1 control hub (switchable live anytime).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "auto",
+       "values": {
+        "Auto (Follow System)": "auto",
+        "Tiếng Việt": "vi",
+        "Türkçe": "tr",
+        "English": "en"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Photos Phenotype & Dynamic Flag Lab",
+     "description": "Adds a live privacy-guarded Phenotype / GServices / Mendel in-memory hook bridge, flag scanner, override studio, curated Pixel experiment presets, and structural internal Activity launcher inside Photos X0R Hub. [Off by default, toggle live in Aurora X0R]",
+     "default": true,
+     "category": "00 · Core Settings Hub",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Photos Play Store update shield",
+     "description": "[Opt-In] • Sets versionCode to Int.MAX_VALUE so Google Play never overwrites non-Clone patched Photos Aurora builds",
+     "category": "05 · MicroG & System",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Photos zero-telemetry privacy shield",
+     "description": "[5 Features] • Deregister Clearcut/Primes/Surveys Phenotype • Disable Cronet & Firebase Analytics • Remove AD_ID Permission • Null-Route HaTS Survey Hosts • Neutralize GrowthKit Startup",
+     "default": true,
+     "category": "03 · Clean, AI & Promos",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Pro AI video boost, stabilization & relighting",
+     "description": "Unlocks hidden Pro editor pipelines including Video Boost, Spotlight HDRNet/Kalman smoothing, Portrait Relighting high-res EPI, Sky native decrypt, Best Take face-count bypass, and cancellable video stabilization. [Off by default, toggle live in Aurora X0R]",
+     "default": true,
+     "category": "02 · Viewer & Display",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Proactive on-device AI & MDD prefetcher",
+     "description": "Enables eager background pre-fetching of on-device AI editor models (Magic Eraser v3, Unblur, HDRify, Audio Eraser, Segmentation) while suppressing MDD schedule delays and low-tier model pruning. [Off by default, toggle live in Aurora X0R]",
+     "default": true,
+     "category": "05 · MicroG & System",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "RAW retention & Locked Folder readiness",
+     "description": "Preserves local RAW/DNG copies after upload (blocks post-upload RAW deletion & skip-RAW), enforces Locked Folder readiness flags, enables Memory slideshow controls, and stops shortened Trash retention on non-default gallery devices. [Off by default, toggle live in Aurora X0R]",
+     "default": true,
+     "category": "04 · Privacy & Security",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Recents thumbnail & capture privacy shield",
+     "description": "Independently blanks Google Photos previews in Android Recents and guards windows with owned FLAG_SECURE protection.",
+     "default": true,
+     "category": "04 · Privacy & Security",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Restore Creations & Made-for-You archive",
+     "description": "Re-enables classic Made-for-You Creations cards, saved creations buttons, and raw creation downloads, paired with an offline Creations Archive exporter inside Aurora Hub. [Off by default, toggle live in Aurora X0R]",
+     "default": true,
+     "category": "03 · Clean, AI & Promos",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Safe Delete & Cloud-Sync 2-tap warning guard",
+     "description": "Requires tapping Trash/Delete twice within 4s while warning clearly that main Delete removes both Cloud and local device copies.",
+     "default": true,
+     "category": "04 · Privacy & Security",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Smart 4K upload cap, grace window & power guard",
+     "description": "Live Smart Video Backup Cap (Unlimited, <50/200/500 MB, Photos-Only), Backup Grace Window (15m/1h/6h/24h hold for culling new shots), plus Charging-Only, Battery & Anti-Roaming backup guard.",
+     "default": true,
+     "category": "01 · Camera & Local Media",
+     "options": [
+      {
+       "key": "videoBackupCapMb",
+       "title": "Default video backup size cap",
+       "description": "Initial smart video backup limit (adjustable live in Photos Aurora without restarting).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "-1",
+       "values": {
+        "Unlimited (Up to 10 GiB 4K — Default)": "-1",
+        "Skip videos > 50 MB": "50",
+        "Skip videos > 200 MB": "200",
+        "Skip videos > 500 MB": "500",
+        "Photos Only (Skip all videos)": "0"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Spoof Pixel device profile",
+     "description": "[3 Features] • Generation-Isolated Pixel XL (4K Unlimited Original Quality) default across Build & all 3 PackageManager APIs • Single-App Hybrid 4K + Pixel 10 AI split-identity routing • Strict Media3/ExoPlayer/CameraX/WorkManager exclusion for native 4K speed",
+     "default": true,
+     "category": "05 · MicroG & System",
+     "options": [
+      {
+       "key": "deviceProfile",
+       "title": "Initial Pixel device profile",
+       "description": "Auto-locks to generation-isolated Pixel XL 4K Unlimited Original Quality by default, or use Hybrid (4K Unlimited + Pixel 10 AI in 1 app; switchable live in Photos Aurora).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "auto",
+       "values": {
+        "Auto — Pixel XL 4K Unlimited Original (Recommended)": "auto",
+        "Hybrid — Pixel XL 4K Unlimited + Pixel 10 Pro XL AI (1 App)": "hybrid_4k_ai",
+        "Pixel XL (4K Unlimited Original Quality)": "pixel_xl",
+        "Pixel 5 (Unlimited Storage Saver)": "pixel_5",
+        "Pixel 9 Pro XL (Modern Pixel Editor & AI)": "pixel_9_pro_xl",
+        "Pixel 10 Pro XL (Max AI 2025-2027 Studio — Keep Backup OFF)": "pixel_10_pro_xl",
+        "Stock (Real Device — Passthrough)": "stock"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Storage hygiene, cache & screenshot auto-expiry",
+     "description": "Full-gallery 3-zone SHA-256 duplicate finder, dHash blur/similar & corrupt sweeper, heavy video finder (>= 100 MB), safe cache cleaner & .nomedia shield, aging screenshot/receipt auto-expiry (7/14/30/90d), swipe cleaner, and Android 11+ reversible System Trash.",
+     "default": true,
+     "category": "01 · Camera & Local Media",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "TV Cast 2-tap guard & double-back exit",
+     "description": "Hides or requires 2-tap confirmation on the TV Cast button and requires pressing Back twice within 2s on Home and viewer so accidental gestures never cast or exit Photos.",
+     "default": true,
+     "category": "02 · Viewer & Display",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Timeline folder filter & filename EXIF date restorer",
+     "description": "[4 Features] • Live MediaStore Folder Auto-Discovery • Blocklist & Allowlist SQLite Tokenizer Rewriter • Restores EXIF dates from Zalo/Messenger/FB/Pixel/Screenshot filenames",
+     "default": true,
+     "category": "01 · Camera & Local Media",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Video speed, loop, autoplay & grid preview guard",
+     "description": "Persistent video speed presets (0.5x–2.0x), outer-edge hold-to-2x boost, auto-loop, start muted, headphone-disconnect auto-pause, loudness normalizer, and stops muted grid video autoplay previews.",
+     "default": true,
+     "category": "02 · Viewer & Display",
+     "options": [
+      {
+       "key": "defaultVideoSpeedX100",
+       "title": "Default video playback speed",
+       "description": "Initial video playback speed inside Google Photos viewer (switchable live via the compact viewer pill).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "100",
+       "values": {
+        "0.5× (Slow)": "50",
+        "0.75×": "75",
+        "1.0× (Normal)": "100",
+        "1.25×": "125",
+        "1.5×": "150",
+        "2.0× (Fast)": "200"
+       }
+      },
+      {
+       "key": "loopVideos",
+       "title": "Auto-loop videos by default",
+       "description": "Automatically loops videos in full-screen viewer (toggleable live).",
+       "required": true,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "startVideosMuted",
+       "title": "Start videos muted",
+       "description": "Starts full-screen videos muted until unmuted.",
+       "required": true,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+     "description": "Auto-boosts brightness in full-screen viewer, applies a 0–65% warm amber OLED night dimmer, locks viewer windows to anti-glare SDR (1.0x HDR headroom), plus orientation lock & monochrome viewing.",
+     "default": true,
+     "category": "02 · Viewer & Display",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kasimeka/morphe-patches",
+   "url": "https://github.com/kasimeka/morphe-patches",
+   "stars": 44,
+   "updated": "2026-12-26",
+   "author": "kasimeka",
+   "description": "Morphe patches for Google Photos, and Busuu",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=kasimeka/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Makes Google Photos dark surfaces true black while keeping light mode untouched.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.4.0.1038368332"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Customizes the Google Photos app name, and optionally replaces launcher icon and in-app logos with custom branding (violet / teal / indigo / slate pinwheel, hand-drawn style).",
+     "options": [
+      {
+       "key": "app-name",
+       "title": "Application name",
+       "description": "The application name displayed on the launcher and system.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Morphe Google Photos",
+       "values": null
+      },
+      {
+       "key": "change-icon",
+       "title": "Change launcher icon & branding",
+       "description": "Replaces the launcher icon, in-app logos, and collapsing pinwheel animation with custom Morphe branding. Turn off to keep the stock Google Photos icons.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.4.0.1038368332"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Enables GmsCore / MicroG support and renames package for non-root installs. Leave enabled for standard non-root installs; disable only for rooted system installs using genuine Google Play Services.",
+     "default": true,
+     "options": [
+      {
+       "key": "package-name",
+       "title": "Package name",
+       "description": "Select a preset or tap the field to type a custom package name. Presets: Morphe default (app.morphe.android.apps.photos), Official (com.google.android.apps.photos), Clone (app.morphe.android.apps.photos.clone).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": {
+        "Morphe default": "app.morphe.android.apps.photos",
+        "Official package": "com.google.android.apps.photos",
+        "Clone variant": "app.morphe.android.apps.photos.clone"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.4.0.1038368332"
+     ]
+    },
+    {
+     "name": "Storage toolkit",
+     "description": "Adds Free up Google storage (Safe Offload), Find duplicates, and the resumable export queue to Morphe settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.4.0.1038368332"
+     ]
+    },
+    {
+     "name": "Timeline folder filter",
+     "description": "Adds per-folder allowlist / blocklist filtering in Morphe Settings to customize which local device folders appear in the main Photos timeline.",
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.4.0.1038368332"
+     ]
+    },
+    {
+     "name": "Unlimited backup",
+     "description": "Spoofs a Pixel XL / Pixel 5 device identity for unlimited Google Photos backup, includes Exynos video encoder fixes, and saves Made for You creations locally so they do not burn cloud quota.",
+     "default": true,
+     "options": [
+      {
+       "key": "default-profile",
+       "title": "Default backup profile",
+       "description": "Select the default spoofing profile used by Google Photos when Morphe Settings is omitted or unchanged.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "auto",
+       "values": {
+        "Auto (Follows backup quality)": "auto",
+        "Pixel XL (Original quality)": "pixel-xl",
+        "Pixel 5 (Storage saver)": "pixel-5",
+        "Original device (Disabled)": "original"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.4.0.1038368332"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 40,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Makes Google Photos dark surfaces true black.",
+     "versions": [
+      "com.google.android.apps.photos@7.97.0.997578476"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Installs Google Photos beside the system Photos app by changing package, permissions, providers, and app name.",
+     "default": true,
+     "options": [
+      {
+       "key": "googlePhotosPackageName",
+       "title": "Package name",
+       "description": "Package name for the cloned Google Photos app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": null
+      },
+      {
+       "key": "googlePhotosAppName",
+       "title": "App name",
+       "description": "Launcher name for the cloned Google Photos app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Photos Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@7.97.0.997578476"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Adds an option to replace the Google Photos launcher icon.",
+     "options": [
+      {
+       "key": "customIcon",
+       "title": "Custom icon",
+       "description": "Folder containing a Morphe adaptive icon set.\n\nSupported density folders:\n- mipmap-mdpi\n- mipmap-hdpi\n- mipmap-xhdpi\n- mipmap-xxhdpi\n- mipmap-xxxhdpi\n\nEach included density folder must contain:\n- morphe_adaptive_background_custom.png\n- morphe_adaptive_foreground_custom.png\n\nOptional themed icon:\n- drawable/morphe_adaptive_monochrome_custom.xml",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@7.97.0.997578476"
+     ]
+    },
+    {
+     "name": "Enable DCIM folders backup control",
+     "description": "Allows controlling Camera and other DCIM folder backup individually.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@7.97.0.997578476"
+     ]
+    },
+    {
+     "name": "Fix DCIM folder classification",
+     "description": "Prevents non-Camera DCIM folders from being grouped as Camera.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@7.97.0.997578476"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Adds MicroG/GmsCore support metadata for Google Photos.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@7.97.0.997578476"
+     ]
+    },
+    {
+     "name": "Spoof features",
+     "description": "Spoofs selectable Pixel Photos build and feature flags.",
+     "default": true,
+     "options": [
+      {
+       "key": "googlePhotosSpoofProfile",
+       "title": "Pixel profile",
+       "description": "Device profile used for Build fields and Pixel feature levels.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "pixel_xl",
+       "values": {
+        "Pixel XL - unlimited original quality": "pixel_xl",
+        "Pixel - unlimited original quality": "pixel",
+        "Pixel 2 - storage saver": "pixel_2",
+        "Pixel 3 XL - storage saver": "pixel_3_xl",
+        "Pixel 3a XL - storage saver": "pixel_3a_xl",
+        "Pixel 4 XL - storage saver": "pixel_4_xl",
+        "Pixel 4a - storage saver": "pixel_4a",
+        "Pixel 5 - storage saver": "pixel_5",
+        "Pixel 5a - storage saver": "pixel_5a",
+        "Pixel 6 Pro - feature gates only": "pixel_6_pro",
+        "Pixel 6a - feature gates only": "pixel_6a",
+        "Pixel 7 - feature gates only": "pixel_7",
+        "Pixel 7 Pro - feature gates only": "pixel_7_pro",
+        "Pixel 7a - feature gates only": "pixel_7a",
+        "Pixel 8 - feature gates only": "pixel_8",
+        "Pixel 8 Pro - Video Boost": "pixel_8_pro",
+        "Pixel 8a - feature gates only": "pixel_8a",
+        "Pixel 9 - AI editing": "pixel_9",
+        "Pixel 9 Pro - AI editing": "pixel_9_pro",
+        "Pixel 9 Pro XL - AI editing": "pixel_9_pro_xl",
+        "Pixel 9a - AI editing": "pixel_9a",
+        "Pixel 10 Pro XL - latest Pixel AI": "pixel_10_pro_xl"
+       }
+      },
+      {
+       "key": "googlePhotosAndroidVersion",
+       "title": "Android version",
+       "description": "Optionally spoof Build.VERSION fields. Follow profile uses the selected Pixel's matching Android version.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "none",
+       "values": {
+        "Do not spoof Android version": "none",
+        "Follow Pixel profile": "follow_profile",
+        "Nougat 7.1.2": "nougat_7_1_2",
+        "Oreo 8.1.0": "oreo_8_1_0",
+        "Pie 9.0": "pie_9_0",
+        "Q 10.0": "q_10_0",
+        "R 11.0": "r_11_0",
+        "S 12.0": "s_12_0",
+        "Android 13": "android_13",
+        "Android 14": "android_14",
+        "Android 15": "android_15",
+        "Android 16": "android_16",
+        "Android 17": "android_17"
+       }
+      },
+      {
+       "key": "googlePhotosOverrideRomFeatureLevels",
+       "title": "Override ROM feature levels",
+       "description": "Force newer Pixel feature flags off when the selected profile should not have them.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@7.97.0.997578476"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mjyoke1111/gphotos-ultimate",
+   "url": "https://github.com/mjyoke1111/gphotos-ultimate",
+   "stars": 9,
+   "updated": "2026-12-20",
+   "author": "mjyoke1111",
+   "description": "Stock-first Morphe patch bundle for Google Photos 8.0–8.4: 22 modular patches, unlimited Pixel backup, Full-Speed Background Network v2, Storage Rescue, Library Power & 48/48 live E2E.",
+   "changelogUrl": "https://raw.githubusercontent.com/mjyoke1111/gphotos-ultimate/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mjyoke1111/gphotos-ultimate",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Makes Google Photos dark surfaces true black while keeping light mode untouched.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Auto-download AI models",
+     "description": "Auto-seeds Gemini Nano, Magic Eraser, and MDD editing models so on-device AI tools work without Play Store MDD waits. Leave off for stock on-demand downloads, or enable with bypass mode for manual control in Morphe Settings.",
+     "options": [
+      {
+       "key": "bypass-auto-download",
+       "title": "Bypass auto-download (manual only)",
+       "description": "Skip automatic background downloads and ModelDownloadManager overrides on startup, keeping AI & ML Model Manager available in Morphe Settings for manual installs.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Backup Health & Pipeline Ledger",
+     "description": "Adds a read-only Backup Health console for failed uploads plus a local pipeline & storage ledger self-check (spoofed profile, GmsCore binding, local/cloud counts, Doze status).",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Comfort & Cleanup",
+     "description": "Quiet Google Photos: per-card declutter toggles for Explore/Memories promos, photo puzzles, hero banners, suggestion chips, and Google One upsell rings.",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Customizes the Google Photos app name, and optionally replaces launcher icon and in-app logos with custom branding (violet / teal / indigo / slate pinwheel, hand-drawn style).",
+     "options": [
+      {
+       "key": "app-name",
+       "title": "Application name",
+       "description": "The application name displayed on the launcher and system.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Morphe Google Photos",
+       "values": null
+      },
+      {
+       "key": "change-icon",
+       "title": "Change launcher icon & branding",
+       "description": "Replaces the launcher icon, in-app logos, and collapsing pinwheel animation with custom Morphe branding. Turn off to keep the stock Google Photos icons.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "DCIM & backup folder control",
+     "description": "Prevents Camera/DCIM folders from auto-backing up unless enabled, restores independent Camera folder backup controls & upload status badges, and optionally adds the 'Upload photos only' toggle inside Morphe Settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "decouple-dcim",
+       "title": "Decouple DCIM folders by default",
+       "description": "Treats DCIM subdirectories separately from Camera backup by default. Disable for stock Camera inheritance (e.g. burst camera subfolders); can also be toggled in Morphe Settings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "photos-only-backup",
+       "title": "Upload photos only control",
+       "description": "Controls whether automatic backup skips videos. Default keeps stock backup (photos + videos) while exposing the 'Upload photos only' toggle inside Morphe Settings.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "toggle-off",
+       "values": {
+        "In Morphe Settings (OFF by default)": "toggle-off",
+        "In Morphe Settings (ON by default)": "toggle-on",
+        "Disabled (Stock)": "disabled"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "External storage & USB media scanner",
+     "description": "High-speed 2-phase USB pendrive & external storage media scanner for Google Photos with built-in SAF folder picker UI in Photos Settings, instant replug restore, passthrough zero-overhead default mode, LRU SAF cache, and >200MB video support.",
+     "default": true,
+     "options": [
+      {
+       "key": "bypass200MbLimit",
+       "title": "Bypass 200MB backup file size limit",
+       "description": "Raises scanner max file size to 10 GiB and replaces hardcoded 200 MiB (209715200L) DEX constants if present.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "alwaysMirrorMediaStore",
+       "title": "Always mirror native MediaStore",
+       "description": "Off (recommended): zero-overhead passthrough until a USB/SAF/custom folder is added. On: always mirror MediaStore (for broken OS MediaStore devices).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "customScanRoots",
+       "title": "Custom scan folders (optional)",
+       "description": "Semicolon- or newline-separated absolute directory paths to scan directly (e.g., /storage/usb0/DVR).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Flag Snapshots & Diff",
+     "description": "Save, diff with risk labels, import/export JSON, and roll back Phenotype flag experiments in one tap. Keeps up to 15 local snapshots.",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Floating tab bar",
+     "description": "Enables Floating Menu Bar style switching (Stock / Compact / Minimal), adjustable both at patch time and inside Morphe Settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "default-mode",
+       "title": "Default floating bar style",
+       "description": "Select the initial navigation bar style before or without Morphe Settings customization.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "stock",
+       "values": {
+        "Stock (Classic text labels)": "stock",
+        "Compact (Unselected tabs as icons)": "compact",
+        "Minimal (Icon only)": "icon_only"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Full-Speed Background Network",
+     "description": "Keeps Google Photos at foreground-service priority with optional high-performance Wi-Fi and partial wake locks so uploads and downloads keep full throughput while unfocused. Supports a time-window scheduler, timed boost, and Wi-Fi/charging guards. Default OFF.",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Enables GmsCore / MicroG support and renames package for non-root installs. Leave enabled for standard non-root installs; disable only for rooted system installs using genuine Google Play Services.",
+     "default": true,
+     "options": [
+      {
+       "key": "package-name",
+       "title": "Package name",
+       "description": "Select a preset or tap the field to type a custom package name. Presets: Morphe default (app.morphe.android.apps.photos), Official (com.google.android.apps.photos), Clone (app.morphe.android.apps.photos.clone).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": {
+        "Morphe default": "app.morphe.android.apps.photos",
+        "Official package": "com.google.android.apps.photos",
+        "Clone variant": "app.morphe.android.apps.photos.clone"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Google Photos toolkit",
+     "description": "Enables the Native Media Toolkit, Safe Offload, Storage Cleaner, and resumable Batch Export Queue inside Morphe Settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Library Power",
+     "description": "Smart Views, date-drift audit and a versioned local library manifest export for the on-device photo library.",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds the in-app Morphe Settings hub inside Google Photos Settings, including diagnostics, session logs, and shared settings screens for other Morphe patches.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Phenotype flag manager",
+     "description": "Enables the in-app Phenotype Flag Manager, curated feature flag presets (Ultra Pixel, Modern UI, Editor), and automatic curated flag overrides on startup.",
+     "default": true,
+     "options": [
+      {
+       "key": "apply-curated-presets",
+       "title": "Apply curated flag presets on startup",
+       "description": "Automatically enables curated UI, AI Search, and Editor flag bundles on startup. Turn off to keep stock flags until applied manually in Morphe Settings -> Curated Flag Presets.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Remove telemetry & analytics",
+     "description": "Strips AD_ID permission and Primes/Install analytics receivers and disables HTTP/Firebase telemetry metadata while keeping backups and notifications working.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Restore Made for You & creation downloads",
+     "description": "Restores the Made for You carousel in the Create tab and enables local saving of Creations and Stories without cloud upload.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Share privacy & EXIF scrubber",
+     "description": "Strips tracking parameters (utm_*, fbclid, gclid, si, igsh) from shared links and losslessly scrubs GPS, EXIF, XMP, IPTC, and Motion Photo trailers on outgoing JPEG shares.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Spoof features",
+     "description": "Spoofs a Pixel XL / Pixel 5 device identity for unlimited Google Photos backup, includes Exynos video encoder compatibility fixes, and works standalone with Auto profile selection.",
+     "default": true,
+     "options": [
+      {
+       "key": "default-profile",
+       "title": "Default backup profile",
+       "description": "Select the default spoofing profile used by Google Photos when Morphe Settings is omitted or unchanged.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "auto",
+       "values": {
+        "Auto (Follows backup quality)": "auto",
+        "Hybrid (Pixel XL 4K + Pixel 10 AI)": "hybrid-4k-ai",
+        "Pixel XL (Original quality)": "pixel-xl",
+        "Pixel 5 (Storage saver)": "pixel-5",
+        "Original device (Disabled)": "original"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Storage Rescue Planner",
+     "description": "Dry-run quota and verified free-space audit of on-device photos with keep-recent-days, RAW/HEIC and video skip rules. Never deletes anything without explicit confirmation.",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Story fonts & Memory carousel",
+     "description": "Fetches Google Sans story fonts on demand for Skottie rendering and enables the organic scrapbook Memory carousel styling and typography.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Timeline folder filter",
+     "description": "Adds per-folder allowlist / blocklist filtering in Morphe Settings to customize which local device folders appear in the main Photos timeline.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "official-Arvind/Jigar-Morphe",
+   "url": "https://github.com/official-Arvind/Jigar-Morphe",
+   "stars": 6,
+   "updated": "2026-12-22",
+   "author": "official-Arvind",
+   "description": "🧩 Android patches for LinkedIn, Google Photos, Chess.com, Truecaller, Splitwise, ChatGPT, Gboard, Voidcaller & more. Ad-free, Pro unlocks, AMOLED themes and one unified menu for Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/official-Arvind/Jigar-Morphe/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=official-Arvind/Jigar-Morphe",
+   "patches": [
+    {
+     "name": "Backup doctor (Google Photos)",
+     "description": "Lists every photo and video on the phone that is not backed up and why, with Retry and Back up now.",
+     "category": "Library tools",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Clean shares (Google Photos)",
+     "description": "Photos you share go out without location and camera details, like MIUI's share. Your originals are not changed.",
+     "category": "Library tools",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support (Google Photos)",
+     "description": "Google sign-in and backup work through MicroG-RE instead of Google Play services. MicroG-RE must be signed in to the same Google account.",
+     "default": true,
+     "category": "Setup",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Install next to the original (Google Photos)",
+     "description": "Installs as a separate app next to the original Photos. Needs GmsCore support to sign in; turn backup off in the original Photos.",
+     "default": true,
+     "category": "Setup",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Only real camera photos count as Camera",
+     "description": "Only DCIM/Camera counts as Camera, so screenshots and other DCIM folders become normal folders you choose to back up.",
+     "default": true,
+     "category": "Backup",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Removable storage (Google Photos)",
+     "description": "Photos on an SD card or USB drive show in Photos but are not backed up, unless you switch it on in Jigar settings.",
+     "category": "Backup",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Storage audit (Google Photos)",
+     "description": "Shows what is free or charged in your library and moves charged items you pick to free storage.",
+     "category": "Library tools",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlimited backup (Pixel XL)",
+     "description": "Backs up original-quality photos for free by reporting the phone as a Pixel XL. Creations Google makes on its servers still use your storage.",
+     "default": true,
+     "category": "Backup",
+     "versions": [
+      "com.google.android.apps.photos@8.2.1.1030356022",
+      "com.google.android.apps.photos@8.4.0.1038368332",
+      "com.google.android.apps.photos@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "likhsout/google-photonest",
+   "url": "https://github.com/likhsout/google-photonest",
+   "stars": 4,
+   "updated": "2026-12-25",
+   "author": "likhsout",
+   "description": "Google Photonest — unofficial Morphe-compatible patch bundle for the Google Photos Android app (GPL-3.0). Not a Google product. Continues GPhotos Ultimate, Morphe Google Photos and De-Vanced.",
+   "changelogUrl": "https://raw.githubusercontent.com/likhsout/google-photonest/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=likhsout/google-photonest",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Makes Google Photos dark surfaces true black while keeping light mode untouched.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Auto-download AI models",
+     "description": "Auto-seeds Gemini Nano, Magic Eraser, and MDD editing models so on-device AI tools work without Play Store MDD waits. Leave off for stock on-demand downloads, or enable with bypass mode for manual control in Morphe Settings.",
+     "options": [
+      {
+       "key": "bypass-auto-download",
+       "title": "Bypass auto-download (manual only)",
+       "description": "Skip automatic background downloads and ModelDownloadManager overrides on startup, keeping AI & ML Model Manager available in Morphe Settings for manual installs.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Backup Health & Pipeline Ledger",
+     "description": "Adds a Backup Health console for failed uploads, a list of local items that have no cloud copy with the likely reason and a retry through Photos' own Back up now scheduler (retry needs the Toolkit patch), plus a local pipeline & storage ledger self-check (spoofed profile, GmsCore binding, local/cloud counts, Doze status).",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Comfort & Cleanup",
+     "description": "Quiet Google Photos: per-card declutter toggles for Explore/Memories promos, photo puzzles, hero banners, suggestion chips, and Google One upsell rings.",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Customizes the Google Photos app name, and optionally replaces launcher icon and in-app logos with one of two icon styles: Photonest Original (amber / orange / green / cream pinwheel on dark green) or Morphe classic (violet / teal / indigo / slate pinwheel).",
+     "options": [
+      {
+       "key": "app-name",
+       "title": "Application name",
+       "description": "The application name displayed on the launcher and system.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Morphe Google Photos",
+       "values": null
+      },
+      {
+       "key": "change-icon",
+       "title": "Change launcher icon & branding",
+       "description": "Replaces the launcher icon, in-app logos, and collapsing pinwheel animation with the icon style chosen below. Turn off to keep the stock Google Photos icons.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "icon-style",
+       "title": "Icon style",
+       "description": "Which icon set to use when \"Change launcher icon & branding\" is on. Photonest Original: amber / orange / green / cream pinwheel on a dark green tile. Morphe classic: violet / teal / indigo / slate pinwheel on the stock background.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "photonest",
+       "values": {
+        "Photonest Original (amber pinwheel, dark green)": "photonest",
+        "Morphe classic (violet / teal pinwheel)": "morphe"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "DCIM & backup folder control",
+     "description": "Prevents Camera/DCIM folders from auto-backing up unless enabled, restores independent Camera folder backup controls & upload status badges, and optionally adds the 'Upload photos only' toggle inside Morphe Settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "decouple-dcim",
+       "title": "Decouple DCIM folders by default",
+       "description": "Treats DCIM subdirectories separately from Camera backup by default. Disable for stock Camera inheritance (e.g. burst camera subfolders); can also be toggled in Morphe Settings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "photos-only-backup",
+       "title": "Upload photos only control",
+       "description": "Controls whether automatic backup skips videos. Default keeps stock backup (photos + videos) while exposing the 'Upload photos only' toggle inside Morphe Settings.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "toggle-off",
+       "values": {
+        "In Morphe Settings (OFF by default)": "toggle-off",
+        "In Morphe Settings (ON by default)": "toggle-on",
+        "Disabled (Stock)": "disabled"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "External storage & USB media scanner",
+     "description": "High-speed 2-phase USB pendrive & external storage media scanner for Google Photos with built-in SAF folder picker UI in Photos Settings, instant replug restore, passthrough zero-overhead default mode, LRU SAF cache, and >200MB video support.",
+     "default": true,
+     "options": [
+      {
+       "key": "bypass200MbLimit",
+       "title": "Bypass 200MB backup file size limit",
+       "description": "Raises scanner max file size to 10 GiB and replaces hardcoded 200 MiB (209715200L) DEX constants if present.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "alwaysMirrorMediaStore",
+       "title": "Always mirror native MediaStore",
+       "description": "Off (recommended): zero-overhead passthrough until a USB/SAF/custom folder is added. On: always mirror MediaStore (for broken OS MediaStore devices).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "customScanRoots",
+       "title": "Custom scan folders (optional)",
+       "description": "Semicolon- or newline-separated absolute directory paths to scan directly (e.g., /storage/usb0/DVR).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Flag Snapshots & Diff",
+     "description": "Save, diff with risk labels, import/export JSON, and roll back Phenotype flag experiments in one tap. Keeps up to 15 local snapshots.",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Floating tab bar",
+     "description": "Enables Floating Menu Bar style switching (Stock / Compact / Minimal), adjustable both at patch time and inside Morphe Settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "default-mode",
+       "title": "Default floating bar style",
+       "description": "Select the initial navigation bar style before or without Morphe Settings customization.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "stock",
+       "values": {
+        "Stock (Classic text labels)": "stock",
+        "Compact (Unselected tabs as icons)": "compact",
+        "Minimal (Icon only)": "icon_only"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Full-Speed Background Network",
+     "description": "Keeps Google Photos at foreground-service priority with optional high-performance Wi-Fi and partial wake locks so uploads and downloads keep full throughput while unfocused. Supports a time-window scheduler, timed boost, and Wi-Fi/charging guards. Default OFF.",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Enables GmsCore / MicroG support and renames package for non-root installs. Leave enabled for standard non-root installs; disable only for rooted system installs using genuine Google Play Services.",
+     "default": true,
+     "options": [
+      {
+       "key": "package-name",
+       "title": "Package name",
+       "description": "Select a preset. To type your own name, use \"Custom package name\" below. Presets: Morphe default (app.morphe.android.apps.photos), Official (com.google.android.apps.photos), Clone (app.morphe.android.apps.photos.clone).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": {
+        "Morphe default": "app.morphe.android.apps.photos",
+        "Official package": "com.google.android.apps.photos",
+        "Clone variant": "app.morphe.android.apps.photos.clone"
+       }
+      },
+      {
+       "key": "custom-package-name",
+       "title": "Custom package name",
+       "description": "Optional. Type your own package name (for example com.example.photos). When filled in, it overrides the \"Package name\" preset above. Leave empty to use the preset. Needs at least two dot-separated parts, each starting with a letter.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Google Photos toolkit",
+     "description": "Enables the Native Media Toolkit, Safe Offload, Storage Cleaner, and resumable Batch Export Queue inside Morphe Settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Library Power",
+     "description": "Smart Views, date-drift audit and a versioned local library manifest export for the on-device photo library.",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds the in-app Morphe Settings hub inside Google Photos Settings, including diagnostics, session logs, and shared settings screens for other Morphe patches.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Phenotype flag manager",
+     "description": "Enables the in-app Phenotype Flag Manager, curated feature flag presets (Ultra Pixel, Modern UI, Editor), and automatic curated flag overrides on startup.",
+     "default": true,
+     "options": [
+      {
+       "key": "apply-curated-presets",
+       "title": "Apply curated flag presets on startup",
+       "description": "Automatically enables curated UI, AI Search, and Editor flag bundles on startup. Turn off to keep stock flags until applied manually in Morphe Settings -> Curated Flag Presets.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Remove telemetry & analytics",
+     "description": "Strips AD_ID permission and Primes/Install analytics receivers and disables HTTP/Firebase telemetry metadata while keeping backups and notifications working.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Restore Made for You & creation downloads",
+     "description": "Restores the Made for You carousel in the Create tab and enables local saving of Creations and Stories without cloud upload.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Share privacy & EXIF scrubber",
+     "description": "Strips tracking parameters (utm_*, fbclid, gclid, si, igsh) from shared links and losslessly scrubs GPS, EXIF, XMP, IPTC, and Motion Photo trailers on outgoing JPEG shares.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Spoof features",
+     "description": "Spoofs a Pixel XL / Pixel 5 device identity for unlimited Google Photos backup, includes Exynos video encoder compatibility fixes, and works standalone with Auto profile selection.",
+     "default": true,
+     "options": [
+      {
+       "key": "default-profile",
+       "title": "Default backup profile",
+       "description": "Select the default spoofing profile used by Google Photos when Morphe Settings is omitted or unchanged.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "auto",
+       "values": {
+        "Auto (Follows backup quality)": "auto",
+        "Hybrid (Pixel XL 4K + Pixel 10 AI)": "hybrid-4k-ai",
+        "Pixel XL (Original quality)": "pixel-xl",
+        "Pixel 5 (Storage saver)": "pixel-5",
+        "Original device (Disabled)": "original"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Storage Rescue Planner",
+     "description": "Dry-run quota and verified free-space audit of on-device photos with keep-recent-days, RAW/HEIC and video skip rules. Never deletes anything without explicit confirmation.",
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Story fonts & Memory carousel",
+     "description": "Fetches Google Sans story fonts on demand for Skottie rendering and enables the organic scrapbook Memory carousel styling and typography.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    },
+    {
+     "name": "Timeline folder filter",
+     "description": "Adds per-folder allowlist / blocklist filtering in Morphe Settings to customize which local device folders appear in the main Photos timeline.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758",
+      "com.google.android.apps.photos@8.2.1.1030301731 (experimental)",
+      "com.google.android.apps.photos@8.2.1.1030128190 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1026567706 (experimental)",
+      "com.google.android.apps.photos@8.2.0.1023899193 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1023737660 (experimental)",
+      "com.google.android.apps.photos@8.1.0.1020990585 (experimental)",
+      "com.google.android.apps.photos@8.0.0.1011730683"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Airstrike200/google-photos-patches",
+   "url": "https://github.com/Airstrike200/google-photos-patches",
+   "stars": 3,
+   "updated": "2026-12-26",
+   "author": "Airstrike200",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Airstrike200/google-photos-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Makes Google Photos dark surfaces true black while keeping light mode untouched.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Back up photos only",
+     "description": "Adds a switch in Morphe Settings that makes automatic backup skip videos. Off until you turn it on. Backing up a video by hand and Free up storage still work.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Customizes the Google Photos app name, and optionally replaces launcher icon and in-app logos with custom branding (violet / teal / indigo / slate pinwheel, hand-drawn style).",
+     "options": [
+      {
+       "key": "app-name",
+       "title": "Application name",
+       "description": "The application name displayed on the launcher and system.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Morphe Google Photos",
+       "values": null
+      },
+      {
+       "key": "change-icon",
+       "title": "Change launcher icon & branding",
+       "description": "Replaces the launcher icon, in-app logos, and collapsing pinwheel animation with custom Morphe branding. Turn off to keep the stock Google Photos icons.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Enables GmsCore / MicroG support and renames package for non-root installs. Leave enabled for standard non-root installs; disable only for rooted system installs using genuine Google Play Services.",
+     "default": true,
+     "options": [
+      {
+       "key": "package-name",
+       "title": "Package name",
+       "description": "Select a preset or tap the field to type a custom package name. Presets: Morphe default (app.morphe.android.apps.photos), Official (com.google.android.apps.photos), Clone (app.morphe.android.apps.photos.clone).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": {
+        "Morphe default": "app.morphe.android.apps.photos",
+        "Official package": "com.google.android.apps.photos",
+        "Clone variant": "app.morphe.android.apps.photos.clone"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Storage toolkit",
+     "description": "Adds Free up Google storage (Safe Offload), Find duplicates, and the resumable export queue to Morphe settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Timeline folder filter",
+     "description": "Adds per-folder allowlist / blocklist filtering in Morphe Settings to customize which local device folders appear in the main Photos timeline.",
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Unlimited backup",
+     "description": "Spoofs a Pixel XL / Pixel 5 device identity for unlimited Google Photos backup, includes Exynos video encoder fixes, and saves Made for You creations locally so they do not burn cloud quota.",
+     "default": true,
+     "options": [
+      {
+       "key": "default-profile",
+       "title": "Default backup profile",
+       "description": "Select the default spoofing profile used by Google Photos when Morphe Settings is omitted or unchanged.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "auto",
+       "values": {
+        "Auto (Follows backup quality)": "auto",
+        "Pixel XL (Original quality)": "pixel-xl",
+        "Pixel 5 (Storage saver)": "pixel-5",
+        "Original device (Disabled)": "original"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hmy0901/GPhotos-MediaScanner",
+   "url": "https://github.com/hmy0901/GPhotos-MediaScanner",
+   "stars": 3,
+   "updated": "2026-12-03",
+   "author": "hmy0901",
+   "description": "Independent local media scanner patch bundle (.mpp, compatible with Morphe) for Google Photos on Android 10+ and FYT UIS7862 head units",
+   "changelogUrl": "https://raw.githubusercontent.com/hmy0901/GPhotos-MediaScanner/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hmy0901/GPhotos-MediaScanner",
+   "patches": [
+    {
+     "name": "Independent media scanner",
+     "description": "Enables Google Photos to discover, display, classify, and back up local photos and videos (including >200MB files) directly from the filesystem and SAF document trees without blocking the UI thread, even when Android's native MediaStore is empty, stale, or broken.",
+     "default": true,
+     "options": [
+      {
+       "key": "bypass200MbLimit",
+       "title": "Bypass 200MB backup file size limit",
+       "description": "Raises hardcoded 200 MiB (209715200 bytes) backup/upload file size limits to 10 GiB. Gracefully skips the bytecode size hook if the target APK uses server-side flags instead of a hardcoded constant.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "customScanRoots",
+       "title": "Custom scan folders (optional)",
+       "description": "Semicolon- or newline-separated absolute directory paths to scan in background workers (e.g., /storage/usb0/DVR;/storage/sdcard1/Dashcam).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "mahfujarr/morphe-google-photos",
+   "url": "https://github.com/mahfujarr/morphe-google-photos",
+   "stars": 1,
+   "updated": "2026-12-25",
+   "author": "mahfujarr",
+   "description": "Morphe Patches for Google Photos and Android Apps",
+   "changelogUrl": "https://raw.githubusercontent.com/mahfujarr/morphe-google-photos/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mahfujarr/morphe-google-photos",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Makes Google Photos dark surfaces true black while keeping light mode untouched.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Auto-download AI models",
+     "description": "Auto-seeds Gemini Nano, Magic Eraser, and MDD editing models so on-device AI tools work without Play Store MDD waits. Leave off for stock on-demand downloads, or enable with bypass mode for manual control in Morphe Settings.",
+     "options": [
+      {
+       "key": "bypass-auto-download",
+       "title": "Bypass auto-download (manual only)",
+       "description": "Skip automatic background downloads and ModelDownloadManager overrides on startup, keeping AI & ML Model Manager available in Morphe Settings for manual installs.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Customizes the Google Photos app name, and optionally replaces launcher icon and in-app logos with custom branding (violet / teal / indigo / slate pinwheel, hand-drawn style).",
+     "options": [
+      {
+       "key": "app-name",
+       "title": "Application name",
+       "description": "The application name displayed on the launcher and system.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Morphe Google Photos",
+       "values": null
+      },
+      {
+       "key": "change-icon",
+       "title": "Change launcher icon & branding",
+       "description": "Replaces the launcher icon, in-app logos, and collapsing pinwheel animation with custom Morphe branding. Turn off to keep the stock Google Photos icons.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "DCIM & backup folder control",
+     "description": "Prevents Camera/DCIM folders from auto-backing up unless enabled, restores independent Camera folder backup controls & upload status badges, and optionally adds the 'Upload photos only' toggle inside Morphe Settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "decouple-dcim",
+       "title": "Decouple DCIM folders by default",
+       "description": "Treats DCIM subdirectories separately from Camera backup by default. Disable for stock Camera inheritance (e.g. burst camera subfolders); can also be toggled in Morphe Settings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "photos-only-backup",
+       "title": "Upload photos only control",
+       "description": "Controls whether automatic backup skips videos. Default keeps stock backup (photos + videos) while exposing the 'Upload photos only' toggle inside Morphe Settings.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "toggle-off",
+       "values": {
+        "In Morphe Settings (OFF by default)": "toggle-off",
+        "In Morphe Settings (ON by default)": "toggle-on",
+        "Disabled (Stock)": "disabled"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "External storage & USB media scanner",
+     "description": "High-speed 2-phase USB pendrive & external storage media scanner for Google Photos with built-in SAF folder picker UI in Photos Settings, instant replug restore, passthrough zero-overhead default mode, LRU SAF cache, and >200MB video support.",
+     "default": true,
+     "options": [
+      {
+       "key": "bypass200MbLimit",
+       "title": "Bypass 200MB backup file size limit",
+       "description": "Raises scanner max file size to 10 GiB and replaces hardcoded 200 MiB (209715200L) DEX constants if present.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "alwaysMirrorMediaStore",
+       "title": "Always mirror native MediaStore",
+       "description": "Off (recommended): zero-overhead passthrough until a USB/SAF/custom folder is added. On: always mirror MediaStore (for broken OS MediaStore devices).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "customScanRoots",
+       "title": "Custom scan folders (optional)",
+       "description": "Semicolon- or newline-separated absolute directory paths to scan directly (e.g., /storage/usb0/DVR).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Floating tab bar",
+     "description": "Enables Floating Menu Bar style switching (Stock / Compact / Minimal), adjustable both at patch time and inside Morphe Settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "default-mode",
+       "title": "Default floating bar style",
+       "description": "Select the initial navigation bar style before or without Morphe Settings customization.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "stock",
+       "values": {
+        "Stock (Classic text labels)": "stock",
+        "Compact (Unselected tabs as icons)": "compact",
+        "Minimal (Icon only)": "icon_only"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Enables GmsCore / MicroG support and renames package for non-root installs. Leave enabled for standard non-root installs; disable only for rooted system installs using genuine Google Play Services.",
+     "default": true,
+     "options": [
+      {
+       "key": "package-name",
+       "title": "Package name",
+       "description": "Select a preset or tap the field to type a custom package name. Presets: Morphe default (app.morphe.android.apps.photos), Official (com.google.android.apps.photos), Clone (app.morphe.android.apps.photos.clone).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.photos",
+       "values": {
+        "Morphe default": "app.morphe.android.apps.photos",
+        "Official package": "com.google.android.apps.photos",
+        "Clone variant": "app.morphe.android.apps.photos.clone"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Google Photos toolkit",
+     "description": "Enables the Native Media Toolkit, Safe Offload, Storage Cleaner, and resumable Batch Export Queue inside Morphe Settings.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds the in-app Morphe Settings hub inside Google Photos Settings, including diagnostics, session logs, and shared settings screens for other Morphe patches.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Phenotype flag manager",
+     "description": "Enables the in-app Phenotype Flag Manager, curated feature flag presets (Ultra Pixel, Modern UI, Editor), and automatic curated flag overrides on startup.",
+     "default": true,
+     "options": [
+      {
+       "key": "apply-curated-presets",
+       "title": "Apply curated flag presets on startup",
+       "description": "Automatically enables curated UI, AI Search, and Editor flag bundles on startup. Turn off to keep stock flags until applied manually in Morphe Settings -> Curated Flag Presets.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Remove telemetry & analytics",
+     "description": "Strips AD_ID permission and Primes/Install analytics receivers and disables HTTP/Firebase telemetry metadata while keeping backups and notifications working.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Restore Made for You & creation downloads",
+     "description": "Restores the Made for You carousel in the Create tab and enables local saving of Creations and Stories without cloud upload.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Share privacy & EXIF scrubber",
+     "description": "Strips tracking parameters (utm_*, fbclid, gclid, si, igsh) from shared links and losslessly scrubs GPS, EXIF, XMP, IPTC, and Motion Photo trailers on outgoing JPEG shares.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Spoof features",
+     "description": "Spoofs a Pixel XL / Pixel 5 device identity for unlimited Google Photos backup, includes Exynos video encoder compatibility fixes, and works standalone with Auto profile selection.",
+     "default": true,
+     "options": [
+      {
+       "key": "default-profile",
+       "title": "Default backup profile",
+       "description": "Select the default spoofing profile used by Google Photos when Morphe Settings is omitted or unchanged.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "auto",
+       "values": {
+        "Auto (Follows backup quality)": "auto",
+        "Hybrid (Pixel XL 4K + Pixel 10 AI)": "hybrid-4k-ai",
+        "Pixel XL (Original quality)": "pixel-xl",
+        "Pixel 5 (Storage saver)": "pixel-5",
+        "Original device (Disabled)": "original"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Story fonts & Memory carousel",
+     "description": "Fetches Google Sans story fonts on demand for Skottie rendering and enables the organic scrapbook Memory carousel styling and typography.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    },
+    {
+     "name": "Timeline folder filter",
+     "description": "Adds per-folder allowlist / blocklist filtering in Morphe Settings to customize which local device folders appear in the main Photos timeline.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.photos@8.4.0.1038368332 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1035852144 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1034681970 (experimental)",
+      "com.google.android.apps.photos@8.3.0.1032258758"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ryan-c-official/morphe-patches",
+   "url": "https://github.com/ryan-c-official/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-26",
+   "author": "ryan-c-official",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/ryan-c-official/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ryan-c-official/morphe-patches",
+   "patches": [
+    {
+     "name": "Fix set wallpaper crash",
+     "description": "Stops Photos dying with ActivityNotFoundException when the media viewer launches its set-wallpaper cropper. If the cropper activity is not resolvable on the installed build, the intent is re-resolved without the explicit component so the platform's own set-as handler takes it; if nothing can handle it the launch is skipped instead of crashing the app.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

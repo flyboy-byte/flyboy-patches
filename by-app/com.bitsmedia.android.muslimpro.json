@@ -1,0 +1,118 @@
+{
+ "package": "com.bitsmedia.android.muslimpro",
+ "name": "Muslim Pro",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable Play license check",
+     "description": "Stops the Google Play license check from blocking the patched app with a \"Get this app from Play\" screen.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.bitsmedia.android.muslimpro@17.12.3",
+      "com.bitsmedia.android.muslimpro@17.12.4"
+     ]
+    },
+    {
+     "name": "Disable Ummah swipe",
+     "description": "Removes the \"Swipe up to Ummah\" hint and stops the swipe from jumping to the Ummah tab.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.bitsmedia.android.muslimpro@17.12.3",
+      "com.bitsmedia.android.muslimpro@17.12.4"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics and tracking.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.bitsmedia.android.muslimpro@17.12.3",
+      "com.bitsmedia.android.muslimpro@17.12.4"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes \"Continue with Google\" work by signing in through microG RE (GmsCore) instead of Google Play services. Needs microG RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.bitsmedia.android.muslimpro@17.12.3",
+      "com.bitsmedia.android.muslimpro@17.12.4"
+     ]
+    },
+    {
+     "name": "Hide Alipay+ Rewards",
+     "description": "Removes the Alipay+ Rewards card and the cube icon in the header.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.bitsmedia.android.muslimpro@17.12.3",
+      "com.bitsmedia.android.muslimpro@17.12.4"
+     ]
+    },
+    {
+     "name": "Hide Guest Pass",
+     "description": "Removes the gift icon in the header and the invite section and row in the profile.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.bitsmedia.android.muslimpro@17.12.3",
+      "com.bitsmedia.android.muslimpro@17.12.4"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes banner, full-screen, app open and rewarded ads.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.bitsmedia.android.muslimpro@17.12.3",
+      "com.bitsmedia.android.muslimpro@17.12.4"
+     ]
+    },
+    {
+     "name": "Material You",
+     "description": "Uses your wallpaper's colors (Android 12+).",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.bitsmedia.android.muslimpro@17.12.3",
+      "com.bitsmedia.android.muslimpro@17.12.4"
+     ]
+    },
+    {
+     "name": "Premium unlock",
+     "description": "Unlocks Premium on the device: no ads, no upgrade banners and the Premium-only features that do not need the server.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "com.bitsmedia.android.muslimpro@17.12.3",
+      "com.bitsmedia.android.muslimpro@17.12.4"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.bitsmedia.android.muslimpro@17.12.3",
+      "com.bitsmedia.android.muslimpro@17.12.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

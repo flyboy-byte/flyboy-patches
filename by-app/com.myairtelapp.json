@@ -1,0 +1,78 @@
+{
+ "package": "com.myairtelapp",
+ "name": "Airtel",
+ "bundles": [
+  {
+   "repo": "tokudai-vs/tokudai-patches",
+   "url": "https://github.com/tokudai-vs/tokudai-patches",
+   "stars": 3,
+   "updated": "2026-12-24",
+   "author": "tokudai-vs",
+   "description": "Ad-free experience, UI cleanup, and MicroG-RE GmsCore notification support for MyGate.",
+   "changelogUrl": "https://raw.githubusercontent.com/tokudai-vs/tokudai-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=tokudai-vs/tokudai-patches",
+   "patches": [
+    {
+     "name": "Clean bottom navigation",
+     "description": "Removes Finance (pay/money) and Shop tabs from the Airtel bottom navigation bar.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Debloat home screen",
+     "description": "Removes promotional cards, finance/loan widgets, OTT banners, and loan/FD/card search hints from the home screen.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Debloat side menu",
+     "description": "Removes promotional, financial, and non-essential entries from the Airtel side navigation drawer.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Disable environment checks",
+     "description": "Disables Java and native root, Frida, Magisk, debugger, and emulator environment checks.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Disable license check",
+     "description": "Disables PairIP license verification and its termination runnable.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide QR scanner",
+     "description": "Hides the top-right QR scanner button and floating Scan any QR pill across Airtel screens.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Prevent early termination",
+     "description": "Neutralizes Talsec threat receivers, delayed exit runnables, and process termination calls.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Spoof app signature",
+     "description": "Spoofs the Airtel app signing digest and Play Store installer check for re-signed APKs.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Strip app permissions",
+     "description": "Removes unnecessary manifest permissions and disables the contextual permissions prompt.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Use standard API endpoints",
+     "description": "Routes OTP verification and profile calls through standard v1 endpoints instead of v2 cryptogram endpoints.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "package": "com.mecom.bt",
+ "name": "B.T.",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Blocks the website's ad requests inside the article WebView.",
+     "default": true,
+     "versions": [
+      "com.mecom.Berlingske@4.5.8",
+      "com.mecom.bt@4.5.8"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.mecom.Berlingske@4.5.8",
+      "com.mecom.bt@4.5.8"
+     ]
+    },
+    {
+     "name": "Follow system text size",
+     "description": "Shows articles in the text size set on your phone.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.mecom.Berlingske@4.5.8",
+      "com.mecom.bt@4.5.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

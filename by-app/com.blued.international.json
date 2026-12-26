@@ -1,0 +1,36 @@
+{
+ "package": "com.blued.international",
+ "name": "HeeSay",
+ "bundles": [
+  {
+   "repo": "Cloud69-straight/glowing-winner",
+   "url": "https://github.com/Cloud69-straight/glowing-winner",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "Cloud69-straight",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Cloud69-straight/glowing-winner/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Cloud69-straight/glowing-winner",
+   "patches": [
+    {
+     "name": "Remove Discover Voice Rooms",
+     "description": "Filters out chatroom/voice-room recommendations from the Discover feed.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Remove Nearby MREC Ads",
+     "description": "Prevents Nearby adapter from inserting MREC ad rows (and empty gaps) into the grid.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Unlock SVIP & Remove Ads",
+     "description": "Forces SVIP status (v.a() = 1) to hide SVIP banners, clear local ads, and bypass client-side SVIP paywalls.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

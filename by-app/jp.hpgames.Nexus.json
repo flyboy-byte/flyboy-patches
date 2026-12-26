@@ -1,0 +1,70 @@
+{
+ "package": "jp.hpgames.Nexus",
+ "name": "シノネク",
+ "bundles": [
+  {
+   "repo": "koonplo/dimen",
+   "url": "https://github.com/koonplo/dimen",
+   "stars": 1,
+   "updated": "2026-12-25",
+   "author": "koonplo",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/koonplo/dimen/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=koonplo/dimen",
+   "patches": [
+    {
+     "name": "Change app name",
+     "description": "Changes the app name shown on the home screen and in system settings.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Custom name displayed for the app on the home screen and in Android settings.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "シノネク+",
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Clone app",
+     "description": "Changes the app package name so the patched game can be installed alongside the original app or another clone.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Unique Android package name for the cloned app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "jp.hpgames.Nexus.clone",
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Unlock frame rate",
+     "description": "Raises the game's fixed 30 FPS limit to the selected frame rate. 120 FPS needs a display that supports 120 Hz.",
+     "default": true,
+     "options": [
+      {
+       "key": "targetFrameRate",
+       "title": "Target frame rate",
+       "description": "The frame rate the game runs at instead of 30 FPS.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 60,
+       "values": {
+        "60 FPS": 60,
+        "120 FPS": 120
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

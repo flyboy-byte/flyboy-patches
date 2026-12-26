@@ -1,0 +1,36 @@
+{
+ "package": "cz.destil.settleup",
+ "name": "Settle Up",
+ "bundles": [
+  {
+   "repo": "Kecerim24/morphe-patches",
+   "url": "https://github.com/Kecerim24/morphe-patches",
+   "stars": 4,
+   "updated": "2026-10-22",
+   "author": "Kecerim24",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Kecerim24/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Kecerim24/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes the rewarded ads shown after adding expenses.",
+     "default": true,
+     "versions": [
+      "cz.destil.settleup@any (experimental)",
+      "cz.destil.settleup@11.0.2280"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks all premium features that the app gates on the client.",
+     "default": true,
+     "versions": [
+      "cz.destil.settleup@any (experimental)",
+      "cz.destil.settleup@11.0.2280"
+     ]
+    }
+   ]
+  }
+ ]
+}

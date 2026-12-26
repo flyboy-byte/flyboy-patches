@@ -1,0 +1,74 @@
+{
+ "package": "com.meetrixonline.drawnames",
+ "name": "DrawNames",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 40,
+   "updated": "2026-12-26",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Block analytics & tracking",
+     "description": "Stops the app's analytics, ad measurement, and marketing services.",
+     "category": "Privacy",
+     "versions": [
+      "com.meetrixonline.drawnames@1.81.24 (experimental)",
+      "com.meetrixonline.drawnames@1.81.27 (experimental)",
+      "com.meetrixonline.drawnames@1.81.28",
+      "com.meetrixonline.drawnames@1.81.31"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in with Google through GmsCore instead of Google Play services.",
+     "category": "Setup",
+     "options": [
+      {
+       "key": "cloneApp",
+       "title": "Clone app",
+       "description": "Installs the patched app beside the stock app. When off, the patched app keeps DrawNames's package name, and the stock app has to be uninstalled first.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name to install the patched app under when Clone app is on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.mobilestream.drawnames",
+       "values": {
+        "Default": "app.mobilestream.drawnames"
+       }
+      }
+     ],
+     "versions": [
+      "com.meetrixonline.drawnames@1.81.24 (experimental)",
+      "com.meetrixonline.drawnames@1.81.27 (experimental)",
+      "com.meetrixonline.drawnames@1.81.28",
+      "com.meetrixonline.drawnames@1.81.31"
+     ]
+    },
+    {
+     "name": "Strip affiliate links",
+     "description": "Opens gift links at the store's own page, without DrawNames' affiliate tag.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.meetrixonline.drawnames@1.81.24 (experimental)",
+      "com.meetrixonline.drawnames@1.81.27 (experimental)",
+      "com.meetrixonline.drawnames@1.81.28",
+      "com.meetrixonline.drawnames@1.81.31"
+     ]
+    }
+   ]
+  }
+ ]
+}

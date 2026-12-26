@@ -1,0 +1,97 @@
+{
+ "package": "com.falconnew.live",
+ "name": "FalconCast",
+ "bundles": [
+  {
+   "repo": "ginDoki19/gin-patches",
+   "url": "https://gitlab.com/ginDoki19/gin-patches",
+   "stars": 4,
+   "updated": "",
+   "author": "ginDoki19",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=ginDoki19/gin-patches",
+   "patches": [
+    {
+     "name": "Hide FalconCast logo in player",
+     "description": "Hides the FalconCast icon watermark in the player without changing the app icon or other layouts.",
+     "default": true,
+     "versions": [
+      "com.falconnew.live@4.3.4"
+     ]
+    },
+    {
+     "name": "Hide playback controls at stream open",
+     "description": "Disables Media3 auto-show before the first player attachment and hides at stream start, fullscreen changes, and PiP return. Controls remain user-accessible.",
+     "default": true,
+     "versions": [
+      "com.falconnew.live@4.3.4"
+     ]
+    },
+    {
+     "name": "Pin FalconCast categories",
+     "description": "Long-press a category to pin it, move it, or unpin it. The order is saved.",
+     "default": true,
+     "versions": [
+      "com.falconnew.live@4.3.4"
+     ]
+    },
+    {
+     "name": "Remove ads & restrictions",
+     "description": "Removes FalconCast ad and promo surfaces, with optional notification, update, environment-check, and native/telemetry controls.",
+     "default": true,
+     "options": [
+      {
+       "key": "hidePromoMarquee",
+       "title": "Hide promo announcement bar",
+       "description": "Clears the configured announcement and hides the Player and event-feed message cards.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removePushNotifications",
+       "title": "Remove push notifications",
+       "description": "Disables FalconCast push delivery and removes its notification prompt and app push entry point.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassUpdateGate",
+       "title": "Bypass update & force-update screen",
+       "description": "Skips the server-version update screen on startup; app content and network requests are retained.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassEnvironmentChecks",
+       "title": "Bypass root & sniffer checks",
+       "description": "Skips the optional RootBeer request gate. The native decoder bridge also replaces its signer/tamper gate for patched-build compatibility.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripNativeAndTelemetryBloat",
+       "title": "Strip native & telemetry bloat",
+       "description": "Removes FalconCast's now-unused native decoder library and selected analytics/ad declarations; Firebase Remote Config remains.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.falconnew.live@4.3.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

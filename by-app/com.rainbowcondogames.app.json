@@ -1,0 +1,35 @@
+{
+ "package": "com.rainbowcondogames.app",
+ "name": "Rainbow Condo",
+ "bundles": [
+  {
+   "repo": "SharkyA7/Rainbow-Condo-Patches",
+   "url": "https://github.com/SharkyA7/Rainbow-Condo-Patches",
+   "stars": 1,
+   "updated": "2026-12-10",
+   "author": "SharkyA7",
+   "description": "This is Morphe Patches for Rainbow Condo app",
+   "changelogUrl": "https://raw.githubusercontent.com/SharkyA7/Rainbow-Condo-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=SharkyA7/Rainbow-Condo-Patches",
+   "patches": [
+    {
+     "name": "Disable Ads Completely",
+     "description": "Makes GameAds.getsAds() always return false. No ads for any user.",
+     "default": true,
+     "versions": [
+      "com.rainbowcondogames.app@0.1.0",
+      "com.rainbowcondogames.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Prevent Ad Loading",
+     "description": "Makes GameAds.mightShow() always return false. Ad system never initializes.",
+     "versions": [
+      "com.rainbowcondogames.app@0.1.0",
+      "com.rainbowcondogames.app@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

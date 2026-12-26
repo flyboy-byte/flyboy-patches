@@ -1,0 +1,34 @@
+{
+ "package": "com.sgnoogle.tickdrop",
+ "name": "Tickdrop",
+ "bundles": [
+  {
+   "repo": "danieleavolio/lovaion-patches",
+   "url": "https://github.com/danieleavolio/lovaion-patches",
+   "stars": 5,
+   "updated": "2026-11-06",
+   "author": "danieleavolio",
+   "description": "Morphe patches for Cinemaniac and Column",
+   "changelogUrl": "https://raw.githubusercontent.com/danieleavolio/lovaion-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=danieleavolio/lovaion-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables the PairIP license check so a re-signed build of Tickdrop starts instead of being refused. Required by every other patch.",
+     "default": true,
+     "versions": [
+      "com.sgnoogle.tickdrop@1.9.6"
+     ]
+    },
+    {
+     "name": "Unlock Plus",
+     "description": "Forces the Plus entitlement to always resolve as active, unlocking the premium skins, the unlimited tasks, pinning and backup.",
+     "default": true,
+     "versions": [
+      "com.sgnoogle.tickdrop@1.9.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

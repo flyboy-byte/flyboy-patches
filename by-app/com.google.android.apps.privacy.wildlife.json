@@ -1,0 +1,70 @@
+{
+ "package": "com.google.android.apps.privacy.wildlife",
+ "name": "VPN by Google",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Allow client eligibility UI bypass",
+     "description": "Experimental client-UI-only override for VPN by Google: lets the app attempt provisioning even when cached/server account eligibility says the account is not allowed. It does not unlock or guarantee the VPN service; Google account/location eligibility, Play Integrity attestation and PPN provisioning remain server-validated. Off by default.",
+     "category": "Experimental",
+     "versions": [
+      "com.google.android.apps.privacy.wildlife@2026.12.12.1042813214.0-release"
+     ]
+    },
+    {
+     "name": "Debloat manifest",
+     "description": "Disables the exported Compose preview activity, the hidden debug flags editor, the AppDoctor diagnostic receiver, WorkManager diagnostics receiver and the generated remotecallback relay in the manifest. Keeps the VPN service, tile, notifications, settings and account providers.",
+     "default": true,
+     "category": "Debloat",
+     "versions": [
+      "com.google.android.apps.privacy.wildlife@2026.12.12.1042813214.0-release"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Stops Cobalt event logs, Westworld engagement/UI telemetry, OneGoogle Streamz metrics, the app's Clearcut event logger and Primes metric transmission in VPN by Google, and disables the Primes lifeboat receiver and HTTP telemetry metadata. VPN provisioning, account eligibility and Play Integrity checks are untouched and still server-validated.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.google.android.apps.privacy.wildlife@2026.12.12.1042813214.0-release"
+     ]
+    },
+    {
+     "name": "Google Sign-In support",
+     "description": "Enables native MicroG/GmsCore Google Sign-In compatibility for VPN by Google after re-signing: original-certificate identity metadata, package visibility, account permissions and bundled Play Services availability checks. Requires an installed MicroG/gmsCore fork with a signed-in Google account; Google account eligibility, Play Integrity and VPN provisioning checks still apply.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.privacy.wildlife@2026.12.12.1042813214.0-release"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a Morphe settings menu with recovery, backup/restore, telemetry controls and the Telegram updates link, reachable from a bottom-right Morphe 'M' FAB on VPN's settings screen and a launcher shortcut. Also adds a 'VPN by Google' launcher alias for the app's own settings screen because the stock app has no launcher icon.",
+     "default": true,
+     "category": "Settings",
+     "versions": [
+      "com.google.android.apps.privacy.wildlife@2026.12.12.1042813214.0-release"
+     ]
+    },
+    {
+     "name": "Non-Google device compatibility",
+     "description": "Makes VPN by Google cooperate on non-Pixel/non-Google devices: forces the Pixel VPN device flag query true, allows VPN on mobile networks instead of the carrier-config default, adds an optional country-level wider IP region request, uses AOSP system VPN settings when the Pixel Settings activities are missing, and safely handles the missing Google AdvancedVpnContentProvider calls. Google account eligibility, Play Integrity and VPN provisioning remain server-validated.",
+     "default": true,
+     "category": "Compatibility",
+     "versions": [
+      "com.google.android.apps.privacy.wildlife@2026.12.12.1042813214.0-release"
+     ]
+    }
+   ]
+  }
+ ]
+}

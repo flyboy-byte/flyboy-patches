@@ -1,0 +1,112 @@
+{
+ "package": "com.samsung.android.game.gamehome",
+ "name": "Gaming Hub",
+ "bundles": [
+  {
+   "repo": "ratatabananana-bit/gaming-hub-morphe-patches",
+   "url": "https://github.com/ratatabananana-bit/gaming-hub-morphe-patches",
+   "stars": 4,
+   "updated": "2026-10-24",
+   "author": "ratatabananana-bit",
+   "description": "Morphe patches for Samsung Gaming Hub: hide Recommended for you, Top instant plays and the Events gift icon",
+   "changelogUrl": "https://raw.githubusercontent.com/ratatabananana-bit/gaming-hub-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ratatabananana-bit/gaming-hub-morphe-patches",
+   "patches": [
+    {
+     "name": "Hide Events button",
+     "description": "Removes the gift icon in the top right of the home screen that opens the Events page.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.game.gamehome@any (experimental)",
+      "com.samsung.android.game.gamehome@8.0.05.8"
+     ]
+    },
+    {
+     "name": "Hide Instant Plays history",
+     "description": "Removes the Instant Plays history section from the top of My games.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.game.gamehome@any (experimental)",
+      "com.samsung.android.game.gamehome@8.0.05.8"
+     ]
+    },
+    {
+     "name": "Hide Popular Instant Plays categories",
+     "description": "Removes the \"Popular Instant Plays categories\" row from the home screen.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.game.gamehome@any (experimental)",
+      "com.samsung.android.game.gamehome@8.0.05.8"
+     ]
+    },
+    {
+     "name": "Hide Recommended for you",
+     "description": "Removes the \"Recommended for you\" row from the home screen.",
+     "default": true,
+     "options": [
+      {
+       "key": "rowTitles",
+       "title": "Row titles",
+       "description": "Title of the row to hide, as shown in the app. Separate alternative titles (for example other languages) with '|'.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Recommended for you",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.samsung.android.game.gamehome@any (experimental)",
+      "com.samsung.android.game.gamehome@8.0.05.8"
+     ]
+    },
+    {
+     "name": "Hide Top instant plays",
+     "description": "Removes the \"Top instant plays\" row from the home screen.",
+     "default": true,
+     "options": [
+      {
+       "key": "rowTitles",
+       "title": "Row titles",
+       "description": "Title of the row to hide, as shown in the app. Separate alternative titles (for example other languages) with '|'.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Top instant plays",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.samsung.android.game.gamehome@any (experimental)",
+      "com.samsung.android.game.gamehome@8.0.05.8"
+     ]
+    },
+    {
+     "name": "Local play history",
+     "description": "Experimental. Shows your play history in the gamer profile, computed on the device from Android's usage data instead of Samsung's server, and stops account-only requests to Samsung's server that fail without a Samsung account. Requires usage data access for Gaming Hub in Android settings.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.game.gamehome@any (experimental)",
+      "com.samsung.android.game.gamehome@8.0.05.8"
+     ]
+    },
+    {
+     "name": "Skip mandatory sign-in",
+     "description": "Experimental. Opens Gaming Hub without the mandatory Samsung account sign-in. Required for any patched Gaming Hub, because Samsung account sign-in only works with the original Samsung signature. Features that need an account will not work.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.game.gamehome@any (experimental)",
+      "com.samsung.android.game.gamehome@8.0.05.8"
+     ]
+    },
+    {
+     "name": "Use Android game list",
+     "description": "Fills My games with installed apps that Android marks as games. Required for any patched Gaming Hub, because Samsung's game service refuses apps that are not signed by Samsung.",
+     "default": true,
+     "versions": [
+      "com.samsung.android.game.gamehome@any (experimental)",
+      "com.samsung.android.game.gamehome@8.0.05.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

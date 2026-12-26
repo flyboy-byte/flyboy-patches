@@ -1,0 +1,143 @@
+{
+ "package": "in.cricketexchange.app.cricketexchange",
+ "name": "CREX - Just Cricket",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 164,
+   "updated": "2026-12-26",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads. Rewarded videos no longer give rewards.",
+     "default": true,
+     "versions": [
+      "in.cricketexchange.app.cricketexchange@26.12.04"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Premium and removes ads. FanCode streams stay locked.",
+     "default": true,
+     "versions": [
+      "in.cricketexchange.app.cricketexchange@26.12.04"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Paresh-Maheshwari/paresh-patches",
+   "url": "https://gitlab.com/Paresh-Maheshwari/paresh-patches",
+   "stars": 76,
+   "updated": "2026-11-01",
+   "author": "Paresh-Maheshwari",
+   "description": "Morphe patches",
+   "changelogUrl": "https://gitlab.com/Paresh-Maheshwari/paresh-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=Paresh-Maheshwari/paresh-patches",
+   "patches": [
+    {
+     "name": "CREX Premium",
+     "description": "Unlocks premium features and removes ads.",
+     "default": true,
+     "versions": [
+      "in.cricketexchange.app.cricketexchange@26.04.05"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "darkbyteprojects/darkbyte-patches",
+   "url": "https://github.com/darkbyteprojects/darkbyte-patches",
+   "stars": 5,
+   "updated": "2026-12-26",
+   "author": "darkbyteprojects",
+   "description": "Custom morphe patches for android apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/darkbyteprojects/darkbyte-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=darkbyteprojects/darkbyte-patches",
+   "patches": [
+    {
+     "name": "MicroG support",
+     "description": "Redirects Google Play Services and Credential Manager to Morphe MicroG (or a custom GmsCore vendor group ID) so Google Sign-In works on re-signed builds.",
+     "default": true,
+     "options": [
+      {
+       "key": "gmsCoreVendorGroupId",
+       "title": "GmsCore vendor group ID",
+       "description": "Package prefix of the installed GmsCore / MicroG provider (e.g. app.morphe -> app.morphe.android.gms).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe",
+       "values": {
+        "Morphe MicroG (app.morphe)": "app.morphe",
+        "ReVanced microG (app.revanced)": "app.revanced",
+        "Vanced microG (com.mgoogle)": "com.mgoogle",
+        "Upstream microG (org.microg)": "org.microg"
+       }
+      },
+      {
+       "key": "spoofedSignatureSha1",
+       "title": "Original signing certificate SHA-1",
+       "description": "SHA-1 of CREX's original signing certificate, presented by MicroG for Google Sign-In.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "6f9e505d730a0922cab55cae561e7876b845c053",
+       "values": null
+      }
+     ],
+     "versions": [
+      "in.cricketexchange.app.cricketexchange@26.12.05"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks fancode 5-minute stream limit and removes ads.",
+     "default": true,
+     "versions": [
+      "in.cricketexchange.app.cricketexchange@26.12.05"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ayanrajpoot10/morphe-patches",
+   "url": "https://github.com/ayanrajpoot10/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-20",
+   "author": "ayanrajpoot10",
+   "description": "Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/ayanrajpoot10/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ayanrajpoot10/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Dynamic Splash",
+     "description": "Disables the dynamic splash and removes its delay, keeping the CREX logo while the app loads.",
+     "default": true,
+     "versions": [
+      "in.cricketexchange.app.cricketexchange@26.12.04"
+     ]
+    },
+    {
+     "name": "Unlock FanCode",
+     "description": "Removes the 5-minute FanCode watch limit.",
+     "default": true,
+     "versions": [
+      "in.cricketexchange.app.cricketexchange@26.12.04"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Premium and removes ads. FanCode streams stay locked.",
+     "default": true,
+     "versions": [
+      "in.cricketexchange.app.cricketexchange@26.12.04"
+     ]
+    }
+   ]
+  }
+ ]
+}

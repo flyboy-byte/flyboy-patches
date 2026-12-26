@@ -1,0 +1,196 @@
+{
+ "package": "com.google.android.apps.docs",
+ "name": "Google Drive",
+ "bundles": [
+  {
+   "repo": "JoFSlash/morphe-patches",
+   "url": "https://github.com/JoFSlash/morphe-patches",
+   "stars": 48,
+   "updated": "2026-12-22",
+   "author": "JoFSlash",
+   "description": "Morphe patches for 50+ Android apps (Quora, Booking.com, YouTube Kids, Steam, Viber, 1DM, IMDb and more): hide ads, block trackers, sign in with MicroG. No root needed.",
+   "changelogUrl": "https://raw.githubusercontent.com/JoFSlash/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JoFSlash/morphe-patches",
+   "patches": [
+    {
+     "name": "App lock",
+     "description": "Asks for your fingerprint, face or the phone's PIN when Drive is opened, and hides it in the recent apps' preview on Android 13 or newer. Only locks this app: the official Drive and Android's file picker still show the files.",
+     "category": "Privacy",
+     "options": [
+      {
+       "key": "lockAfter",
+       "title": "Lock again",
+       "description": "How long after you leave Drive it asks again.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "60",
+       "values": {
+        "Right away": "0",
+        "After 1 minute": "60",
+        "After 5 minutes": "300"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.docs@2.26.492.0.all.alldpi",
+      "com.google.android.apps.docs@any (experimental)"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "Makes the background and the file list pure black instead of dark gray in the dark theme, which saves battery on OLED screens. Buttons and menus keep their colors.",
+     "category": "App",
+     "versions": [
+      "com.google.android.apps.docs@2.26.492.0.all.alldpi",
+      "com.google.android.apps.docs@any (experimental)"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Installs the patched app next to the official Drive, which can't be replaced because it is a system app on most phones, and signs in through MicroG-RE instead of Google Play services. Needs MicroG-RE installed, with your Google account added to it. The patched app doesn't work without this patch.",
+     "default": true,
+     "category": "App",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown under the patched app's launcher icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Drive Clone",
+       "values": {
+        "Default": "Drive Clone",
+        "Drive": "Drive"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.docs@2.26.492.0.all.alldpi",
+      "com.google.android.apps.docs@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Gemini",
+     "description": "Hides Ask Gemini, summaries and Gemini's other features, as in accounts that don't have them.",
+     "category": "Ads and promos",
+     "versions": [
+      "com.google.android.apps.docs@2.26.492.0.all.alldpi",
+      "com.google.android.apps.docs@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Get more storage",
+     "description": "Hides the Get more storage button in the side menu. How much space is used stays.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.google.android.apps.docs@2.26.492.0.all.alldpi",
+      "com.google.android.apps.docs@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Google One banners",
+     "description": "Hides the Google One banners about storage above the file lists. Drive's side menu still shows how much space is used.",
+     "default": true,
+     "category": "Ads and promos",
+     "versions": [
+      "com.google.android.apps.docs@2.26.492.0.all.alldpi",
+      "com.google.android.apps.docs@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide promos",
+     "description": "Hides the pop-ups and tips about Drive's features, requests to rate the app and reminders to update it.",
+     "default": true,
+     "category": "Ads and promos",
+     "versions": [
+      "com.google.android.apps.docs@2.26.492.0.all.alldpi",
+      "com.google.android.apps.docs@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide scan button",
+     "description": "Hides the camera button above the + button. Scanning stays in the + menu.",
+     "category": "Layout",
+     "versions": [
+      "com.google.android.apps.docs@2.26.492.0.all.alldpi",
+      "com.google.android.apps.docs@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide tabs",
+     "description": "Hides the Home and Starred tabs in the bottom bar. Which tabs are hidden can be changed in the patch's options; Files always stays.",
+     "category": "Layout",
+     "options": [
+      {
+       "key": "home",
+       "title": "Hide Home",
+       "description": null,
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "starred",
+       "title": "Hide Starred",
+       "description": null,
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "shared",
+       "title": "Hide Shared",
+       "description": null,
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.docs@2.26.492.0.all.alldpi",
+      "com.google.android.apps.docs@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove unneeded permissions",
+     "description": "Removes access to the phone's contacts and to Gmail's data. Sharing doesn't suggest people from the phone's contacts any more.",
+     "category": "Privacy",
+     "versions": [
+      "com.google.android.apps.docs@2.26.492.0.all.alldpi",
+      "com.google.android.apps.docs@any (experimental)"
+     ]
+    },
+    {
+     "name": "Start tab",
+     "description": "Always opens Drive on the Files tab, instead of the tab that was open last (Home at first). Another tab can be chosen in the patch's options.",
+     "default": true,
+     "category": "App",
+     "options": [
+      {
+       "key": "tab",
+       "title": "Tab",
+       "description": "The tab Drive opens on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Drives",
+       "values": {
+        "Files": "Drives",
+        "Home": "Home",
+        "Starred": "Starred",
+        "Shared": "Shared"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.docs@2.26.492.0.all.alldpi",
+      "com.google.android.apps.docs@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

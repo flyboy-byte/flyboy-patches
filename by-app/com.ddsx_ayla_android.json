@@ -1,0 +1,50 @@
+{
+ "package": "com.ddsx_ayla_android",
+ "name": "De'Longhi Comfort",
+ "bundles": [
+  {
+   "repo": "NekoGryphou/gryphous-morphe-patches",
+   "url": "https://github.com/NekoGryphou/gryphous-morphe-patches",
+   "stars": 12,
+   "updated": "2026-10-26",
+   "author": "NekoGryphou",
+   "description": "A collection of Morphe patches for Android apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/NekoGryphou/gryphous-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=NekoGryphou/gryphous-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable login location requirement",
+     "description": "Allows login and registration without granting location permission.",
+     "default": true,
+     "versions": [
+      "com.ddsx_ayla_android@5.1.5"
+     ]
+    },
+    {
+     "name": "Disable notification permission prompt",
+     "description": "Prevents De'Longhi Comfort from asking to enable notifications.",
+     "default": true,
+     "versions": [
+      "com.ddsx_ayla_android@5.1.5"
+     ]
+    },
+    {
+     "name": "Disable review request dialog",
+     "description": "Prevents De'Longhi Comfort from asking to rate the app.",
+     "default": true,
+     "versions": [
+      "com.ddsx_ayla_android@5.1.5"
+     ]
+    },
+    {
+     "name": "Hide shared-devices incident popup",
+     "description": "Prevents the GetReceivedShares-003 incident popup from appearing.",
+     "default": true,
+     "versions": [
+      "com.ddsx_ayla_android@5.1.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

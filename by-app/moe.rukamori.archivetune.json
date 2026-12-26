@@ -1,0 +1,83 @@
+{
+ "package": "moe.rukamori.archivetune",
+ "name": "ArchiveTune",
+ "bundles": [
+  {
+   "repo": "timtkdb/archivetune-microg-patches",
+   "url": "https://github.com/timtkdb/archivetune-microg-patches",
+   "stars": 4,
+   "updated": "2026-12-21",
+   "author": "timtkdb",
+   "description": "MicroG RE compatibility and filter visability patch for ArchiveTune",
+   "changelogUrl": "https://raw.githubusercontent.com/timtkdb/archivetune-microg-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=timtkdb/archivetune-microg-patches",
+   "patches": [
+    {
+     "name": "Always show playlist shuffle",
+     "description": "Long playlists may take a while to start playing when shuffled.\nSome YouTube playlists, such as your yearly Recap, open without a Shuffle button even though YouTube offers shuffle for them. This adds the missing Shuffle button. Mixes still play in order.",
+     "default": true,
+     "versions": [
+      "moe.rukamori.archivetune@16.1.0"
+     ]
+    },
+    {
+     "name": "Automatic re-login",
+     "description": "When your saved session stops working and ArchiveTune asks you to log in again, signs in again automatically with the microG account you used last time, without showing the account picker, and keeps your brand account selected. Falls back to the picker if microG needs you.",
+     "default": true,
+     "versions": [
+      "moe.rukamori.archivetune@16.1.0"
+     ]
+    },
+    {
+     "name": "Disable forced updates",
+     "description": "ArchiveTune locks you on its update screen once you are two or more versions behind. A patched app cannot install the official update over itself, so that screen is a dead end. This keeps the normal update notice but never makes an update mandatory.",
+     "default": true,
+     "versions": [
+      "moe.rukamori.archivetune@16.1.0"
+     ]
+    },
+    {
+     "name": "Disable gatekeeper",
+     "description": "ArchiveTune contains a \"gatekeeper\" that can cut off all of the app's internet access when its server does not approve the app (for example a modified or outdated build). It is switched off in current releases. This makes its network block do nothing, in case a future release switches it on. Not tied to one app version: it applies as long as the gatekeeper's error text stays the same.",
+     "versions": []
+    },
+    {
+     "name": "Show all brand accounts",
+     "description": "ArchiveTune's account switcher hides every account that YouTube reports as having no YouTube channel. Music-only brand accounts usually have none, so they never show up under \"YouTube channels\" in the account menu. This makes them show up.",
+     "default": true,
+     "versions": [
+      "moe.rukamori.archivetune@16.1.0"
+     ]
+    },
+    {
+     "name": "Sign in with microG",
+     "description": "Sign in with an account from microG (GmsCore) instead of typing a Google password. microG signs the login page in as the chosen account, then ArchiveTune's normal login flow runs, including YouTube Music's own main/brand account switcher.",
+     "default": true,
+     "versions": [
+      "moe.rukamori.archivetune@16.1.0"
+     ]
+    },
+    {
+     "name": "Custom app name",
+     "description": "Changes the name shown under the app icon and in the system's app list, so the patched app is easy to tell apart from the official one on any phone. The name used inside the app is not changed.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the app icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "ArchiveTune microG",
+       "values": {
+        "ArchiveTune microG": "ArchiveTune microG",
+        "ArchiveTune (patched)": "ArchiveTune (patched)"
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

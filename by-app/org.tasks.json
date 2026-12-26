@@ -1,0 +1,26 @@
+{
+ "package": "org.tasks",
+ "name": "Tasks.org",
+ "bundles": [
+  {
+   "repo": "pengusto/penguin-patches",
+   "url": "https://github.com/pengusto/penguin-patches",
+   "stars": 9,
+   "updated": "2026-12-12",
+   "author": "pengusto",
+   "description": "Infinity+ for Reddit with your own OAuth client, plus everyday fixes for Fossify, Feeder, Kvaesitso and Tasks.org. 13 Android patches for Morphe Manager.",
+   "changelogUrl": "https://raw.githubusercontent.com/pengusto/penguin-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pengusto/penguin-patches",
+   "patches": [
+    {
+     "name": "Navigate to the parent task",
+     "description": "Add a parent-task arrow to the existing editor. Keeps Back behavior and the current filter; asks whether to save, discard or cancel when the draft has changes. Official project F-Droid APK 15.13 only.",
+     "default": true,
+     "versions": [
+      "org.tasks@15.13"
+     ]
+    }
+   ]
+  }
+ ]
+}

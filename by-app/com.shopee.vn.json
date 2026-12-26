@@ -1,0 +1,157 @@
+{
+ "package": "com.shopee.vn",
+ "name": "Shopee VN",
+ "bundles": [
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 30,
+   "updated": "2026-12-26",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Bypass SSL pinning",
+     "description": "Disables OkHttp and Shopee shpssdk certificate pinning, strips network security config pin-sets and trusts user-installed certificates for TLS inspection.",
+     "default": true,
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "Daily Farm schedule",
+     "description": "Enable opt-in once-daily foreground Shopee Farm execution and reminders in region time (Vietnam or Philippines, default 09:00). Based on Nity Mods (AGPL-3.0-or-later).",
+     "default": true,
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "Daily check-in",
+     "description": "Press an available daily check-in control on the live Shopee VN/PH Coins page once per run (VI+EN). Skips already-claimed days and paid/redeem controls. Based on Nity Mods (AGPL-3.0-or-later).",
+     "default": true,
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "Disable analytics / telemetry",
+     "description": "Disables ShopeeTracker, EventLogger, AppsFlyer and Firebase Analytics logging, plus Firebase/Facebook collection flags in the manifest.",
+     "default": true,
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "Disable app update prompt",
+     "description": "Stops the in-app update resolver and the legacy update gate from reporting a newer version, so forced and flexible update prompts never appear.",
+     "default": true,
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "Disable root detection",
+     "description": "Disables the RootBeer-style root check and the legacy system-path check used for root flags and JS bridges.",
+     "default": true,
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "Farm rainwater",
+     "description": "Collect free HeavyRain rainwater inside the Shopee VN/PH Farm WebView (no notification opt-in, no ads or purchases). Based on Nity Mods (AGPL-3.0-or-later).",
+     "default": true,
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "Farm visible friends",
+     "description": "Give free water to eligible visible game friends inside Shopee VN/PH Farm (up to 5 per session). Never syncs contacts or sends invitations. Based on Nity Mods (AGPL-3.0-or-later).",
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "Fix Facebook login",
+     "description": "Forces Facebook Login to use the web-view flow so login works after repackaging with a different signing key.",
+     "default": true,
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "MicroG-RE support",
+     "description": "Redirects Google Play Services and Credential Manager to MicroG-RE (or a custom GmsCore vendor group ID) with package and signature spoofing so Google Sign-In works on re-signed builds without Google Play services. Requires a MicroG provider app to be installed. Applied at APK build time (not runtime-toggleable).",
+     "options": [
+      {
+       "key": "gmsCoreVendorGroupId",
+       "title": "GmsCore vendor group ID",
+       "description": "Package prefix of the installed GmsCore / MicroG provider (e.g. app.revanced -> app.revanced.android.gms).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.revanced",
+       "values": {
+        "MicroG-RE (app.revanced)": "app.revanced",
+        "Vanced microG (com.mgoogle)": "com.mgoogle",
+        "Upstream microG (org.microg)": "org.microg"
+       }
+      },
+      {
+       "key": "spoofedSignatureSha1",
+       "title": "Original signing certificate SHA-1",
+       "description": "SHA-1 of Shopee's original signing certificate, presented by MicroG for Google Sign-In.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "5c85fff9bcfe8d2da4700256f45abd2be210a31e",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Hides sponsored item cards and livestream ad slots in the home feed and disables the live ad refresh handler.",
+     "default": true,
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "Shopee Farm assistant",
+     "description": "In-app Shopee VN/PH Farm assistant (harvest, highest free Xu seed planting, up to three watering actions) with dashboard and floating FARM/STOP control. No Accessibility or screenshots. Based on Nity Mods (AGPL-3.0-or-later).",
+     "default": true,
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Reports Shopee's original signing certificate to the app and its libraries, so their integrity checks see a stock install.",
+     "default": true,
+     "versions": [
+      "com.shopee.vn@3.88.15",
+      "com.shopee.ph@3.88.15"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "package": "com.minimax.ai",
+ "name": "MiniMax",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 13,
+   "updated": "2026-12-25",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Bypass boot checks",
+     "description": "Disables PairIP / Play licence verification and MiniMax's Ua/c.e() boot guard, which combines signer verification with sensitive-class detection and a finish/kill path. Both are required for this re-signed build to start.",
+     "default": true,
+     "versions": [
+      "com.minimax.ai@4.25.0",
+      "com.minimax.ai@4.26.1"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "Stops Sensors initialization/events, Meerkat reporting, Web telemetry and OkHttp request/response logging; switchable from Morphe settings at runtime. Disables Sensors, AppsFlyer referrer and measurement components, removes advertising-ID permissions and Firebase Analytics/Crashlytics registrars. Chat, Firebase Auth, Facebook login and model traffic are preserved.",
+     "default": true,
+     "versions": [
+      "com.minimax.ai@4.25.0",
+      "com.minimax.ai@4.26.1"
+     ]
+    },
+    {
+     "name": "Google Sign-In support",
+     "description": "Enables native GmsCore sign-in compatibility, original-certificate metadata, package visibility and account permissions for MiniMax after re-signing. Uses the installed MicroG account UI for Credential Manager sign-in. Google and MiniMax server-side account checks still apply.",
+     "default": true,
+     "versions": [
+      "com.minimax.ai@4.25.0",
+      "com.minimax.ai@4.26.1"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a bottom-right Morphe 'M' FAB on MiniMax's own settings screen and a long-press launcher shortcut. Runtime feature flags, telemetry controls, quick setups, pause/safe mode, backup/restore and diagnostics live there. Static compatibility changes remain built in; no subscriptions or quotas are changed.",
+     "default": true,
+     "versions": [
+      "com.minimax.ai@4.25.0",
+      "com.minimax.ai@4.26.1"
+     ]
+    },
+    {
+     "name": "Show gated models (UI only)",
+     "description": "Makes lg/v.n() and lg/u.F() follow the Morphe settings toggle to expose the local model/media picker options. UI experiment only: premium models, credits, uploads and generation quotas remain server-enforced.",
+     "default": true,
+     "versions": [
+      "com.minimax.ai@4.25.0",
+      "com.minimax.ai@4.26.1"
+     ]
+    },
+    {
+     "name": "Strip ad identifiers",
+     "description": "Removes the AD_ID, AdServices and install-referrer permissions plus their attribution receivers, so install attribution and advertising-id reads have no manifest surface. Analytics suppression is separate (Disable trackers).",
+     "default": true,
+     "versions": [
+      "com.minimax.ai@4.25.0",
+      "com.minimax.ai@4.26.1"
+     ]
+    },
+    {
+     "name": "Suppress premium promotions",
+     "description": "Sets the native common_subscription_banner layout to zero height and GONE, removing its subscription upsell while leaving account, purchase and settings screens unchanged. This does not add credits or unlock server-side models.",
+     "default": true,
+     "versions": [
+      "com.minimax.ai@4.25.0",
+      "com.minimax.ai@4.26.1"
+     ]
+    },
+    {
+     "name": "Use bundled web assets",
+     "description": "Makes Qb/a.d(bundleName) true for local asset bundles and disables AppSettingUltron.support_offline_update, keeping MiniMax's Next.js UI on the packaged version instead of independently delivered updates. Switchable from Morphe settings at runtime; turning it off restores the original remote-update path. No JavaScript is modified.",
+     "default": true,
+     "versions": [
+      "com.minimax.ai@4.25.0",
+      "com.minimax.ai@4.26.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

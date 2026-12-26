@@ -1,0 +1,63 @@
+{
+ "package": "proton.android.authenticator",
+ "name": "Proton Authenticator",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces the dark theme background with pure black and can dim menus, bars and buttons.",
+     "default": true,
+     "versions": [
+      "proton.android.authenticator@1.3.10",
+      "proton.android.authenticator@1.4.0"
+     ]
+    },
+    {
+     "name": "Custom accent color",
+     "description": "Changes the accent color. Choose a color in the patches menu.",
+     "default": true,
+     "versions": [
+      "proton.android.authenticator@1.3.10",
+      "proton.android.authenticator@1.4.0"
+     ]
+    },
+    {
+     "name": "Hide layout components",
+     "description": "Adds settings to hide the Spread the word section, the Discover Proton section and the Proton Pass banner.",
+     "default": true,
+     "versions": [
+      "proton.android.authenticator@1.3.10",
+      "proton.android.authenticator@1.4.0"
+     ]
+    },
+    {
+     "name": "M3E loading indicator",
+     "description": "Shows the pull to refresh indicator as the Material 3 Expressive shape-morphing loading indicator.",
+     "default": true,
+     "versions": [
+      "proton.android.authenticator@1.3.10",
+      "proton.android.authenticator@1.4.0"
+     ]
+    },
+    {
+     "name": "Material 3 switches",
+     "description": "Adds check and close icons to switches.",
+     "default": true,
+     "versions": [
+      "proton.android.authenticator@1.3.10",
+      "proton.android.authenticator@1.4.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

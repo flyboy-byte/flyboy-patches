@@ -1,0 +1,58 @@
+{
+ "package": "com.amazon.mp3",
+ "name": "Amazon Music",
+ "bundles": [
+  {
+   "repo": "RookieEnough/De-Vanced",
+   "url": "https://github.com/RookieEnough/De-Vanced",
+   "stars": 1408,
+   "updated": "2026-12-26",
+   "author": "RookieEnough",
+   "description": "ReVanced patches, migrated to Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/RookieEnough/De-Vanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RookieEnough/De-Vanced",
+   "patches": [
+    {
+     "name": "Prevent log upload",
+     "description": "Avoid uploading logs when the application crashes.",
+     "default": true,
+     "versions": [
+      "com.amazon.mp3@26.36.1"
+     ]
+    },
+    {
+     "name": "Rename shared permissions",
+     "description": "Rename certain permissions shared across Amazon apps. Applying this patch can fix installation errors, but can also break features in certain apps.",
+     "default": true,
+     "versions": [
+      "com.amazon.mp3@26.36.1"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Skip ads between the tracks.",
+     "default": true,
+     "versions": [
+      "com.amazon.mp3@26.36.1"
+     ]
+    },
+    {
+     "name": "Unlimited track skipping",
+     "description": "Unlocks the ability to skip tracks without restriction.",
+     "default": true,
+     "versions": [
+      "com.amazon.mp3@26.36.1"
+     ]
+    },
+    {
+     "name": "Unlock Unlimited",
+     "description": "Unlock Music Unlimited features.",
+     "default": true,
+     "versions": [
+      "com.amazon.mp3@26.36.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

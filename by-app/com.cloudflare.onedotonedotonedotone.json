@@ -1,0 +1,275 @@
+{
+ "package": "com.cloudflare.onedotonedotonedotone",
+ "name": "1.1.1.1",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Analytics / Telemetry",
+     "description": "Disables all Cloudflare telemetry by no-oping the analytics bundle builder and the Firebase event dispatchers.",
+     "default": true,
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.11"
+     ]
+    },
+    {
+     "name": "Disable SSL Pinning",
+     "description": "Bypasses OkHttp certificate pinning on Cloudflare API calls to allow TLS traffic inspection.",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.11"
+     ]
+    },
+    {
+     "name": "Spoof WARP+ Unlimited UI",
+     "description": "Forces WarpPlusState to UNLIMITED on every AccountData instance by intercepting the primary constructor before the account type field is written.",
+     "default": true,
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.11"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 30,
+   "updated": "2026-12-26",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Bypass SNI censorship",
+     "description": "Rewrites the MASQUE TLS SNI hostnames in libwarp_mobile.so to a frontable Cloudflare hostname so WARP can pass SNI filtering, and adds a Custom SNI row in WARP Settings > Advanced to override the hostname at runtime. Pinned gateway certificate checks stay intact.",
+     "default": true,
+     "options": [
+      {
+       "key": "sniHostname",
+       "title": "MASQUE SNI hostname",
+       "description": "Default frontable hostname built into the patched MASQUE TLS SNI (1-30 ASCII hostname characters). Default www.cloudflare.com works with Cloudflare's pinned MASQUE gateway certificate; other examples include cdnjs.cloudflare.com, imagedelivery.net, static.cloudflareinsights.com, developers.cloudflare.com or any custom hostname. The same value can be changed at runtime from WARP Settings > Advanced > Custom SNI.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "www.cloudflare.com",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Bypass manage-devices gate",
+     "description": "Forces all RolePermissions flags true so parent-device management actions stay enabled.",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Custom DNS resolver host",
+     "description": "Routes DoH and DoT queries to custom resolver hostnames instead of the Cloudflare resolver address provider.",
+     "options": [
+      {
+       "key": "dohResolverHost",
+       "title": "DoH resolver hostname",
+       "description": "Hostname used as the HTTPS DNS endpoint (https://<host>/dns-query). Blank keeps the built-in resolver address.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "dotResolverHost",
+       "title": "DoT resolver hostname",
+       "description": "Hostname used for DNS-over-TLS resolution and TLS hostname verification.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "cloudflare-dns.com",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Disable SSL pinning",
+     "description": "Bypasses OkHttp certificate pinning for TLS inspection.",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Disable analytics / telemetry",
+     "description": "Disables Cloudflare analytics and Firebase event logging.",
+     "default": true,
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Disable crash reporting",
+     "description": "Skips the Crashlytics block in the uncaught exception wrapper and no-ops the Zendesk support entry points.",
+     "default": true,
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Disable update nag",
+     "description": "Neutralizes AppUpdateManager entry points that register Play update listeners and show update prompts.",
+     "default": true,
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Endpoint overrides",
+     "description": "Overrides the WARP, DoH and API endpoints via AppConfiguration and rewrites the hardcoded API base URLs.",
+     "options": [
+      {
+       "key": "warpEndpoint",
+       "title": "WARP endpoint override",
+       "description": "Optional https:// endpoint written to AppConfiguration.override_warp_endpoint. Blank leaves the server value.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "dohEndpoint",
+       "title": "DoH endpoint override",
+       "description": "Optional https:// endpoint written to AppConfiguration.override_doh_endpoint. Blank leaves the server value.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "apiEndpoint",
+       "title": "API base URL",
+       "description": "Base URL used by the Retrofit API client and base URL interceptor.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "https://api.cloudflareclient.com",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Force Families block type",
+     "description": "Sets the initial 1.1.1.1 Families block type (none/malware/malware+adult) when no preference is stored, while leaving the DNS settings option switchable.",
+     "options": [
+      {
+       "key": "familiesBlockType",
+       "title": "Families block type",
+       "description": "Initial value used when the Families block type preference is not stored yet; it can still be changed in DNS settings.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "block_malware_adult",
+       "values": {
+        "None": "none",
+        "Block malware": "block_malware",
+        "Block malware + adult content": "block_malware_adult"
+       }
+      }
+     ],
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Hide upsell and referral UI",
+     "description": "Hides WARP+ subscribe, invite and refer-friend buttons in the WARP drawer fragments while keeping the DNS mode switch intact.",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Managed device posture bypass",
+     "description": "Bypasses the terms/managed-device tunnel enable policy gate and reports always_on/switch_locked false for device state requests.",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Post-quantum toggle",
+     "description": "Forces the AppConfiguration postQuantum field to the selected PostQuantumSupport value.",
+     "options": [
+      {
+       "key": "postQuantum",
+       "title": "Post-quantum support",
+       "description": "Value written to AppConfiguration.postQuantum (p24).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "enabled_with_downgrades",
+       "values": {
+        "Disabled": "disabled",
+        "Enabled": "enabled",
+        "Enabled with downgrades": "enabled_with_downgrades"
+       }
+      }
+     ],
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Quiet VPN notification",
+     "description": "Lowers the VpnService notification channel importance from high (2) to low (1) so the persistent notification stays quiet.",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Spoof WARP+ unlimited UI",
+     "description": "Shows every account as WARP+ unlimited.",
+     "default": true,
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Tunnel protocol picker",
+     "description": "Exposes the tunnel protocol picker to every account and forces the selected protocol (WireGuard/MASQUE) in AppConfiguration.",
+     "options": [
+      {
+       "key": "tunnelProtocol",
+       "title": "Tunnel protocol",
+       "description": "Auto leaves the server-provided protocol untouched; WireGuard or MASQUE overrides the AppConfiguration tunnelProtocol field.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "auto",
+       "values": {
+        "Auto (server default)": "auto",
+        "WireGuard": "wireguard",
+        "MASQUE": "masque"
+       }
+      }
+     ],
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    },
+    {
+     "name": "Unlock managed connection modes",
+     "description": "Clears the managed/administrator lock fields on AppConfiguration so modes and settings stay editable.",
+     "versions": [
+      "com.cloudflare.onedotonedotonedotone@6.38.12"
+     ]
+    }
+   ]
+  }
+ ]
+}

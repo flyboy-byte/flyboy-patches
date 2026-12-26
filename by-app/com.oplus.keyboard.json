@@ -1,0 +1,42 @@
+{
+ "package": "com.oplus.keyboard",
+ "name": "Oplus Keyboard",
+ "bundles": [
+  {
+   "repo": "ra1nify/f4t",
+   "url": "https://github.com/ra1nify/f4t",
+   "stars": 3,
+   "updated": "2026-12-26",
+   "author": "ra1nify",
+   "description": "Morphe Patches Hub",
+   "changelogUrl": "https://raw.githubusercontent.com/ra1nify/f4t/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ra1nify/f4t",
+   "patches": [
+    {
+     "name": "Alert",
+     "versions": []
+    },
+    {
+     "name": "Bypass Stock Limit",
+     "description": "Restores the features that the stock keyboard only allows to the privileged stock build: the cloud signers, the configuration sync and the SecKit identity report \"com.oplus.keyboard\", the translation and theme requests embed it, and the AI writing key opens the AI writer through its unprotected text selection entrance instead of the \"com.oplus.permission.safe.SAU\" protected service.",
+     "versions": []
+    },
+    {
+     "name": "Change Identity",
+     "description": "Gives the patched keyboard its own identity so it can coexist with the privileged, stock-signed build: the package becomes \"com.realme.keyboard\", the launcher and input method picker label becomes \"realmeow Keyboard\" / \"真奇喵输入法\" / \"真奇喵輸入法\" by locale, and everything the rename would otherwise break is repaired (provider authorities, the dynamic receiver permission, the exported IME service and the hardcoded content:// authorities).",
+     "versions": []
+    },
+    {
+     "name": "Enable Inline Autofill",
+     "description": "Declares the keyboard as an inline-autofill capable IME (android:supportsInlineSuggestions in the input method descriptor), so the autofill framework offers password manager fill suggestions to it. The declaration is the whole patch: drawing the fill bubble is done by the companion module, not by the keyboard.",
+     "versions": []
+    },
+    {
+     "name": "RealOS Feature Inject",
+     "description": "Injects the realOS keyboard enhancements into the stock keyboard: the F4T settings page in the stock settings home, the limit bypasses (material blur whitelist, fold check, day/night follow), customizable liquid glass (mask tint, blur radius, docked corners, key transparency), mechanical key sounds and the key press flash effect. Every part is switched from the F4T settings page.",
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

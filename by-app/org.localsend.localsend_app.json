@@ -1,0 +1,115 @@
+{
+ "package": "org.localsend.localsend_app",
+ "name": "LocalSend",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Fix file and folder picker",
+     "description": "Fixes picking files and folders on phones whose file manager returns incomplete file details or refuses permanent access. Shows a message instead of crashing when no file manager is installed.",
+     "default": true,
+     "versions": [
+      "org.localsend.localsend_app@1.19.0",
+      "org.localsend.localsend_app@1.19.1"
+     ]
+    },
+    {
+     "name": "Keep received file prompt open",
+     "description": "Keeps the Open file prompt on screen after a Quick Save until you close it. LocalSend closes it after 5 seconds without this patch.",
+     "default": true,
+     "versions": [
+      "org.localsend.localsend_app@1.19.0",
+      "org.localsend.localsend_app@1.19.1"
+     ]
+    },
+    {
+     "name": "Keep screen on during transfers",
+     "description": "Keeps the screen on while LocalSend sends or receives files.",
+     "versions": [
+      "org.localsend.localsend_app@1.19.0",
+      "org.localsend.localsend_app@1.19.1"
+     ]
+    },
+    {
+     "name": "Notify on received files",
+     "description": "Shows a notification when a file arrives while LocalSend is closed. Tapping it opens the file and Share sends it on. Gallery photos and several files open LocalSend.",
+     "default": true,
+     "versions": [
+      "org.localsend.localsend_app@1.19.0",
+      "org.localsend.localsend_app@1.19.1"
+     ]
+    },
+    {
+     "name": "Overwrite files with same name",
+     "description": "Saves a received file over a file with the same name instead of adding a number to its name. Applies to the Downloads folder and other folders on the phone's storage but not to a folder picked with the system file manager.",
+     "versions": [
+      "org.localsend.localsend_app@1.19.0",
+      "org.localsend.localsend_app@1.19.1"
+     ]
+    },
+    {
+     "name": "Patches menu in Settings",
+     "description": "Adds a \"hxreborn patches\" row to LocalSend's Settings tab that opens the patches menu.",
+     "default": true,
+     "versions": [
+      "org.localsend.localsend_app@1.19.0",
+      "org.localsend.localsend_app@1.19.1"
+     ]
+    },
+    {
+     "name": "Receive with screen off",
+     "description": "Adds a quick settings tile and an app icon shortcut that keep LocalSend receiving files with the screen off for a set time. A running session shows a notification with its stop time and IP address plus Stop now and Add 10 min.",
+     "default": true,
+     "versions": [
+      "org.localsend.localsend_app@1.19.0",
+      "org.localsend.localsend_app@1.19.1"
+     ]
+    },
+    {
+     "name": "Share over hotspot",
+     "description": "Starts a hotspot on this phone and shows a QR code that the other device scans to join. Two phones then share files where there is no Wi-Fi network.",
+     "default": true,
+     "versions": [
+      "org.localsend.localsend_app@1.19.0",
+      "org.localsend.localsend_app@1.19.1"
+     ]
+    },
+    {
+     "name": "Share text and clipboard",
+     "description": "Adds Send with LocalSend to the text selection menu and Send clipboard to the app icon menu. Both open LocalSend with the text ready to send.",
+     "default": true,
+     "versions": [
+      "org.localsend.localsend_app@1.19.0",
+      "org.localsend.localsend_app@1.19.1"
+     ]
+    },
+    {
+     "name": "Show all network addresses",
+     "description": "Adds a row in hxreborn patches that lists each address of this device with its port and network name. Each address has a copy button.",
+     "default": true,
+     "versions": [
+      "org.localsend.localsend_app@1.19.0",
+      "org.localsend.localsend_app@1.19.1"
+     ]
+    },
+    {
+     "name": "Show full IP addresses",
+     "description": "Shows each IP address of this device in full on the Receive tab with one address per line.",
+     "default": true,
+     "versions": [
+      "org.localsend.localsend_app@1.19.0",
+      "org.localsend.localsend_app@1.19.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

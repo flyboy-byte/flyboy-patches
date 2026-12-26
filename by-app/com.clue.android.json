@@ -1,0 +1,158 @@
+{
+ "package": "com.clue.android",
+ "name": "Clue Period & Cycle Tracker",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Plus",
+     "description": "Forces Clue Plus subscription active, unlocking all premium features.",
+     "default": true,
+     "versions": [
+      "com.clue.android@275.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nibih/morphe-patches",
+   "url": "https://github.com/nibih/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-23",
+   "author": "nibih",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/nibih/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=nibih/morphe-patches",
+   "patches": [
+    {
+     "name": "Better widgets",
+     "description": "Adds Clue-styled home-screen widgets (Clue Compact, Clue Dashboard, and Clue Discreet) with live previews and an on-device theme & opacity configurator.",
+     "options": [
+      {
+       "key": "widgetTheme",
+       "title": "Default widget theme",
+       "description": "Default theme for new widgets (can be customized per widget on-device).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "auto",
+       "values": {
+        "Auto (System Day/Night)": "auto",
+        "Clue Native": "clue",
+        "Clue Dark": "dark",
+        "AMOLED Black": "amoled",
+        "Transparent": "transparent",
+        "Material You (Android 12+)": "material_you"
+       }
+      }
+     ],
+     "versions": [
+      "com.clue.android@any (experimental)",
+      "com.clue.android@283.0",
+      "com.clue.android@282.0",
+      "com.clue.android@281.0",
+      "com.clue.android@275.0"
+     ]
+    },
+    {
+     "name": "Custom app name",
+     "description": "Changes Clue's launcher and app name (e.g. to a discreet label like Journal or Notes).",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Custom name displayed in the launcher and app list.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Journal",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.clue.android@any (experimental)",
+      "com.clue.android@283.0",
+      "com.clue.android@282.0",
+      "com.clue.android@281.0",
+      "com.clue.android@275.0"
+     ]
+    },
+    {
+     "name": "Disable trackers and analytics",
+     "description": "Disables Adjust, Braze telemetry, Datadog RUM, Firebase Analytics/AppMeasurement event forwarding, and strips the AD_ID permission.",
+     "versions": [
+      "com.clue.android@any (experimental)",
+      "com.clue.android@283.0",
+      "com.clue.android@282.0",
+      "com.clue.android@281.0",
+      "com.clue.android@275.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Routes Google Play Services (Google Sign-In, push notifications) through Morphe or ReVanced MicroG/GmsCore. Health Connect is left untouched.",
+     "options": [
+      {
+       "key": "gmsCoreVendor",
+       "title": "MicroG / GmsCore package",
+       "description": "Which MicroG / GmsCore package is installed on your device.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "app.morphe.android.gms",
+       "values": {
+        "app.morphe.android.gms (Morphe MicroG)": "app.morphe.android.gms",
+        "app.revanced.android.gms (ReVanced MicroG)": "app.revanced.android.gms",
+        "org.microg.gms (MicroG)": "org.microg.gms"
+       }
+      },
+      {
+       "key": "manualCertSha1",
+       "title": "Original certificate SHA-1 (optional)",
+       "description": "Auto-extracted from the input APK. Only set this (40-char hex) if patching an already re-signed APK.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.clue.android@any (experimental)",
+      "com.clue.android@283.0",
+      "com.clue.android@282.0",
+      "com.clue.android@281.0",
+      "com.clue.android@275.0"
+     ]
+    },
+    {
+     "name": "Hide promotional popups and sales",
+     "description": "Blocks Braze in-app promotional modals and clears sale/promo banners.",
+     "versions": [
+      "com.clue.android@any (experimental)",
+      "com.clue.android@283.0",
+      "com.clue.android@282.0",
+      "com.clue.android@281.0",
+      "com.clue.android@275.0"
+     ]
+    },
+    {
+     "name": "Unlock Plus",
+     "description": "Forces Clue Plus subscription active, unlocking all premium features.",
+     "default": true,
+     "versions": [
+      "com.clue.android@any (experimental)",
+      "com.clue.android@283.0",
+      "com.clue.android@282.0",
+      "com.clue.android@281.0",
+      "com.clue.android@275.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

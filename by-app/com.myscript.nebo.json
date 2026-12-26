@@ -1,0 +1,36 @@
+{
+ "package": "com.myscript.nebo",
+ "name": "MyScript Notes",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics, Firebase Sessions and Survicate surveys from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.myscript.nebo@7.4.9",
+      "com.myscript.nebo@7.4.10"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks unlimited notes and pages, text conversion, shape and scratch-out gestures, PDF import and AI tools.",
+     "default": true,
+     "versions": [
+      "com.myscript.nebo@7.4.9",
+      "com.myscript.nebo@7.4.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

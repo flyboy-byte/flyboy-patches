@@ -1,0 +1,53 @@
+{
+ "package": "com.alticelabs.meo.androidtv",
+ "name": "MEO (Android TV)",
+ "bundles": [
+  {
+   "repo": "Santodan/santodan-patches",
+   "url": "https://github.com/Santodan/santodan-patches",
+   "stars": 10,
+   "updated": "2026-12-03",
+   "author": "Santodan",
+   "description": "Some patches made with AI for Morphe-Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Santodan/santodan-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Santodan/santodan-patches",
+   "patches": [
+    {
+     "name": "MEO - Side-by-side installation",
+     "description": "Installs a separately named MEO clone using a configurable package name and app name.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Unique Android package name for this installation.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.alticelabs.meo.androidtv.santodan",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name displayed by Android launchers for this installation.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "MEO Patched",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.alticelabs.meo.androidtv@5.7.0"
+     ]
+    },
+    {
+     "name": "MEO - Spoof supported device",
+     "description": "Reports a Sagemcom DIW3930 to MEO provisioning and skips the server's non-blocking device-verification warning.",
+     "versions": [
+      "com.alticelabs.meo.androidtv@5.7.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

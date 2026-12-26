@@ -1,0 +1,49 @@
+{
+ "package": "com.ihealthlabs.MyVitalsPro",
+ "name": "iHealth MyVitals",
+ "bundles": [
+  {
+   "repo": "bdgerszewski/morphe-patches-ihealth",
+   "url": "https://github.com/bdgerszewski/morphe-patches-ihealth",
+   "stars": 9,
+   "updated": "2026-06-19",
+   "author": "bdgerszewski",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/bdgerszewski/morphe-patches-ihealth/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bdgerszewski/morphe-patches-ihealth",
+   "patches": [
+    {
+     "name": "Disable AI motivational modal",
+     "description": "Prevents the AI-generated motivational modal from appearing after a blood pressure reading.",
+     "default": true,
+     "versions": [
+      "com.ihealthlabs.MyVitalsPro@4.14.5"
+     ]
+    },
+    {
+     "name": "Disable ad banner",
+     "description": "Prevents the rotating ad banner from appearing at the bottom of the Devices screen.",
+     "default": true,
+     "versions": [
+      "com.ihealthlabs.MyVitalsPro@4.14.5"
+     ]
+    },
+    {
+     "name": "Hide buy more devices link",
+     "description": "Hides the 'Buy more iHealth devices?' link at the bottom of the Devices screen.",
+     "default": true,
+     "versions": [
+      "com.ihealthlabs.MyVitalsPro@4.14.5"
+     ]
+    },
+    {
+     "name": "Rebrand app",
+     "description": "Changes the package name to allow installation alongside the original app and renames the app to 'iHealth Morphe'. Disables Firebase initialization, which would otherwise crash on startup when the new package name is not registered.",
+     "versions": [
+      "com.ihealthlabs.MyVitalsPro@4.14.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

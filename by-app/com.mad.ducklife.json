@@ -1,0 +1,46 @@
+{
+ "package": "com.mad.ducklife",
+ "name": "Duck Life 4",
+ "bundles": [
+  {
+   "repo": "MiguelNinja19/miguel-morphe-patches",
+   "url": "https://github.com/MiguelNinja19/miguel-morphe-patches",
+   "stars": 38,
+   "updated": "2026-12-05",
+   "author": "MiguelNinja19",
+   "description": "🧩Patches for Morphe, made with AI",
+   "changelogUrl": "https://raw.githubusercontent.com/MiguelNinja19/miguel-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MiguelNinja19/miguel-morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "No-ops LicenseClient.checkLicense(Context) and LicenseClient.initializeLicenseCheck() so the PairIP license verification never runs. Duck Life 4 ships the PairIP V2 client (Java only, no libpairipcore.so VM): the LicenseContentProvider starts the check before the Application class and shows a paywall / closes the app when it fails. Required for the app to start when installed via Morphe/SAI (not from the Play Store).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.mad.ducklife@2026.5.12",
+      "com.mad.ducklife@2026.4.30",
+      "com.mad.ducklife@2026.1.6",
+      "com.mad.ducklife@2025.3.21",
+      "com.mad.ducklife@2025.2.24",
+      "com.mad.ducklife@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock full game (IAP entitlements)",
+     "description": "Unlocks everything the paid/legacy version and the in-app purchases give in Duck Life 4: injects the four store product ids (full_game, ad_block, super_ad_block, upgrade_ad_block) as already-purchased into the Google Play Billing queryPurchases response, so the game's own entitlement pipeline marks the full version as bought and ads as blocked without contacting Google Play. Receipts are accepted because the game performs no signature validation. Requires the 'Bypass PairIP license check' patch to be enabled so the license screen doesn't block the app when installed outside the Play Store.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.mad.ducklife@2026.5.12",
+      "com.mad.ducklife@2026.4.30",
+      "com.mad.ducklife@2026.1.6",
+      "com.mad.ducklife@2025.3.21",
+      "com.mad.ducklife@2025.2.24",
+      "com.mad.ducklife@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

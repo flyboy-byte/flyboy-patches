@@ -1,0 +1,1476 @@
+{
+ "package": "com.apple.android.music",
+ "name": "Apple Music",
+ "bundles": [
+  {
+   "repo": "Nich87/nich87-patches",
+   "url": "https://github.com/Nich87/nich87-patches",
+   "stars": 28,
+   "updated": "2026-12-26",
+   "author": "Nich87",
+   "description": "Custom patches by Nich87 for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/Nich87/nich87-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Nich87/nich87-patches",
+   "patches": [
+    {
+     "name": "Add a song to multiple playlists",
+     "description": "Select multiple playlists in Apple's Add to Playlist screen and add the song to all selected playlists in order.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Android Auto album and artist browsing",
+     "description": "Browse a library album or artist in Android Auto and play its songs in order starting at the selected track.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Android Auto full library lists",
+     "description": "Adds Songs to the Android Auto library and shows complete song, album, artist, and playlist lists.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Android Auto full playback queue",
+     "description": "Show all upcoming tracks in a single scrollable Android Auto playback queue.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Apple Music clone support",
+     "description": "Use with Morphe's Clone app to install a separately signed copy alongside Apple Music.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Audio quality signal path",
+     "description": "Shows the live audio signal path (current output, source format, resampling, playback device, connected hardware, and Bluetooth codec) when you tap a Now Playing quality badge.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Binaural playback",
+     "description": "Adds the Now Playing quality switch and automatic binaural streaming for headphones and optional speakers on Android 13 or later.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Blur unfocused lyrics",
+     "description": "Blurs unfocused synced lyrics during playback. Can be turned off in Lyrics settings. Requires Android 12 or later.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Classic Replay highlight reel",
+     "description": "Renders Apple Music Replay 2026 (and newer) highlight reels in the classic 2025, 2024, or 2023 format—or the original 2026 format—via an in-Replay switcher with accurate year branding, localized strings, image/video sharing, and an optional toggle to apply the chosen format to earlier years (2022–2025).",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Classic playlist collage artwork",
+     "description": "Creates new playlists with the classic 4-up track collage artwork instead of auto-generated title-gradient covers, while keeping custom photo uploads and manual cover style selection.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Custom font",
+     "description": "Replaces Apple Music's font across views, Compose screens, and lyrics using imported .ttf/.otf/.ttc files or system fonts, with optional SF Pro Latin preservation and per-scope settings.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Custom launcher icon",
+     "description": "Recreates the classic white music note on a pink-to-red gradient, or uses your own PNG launcher icon.",
+     "options": [
+      {
+       "key": "customIcon",
+       "title": "Custom icon",
+       "description": "Choose a square PNG from local storage, or leave empty for the classic icon. Keep important details near the center for round launchers. Transparent areas appear white.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "monochromeIcon",
+       "title": "Themed icon",
+       "description": "Optional square PNG with a transparent background for themed icons. Launchers tint the opaque shape. Leave empty to use a music note.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Discord Rich Presence",
+     "description": "Shares playback on Discord using local IPC or OAuth, with optional song and project buttons.",
+     "options": [
+      {
+       "key": "applicationId",
+       "title": "Discord Application ID",
+       "description": "Default application for Rich Presence. You can override this ID in Apple Music settings.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "1578746577605103749",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Fix Wear OS media controls",
+     "description": "Lets watch companion apps with notification access control playback and select upcoming songs.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Fix album artist navigation",
+     "description": "Recovers the artist ID for album headers when Apple Music returns incomplete artist relationships, so tapping the artist name consistently opens the artist profile.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Fix playlist header metadata",
+     "description": "Keeps audio badges and the updated date when a playlist refresh omits them from the catalog response.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0"
+     ]
+    },
+    {
+     "name": "Fix search history download icon flicker",
+     "description": "Keeps the downloaded icon stable for songs in Recently Searched.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0"
+     ]
+    },
+    {
+     "name": "Hide bottom bar tabs",
+     "description": "Choose which tabs appear in the phone bottom bar and tablet navigation in Apple Music settings.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3"
+     ]
+    },
+    {
+     "name": "Immersive player",
+     "description": "Expand Now Playing artwork edge to edge, hide system bars and fade controls after inactivity.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Keep playback controls visible in lyrics",
+     "description": "Adds a switch in Lyrics settings to keep playback controls visible during playback and scrolling. Off by default.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "LRCLIB lyrics",
+     "description": "Loads synced and unsynced lyrics from LRCLIB (lrclib.net) with automatic matching, manual search, per-song overrides, timing offsets, LRC export, and a source indicator. Can be used standalone or alongside Local LRC lyrics.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Library import, export and downloads",
+     "description": "Adds JSON library and playlist backups, additive import, and a native download action for the entire library.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Liquid Glass bottom bar",
+     "description": "Adds live refractive glass to Apple Music's mini-player, bottom tabs, tablet sidebar, top navigation, floating buttons, playlist actions and search bar, with an animated selection lens and a glass transition between the mini-player and Now Playing. Android 13 or newer is required for refraction and for adjusting blur and opacity in settings.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Local LRC lyrics",
+     "description": "Loads local LRC and Apple TTML files for individual songs or from an auto-matched folder, and accepts pasted plain text, LRC, or Apple TTML. Works offline with per-song overrides, timing offsets, LRC export, and a source indicator. Works standalone or alongside LRCLIB lyrics.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Local smart playlists",
+     "description": "Builds local smart playlists from grouped playlist and song rules, with optional limits, sorting, and live updates.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Lyrics editor",
+     "description": "Adds an Apple Music-style full-song lyrics editor (accessed by long-pressing any lyric line) with batch editing, timing adjustments, interlude insertion with native three-dot indicators, LRC export, and edit restore controls.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Lyrics frame rate limit",
+     "description": "Caps syllable-synced lyrics at 60 or 90 fps and line-synced lyrics at 60 fps. Off by default in Lyrics settings.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Material You accent",
+     "description": "Sets Apple Music's accent to a custom HEX color or the Android 12+ system palette.",
+     "options": [
+      {
+       "key": "customAccentColor",
+       "title": "Custom accent color",
+       "description": "Enter a six-digit HEX color, such as #12AB67. Leave empty to use Material You.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Mini-player previous button",
+     "description": "Adds Apple Music's previous track button to the left of play/pause in the phone mini-player.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Minimize bottom bar on scroll",
+     "description": "Combines the mini-player and bottom tabs into one row when scrolling down on phones. The left button can follow the current tab or open a tab you choose.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Music recommendations",
+     "description": "Adds a Library section with Apple Music songs picked from listening history, favorite genres and related artists.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "On-device pronunciation guides",
+     "description": "Generates on-device pronunciation guides for Apple Music, custom, and external lyrics (offline Japanese Kuromoji dictionary and Android ICU) with word-synced karaoke and unsynced lyrics support.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "On-device vocal separation",
+     "description": "Adds a vocal and accompaniment mix slider to the lyrics screen. Supports stereo and Dolby Atmos PCM after a one-time model download.",
+     "versions": [
+      "com.apple.android.music@7.0.0",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0"
+     ]
+    },
+    {
+     "name": "Playback history",
+     "description": "Adds a Library section for browsing and playing recently played Apple Music tracks.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Playback quality switch",
+     "description": "Choose Dolby Atmos, Apple’s binaural mix or the highest available stereo quality in the Now Playing Audio Quality sheet. Streams an alternate format when needed and keeps downloads available offline.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Repair Japanese library metadata",
+     "description": "Finds romanized library metadata and repairs selected songs using Japanese catalog data, preserving library entries and syncing changes to the account.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Repair unavailable library tracks",
+     "description": "Detects unavailable tracks in the library and playlists, compares playable album replacements using Apple Music equivalents, ISRC and catalog search, and repairs selected tracks while preserving playlist positions.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Samsung Modes and Routines support",
+     "description": "Adds Apple Music to Samsung Modes and Routines' Play music action so a routine can resume the current playback queue.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Tablet split-view Now Playing",
+     "description": "Switches navigation and Now Playing with the window shape. Wide windows use tablet navigation and two columns for Now Playing, lyrics and Up Next. Square and tall windows use the phone layout.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "USB DAC bit-perfect output",
+     "description": "Adds bit-perfect USB DAC output to bypass Android resampling and mixing via Android 14+ USB exclusive/native-rate mixer modes or an experimental userspace USB Direct driver with DAC hardware volume. Configured from the Now Playing audio quality sheet.",
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Keep playing after closing",
+     "description": "Keeps music playing when you swipe Apple Music away from recent apps.",
+     "preRelease": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Now Playing swipe gestures",
+     "description": "Adds left/right swipe to change tracks and upward swipe to open lyrics or playback queue on Now Playing.",
+     "preRelease": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Predictive back gesture",
+     "description": "Preview the previous page or collapse Now Playing as you swipe back. Requires Android 14 or later.",
+     "preRelease": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Song tempo and key",
+     "description": "Shows the tempo and key of the current song below the audio quality badge on Now Playing.",
+     "preRelease": true,
+     "versions": [
+      "com.apple.android.music@7.1.0-beta",
+      "com.apple.android.music@7.1.0",
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.2",
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Allow custom Android Auto hosts",
+     "description": "Lets Apple Music's car media browser accept a third-party Android Auto host such as DriveDeck or Gearslip and use its Android Auto root. Apple Music's account, catalogue and playback services are unchanged.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Dan1elTheMan1el/Morphe-Patches",
+   "url": "https://github.com/Dan1elTheMan1el/Morphe-Patches",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "Dan1elTheMan1el",
+   "description": "Pokémon GO related and other patches for apps I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/Dan1elTheMan1el/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Dan1elTheMan1el/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Android Auto lyrics",
+     "description": "Adds an \"Apple Music Lyrics\" app to Android Auto that fills the car screen: scrolling lyrics on Apple Music's animated background, playback controls beside them, and your pins, library and search. It is registered as a navigation app to get the full screen, but leaves Maps' directions running. Android Auto only shows it when the app is installed as if from Google Play (UnknownAuto).",
+     "default": true,
+     "preRelease": true,
+     "options": [
+      {
+       "key": "keepMediaApp",
+       "title": "Keep the normal Apple Music app",
+       "description": "Keeps Apple Music's own media app (browsing, now playing) in Android Auto next to the lyrics. Turn off only if the lyrics app doesn't appear beside it.",
+       "required": true,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.apple.android.music@7.1.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mormislaw/zeekr-adapt-morphe-patches",
+   "url": "https://github.com/mormislaw/zeekr-adapt-morphe-patches",
+   "stars": 5,
+   "updated": "2026-10-28",
+   "author": "mormislaw",
+   "description": "Morphe patches porting zeekr-adapt: adapt phone apps to Zeekr DHU head units (Waze, Apple Music, Spotify, YouTube Music, Telegram, any app)",
+   "changelogUrl": "https://raw.githubusercontent.com/mormislaw/zeekr-adapt-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mormislaw/zeekr-adapt-morphe-patches",
+   "patches": [
+    {
+     "name": "DHU adapter",
+     "description": "Adapts the app to an automotive head unit (Zeekr DHU) with a high resolution screen that reports a low density: readable single-DPI scaling, floating back/settings button and the opt-in compatibility fixes of zeekr-adapt. Uses Pine framework hooks installed from android:appComponentFactory before Application.onCreate. Preset: root, emulator, network and SIM gate bypass, Zeekr MediaCenter.",
+     "options": [
+      {
+       "key": "display",
+       "title": "Display / UI",
+       "description": "Category 1. Raises the density the app perceives, recomputes screen dp from the real usable pixels, unlocks orientation, adds the floating back/settings button, rounded corners, WebView text zoom and user agent. Disable for a bare shell (--no-display).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "metricsDpi",
+       "title": "Rendering DPI",
+       "description": "Density used for DisplayMetrics (rendering). Bigger means a larger UI. Keep it equal to the layout DPI. Can also be changed at runtime in the settings panel.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 280,
+       "values": {
+        "200 dpi (x1.25)": 200,
+        "240 dpi (x1.5)": 240,
+        "280 dpi (x1.75, default)": 280,
+        "320 dpi (x2.0)": 320,
+        "360 dpi (x2.25)": 360
+       }
+      },
+      {
+       "key": "configDpi",
+       "title": "Layout DPI",
+       "description": "Density written into Configuration (resource and layout selection). zeekr-adapt keeps it equal to the rendering DPI, a split density breaks fixed-size views.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 280,
+       "values": {
+        "200 dpi (x1.25)": 200,
+        "240 dpi (x1.5)": 240,
+        "280 dpi (x1.75, default)": 280,
+        "320 dpi (x2.0)": 320,
+        "360 dpi (x2.25)": 360
+       }
+      },
+      {
+       "key": "forceOrientation",
+       "title": "Unlock orientation",
+       "description": "Turns every Activity.setRequestedOrientation call into UNSPECIFIED, so portrait-locked apps follow the landscape head unit (--no-orientation disables it).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "fullscreen",
+       "title": "Fullscreen",
+       "description": "Hides the system bars in every activity. Off by default, the dp recompute accounts for the visible bars.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backButton",
+       "title": "Floating button",
+       "description": "Draggable floating button in every activity. Tap: back, long press: settings panel (DPI, button size, alpha, color, restart).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "backButtonOnlySettings",
+       "title": "Floating button opens settings only",
+       "description": "The button shows the current DPI and a tap opens the settings panel instead of going back.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "backButtonSize",
+       "title": "Floating button size (dp)",
+       "description": "Size of the floating button, 24 to 96 dp.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 48,
+       "values": null
+      },
+      {
+       "key": "backButtonAlpha",
+       "title": "Floating button opacity",
+       "description": "Opacity of the floating button, 0.05 to 1.0.",
+       "required": true,
+       "type": "kotlin.Float",
+       "default": 0.5,
+       "values": null
+      },
+      {
+       "key": "backButtonColor",
+       "title": "Floating button color",
+       "description": "Color of the floating button as #RRGGBB.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#4CAF50",
+       "values": null
+      },
+      {
+       "key": "roundedCorners",
+       "title": "Rounded corners",
+       "description": "Clips the activity content to rounded corners.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "roundedCornersRadius",
+       "title": "Corner radius (dp)",
+       "description": "Radius of the rounded corners.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 16,
+       "values": null
+      },
+      {
+       "key": "fontOverride",
+       "title": "Font override",
+       "description": "File name of a font inside the app's assets/fonts/ to apply to every TextView. Empty: off.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "userAgentOverride",
+       "title": "WebView user agent",
+       "description": "Returned by WebSettings.getDefaultUserAgent. Fixes web-rendered maps rejected by tile servers. Empty: keep the system user agent.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Mozilla/5.0 (Linux; Android 13; Pixel 5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+       "values": null
+      },
+      {
+       "key": "rootBypass",
+       "title": "Root bypass",
+       "description": "Category 2. Hides root and su from the app: Build.TAGS, File.exists, Runtime.exec, ProcessBuilder, PackageManager and root SystemProperties. For apps that refuse to run on rooted or userdebug head units.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "emulatorBypass",
+       "title": "Emulator bypass",
+       "description": "Category 3. De-genericises Build.* and qemu/goldfish SystemProperties.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "automotiveFix",
+       "title": "Automotive de-mask",
+       "description": "Category 4. isAutomotiveOS() and hasSystemFeature(automotive) return false, UiModeManager reports NORMAL, Configuration.uiMode loses CAR and the Android Auto connection query is blocked. Fixes the blank/white screen of car-aware apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "networkBypass",
+       "title": "Network bypass",
+       "description": "Category 5a. NetworkCapabilities.hasCapability/hasTransport and NetworkInfo.isConnected report connected (head unit internet over Ethernet/TBOX without Android validation).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "simReady",
+       "title": "SIM ready",
+       "description": "Category 5b. getSimState returns READY and key_use_cellular_data reads true. Harmful to SIM-aware apps such as phone number registration.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "mediaBridge",
+       "title": "Zeekr MediaCenter bridge",
+       "description": "Category 6. Registers the app's MediaSession with ZeekrMediaCenterService: steering wheel control, cover art, metadata and reboot resume. Adds CoverProvider, RecoveryReceiver and the com.zeekr.mediacenter package query. Media apps only.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "allowCapture",
+       "title": "Allow screen capture",
+       "description": "Category 7. Strips FLAG_SECURE so the screen can be captured or mirrored.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "debug",
+       "title": "Debug logging",
+       "description": "Category 8. Verbose logs, read with adb logcat -s DhuAdapter.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "copySign",
+       "title": "Copy original signature",
+       "description": "Category 9. Stores the genuine signer certificate of the original APK and returns it to the app's own signature self-check. Requires the original, store-signed APK.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "myvoow/LiquidMusic",
+   "url": "https://github.com/myvoow/LiquidMusic",
+   "stars": 5,
+   "updated": "2026-11-02",
+   "author": "myvoow",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/myvoow/LiquidMusic/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=myvoow/LiquidMusic",
+   "patches": [
+    {
+     "name": "Accent color",
+     "description": "Replaces the red of Apple Music (buttons, links, the selected tab, progress) with another color. Blue matches the liquid tab bar.",
+     "options": [
+      {
+       "key": "darkColor",
+       "title": "Color in the dark theme",
+       "description": "Accent color when Apple Music is dark, as #RRGGBB. Apple's is #FA2D48.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#0A84FF",
+       "values": {
+        "Apple Music red": "#FA2D48",
+        "Blue": "#0A84FF",
+        "Purple": "#BF5AF2",
+        "Green": "#30D158",
+        "Orange": "#FF9F0A"
+       }
+      },
+      {
+       "key": "lightColor",
+       "title": "Color in the light theme",
+       "description": "Accent color when Apple Music is light, as #RRGGBB. Apple's is #FA233B.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#007AFF",
+       "values": {
+        "Apple Music red": "#FA233B",
+        "Blue": "#0A84FF",
+        "Purple": "#BF5AF2",
+        "Green": "#30D158",
+        "Orange": "#FF9F0A"
+       }
+      }
+     ],
+     "versions": [
+      "com.apple.android.music@7.0.0-beta",
+      "com.apple.android.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Liquid Glass",
+     "description": "Liquid Glass on the floating tab bar and the mini player: clear glass with refracted edges, vibrancy and a specular rim, and the liquid tab bar of Backdrop by Kyant, with a drop of glass on the active tab. Refraction requires Android 13, the rest Android 12.",
+     "default": true,
+     "options": [
+      {
+       "key": "blurRadius",
+       "title": "Blur radius",
+       "description": "Blur of the content behind the glass, in dp. Off keeps the glass clear, as Liquid Glass.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 0,
+       "values": {
+        "Off": 0,
+        "Light": 4,
+        "Frosted": 12
+       }
+      },
+      {
+       "key": "refractionHeight",
+       "title": "Refraction width",
+       "description": "Width of the bent band along the edges of the glass, in dp. 0 disables the refraction.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 24,
+       "values": {
+        "Off": 0,
+        "Thin": 12,
+        "Default": 24,
+        "Thick": 32
+       }
+      },
+      {
+       "key": "refractionAmount",
+       "title": "Refraction strength",
+       "description": "How far the content is displaced at the very edge of the glass, in dp.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 24,
+       "values": {
+        "Subtle": 12,
+        "Default": 24,
+        "Strong": 40
+       }
+      },
+      {
+       "key": "saturation",
+       "title": "Vibrancy",
+       "description": "Saturation of the content behind the glass, in percent. 100 keeps the colors unchanged.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 150,
+       "values": {
+        "Unchanged": 100,
+        "Default": 150,
+        "Vivid": 200
+       }
+      },
+      {
+       "key": "tintOpacity",
+       "title": "Tint opacity",
+       "description": "Opacity kept from the translucent material Apple Music draws over the tab bar and the mini player, in percent. Lower values show more of the glass.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 40,
+       "values": {
+        "Clear": 0,
+        "Default": 40,
+        "Apple default": 100
+       }
+      },
+      {
+       "key": "highlight",
+       "title": "Edge highlight",
+       "description": "Intensity of the light reflected on the rim of the glass, in percent.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 100,
+       "values": {
+        "Off": 0,
+        "Soft": 50,
+        "Default": 100
+       }
+      },
+      {
+       "key": "chromaticAberration",
+       "title": "Chromatic aberration",
+       "description": "Splits the colors of the refracted edges, like a prism (Android 13+).",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "applyToSearchBar",
+       "title": "Search bar",
+       "description": "Also applies the glass to the floating search bar and to the top bar on tablets.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "applyToSidebar",
+       "title": "Tablet sidebar",
+       "description": "Also applies the glass to the sidebar on tablets.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "liquidTabBar",
+       "title": "Liquid tab bar",
+       "description": "Draws the tab bar with LiquidBottomTabs, the liquid tab bar of Backdrop by Kyant: a drop of glass follows the active tab and can be dragged from tab to tab. Its glass has a light blur of its own.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tabLabels",
+       "title": "Tab labels",
+       "description": "Shows the names of the tabs under their icons in the liquid tab bar.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideNewTab",
+       "title": "Hide the New tab",
+       "description": "Removes the New tab from the liquid tab bar.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideRadioTab",
+       "title": "Hide the Radio tab",
+       "description": "Removes the Radio tab from the liquid tab bar.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "startTab",
+       "title": "Start tab",
+       "description": "Tab the app opens on, with the liquid tab bar.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "home",
+       "values": {
+        "Home": "home",
+        "New": "new",
+        "Radio": "radio",
+        "Library": "library",
+        "Search": "search"
+       }
+      },
+      {
+       "key": "tabHaptics",
+       "title": "Haptic feedback",
+       "description": "A light tick when the active tab changes, in the liquid tab bar.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.apple.android.music@7.0.0-beta",
+      "com.apple.android.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Liquid Glass icon",
+     "description": "Replaces the app icon with the LiquidMusic icon: a drop of glass over the colors. It also has a themed icon for Android 13+.",
+     "versions": [
+      "com.apple.android.music@7.0.0-beta",
+      "com.apple.android.music@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "0xJohnnyboy/morphe-patches",
+   "url": "https://github.com/0xJohnnyboy/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-13",
+   "author": "0xJohnnyboy",
+   "description": "Various patches for android",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=0xJohnnyboy/morphe-patches",
+   "patches": [
+    {
+     "name": "Browse artist albums in Android Auto",
+     "description": "Opens an artist’s library albums in Android Auto without starting shuffle.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.0.1",
+      "com.apple.android.music@7.0.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "andersonlucasg3/apple-music-android-freedom",
+   "url": "https://github.com/andersonlucasg3/apple-music-android-freedom",
+   "stars": 3,
+   "updated": "2026-11-08",
+   "author": "andersonlucasg3",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=andersonlucasg3/apple-music-android-freedom",
+   "patches": [
+    {
+     "name": "DiLink: TLS trust",
+     "description": "Trusts the bundled Apple Root CA (res/raw/apple_ca) for gsd.apple.com only, inside the APK, so the Apple sign-in page loads on a head unit whose system CA store lacks that root. Nothing is installed on the device.",
+     "versions": [
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "DiLink: hide engine launcher",
+     "description": "Removes MainActivity's launcher category so only the companion shows up in the launcher; the engine stays reachable by explicit intent.",
+     "versions": [
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "DiLink: manifest",
+     "description": "Lowers minSdkVersion from 30 to 29 (Android 10) and removes the portrait lock of MLIChromeTabActivity.",
+     "versions": [
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "DiLink: support",
+     "description": "Unlocks landscape rotation, lowers the API floor to Android 10 (API 29), backports the API 30 java/androidx/accessibility calls and bypasses Play Integrity.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "DiLink: web assets",
+     "description": "Embeds Chrome 74-compatible copies of the Apple sign-in JavaScript assets so the sign-in page can run on the DiLink WebView, without a PC at runtime.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "JacksonJones2003/origin-island-patches",
+   "url": "https://github.com/JacksonJones2003/origin-island-patches",
+   "stars": 3,
+   "updated": "2026-12-09",
+   "author": "JacksonJones2003",
+   "description": "Patches for use with Morphe that make YouTube Music work with the OriginOS music card (Origin Island and lock screen player) on vivo and iQOO phones",
+   "changelogUrl": "https://raw.githubusercontent.com/JacksonJones2003/origin-island-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JacksonJones2003/origin-island-patches",
+   "patches": [
+    {
+     "name": "Origin Island music card",
+     "description": "Lets the OriginOS music card on the lock screen and Origin Island show lyrics, like songs, switch between repeat and shuffle, and show the playlist and play from it. This does not get past any checks of the app, so the app may refuse to work once it is patched.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.0.0"
+     ]
+    },
+    {
+     "name": "Queue beside the player",
+     "description": "On an unfolded foldable phone or a tablet, shows the queue beside the player, or the lyrics with the lyrics button, with the cover and controls on the other half.",
+     "default": true,
+     "versions": [
+      "com.apple.android.music@7.0.3",
+      "com.apple.android.music@7.0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "EnesCevikdogan/LiquidMusic",
+   "url": "https://github.com/EnesCevikdogan/LiquidMusic",
+   "stars": 2,
+   "updated": "2026-11-17",
+   "author": "EnesCevikdogan",
+   "description": "Clean, native Android Liquid Glass patches for Apple Music (Morphe)",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=EnesCevikdogan/LiquidMusic",
+   "patches": [
+    {
+     "name": "Accent color",
+     "description": "Replaces Apple Music's red accent color with a custom color for dark and light themes.",
+     "options": [
+      {
+       "key": "darkColor",
+       "title": "Dark theme accent",
+       "description": "Accent color in dark mode (#RRGGBB or #AARRGGBB).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#0A84FF",
+       "values": {
+        "Apple Music red": "#FA2D48",
+        "Blue": "#0A84FF",
+        "Purple": "#BF5AF2",
+        "Green": "#30D158",
+        "Orange": "#FF9F0A"
+       }
+      },
+      {
+       "key": "lightColor",
+       "title": "Light theme accent",
+       "description": "Accent color in light mode (#RRGGBB or #AARRGGBB).",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "#007AFF",
+       "values": {
+        "Apple Music red": "#FA233B",
+        "Blue": "#0A84FF",
+        "Purple": "#BF5AF2",
+        "Green": "#30D158",
+        "Orange": "#FF9F0A"
+       }
+      }
+     ],
+     "versions": [
+      "com.apple.android.music@7.0.0-beta",
+      "com.apple.android.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Liquid Glass",
+     "description": "Native Android Liquid Glass for Apple Music: AGSL refraction, vibrancy, specular rim highlights, draggable liquid tab bar, and live in-app settings.",
+     "default": true,
+     "options": [
+      {
+       "key": "blurRadius",
+       "title": "Blur radius",
+       "description": "Blur of the content behind the glass, in dp. Off keeps the glass clear.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 0,
+       "values": {
+        "Off": 0,
+        "Light": 4,
+        "Frosted": 12
+       }
+      },
+      {
+       "key": "refractionHeight",
+       "title": "Refraction width",
+       "description": "Width of the refracted edge band in dp (Android 13+).",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 24,
+       "values": {
+        "Off": 0,
+        "Thin": 12,
+        "Default": 24,
+        "Thick": 32
+       }
+      },
+      {
+       "key": "refractionAmount",
+       "title": "Refraction strength",
+       "description": "Edge displacement strength in dp (Android 13+).",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 24,
+       "values": {
+        "Subtle": 12,
+        "Default": 24,
+        "Strong": 40
+       }
+      },
+      {
+       "key": "saturation",
+       "title": "Vibrancy",
+       "description": "Color saturation behind the glass, in percent.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 150,
+       "values": {
+        "Unchanged": 100,
+        "Default": 150,
+        "Vivid": 200
+       }
+      },
+      {
+       "key": "tintOpacity",
+       "title": "Tint opacity",
+       "description": "Opacity kept from Apple Music's translucent overlay, in percent.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 40,
+       "values": {
+        "Clear": 0,
+        "Default": 40,
+        "Apple default": 100
+       }
+      },
+      {
+       "key": "highlight",
+       "title": "Edge highlight",
+       "description": "Intensity of the specular rim highlight, in percent.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 100,
+       "values": {
+        "Off": 0,
+        "Soft": 50,
+        "Default": 100
+       }
+      },
+      {
+       "key": "chromaticAberration",
+       "title": "Chromatic aberration",
+       "description": "Prism color dispersion on refracted edges (Android 13+).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "applyToSearchBar",
+       "title": "Search bar",
+       "description": "Applies Liquid Glass to the floating search bar and tablet top bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "applyToSidebar",
+       "title": "Tablet sidebar",
+       "description": "Applies Liquid Glass to the sidebar on tablets.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "liquidTabBar",
+       "title": "Liquid tab bar",
+       "description": "Draws a draggable glass drop under the active tab. Long-press to open settings.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "tabLabels",
+       "title": "Tab labels",
+       "description": "Shows tab names below icons in the liquid tab bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideNewTab",
+       "title": "Hide the New tab",
+       "description": "Hides the New tab from the liquid tab bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideRadioTab",
+       "title": "Hide the Radio tab",
+       "description": "Hides the Radio tab from the liquid tab bar.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "startTab",
+       "title": "Start tab",
+       "description": "Tab selected when the app opens.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "home",
+       "values": {
+        "Home": "home",
+        "New": "new",
+        "Radio": "radio",
+        "Library": "library",
+        "Search": "search"
+       }
+      },
+      {
+       "key": "tabHaptics",
+       "title": "Haptic feedback",
+       "description": "Light haptic tick when switching tabs.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.apple.android.music@7.0.0-beta",
+      "com.apple.android.music@any (experimental)"
+     ]
+    },
+    {
+     "name": "Liquid Glass icon",
+     "description": "Replaces the Apple Music launcher icon with a custom Liquid Glass icon (including Android 13+ themed monochrome).",
+     "versions": [
+      "com.apple.android.music@7.0.0-beta",
+      "com.apple.android.music@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "tomi38/quackify-morphe-patches",
+   "url": "https://github.com/tomi38/quackify-morphe-patches",
+   "stars": 1,
+   "updated": "2026-11-18",
+   "author": "tomi38",
+   "description": "Morphe patches for Quackify",
+   "changelogUrl": "https://raw.githubusercontent.com/tomi38/quackify-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=tomi38/quackify-morphe-patches",
+   "patches": [
+    {
+     "name": "Spotify branding",
+     "description": "Renames Quackify to Spotify and replaces the launcher (both icon choices, plus the Android 13+ themed icon), splash, widget and notification icons with the Spotify mark.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "package": "com.sauzask.nicoid",
+ "name": "nicoid",
+ "bundles": [
+  {
+   "repo": "chikuwadon/nicoid-re-patches",
+   "url": "https://github.com/chikuwadon/nicoid-re-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "chikuwadon",
+   "description": "ニコニコ動画プレイヤー「nicoid」向けMorpheパッチ。現在の動画再生形式に対応し、再生・コメント・検索・動画管理の機能を拡張。ダークモード・Material You対応。",
+   "changelogUrl": "https://raw.githubusercontent.com/chikuwadon/nicoid-re-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=chikuwadon/nicoid-re-patches",
+   "patches": [
+    {
+     "name": "nicoid Re",
+     "description": "Morphe patch for nicoid 6.49 with Android 17 compatibility, dark mode, and improvements to Niconico video and live playback",
+     "default": true,
+     "versions": [
+      "com.sauzask.nicoid@6.49"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rikunode/nicoid-re-extra-patches",
+   "url": "https://github.com/rikunode/nicoid-re-extra-patches",
+   "stars": 1,
+   "updated": "2026-12-05",
+   "author": "rikunode",
+   "description": "Optional ColorOS comment smoothness add-on for nicoid Re",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=rikunode/nicoid-re-extra-patches",
+   "patches": [
+    {
+     "name": "nicoid Re - ColorOS comment smoothness",
+     "description": "Keeps a temporary 120 Hz ColorOS display vote while the video player is foregrounded and 120 FPS comments are selected.",
+     "versions": [
+      "com.sauzask.nicoid@6.49"
+     ]
+    }
+   ]
+  }
+ ]
+}

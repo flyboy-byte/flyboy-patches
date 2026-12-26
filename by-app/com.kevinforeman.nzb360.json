@@ -1,0 +1,74 @@
+{
+ "package": "com.kevinforeman.nzb360",
+ "name": "nzb360",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1170,
+   "updated": "2026-12-16",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock All Access",
+     "description": "Unlocks All access in Nzb360.",
+     "default": true,
+     "versions": [
+      "com.kevinforeman.nzb360@25.2.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-22",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Unlock All Access",
+     "description": "Unlocks nzb360",
+     "default": true,
+     "versions": [
+      "com.kevinforeman.nzb360@24.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-26",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops nzb360's Firebase Analytics event reporting and turns off Google Analytics, Crashlytics and Firebase Sessions collection. Removes the advertising-ID and Play installer-attribution permissions. Billing, shortcuts and the rest of the app keep working.",
+     "default": true,
+     "versions": [
+      "com.kevinforeman.nzb360@25.5.1"
+     ]
+    },
+    {
+     "name": "Unlock All Access",
+     "description": "Unlocks All Access without the in-app purchase, so every service module and the Upgrade Center behave as if the subscription is active.",
+     "default": true,
+     "versions": [
+      "com.kevinforeman.nzb360@25.5.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

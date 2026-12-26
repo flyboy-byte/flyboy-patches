@@ -1,0 +1,42 @@
+{
+ "package": "pl.onet.poczta",
+ "name": "Onet",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 30,
+   "updated": "2026-12-21",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps, just like adblocker - but for Android ⚠️ ONLY patches - no proprietary code, extracted or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Block telemetry",
+     "description": "Blocks Ring Publishing (Onet) tracking, Branch attribution, Sentry crash reporting, Bugsee screen recording and Firebase Analytics, and removes the advertising ID permissions. Push notifications are left on.",
+     "default": true,
+     "versions": [
+      "pl.onet.poczta@4.1.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the ads in the mail list and messages, and tells the article pages that the reader has no ads. Paid articles stay paid.",
+     "default": true,
+     "versions": [
+      "pl.onet.poczta@4.1.0"
+     ]
+    },
+    {
+     "name": "Skip subscription screen",
+     "description": "Opens the app without the subscription offer that newer accounts cannot close, as older accounts do. The account is not marked as subscribed, so paid content stays paid.",
+     "default": true,
+     "versions": [
+      "pl.onet.poczta@4.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

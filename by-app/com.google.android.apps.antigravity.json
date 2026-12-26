@@ -1,0 +1,26 @@
+{
+ "package": "com.google.android.apps.antigravity",
+ "name": "Antigravity",
+ "bundles": [
+  {
+   "repo": "ryuya0124/antigravity-microg-patches",
+   "url": "https://github.com/ryuya0124/antigravity-microg-patches",
+   "stars": 1,
+   "updated": "2026-12-25",
+   "author": "ryuya0124",
+   "description": "Experimental Android sign-in support for Antigravity with microG RE. Pre-login testing only.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=ryuya0124/antigravity-microg-patches",
+   "patches": [
+    {
+     "name": "Antigravity microG support",
+     "description": "Use Morphe MicroG 8.0+ or legacy MicroG RE 7.x automatically for account discovery, account selection, OAuth2 sign-in, and faster startup in Antigravity.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.antigravity@2026.12.18.1048586977"
+     ]
+    }
+   ]
+  }
+ ]
+}

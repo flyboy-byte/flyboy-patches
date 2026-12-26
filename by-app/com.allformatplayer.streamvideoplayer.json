@@ -1,0 +1,108 @@
+{
+ "package": "com.allformatplayer.streamvideoplayer",
+ "name": "Video Player",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Allow offline use",
+     "description": "Opens the app without an internet connection.",
+     "default": true,
+     "versions": [
+      "com.allformatplayer.streamvideoplayer@1.4"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics, Facebook and OneSignal from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.allformatplayer.streamvideoplayer@1.4"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes app open, interstitial and native ads, and the promoted apps list.",
+     "default": true,
+     "versions": [
+      "com.allformatplayer.streamvideoplayer@1.4"
+     ]
+    },
+    {
+     "name": "Remove rating prompts",
+     "description": "Removes the prompts asking for a rating.",
+     "default": true,
+     "versions": [
+      "com.allformatplayer.streamvideoplayer@1.4"
+     ]
+    },
+    {
+     "name": "Resume after screen lock",
+     "description": "Resumes videos where playback stopped after the screen locks, including videos the library has not listed yet.",
+     "default": true,
+     "versions": [
+      "com.allformatplayer.streamvideoplayer@1.4"
+     ]
+    },
+    {
+     "name": "Resume videos opened from other apps",
+     "description": "Resumes videos opened from a file manager or gallery where playback stopped.",
+     "default": true,
+     "versions": [
+      "com.allformatplayer.streamvideoplayer@1.4"
+     ]
+    },
+    {
+     "name": "Skip splash delay",
+     "description": "Opens the app without waiting on the splash screen.",
+     "default": true,
+     "versions": [
+      "com.allformatplayer.streamvideoplayer@1.4"
+     ]
+    },
+    {
+     "name": "Start without subtitles",
+     "description": "Starts videos with subtitles off, even when the file marks a track as default or forced. A track the app remembers for a file still shows.",
+     "default": true,
+     "versions": [
+      "com.allformatplayer.streamvideoplayer@1.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 10,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Hide bottom bar",
+     "description": "Hides the bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "com.allformatplayer.streamvideoplayer@1.4"
+     ]
+    },
+    {
+     "name": "Skip splash screen",
+     "description": "Launches the app directly into the main screen.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

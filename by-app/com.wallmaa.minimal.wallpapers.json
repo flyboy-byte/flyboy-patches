@@ -1,0 +1,34 @@
+{
+ "package": "com.wallmaa.minimal.wallpapers",
+ "name": "Wallmaa",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops the LevelPlay ad mediation SDK and its ad networks from starting. Ads no longer load.",
+     "default": true,
+     "versions": [
+      "com.wallmaa.minimal.wallpapers@1.0.4"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks every collection and removes ads and the download and apply limits.",
+     "default": true,
+     "versions": [
+      "com.wallmaa.minimal.wallpapers@1.0.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

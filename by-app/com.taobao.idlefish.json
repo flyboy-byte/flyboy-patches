@@ -1,0 +1,36 @@
+{
+ "package": "com.taobao.idlefish",
+ "name": "Xianyu",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Allow sharing without login",
+     "description": "Shares a public listing link through the Android share sheet when signed out.",
+     "default": true,
+     "versions": [
+      "com.taobao.idlefish@7.28.86.1",
+      "com.taobao.idlefish@7.29.52.2"
+     ]
+    },
+    {
+     "name": "Skip login prompts",
+     "description": "Skips login screens that open at launch, on search and listing taps and during background requests.",
+     "default": true,
+     "versions": [
+      "com.taobao.idlefish@7.28.86.1",
+      "com.taobao.idlefish@7.29.52.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

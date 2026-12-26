@@ -1,0 +1,34 @@
+{
+ "package": "com.eclipse.android",
+ "name": "Eclipse Music",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Android Auto browse upgrade",
+     "description": "Experimental: not yet confirmed on a classic media browser. Gives Eclipse Music's existing media browser (what hosts without templates show) the same layout as the templated app: Home in the phone's order (Umbra DJ, mixes, linked playlists, Your Shows; no See all), Discover, Library and Radio, a non-destructive Up Next, lists (Eclipse's own included) that never exceed the host's page size, and a tree that refreshes when the queue changes. Eclipse's own ids, playback resumption and queue stay as they are. Works on its own or with the templated app.",
+     "default": true,
+     "versions": [
+      "com.eclipse.android@0.6.75"
+     ]
+    },
+    {
+     "name": "Android Auto templated media app",
+     "description": "Adds a Car App Library media app to Eclipse Music: a single root page with Home laid out like the phone's (Umbra DJ, Made For You, mixes, linked playlists, Your Shows, Radio; no See all), Discover and Library, collections, search through the provider selected on the phone with All, Tracks, Albums, Artists and Playlists filters, an editable Up Next and the host's now-playing template. Confirmed on API 9 hosts (DriveDeck); API 8 hosts are shown the same pages without API 9 components and are not yet confirmed. Every host is allowed; Eclipse's own player, queue and session stay authoritative, and the car screens refresh when the app's queue changes.",
+     "default": true,
+     "versions": [
+      "com.eclipse.android@0.6.75"
+     ]
+    }
+   ]
+  }
+ ]
+}

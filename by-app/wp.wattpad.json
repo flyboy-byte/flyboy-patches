@@ -1,0 +1,113 @@
+{
+ "package": "wp.wattpad",
+ "name": "Wattpad",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces the dark theme background with pure black.",
+     "default": true,
+     "versions": [
+      "wp.wattpad@11.44.0",
+      "wp.wattpad@11.45.0"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Stops Crashlytics, Firebase Sessions, AppsFlyer, comScore and Play Billing logging from collecting usage data.",
+     "default": true,
+     "versions": [
+      "wp.wattpad@11.44.0",
+      "wp.wattpad@11.45.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through MicroG instead of Google Play Services. Requires MicroG 7, or MicroG 8 if selected in the options.",
+     "default": true,
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "7",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "wp.wattpad@11.44.0",
+      "wp.wattpad@11.45.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides ads in the library, story pages, reader and comments. Rewarded videos for coins still play.",
+     "default": true,
+     "versions": [
+      "wp.wattpad@11.44.0",
+      "wp.wattpad@11.45.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Premium+ with unlimited offline stories, reading themes and no interstitials in the reader. Paid stories still cost coins.",
+     "default": true,
+     "versions": [
+      "wp.wattpad@11.44.0",
+      "wp.wattpad@11.45.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 67,
+   "updated": "2026-12-22",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+     "default": true,
+     "versions": [
+      "wp.wattpad@11.45.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides ads",
+     "default": true,
+     "versions": [
+      "wp.wattpad@11.45.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Premium+. Paid stories still cost coins",
+     "default": true,
+     "versions": [
+      "wp.wattpad@11.45.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

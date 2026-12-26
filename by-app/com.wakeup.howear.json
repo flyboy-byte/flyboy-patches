@@ -1,0 +1,28 @@
+{
+ "package": "com.wakeup.howear",
+ "name": "Wearfit Pro",
+ "bundles": [
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 91,
+   "updated": "2026-12-24",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Unlock VIP",
+     "description": "Forces local VIP / member flags (isVip, isVipUser) so Wearfit Pro treats the account as subscribed. Soft-success on 5.6.22.",
+     "default": true,
+     "versions": [
+      "com.wakeup.howear@5.6.22",
+      "com.wakeup.howear@hw_5.6.22 (experimental)",
+      "com.wakeup.howear@5.5.83 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

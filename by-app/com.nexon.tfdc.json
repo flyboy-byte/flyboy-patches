@@ -1,0 +1,41 @@
+{
+ "package": "com.nexon.tfdc",
+ "name": "TFD Companion",
+ "bundles": [
+  {
+   "repo": "Santodan/santodan-patches",
+   "url": "https://github.com/Santodan/santodan-patches",
+   "stars": 10,
+   "updated": "2026-12-03",
+   "author": "Santodan",
+   "description": "Some patches made with AI for Morphe-Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Santodan/santodan-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Santodan/santodan-patches",
+   "patches": [
+    {
+     "name": "TFD Companion - NGSM validation diagnostics - Troubleshooting purpose",
+     "description": "Logs NGSM token-result codes and failed validation values under TFD-NGSM. Does not log tokens or change authentication results.",
+     "versions": [
+      "com.nexon.tfdc@1.1.5"
+     ]
+    },
+    {
+     "name": "TFD Companion - Remove illegal apps detection",
+     "description": "Removes broad MAIN/VIEW package queries while preserving specific app integrations. For Android 11+. Select only one TFD visibility patch. Leaves NGSM and authentication unchanged; other detections may still occur.",
+     "default": true,
+     "versions": [
+      "com.nexon.tfdc@1.1.5",
+      "com.nexon.tfdc@1.1.6"
+     ]
+    },
+    {
+     "name": "TFD Companion - Remove illegal apps detection (Experimental)",
+     "description": "Experimental alternative without a version restriction. Select instead of the regular patch. Requires the original MAIN/VIEW query layout and Android 11+. Future compatibility is not guaranteed.",
+     "versions": [
+      "com.nexon.tfdc@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

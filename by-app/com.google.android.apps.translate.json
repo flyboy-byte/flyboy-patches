@@ -1,0 +1,115 @@
+{
+ "package": "com.google.android.apps.translate",
+ "name": "Google Translate",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 475,
+   "updated": "2026-12-24",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Add microG-RE support",
+     "description": "Builds microG Translate, a separate app next to Google Translate that signs in through microG-RE. Not for root installs.",
+     "category": "microG-RE",
+     "options": [
+      {
+       "key": "keepIconAndName",
+       "title": "Keep Translate's icon and name",
+       "description": "No microG badge on the icon and no \"microG\" in the name. Still a separate app.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package microG Translate installs under. Must be a valid Android package name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.android.apps.translate.microg",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.translate@10.44.66.1019099605.2-release"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "Pure black dark mode.",
+     "versions": [
+      "com.google.android.apps.translate@10.44.66.1019099605.2-release"
+     ]
+    },
+    {
+     "name": "Hide AI",
+     "description": "Hides Practice, the Gemini model picker, AI tools and AI promos; translations use the classic model.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.translate@10.44.66.1019099605.2-release"
+     ]
+    },
+    {
+     "name": "Remove sign-in prompts",
+     "description": "Removes the \"Back up your translation history\" sheet and the Saved screen's sign-in card.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.translate@10.44.66.1019099605.2-release"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops usage logging, performance reports, surveys, promo fetches and Google's push sign-up.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.translate@10.44.66.1019099605.2-release"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 66,
+   "updated": "2026-12-24",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Add microG-RE support",
+     "description": "Builds microG Translate, a separate app next to Google Translate that signs in through microG-RE. Not for root installs. Requires MicroG-RE or ReVanced GmsCore installed.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package microG Translate installs under. Must be a valid Android package name.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "org.ungoogled.android.apps.translate.microg",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.translate@10.47.83.1035954505.3-release"
+     ]
+    },
+    {
+     "name": "Glass effect",
+     "description": "Gives the main screen a frosted-glass look: see-through cards and bars over the wallpaper, plus a soft light edge on the bottom bar. Settings and dialogs stay solid. With window blur (Android 12+) the wallpaper is also blurred; without it the surfaces stay translucent over the sharp wallpaper. WARNING: online translation will not work in patched builds. Morphe re-signs the APK and Google's servers reject re-signed apps (HTTP 400, 'check your connection' error, spatula app-credential check against the Google signing certificate). This affects every re-signed build, patched or not; use the original APK for online translation.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.translate@10.47.83.1035954505.3-release"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "package": "com.amazon.firetv.youtube",
+ "name": "YouTube for Fire TV",
+ "bundles": [
+  {
+   "repo": "imursatyam/firetv-youtube-patches",
+   "url": "https://github.com/imursatyam/firetv-youtube-patches",
+   "stars": 3,
+   "updated": "2026-12-13",
+   "author": "imursatyam",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/imursatyam/firetv-youtube-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=imursatyam/firetv-youtube-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes YouTube ads in the Fire TV app using an on-device filter.",
+     "default": true,
+     "versions": [
+      "com.amazon.firetv.youtube@25.50.r1.v197.0",
+      "com.amazon.firetv.youtube@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

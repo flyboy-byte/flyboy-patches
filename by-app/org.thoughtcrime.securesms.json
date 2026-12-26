@@ -1,0 +1,110 @@
+{
+ "package": "org.thoughtcrime.securesms",
+ "name": "Signal",
+ "bundles": [
+  {
+   "repo": "yosarso/yosarso-patches",
+   "url": "https://codeberg.org/yosarso/yosarso-patches",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "yosarso",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/yosarso/yosarso-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=yosarso/yosarso-patches",
+   "patches": [
+    {
+     "name": "Anti-delete messages",
+     "description": "Keep received chat messages and attachments when someone deletes them for everyone.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Deleted message indicator",
+     "description": "Show a deleted label beside the timestamp of messages kept after a remote delete.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide donation prompts",
+     "description": "Hide donation and gift campaigns in the chat list.",
+     "default": true,
+     "versions": []
+    },
+    {
+     "name": "Hide stories tab",
+     "description": "Hide Stories in the bottom navigation bar.",
+     "versions": []
+    }
+   ]
+  },
+  {
+   "repo": "atharvsshete/lumen",
+   "url": "https://github.com/atharvsshete/lumen",
+   "stars": 1,
+   "updated": "2026-12-22",
+   "author": "atharvsshete",
+   "description": "Lumen — unofficial third-party Morphe patch bundle for Android apps (starting with Signal Pure Black dark mode).",
+   "changelogUrl": "https://raw.githubusercontent.com/atharvsshete/lumen/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=atharvsshete/lumen",
+   "patches": [
+    {
+     "name": "Pure Black dark mode",
+     "description": "Switches Signal Android's dark mode surfaces to Pure Black (#000000) across both XML resources and Jetpack Compose screens.",
+     "default": true,
+     "options": [
+      {
+       "key": "backgroundColor",
+       "title": "Background / surface color",
+       "description": "Primary dark mode background and surface color (default: #000000).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#000000",
+       "values": {
+        "Pure black": "#000000"
+       }
+      },
+      {
+       "key": "elevatedSurfaceColor",
+       "title": "Elevated surface color (Surface 1)",
+       "description": "Low-elevation container and bottom navigation surface color (default: #080808).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#080808",
+       "values": {
+        "Near black (#080808)": "#080808",
+        "Pure black (#000000)": "#000000"
+       }
+      },
+      {
+       "key": "containerSurfaceColor",
+       "title": "Container surface color (Surface 2)",
+       "description": "Elevated container and toolbar surface color (default: #0C0C0E).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#0C0C0E",
+       "values": {
+        "Deep charcoal (#0C0C0E)": "#0C0C0E",
+        "Near black (#080808)": "#080808"
+       }
+      },
+      {
+       "key": "cardSurfaceColor",
+       "title": "Card / surface variant color",
+       "description": "Card, dialog, and surface variant container color (default: #121214).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#121214",
+       "values": {
+        "Dark obsidian (#121214)": "#121214",
+        "Deep charcoal (#0C0C0E)": "#0C0C0E"
+       }
+      }
+     ],
+     "versions": [
+      "org.thoughtcrime.securesms@8.39.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

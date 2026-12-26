@@ -1,0 +1,34 @@
+{
+ "package": "tv.airtel.xstream.tvapp",
+ "name": "Airtel Xstream Play (Android TV)",
+ "bundles": [
+  {
+   "repo": "WZSE/aapam-patches",
+   "url": "https://github.com/WZSE/aapam-patches",
+   "stars": 11,
+   "updated": "2026-12-26",
+   "author": "WZSE",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WZSE/aapam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WZSE/aapam-patches",
+   "patches": [
+    {
+     "name": "Disable tracking and telemetry",
+     "description": "Disables Wynk/Xstream analytics events, tracking pixels, Wi-Fi SSID/scan harvesting, and Firebase Analytics/Crashlytics telemetry.",
+     "default": true,
+     "versions": [
+      "tv.airtel.xstream.tvapp@1.43.0"
+     ]
+    },
+    {
+     "name": "Disable video and banner ads",
+     "description": "Disables Airtel Ads SDK initialization, Live TV/DTH ad eligibility, and in-stream VAST/VMAP/IMA/DAI ad playback in Airtel Xstream Play.",
+     "default": true,
+     "versions": [
+      "tv.airtel.xstream.tvapp@1.43.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

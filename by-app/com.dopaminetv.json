@@ -1,0 +1,72 @@
+{
+ "package": "com.dopaminetv",
+ "name": "DopamineTV",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 41,
+   "updated": "2026-12-24",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable integrity check",
+     "description": "Skips the app's anti-tamper scan (signing certificate, Frida, debugger, proxy, packet sniffer, VPN and emulator probes), so a patched build opens normally.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.dopaminetv@1.0.9"
+     ]
+    },
+    {
+     "name": "Hide community and donation bar",
+     "description": "Removes the Komunitas and Traktir buttons at the bottom of the player screen.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.dopaminetv@1.0.9"
+     ]
+    },
+    {
+     "name": "Hide watermark",
+     "description": "Removes the DTV watermark shown in the bottom-left corner during playback.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.dopaminetv@1.0.9"
+     ]
+    },
+    {
+     "name": "Hide welcome popup",
+     "description": "Removes the welcome and donation popup shown on startup.",
+     "default": true,
+     "category": "Feature",
+     "versions": [
+      "com.dopaminetv@1.0.9"
+     ]
+    },
+    {
+     "name": "Remove trial limit",
+     "description": "Removes the trial countdown, so the app never asks for a donation to stay activated.",
+     "default": true,
+     "category": "Premium",
+     "versions": [
+      "com.dopaminetv@1.0.9"
+     ]
+    },
+    {
+     "name": "Spoof device ID",
+     "description": "Replaces the device ID the trial is bound to with a random per-install ID and sends a generic phone model in server requests, so a reinstall starts a fresh trial.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.dopaminetv@1.0.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

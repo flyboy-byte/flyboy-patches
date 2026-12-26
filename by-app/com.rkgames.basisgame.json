@@ -1,0 +1,36 @@
+{
+ "package": "com.rkgames.basisgame",
+ "name": "Smashy Road 2",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Unlimited coins & unlocks",
+     "description": "Sets cash to 9,999,999, every upgrade card to 10,000, unlocks ALL vehicles and characters (no spinning needed), unlocks the Pro Pass, slot/lottery machines, completes all main + side missions, and maxes vehicle durability. Backs up your save before touching it. To revert: place an empty file named SR2_RESTORE.txt in Android/data/com.rkgames.basisgame/files/ and open the game.",
+     "default": true,
+     "versions": [
+      "com.rkgames.basisgame@1.54",
+      "com.rkgames.basisgame@1.45"
+     ]
+    },
+    {
+     "name": "Unlock All Slot Machines",
+     "description": "Unlocks all slot machines (1/2/3) without Google Play purchase. Patches the native ownership checks to always grant the machines.",
+     "default": true,
+     "versions": [
+      "com.rkgames.basisgame@1.54",
+      "com.rkgames.basisgame@1.45"
+     ]
+    }
+   ]
+  }
+ ]
+}

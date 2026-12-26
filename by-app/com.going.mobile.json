@@ -1,0 +1,27 @@
+{
+ "package": "com.going.mobile",
+ "name": "Going",
+ "bundles": [
+  {
+   "repo": "early.egg3707/ee-morphe-patches",
+   "url": "https://gitlab.com/early.egg3707/ee-morphe-patches",
+   "stars": 6,
+   "updated": "2026-08-08",
+   "author": "early.egg3707",
+   "description": "",
+   "changelogUrl": "https://gitlab.com/early.egg3707/ee-morphe-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=early.egg3707/ee-morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Forces Going (Going) subscription checks to always pass and disables the app-specific PairIP license redirect.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.going.mobile@4.18.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

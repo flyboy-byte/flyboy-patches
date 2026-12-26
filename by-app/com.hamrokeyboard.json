@@ -1,0 +1,116 @@
+{
+ "package": "com.hamrokeyboard",
+ "name": "Hamro Nepali Keyboard",
+ "bundles": [
+  {
+   "repo": "VoidPanther0/voidpanther-patches",
+   "url": "https://github.com/VoidPanther0/voidpanther-patches",
+   "stars": 3,
+   "updated": "2026-12-25",
+   "author": "VoidPanther0",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/VoidPanther0/voidpanther-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=VoidPanther0/voidpanther-patches",
+   "patches": [
+    {
+     "name": "Disable Facebook SDK analytics collection",
+     "description": "Disables Facebook SDK auto-initialization, automatic app event logging, and advertiser ID collection through manifest metadata.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Disable Firebase Messaging auto-initialization",
+     "description": "Disables Firebase Cloud Messaging automatic initialization through manifest metadata.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Disable Google Analytics SSAID collection",
+     "description": "Disables Google Analytics SSAID collection through manifest metadata.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Disable Google Analytics advertising ID collection",
+     "description": "Disables Google Analytics advertising ID collection through manifest metadata.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Disable Hamro Keyboard AppMeasurement components",
+     "description": "Disables the Google Analytics AppMeasurement receiver and services, so queued events are not uploaded.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Disable Hamro Keyboard Crashlytics collection",
+     "description": "Disables Crashlytics collection through manifest metadata; crash reporting stops.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Disable Hamro Keyboard Firebase Analytics collection",
+     "description": "Disables Firebase Analytics collection and automatic screen reporting through manifest metadata.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Disable MiniApp browser banner ads",
+     "description": "Forces the MiniAppBrowser banner-ad disable flag to true so the ad container stays hidden. Server-side subscription state is unaffected.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Enable Android backup",
+     "description": "Enables Android app backup by setting allowBackup to true in the manifest.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Unlock premium e-cards",
+     "description": "Unlocks premium e-card packs by forcing the premium flag check to return true.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Unlock premium keyboard backgrounds",
+     "description": "Unlocks premium keyboard background images by forcing the premium flag check to return true.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Unlock premium keyboard themes",
+     "description": "Unlocks premium keyboard themes by forcing the theme premium flag check to return true.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Unlock premium message templates",
+     "description": "Unlocks premium message templates by forcing the premium flag check to return true.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    },
+    {
+     "name": "Unlock premium sticker packs",
+     "description": "Unlocks premium sticker packs by forcing sticker premium checks to return true.",
+     "versions": [
+      "com.hamrokeyboard@5.4.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

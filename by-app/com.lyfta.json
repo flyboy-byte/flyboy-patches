@@ -1,0 +1,100 @@
+{
+ "package": "com.lyfta",
+ "name": "Lyfta",
+ "bundles": [
+  {
+   "repo": "kondratjev/morphe-patches",
+   "url": "https://github.com/kondratjev/morphe-patches",
+   "stars": 49,
+   "updated": "2026-12-19",
+   "author": "kondratjev",
+   "description": "Morphe Manager patches for Android apps — premium unlock, remove ads, disable tracking & PairIP bypass (Lyfta, Lifesum, Yazio, FatSecret, Pillo, Parcels, Ornament)",
+   "changelogUrl": "https://raw.githubusercontent.com/kondratjev/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kondratjev/morphe-patches",
+   "patches": [
+    {
+     "name": "Support patched YouTube Music",
+     "description": "Points the workout music button at a patched YouTube Music app instead of the stock package, so the button opens it.",
+     "default": true,
+     "options": [
+      {
+       "key": "youTubeMusicPackage",
+       "title": "YouTube Music package",
+       "description": "Package name of the patched YouTube Music app installed on the device.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.youtube.music",
+       "values": {
+        "Morphe": "app.morphe.android.apps.youtube.music",
+        "ReVanced": "app.revanced.android.apps.youtube.music",
+        "Anddea": "anddea.youtube.music",
+        "Clone": "bill.youtube.music"
+       }
+      }
+     ],
+     "versions": [
+      "com.lyfta@1.614",
+      "com.lyfta@1.575"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all premium features (1.614 max — newer versions ship VM-enforced PairIP).",
+     "default": true,
+     "versions": [
+      "com.lyfta@1.614",
+      "com.lyfta@1.575"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Enables app features locked behind the subscription paywall.",
+     "default": true,
+     "versions": [
+      "com.lyfta@1.599"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-24",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium (Root)",
+     "description": "Unlocks all premium features by forcing the local subscription access state to \"premium\". Requires root and mount: the patched build must be mounted over the genuine Play-signed install; a re-signed sideload is not supported because Lyfta 1.628 is protected by PairIP Variant C.",
+     "default": true,
+     "versions": [
+      "com.lyfta@1.628"
+     ]
+    },
+    {
+     "name": "Unlock Premium (Sideload)",
+     "description": "Unlocks all premium features on a normal re-signed sideload (no root) by disabling PairIP, restoring the 1,339 VM-relocated strings and the 20 virtualized method stubs from the captured 1.628 build, and forcing the local subscription access state to \"premium\". Not for root + mount installs.",
+     "default": true,
+     "versions": [
+      "com.lyfta@1.628"
+     ]
+    }
+   ]
+  }
+ ]
+}

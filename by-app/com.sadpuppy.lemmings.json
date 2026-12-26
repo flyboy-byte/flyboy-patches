@@ -1,0 +1,34 @@
+{
+ "package": "com.sadpuppy.lemmings",
+ "name": "Lemmings: Puzzle Survival",
+ "bundles": [
+  {
+   "repo": "byehi98/okish-morphe-patches",
+   "url": "https://github.com/byehi98/okish-morphe-patches",
+   "stars": 85,
+   "updated": "2026-12-26",
+   "author": "byehi98",
+   "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+   "changelogUrl": "https://raw.githubusercontent.com/byehi98/okish-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=byehi98/okish-morphe-patches",
+   "patches": [
+    {
+     "name": "Lemmings: Native Grant Hook",
+     "description": "Store items grant instantly when tapped, through the game's own reward system — no purchase flow is ever started, nothing is charged, and purchase-failure popups are removed.",
+     "default": true,
+     "versions": [
+      "com.sadpuppy.lemmings@9.6.2"
+     ]
+    },
+    {
+     "name": "Lemmings: VIP Unlock",
+     "description": "Unlocks VIP status without paying. VIP banners, rewards and bonuses show as active — no subscription needed.",
+     "default": true,
+     "versions": [
+      "com.sadpuppy.lemmings@9.6.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "package": "com.hapibits.soundlift",
+ "name": "Echo Equalizer",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Echo Pro, including the 15- and 31-band equalizers, compressor, limiter and Safe Hearing protect mode.",
+     "default": true,
+     "versions": [
+      "com.hapibits.soundlift@10.3",
+      "com.hapibits.soundlift@10.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Change installer source",
+     "description": "Spoofs the installer source so the app appears to be installed from an app store. Required for Enable Pro to take effect — keep it on.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageInstallerName",
+       "title": "Spoofed package installer name",
+       "description": null,
+       "required": false,
+       "type": "kotlin.String",
+       "default": "com.android.vending",
+       "values": {
+        "Google Play": "com.android.vending",
+        "Samsung Galaxy Store": "com.sec.android.app.samsungapps",
+        "Amazon Appstore": "com.amazon.venezia",
+        "Huawei AppGallery": "com.huawei.appmarket",
+        "Xiaomi GetApps": "com.xiaomi.mipicks"
+       }
+      }
+     ],
+     "versions": [
+      "com.hapibits.soundlift@9.7"
+     ]
+    },
+    {
+     "name": "Enable Pro",
+     "description": "Unlocks Echo Pro (the lifetime tier: Auto EQ, limiter, compressor and all other Pro features). Use with Change installer source.",
+     "default": true,
+     "versions": [
+      "com.hapibits.soundlift@9.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

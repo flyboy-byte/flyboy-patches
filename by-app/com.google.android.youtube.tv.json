@@ -1,0 +1,553 @@
+{
+ "package": "com.google.android.youtube.tv",
+ "name": "YouTube for Android TV",
+ "bundles": [
+  {
+   "repo": "BIRDY141/Birdy-Patches",
+   "url": "https://github.com/BIRDY141/Birdy-Patches",
+   "stars": 68,
+   "updated": "2026-12-23",
+   "author": "BIRDY141",
+   "description": "BIRDY patches a full set of patches for YouTube on Android TV",
+   "changelogUrl": "https://raw.githubusercontent.com/BIRDY141/Birdy-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=BIRDY141/Birdy-Patches",
+   "patches": [
+    {
+     "name": "BirdyTV settings and scripts",
+     "description": "Adds a \"BirdyTV\" settings menu to YouTube TV.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300",
+      "com.google.android.youtube.tv@8.03.302"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the package name so the patched app can be installed next to the original YouTube TV app (most Android TVs will not allow installing it with the default package name) and keeps it running when Google Play Services rejects the new package name. Sign in with an activation code (yt.be/activate).",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300",
+      "com.google.android.youtube.tv@8.03.302"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Changes the app name, icon, TV banner and the logo inside the app to BirdyTV's (or another name).",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown in the TV launcher and at the top of the app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "BirdyTV",
+       "values": {
+        "BirdyTV": "BirdyTV"
+       }
+      },
+      {
+       "key": "customIcon",
+       "title": "Custom app icon (PNG)",
+       "description": "Optional. Pick a folder containing icon.png (or any .png file), or enter a direct .png file path or https:// PNG URL. Recommended: square 512x512 .png. Leave blank to keep the default BirdyTV icon.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "customBanner",
+       "title": "Custom TV banner (PNG)",
+       "description": "Optional. Pick a folder containing banner.png (or any .png file), or enter a direct .png file path or https:// PNG URL. Recommended: 16:9 320x180 or 640x360 .png. Leave blank to keep the default BirdyTV banner.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300",
+      "com.google.android.youtube.tv@8.03.302"
+     ]
+    },
+    {
+     "name": "Disable start on boot",
+     "description": "Keeps the app (and MicroG-RE) from starting in the background when the TV is switched on.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300",
+      "com.google.android.youtube.tv@8.03.302"
+     ]
+    },
+    {
+     "name": "Fix volume keys",
+     "description": "Lets Android handle short presses and held volume keys instead of sending them to the web input method.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300",
+      "com.google.android.youtube.tv@8.03.302"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Redirects the app's Google Play Services calls to GmsCore (MicroG-RE) and prompts to install MicroG-RE if missing. Optional: without this patch, Change package name still prevents Google Play Services crashes so you can sign in via QR code with no MicroG popup.",
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300",
+      "com.google.android.youtube.tv@8.03.302"
+     ]
+    },
+    {
+     "name": "Spoof device",
+     "description": "Reports another TV model to YouTube, so it runs on TVs it calls \"not compatible\". Default: Google Chromecast.",
+     "options": [
+      {
+       "key": "brand",
+       "title": "Brand",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "google",
+       "values": null
+      },
+      {
+       "key": "model",
+       "title": "Model",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Chromecast",
+       "values": null
+      },
+      {
+       "key": "manufacturer",
+       "title": "Manufacturer",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Google",
+       "values": null
+      },
+      {
+       "key": "chipset",
+       "title": "Chipset",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "sm1",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300",
+      "com.google.android.youtube.tv@8.03.302"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "semicoloncolonel/tv-stream-patches",
+   "url": "https://github.com/semicoloncolonel/tv-stream-patches",
+   "stars": 20,
+   "updated": "2026-12-26",
+   "author": "semicoloncolonel",
+   "description": "Patches for Android TV streaming apps",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/tv-stream-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/tv-stream-patches",
+   "patches": [
+    {
+     "name": "YT TV+ (ad-free YouTube TV)",
+     "description": "Makes this app into YT TV+, an ad-free YouTube TV app that installs beside your other apps. It loads the YouTube TV live guide, library, and DVR, and removes the ads YouTube adds to on-demand videos and recordings, along with ad and analytics tracking. It does not give you regular YouTube. Commercials that are part of a live broadcast still play. Sign in with the code at tv.youtube.com/start.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300",
+      "com.google.android.youtube.tv@8.03.300",
+      "com.google.android.youtube.tv@8.07.301",
+      "com.google.android.youtube.tv@8.07.302"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "KyVexo/farotv-patches",
+   "url": "https://github.com/KyVexo/farotv-patches",
+   "stars": 9,
+   "updated": "2026-11-21",
+   "author": "KyVexo",
+   "description": "FaroTV: unofficial patches for YouTube on Android TV, compatible with Morphe (MicroG-RE, ad blocking, settings inside the app, player customization)",
+   "changelogUrl": "https://raw.githubusercontent.com/KyVexo/farotv-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=KyVexo/farotv-patches",
+   "patches": [
+    {
+     "name": "Custom branding",
+     "description": "Changes the app name, icon, TV banner and the logo inside the app to FaroTV's (or another name).",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown in the TV launcher and at the top of the app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "FaroTV",
+       "values": {
+        "FaroTV": "FaroTV"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300"
+     ]
+    },
+    {
+     "name": "Disable start on boot",
+     "description": "Keeps the app (and MicroG-RE) from starting in the background when the TV is switched on.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300"
+     ]
+    },
+    {
+     "name": "FaroTV settings and scripts",
+     "description": "Adds a \"FaroTV\" section to YouTube's Settings with switches to hide Shorts, hide the topic tabs and block video ads.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300"
+     ]
+    },
+    {
+     "name": "Fix volume keys",
+     "description": "Lets Android handle short presses and held volume keys instead of sending them to the web input method.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Redirects the app's Google Play Services calls to GmsCore (MicroG-RE). Requires MicroG-RE to be installed. Without it, YouTube for Android TV crashes because Google Play Services rejects DroidGuard for the new package name.",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300"
+     ]
+    },
+    {
+     "name": "Performance diagnostics",
+     "description": "Logs aggregate script timings, resource durations and supported long tasks for troubleshooting. Disabled by default; does not log video URLs or response contents.",
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300"
+     ]
+    },
+    {
+     "name": "Run without Google Play Services",
+     "description": "Changes the package name so the patched app installs next to the original one, and keeps it running when Google Play Services rejects the new package name. Sign in with an activation code (yt.be/activate).",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300"
+     ]
+    },
+    {
+     "name": "Spoof device",
+     "description": "Reports another TV model to YouTube, so it runs on TVs it calls \"not compatible\". Default: Google Chromecast.",
+     "options": [
+      {
+       "key": "brand",
+       "title": "Brand",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "google",
+       "values": null
+      },
+      {
+       "key": "model",
+       "title": "Model",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Chromecast",
+       "values": null
+      },
+      {
+       "key": "manufacturer",
+       "title": "Manufacturer",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Google",
+       "values": null
+      },
+      {
+       "key": "chipset",
+       "title": "Chipset",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "sm1",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "stivencop414-bot/PatchLab",
+   "url": "https://github.com/stivencop414-bot/PatchLab",
+   "stars": 9,
+   "updated": "2026-12-26",
+   "author": "stivencop414-bot",
+   "description": "Community patches for various apps, compatible with Morphe. Improve privacy, customize features, and reduce ads.",
+   "changelogUrl": "https://raw.githubusercontent.com/stivencop414-bot/PatchLab/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=stivencop414-bot/PatchLab",
+   "patches": [
+    {
+     "name": "Allow install on phones and tablets",
+     "description": "[Experimental] Marks android.software.leanback as optional (required=\"false\") in AndroidManifest.xml so YouTube for Android TV can also be installed on Android phones, tablets, DeX setups, and non-TV emulators.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "Allow screenshots and screen recording",
+     "description": "[Experimental] Forces VideoSurfaceView secure mode off when enabled in PatchLab TV Settings so screenshots and screen recordings work on non-DRM streams.",
+     "default": true,
+     "category": "Interaction",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "Background playback",
+     "description": "[Experimental] Prevents Chrobalt from freezing WebContents and dispatching background blur/hidden events when switching apps or turning off the screen, keeping audio playback alive (toggleable in PatchLab TV Settings).",
+     "default": true,
+     "category": "Playback",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "[Experimental] Installs patched YouTube for Android TV side-by-side under a distinct package name alongside the preinstalled system YouTube TV app, updating permissions, taskAffinity, and dedicated process names.",
+     "default": true,
+     "category": "Misc",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package name of the patched YouTube for Android TV app. Must differ from com.google.android.youtube.tv.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.patchlab.android.youtube.tv",
+       "values": {
+        "PatchLab": "app.patchlab.android.youtube.tv"
+       }
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics and telemetry",
+     "description": "[Experimental] Blocks Cobalt AdvertisingId collection, suppresses first-party crash annotations, strips the AD_ID permission, disables Cronet/HTTP telemetry metadata, and disables Primes Lifeboat and Phenotype background broadcast receivers.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide Shorts and promos",
+     "description": "[Experimental] Hides YouTube Premium upsell banners, mealbar promos, and survey dialogs, and adds a PatchLab TV settings toggle to hide Shorts shelves and the Shorts navigation entry.",
+     "default": true,
+     "category": "Layout",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "Optimize performance and memory",
+     "description": "[Experimental] Tunes YouTube for Android TV (Chrobalt) with verified cobalt.ENABLE_FEATURES (QUIC, mmap font cache, deferred startup tasks, GPU shader & V8 code cache, V8/decoder memory eviction, hidden media-control skipping) and adaptive Low-RAM vs Standard Java switches (32 MB / 64 MB HTTP cache).",
+     "default": true,
+     "category": "Performance",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "PatchLab TV core & settings",
+     "description": "[Experimental] Core runtime (v3), native Android TV D-Pad settings menu (press MENU, SETTINGS, INFO, Blue key, or long-press BACK), crash-guarded Chrobalt WebContents JS bridge (window.PatchLabTV), automatic low-RAM tuning, and debounced navigation lifecycle hooks required by PatchLab YouTube for Android TV patches.",
+     "default": true,
+     "category": "Settings",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "Prevent GMS SecurityException crash",
+     "description": "[Experimental] Replaces the SecurityException rethrow in GmsClient's IGmsServiceBroker.getService call with a warning log and GMS's permanent INTERNAL_ERROR connection-failure path (avoiding 5-second DeadObjectException reconnect loops on low-RAM TVs; falls back to the disconnect callback if needed), so failed GMS package verification on re-signed APKs no longer crashes YouTube TV.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "[Experimental] Blocks YouTube for Android TV video preroll/midroll/postroll ads, ad breaks, sponsored mastheads, brand shelves, paid-content overlays, and upsells across JSON.parse, fetch/Response, XHR, and initial SSR data using a fast-path scanner with adaptive low-RAM polling and ad-mute restore.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "Return YouTube Dislike",
+     "description": "[Experimental] Displays estimated dislike counts directly on YouTube for Android TV's Dislike button via Return YouTube Dislike (https://returnyoutubedislikeapi.com) with local caching and zero account telemetry.",
+     "default": true,
+     "category": "Interaction",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "Skip startup splash screen",
+     "description": "[Experimental] Skips Cobalt's startup splash screen WebContents, sets cobalt.ENABLE_SPLASH_SCREEN=false, and merges DisableSplashScreen into cobalt.ENABLE_FEATURES for faster YouTube for Android TV launch.",
+     "default": true,
+     "category": "Performance",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "SponsorBlock",
+     "description": "[Experimental] Automatically skips sponsored segments, self-promotions, intros, outros, interaction reminders, previews, and off-topic music segments on YouTube for Android TV (plus optional DeArrow clean titles) via PatchLab's native CORS-free bridge with TV HUD notifications.",
+     "default": true,
+     "category": "SponsorBlock",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    },
+    {
+     "name": "Video codec & HDR override",
+     "description": "[Experimental] Hooks Chrobalt's HTMLMediaElementExtension.canPlayType to let you prefer VP9 (disable software AV1), prefer H.264/AVC, or disable HDR (SDR-only) directly from PatchLab TV Settings.",
+     "default": true,
+     "category": "Video",
+     "versions": [
+      "com.google.android.youtube.tv@8.08.300 (experimental)",
+      "com.google.android.youtube.tv@8.05.300 (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ysamjo/morphe-patches",
+   "url": "https://github.com/ysamjo/morphe-patches",
+   "stars": 9,
+   "updated": "2026-12-02",
+   "author": "ysamjo",
+   "description": "Morphe-Patches für YouTube for Android TV, TizenTube Cobalt und RTL+ — werbefrei auf Android TV",
+   "changelogUrl": "https://raw.githubusercontent.com/ysamjo/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ysamjo/morphe-patches",
+   "patches": [
+    {
+     "name": "Back-Taste → App beenden",
+     "description": "Schließt die App, wenn auf der Startseite (YouTube TV Home) die Zurück-Taste gedrückt wird. Der Benutzer wird zum Launcher zurückgeleitet. Funktioniert auf beiden Cobalt-Zielen (Stock-App und TizenTube Cobalt).",
+     "default": true,
+     "versions": [
+      "com.google.android.youtube.tv@7.11.300",
+      "com.google.android.youtube.tv@7.25.302",
+      "io.gh.reisxd.tizentube.cobalt@2.0.2",
+      "io.gh.reisxd.tizentube.cobalt@2.0.3"
+     ]
+    },
+    {
+     "name": "Cobalt-Start-URL ändern",
+     "description": "Schreibt die Meta-Data 'cobalt.APP_URL' in der AndroidManifest.xml um. Sie entscheidet, welche URL die Cobalt-Engine beim Start lädt. Damit lässt sich ein filterndes Frontend ansteuern, das eine veränderte Leanback-Web-App ausliefert und Werbung entfernt, ohne die native Engine anzufassen. Die serienmäßige Startprüfung blockiert fremde URLs nicht.",
+     "options": [
+      {
+       "key": "startupUrl",
+       "title": "Start-URL",
+       "description": "URL, die die Cobalt-Engine beim Start lädt. Original ist https://www.youtube.com/tv. Muss eine http(s)-URL sein.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.youtube.tv@7.11.300",
+      "com.google.android.youtube.tv@7.25.302"
+     ]
+    },
+    {
+     "name": "Werbe-Blocker-Userscript einspritzen",
+     "description": "Spritzt ein JavaScript-Userscript in die Leanback-Web-App ein, die Cobalt von youtube.com/tv lädt — dort liegt die Werbe-Pipeline tatsächlich. Das Skript entfernt Werbeplatzierungen aus den InnerTube-Antworten, bevor die App sie auswertet. Geprüft auf einem Google TV Streamer; die Payload greift nachweislich zu.",
+     "versions": [
+      "com.google.android.youtube.tv@7.11.300",
+      "com.google.android.youtube.tv@7.25.302",
+      "io.gh.reisxd.tizentube.cobalt@2.0.2",
+      "io.gh.reisxd.tizentube.cobalt@2.0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "gittermaster/hulu-tv-adblock-patch",
+   "url": "https://github.com/gittermaster/hulu-tv-adblock-patch",
+   "stars": 2,
+   "updated": "2026-12-09",
+   "author": "gittermaster",
+   "description": "This a adblocking patch for the hulu tv app that is installed via the Morphe App. https://github.com/morpheapp",
+   "changelogUrl": "https://raw.githubusercontent.com/gittermaster/hulu-tv-adblock-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=gittermaster/hulu-tv-adblock-patch",
+   "patches": [
+    {
+     "name": "YT TV+ (ad-free YouTube TV)",
+     "description": "Makes this app into YT TV+, an ad-free YouTube TV app that installs beside your other apps. It loads the YouTube TV live guide, library, and DVR, and removes the ads YouTube adds to on-demand videos and recordings, along with ad and analytics tracking. It does not give you regular YouTube. Commercials that are part of a live broadcast still play. Sign in with the code at tv.youtube.com/start.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.google.android.youtube.tv@7.32.300",
+      "com.google.android.youtube.tv@8.02.300",
+      "com.google.android.youtube.tv@8.03.300"
+     ]
+    }
+   ]
+  }
+ ]
+}

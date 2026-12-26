@@ -1,0 +1,66 @@
+{
+ "package": "com.twipemobile.nrc",
+ "name": "NRC",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Disables inventoried native/web collectors, analytics-only partner/heartbeat/profile launchers, queued Firebase exports and advertising IDs while retaining session refresh, account, media and notification state.",
+     "default": true,
+     "versions": [
+      "com.twipemobile.nrc@5.12.25"
+     ]
+    },
+    {
+     "name": "Hide Premium banner",
+     "description": "Hides evidenced appview subscription top banners and sticky promotion roots while preserving account forms and billing.",
+     "default": true,
+     "versions": [
+      "com.twipemobile.nrc@5.12.25"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides evidenced web ad slots and their reserved space, and removes wholly advertising replica pages while preserving mixed editorial pages and media.",
+     "default": true,
+     "versions": [
+      "com.twipemobile.nrc@5.12.25"
+     ]
+    },
+    {
+     "name": "Hide newspaper tab",
+     "description": "Removes the Krant tab, routes newspaper destinations to Nieuws and safely rebuilds legacy newspaper navigation state. Does not change account or newspaper access rights.",
+     "default": true,
+     "versions": [
+      "com.twipemobile.nrc@5.12.25"
+     ]
+    },
+    {
+     "name": "Read full articles",
+     "description": "Rejects the article-only web wall decision before destructive clipping and hides wall UI while retaining complete received article bodies; cannot supply text absent from the response.",
+     "default": true,
+     "versions": [
+      "com.twipemobile.nrc@5.12.25"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Skips automatic Didomi UI and the first guest login welcome through its original Skip completion; preserves existing consent, accounts and manual privacy/login choices.",
+     "default": true,
+     "versions": [
+      "com.twipemobile.nrc@5.12.25"
+     ]
+    }
+   ]
+  }
+ ]
+}

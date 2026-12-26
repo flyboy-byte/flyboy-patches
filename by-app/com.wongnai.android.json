@@ -1,0 +1,27 @@
+{
+ "package": "com.wongnai.android",
+ "name": "Wongnai",
+ "bundles": [
+  {
+   "repo": "Mlkem/Morphe",
+   "url": "https://github.com/Mlkem/Morphe",
+   "stars": 5,
+   "updated": "2026-12-23",
+   "author": "Mlkem",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Mlkem/Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mlkem/Morphe",
+   "patches": [
+    {
+     "name": "Disable Wongnai Google ads",
+     "description": "Stops the identified Google banner, native and interstitial ad loaders in Wongnai, and uses its existing photo-ad fallback. Phone testing pending.",
+     "versions": [
+      "com.wongnai.android@12.11.2 (experimental)",
+      "com.wongnai.android@12.11.1 (experimental)",
+      "com.wongnai.android@12.11.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

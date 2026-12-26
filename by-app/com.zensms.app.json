@@ -1,0 +1,45 @@
+{
+ "package": "com.zensms.app",
+ "name": "ZenSMS",
+ "bundles": [
+  {
+   "repo": "ggYasin/ggyasin-morphe-patches",
+   "url": "https://github.com/ggYasin/ggyasin-morphe-patches",
+   "stars": 13,
+   "updated": "2026-12-24",
+   "author": "ggYasin",
+   "description": "Morphe patches maintained by ggYasin",
+   "changelogUrl": "https://raw.githubusercontent.com/ggYasin/ggyasin-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ggYasin/ggyasin-morphe-patches",
+   "patches": [
+    {
+     "name": "Expanded OTP detection",
+     "description": "Extends ZenSMS's original OTP extractor with universal and Persian patterns.",
+     "default": true,
+     "versions": [
+      "com.zensms.app@1.2.16",
+      "com.zensms.app@1.2.04"
+     ]
+    },
+    {
+     "name": "RTL SMS lists",
+     "description": "Adds RTL conversation rows while keeping conversation titles left to right.",
+     "default": true,
+     "versions": [
+      "com.zensms.app@1.2.16",
+      "com.zensms.app@1.2.04"
+     ]
+    },
+    {
+     "name": "enable premium state",
+     "description": "Makes synchronous and reactive premium checks report true.",
+     "default": true,
+     "versions": [
+      "com.zensms.app@1.2.16",
+      "com.zensms.app@1.2.04"
+     ]
+    }
+   ]
+  }
+ ]
+}

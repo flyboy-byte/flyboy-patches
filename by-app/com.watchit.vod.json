@@ -1,0 +1,34 @@
+{
+ "package": "com.watchit.vod",
+ "name": "WATCH IT",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 931,
+   "updated": "2026-12-26",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics, Facebook app events and Brightcove video analytics from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.watchit.vod@5.30.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes video ads, pause ads, sponsor overlays, interactive ads and advertiser logos.",
+     "default": true,
+     "versions": [
+      "com.watchit.vod@5.30.0"
+     ]
+    }
+   ]
+  }
+ ]
+}
