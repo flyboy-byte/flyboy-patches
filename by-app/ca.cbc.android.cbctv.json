@@ -1,0 +1,247 @@
+{
+ "package": "ca.cbc.android.cbctv",
+ "name": "CBC Gem: Movies, TV & Live",
+ "bundles": [
+  {
+   "repo": "slyakot/slyakot-patches",
+   "url": "https://gitlab.com/slyakot/slyakot-patches",
+   "stars": 0,
+   "updated": "2027-01-02",
+   "author": "slyakot",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/slyakot/slyakot-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=slyakot/slyakot-patches",
+   "patches": [
+    {
+     "name": "Allow screen rotation",
+     "description": "Lets all of CBC Gem rotate with the phone, not only the player. Your phone's rotation lock still applies.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Block third-party trackers",
+     "description": "Stops CBC Gem from reporting to Facebook, Kochava, Comscore, Adobe Analytics, Conductrics, Firebase Analytics and Crashlytics, keeps Google's ad library from starting, and removes access to the advertising ID. Sign-in, watch history, resume position, favourites and notifications use CBC's own services and Airship, which are not blocked.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Block third-party trackers",
+     "description": "Stops CBC Gem from reporting to Facebook, Kochava, Comscore, Adobe Analytics, Conductrics, Firebase Analytics and Crashlytics, keeps Google's ad library from starting, and removes access to the advertising ID. Sign-in, watch history, resume position, favourites and notifications use CBC's own services and Airship, which are not blocked.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Clean up the home screen",
+     "description": "Hides the large rotating carousel at the top of CBC Gem's home screen, and lets you hide other rows or open the app on My Gem. Choose what to hide in the app: My Gem, Settings, Patch settings. On Android TV: My Gem (or Sign in), Patch settings.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Clean up the home screen",
+     "description": "Hides the large rotating carousel at the top of CBC Gem's home screen, and lets you hide other rows or open the app on My Gem. Choose what to hide in the app: My Gem, Settings, Patch settings. On Android TV: My Gem (or Sign in), Patch settings.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Custom skip lengths",
+     "description": "Changes how far CBC Gem's rewind and fast-forward buttons jump, and the number shown on them. On Android TV, changes the left and right buttons on the seek bar and the remote's rewind and fast-forward buttons. 10 seconds back and 30 seconds ahead until you choose otherwise in the app: My Gem, Settings, Patch settings. On Android TV: My Gem (or Sign in), Patch settings.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Custom skip lengths",
+     "description": "Changes how far CBC Gem's rewind and fast-forward buttons jump, and the number shown on them. On Android TV, changes the left and right buttons on the seek bar and the remote's rewind and fast-forward buttons. 10 seconds back and 30 seconds ahead until you choose otherwise in the app: My Gem, Settings, Patch settings. On Android TV: My Gem (or Sign in), Patch settings.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Hide Premium promotions",
+     "description": "Hides CBC Gem's promo banners and the Premium buttons in home screen rows and the carousel. Premium programmes keep their Premium label, and you can still subscribe from My Gem.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Hide Premium promotions",
+     "description": "Hides CBC Gem's promo banners and the Premium buttons in home screen rows and the carousel. Premium programmes keep their Premium label, and you can still subscribe from My Gem.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Hide the privacy notice",
+     "description": "Answers CBC Gem's privacy notice with \"no\" to every optional use of your data instead of showing it. A choice you already made is kept, and you can still change it in the app's privacy settings. The phone app normally asks to send notifications right after the notice, so turn them on in Android's settings if you want them.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Hide the privacy notice",
+     "description": "Answers CBC Gem's privacy notice with \"no\" to every optional use of your data instead of showing it. A choice you already made is kept, and you can still change it in the app's privacy settings. The phone app normally asks to send notifications right after the notice, so turn them on in Android's settings if you want them.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "No nags",
+     "description": "Stops CBC Gem's rating requests, tip bubbles and reminders about optional updates. An update that CBC makes mandatory is still announced.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "No nags",
+     "description": "Stops CBC Gem's rating requests, tip bubbles and reminders about optional updates. An update that CBC makes mandatory is still announced.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Picture-in-picture",
+     "description": "Keeps a playing CBC Gem video in a small floating window, with a play/pause button, when you leave the app. Close the window to stop the video. Needs Android 8 or newer.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Playback speed",
+     "description": "Adds a speed button (0.5x to 2x) next to the Cast button on the CBC Gem player. The chosen speed is kept for the next episodes until the app is closed. Live streams always play at normal speed and do not show the button. On Android TV, press up while the player controls are showing.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Playback speed",
+     "description": "Adds a speed button (0.5x to 2x) next to the Cast button on the CBC Gem player. The chosen speed is kept for the next episodes until the app is closed. Live streams always play at normal speed and do not show the button. On Android TV, press up while the player controls are showing.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Remember video quality",
+     "description": "Remembers the quality chosen in CBC Gem's player settings separately for Wi-Fi and mobile data. On Wi-Fi a chosen quality is used from the first second instead of starting blurry and ramping up; pick Automatic if your connection cannot keep up. The 1080p (High) quality appears in the list only with the separate Unlock 1080p and CBC News Network patch.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Remove \"Are you still watching?\"",
+     "description": "Lets CBC Gem keep playing the next episode without stopping to ask if you are still watching. The Autoplay switch in the settings still works.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Remove \"Are you still watching?\"",
+     "description": "Lets CBC Gem keep playing the next episode without stopping to ask if you are still watching. The Autoplay switch in the settings still works.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes video ads in CBC Gem: ads before, during and after programmes, live TV, live events and clips, and pause ads. Each item plays from its original address. A free CBC account is still required to watch. Live streams may still contain the ads that are part of the broadcast itself.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes video ads in CBC Gem: ads before, during and after programmes, live TV, live events and clips, and pause ads. Each item plays from its original address. A free CBC account is still required to watch. Live streams may still contain the ads that are part of the broadcast itself.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "True black OLED",
+     "description": "Uses pure black (#000000) for CBC Gem's page backgrounds, top and bottom bars, show and episode lists, search, settings and splash screen instead of dark grey. Cards, dialogs and text fields stay dark grey so they remain visible.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "True black OLED",
+     "description": "Uses pure black (#000000) for CBC Gem's page backgrounds, top and bottom bars, show and episode lists, search, settings and splash screen instead of dark grey. Cards, dialogs and text fields stay dark grey so they remain visible.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Unlock 1080p and CBC News Network",
+     "description": "Offers the High (1080p) video quality to free accounts and removes the app's own Premium lock from CBC News Network and other Premium programmes. A free CBC account is still required to watch. CBC's servers make the final decision and may still refuse a Premium programme. The Android TV app has no quality list, so there only the lock changes.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Unlock 1080p and CBC News Network",
+     "description": "Offers the High (1080p) video quality to free accounts and removes the app's own Premium lock from CBC News Network and other Premium programmes. A free CBC account is still required to watch. CBC's servers make the final decision and may still refuse a Premium programme. The Android TV app has no quality list, so there only the lock changes.",
+     "default": true,
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300",
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    },
+    {
+     "name": "Unlock the developer menu",
+     "description": "Opens CBC Gem's hidden developer menu when you tap the version number at the bottom of the settings. For the curious: some of its tools clear settings, sign you out, switch servers or crash the app on purpose.",
+     "versions": [
+      "ca.cbc.android.cbctv@11.56.0.253300"
+     ]
+    }
+   ]
+  }
+ ]
+}

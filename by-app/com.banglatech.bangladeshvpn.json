@@ -1,0 +1,34 @@
+{
+ "package": "com.banglatech.bangladeshvpn",
+ "name": "Bangladesh VPN",
+ "bundles": [
+  {
+   "repo": "sabbirdj/viper-patches",
+   "url": "https://github.com/sabbirdj/viper-patches",
+   "stars": 3,
+   "updated": "2026-11-22",
+   "author": "sabbirdj",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sabbirdj/viper-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabbirdj/viper-patches",
+   "patches": [
+    {
+     "name": "Spoof installer source (Play Store)",
+     "description": "Makes Bangladesh VPN appear installed from Google Play (com.android.vending) so a manually installed build does not hit 'not installed from Play Store' paths. Same logic as the Morphe universal 'Change installer source' patch. Verified on 67.26.",
+     "default": true,
+     "versions": [
+      "com.banglatech.bangladeshvpn@67.26"
+     ]
+    },
+    {
+     "name": "Unlock VIP",
+     "description": "Unlocks Bangladesh VPN VIP by forcing the local subscription tier to FULL in every place that reads it: the tier predicates (H/I), the Play Billing purchase callback, the tier deriver, and the persisted tier default. VIP servers connect and the premium section activates. No server change needed. Verified on 67.26.",
+     "default": true,
+     "versions": [
+      "com.banglatech.bangladeshvpn@67.26"
+     ]
+    }
+   ]
+  }
+ ]
+}

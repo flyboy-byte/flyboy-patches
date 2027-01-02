@@ -1,0 +1,42 @@
+{
+ "package": "de.hafas.android.db",
+ "name": "DB Navigator",
+ "bundles": [
+  {
+   "repo": "henr1klmb/henr1k-patches",
+   "url": "https://github.com/henr1klmb/henr1k-patches",
+   "stars": 7,
+   "updated": "2026-11-17",
+   "author": "henr1klmb",
+   "description": "Custom patches for multiple Apps",
+   "changelogUrl": "https://raw.githubusercontent.com/henr1klmb/henr1k-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=henr1klmb/henr1k-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark mode",
+     "description": "Replaces dark background colors in night mode with pure black (#FF000000).",
+     "default": true,
+     "versions": [
+      "de.hafas.android.db@26.20.0"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Disables Tracking and Analytics.",
+     "default": true,
+     "versions": [
+      "de.hafas.android.db@26.20.0"
+     ]
+    },
+    {
+     "name": "Enable screenshots",
+     "description": "Allow taking screenshots and screen recordings.",
+     "default": true,
+     "versions": [
+      "de.hafas.android.db@26.20.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

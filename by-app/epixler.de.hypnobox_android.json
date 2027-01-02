@@ -1,0 +1,27 @@
+{
+ "package": "epixler.de.hypnobox_android",
+ "name": "HypnoBox",
+ "bundles": [
+  {
+   "repo": "early.egg3707/ee-morphe-patches",
+   "url": "https://gitlab.com/early.egg3707/ee-morphe-patches",
+   "stars": 6,
+   "updated": "2026-08-08",
+   "author": "early.egg3707",
+   "description": "",
+   "changelogUrl": "https://gitlab.com/early.egg3707/ee-morphe-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=early.egg3707/ee-morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Forces HypnoBox subscription entitlement checks to always pass.",
+     "default": true,
+     "versions": [
+      "epixler.de.hypnobox_android@4.2.81",
+      "epixler.de.hypnobox_android@>=4.2.81"
+     ]
+    }
+   ]
+  }
+ ]
+}

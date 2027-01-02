@@ -1,0 +1,337 @@
+{
+ "package": "org.thunderdog.challegram",
+ "name": "Telegram X",
+ "bundles": [
+  {
+   "repo": "Shahriar-0/Telegram-X-Morphe",
+   "url": "https://github.com/Shahriar-0/Telegram-X-Morphe",
+   "stars": 4,
+   "updated": "2027-01-01",
+   "author": "Shahriar-0",
+   "description": "morphe patch for telegram x, fuck ads",
+   "changelogUrl": "https://raw.githubusercontent.com/Shahriar-0/Telegram-X-Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Shahriar-0/Telegram-X-Morphe",
+   "patches": [
+    {
+     "name": "Ask before sending",
+     "description": "Adds options to ask before a sticker, GIF, voice message or video message is sent.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Auto archive",
+     "description": "Adds options to return archived chats to the archive when there is a new message, and to archive whole types of chats with exceptions.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Custom channel names",
+     "description": "Adds an option to the menu of channels and groups to give them another name that only you see.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Disable haptic feedback",
+     "description": "Adds an option to not vibrate when something is tapped or held.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Disable update checks",
+     "description": "Stops Telegram X from offering updates, which cannot be installed over a patched app.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Ghost mode",
+     "description": "Adds options to hide read receipts, typing, being online, screenshots and the links you type.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Hide \"Send as\" button",
+     "description": "Adds an option to hide the button next to the text field that changes who you write as.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Hide archive",
+     "description": "Adds an option to remove the archive from the chat list, so it is not opened by accident.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Hide birthday suggestion",
+     "description": "Stops Telegram X from asking for a birthday.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Hide channel button",
+     "description": "Adds an option to hide the mute or discuss button at the bottom of channels.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Hide folder counters",
+     "description": "Adds an option to hide the number of unread chats on the tabs of the chat list.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Hide people and messages",
+     "description": "Hides the people you block, and adds options to hide other people without blocking them, and messages with words that you choose.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Hide phone number",
+     "description": "Adds an option to cover your own phone number in the menu, the settings and your profile.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Hide pinned messages",
+     "description": "Adds an option to hide the pinned messages of every chat until they are opened from the chat menu.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Hide reaction effects",
+     "description": "Adds an option to hide the effect around a new reaction.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Hide similar channels and bots",
+     "description": "Adds an option to hide the similar channels and bots in profiles.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Ignore mentions in muted chats",
+     "description": "Adds an option to get no notification for mentions, replies and pinned messages in chats you muted.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Install as a separate app",
+     "description": "Gives Telegram X another package name, so it can be installed next to the official one. It has its own login and data. Notifications may not arrive while it is closed. Do not use this together with \"Clone app\".",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Must be different for each copy. With another name it is a new app, without the data of the old one.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.thunderdog.challegram.lowmist",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name on the home screen.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Telegram X 2",
+       "values": null
+      }
+     ],
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Keep deleted messages",
+     "description": "Adds an option to keep showing messages after the sender deletes them.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Message times with seconds",
+     "description": "Adds an option to show the seconds in the time of messages.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Monet accent theme",
+     "description": "Adds an option to use the wallpaper colors of Android for the themes of Telegram X. Needs Android 12 or later.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "My messages",
+     "description": "Adds \"My messages\" to the menu of a group, which shows only the messages you sent.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Play voice messages one at a time",
+     "description": "Adds an option to stop after a voice message or video message, instead of playing the next one.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Reliable file saving",
+     "description": "Fixes saving music and other files, which sometimes does nothing and shows no error.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Remove Telegram X sponsored messages",
+     "description": "Removes sponsored messages, search results and video ads, and the channel a proxy adds to the chat list.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Remove link tracking",
+     "description": "Removes tracking from links that are opened, copied or shared.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Repeat message",
+     "description": "Adds \"Repeat\" to the menu of a message, which sends the same message again.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Reveal spoilers",
+     "description": "Adds an option to always show text and media that is hidden as a spoiler.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Sticker size and time",
+     "description": "Adds options to change the size of stickers in chats, and to hide the time on them.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    },
+    {
+     "name": "Unlock restricted content",
+     "description": "Allows saving, copying, forwarding and taking screenshots in channels and groups that restrict it.",
+     "default": true,
+     "versions": [
+      "org.thunderdog.challegram@0.29.3.1840-arm64-v8a",
+      "org.thunderdog.challegram@0.29.3.1840-arm",
+      "org.thunderdog.challegram@0.29.3.1840-nop-arm"
+     ]
+    }
+   ]
+  }
+ ]
+}

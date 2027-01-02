@@ -1,0 +1,48 @@
+{
+ "package": "com.gmail.makasewicz.maciej",
+ "name": "Simple Weight Tracker",
+ "bundles": [
+  {
+   "repo": "Santodan/santodan-patches",
+   "url": "https://github.com/Santodan/santodan-patches",
+   "stars": 10,
+   "updated": "2027-01-01",
+   "author": "Santodan",
+   "description": "Some patches made with AI for Morphe-Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Santodan/santodan-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Santodan/santodan-patches",
+   "patches": [
+    {
+     "name": "Simple Weight Tracker - Import weights from JSON",
+     "description": "Adds an Import weights button to the Records screen that reads a weights JSON ({\"weights\":[{\"date\":<epoch ms>,\"weight\":<kg>}]}) and inserts the records into Simple Weight Tracker, skipping timestamps that already exist. Verified bytecode targets: Simple Weight Tracker 4.3.1 and 4.0.0.",
+     "versions": [
+      "com.gmail.makasewicz.maciej@4.3.1",
+      "com.gmail.makasewicz.maciej@4.0.0"
+     ]
+    },
+    {
+     "name": "Simple Weight Tracker - Import weights from JSON (Experimental, any version)",
+     "description": "Adds an Import weights button to the Records screen that reads a weights JSON ({\"weights\":[{\"date\":<epoch ms>,\"weight\":<kg>}]}) and inserts the records into Simple Weight Tracker, skipping timestamps that already exist. Works out the app's database names from the APK, so it is not tied to a version. Stops without changing the app if they cannot be identified. Use it only when the regular patch does not list your version, never together with it.",
+     "versions": [
+      "com.gmail.makasewicz.maciej@any (experimental)"
+     ]
+    },
+    {
+     "name": "Simple Weight Tracker - Unlock premium",
+     "description": "Unlock Simple Weight Tracker premium features locally and remove the purchase prompts by forcing the native entitlement gates to report an active subscription. Native billing and cache paths are left intact. Verified on 4.3.1 and 4.0.0.",
+     "versions": [
+      "com.gmail.makasewicz.maciej@4.3.1",
+      "com.gmail.makasewicz.maciej@4.0.0"
+     ]
+    },
+    {
+     "name": "Simple Weight Tracker - Unlock premium (Experimental, any version)",
+     "description": "Unlock Simple Weight Tracker premium features locally and remove the purchase prompts by forcing the native entitlement gates to report an active subscription. Native billing and cache paths are left intact. No version restriction; requires a unique match for both gates.",
+     "versions": [
+      "com.gmail.makasewicz.maciej@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

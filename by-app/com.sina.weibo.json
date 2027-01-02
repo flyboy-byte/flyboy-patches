@@ -1,0 +1,74 @@
+{
+ "package": "com.sina.weibo",
+ "name": "Weibo",
+ "bundles": [
+  {
+   "repo": "Thewanwan/bestapp",
+   "url": "https://github.com/Thewanwan/bestapp",
+   "stars": 7,
+   "updated": "2026-09-20",
+   "author": "Thewanwan",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Thewanwan/bestapp",
+   "patches": [
+    {
+     "name": "Bypass signature check",
+     "description": "Bypass Weibo WBSecurity and SLib native signature verification",
+     "default": true,
+     "versions": [
+      "com.sina.weibo@16.9.0"
+     ]
+    },
+    {
+     "name": "Hide comment ads",
+     "description": "Blocks ad items in comment sections (TAG_AT_AD, TAG_COMMENT_AD, TAG_LIKE_AD)",
+     "default": true,
+     "versions": [
+      "com.sina.weibo@16.9.0"
+     ]
+    },
+    {
+     "name": "Hide feed ads",
+     "description": "Blocks feed ad resort by returning early from ADResortFlowService",
+     "default": true,
+     "versions": [
+      "com.sina.weibo@16.9.0"
+     ]
+    },
+    {
+     "name": "Hide search ads",
+     "description": "Blocks search result ads and video ads in the discover/search tab",
+     "default": true,
+     "versions": [
+      "com.sina.weibo@16.9.0"
+     ]
+    },
+    {
+     "name": "Hide splash ads",
+     "description": "Blocks splash/flash ads by finishing the ad activities immediately",
+     "default": true,
+     "versions": [
+      "com.sina.weibo@16.9.0"
+     ]
+    },
+    {
+     "name": "Hide supergroup",
+     "description": "Blocks supergroup from appearing in the home feed",
+     "default": true,
+     "versions": [
+      "com.sina.weibo@16.9.0"
+     ]
+    },
+    {
+     "name": "bestweb settings",
+     "description": "Adds bestweb module settings page with tab blocking, supergroup toggle, and ad blocking info",
+     "default": true,
+     "versions": [
+      "com.sina.weibo@16.9.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

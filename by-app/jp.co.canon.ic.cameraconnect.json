@@ -1,0 +1,52 @@
+{
+ "package": "jp.co.canon.ic.cameraconnect",
+ "name": "Canon Camera Connect",
+ "bundles": [
+  {
+   "repo": "Rajdave69/rajs-morphe-patches",
+   "url": "https://github.com/Rajdave69/rajs-morphe-patches",
+   "stars": 2,
+   "updated": "2026-11-10",
+   "author": "Rajdave69",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Rajdave69/rajs-morphe-patches",
+   "patches": [
+    {
+     "name": "Choose Canon ID sign-in browser",
+     "description": "Use the selected Custom Tabs browser for both service binding and browser launch.",
+     "options": [
+      {
+       "key": "canonCustomTabsBrowserPackage",
+       "title": "Custom Tabs browser package",
+       "description": null,
+       "required": false,
+       "type": "kotlin.String",
+       "default": "org.mozilla.firefox",
+       "values": {
+        "Firefox": "org.mozilla.firefox",
+        "Firefox Beta": "org.mozilla.firefox_beta",
+        "Brave": "com.brave.browser",
+        "Microsoft Edge": "com.microsoft.emmx",
+        "Vivaldi": "com.vivaldi.browser",
+        "Samsung Internet": "com.sec.android.app.sbrowser",
+        "Chrome": "com.android.chrome"
+       }
+      }
+     ],
+     "versions": [
+      "jp.co.canon.ic.cameraconnect@3.6.11.7"
+     ]
+    },
+    {
+     "name": "Optional Canon ID Login",
+     "description": "Add Continue without login, remember an explicit offline choice, and preserve genuine Canon ID login.",
+     "default": true,
+     "versions": [
+      "jp.co.canon.ic.cameraconnect@3.6.11.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

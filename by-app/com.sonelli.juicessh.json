@@ -1,0 +1,26 @@
+{
+ "package": "com.sonelli.juicessh",
+ "name": "JuiceSSH",
+ "bundles": [
+  {
+   "repo": "jzl1/morphe-patches",
+   "url": "https://github.com/jzl1/morphe-patches",
+   "stars": 5,
+   "updated": "2026-11-12",
+   "author": "jzl1",
+   "description": "Patches for some apps I use myself.",
+   "changelogUrl": "https://raw.githubusercontent.com/jzl1/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jzl1/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks JuiceSSH Pro features without a Play purchase by forcing the client-side entitlement and signature checks. Online features (CloudSync, TeamShare, EC2 Link, plugin repository, purchase/restore) will not work because api.sonelli.com is offline.",
+     "default": true,
+     "versions": [
+      "com.sonelli.juicessh@3.2.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

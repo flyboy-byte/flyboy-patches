@@ -1,0 +1,352 @@
+{
+ "package": "com.anghami",
+ "name": "Anghami",
+ "bundles": [
+  {
+   "repo": "mohamedamrnady/anghami-patches",
+   "url": "https://github.com/mohamedamrnady/anghami-patches",
+   "stars": 7,
+   "updated": "2026-11-05",
+   "author": "mohamedamrnady",
+   "description": "Morphe patches for Anghami",
+   "changelogUrl": "https://raw.githubusercontent.com/mohamedamrnady/anghami-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mohamedamrnady/anghami-patches",
+   "patches": [
+    {
+     "name": "AMOLED black background",
+     "description": "Forces pure-black app background in dark mode (window_background_color -> #000000). Surfaces/cards keep stock greys; light mode untouched.",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Disable audio ads",
+     "description": "Forces AdSettings.noAd=true and PlayQueue.getDisableAds=true so songs are treated as ad-free locally. Client flag only.",
+     "default": true,
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Header Play + Shuffle",
+     "description": "Playlist/album headers show Play + Shuffle instead of Shuffle + Edit/Follow/Like (functional LEAVECOLLAB, local-songs ADD_MORE and podcasts untouched). Pulls in 'Unforce shuffle'.",
+     "default": true,
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Hide Gold features",
+     "description": "Forces Account.isGold/isGoldUser and all GoldUtilsKt.isGold overloads to false. Hides server-gated Gold UI instead of spoofing it.",
+     "default": true,
+     "category": "Hide Gold features",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Hide shuffle badges",
+     "description": "Hides PLAYS IN SHUFFLE badges on playlist/album headers, feed cards, and rows. Cosmetic only.",
+     "default": true,
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Hide upgrade upsell",
+     "description": "Hides the nav upgrade entry, header promo banner, feed upsell cards and AI MIX button model (gap-free), and settings subscribe banner. Server-driven UI the Plus spoof cannot remove.",
+     "default": true,
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Hide upsell feature buttons",
+     "description": "Hides TRY SING ALONG karaoke upsell, disables the karaoke feature itself, and hides the player/playlist AI MIX buttons. Feature UI stays hidden rather than paywalled.",
+     "default": true,
+     "category": "Hide Gold features",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "LRCLIB lyrics fallback",
+     "description": "When the server returns truncated/empty lyrics, fetches the full text from LRCLIB (opt-in free source) into a separate cache. Native full lyrics and the Plus path are untouched.",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Lyrics options on play long-press",
+     "description": "Long-press play/pause for lyrics options (retry, LRCLIB search, synced/plain toggle, server version) instead of the sleep timer. Pulls in 'LRCLIB lyrics fallback'.",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Monet dynamic colors",
+     "description": "Replaces the static neon brand accents with wallpaper-based Monet dynamic colors (M3 Expressive primary/secondary/tertiary roles) on Android 12+. Older versions keep stock colors.",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Player theme",
+     "description": "Night-only player theme: removes the cover-art tint and paints the now-playing row, pills and action icons with the primary accent at night; day mode keeps the stock tinted player. Pulls in 'Player theme background' resources.",
+     "category": "Experimental",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Player theme background",
+     "description": "Makes the player background, text, icons and seekbar follow the app's day/night theme. Keeps the darker split below the progress bar. Pair with 'Player theme'.",
+     "category": "Experimental",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Remove popup promos",
+     "description": "No-ops the in-house popup funnel, the fullscreen startup dialog, and the flyer ad callback. Google SDK ads untouched.",
+     "default": true,
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Spoof stock app signature",
+     "description": "Forces SignatureUtils.getAppSignature to hash with the stock cert prefix (he9B...kw=), so X-ANGH-APP-RGSIG matches a stock install. Salt/body hashing unchanged.",
+     "default": true,
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Unforce shuffle",
+     "description": "Forces server shuffleOn=false at both sync points, never reports shuffle to the server, disables the pick-a-song radio redirect, enables shuffle buttons, and disarms the shuffle upsell dialog. Manual shuffle toggle and the header Shuffle button keep working.",
+     "default": true,
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Unlock downloads",
+     "description": "No-ops download limit asserts, forces limited-plan=false and large offline caps (999999). Local gates only; the server still authorizes files.",
+     "default": true,
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Unlock local Plus",
+     "description": "Forces Account.isPlus/isPlusUser=true, enablePlayerRestrictions=false, canPlayOfflineAndFree=true. Local UI/gating only; server premium checks remain.",
+     "default": true,
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Unlock playback limits",
+     "description": "Disables skip and queue limits (skipLimitReached/queueRestrictionsEnabled=false, disable-flags=true). Local gates only.",
+     "default": true,
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Kero309x/Kero309x-patches",
+   "url": "https://github.com/Kero309x/Kero309x-patches",
+   "stars": 6,
+   "updated": "2026-11-12",
+   "author": "Kero309x",
+   "description": "Independent, clean-room Morphe patch bundle, built for multiple applications. Twenty patches for Anghami 8.0.28 today; no runtime device verification yet.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Kero309x/Kero309x-patches",
+   "patches": [
+    {
+     "name": "Block ads between tracks",
+     "description": "Stops the player from inserting audio and video advertisements between tracks.",
+     "default": true,
+     "category": "Ads and promotion",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Unlimited track skips",
+     "description": "Removes the client-side limit on skipping tracks.",
+     "default": true,
+     "category": "Playback",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Unlock lyrics",
+     "description": "Opens the lyrics screen for every account instead of showing the subscription prompt.",
+     "default": true,
+     "category": "Media and lyrics",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Disable forced shuffle",
+     "description": "Plays a list in its own order instead of turning it into a shuffled radio queue for accounts without Plus.",
+     "default": true,
+     "category": "Playback",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Hide shuffle badges",
+     "description": "Stops list cards, rows and headers from drawing the badge that marks shuffled playback.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Hide premium feature buttons",
+     "description": "Stops the player and the queue rows from drawing the karaoke upsell button.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Allow screenshots",
+     "description": "Stops the player, the live radio screen and the main screen from marking their windows as secure, so screenshots and screen recording capture them.",
+     "default": true,
+     "category": "Interface",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Show profile Plus badge",
+     "description": "Draws the subscription badge on your own profile and on the account row without changing what the account is entitled to.",
+     "default": true,
+     "category": "Account and entitlements",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Plus entitlement state",
+     "description": "Reports the account as a paying subscriber to every local check that derives that state.",
+     "default": true,
+     "category": "Account and entitlements",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Hide Gold upsell",
+     "description": "Hides the Gold call to action that section headers can show.",
+     "default": true,
+     "category": "Store and upsells",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Hide upgrade banners",
+     "description": "Removes the navigation entry, promo bar, feed cells, downloads notice and settings or library rows that advertise a subscription upgrade.",
+     "default": true,
+     "category": "Store and upsells",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Lift download limits",
+     "description": "Stops the client refusing downloads because of the plan check, the collection restriction or the offline count.",
+     "default": true,
+     "category": "Account and entitlements",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Stops the app starting its analytics, attribution and crash reporting SDKs and sending events to them.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Hide sponsored content",
+     "description": "Removes the sponsored label from song rows and cards, and the sponsor banner from the in-car screen.",
+     "default": true,
+     "category": "Ads and promotion",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Block promotional popups",
+     "description": "Stops the popup and full-screen promotional overlays from being drawn over the app.",
+     "default": true,
+     "category": "Ads and promotion",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Disable the rating prompt",
+     "description": "Stops Anghami from asking you to rate the app, in both its own dialog and the Play review sheet.",
+     "default": true,
+     "category": "Store and upsells",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Stock signature assertion",
+     "description": "Derives the request signature from the store build's certificate instead of the installed one.",
+     "default": true,
+     "category": "Account and entitlements",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Hide in-feed ad banners",
+     "description": "Stops lists from inserting advertising banners between their cells.",
+     "default": true,
+     "category": "Ads and promotion",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Ignore the forced update requirement",
+     "description": "Stops the client from showing the blocking update dialog when the server marks this build as outdated.",
+     "default": true,
+     "category": "Store and upsells",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    },
+    {
+     "name": "Disable first-party Silo telemetry",
+     "description": "Stops the application reporting playback, navigation and device data to Anghami's own Silo telemetry.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.anghami@8.0.28"
+     ]
+    }
+   ]
+  }
+ ]
+}

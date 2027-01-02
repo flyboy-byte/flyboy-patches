@@ -1,0 +1,50 @@
+{
+ "package": "nl.negentwee",
+ "name": "9292",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Disables optional app analytics, diagnostic collection, queued Firebase measurements, Usercentrics session pixels and Adyen analytics. Includes Hide ads. Preserves the functional API identity, travel location, consent choices, notifications and genuine checkout outcomes.",
+     "default": true,
+     "versions": [
+      "nl.negentwee@2.48.1"
+     ]
+    },
+    {
+     "name": "Fix PairIP startup",
+     "description": "Stops 9292's local Play licensing entry point from redirecting re-signed builds to Play and scheduling shutdown. Preserves native application initialization, journeys, tickets and payment checks.",
+     "default": true,
+     "versions": [
+      "nl.negentwee@2.48.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Uses 9292's native no-ad paths for Google/PubMatic, station ads and post-payment voucher promotions. Stops ad auto-initialization and advertising location publication while preserving journeys, precise location, tickets and payment outcomes.",
+     "default": true,
+     "versions": [
+      "nl.negentwee@2.48.1"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Rejects advertising and analytics consent before startup onboarding is selected. Allows local trips, favourites and tickets through 9292's separate functional-data service. Includes ad and tracking controls and preserves native completion handling.",
+     "default": true,
+     "versions": [
+      "nl.negentwee@2.48.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

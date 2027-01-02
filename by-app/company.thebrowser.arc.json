@@ -1,0 +1,42 @@
+{
+ "package": "company.thebrowser.arc",
+ "name": "Arc Search",
+ "bundles": [
+  {
+   "repo": "Daaarlis/Arcgon-Morphe",
+   "url": "https://github.com/Daaarlis/Arcgon-Morphe",
+   "stars": 17,
+   "updated": "2026-12-27",
+   "author": "Daaarlis",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Daaarlis/Arcgon-Morphe",
+   "patches": [
+    {
+     "name": "Arcgon Gecko engine",
+     "description": "GeckoView payload, extension dexes and Arc host hooks.",
+     "default": true,
+     "versions": [
+      "company.thebrowser.arc@1.12.11"
+     ]
+    },
+    {
+     "name": "Arcgon resources",
+     "description": "Manifest, Gecko services and added resources.",
+     "default": true,
+     "versions": [
+      "company.thebrowser.arc@1.12.11"
+     ]
+    },
+    {
+     "name": "Arcgon native libraries",
+     "description": "Gecko native libraries, omni.ja and built-in extension assets.",
+     "default": true,
+     "versions": [
+      "company.thebrowser.arc@1.12.11"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "package": "org.mozilla.fenix",
+ "name": "Firefox Nightly",
+ "bundles": [
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 10,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Close duplicate tabs",
+     "description": "Adds Close duplicate tabs to the tab tray 3 dot menu. Toggle in Mod Settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "Hide fullscreen toast",
+     "description": "Removes the toast shown when a video goes fullscreen. Toggle in Mod Settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "Long press to select tab range",
+     "description": "In tab tray selection mode, long press a second tab to select every tab between. Toggle in Mod Settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "New tab next to current tab",
+     "description": "Opens new tabs right after the current tab and adds an add-to-end button (+ with a down arrow) beside + that opens a tab at the end. Both are toggles in Mod Settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "Old style 3 dot menu And Extension Pinning",
+     "description": "Adds \"Mod Settings\" to the 3 dot menu and switches between the stock bottom sheet menu and the old style popup menu.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "Remember tab scroll position",
+     "description": "Keeps the tab tray scroll position when it is closed and reopened.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    },
+    {
+     "name": "Tab scroll button",
+     "description": "Adds up and down buttons beside + in the tab tray that jump to the first and last tab. Toggle in Mod Settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@162.0a1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Eziscar/Firefox-Enhanced",
+   "url": "https://github.com/Eziscar/Firefox-Enhanced",
+   "stars": 1,
+   "updated": "2027-01-01",
+   "author": "Eziscar",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Eziscar/Firefox-Enhanced/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Eziscar/Firefox-Enhanced",
+   "patches": [
+    {
+     "name": "Address bar and Navigation settings pages",
+     "description": "Moves those settings out of Customize into two pages of their own.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Bookmarks sidebar",
+     "description": "Swipe right from the left edge in the upper half of the screen for favorites and bookmarks.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Change every toolbar button",
+     "description": "Tap any button on the Toolbar shortcut preview to change it, except the menu. Also stops the animation when settings pages open.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom accent color",
+     "description": "Replaces the purple accent color of Firefox with a color of your choice, in the light, dark and private themes.",
+     "default": true,
+     "options": [
+      {
+       "key": "systemColors",
+       "title": "Use Material You colors",
+       "description": "On Android 12 and newer, take the colors from the system palette, like the system settings do: they follow the wallpaper or the colors picked in the system settings, without patching again (Settings > Customize > Update colors restarts Firefox with them). Settings > Customize > Colors picks another palette or color strength for Firefox. Can be turned off in Firefox: Settings > Customize > Material You colors. The accent color below is used on older Android versions and when turned off.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "The color as #RRGGBB. Its hue and saturation are used; the lightness of every tone of the Firefox palette is kept, so text stays readable in light and dark themes. The default keeps the original colors of Firefox.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#764EDD",
+       "values": {
+        "Firefox (original purple)": "#764EDD",
+        "Blue": "#2F6FE4",
+        "Teal": "#00897B",
+        "Green": "#2E8B3E",
+        "Orange": "#E8590C",
+        "Red": "#D32F2F",
+        "Pink": "#D81B60",
+        "Gray": "#6B6B76"
+       }
+      },
+      {
+       "key": "tintSurfaces",
+       "title": "Tint surfaces",
+       "description": "Also recolor the violet-tinted grays of backgrounds and text, including the dark violet background of private browsing and the homepage gradient. With system colors, backgrounds, surfaces and the page loading background follow the neutral system palette, like the system settings.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "keepPurpleTabGroup",
+       "title": "Keep tab group colors",
+       "description": "Keep the colors of tab groups as they are: the 'purple' group stays purple. If disabled, the purple and gray groups follow the theme colors.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables telemetry and crash report uploads.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Enable about:config",
+     "description": "Enables about:config.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Floating navigation bar and custom wallpaper",
+     "description": "Floating navigation bar while browsing, with options inside Customize and Homepage settings. Also enables menu customization.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide promotional prompts",
+     "description": "Hides default browser, rating and promo prompts.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide sponsored content",
+     "description": "Hides sponsored shortcuts, stories and suggestions.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hold tabs button for new tab",
+     "description": "Holding the tabs button opens a new tab. Tapping it still opens the tabs.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Homepage menu, custom wallpapers and loading bar",
+     "description": "Homepage menu follows your menu choices, a Custom wallpaper section, and an optional thin loading bar along the address bar.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Landscape navigation bar",
+     "description": "Keeps the navigation bar filled in landscape, with three layouts.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Larger account row",
+     "description": "Bigger profile picture and email text on the account row in Settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Live alerts",
+     "description": "Shows downloads, private tabs and camera or microphone use as Android Live Updates (OnePlus Live Alerts). Needs Android 16 or newer.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Load shortcut icons",
+     "description": "Sharp shortcut icons that show at once from a saved copy and stay visible in light and dark mode.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Material You messages",
+     "description": "Shows short pop-up messages in your Material You colors, without the Firefox icon.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Option to remove menu labels",
+     "description": "Adds a switch under the hidden sections on the Customize menu screen that leaves only icons on the menu's icon rows.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Private mode on reopen",
+     "description": "Choose whether Firefox reopens in private mode. Also shortens Add shortcut.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Regular Firefox name and icon",
+     "description": "Makes Nightly look like regular Firefox.",
+     "default": true,
+     "versions": [
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove divider lines",
+     "description": "Removes the gray lines in Settings, on the toolbars and in other Compose screens.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Shortcuts page",
+     "description": "Turn shortcuts, their names and their circles on or off.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Smooth motion and suggestion cards",
+     "description": "Animated pages and toolbars, and address bar suggestions in Material You cards.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Smoother tab swipe",
+     "description": "A thinner gap, softer motion and matching bars when swiping between tabs.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Start with a new tab",
+     "description": "Adds an opening screen option that closes all previous tabs when Firefox starts.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock menu customization",
+     "description": "Lets every menu section be hidden, including Settings. On Firefox versions with the pencil button, also lets the icon rows be edited.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock secret settings",
+     "description": "Unlocks the hidden debug settings.",
+     "default": true,
+     "versions": [
+      "org.mozilla.firefox@162.0.3 (experimental)",
+      "org.mozilla.firefox@161.0.1 (experimental)",
+      "org.mozilla.fenix@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

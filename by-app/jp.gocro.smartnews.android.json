@@ -1,0 +1,142 @@
+{
+ "package": "jp.gocro.smartnews.android",
+ "name": "SmartNews",
+ "bundles": [
+  {
+   "repo": "sabopura/sabopura-morphe-patches",
+   "url": "https://github.com/sabopura/sabopura-morphe-patches",
+   "stars": 8,
+   "updated": "2026-11-28",
+   "author": "sabopura",
+   "description": "Patches for use with Morphe: danmaku comments for YouTube and Twitch, Twitch chat and player enhancements, and cleanup for Reddit, SmartNews, Pinterest, pixiv, Google News and Sankaku.",
+   "changelogUrl": "https://raw.githubusercontent.com/sabopura/sabopura-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sabopura/sabopura-morphe-patches",
+   "patches": [
+    {
+     "name": "Auto claim mission rewards",
+     "description": "Claims completed My missions rewards and draws their lotteries in the background, without the reward popup or the lottery animation, and shows a short message with the result.",
+     "default": true,
+     "options": [
+      {
+       "key": "draw_lotteries",
+       "title": "Draw lotteries",
+       "description": "Also draw lottery rewards automatically. When off, only point rewards are claimed.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "claim_in_background",
+       "title": "Claim in the background",
+       "description": "Open the missions page invisibly while the app is open (at most every 5 minutes), so rewards are claimed without opening the Points tab. A short message shows what was claimed.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "jp.gocro.smartnews.android@26.11.30",
+      "jp.gocro.smartnews.android@26.11.40"
+     ]
+    },
+    {
+     "name": "Open in external browser",
+     "description": "Opens the web pages that SmartNews shows in its in-app browser in another installed browser instead: as a Custom Tab (the browser's own in-app browser) or in the browser app.",
+     "options": [
+      {
+       "key": "browser",
+       "title": "Browser",
+       "description": "Package name of the browser, or several separated by commas (the first installed one is used). \"default\" uses the default browser app set in Android settings, which is also used when none of the chosen browsers is installed (without a default, the first installed browser).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "default",
+       "values": {
+        "Default browser (Android setting)": "default",
+        "Chrome": "com.android.chrome",
+        "Firefox": "org.mozilla.firefox",
+        "Brave": "com.brave.browser",
+        "Microsoft Edge": "com.microsoft.emmx",
+        "Samsung Internet": "com.sec.android.app.sbrowser",
+        "Vivaldi": "com.vivaldi.browser",
+        "Opera": "com.opera.browser",
+        "DuckDuckGo": "com.duckduckgo.mobile.android"
+       }
+      },
+      {
+       "key": "custom_tabs",
+       "title": "Use Custom Tabs",
+       "description": "Show pages in the browser's in-app browser (Custom Tabs) on top of SmartNews. Turn off to open them in the browser app itself.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "smart_view_articles",
+       "title": "Also open SmartView articles",
+       "description": "Also open articles that SmartNews shows in its SmartView reader, as their original page.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "jp.gocro.smartnews.android@26.11.30",
+      "jp.gocro.smartnews.android@26.11.40"
+     ]
+    },
+    {
+     "name": "SmartNews cleanup",
+     "description": "Disables SmartNews ad config, native layouts, and reader ad nodes via stable anchors.",
+     "default": true,
+     "versions": [
+      "jp.gocro.smartnews.android@26.11.30",
+      "jp.gocro.smartnews.android@26.11.40"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "haukist/morphe-patches-smartnews",
+   "url": "https://github.com/haukist/morphe-patches-smartnews",
+   "stars": 4,
+   "updated": "2026-11-06",
+   "author": "haukist",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/haukist/morphe-patches-smartnews/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=haukist/morphe-patches-smartnews",
+   "patches": [
+    {
+     "name": "Direct article share URL",
+     "description": "Shares and copies the original article URL directly instead of SmartNews tracking redirect links (l.smartnews.com).",
+     "default": true,
+     "versions": [
+      "jp.gocro.smartnews.android@any (experimental)",
+      "jp.gocro.smartnews.android@26.10.30"
+     ]
+    },
+    {
+     "name": "Disable ads and trackers",
+     "description": "Disables first-party and third-party advertisements, analytics, and tracking SDKs in SmartNews.",
+     "default": true,
+     "versions": [
+      "jp.gocro.smartnews.android@any (experimental)",
+      "jp.gocro.smartnews.android@26.10.30"
+     ]
+    },
+    {
+     "name": "Popup share menu",
+     "description": "Restores the legacy popup share menu when tapping the top-right share button, replacing the default system share sheet (identical to the menu used in web mode).",
+     "default": true,
+     "versions": [
+      "jp.gocro.smartnews.android@any (experimental)",
+      "jp.gocro.smartnews.android@26.10.30"
+     ]
+    }
+   ]
+  }
+ ]
+}

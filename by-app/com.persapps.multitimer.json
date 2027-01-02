@@ -1,0 +1,34 @@
+{
+ "package": "com.persapps.multitimer",
+ "name": "MultiTimer - Multiple Timers",
+ "bundles": [
+  {
+   "repo": "bdgerszewski/morphe-patches-ihealth",
+   "url": "https://github.com/bdgerszewski/morphe-patches-ihealth",
+   "stars": 9,
+   "updated": "2026-06-19",
+   "author": "bdgerszewski",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/bdgerszewski/morphe-patches-ihealth/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bdgerszewski/morphe-patches-ihealth",
+   "patches": [
+    {
+     "name": "Bypass DRM",
+     "description": "Prevents PairIP license check from running so the app does not redirect to the Play Store paywall on launch.",
+     "default": true,
+     "versions": [
+      "com.persapps.multitimer@1.12"
+     ]
+    },
+    {
+     "name": "Enable PRO",
+     "description": "Unlocks all PRO features by short-circuiting the purchase status check to always return true.",
+     "default": true,
+     "versions": [
+      "com.persapps.multitimer@1.12"
+     ]
+    }
+   ]
+  }
+ ]
+}

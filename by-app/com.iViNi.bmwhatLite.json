@@ -1,0 +1,58 @@
+{
+ "package": "com.iViNi.bmwhatLite",
+ "name": "Carly — OBD2 car scanner",
+ "bundles": [
+  {
+   "repo": "NoPro200/morphe-patches",
+   "url": "https://github.com/NoPro200/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-13",
+   "author": "NoPro200",
+   "description": "Morphe patches by NoPro200",
+   "changelogUrl": "https://raw.githubusercontent.com/NoPro200/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=NoPro200/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Turns the app's navy and grey backgrounds, gradients and input fields pure black so they use less power on OLED screens. Text and accent colours stay as they are.",
+     "default": true,
+     "versions": [
+      "com.iViNi.bmwhatLite@50.08"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Stops Carly from setting up its tracking SDKs (Adjust, Firebase, Crashlytics, Segment, Mixpanel, Customer.io, Facebook, Zendesk and TikTok). Tracking calls made later by the app are already null-safe and simply do nothing.",
+     "default": true,
+     "versions": [
+      "com.iViNi.bmwhatLite@50.08"
+     ]
+    },
+    {
+     "name": "Disable notification reminder",
+     "description": "Stops the app from reminding you to enable notifications on the dashboard and after a successful scan. Notifications themselves can still be enabled in the system settings.",
+     "default": true,
+     "versions": [
+      "com.iViNi.bmwhatLite@50.08"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Runs the app with GmsCore (microG) instead of Google Play Services, so Google sign-in works without Play Services.",
+     "default": true,
+     "versions": [
+      "com.iViNi.bmwhatLite@50.08"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the Pro feature set, the battery check and every car make.",
+     "default": true,
+     "versions": [
+      "com.iViNi.bmwhatLite@50.08"
+     ]
+    }
+   ]
+  }
+ ]
+}

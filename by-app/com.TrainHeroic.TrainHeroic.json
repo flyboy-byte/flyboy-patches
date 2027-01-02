@@ -1,0 +1,34 @@
+{
+ "package": "com.TrainHeroic.TrainHeroic",
+ "name": "TrainHeroic",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-31",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable CodePush OTA updates",
+     "description": "Stops the Revopush CodePush client from downloading or activating an OTA JavaScript bundle, and pins the React host to the embedded assets/index.android.bundle. Required by bundle patches so an OTA update cannot replace the patched JavaScript.",
+     "default": true,
+     "versions": [
+      "com.TrainHeroic.TrainHeroic@9.9.0"
+     ]
+    },
+    {
+     "name": "Unlock Athlete Pro",
+     "description": "Unlocks the client-side Athlete Pro features by forcing the app's `hasAthleteProAccess` selector in the Hermes bytecode bundle to true. Paid coach programs are server-licensed and remain locked. CodePush OTA updates are disabled so a downloaded bundle cannot replace the patched one.",
+     "default": true,
+     "versions": [
+      "com.TrainHeroic.TrainHeroic@9.9.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

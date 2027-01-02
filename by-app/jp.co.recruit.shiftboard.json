@@ -1,0 +1,28 @@
+{
+ "package": "jp.co.recruit.shiftboard",
+ "name": "シフトボード",
+ "bundles": [
+  {
+   "repo": "Terry-Blossom/shiftboard-morphe-patches",
+   "url": "https://github.com/Terry-Blossom/shiftboard-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-31",
+   "author": "Terry-Blossom",
+   "description": "Morphe patches for the ShiftBoard app: CSV export of shift history",
+   "changelogUrl": "https://raw.githubusercontent.com/Terry-Blossom/shiftboard-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Terry-Blossom/shiftboard-morphe-patches",
+   "patches": [
+    {
+     "name": "CSV export of shift history",
+     "description": "Adds a \"シフト履歴をCSVエクスポート\" row to the Settings screen. Exports all locally stored shifts (transactions.db / TS_SHIFT_DATA) to Downloads/ShiftBoard/shiftboard_shifts_*.csv and workplaces to Downloads/ShiftBoard/shiftboard_workplaces_*.csv with the same timestamp. Workplaces come from shop.db / WorkPlace, the in-memory GroupDto list and a SharedPreferences salary-settings snapshot saved whenever the salary screen's group-list API response arrives (resolved from the current salary term); shift-history names are the last fallback. Login and existing features are not modified.",
+     "default": true,
+     "versions": [
+      "jp.co.recruit.shiftboard@6.4.1",
+      "jp.co.recruit.shiftboard@5.96.0",
+      "jp.co.recruit.shiftboard@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

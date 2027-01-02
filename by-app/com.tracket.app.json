@@ -1,0 +1,26 @@
+{
+ "package": "com.tracket.app",
+ "name": "Tracket",
+ "bundles": [
+  {
+   "repo": "contactjayclatty/tracket-patches",
+   "url": "https://github.com/contactjayclatty/tracket-patches",
+   "stars": 6,
+   "updated": "2026-11-19",
+   "author": "contactjayclatty",
+   "description": "Morphe patches for Tracket 0.9.38. Unlock lifetime is a client-side grant for that version.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=contactjayclatty/tracket-patches",
+   "patches": [
+    {
+     "name": "Unlock lifetime",
+     "description": "Seeds a lifetime entitlement grant and skips the Play license check.",
+     "default": true,
+     "versions": [
+      "com.tracket.app@0.9.38"
+     ]
+    }
+   ]
+  }
+ ]
+}

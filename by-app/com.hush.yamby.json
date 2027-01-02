@@ -1,0 +1,34 @@
+{
+ "package": "com.hush.yamby",
+ "name": "Yamby",
+ "bundles": [
+  {
+   "repo": "jzl1/morphe-patches",
+   "url": "https://github.com/jzl1/morphe-patches",
+   "stars": 5,
+   "updated": "2026-11-12",
+   "author": "jzl1",
+   "description": "Patches for some apps I use myself.",
+   "changelogUrl": "https://raw.githubusercontent.com/jzl1/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jzl1/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide Pro row",
+     "description": "Removes the Yamby Pro row from Settings. Pro features remain unlocked by the Unlock Pro patch.",
+     "default": true,
+     "versions": [
+      "com.hush.yamby@2.1.0.11"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks all Yamby Pro features by seeding a local licence code, making the client-side HMAC comparator accept it, and forcing the cached list-animation entitlement flag. No Play purchase is required.",
+     "default": true,
+     "versions": [
+      "com.hush.yamby@2.1.0.11"
+     ]
+    }
+   ]
+  }
+ ]
+}

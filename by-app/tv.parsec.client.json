@@ -1,0 +1,26 @@
+{
+ "package": "tv.parsec.client",
+ "name": "Parsec",
+ "bundles": [
+  {
+   "repo": "JEF1056/parsec-patches",
+   "url": "https://github.com/JEF1056/parsec-patches",
+   "stars": 1,
+   "updated": "2026-12-15",
+   "author": "JEF1056",
+   "description": "JEF1056 Morphe patches for Parsec Android",
+   "changelogUrl": "https://raw.githubusercontent.com/JEF1056/parsec-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JEF1056/parsec-patches",
+   "patches": [
+    {
+     "name": "Video freeze fix",
+     "description": "Fixes the video-only freeze where a stream works for a few seconds and then stops updating while input keeps working. Replaces the AMediaCodec dequeue calls in libmain.so with a draining loop. Verified on Parsec 3.150.097.05 (arm64-v8a).",
+     "default": true,
+     "versions": [
+      "tv.parsec.client@3.150.097.05"
+     ]
+    }
+   ]
+  }
+ ]
+}

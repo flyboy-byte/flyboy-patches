@@ -1,0 +1,50 @@
+{
+ "package": "com.noticiasaominuto.pt",
+ "name": "Notícias ao Minuto",
+ "bundles": [
+  {
+   "repo": "70ny0/morphe-patches",
+   "url": "https://github.com/70ny0/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-31",
+   "author": "70ny0",
+   "description": "Mods for various Android apps",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=70ny0/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove Firebase and analytics",
+     "description": "Removes the Firebase Analytics connector, Measurement and Sessions components, turns Firebase Analytics and Crashlytics collection off and silences the app's crash forwarder and analytics event sender, so no analytics or crash data is gathered or sent. Messaging and Installations stay, so OneSignal push keeps working.",
+     "default": true,
+     "versions": [
+      "com.noticiasaominuto.pt@2.0.7"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops Google Mobile Ads from starting and removes its components, the advertising ID permission and the ad configuration, no-ops the app-open, banner and interstitial loaders so nothing is requested, and strips the SAPO and third-party ad and tracking markup from the article HTML before it is shown.",
+     "default": true,
+     "versions": [
+      "com.noticiasaominuto.pt@2.0.7"
+     ]
+    },
+    {
+     "name": "Remove consent prompt",
+     "description": "Stops the InMobi Choice consent dialog from being shown on first launch, so no consent prompt appears. The app keeps its denied consent defaults.",
+     "default": true,
+     "versions": [
+      "com.noticiasaominuto.pt@2.0.7"
+     ]
+    },
+    {
+     "name": "Remove tracking",
+     "description": "Starves the advertising-ID header that is otherwise added to every API request and removes the install-referrer binding used for attribution. OneSignal stays for push notifications and still registers the device.",
+     "default": true,
+     "versions": [
+      "com.noticiasaominuto.pt@2.0.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

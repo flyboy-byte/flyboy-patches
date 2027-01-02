@@ -1,0 +1,81 @@
+{
+ "package": "com.pelmorex.WeatherEyeAndroid",
+ "name": "The Weather Network",
+ "bundles": [
+  {
+   "repo": "slyakot/slyakot-patches",
+   "url": "https://gitlab.com/slyakot/slyakot-patches",
+   "stars": 0,
+   "updated": "2027-01-02",
+   "author": "slyakot",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/slyakot/slyakot-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=slyakot/slyakot-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry & tracking",
+     "description": "Disables telemetry, crash reporting, analytics, attribution and ad SDKs in The Weather Network 7.18.1.11215 and 8.0.0.12544: Firebase Analytics, Performance, Crashlytics and In-App Messaging, Microsoft Clarity, comScore, Kochava, location breadcrumbs, Embrace, Marfeel Compass, Amazon APS, Prebid, Nimbus, Google Mobile Ads / AdServices and the app's own GA4/telemetry reporters; removes the advertising ID/AdsServices permissions, tracking components and meta-data. Remote Config, FCM notifications, weather, maps and news/video playback are kept.",
+     "default": true,
+     "versions": [
+      "com.pelmorex.WeatherEyeAndroid@7.18.1.11215",
+      "com.pelmorex.WeatherEyeAndroid@8.0.0.12544"
+     ]
+    },
+    {
+     "name": "Hide subscription & paywall",
+     "description": "Removes the Remove Ads / subscription entry points and blocks RevenueCat paywalls and the customer center in The Weather Network 7.18.1.11215 and 8.0.0.12544. In 7.18 the drawer's Remove Ads row and ad-free banner are hidden and RevenueCat is not configured. In 8.0 the settings Remove Ads row and ad-free callouts are hidden, paywall/customer-center activities close immediately, and the React Native paywall methods report NOT_PRESENTED without showing UI. Existing purchases are not granted or faked; in 7.18 RevenueCat is disabled, so use Remove ads to keep the ad-free entitlement.",
+     "default": true,
+     "versions": [
+      "com.pelmorex.WeatherEyeAndroid@7.18.1.11215",
+      "com.pelmorex.WeatherEyeAndroid@8.0.0.12544"
+     ]
+    },
+    {
+     "name": "No nags",
+     "description": "Never shows The Weather Network's in-app review/rate prompt, survey prompt, favourites primer, What's New sheet or Google Play update snackbar. In 8.0 the Rate the App, What's New, survey and favourites-primer hooks are patched directly in the Hermes bundle; marketing in-app messages are additionally disabled by \"Disable telemetry & tracking\".",
+     "default": true,
+     "versions": [
+      "com.pelmorex.WeatherEyeAndroid@7.18.1.11215",
+      "com.pelmorex.WeatherEyeAndroid@8.0.0.12544"
+     ]
+    },
+    {
+     "name": "Patch settings",
+     "description": "Adds a \"Patch settings\" entry to the Weather Network Settings screen with in-app toggles for Weather-only mode (hide the News and Video tabs/surfaces and open Weather for their links; off by default), True black OLED (force dark mode and pure black backgrounds while keeping alert colours; off by default), Dark grey tiles (keep tiles visible on the black background, or turn off for pure black tiles; on by default) and, on 8.0, Sky on the home page (show the sky fading into black at the top of the home page; off by default). Toggles are saved locally and apply after tapping Restart app.",
+     "default": true,
+     "versions": [
+      "com.pelmorex.WeatherEyeAndroid@7.18.1.11215",
+      "com.pelmorex.WeatherEyeAndroid@8.0.0.12544"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes ads in The Weather Network 7.18.1.11215 and 8.0.0.12544: the home-screen banner, \"Test Ad\" and \"Ad-Free\" upsell, by reporting the RevenueCat \"ad-free\" entitlement as active. Also removes the PairIP packaging protection that otherwise stops a re-signed build from starting, and restores the app's hidden strings and native libraries.",
+     "default": true,
+     "versions": [
+      "com.pelmorex.WeatherEyeAndroid@7.18.1.11215",
+      "com.pelmorex.WeatherEyeAndroid@8.0.0.12544"
+     ]
+    },
+    {
+     "name": "Skip privacy consent prompt",
+     "description": "Skips the Didomi privacy consent notice and, when no choice is stored yet, records \"disagree to all\" for optional purposes so no tracking vendors are enabled. Existing choices (including changes made in the app's privacy settings) are kept.",
+     "default": true,
+     "versions": [
+      "com.pelmorex.WeatherEyeAndroid@7.18.1.11215",
+      "com.pelmorex.WeatherEyeAndroid@8.0.0.12544"
+     ]
+    },
+    {
+     "name": "Skip splash delay",
+     "description": "Opens The Weather Network 8.0.0.12544 as soon as it has loaded instead of always showing the logo for at least 1.7 seconds. Works best with \"Remove ads\", because the splash screen otherwise still waits for an ad. Does nothing on 7.18.1.11215.",
+     "default": true,
+     "versions": [
+      "com.pelmorex.WeatherEyeAndroid@7.18.1.11215",
+      "com.pelmorex.WeatherEyeAndroid@8.0.0.12544"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "package": "com.douban.frodo",
+ "name": "豆瓣",
+ "bundles": [
+  {
+   "repo": "feixiangdao/letterboxd-stremio-nuvio-morphe-patch",
+   "url": "https://github.com/feixiangdao/letterboxd-stremio-nuvio-morphe-patch",
+   "stars": 3,
+   "updated": "2026-09-29",
+   "author": "feixiangdao",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=feixiangdao/letterboxd-stremio-nuvio-morphe-patch",
+   "patches": [
+    {
+     "name": "Add Stremio + Nuvio buttons (Douban)",
+     "description": "Adds independent Stremio and Nuvio buttons to Douban 7.135.0 using a delayed Application lifecycle hook.",
+     "versions": [
+      "com.douban.frodo@7.135.0"
+     ]
+    },
+    {
+     "name": "Diagnostic: Douban repackaging only",
+     "description": "Makes no functional changes. Use only to test whether this Douban build accepts a Morphe-rebuilt/re-signed APK.",
+     "default": true,
+     "versions": [
+      "com.douban.frodo@7.135.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

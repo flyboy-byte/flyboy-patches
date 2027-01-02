@@ -1,0 +1,80 @@
+{
+ "package": "fork.risin42.nagramx",
+ "name": "Nagram XF",
+ "bundles": [
+  {
+   "repo": "shini-cell/shini-morphe",
+   "url": "https://github.com/shini-cell/shini-morphe",
+   "stars": 4,
+   "updated": "2026-11-30",
+   "author": "shini-cell",
+   "description": "Morphe patches made by shini",
+   "changelogUrl": "https://raw.githubusercontent.com/shini-cell/shini-morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=shini-cell/shini-morphe",
+   "patches": [
+    {
+     "name": "Custom branding",
+     "description": "Changes the Nagram XF launcher name and optionally replaces its launcher icon.",
+     "default": true,
+     "options": [
+      {
+       "key": "customName",
+       "title": "App name",
+       "description": "The display name shown under the launcher icon.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "installAlongsideOriginal",
+       "title": "Install alongside original",
+       "description": "Adds .morphe to the package name, so this APK installs separately from Nagram XF.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": {
+        "Add .morphe suffix": "true"
+       }
+      },
+      {
+       "key": "builtInIcon",
+       "title": "Built-in icon",
+       "description": "Choose one of the launcher icons included in Nagram XF.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "telegram",
+       "values": {
+        "Telegram": "telegram",
+        "Nagram": "nagram",
+        "Nagram Blue": "nagram_blue",
+        "Blur Blue": "blur_blue",
+        "Colorful": "colorful",
+        "Dark Blue": "dark_blue",
+        "Dark Green": "dark_green",
+        "Google": "google",
+        "Neon": "neon",
+        "Niello": "niello",
+        "Nox": "nox",
+        "Premium": "premium",
+        "Aqua": "aqua",
+        "Vintage": "vintage",
+        "Turbo": "turbo"
+       }
+      },
+      {
+       "key": "customIcon",
+       "title": "Custom icon",
+       "description": "Optional folder containing custom adaptive icon files. When set, this overrides the built-in icon.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

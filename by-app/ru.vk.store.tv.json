@@ -1,0 +1,50 @@
+{
+ "package": "ru.vk.store.tv",
+ "name": "RuStore TV",
+ "bundles": [
+  {
+   "repo": "PerfLite/morphe-patches-RuStoreTV",
+   "url": "https://github.com/PerfLite/morphe-patches-RuStoreTV",
+   "stars": 2,
+   "updated": "2026-12-17",
+   "author": "PerfLite",
+   "description": "Morphe patches for RuStore TV (ru.vk.store.tv)",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=PerfLite/morphe-patches-RuStoreTV",
+   "patches": [
+    {
+     "name": "Бейдж «Обновление» на карточке",
+     "description": "Показывает «Обновление» вместо «Установлено» на витрине для приложений с доступным обновлением.",
+     "default": true,
+     "versions": [
+      "ru.vk.store.tv@1.117.0.3"
+     ]
+    },
+    {
+     "name": "Отключение аналитики и трекеров",
+     "description": "Отключает MyTracker (включая трекинг геолокации), Tracer, AltCraft, внутреннюю аналитику и подменяет android_id на нулевой UUID.",
+     "default": true,
+     "versions": [
+      "ru.vk.store.tv@1.117.0.3"
+     ]
+    },
+    {
+     "name": "Отключение рекламы и промо",
+     "description": "Отключает рекламные запросы, промо-баннеры и экран «Установите сразу» при запуске.",
+     "default": true,
+     "versions": [
+      "ru.vk.store.tv@1.117.0.3"
+     ]
+    },
+    {
+     "name": "Сортировка приложений по обновлению",
+     "description": "Поднимает приложения с доступным обновлением в начало списка, затем установленные и остальные.",
+     "default": true,
+     "versions": [
+      "ru.vk.store.tv@1.117.0.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

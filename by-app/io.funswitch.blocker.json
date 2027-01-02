@@ -1,0 +1,34 @@
+{
+ "package": "io.funswitch.blocker",
+ "name": "BlockerX",
+ "bundles": [
+  {
+   "repo": "rabilrbl/fluffy-patches",
+   "url": "https://github.com/rabilrbl/fluffy-patches",
+   "stars": 43,
+   "updated": "2026-09-04",
+   "author": "rabilrbl",
+   "description": "A Morphe Patches repository with patches for some Android apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/rabilrbl/fluffy-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rabilrbl/fluffy-patches",
+   "patches": [
+    {
+     "name": "Bypass Instant Approval",
+     "description": "Bypasses the local coin redemption step for Instant Approval actions.",
+     "default": true,
+     "versions": [
+      "io.funswitch.blocker@5.0.81"
+     ]
+    },
+    {
+     "name": "Enable Premium",
+     "description": "Enables BlockerX premium gates and premium module access.",
+     "default": true,
+     "versions": [
+      "io.funswitch.blocker@5.0.81"
+     ]
+    }
+   ]
+  }
+ ]
+}

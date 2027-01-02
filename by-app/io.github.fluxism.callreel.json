@@ -1,0 +1,34 @@
+{
+ "package": "io.github.fluxism.callreel",
+ "name": "CallReel",
+ "bundles": [
+  {
+   "repo": "dhananjaipai/morphe-patches",
+   "url": "https://github.com/dhananjaipai/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-30",
+   "author": "dhananjaipai",
+   "description": "Morphe patches for the applications I use with Agents.md and skills for templating and updates. Informational use only,",
+   "changelogUrl": "https://raw.githubusercontent.com/dhananjaipai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dhananjaipai/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass CallReel Disclaimer",
+     "description": "Skips the CallReel disclaimer and countdown screen while keeping the permissions onboarding step.",
+     "default": true,
+     "versions": [
+      "io.github.fluxism.callreel@1.3.5"
+     ]
+    },
+    {
+     "name": "Unlock CallReel Pro",
+     "description": "Unlocks all CallReel Pro features, including unlimited recording, Google Drive saving, on-device AI transcription, PIN lock, and VIP support.",
+     "default": true,
+     "versions": [
+      "io.github.fluxism.callreel@1.3.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "package": "mam.reader.ipusnas",
+ "name": "iPusnas",
+ "bundles": [
+  {
+   "repo": "kuchingneko28/ipusnas-patches",
+   "url": "https://github.com/kuchingneko28/ipusnas-patches",
+   "stars": 18,
+   "updated": "2026-08-17",
+   "author": "kuchingneko28",
+   "description": "morphe patches for ipusnas",
+   "changelogUrl": "https://raw.githubusercontent.com/kuchingneko28/ipusnas-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kuchingneko28/ipusnas-patches",
+   "patches": [
+    {
+     "name": "Bypass Play Store redirect",
+     "description": "Makes the PairIP license check pass for sideloaded installs so the app no longer redirects to the Play Store and closes.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4"
+     ]
+    },
+    {
+     "name": "Disable Firebase Analytics and FCM",
+     "description": "Disables Google Firebase Analytics tracking and removes Firebase Cloud Messaging push notifications.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4"
+     ]
+    },
+    {
+     "name": "Neuter Telegram security breach reporter",
+     "description": "Stops the app from reporting security breaches or APK integrity failures to the developers' Telegram channel.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4"
+     ]
+    },
+    {
+     "name": "Remove certificate pinning",
+     "description": "Removes the hard-coded OkHttp certificate pins and SSL pinning interceptor so the app trusts system and user CAs.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4"
+     ]
+    },
+    {
+     "name": "Remove screenshot restriction",
+     "description": "Disables the FLAG_SECURE window flag in the PDF and EPUB readers so screenshots and screen recordings are allowed.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4"
+     ]
+    },
+    {
+     "name": "Save book to Downloads",
+     "description": "Adds a menu option that downloads, decrypts, and saves the book as a readable PDF or EPUB in the public Downloads folder.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "suakamargas121/shiny-train",
+   "url": "https://github.com/suakamargas121/shiny-train",
+   "stars": 4,
+   "updated": "2026-09-09",
+   "author": "suakamargas121",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/suakamargas121/shiny-train/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=suakamargas121/shiny-train",
+   "patches": [
+    {
+     "name": "Android 10 compatibility (minSdk 29)",
+     "description": "Lowers minSdkVersion to 29 so the patched app installs on Android 10 and 11. All newer-API calls in the app are version-guarded.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4",
+      "mam.reader.ipusnas@2.1.5",
+      "mam.reader.ipusnas@2.1.6"
+     ]
+    },
+    {
+     "name": "Bypass Play Integrity token (keep attestation)",
+     "description": "Replaces the Play Integrity token with an empty one during device attestation. The attestation, PoP signing and token refresh keep working; the server accepts an empty integrity token.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4",
+      "mam.reader.ipusnas@2.1.5",
+      "mam.reader.ipusnas@2.1.6"
+     ]
+    },
+    {
+     "name": "Bypass Play Store redirect",
+     "description": "Disables the PairIP license check entirely (initial + repeated checks and the trial path) so a sideloaded or patched build is never flagged, and no Play Store redirect or shutdown happens.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4",
+      "mam.reader.ipusnas@2.1.5",
+      "mam.reader.ipusnas@2.1.6"
+     ]
+    },
+    {
+     "name": "Bypass device attestation",
+     "description": "Skips device attestation entirely. The server rejects sessions without attestation — use 'Bypass Play Integrity token' instead.",
+     "versions": [
+      "mam.reader.ipusnas@2.1.4",
+      "mam.reader.ipusnas@2.1.5",
+      "mam.reader.ipusnas@2.1.6"
+     ]
+    },
+    {
+     "name": "Disable Firebase Analytics and FCM",
+     "description": "Disables Google Firebase Analytics tracking and removes Firebase Cloud Messaging push notifications.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4",
+      "mam.reader.ipusnas@2.1.5",
+      "mam.reader.ipusnas@2.1.6"
+     ]
+    },
+    {
+     "name": "Neuter Telegram security breach reporter",
+     "description": "Stops the app from reporting security breaches or APK integrity failures to the developers' Telegram channel.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4",
+      "mam.reader.ipusnas@2.1.5",
+      "mam.reader.ipusnas@2.1.6"
+     ]
+    },
+    {
+     "name": "Remove certificate pinning",
+     "description": "Removes the hard-coded OkHttp certificate pins and SSL pinning interceptor so the app trusts system and user CAs.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4",
+      "mam.reader.ipusnas@2.1.5",
+      "mam.reader.ipusnas@2.1.6"
+     ]
+    },
+    {
+     "name": "Remove screenshot restriction",
+     "description": "Disables the FLAG_SECURE window flag in the PDF and EPUB readers so screenshots and screen recordings are allowed.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4",
+      "mam.reader.ipusnas@2.1.5",
+      "mam.reader.ipusnas@2.1.6"
+     ]
+    },
+    {
+     "name": "Save book to Downloads",
+     "description": "Adds a menu option that downloads, decrypts, and saves the book as a readable PDF or EPUB in the public Downloads folder.",
+     "default": true,
+     "versions": [
+      "mam.reader.ipusnas@2.1.4",
+      "mam.reader.ipusnas@2.1.5",
+      "mam.reader.ipusnas@2.1.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

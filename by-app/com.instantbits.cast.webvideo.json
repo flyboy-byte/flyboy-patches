@@ -1,0 +1,42 @@
+{
+ "package": "com.instantbits.cast.webvideo",
+ "name": "Web Video Caster",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Disables PairIP license verification, VM checks, and repeated background checks. Works with the Play Store and APKPure builds of 6.1.0.",
+     "default": true,
+     "versions": [
+      "com.instantbits.cast.webvideo@6.1.0"
+     ]
+    },
+    {
+     "name": "Hide subscription error banner",
+     "description": "Hides the 'contact support' error message that pops up on the welcome screen in patched builds, even though nothing is actually broken. Premium and the rest of the app keep working as normal.",
+     "default": true,
+     "versions": [
+      "com.instantbits.cast.webvideo@6.1.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Web Video Caster Premium: ad removal, ad block, bookmarks, queue and the other premium features. No real purchase is made.",
+     "default": true,
+     "versions": [
+      "com.instantbits.cast.webvideo@6.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

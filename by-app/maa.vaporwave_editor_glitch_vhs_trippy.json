@@ -1,0 +1,130 @@
+{
+ "package": "maa.vaporwave_editor_glitch_vhs_trippy",
+ "name": "Vaporgram Photo & Video Editor",
+ "bundles": [
+  {
+   "repo": "siddharthagautam/gautam-patches",
+   "url": "https://github.com/siddharthagautam/gautam-patches",
+   "stars": 2,
+   "updated": "2026-12-27",
+   "author": "siddharthagautam",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/siddharthagautam/gautam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=siddharthagautam/gautam-patches",
+   "patches": [
+    {
+     "name": "Choose startup tab",
+     "description": "Open Photo, Video or GIF on a fresh launch. Restored sessions keep their selected tab.",
+     "options": [
+      {
+       "key": "startupTab",
+       "title": "Startup tab",
+       "description": null,
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Video",
+       "values": {
+        "Photo": "Photo",
+        "Video": "Video",
+        "GIF": "GIF"
+       }
+      }
+     ],
+     "versions": [
+      "maa.vaporwave_editor_glitch_vhs_trippy@9.0.7-major"
+     ]
+    },
+    {
+     "name": "Disable publisher first-party ID",
+     "description": "Ask Google Mobile Ads to disable its publisher ID after initialization. Other identifiers are unchanged.",
+     "versions": [
+      "maa.vaporwave_editor_glitch_vhs_trippy@9.0.7-major"
+     ]
+    },
+    {
+     "name": "Hide AD-marked effects and frames",
+     "description": "Collapse the entire thumbnail for ad-supported items. Does not unlock them.",
+     "default": true,
+     "versions": [
+      "maa.vaporwave_editor_glitch_vhs_trippy@9.0.7-major"
+     ]
+    },
+    {
+     "name": "Hide share reminder",
+     "description": "Give the saved preview more space by hiding the yellow hashtag reminder.",
+     "versions": [
+      "maa.vaporwave_editor_glitch_vhs_trippy@9.0.7-major"
+     ]
+    },
+    {
+     "name": "Prism settings",
+     "description": "Change the startup tab, wallpaper and share screen controls from Vaporgram Settings.",
+     "default": true,
+     "versions": [
+      "maa.vaporwave_editor_glitch_vhs_trippy@9.0.7-major"
+     ]
+    },
+    {
+     "name": "Remove automatic rating popup",
+     "description": "Keep the share screen open without scheduling the rating request.",
+     "default": true,
+     "versions": [
+      "maa.vaporwave_editor_glitch_vhs_trippy@9.0.7-major"
+     ]
+    },
+    {
+     "name": "Skip GIF and artwork export interstitials",
+     "description": "Continue directly after saving GIFs and artwork.",
+     "versions": [
+      "maa.vaporwave_editor_glitch_vhs_trippy@9.0.7-major"
+     ]
+    },
+    {
+     "name": "Skip app-open ads",
+     "description": "Prevent Vaporgram from preloading a fullscreen ad for launch or return to the app.",
+     "versions": [
+      "maa.vaporwave_editor_glitch_vhs_trippy@9.0.7-major"
+     ]
+    },
+    {
+     "name": "Skip creation tool completion interstitials",
+     "description": "Keep the existing completion actions for frame creation, sticker effects and background removal.",
+     "versions": [
+      "maa.vaporwave_editor_glitch_vhs_trippy@9.0.7-major"
+     ]
+    },
+    {
+     "name": "Skip photo and video export interstitials",
+     "description": "Use the built-in no-ad continuation after saving photos and videos.",
+     "default": true,
+     "versions": [
+      "maa.vaporwave_editor_glitch_vhs_trippy@9.0.7-major"
+     ]
+    },
+    {
+     "name": "Solid home background",
+     "description": "Replace the randomized home GIF with a solid color. Editor previews remain animated.",
+     "options": [
+      {
+       "key": "homeColor",
+       "title": "Home color",
+       "description": null,
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Twilight",
+       "values": {
+        "Twilight": "Twilight",
+        "Midnight": "Midnight",
+        "Teal": "Teal",
+        "Plum": "Plum"
+       }
+      }
+     ],
+     "versions": [
+      "maa.vaporwave_editor_glitch_vhs_trippy@9.0.7-major"
+     ]
+    }
+   ]
+  }
+ ]
+}

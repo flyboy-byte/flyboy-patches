@@ -1,0 +1,65 @@
+{
+ "package": "com.sparkine.widgets",
+ "name": "Muviz Widgets",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 1018,
+   "updated": "2027-01-01",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Fix clock",
+     "description": "Keeps clock widgets on time after the phone restarts or Android stops the app.",
+     "default": true,
+     "versions": [
+      "com.sparkine.widgets@1.1.7.0",
+      "com.sparkine.widgets@1.1.8.0"
+     ]
+    },
+    {
+     "name": "Fix weather",
+     "description": "Loads weather and finds the current city in the weather widgets. Fetches weather from Open-Meteo and the current city from BigDataCloud.",
+     "default": true,
+     "versions": [
+      "com.sparkine.widgets@1.1.7.0",
+      "com.sparkine.widgets@1.1.8.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Pro widgets and styles and removes ads.",
+     "default": true,
+     "versions": [
+      "com.sparkine.widgets@1.1.7.0",
+      "com.sparkine.widgets@1.1.8.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Sabrina-Moonlight/gracie-patches",
+   "url": "https://github.com/Sabrina-Moonlight/gracie-patches",
+   "stars": 3,
+   "updated": "2027-01-02",
+   "author": "Sabrina-Moonlight",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Sabrina-Moonlight/gracie-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Sabrina-Moonlight/gracie-patches",
+   "patches": [
+    {
+     "name": "Unlock premium and remove ads",
+     "description": "Unlocks widgets_pro, disables PairIP license checks and delayed shutdown, and blocks rewarded ad loading.",
+     "default": true,
+     "versions": [
+      "com.sparkine.widgets@1.1.8.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

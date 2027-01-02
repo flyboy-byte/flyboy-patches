@@ -1,0 +1,27 @@
+{
+ "package": "app.myspoti.dev",
+ "name": "MySpoti",
+ "bundles": [
+  {
+   "repo": "pomee4/morphe-patches",
+   "url": "https://github.com/pomee4/morphe-patches",
+   "stars": 1,
+   "updated": "2026-11-26",
+   "author": "pomee4",
+   "description": "Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/pomee4/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pomee4/morphe-patches",
+   "patches": [
+    {
+     "name": "Keep the playlist in car playback",
+     "description": "A playlist or album started from Waze, Android Auto or another media browser keeps playing that list when an audio-source extension plays it, instead of playing only the picked song and going on with its song radio.",
+     "default": true,
+     "versions": [
+      "app.myspoti.dev@2.3.0",
+      "app.myspoti.dev@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

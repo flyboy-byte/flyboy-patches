@@ -1,0 +1,27 @@
+{
+ "package": "com.flyersoft.moonreaderp",
+ "name": "Moon+ Reader Pro (regional build)",
+ "bundles": [
+  {
+   "repo": "salihefee/moonreader-regional-patches",
+   "url": "https://github.com/salihefee/moonreader-regional-patches",
+   "stars": 3,
+   "updated": "2026-11-16",
+   "author": "salihefee",
+   "description": "Independent Moon+ Reader regional-build patches compatible with Morphe Manager",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=salihefee/moonreader-regional-patches",
+   "patches": [
+    {
+     "name": "Remove regional and expiration restrictions",
+     "description": "Allow any device locale and remove the fixed expiration cutoff in the regional Moon+ Reader Pro build. Stops if the expected checks are missing or ambiguous. Download the original regional APK from https://moondownload.com/ (mrp_ru_arm64.apk or mrp_ru_universal.apk), then select I already have an APK in Manager.",
+     "default": true,
+     "versions": [
+      "com.flyersoft.moonreaderp@10.8",
+      "com.flyersoft.moonreaderp@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

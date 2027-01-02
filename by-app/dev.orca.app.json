@@ -1,0 +1,28 @@
+{
+ "package": "dev.orca.app",
+ "name": "Orca",
+ "bundles": [
+  {
+   "repo": "zimza1abim/kanye-morphe-patches",
+   "url": "https://github.com/zimza1abim/kanye-morphe-patches",
+   "stars": 7,
+   "updated": "2027-01-02",
+   "author": "zimza1abim",
+   "description": "Custom fonts and small fixes for Android browsers, note apps, OpenBot and Bitwarden, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/zimza1abim/kanye-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zimza1abim/kanye-morphe-patches",
+   "patches": [
+    {
+     "name": "Orca font and bot pictures",
+     "description": "Choose a system, installed or imported font in Settings > Appearance > Font, and see each bot's picture on Home and in its notifications. Code and icon fonts keep their faces.",
+     "default": true,
+     "versions": [
+      "dev.orca.app@0.0.85",
+      "dev.orca.app@0.0.86",
+      "dev.orca.app@0.0.87"
+     ]
+    }
+   ]
+  }
+ ]
+}

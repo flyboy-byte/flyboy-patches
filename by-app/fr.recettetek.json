@@ -1,0 +1,27 @@
+{
+ "package": "fr.recettetek",
+ "name": "My Recipe Box",
+ "bundles": [
+  {
+   "repo": "Ch4s3r/morphe-patches",
+   "url": "https://github.com/Ch4s3r/morphe-patches",
+   "stars": 1,
+   "updated": "2027-01-02",
+   "author": "Ch4s3r",
+   "description": "Ch4s3r Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Ch4s3r/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ch4s3r/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock all features",
+     "description": "Unlocks every premium feature (unlimited recipes and imports, premium export and the ad-free app) by pinning the app's premium state to purchased: the state setter always reports premium and the state starts out premium, so every feature gate reads an active licence. Client-side only, for testing on your own device.",
+     "default": true,
+     "versions": [
+      "fr.recettetek@8.11.7",
+      "fr.recettetek@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

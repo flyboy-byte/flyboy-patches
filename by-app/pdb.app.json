@@ -1,0 +1,142 @@
+{
+ "package": "pdb.app",
+ "name": "Pdb",
+ "bundles": [
+  {
+   "repo": "madushas/morphe-patches-custom",
+   "url": "https://github.com/madushas/morphe-patches-custom",
+   "stars": 14,
+   "updated": "2026-12-29",
+   "author": "madushas",
+   "description": "Madusha’s Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/madushas/morphe-patches-custom/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=madushas/morphe-patches-custom",
+   "patches": [
+    {
+     "name": "Allow standalone install (split-less APK)",
+     "description": "Removes Pdb's base-APK split requirement (requiredSplitTypes=base__abi,base__density) so the single patched APK installs. Required when patching the APKS/base APK outside Play.",
+     "default": true,
+     "category": "Compatibility",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables Pdb's license-check-only PairIP wrapper: restores the real Application class (pdb.app.App), removes LicenseActivity and CHECK_LICENSE, and neutralises LicenseClient's local/binder checks. This is an app-launch compatibility change, not a purchase or entitlement unlock.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Disable first-party analytics",
+     "description": "Stops Pdb's own metrics uploads to metrics.personality-database.com (/metrics/ab and /metrics/user_events/batch/v2) by short-circuiting the two suspend call sites. Account, chat, Soul, push and premium calls are untouched; server-side A/B assignment may differ.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Disable local install & signature gate",
+     "description": "Neutralises Pdb's client-side install-source/signing-certificate probes that flag re-signed builds as tampered (Invalid Device/BannedAlert). The server's /api/v2/integrity Play Integrity attestation still runs; no server response is spoofed.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Disable third-party trackers",
+     "description": "Disables Google Analytics measurement and Yandex AppMetrica components, turns off Firebase Analytics/Performance/Crashlytics/In-App Messaging collection via official opt-out flags, and removes AD_ID/AdServices/install-referrer permissions. Firebase Messaging and Pdb's own account/chat endpoints stay intact.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Fix app icon",
+     "description": "Restores a visible launcher icon: points the base APK's adaptive ic_logo/ic_logo_round foreground at Pdb's own brand logo bitmap (the stock base ships a null foreground; theme aliases would normally supply the icon).",
+     "default": true,
+     "category": "Customisation",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Google Sign-In support",
+     "description": "Enables native MicroG/GmsCore Google Sign-In compatibility for Pdb after re-signing: original-certificate identity metadata, package visibility, account permissions and the bundled Play Services availability check. Requires an installed MicroG/gmsCore fork with a signed-in Google account; Google and Pdb server-side account checks still apply.",
+     "default": true,
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Mock Pro (client-side)",
+     "description": "Forces Pdb's client-side pro predicate (isProUser -> true) and the local ProStatus getters to true, and writes the app's mockIsProUser backdoor preference at startup. CLIENT-SIDE ONLY: premium-badge UI and client-gated perks change, but server-validated features (premium Soul filters, coins/boosts, type unlocks, some AI limits) still check the real subscription and can refuse. No real subscription is granted.",
+     "default": true,
+     "category": "Utility",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Adds a native 'Morphe settings' row at the top of Pdb's Settings screen and a launcher long-press shortcut. The settings screen provides runtime switches, hidden app options, limit tools, Soul history, pause, backup/restore, diagnostics and About/Telegram. No floating button is added to Pdb's main/home screen.",
+     "default": true,
+     "category": "Settings",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "No profile-visitor limit",
+     "description": "Lifts Pdb's client-side cap of 3 profile-visitor views/card clicks per hour ('slow down' sheet). Switchable in Morphe settings (default off); client-side only — server-side premium Soul filters and paid budgets stay server-enforced.",
+     "default": true,
+     "category": "Quality of life",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Relocate runtime MMKV copy",
+     "description": "Copies the bundled MMKV library to a fresh file name so a stale copy from another ABI can never be loaded (fixes an UnsatisfiedLinkError on emulator/device switches; no effect on a clean install).",
+     "category": "Compatibility",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Disables Pdb's ad SDK auto-initialisation providers and services (Google Mobile Ads, AppLovin, Vungle, Yandex, Unity Ads) and sets Pdb's own isADLibDisabled preference at startup. Does not alter account, push or billing.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Show profile IDs on names",
+     "description": "Appends the numeric profile id (#1234567) after profile names in Soul cards, chat headers and lists, with compact verification/mod/pro badges. Switchable in Morphe settings (default on); UI decoration only.",
+     "default": true,
+     "category": "Quality of life",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    },
+    {
+     "name": "Soul history",
+     "description": "Records Soul profiles you see or like in a local on-device history, viewable from Morphe settings, so they survive the server's short feed window. Local only; the app's real vote request still runs and server-side limits are unchanged.",
+     "default": true,
+     "category": "Quality of life",
+     "versions": [
+      "pdb.app@2.145.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

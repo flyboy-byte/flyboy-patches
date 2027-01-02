@@ -1,0 +1,68 @@
+{
+ "package": "com.rblive.app",
+ "name": "RBTV+",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 53,
+   "updated": "2027-01-02",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable P2P sharing",
+     "description": "Stops the app from sharing your connection with other viewers while you watch.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.rblive.app@3.0.325",
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Stops Google Analytics events and turns off Firebase Analytics, Crashlytics, Performance and Sessions.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.rblive.app@3.0.325",
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Fix app startup",
+     "description": "Allows the app to start when it is signed with the Morphe Manager key.",
+     "default": true,
+     "category": "Fix",
+     "versions": [
+      "com.rblive.app@3.0.325",
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the ad link that opens in the browser before a match plays.",
+     "default": true,
+     "category": "Ads & promotions",
+     "versions": [
+      "com.rblive.app@3.0.325",
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Hide player ads",
+     "description": "Skips AdMaven player interstitials on mobile and TV.",
+     "default": true,
+     "category": "Ads & promotions",
+     "versions": [
+      "com.fctv77.app@3.0.325",
+      "com.rblive.app@3.0.325"
+     ]
+    }
+   ]
+  }
+ ]
+}

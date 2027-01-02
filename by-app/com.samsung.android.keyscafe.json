@@ -1,0 +1,37 @@
+{
+ "package": "com.samsung.android.keyscafe",
+ "name": "Keys Cafe",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 487,
+   "updated": "2027-01-02",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable non-One UI ROM support",
+     "description": "Makes Keys Cafe usable on non-One UI ROMs, next to a non-Samsung Samsung Keyboard.",
+     "default": true,
+     "options": [
+      {
+       "key": "keyboardPackageName",
+       "title": "Samsung Keyboard package name",
+       "description": "The package name given to the paired Samsung Keyboard (or SBoard) build's own \"Change package name\"/\"Build SBoard\" option.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.honeyboard",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.samsung.android.keyscafe@1.7.00.13"
+     ]
+    }
+   ]
+  }
+ ]
+}

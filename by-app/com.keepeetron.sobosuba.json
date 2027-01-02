@@ -1,0 +1,61 @@
+{
+ "package": "com.keepeetron.sobosuba",
+ "name": "Sobosuba",
+ "bundles": [
+  {
+   "repo": "elouangrimm/sobosuba-morphe-patches",
+   "url": "https://github.com/elouangrimm/sobosuba-morphe-patches",
+   "stars": 2,
+   "updated": "2026-11-08",
+   "author": "elouangrimm",
+   "description": "Morphe patches for  sobosuba on Android, that enable debug mode, then disables license checks and clones the app.",
+   "changelogUrl": "https://raw.githubusercontent.com/elouangrimm/sobosuba-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=elouangrimm/sobosuba-morphe-patches",
+   "patches": [
+    {
+     "name": "Clone app (Sobosuba)",
+     "description": "Sobosuba-targeted patch: changes the app package name to allow installing the same app multiple times. By default \".morphe\" is appended to the package name. Each cloned install must use a unique package name. Cloning does not work with all apps and using this patch may cause app crashes or other unexpected behavior.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name to use for the cloned app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Default",
+       "values": {
+        "Default": "Default"
+       }
+      },
+      {
+       "key": "updatePermissions",
+       "title": "Update permissions",
+       "description": "Update custom permissions declared by the app. Fixes installation conflicts, but can break features in certain apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "updateProviders",
+       "title": "Update providers",
+       "description": "Update provider names declared by the app. Fixes installation conflicts, but can break features in certain apps.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Enable debug mode (Sobosuba)",
+     "description": "Makes Sobosuba debuggable, allowing mod installation via Shizuku without root.",
+     "default": true,
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

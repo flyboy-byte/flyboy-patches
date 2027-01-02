@@ -1,0 +1,26 @@
+{
+ "package": "com.tudorspan.recipekeeper",
+ "name": "Recipe Keeper",
+ "bundles": [
+  {
+   "repo": "Ch4s3r/morphe-patches",
+   "url": "https://github.com/Ch4s3r/morphe-patches",
+   "stars": 1,
+   "updated": "2027-01-02",
+   "author": "Ch4s3r",
+   "description": "Ch4s3r Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Ch4s3r/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ch4s3r/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Recipe Keeper Pro",
+     "description": "Unlocks all Pro features (unlimited recipes and cross-device sync) by forcing the licensing checks to report a Pro licence. For testing on your own device.",
+     "default": true,
+     "versions": [
+      "com.tudorspan.recipekeeper@3.46.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

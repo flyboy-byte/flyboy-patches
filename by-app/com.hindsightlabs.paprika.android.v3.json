@@ -1,0 +1,50 @@
+{
+ "package": "com.hindsightlabs.paprika.android.v3",
+ "name": "Paprika 4",
+ "bundles": [
+  {
+   "repo": "TylerPauley/patches",
+   "url": "https://github.com/TylerPauley/patches",
+   "stars": 1,
+   "updated": "2026-12-16",
+   "author": "TylerPauley",
+   "description": "Morphe patches for apps I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/TylerPauley/patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=TylerPauley/patches",
+   "patches": [
+    {
+     "name": "Remove promo and review prompts",
+     "description": "Skips the sale prompt and the in-app review prompt.",
+     "default": true,
+     "versions": [
+      "com.hindsightlabs.paprika.android.v3@4.0.19"
+     ]
+    },
+    {
+     "name": "Remove tracking",
+     "description": "Disables Sentry reporting, the statistics upload and the billing experiment reports.",
+     "default": true,
+     "versions": [
+      "com.hindsightlabs.paprika.android.v3@4.0.19"
+     ]
+    },
+    {
+     "name": "Show hidden debug menu",
+     "description": "Reveals the hidden Debug entry in Settings.",
+     "default": true,
+     "versions": [
+      "com.hindsightlabs.paprika.android.v3@4.0.19"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Reports the Premium purchase mode so every premium feature is unlocked.",
+     "default": true,
+     "versions": [
+      "com.hindsightlabs.paprika.android.v3@4.0.19"
+     ]
+    }
+   ]
+  }
+ ]
+}

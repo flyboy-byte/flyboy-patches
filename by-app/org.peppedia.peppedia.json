@@ -1,0 +1,34 @@
+{
+ "package": "org.peppedia.peppedia",
+ "name": "PepPedia",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 1018,
+   "updated": "2027-01-01",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops PostHog and Google Analytics from collecting usage data.",
+     "default": true,
+     "versions": [
+      "org.peppedia.peppedia@2.2.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks unlimited protocols and inventory, the active level chart, saved calculations and data export. The server still locks the audit log, AI insights, lab reports, Protocol Builder and progress photos.",
+     "default": true,
+     "versions": [
+      "org.peppedia.peppedia@2.2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

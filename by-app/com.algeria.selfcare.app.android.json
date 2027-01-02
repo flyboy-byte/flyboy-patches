@@ -1,0 +1,80 @@
+{
+ "package": "com.algeria.selfcare.app.android",
+ "name": "My Ooredoo",
+ "bundles": [
+  {
+   "repo": "RabehX/rabehx-patches",
+   "url": "https://github.com/RabehX/rabehx-patches",
+   "stars": 14,
+   "updated": "2026-11-23",
+   "author": "RabehX",
+   "description": "Free-time patches for apps",
+   "changelogUrl": "https://raw.githubusercontent.com/RabehX/rabehx-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RabehX/rabehx-patches",
+   "patches": [
+    {
+     "name": "Disable Frida Detection",
+     "description": "Improves compatibility with debugging tools. Covers the Dart maps scan, the VdoCipher native marker and the rjsniffer port scanner.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "com.algeria.selfcare.app.android@1.5.21"
+     ]
+    },
+    {
+     "name": "Disable Play Integrity",
+     "description": "Short-circuits Google Play Integrity with \"DISABLED\", retains original APK v1/v2 signatures, and spoofs app integrity checksum/signature checks.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "com.algeria.selfcare.app.android@1.5.21"
+     ]
+    },
+    {
+     "name": "Disable SSL Pinning",
+     "description": "Makes the Dart SPKI validator return its own success value, so the app's public key pinning no longer rejects intercepted TLS connections. Covers arm64-v8a and x86_64; armeabi-v7a keeps pinning.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "com.algeria.selfcare.app.android@1.5.21"
+     ]
+    },
+    {
+     "name": "Disable developer options detection",
+     "description": "Stops the app from detecting Developer Options, USB debugging or debuggable flags, removing the blocking security dialog.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "com.algeria.selfcare.app.android@1.5.21"
+     ]
+    },
+    {
+     "name": "Disable root & emulator detection",
+     "description": "Forces every root, jailbreak, emulator, hook and mock-location check to report a clean device across Java/Kotlin, Dart AOT, RootBeer, SafeDevice, VdoCipher and rjsniffer native probes, and removes the isolated Magisk sniffer service.",
+     "default": true,
+     "category": "Security",
+     "versions": [
+      "com.algeria.selfcare.app.android@1.5.21"
+     ]
+    },
+    {
+     "name": "Disable tracking and analytics",
+     "description": "Disables analytics, crash reporting, performance monitoring, surveys and advertising attribution while keeping push notifications and Remote Config. Stops CleverTap, Qualtrics, Adjust, Facebook App Events, VdoCipher telemetry, Firebase Analytics/Crashlytics/Performance, and Huawei AppGallery Connect.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.algeria.selfcare.app.android@1.5.21"
+     ]
+    },
+    {
+     "name": "Spoof signature",
+     "description": "Spoofs PackageManager signing certificate queries with the original Play Store certificate via Morphe's signature extension. Requires an unmodified stock APK.",
+     "category": "Security",
+     "versions": [
+      "com.algeria.selfcare.app.android@1.5.21"
+     ]
+    }
+   ]
+  }
+ ]
+}

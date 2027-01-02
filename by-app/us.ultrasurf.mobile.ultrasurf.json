@@ -1,0 +1,27 @@
+{
+ "package": "us.ultrasurf.mobile.ultrasurf",
+ "name": "Ultrasurf VPN",
+ "bundles": [
+  {
+   "repo": "ghostknow/morphe-patches",
+   "url": "https://github.com/ghostknow/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-21",
+   "author": "ghostknow",
+   "description": "Unofficial Morphe patches for 穿梭, LIHKG and myTV SUPER (mobile & Android TV)",
+   "changelogUrl": "https://raw.githubusercontent.com/ghostknow/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ghostknow/morphe-patches",
+   "patches": [
+    {
+     "name": "Paid version",
+     "description": "Forces the global premium flag to true everywhere, unlocking premium features and skipping banner, interstitial and app-open ads. Rewarded videos still work.",
+     "default": true,
+     "versions": [
+      "us.ultrasurf.mobile.ultrasurf@any (experimental)",
+      "us.ultrasurf.mobile.ultrasurf@3.3.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

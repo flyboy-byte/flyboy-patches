@@ -1,0 +1,34 @@
+{
+ "package": "com.nll.asr",
+ "name": "ASR Voice Recorder",
+ "bundles": [
+  {
+   "repo": "frednickler/Morphe_Patches",
+   "url": "https://github.com/frednickler/Morphe_Patches",
+   "stars": 1,
+   "updated": "2026-12-30",
+   "author": "frednickler",
+   "description": "Personal Morphe patches for Into the Dead 2, True Surf, and Swellnet.",
+   "changelogUrl": "https://raw.githubusercontent.com/frednickler/Morphe_Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=frednickler/Morphe_Patches",
+   "patches": [
+    {
+     "name": "Disable Telemetry & Ad ID",
+     "description": "Disables Firebase Analytics, Crashlytics, Sessions, and Ad ID permissions in AndroidManifest.xml.",
+     "default": true,
+     "versions": [
+      "com.nll.asr@555-arm64-v8a"
+     ]
+    },
+    {
+     "name": "Unlock Pro, Remove Ads & Telemetry",
+     "description": "Unlocks all ASR Pro features (Lifetime), removes ads, disables Firebase/Crashlytics telemetry, and bypasses signature tamper checks.",
+     "default": true,
+     "versions": [
+      "com.nll.asr@555-arm64-v8a"
+     ]
+    }
+   ]
+  }
+ ]
+}

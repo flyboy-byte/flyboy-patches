@@ -1,0 +1,58 @@
+{
+ "package": "dev.redact.app",
+ "name": "Redact",
+ "bundles": [
+  {
+   "repo": "taee0/ForgePatches",
+   "url": "https://github.com/taee0/ForgePatches",
+   "stars": 1,
+   "updated": "2027-01-01",
+   "author": "taee0",
+   "description": "Custom Morphe patches by gimmejimmi",
+   "changelogUrl": "https://raw.githubusercontent.com/taee0/ForgePatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=taee0/ForgePatches",
+   "patches": [
+    {
+     "name": "Bundled local runtime and modules",
+     "description": "Installs the local Hermes runtime, platform HBC modules, and local-redact assets so the app does not download them.",
+     "default": true,
+     "versions": [
+      "dev.redact.app@0.27.1"
+     ]
+    },
+    {
+     "name": "Discord Leave servers",
+     "description": "Adds Leave servers to Discord New cleanup Scope using the native cleanup-v3 workflow.",
+     "default": true,
+     "versions": [
+      "dev.redact.app@0.27.1"
+     ]
+    },
+    {
+     "name": "Local helper classes",
+     "description": "Merges LocalMode and Discord helper classes, initializes them, and serves Redact assets locally.",
+     "default": true,
+     "versions": [
+      "dev.redact.app@0.27.1"
+     ]
+    },
+    {
+     "name": "Local premium and Play license",
+     "description": "Uses local ULTIMATE mapping, skips Play license checks, and keeps subscription gates local.",
+     "default": true,
+     "versions": [
+      "dev.redact.app@0.27.1"
+     ]
+    },
+    {
+     "name": "Local profile and startup",
+     "description": "Creates a device-local profile, skips Redact login, and marks the bundled runtime COMPLETED.",
+     "default": true,
+     "versions": [
+      "dev.redact.app@0.27.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

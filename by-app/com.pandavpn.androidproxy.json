@@ -1,0 +1,58 @@
+{
+ "package": "com.pandavpn.androidproxy",
+ "name": "PandaVPN",
+ "bundles": [
+  {
+   "repo": "stivencop414-bot/PatchLab",
+   "url": "https://github.com/stivencop414-bot/PatchLab",
+   "stars": 10,
+   "updated": "2027-01-01",
+   "author": "stivencop414-bot",
+   "description": "Community patches for various apps, compatible with Morphe. Improve privacy, customize features, and reduce ads.",
+   "changelogUrl": "https://raw.githubusercontent.com/stivencop414-bot/PatchLab/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=stivencop414-bot/PatchLab",
+   "patches": [
+    {
+     "name": "PandaVPN: AMOLED black resources",
+     "description": "Changes the home and dark-theme backgrounds to pure black.",
+     "default": true,
+     "versions": [
+      "com.pandavpn.androidproxy@10.3.1"
+     ]
+    },
+    {
+     "name": "PandaVPN: AMOLED dark mode",
+     "description": "Forces dark mode so the AMOLED color resources are used.",
+     "default": true,
+     "versions": [
+      "com.pandavpn.androidproxy@10.3.1"
+     ]
+    },
+    {
+     "name": "PandaVPN: VIP home layout",
+     "description": "Hides purchase prompts and collapses the promotional banner.",
+     "default": true,
+     "versions": [
+      "com.pandavpn.androidproxy@10.3.1"
+     ]
+    },
+    {
+     "name": "PandaVPN: VIP interface without promotions",
+     "description": "Keeps a VIP home screen and hides the free-trial capsule, crown and promotional banners.",
+     "default": true,
+     "versions": [
+      "com.pandavpn.androidproxy@10.3.1"
+     ]
+    },
+    {
+     "name": "PandaVPN: VIP/Premium (no VIP+/Premium+ nativo)",
+     "description": "VIP/Premium: sí. VIP+/Premium+: no hay autorización nativa; GAME/SVIP/IPLC solo usan un fallback híbrido VIP/FREE. Conserva la configuración nativa, reenvía el reward y omite los diálogos de expiración.",
+     "default": true,
+     "versions": [
+      "com.pandavpn.androidproxy@10.3.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

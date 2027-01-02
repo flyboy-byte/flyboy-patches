@@ -1,0 +1,28 @@
+{
+ "package": "net.daum.android.map",
+ "name": "KakaoMap",
+ "bundles": [
+  {
+   "repo": "ocel07/kmaps-nav-patches",
+   "url": "https://github.com/ocel07/kmaps-nav-patches",
+   "stars": 2,
+   "updated": "2026-12-01",
+   "author": "ocel07",
+   "description": "High-rate GNSS (u-blox 10 Hz) patches for NAVER Map and KakaoMap car navigation, for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/ocel07/kmaps-nav-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ocel07/kmaps-nav-patches",
+   "patches": [
+    {
+     "name": "KakaoMap high-rate GNSS",
+     "description": "Lets the location SDK use every GNSS fix (up to 25 Hz) while KNSDK keeps its 1 Hz origin rate, and fixes a map-matching result chain that leaked memory for the whole drive.",
+     "default": true,
+     "versions": [
+      "net.daum.android.map@6.33.0",
+      "net.daum.android.map@6.32.0",
+      "net.daum.android.map@5.17.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

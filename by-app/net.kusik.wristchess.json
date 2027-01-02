@@ -1,0 +1,26 @@
+{
+ "package": "net.kusik.wristchess",
+ "name": "Wrist Chess",
+ "bundles": [
+  {
+   "repo": "LWLupus/Lupus-WearOs-Patches",
+   "url": "https://github.com/LWLupus/Lupus-WearOs-Patches",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "LWLupus",
+   "description": "Wear OS app patches (premium unlocks) for Morphe, built by LWLupus",
+   "changelogUrl": "https://raw.githubusercontent.com/LWLupus/Lupus-WearOs-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=LWLupus/Lupus-WearOs-Patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Wrist Chess Pro by treating the \"pro\" entitlement as active. Removes the Pro paywall and enables all Pro features.",
+     "default": true,
+     "versions": [
+      "net.kusik.wristchess@1.12.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

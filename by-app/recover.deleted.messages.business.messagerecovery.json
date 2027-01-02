@@ -1,0 +1,34 @@
+{
+ "package": "recover.deleted.messages.business.messagerecovery",
+ "name": "Recover Deleted Messages",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Bypasses the PairIP license check so the patched APK can launch normally.",
+     "default": true,
+     "versions": [
+      "recover.deleted.messages.business.messagerecovery@1.0.30"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks VIP features and removes ads locally.",
+     "default": true,
+     "versions": [
+      "recover.deleted.messages.business.messagerecovery@1.0.30"
+     ]
+    }
+   ]
+  }
+ ]
+}

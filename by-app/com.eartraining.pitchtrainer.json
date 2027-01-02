@@ -1,0 +1,48 @@
+{
+ "package": "com.eartraining.pitchtrainer",
+ "name": "Pitch Trainer",
+ "bundles": [
+  {
+   "repo": "HaiGH-Space/morphe-patches",
+   "url": "https://github.com/HaiGH-Space/morphe-patches",
+   "stars": 13,
+   "updated": "2027-01-01",
+   "author": "HaiGH-Space",
+   "description": "Custom patches for apps. Have an app you want patched? Open an issue! If you find these patches useful, consider giving the repo a star ⭐.",
+   "changelogUrl": "https://raw.githubusercontent.com/HaiGH-Space/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HaiGH-Space/morphe-patches",
+   "patches": [
+    {
+     "name": "MicroG Support",
+     "description": "Support login via MicroG RE instead of Google Play Services. Requires MicroG 8, or MicroG 7 if selected in the options.",
+     "default": true,
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG RE version to target. MicroG 7 uses app.revanced.android.gms. MicroG 8 uses app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "8",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "com.eartraining.pitchtrainer@6.7.2"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Premium features and exercises by forcing RevenueCat entitlement status and active subscriptions.",
+     "default": true,
+     "versions": [
+      "com.eartraining.pitchtrainer@6.7.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

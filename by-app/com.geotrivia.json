@@ -1,0 +1,84 @@
+{
+ "package": "com.geotrivia",
+ "name": "Geotrivia",
+ "bundles": [
+  {
+   "repo": "Brokoli5191/geotrivia-morphe-patches",
+   "url": "https://github.com/Brokoli5191/geotrivia-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-01",
+   "author": "Brokoli5191",
+   "description": "Morphe patches for Geotrivia (com.geotrivia)",
+   "changelogUrl": "https://raw.githubusercontent.com/Brokoli5191/geotrivia-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Brokoli5191/geotrivia-morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark background",
+     "description": "Changes the dark-mode canvas background to pure black. Only the background is changed; cards, text and accents keep their colors.",
+     "versions": [
+      "com.geotrivia@3.3.1"
+     ]
+    },
+    {
+     "name": "Ad privacy: auto-decline consent",
+     "description": "Skips the UMP consent form and reports all consent and legitimate-interest choices as off. Ads stay enabled and are requested as non-personalized.",
+     "versions": [
+      "com.geotrivia@3.3.1"
+     ]
+    },
+    {
+     "name": "Disable PairIP license check",
+     "description": "Stops PairIP from validating the Play install/license. Required for every re-signed APK.",
+     "default": true,
+     "versions": [
+      "com.geotrivia@3.3.1"
+     ]
+    },
+    {
+     "name": "Hide game action buttons",
+     "description": "Removes the randomize and archive buttons below each game tile on the home screen. The game cards remain playable. Disabled by default.",
+     "versions": [
+      "com.geotrivia@3.3.1"
+     ]
+    },
+    {
+     "name": "Material You icon",
+     "description": "Adds a monochrome alpha silhouette of the real Geotrivia launcher artwork so Android 13+ can tint it with the Material You theme colors. The normal colored icon is unchanged.",
+     "versions": [
+      "com.geotrivia@3.3.1"
+     ]
+    },
+    {
+     "name": "Pro + rewarded ads",
+     "description": "Keeps local Pro but enables ads so rewarded archive videos can load. Banners and interstitials may appear. Combine with the ad privacy patch for non-personalized ads.",
+     "versions": [
+      "com.geotrivia@3.3.1"
+     ]
+    },
+    {
+     "name": "Remove randomize button",
+     "description": "Removes the randomize button from game action rows. The archive button expands into the freed space.",
+     "versions": [
+      "com.geotrivia@3.3.1"
+     ]
+    },
+    {
+     "name": "Restore archive video button",
+     "description": "Makes the normal rewarded-video unlock action the primary archive button when server archive access is unavailable. Does not fake ad completion; a real video is still required.",
+     "default": true,
+     "versions": [
+      "com.geotrivia@3.3.1"
+     ]
+    },
+    {
+     "name": "Unlock Geotrivia Pro (client-side)",
+     "description": "Unlocks the local Pro entitlement: removes ads and the Pro purchase prompt. Archive access is server-side and is NOT bypassed; archived puzzles still need a real Pro subscription or the normal ad unlock.",
+     "default": true,
+     "versions": [
+      "com.geotrivia@3.3.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

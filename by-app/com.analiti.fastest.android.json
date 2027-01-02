@@ -1,0 +1,68 @@
+{
+ "package": "com.analiti.fastest.android",
+ "name": "analiti",
+ "bundles": [
+  {
+   "repo": "jzl1/morphe-patches",
+   "url": "https://github.com/jzl1/morphe-patches",
+   "stars": 5,
+   "updated": "2026-11-12",
+   "author": "jzl1",
+   "description": "Patches for some apps I use myself.",
+   "changelogUrl": "https://raw.githubusercontent.com/jzl1/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jzl1/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Forces Firebase analytics and crash reporting off, ignoring the in-app privacy toggles and their defaults.",
+     "default": true,
+     "versions": [
+      "com.analiti.fastest.android@2026.10.99133",
+      "com.analiti.fastest.android@2026.10.98884",
+      "com.analiti.fastest.android@2026.10.98554"
+     ]
+    },
+    {
+     "name": "Hide sign-in banner",
+     "description": "Removes the orange \"Sign in\" prompt below the toolbar. The account screen stays reachable from the drawer.",
+     "default": true,
+     "versions": [
+      "com.analiti.fastest.android@2026.10.99133",
+      "com.analiti.fastest.android@2026.10.98884",
+      "com.analiti.fastest.android@2026.10.98554"
+     ]
+    },
+    {
+     "name": "Neutralize tamper fork bomb",
+     "description": "Stops the native anti-tamper response that spawns unbounded threads and crashes the app a few seconds after launch on a repackaged build.",
+     "default": true,
+     "versions": [
+      "com.analiti.fastest.android@2026.10.99133",
+      "com.analiti.fastest.android@2026.10.98884",
+      "com.analiti.fastest.android@2026.10.98554"
+     ]
+    },
+    {
+     "name": "Skip update attestation",
+     "description": "Stops the app updater from sending the client key and Android Keystore attestation chain to analiti.com during its version check. Other backend calls are unaffected.",
+     "default": true,
+     "versions": [
+      "com.analiti.fastest.android@2026.10.99133",
+      "com.analiti.fastest.android@2026.10.98884",
+      "com.analiti.fastest.android@2026.10.98554"
+     ]
+    },
+    {
+     "name": "Unlock Expert",
+     "description": "Unlocks the Expert tier and disables the PairIP licence check.",
+     "default": true,
+     "versions": [
+      "com.analiti.fastest.android@2026.10.99133",
+      "com.analiti.fastest.android@2026.10.98884",
+      "com.analiti.fastest.android@2026.10.98554"
+     ]
+    }
+   ]
+  }
+ ]
+}

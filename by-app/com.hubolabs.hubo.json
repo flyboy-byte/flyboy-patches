@@ -1,0 +1,36 @@
+{
+ "package": "com.hubolabs.hubo",
+ "name": "purp",
+ "bundles": [
+  {
+   "repo": "taee0/ForgePatches",
+   "url": "https://github.com/taee0/ForgePatches",
+   "stars": 1,
+   "updated": "2027-01-01",
+   "author": "taee0",
+   "description": "Custom Morphe patches by gimmejimmi",
+   "changelogUrl": "https://raw.githubusercontent.com/taee0/ForgePatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=taee0/ForgePatches",
+   "patches": [
+    {
+     "name": "Bypass face verification",
+     "description": "Skips the video face scan required while creating an account.",
+     "default": true,
+     "versions": [
+      "com.hubolabs.hubo@8.0.2",
+      "com.hubolabs.hubo@any (experimental)"
+     ]
+    },
+    {
+     "name": "MicroG support",
+     "description": "Replaces Google Play services with MicroG, allowing Google sign-in without the Play Store version of the app.",
+     "default": true,
+     "versions": [
+      "com.hubolabs.hubo@8.0.2",
+      "com.hubolabs.hubo@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

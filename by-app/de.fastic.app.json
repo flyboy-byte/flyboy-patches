@@ -1,0 +1,36 @@
+{
+ "package": "de.fastic.app",
+ "name": "Fastic",
+ "bundles": [
+  {
+   "repo": "stimfree/fastic-patches",
+   "url": "https://github.com/stimfree/fastic-patches",
+   "stars": 1,
+   "updated": "2026-12-21",
+   "author": "stimfree",
+   "description": "Morphe patches for Fastic and Journal",
+   "changelogUrl": "https://raw.githubusercontent.com/stimfree/fastic-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=stimfree/fastic-patches",
+   "patches": [
+    {
+     "name": "Spoof signing certificate",
+     "description": "Reports the original signing certificate to Firebase so the app works after being re-signed.",
+     "default": true,
+     "versions": [
+      "de.fastic.app@1.277.0",
+      "de.fastic.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Fastic Plus",
+     "description": "Reports an active fastic_plus entitlement to the Flutter layer.",
+     "default": true,
+     "versions": [
+      "de.fastic.app@1.277.0",
+      "de.fastic.app@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

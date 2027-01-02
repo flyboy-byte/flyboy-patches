@@ -1,0 +1,236 @@
+{
+ "package": "com.mobile.legends",
+ "name": "Mobile Legends: Bang Bang",
+ "bundles": [
+  {
+   "repo": "VoidPanther0/voidpanther-patches",
+   "url": "https://github.com/VoidPanther0/voidpanther-patches",
+   "stars": 4,
+   "updated": "2026-12-30",
+   "author": "VoidPanther0",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/VoidPanther0/voidpanther-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=VoidPanther0/voidpanther-patches",
+   "patches": [
+    {
+     "name": "Block AnalyticsSDK hooks",
+     "description": "Blocks AnalyticsSDK activity notification tracking calls.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block AnalyticsSDK hooks",
+     "description": "Blocks AnalyticsSDK hook calls by default..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block CPU and memory telemetry",
+     "description": "Stops scheduled CPU and memory usage telemetry collection.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block Fabric/Crashlytics SDK",
+     "description": "Prevents Fabric and Crashlytics initialization and event reporting.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block Java exception and crash handlers",
+     "description": "Prevents exception reporting handlers from installing and transmitting crashes.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block SDK report uploads",
+     "description": "Blocks SDK report and cold start upload transmissions.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block SDK report uploads",
+     "description": "Blocks SDK report/crash upload calls by default..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block file observer registration",
+     "description": "Stops MobaFileObserver from tracking app asset modifications.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block in-app update manager",
+     "description": "Blocks in-app update manager prompts by default..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block location collection",
+     "description": "Stops GoogleLocationUtil from requesting device location.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block logcat collection",
+     "description": "Stops exception and crash reporters from draining logcat.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block notification report callbacks",
+     "description": "Blocks notification report callbacks by default..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Block screenshot listener",
+     "description": "Prevents ScreenshotListener from registering screenshot callbacks.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Bypass emulator and root detection",
+     "description": "Forces root and emulator detection checks to return false when enabled.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Bypass native library verification",
+     "description": "Forces dynamic library verification checks to succeed.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Firebase Analytics collection",
+     "description": "Forces Firebase Analytics collection off when the app turns it on.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable Firebase Analytics event logging",
+     "description": "Drops events sent to Firebase Analytics.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable ads and promos",
+     "description": "Disables ad/promo SDK surfaces by default where supported..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable in-app update prompt",
+     "description": "Stops the in-app update check from reporting an available update.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable vibration feedback",
+     "description": "Disables in-game vibration feedback by default..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Enable SSL pinning bypass toggle",
+     "description": "Enables SSL pinning bypass toggle by default for debugging/network testing..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Enable native profile A (no fog/cull)",
+     "description": "Enables native gameplay profile A (no fog/no cull static offsets) by default..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Enable native profile B (120 FPS cap)",
+     "description": "Enables native gameplay profile B (force 120 FPS cap static offset) by default..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Force 120 FPS profile",
+     "description": "Enables the 120 FPS native profile toggle by default..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide nickname locally",
+     "description": "Hides your nickname locally in the in-game UI by default..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "In-game patch settings",
+     "description": "Adds an in-game button that opens switches for the client-side patches.",
+     "default": true,
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Keep screen on during matches",
+     "description": "Keeps the screen awake during gameplay to prevent idle dimming..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Real-time FPS overlay",
+     "description": "Shows a real-time FPS counter overlay on screen during gameplay.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Show FPS overlay",
+     "description": "Enables FPS overlay toggle by default in the in-game settings..",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Spoof device identifiers",
+     "description": "Returns mock values for Android ID, MAC address and device identifiers.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock highest display refresh rate",
+     "description": "Selects the highest supported display refresh rate instead of capping it to the in-game FPS setting.",
+     "versions": [
+      "com.mobile.legends@2.2.38.12583 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

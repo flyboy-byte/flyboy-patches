@@ -1,0 +1,324 @@
+{
+ "package": "com.beeper.android",
+ "name": "Beeper",
+ "bundles": [
+  {
+   "repo": "CharlesAttend/beeper-morphe-patch",
+   "url": "https://github.com/CharlesAttend/beeper-morphe-patch",
+   "stars": 4,
+   "updated": "2026-12-28",
+   "author": "CharlesAttend",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/CharlesAttend/beeper-morphe-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CharlesAttend/beeper-morphe-patch",
+   "patches": [
+    {
+     "name": "Hide transcribe button",
+     "description": "Hides the transcribe button below voice messages in chats. Existing transcriptions and auto-transcribe are not changed.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.63.0"
+     ]
+    },
+    {
+     "name": "Inbox order option",
+     "description": "Adds an \"Oldest first\" item to the menu of the inbox title. When it is on, the main inbox shows the oldest chats first. Pinned chats and the other spaces keep their order.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.63.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "markgyoni/beeper-patches",
+   "url": "https://github.com/markgyoni/beeper-patches",
+   "stars": 3,
+   "updated": "2026-12-30",
+   "author": "markgyoni",
+   "description": "Morphe patches for the Beeper Android app",
+   "changelogUrl": "https://raw.githubusercontent.com/markgyoni/beeper-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=markgyoni/beeper-patches",
+   "patches": [
+    {
+     "name": "App icon",
+     "description": "Unlock the custom app icons of Beeper Plus.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Developer tools",
+     "description": "Show the developer tools of Beeper in its settings. Off by default.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Disable usage analytics",
+     "description": "Turn off the RudderStack usage analytics.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Edit history",
+     "description": "Save the old text of edited messages. Off by default.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Google login",
+     "description": "Make \"Continue with Google\" work with MicroG 8 or newer.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Hide merge suggestions",
+     "description": "Hide the suggestions to merge chats.",
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Hide rating and update popups",
+     "description": "Hide the \"Rate Beeper\" and update popups in the inbox.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Hide transcribe button",
+     "description": "Hide the transcribe button below voice messages.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Hide upgrade banners",
+     "description": "Hide the Beeper Plus adverts and the subscription warning.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Inbox order option",
+     "description": "Add an \"Oldest first\" option to the inbox menu.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Incognito",
+     "description": "Unlock the incognito mode of Beeper Plus.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Keep deleted messages",
+     "description": "Keep the text of deleted and disappearing messages. Off by default.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Labels",
+     "description": "Unlock the labels of Beeper Plus.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Merged chats",
+     "description": "Keep all merged chats merged, without the free plan limit.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Morphe settings",
+     "description": "Add a Morphe page to the Beeper settings to control the patches.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Clean links",
+     "description": "Remove tracking parameters from the links that you open.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Stop all usage analytics, automatic crash reports and metrics.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    },
+    {
+     "name": "Transcription service",
+     "description": "Transcribe voice messages with OpenRouter or your own server. Uses Beeper until you set it up.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.beeper.android@4.70.3"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Ch4s3r/morphe-patches",
+   "url": "https://github.com/Ch4s3r/morphe-patches",
+   "stars": 1,
+   "updated": "2027-01-02",
+   "author": "Ch4s3r",
+   "description": "Ch4s3r Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Ch4s3r/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ch4s3r/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock merged chats",
+     "description": "Removes the free-tier limit on how many chats can be merged, then completes each merge locally: a background watcher promotes the pending room union Beeper leaves dormant while it waits for a paid server confirmation, keeping Signal the active network, so the merged chat actually shows.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.66.2",
+      "com.beeper.android@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Schweitzerle/schweizerle-studio",
+   "url": "https://github.com/Schweitzerle/schweizerle-studio",
+   "stars": 1,
+   "updated": "2026-12-27",
+   "author": "Schweitzerle",
+   "description": "Studio für Beeper 4.64.0 mit Profilfarben, animierten Materialien und anpassbaren Menüs",
+   "changelogUrl": "https://raw.githubusercontent.com/Schweitzerle/schweizerle-studio/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Schweitzerle/schweizerle-studio",
+   "patches": [
+    {
+     "name": "Avatar backdrop",
+     "description": "Choose a local illustrated landscape or the blurred chat picture. Adjust grain, light and motion in settings.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.64.0"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Changes the name shown in the launcher, so a patched clone can be told apart from the original.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name of the app in the launcher. Empty: the original name plus \" Liquid\".",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.beeper.android@4.64.0",
+      "com.bereal.ft@3.98.0"
+     ]
+    },
+    {
+     "name": "Chat details",
+     "description": "Reactions as beads of glass that spark when they arrive, liquid drops while somebody types, a thread of light from a reply to its message, voice messages with a swell, links on glass and soft light behind a message you hold.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.64.0"
+     ]
+    },
+    {
+     "name": "Chat list glass",
+     "description": "Inbox materials, interactive particles, preference tiles and dropdown menus.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.64.0"
+     ]
+    },
+    {
+     "name": "Chat moments",
+     "description": "A date capsule that carries the light of the hour while you scroll, a horizon above new messages, and a glass sign that grows while you pull a message to reply.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.64.0"
+     ]
+    },
+    {
+     "name": "Glass bubbles",
+     "description": "Bubbles of glass that bend the chat background at their rim, with a choice of tint and opacity. Explicit bubble colors in Beeper take precedence.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.64.0"
+     ]
+    },
+    {
+     "name": "Messenger badge",
+     "description": "Turns the messenger logo at the corner of each avatar into frosted glass, or hides it. The style is set in the patch settings.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.64.0"
+     ]
+    },
+    {
+     "name": "Patch settings",
+     "description": "Adds a \"Schweizerle patches\" entry to the settings of the app.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.64.0"
+     ]
+    },
+    {
+     "name": "Rename permission group",
+     "description": "Renames the permission group of the app so a clone can be installed next to the original. Enable it together with \"Clone app\".",
+     "versions": [
+      "com.beeper.android@4.64.0",
+      "com.bereal.ft@3.98.0"
+     ]
+    },
+    {
+     "name": "Scale corner radius",
+     "description": "Makes the corners of bubbles, cards, fields and buttons rounder or sharper. The amount is set in the patch settings.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.64.0"
+     ]
+    },
+    {
+     "name": "Translucent surfaces",
+     "description": "Makes bubbles, fields and cards see-through so the chat background shines through, like glass without the blur. The opacity is set in the patch settings.",
+     "default": true,
+     "versions": [
+      "com.beeper.android@4.64.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

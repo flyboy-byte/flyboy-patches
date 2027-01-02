@@ -1,0 +1,34 @@
+{
+ "package": "com.ntacticsoftware.rigapublictransport",
+ "name": "Timey",
+ "bundles": [
+  {
+   "repo": "CtrlasAltas/Timey-Bus-Train-Timetables",
+   "url": "https://github.com/CtrlasAltas/Timey-Bus-Train-Timetables",
+   "stars": 1,
+   "updated": "2026-12-28",
+   "author": "CtrlasAltas",
+   "description": "Timey – Remove ads + OpenFreeMap",
+   "changelogUrl": "https://raw.githubusercontent.com/CtrlasAltas/Timey-Bus-Train-Timetables/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CtrlasAltas/Timey-Bus-Train-Timetables",
+   "patches": [
+    {
+     "name": "OpenFreeMap",
+     "description": "Replaces Timey's Google map view with bundled MapLibre and OpenFreeMap, with custom transit and stop icons, routes, camera and location. Android WebView/WebGL required.",
+     "default": true,
+     "versions": [
+      "com.ntacticsoftware.rigapublictransport@4.4.3"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Blocks banner, house/referral promotions, native, interstitial and app-open advertising in Timey. Leaves rewarded ads and purchase checks unchanged.",
+     "default": true,
+     "versions": [
+      "com.ntacticsoftware.rigapublictransport@4.4.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

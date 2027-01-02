@@ -1,0 +1,99 @@
+{
+ "package": "com.tsumii.trainschedule",
+ "name": "火車時刻表",
+ "bundles": [
+  {
+   "repo": "GahahaWang/TWRailway-patch",
+   "url": "https://github.com/GahahaWang/TWRailway-patch",
+   "stars": 3,
+   "updated": "2026-11-11",
+   "author": "GahahaWang",
+   "description": "火車時刻表的morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/GahahaWang/TWRailway-patch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=GahahaWang/TWRailway-patch",
+   "patches": [
+    {
+     "name": "Expand search history",
+     "description": "Shows up to 20 recent searches instead of 3. The number can be changed in the patch settings.",
+     "default": true,
+     "versions": [
+      "com.tsumii.trainschedule@5.3.4",
+      "com.tsumii.trainschedule@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix recent apps title",
+     "description": "Shows the app name instead of \"app.titleTra\" as the app's title in the recent apps screen.",
+     "default": true,
+     "versions": [
+      "com.tsumii.trainschedule@5.3.4",
+      "com.tsumii.trainschedule@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix search history count",
+     "description": "Shows the expanded limit (such as \"(5/20)\") in the count next to 搜尋歷史, and removes the \"升級\" text. It can be turned off in the patch settings.",
+     "default": true,
+     "versions": [
+      "com.tsumii.trainschedule@5.3.4",
+      "com.tsumii.trainschedule@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Stops the app from loading banner, interstitial, native and app open ads, and removes the empty space reserved for the banner.",
+     "default": true,
+     "versions": [
+      "com.tsumii.trainschedule@5.3.4",
+      "com.tsumii.trainschedule@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide promotions",
+     "description": "Stops the subscription promotion popups (discount, holiday sale and widget intro) that only free users see, and hides the \"升級即時看板\" link of the free home screen widgets. Paid features are not unlocked.",
+     "default": true,
+     "versions": [
+      "com.tsumii.trainschedule@5.3.4",
+      "com.tsumii.trainschedule@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide review prompt",
+     "description": "Stops the \"喜歡這個App嗎？\" dialog asking to rate the app from showing.",
+     "default": true,
+     "versions": [
+      "com.tsumii.trainschedule@5.3.4",
+      "com.tsumii.trainschedule@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide upgrade button",
+     "description": "Hides the subscribe button (such as \"付費移除廣告，免開app 直接查\") of the search pages. It can be shown again in the patch settings.",
+     "default": true,
+     "versions": [
+      "com.tsumii.trainschedule@5.3.4",
+      "com.tsumii.trainschedule@any (experimental)"
+     ]
+    },
+    {
+     "name": "Patch settings",
+     "description": "Adds a \"修補設定\" page to turn the other patches on or off and adjust them while the app runs. It replaces the \"廣告設定\" item in the drawer's 設定 section, and is also a shortcut on the app icon.",
+     "default": true,
+     "versions": [
+      "com.tsumii.trainschedule@5.3.4",
+      "com.tsumii.trainschedule@any (experimental)"
+     ]
+    },
+    {
+     "name": "premium",
+     "description": "enable premium widget",
+     "default": true,
+     "versions": [
+      "com.tsumii.trainschedule@5.3.4",
+      "com.tsumii.trainschedule@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

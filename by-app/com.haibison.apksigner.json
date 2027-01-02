@@ -1,0 +1,42 @@
+{
+ "package": "com.haibison.apksigner",
+ "name": "apk-signer",
+ "bundles": [
+  {
+   "repo": "shuhaibnc/morphe-patches",
+   "url": "https://github.com/shuhaibnc/morphe-patches",
+   "stars": 25,
+   "updated": "2026-12-05",
+   "author": "shuhaibnc",
+   "description": "🐈‍⬛ Patches for niche apps",
+   "changelogUrl": "https://raw.githubusercontent.com/shuhaibnc/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=shuhaibnc/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Forground Services Warning",
+     "description": "Turns off annoying forground service warning at startup",
+     "default": true,
+     "versions": [
+      "com.haibison.apksigner@any (experimental)",
+      "com.haibison.apksigner@7.3.13",
+      "com.haibison.apksigner@7.3.14",
+      "com.haibison.apksigner@7.4.0",
+      "com.haibison.apksigner@7.4.2"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks Pro and remove ads from APK Signer.",
+     "default": true,
+     "versions": [
+      "com.haibison.apksigner@any (experimental)",
+      "com.haibison.apksigner@7.3.13",
+      "com.haibison.apksigner@7.3.14",
+      "com.haibison.apksigner@7.4.0",
+      "com.haibison.apksigner@7.4.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

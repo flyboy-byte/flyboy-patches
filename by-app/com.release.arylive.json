@@ -1,0 +1,107 @@
+{
+ "package": "com.release.arylive",
+ "name": "ARY PLUS",
+ "bundles": [
+  {
+   "repo": "hammadhassan94/ary-live",
+   "url": "https://github.com/hammadhassan94/ary-live",
+   "stars": 4,
+   "updated": "2026-10-21",
+   "author": "hammadhassan94",
+   "description": "ARY Live — community patches for ARY PLUS, for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/hammadhassan94/ary-live/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hammadhassan94/ary-live",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Skips PairIP / Play license dialog so resigned sideload builds can open.",
+     "default": true,
+     "versions": [
+      "com.release.arylive@3.8.1",
+      "com.release.arylive@3.8.0",
+      "com.release.arylive@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom branding",
+     "description": "Adds options to change the app icon and app name. Select Original for the real ARY PLUS logo, or Custom for the Morphe-style blue plus.",
+     "default": true,
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Launcher name shown under the icon. Default is the original ARY PLUS name.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "ARY PLUS",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "Select Original to keep the real ARY PLUS lime-plus logo.\nSelect Custom to use the Morphe-style blue plus (same look as other Morphe-patched apps).\n\nThis is applied while patching. To switch later, patch again.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "custom",
+       "values": {
+        "Original": "original",
+        "Custom": "custom"
+       }
+      }
+     ],
+     "versions": [
+      "com.release.arylive@3.8.1",
+      "com.release.arylive@3.8.0",
+      "com.release.arylive@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Disables interstitials, banners, native ads, Revive ads, home feed ad injectors, and IMA video ads. Shows Video ads skipped when drama/player ads are blocked.",
+     "default": true,
+     "versions": [
+      "com.release.arylive@3.8.1",
+      "com.release.arylive@3.8.0",
+      "com.release.arylive@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "kamander700/aryplus-morphe-patches",
+   "url": "https://gitlab.com/kamander700/aryplus-morphe-patches",
+   "stars": 0,
+   "updated": "2026-11-07",
+   "author": "kamander700",
+   "description": "ARY+ Morphe patches — ad removal (video + app ads)",
+   "changelogUrl": "https://gitlab.com/kamander700/aryplus-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=kamander700/aryplus-morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass license check",
+     "description": "Bypasses the Pairip (Play Integrity) client-side license check.",
+     "default": true,
+     "versions": [
+      "com.release.arylive@3.8.1"
+     ]
+    },
+    {
+     "name": "Hide app ads",
+     "description": "Removes banner, native, interstitial and sticky ads driven by the server ad-experience config.",
+     "default": true,
+     "versions": [
+      "com.release.arylive@3.8.1"
+     ]
+    },
+    {
+     "name": "Hide video ads",
+     "description": "Removes IMA pre-roll, mid-roll and post-roll ads from all players.",
+     "default": true,
+     "versions": [
+      "com.release.arylive@3.8.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

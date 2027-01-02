@@ -1,0 +1,38 @@
+{
+ "package": "com.YoStarEN.StellaSora",
+ "name": "Stella Sora",
+ "bundles": [
+  {
+   "repo": "manot40/morphe-patches",
+   "url": "https://github.com/manot40/morphe-patches",
+   "stars": 3,
+   "updated": "2026-11-15",
+   "author": "manot40",
+   "description": "Morphe Patches for things I personally use",
+   "changelogUrl": "https://raw.githubusercontent.com/manot40/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=manot40/morphe-patches",
+   "patches": [
+    {
+     "name": "Custom server",
+     "description": "Replaces Stella Sora API endpoints with a custom server domain and bypasses X509TrustManager certificate checks.",
+     "default": true,
+     "options": [
+      {
+       "key": "serverDomain",
+       "title": "Server domain",
+       "description": "Custom domain to replace nova.stellasora.global and en-sdk-api.yostarplat.com.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "stellasora.local",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.YoStarEN.StellaSora@any (experimental)",
+      "com.YoStarEN.StellaSora@2.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

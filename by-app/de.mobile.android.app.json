@@ -1,0 +1,132 @@
+{
+ "package": "de.mobile.android.app",
+ "name": "mobile.de",
+ "bundles": [
+  {
+   "repo": "henr1klmb/henr1k-patches",
+   "url": "https://github.com/henr1klmb/henr1k-patches",
+   "stars": 7,
+   "updated": "2026-11-17",
+   "author": "henr1klmb",
+   "description": "Custom patches for multiple Apps",
+   "changelogUrl": "https://raw.githubusercontent.com/henr1klmb/henr1k-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=henr1klmb/henr1k-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Disables Trackers and Analytics.",
+     "default": true,
+     "versions": [
+      "de.mobile.android.app@10.28.2"
+     ]
+    },
+    {
+     "name": "Hide AI",
+     "description": "Hides AI Assistant and summaries etc.",
+     "default": true,
+     "versions": [
+      "de.mobile.android.app@10.28.2"
+     ]
+    },
+    {
+     "name": "Hide CHECK24 insurance",
+     "description": "Hides the CHECK24 vehicle insurance section in additional services.",
+     "default": true,
+     "versions": [
+      "de.mobile.android.app@10.28.2"
+     ]
+    },
+    {
+     "name": "Hide sponsored ads",
+     "description": "Hides sponsored listings, ads, and in-feed ad banners.",
+     "default": true,
+     "versions": [
+      "de.mobile.android.app@10.28.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "itnaegele/mobile-de-morphe-patches",
+   "url": "https://github.com/itnaegele/mobile-de-morphe-patches",
+   "stars": 1,
+   "updated": "2026-11-25",
+   "author": "itnaegele",
+   "description": "Morphe patches for mobile.de: archive expired listings (local & Google Drive) + 6 toggleable de-clutter patches",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=itnaegele/mobile-de-morphe-patches",
+   "patches": [
+    {
+     "name": "Abgelaufene Inserate archivieren (Google Drive)",
+     "description": "Archiviert angesehene und geparkte mobile.de-Inserate inklusive Fotos lokal und in Google Drive, sodass abgelaufene Inserate weiterhin geöffnet und angezeigt werden können.",
+     "default": true,
+     "versions": [
+      "de.mobile.android.app@10.30",
+      "de.mobile.android.app@10.29",
+      "de.mobile.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Express-Verkauf / Ankauf-Banner ausblenden",
+     "description": "Entfernt die \"Auto verkaufen\"-/Express-Verkauf-Teaser aus dem Parkplatz (standalone, ohne Archiv-Erweiterung).",
+     "default": true,
+     "versions": [
+      "de.mobile.android.app@10.30",
+      "de.mobile.android.app@10.29",
+      "de.mobile.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Finanzierungswidgets ausblenden",
+     "description": "Blendet Finanzierungs-Monatsraten, Finanzierungsrechner und das Finanzierungs-Popup nach Kontaktaufnahme aus.",
+     "default": true,
+     "versions": [
+      "de.mobile.android.app@10.30",
+      "de.mobile.android.app@10.29",
+      "de.mobile.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Gesponserte & Top-Inserate ausblenden",
+     "description": "Entfernt bezahlte Top-of-Page- und Top-in-Kategorie-Inserate aus der Suchergebnisliste.",
+     "default": true,
+     "versions": [
+      "de.mobile.android.app@10.30",
+      "de.mobile.android.app@10.29",
+      "de.mobile.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Umfragen & Bewertungs-Popups deaktivieren",
+     "description": "Unterdrückt App-Bewertungsdialoge, Survicate-Umfragen und CSAT/NPS-Abfragen.",
+     "default": true,
+     "versions": [
+      "de.mobile.android.app@10.30",
+      "de.mobile.android.app@10.29",
+      "de.mobile.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Versicherungs-, Carfax- & Partner-Widgets ausblenden",
+     "description": "Entfernt Versicherungs-/Check24-, Carfax-, Leasing-Partner-, IONITY- und E-Auto-Förderungs-Karten aus den Inseratdetails.",
+     "default": true,
+     "versions": [
+      "de.mobile.android.app@10.30",
+      "de.mobile.android.app@10.29",
+      "de.mobile.android.app@any (experimental)"
+     ]
+    },
+    {
+     "name": "Werbung entfernen",
+     "description": "Entfernt Werbebanner in Suchliste, Inseratdetails, Startseite und Filterseite.",
+     "default": true,
+     "versions": [
+      "de.mobile.android.app@10.30",
+      "de.mobile.android.app@10.29",
+      "de.mobile.android.app@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

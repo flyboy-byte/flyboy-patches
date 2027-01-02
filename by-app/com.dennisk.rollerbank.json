@@ -1,0 +1,66 @@
+{
+ "package": "com.dennisk.rollerbank",
+ "name": "Rollerbank",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Includes ad removal. Disables optional Analytics, Crashlytics identifiers and reports, queued Google SDK diagnostics and Firebase Sessions. Retains functional push, authentication and report submission.",
+     "default": true,
+     "versions": [
+      "com.dennisk.rollerbank@4.5.3.1"
+     ]
+    },
+    {
+     "name": "Enable En Route alerts",
+     "description": "Enables local En Route access and nearby static-camera warnings using the app's real data and distance settings. Requests notification permission and preserves later notification choices, location permissions, authentication and purchases.",
+     "default": true,
+     "versions": [
+      "com.dennisk.rollerbank@4.5.3.1"
+     ]
+    },
+    {
+     "name": "Fix Google services",
+     "description": "Preserves the original public app certificate in Google SDK requests and uses the authorized community Maps key. Keeps the original Firebase and Places configuration.",
+     "default": true,
+     "versions": [
+      "com.dennisk.rollerbank@4.5.3.1"
+     ]
+    },
+    {
+     "name": "Hide Premium banner",
+     "description": "Skips the Premium introduction, removes settings Upgrades and removes the Premium/Remove ads toolbar overflow from every main page. Preserves normal onboarding completion and purchase status.",
+     "default": true,
+     "versions": [
+      "com.dennisk.rollerbank@4.5.3.1"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes banner and native advertising and their list placements. Stops the app's Google Mobile Ads initialization and requests. Preserves reports, maps, location and purchases.",
+     "default": true,
+     "versions": [
+      "com.dennisk.rollerbank@4.5.3.1"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Removes mandatory advertising consent from Home setup and allows completion without granting advertising consent. Includes ad and tracking controls; retains optional location and notification setup.",
+     "default": true,
+     "versions": [
+      "com.dennisk.rollerbank@4.5.3.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

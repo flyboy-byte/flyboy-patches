@@ -1,0 +1,54 @@
+{
+ "package": "com.virtupn.kai",
+ "name": "Kai VPN",
+ "bundles": [
+  {
+   "repo": "ghostknow/morphe-patches",
+   "url": "https://github.com/ghostknow/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-21",
+   "author": "ghostknow",
+   "description": "Unofficial Morphe patches for 穿梭, LIHKG and myTV SUPER (mobile & Android TV)",
+   "changelogUrl": "https://raw.githubusercontent.com/ghostknow/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ghostknow/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide lucky wheel and rating prompts",
+     "description": "Hides the lucky-wheel card (banner slot, rating prompt, wheel + GO button) on the connection-status screen and disables the \"rate us\" dialog that pops up every third run.",
+     "default": true,
+     "versions": [
+      "com.virtupn.kai@any (experimental)",
+      "com.virtupn.kai@26.10.3"
+     ]
+    },
+    {
+     "name": "Remove data collection",
+     "description": "Skips the Firebase/FCM initialization (Analytics, Crashlytics, Installations, Sessions, In-App Messaging, Remote Config), disables all AdMob ad requests, and skips the Google UMP consent form.",
+     "default": true,
+     "versions": [
+      "com.virtupn.kai@any (experimental)",
+      "com.virtupn.kai@26.10.3"
+     ]
+    },
+    {
+     "name": "Skip Google Play license check",
+     "description": "Skips the PairIP license check (installer source + Play licensing service) so the patched app starts without the \"not from Google Play\" paywall or immediate exit.",
+     "default": true,
+     "versions": [
+      "com.virtupn.kai@any (experimental)",
+      "com.virtupn.kai@26.10.3"
+     ]
+    },
+    {
+     "name": "Unlimited VPN time",
+     "description": "Removes the per-session time limit: the VPN no longer disconnects with \"Your time is up\" after the earned minutes run out, making the lucky-wheel and rewarded-ad time system unnecessary.",
+     "default": true,
+     "versions": [
+      "com.virtupn.kai@any (experimental)",
+      "com.virtupn.kai@26.10.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

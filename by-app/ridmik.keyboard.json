@@ -1,0 +1,45 @@
+{
+ "package": "ridmik.keyboard",
+ "name": "Ridmik Keyboard",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 1018,
+   "updated": "2027-01-01",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable cut and paste on long press",
+     "description": "Stops the X, C and V keys from cutting, copying and pasting text when held.",
+     "default": true,
+     "versions": [
+      "ridmik.keyboard@20.0.0",
+      "ridmik.keyboard@21.1.0"
+     ]
+    },
+    {
+     "name": "Disable space bar cursor control",
+     "description": "Stops the space bar from vibrating and moving the cursor when held. Starts after you turn it on in the Patches menu.",
+     "default": true,
+     "versions": [
+      "ridmik.keyboard@20.0.0",
+      "ridmik.keyboard@21.1.0"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner, full-screen and app-open ads from the keyboard and the app, and sponsored results in GIF search.",
+     "default": true,
+     "versions": [
+      "ridmik.keyboard@20.0.0",
+      "ridmik.keyboard@21.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

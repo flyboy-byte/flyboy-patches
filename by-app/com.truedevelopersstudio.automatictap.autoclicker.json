@@ -1,0 +1,34 @@
+{
+ "package": "com.truedevelopersstudio.automatictap.autoclicker",
+ "name": "Auto Clicker",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads and tracking",
+     "description": "Blocks ads, analytics, crash reporting, and advertising ID access. Requires Accessibility (on Android 17, enable Allow restricted settings in app info first if needed).",
+     "default": true,
+     "versions": [
+      "com.truedevelopersstudio.automatictap.autoclicker@2.3.0"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks local Pro features and removes ads. Requires Accessibility (on Android 17, enable Allow restricted settings in app info first if needed).",
+     "default": true,
+     "versions": [
+      "com.truedevelopersstudio.automatictap.autoclicker@2.3.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

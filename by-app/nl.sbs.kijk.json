@@ -1,0 +1,42 @@
+{
+ "package": "nl.sbs.kijk",
+ "name": "KIJK Android",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Disables optional analytics, marketing identifiers and queued telemetry uploads while preserving content and account services.",
+     "default": true,
+     "versions": [
+      "nl.sbs.kijk@9.8.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the native player VMAP advertising configuration while preserving content, DRM and player lifecycle.",
+     "default": true,
+     "versions": [
+      "nl.sbs.kijk@9.8.0"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Rejects optional OneTrust purposes through its genuine ready-state save path, skips automatic cookie and notification prompts, and defaults notifications off while retaining manual privacy and notification choices.",
+     "default": true,
+     "versions": [
+      "nl.sbs.kijk@9.8.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "package": "com.torukmakto.beautyframe",
+ "name": "Beauty Frame",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Lets the patched app start without the PairIP licence check sending you to the Play Store. Turn this on together with the other Beauty Frame patches.",
+     "default": true,
+     "versions": [
+      "com.torukmakto.beautyframe@1.5.0"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops the app sending usage reports: the Firebase and Google background upload services are turned off in the app's settings file. Editing, exporting and all other features still work.",
+     "default": true,
+     "versions": [
+      "com.torukmakto.beautyframe@1.5.0"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Premium: every frame is marked Free export and exports without an ad or the paywall, and the premium button and paywall prompts go away. No account or purchase is created; everything the features need is already in the app.",
+     "default": true,
+     "versions": [
+      "com.torukmakto.beautyframe@1.5.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

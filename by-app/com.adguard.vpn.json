@@ -1,0 +1,48 @@
+{
+ "package": "com.adguard.vpn",
+ "name": "AdGuard VPN",
+ "bundles": [
+  {
+   "repo": "akkay-dev/morphe-patches",
+   "url": "https://github.com/akkay-dev/morphe-patches",
+   "stars": 6,
+   "updated": "2026-12-30",
+   "author": "akkay-dev",
+   "description": "Custom Android patches compatible with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/akkay-dev/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=akkay-dev/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Telemetry",
+     "description": "Short-circuits the AdGuard VPN EventsManager so analytics events, page views, session start, and crash-report-tagged events never leave the device.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.adguard.vpn@2.18.3",
+      "com.adguard.vpn@any (experimental)"
+     ]
+    },
+    {
+     "name": "Prevent Premium Revert",
+     "description": "Coerces every AccountStateManager state transition to the Unlimited (PaidCached) state, so backend token refreshes cannot flip the cached state back to Unpaid.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.adguard.vpn@2.18.3",
+      "com.adguard.vpn@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Forces the AdGuard VPN AccountStateManager to report the Unlimited (PaidCached) state so premium UI and feature gates stop asking for a subscription.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.adguard.vpn@2.18.3",
+      "com.adguard.vpn@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

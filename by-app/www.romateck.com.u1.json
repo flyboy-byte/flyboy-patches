@@ -1,0 +1,71 @@
+{
+ "package": "www.romateck.com.u1",
+ "name": "SofaBaton",
+ "bundles": [
+  {
+   "repo": "0xc1c4da/private-sofabaton-app",
+   "url": "https://github.com/0xc1c4da/private-sofabaton-app",
+   "stars": 6,
+   "updated": "2026-12-21",
+   "author": "0xc1c4da",
+   "description": "Neuters the Softabaton app eliminating unsolicited telemetry, account registration & background cloud communication.",
+   "changelogUrl": "https://raw.githubusercontent.com/0xc1c4da/private-sofabaton-app/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=0xc1c4da/private-sofabaton-app",
+   "patches": [
+    {
+     "name": "Account-free setup",
+     "description": "Seed a local session so sign-in is optional, continue hub setup offline when token refresh fails, and mark the skipped cloud association as expected. A real login still works.",
+     "category": "Account",
+     "versions": [
+      "www.romateck.com.u1@4.1.6"
+     ]
+    },
+    {
+     "name": "Encrypted local backup & restore",
+     "description": "Replace cloud backup in X2 Settings with encrypted files, merge preview and confirmed restore. Omission leaves stock cloud backup.",
+     "default": true,
+     "category": "Local data",
+     "versions": [
+      "www.romateck.com.u1@4.1.6"
+     ]
+    },
+    {
+     "name": "IR & Bluetooth catalogues",
+     "description": "Control online IR and Bluetooth lookups independently and keep manual IR learning available offline.",
+     "default": true,
+     "category": "Online services",
+     "versions": [
+      "www.romateck.com.u1@4.1.6"
+     ]
+    },
+    {
+     "name": "Lighting integrations",
+     "description": "Make Hue online discovery, Govee setup and LIFX setup opt-in without disabling local discovery.",
+     "default": true,
+     "category": "Online services",
+     "versions": [
+      "www.romateck.com.u1@4.1.6"
+     ]
+    },
+    {
+     "name": "Manual updates",
+     "description": "Choose Manual or Off separately for app and firmware checks. App checks show release notes only.",
+     "default": true,
+     "category": "Updates",
+     "versions": [
+      "www.romateck.com.u1@4.1.6"
+     ]
+    },
+    {
+     "name": "Privacy baseline",
+     "description": "Required for all features. Disables reporting, push, chat, surveys, HTTP body logs and automatic update checks. Keeps stock sign-in.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "www.romateck.com.u1@4.1.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

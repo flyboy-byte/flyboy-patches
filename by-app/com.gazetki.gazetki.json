@@ -1,0 +1,34 @@
+{
+ "package": "com.gazetki.gazetki",
+ "name": "Blix",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 30,
+   "updated": "2026-12-29",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps, just like adblocker - but for Android ⚠️ ONLY patches - no proprietary code, extracted or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Block telemetry",
+     "description": "Blocks proxi.cloud location tracking, Kochava, CleverTap, TikTok, Facebook, Firebase Analytics, Crashlytics, Performance and Sessions, the tracking pixels in leaflets and the ad blocker check, and removes the advertising ID permissions. Marketing messages sent through CleverTap stop as well.",
+     "default": true,
+     "versions": [
+      "com.gazetki.gazetki@5.63.1"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the ad pages inserted into leaflets, the banners on the home screen, the sponsored search suggestions and products, and the Google and Blix banner ads.",
+     "default": true,
+     "versions": [
+      "com.gazetki.gazetki@5.63.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

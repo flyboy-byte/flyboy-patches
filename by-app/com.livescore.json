@@ -1,0 +1,198 @@
+{
+ "package": "com.livescore",
+ "name": "Livescore",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1178,
+   "updated": "2026-12-28",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Disables LiveScore banner, native, and interstitial ad requests.",
+     "default": true,
+     "versions": [
+      "com.livescore@10.3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 180,
+   "updated": "2026-12-29",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Default team and competition tabs",
+     "description": "Opens team and competition pages on the tab you choose.",
+     "options": [
+      {
+       "key": "teamTab",
+       "title": "Team tab",
+       "description": "The tab team pages open on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Matches",
+       "values": {
+        "App default": "Stock",
+        "Matches": "Matches",
+        "Table": "Table",
+        "News": "AggregatedNews",
+        "Squad": "Squad",
+        "Player stats": "PlayerStats",
+        "Team stats": "TeamStats"
+       }
+      },
+      {
+       "key": "competitionTab",
+       "title": "Competition tab",
+       "description": "The tab competition pages open on.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Table",
+       "values": {
+        "App default": "Stock",
+        "Overview": "Overview",
+        "Table": "Table",
+        "Matches": "Matches",
+        "News": "AggregatedNews",
+        "Player stats": "PlayerStats",
+        "Team stats": "TeamStats",
+        "Brackets": "Brackets"
+       }
+      }
+     ],
+     "versions": [
+      "com.livescore@10.7"
+     ]
+    },
+    {
+     "name": "Disable ads",
+     "description": "Removes all ads.",
+     "default": true,
+     "versions": [
+      "com.livescore@10.7"
+     ]
+    },
+    {
+     "name": "Disable nags",
+     "description": "Stops the rating, sign-in, what's new and education pop-ups.",
+     "default": true,
+     "versions": [
+      "com.livescore@10.7"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables analytics, tracking and crash reporting.",
+     "default": true,
+     "versions": [
+      "com.livescore@10.7"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Disables the optional update prompts.",
+     "default": true,
+     "versions": [
+      "com.livescore@10.7"
+     ]
+    },
+    {
+     "name": "Exact times",
+     "description": "Shows real dates and times instead of times like \"5m ago\".",
+     "versions": [
+      "com.livescore@10.7"
+     ]
+    },
+    {
+     "name": "Hide betting content",
+     "description": "Hides odds, betting content and surveys.",
+     "versions": [
+      "com.livescore@10.7"
+     ]
+    },
+    {
+     "name": "Hide match tabs",
+     "description": "Hides the tabs you choose on football match pages; the row goes too when fewer than two are left. Odds are in Hide betting content.",
+     "options": [
+      {
+       "key": "hideLineups",
+       "title": "Hide Line-ups",
+       "description": "Removes the Line-ups tab from football matches. Cards that open it stay, but tapping them does nothing.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideStats",
+       "title": "Hide Stats",
+       "description": "Removes the Stats tab from football matches. Cards that open it stay, but tapping them does nothing.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTimeline",
+       "title": "Hide Timeline",
+       "description": "Removes the Timeline tab from football matches. Cards that open it stay, but tapping them does nothing.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTable",
+       "title": "Hide Table",
+       "description": "Removes the Table tab from football matches. Cards that open it stay, but tapping them does nothing.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideDraw",
+       "title": "Hide Draw",
+       "description": "Removes the Draw tab from football matches. Cards that open it stay, but tapping them does nothing.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideHighlights",
+       "title": "Hide Highlights",
+       "description": "Removes the Highlights tab from football matches. Cards that open it stay, but tapping them does nothing.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.livescore@10.7"
+     ]
+    },
+    {
+     "name": "Open on Favourites",
+     "description": "Opens the app on Favourites instead of Scores.",
+     "versions": [
+      "com.livescore@10.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

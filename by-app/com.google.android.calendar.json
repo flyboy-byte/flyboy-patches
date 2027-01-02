@@ -1,0 +1,33 @@
+{
+ "package": "com.google.android.calendar",
+ "name": "Google Calendar",
+ "bundles": [
+  {
+   "repo": "dawidd612/dudeks-morphe-patches",
+   "url": "https://github.com/dawidd612/dudeks-morphe-patches",
+   "stars": 6,
+   "updated": "2026-11-06",
+   "author": "dawidd612",
+   "description": "App patches by Dudek, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/dawidd612/dudeks-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dawidd612/dudeks-morphe-patches",
+   "patches": [
+    {
+     "name": "Google Calendar authentication via MicroG-RE",
+     "description": "Routes Calendar token requests and invalidation through MicroG-RE 7.1.1+. Requires Google Play services and the same account in Android and MicroG-RE.",
+     "versions": [
+      "com.google.android.calendar@2026.37.0-984865732-release"
+     ]
+    },
+    {
+     "name": "Stabilize schedule widget",
+     "description": "Rebuilds schedule widget row contents on Android 16+ to work around missing tiles, deformed tile backgrounds and recycled layout corruption. Intended for Realme UI 7. Does not reset the widget.",
+     "default": true,
+     "versions": [
+      "com.google.android.calendar@2026.37.0-984865732-release"
+     ]
+    }
+   ]
+  }
+ ]
+}

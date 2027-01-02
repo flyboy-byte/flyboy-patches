@@ -1,0 +1,26 @@
+{
+ "package": "com.dynamixsoftware.printershare",
+ "name": "PrinterShare",
+ "bundles": [
+  {
+   "repo": "bruddaa/bruddas-morphe-patches",
+   "url": "https://github.com/bruddaa/bruddas-morphe-patches",
+   "stars": 3,
+   "updated": "2026-09-02",
+   "author": "bruddaa",
+   "description": "Patches for Morphe Manager",
+   "changelogUrl": "https://raw.githubusercontent.com/bruddaa/bruddas-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bruddaa/bruddas-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Bypasses license validation and forces all premium flags to true.",
+     "default": true,
+     "versions": [
+      "com.dynamixsoftware.printershare@12.25.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

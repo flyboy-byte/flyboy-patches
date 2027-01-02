@@ -1,0 +1,50 @@
+{
+ "package": "nl.vi",
+ "name": "Voetbal International",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Disables audited analytics, profiling, advertising identifiers and known stored telemetry uploads. Preserves account authentication, push infrastructure and native media playback.",
+     "default": true,
+     "versions": [
+      "nl.vi@5.13.52"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Hides native ad placements and publisher marketing cards, and blocks display/video ad activation while preserving articles, content playback and navigation.",
+     "default": true,
+     "versions": [
+      "nl.vi@5.13.52"
+     ]
+    },
+    {
+     "name": "Read full articles",
+     "description": "Requests complete article bodies through the shipped app API and removes locked Pro overlays. Preserves actual account and subscription state; media availability remains controlled by the publisher.",
+     "default": true,
+     "versions": [
+      "nl.vi@5.13.52"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Stops startup and manually reopened advertising-consent forms before display, without inventing a consent choice. Preserves the app's age check for betting features.",
+     "default": true,
+     "versions": [
+      "nl.vi@5.13.52"
+     ]
+    }
+   ]
+  }
+ ]
+}

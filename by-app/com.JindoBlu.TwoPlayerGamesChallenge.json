@@ -1,0 +1,118 @@
+{
+ "package": "com.JindoBlu.TwoPlayerGamesChallenge",
+ "name": "2 Player Games",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes the banner and interstitial ads, the same as the paid Remove Ads purchase. Rewarded ads you choose to watch for a reward still work.",
+     "default": true,
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@7.21.3"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Turns off the data collection services and tracking permissions in the app's manifest. Reporting built into the game engine itself cannot be removed this way.",
+     "default": true,
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@7.21.3"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "AAK1767/ultron-patches",
+   "url": "https://github.com/AAK1767/ultron-patches",
+   "stars": 5,
+   "updated": "2026-12-31",
+   "author": "AAK1767",
+   "description": "A collection of Morphe patches focused on ad removal, privacy, quality-of-life improvements and extended functionality across Android apps.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=AAK1767/ultron-patches",
+   "patches": [
+    {
+     "name": "Block online ads",
+     "description": "Stops normal interstitial and banner ad display. Rewarded ads are separate. For network-level blocking also enable Force offline.",
+     "default": true,
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable review prompts",
+     "description": "Suppresses the game's rating popups and Google Play's in-app review prompt.",
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Disables Firebase Analytics, automatic Crashlytics reporting, Unity analytics and the game's Logstash event uploads without forcing offline mode.",
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@any (experimental)"
+     ]
+    },
+    {
+     "name": "Force offline",
+     "description": "Removes Android's INTERNET permission, preventing the app from opening Internet sockets. Wi-Fi and network-state permissions remain. Online multiplayer, purchases and online services will not work.",
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep screen awake",
+     "description": "Prevents the screen from timing out while the game activity is visible.",
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove offline house ads",
+     "description": "Skips the game's own cross-promotion on startup and between non-rewarded games/levels.",
+     "default": true,
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@any (experimental)"
+     ]
+    },
+    {
+     "name": "Report network as online",
+     "description": "Reports reachable Wi-Fi and not-airplane mode to the game's Unity status checks. Does not fake actual server responses. Optional; may make genuinely online features wait or fail.",
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip ad SDK initialization",
+     "description": "Skips the game's ad SDK startup and disables advertising providers that start automatically. SDK-backed ads, including rewarded ads, may be unavailable.",
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip rewarded ads and grant local rewards",
+     "description": "Optionally skip rewarded ads and invoke the game's local success callback so the game awards the normal local reward. No ad server event or billing receipt is fabricated.",
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip to main menu",
+     "description": "Skips Unity's startup splash, the loading bar's final animation and startup cross-promotion while preserving game initialization.",
+     "versions": [
+      "com.JindoBlu.TwoPlayerGamesChallenge@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

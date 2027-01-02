@@ -1,0 +1,51 @@
+{
+ "package": "com.skylum.luminar",
+ "name": "Luminar",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Disable PairIP license check",
+     "description": "Disables PairIP license verification, VM checks, and repeated background checks.",
+     "default": true,
+     "versions": [
+      "com.skylum.luminar@4.6"
+     ]
+    },
+    {
+     "name": "Enable Lifetime",
+     "description": "Turns on Lifetime permanently: every premium feature unlocks as if the one-time Lifetime purchase (Mobile + Web) were bought, and stays on across restarts.",
+     "default": true,
+     "versions": [
+      "com.skylum.luminar@4.6"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops the app reporting usage: AppsFlyer and the TikTok Business SDK never initialize, Skylum's own stats sender (stats-api.skylum.com) is disabled, Firebase Analytics/Crashlytics/Performance collection is turned off, and Sentry is removed. Editing, purchases and sign-in are unaffected. Luminar 4.6 only.",
+     "default": true,
+     "versions": [
+      "com.skylum.luminar@4.6"
+     ]
+    },
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Required for re-signed builds: PairIP asks Google Play to license the app at startup and sends unlicensed installs to a Play Store block page. Disables that check at its entry point so the patched app can open.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.skylum.luminar@4.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

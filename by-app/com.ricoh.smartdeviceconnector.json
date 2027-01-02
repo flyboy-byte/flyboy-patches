@@ -1,0 +1,42 @@
+{
+ "package": "com.ricoh.smartdeviceconnector",
+ "name": "Ricoh Smart Device Connector",
+ "bundles": [
+  {
+   "repo": "ray1997/morphe-patches",
+   "url": "https://github.com/ray1997/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-27",
+   "author": "ray1997",
+   "description": "Ray's Patches - Icon replace",
+   "changelogUrl": "https://raw.githubusercontent.com/ray1997/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ray1997/morphe-patches",
+   "patches": [
+    {
+     "name": "Hide RICOH Smart Integration",
+     "description": "Removes the RICOH Smart Integration tile from the home menu, the MFP top-menu item lists and the sign-up suggestion in Other settings.",
+     "default": true,
+     "versions": [
+      "com.ricoh.smartdeviceconnector@3.17.0"
+     ]
+    },
+    {
+     "name": "Suppress permission warning",
+     "description": "Stops the \"not permitted to use all of this smart device's functions\" dialog from appearing on the MFP screen.",
+     "default": true,
+     "versions": [
+      "com.ricoh.smartdeviceconnector@3.17.0"
+     ]
+    },
+    {
+     "name": "Use file-based Backup / Restore",
+     "description": "Opens the app's own file-based Backup / Restore screen instead of the RICOH Smart Integration cloud Backup Settings and Restore Settings pages.",
+     "default": true,
+     "versions": [
+      "com.ricoh.smartdeviceconnector@3.17.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

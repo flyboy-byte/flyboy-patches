@@ -1,0 +1,33 @@
+{
+ "package": "com.motion.cues.sickness",
+ "name": "Motion Cues",
+ "bundles": [
+  {
+   "repo": "urroxyz/morphe-patches",
+   "url": "https://github.com/urroxyz/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-28",
+   "author": "urroxyz",
+   "description": "Morphe APK patches I coded for myself to make life better.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=urroxyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Show cues over every app",
+     "description": "Keeps the cues visible in apps that hide overlays, such as Files and Settings. Asks for the Accessibility permission when you open Motion Cues, until you grant it.",
+     "versions": [
+      "com.motion.cues.sickness@1.0.11"
+     ]
+    },
+    {
+     "name": "Vehicle auto-start fix",
+     "description": "Makes Auto-Start open the overlay when a ride begins and close it when the ride ends, on phones where it never does. Also keeps detection working after updates and failed sign-ups.",
+     "default": true,
+     "versions": [
+      "com.motion.cues.sickness@1.0.11"
+     ]
+    }
+   ]
+  }
+ ]
+}

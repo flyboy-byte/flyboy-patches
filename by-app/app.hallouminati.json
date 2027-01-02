@@ -1,0 +1,33 @@
+{
+ "package": "app.hallouminati",
+ "name": "Hallouminati",
+ "bundles": [
+  {
+   "repo": "kondratjev/morphe-patches",
+   "url": "https://github.com/kondratjev/morphe-patches",
+   "stars": 51,
+   "updated": "2026-12-27",
+   "author": "kondratjev",
+   "description": "Morphe Manager patches for Android apps — premium unlock, remove ads, disable tracking & PairIP bypass (Lyfta, Lifesum, Yazio, FatSecret, Pillo, Parcels, Ornament)",
+   "changelogUrl": "https://raw.githubusercontent.com/kondratjev/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kondratjev/morphe-patches",
+   "patches": [
+    {
+     "name": "MicroG support",
+     "description": "Fixes Google sign-in on patched builds: routes Google services through MicroG-RE and reports the original certificate to Firebase. Requires MicroG-RE with a Google account.",
+     "versions": [
+      "app.hallouminati@1.0.4"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Hallouminati Adept features on the client side. Server-gated content (full guide chapters) may still be limited.",
+     "default": true,
+     "versions": [
+      "app.hallouminati@1.0.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

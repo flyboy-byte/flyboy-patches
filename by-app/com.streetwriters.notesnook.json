@@ -1,0 +1,63 @@
+{
+ "package": "com.streetwriters.notesnook",
+ "name": "Notesnook",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 1018,
+   "updated": "2027-01-01",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Material You theme",
+     "description": "Applies the system accent colours to the default light and dark themes. Colours refresh when the app restarts, and start from the second launch. Requires Android 12 or later.",
+     "default": true,
+     "versions": [
+      "com.streetwriters.notesnook@3.4.17",
+      "com.streetwriters.notesnook@3.4.18"
+     ]
+    },
+    {
+     "name": "Unlock pro",
+     "description": "Unlocks task lists, callouts, app lock, and the notebook, tag, colour and reminder limits. Requires a signed-in account. The server still enforces storage, attachment size, monographs and SMS 2FA.",
+     "default": true,
+     "versions": [
+      "com.streetwriters.notesnook@3.4.17",
+      "com.streetwriters.notesnook@3.4.18"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "hyzor/hyzor-morphe-patches",
+   "url": "https://github.com/hyzor/hyzor-morphe-patches",
+   "stars": 19,
+   "updated": "2027-01-02",
+   "author": "hyzor",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/hyzor/hyzor-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hyzor/hyzor-morphe-patches",
+   "patches": [
+    {
+     "name": "Material You theme",
+     "description": "Applies the system accent colours to the default light and dark themes. Colours refresh when the app restarts, and start from the second launch. Requires Android 12 or later.",
+     "versions": [
+      "com.streetwriters.notesnook@3.4.19"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks task lists, callouts, app lock, and the notebook, tag, colour and reminder limits. Requires a signed-in account. The server still enforces storage, attachment size, monographs and SMS 2FA.",
+     "default": true,
+     "versions": [
+      "com.streetwriters.notesnook@3.4.19"
+     ]
+    }
+   ]
+  }
+ ]
+}

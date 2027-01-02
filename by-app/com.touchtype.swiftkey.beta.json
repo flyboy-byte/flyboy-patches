@@ -1,0 +1,328 @@
+{
+ "package": "com.touchtype.swiftkey.beta",
+ "name": "Microsoft SwiftKey Beta",
+ "bundles": [
+  {
+   "repo": "ElectroUndead/SwiftKey-GigaAM-Offline-Voice",
+   "url": "https://github.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice",
+   "stars": 5,
+   "updated": "2027-01-01",
+   "author": "ElectroUndead",
+   "description": "SwiftKey Reborn — Morphe patches for Microsoft SwiftKey: offline GigaAM (v4/Dev/Multilingual v2) & TinyASR voice, Theme/Layout Studio, Liquid Glass, Keys Cafe, 76 themes & rootless ZIP backup by Awardrus on 4pda.ru",
+   "changelogUrl": "https://raw.githubusercontent.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ElectroUndead/SwiftKey-GigaAM-Offline-Voice",
+   "patches": [
+    {
+     "name": "Capital I",
+     "description": "Adds an optional i / I button to capitalise the English pronoun I.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Clipboard grid layout",
+     "description": "Allows choosing 1, 2, or 3 columns (or Auto) in the SwiftKey clipboard panel using its built-in staggered grid layout.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Clipboard with Mac",
+     "description": "Sends copied text to a paired Mac running SyncClipboard and puts text copied on the Mac into the phone clipboard while the keyboard is open. HTTPS with certificate pinning over Wi-Fi or Tailscale. Pair once in SwiftKey settings. Skips items marked as sensitive by Android.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Custom layouts (Tanh / Kirhe / space arrows)",
+     "description": "Author: ElectroUndead · source: https://github.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice\n\nAdds 29 custom layouts from the Tanh and 4PDA mod (17 Russian + 12 English: Kirhe RU, Kirhe (RU+EN), Kirhe EN, Kirhe (EN+RU) and variants with cursor arrows < > next to the space bar, Jazzuri, Kureichyk 9 keys, Llerik 8 keys, 4-row, symbols row, PC, as well as arrow versions, including stock Russian and QWERTY) as separate items in the SwiftKey layouts list, without replacing the stock ones.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Debug: export mod screens for ADB",
+     "description": "Debug-only: sets android:exported=\"true\" on NoInstaller so internal Mod Settings, Theme Studio, and Layout Studio screens can be launched via ADB am start during local testing. Keep disabled in release builds.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Disable telemetry and tracking",
+     "description": "Stops first-level telemetry recording and upload, Adjust attribution, Crashlytics, Firebase Sessions, legacy Google Analytics and exception reports. Push notifications and the multi-purpose background service keep working.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Extra keyboard themes",
+     "description": "Adds full SwiftKey theme packs (66 extra themes, including Black Glossy Tight) and refreshes the theme list.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Extra symbols on layouts",
+     "description": "Adds extra long-press symbols to the standard layouts so you do not have to switch to the number/symbol panel. Russian: С — «», П — — –, Б — /, Ю — …, М — apostrophe and stress mark, К — © ®, Г and Ш — arrows, Р — ±, Й — °, О — ≈ ≠, А — • ✓. English (US): C — «», G — — –, V — apostrophe and stress mark, R — © ®, U and I — arrows, H — ±, Q — °, J — ≈ ≠, F — • ✓.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Gesture zones",
+     "description": "Adds customizable hold, swipe-up, and swipe-down gesture zones over the keyboard for quick actions (select all, copy, paste, undo, delete word, hide keyboard).",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "GigaAM Ukrainian",
+     "description": "Adds Ukrainian CTC model selection, download and automatic switching by keyboard layout to GigaAM.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Hide space bar logo",
+     "description": "Removes the Microsoft SwiftKey wordmark on the space bar when fewer than two languages are installed (the usual case). The space bar stays empty; the language name on the space bar with two or more languages is untouched.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Hint watermarks",
+     "description": "Draws each key's long-press symbol as a large translucent watermark behind the letter, clipped to the key, instead of a small corner hint. Works with any theme; SwiftKey's Long-press symbols switch stays the master toggle.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Install alongside the original",
+     "description": "Changes the package name and app name so the patched version installs alongside the Play Store version.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Package name for the patched version. Must differ from the original so both versions can be installed side by side.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.touchtype.swiftkey.beta.modded",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Name shown in the launcher and the keyboard picker.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "SwiftKey Reborn (clone)",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Keep clipboard history forever",
+     "description": "Keeps local clipboard entries for longer than one hour until you delete them yourself. Pinning and manual deletion are preserved, and sorting of entries after weeks is fixed. No artificial limit on the number of entries is added; storage and memory are finite. It does not extend cloud clipboard history or restore already expired entries.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Key press ripple",
+     "description": "Sends a thin rainbow ring outwards from the edge of every pressed key.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Keyboard height limit",
+     "description": "Increases the maximum keyboard height limit by 50% when dragging the top edge to resize (up to 2.1x instead of 1.4x of the default row height). Default keyboard height is unchanged.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Keys Cafe effects",
+     "description": "Adds selectable Keys Cafe style touch and swipe effects (sparks, ripple, bubbles, comet trail, neon glow) with live style switching in Mod settings.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Layout Studio (visual layout editor)",
+     "description": "Author: ElectroUndead · source: https://github.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice\n\nAdds the built-in visual Layout Studio inside Mod settings to edit keys, rows, widths, popups, and hints live without rebuilding the APK, with import/export support.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Legacy Arabic 123 layout",
+     "description": "Restores the legacy Arabic 123 layout: the letter و is third in the bottom row, and there is no separate ؤ key. Current layouts and the default selection are preserved. Select the restored layout in SwiftKey languages.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Liquid Glass keys",
+     "description": "Adds translucent Liquid Glass keycap shader with rim-lighting, pressed key lens, jelly spring response, and glass toolbar/candidate pills.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Offline GigaAM v4 voice input",
+     "description": "Author: ElectroUndead · source: https://github.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice\n\nAdds offline GigaAM v4 voice input (sherpa-onnx) to SwiftKey with a switch between GigaAM and the stock system voice input.",
+     "default": true,
+     "preRelease": true,
+     "options": [
+      {
+       "key": "removeStockWhisperModel",
+       "title": "Remove stock Microsoft AI voice model",
+       "description": "Deletes the bundled 153 MB Whisper model (ggml-small-q4_1.bin) to keep the APK compact. Turn off if you want to keep SwiftKey's built-in offline AI voice input alongside GigaAM.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Pinned clipboard items on top",
+     "description": "Keeps pinned clipboard items above new copies in the SwiftKey clipboard. The order within each group can be changed. Works independently of infinite history.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Rainbow swipe trail",
+     "description": "The Flow swipe trail shimmers in all rainbow colours along its entire length, regardless of the theme.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "SwiftKey Reborn branding",
+     "description": "Replaces the app icon and launcher/keyboard name with SwiftKey Reborn (automatically applies the Beta badge icon for SwiftKey Beta).",
+     "default": true,
+     "preRelease": true,
+     "options": [
+      {
+       "key": "iconVariant",
+       "title": "Icon variant",
+       "description": "Icon style to apply: 'auto' (Beta badge for .beta packages, Release otherwise), 'release', or 'beta'.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "auto",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Launcher and keyboard picker name. Use 'auto' for 'SwiftKey Reborn' / 'SwiftKey Reborn Beta', or enter a custom name.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "auto",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Text editing panel",
+     "description": "Adds a 5x6 text editing overlay (cursor joystick, selection mode, copy/paste, case toggle) opened by swiping down on the spacebar, with a toggle in Mod settings.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Text-to-Speech (TTS)",
+     "description": "Adds offline and system Text-to-Speech synthesis (Sherpa-ONNX, Silero, system TTS, optional MyTTS), floating mini-player, selection Read Aloud action, and clipboard reading tile.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Theme Studio (live style.json editor)",
+     "description": "Author: ElectroUndead · source: https://github.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice\n\nAdds Theme Studio inside Mod settings to edit SwiftKey themes on the fly without rebuilding the APK: font size and weight, key spacing, palette colors, secondary character alignment/visibility, plus style.json/.zip import and export.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Toolbar settings",
+     "description": "Adds a local toolbar editor to SwiftKey settings. Choose and reorder shortcuts; the item reorder button opens it. You can pick fewer or more shortcuts: the stock layout distributes the visible icons, and the More item stays available.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "Two-finger input",
+     "description": "Two-finger input mode: Nintype-style input (a port of its decoder) on SwiftKey letter keys — taps and swipes with either thumb, toggled by a button on the toolbar or in Settings → Mod settings. When off, stock SwiftKey.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "iOS emoji",
+     "description": "Uses Apple Color Emoji in the SwiftKey emoji picker, including skin tone variants.",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    },
+    {
+     "name": "iOS key sounds",
+     "description": "Replaces the Blip sound profile in Settings → Sound & vibration → Sound profile with iOS-style key press sounds (from the mihz mod on 4PDA).",
+     "preRelease": true,
+     "versions": [
+      "com.touchtype.swiftkey.beta@9.13.22.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

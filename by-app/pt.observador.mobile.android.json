@@ -1,0 +1,66 @@
+{
+ "package": "pt.observador.mobile.android",
+ "name": "Observador",
+ "bundles": [
+  {
+   "repo": "70ny0/morphe-patches",
+   "url": "https://github.com/70ny0/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-31",
+   "author": "70ny0",
+   "description": "Mods for various Android apps",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=70ny0/morphe-patches",
+   "patches": [
+    {
+     "name": "Local access",
+     "description": "Makes every article open in full, with no reading overlay.",
+     "default": true,
+     "versions": [
+      "pt.observador.mobile.android@4.12.3"
+     ]
+    },
+    {
+     "name": "Local profile",
+     "description": "Runs the app with a local profile on the device, with an active subscription and saved articles kept locally, so articles open in full, comments are available and account actions work without a login.",
+     "default": true,
+     "versions": [
+      "pt.observador.mobile.android@4.12.3"
+     ]
+    },
+    {
+     "name": "Remove Firebase and analytics",
+     "description": "Neutralises Firebase Analytics, Crashlytics, Sessions, Measurement and DataTransport, so no analytics or crash reports are collected or sent. Messaging stays so push keeps working.",
+     "default": true,
+     "versions": [
+      "pt.observador.mobile.android@4.12.3"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops Google Mobile Ads from starting and removes its components, the advertising ID permissions and the ad configuration from the app.",
+     "default": true,
+     "versions": [
+      "pt.observador.mobile.android@4.12.3"
+     ]
+    },
+    {
+     "name": "Remove consent prompt",
+     "description": "Stops the Google User Messaging Platform consent form from being requested or shown, so the notice never appears and no consent state is collected.",
+     "default": true,
+     "versions": [
+      "pt.observador.mobile.android@4.12.3"
+     ]
+    },
+    {
+     "name": "Remove tracking",
+     "description": "Stops Sentry, Chartbeat audience measurement, Gemius audience measurement and ACRA crash reporting from starting, and drops the app's analytics beacons before they leave the device.",
+     "default": true,
+     "versions": [
+      "pt.observador.mobile.android@4.12.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

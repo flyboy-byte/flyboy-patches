@@ -1,0 +1,27 @@
+{
+ "package": "com.oplus.consumerIRApp",
+ "name": "OnePlus IR Remote",
+ "bundles": [
+  {
+   "repo": "saleh536000/oneplus-ir-patches",
+   "url": "https://github.com/saleh536000/oneplus-ir-patches",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "saleh536000",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/saleh536000/oneplus-ir-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=saleh536000/oneplus-ir-patches",
+   "patches": [
+    {
+     "name": "Enable non-ColorOS ROM support",
+     "description": "Allows OnePlus IR Remote to run on Android 10 to 17 across non-ColorOS/OxygenOS devices with full cloud database access.",
+     "default": true,
+     "versions": [
+      "com.oplus.consumerIRApp@any (experimental)",
+      "com.oplus.consumerIRApp@17.0.35"
+     ]
+    }
+   ]
+  }
+ ]
+}

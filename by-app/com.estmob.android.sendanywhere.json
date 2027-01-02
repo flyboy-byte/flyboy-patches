@@ -1,0 +1,26 @@
+{
+ "package": "com.estmob.android.sendanywhere",
+ "name": "Send Anywhere",
+ "bundles": [
+  {
+   "repo": "xhyxfxxc/tx-public-patches",
+   "url": "https://github.com/xhyxfxxc/tx-public-patches",
+   "stars": 2,
+   "updated": "2026-11-21",
+   "author": "xhyxfxxc",
+   "description": "Patches for use with Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/xhyxfxxc/tx-public-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=xhyxfxxc/tx-public-patches",
+   "patches": [
+    {
+     "name": "Hide ads",
+     "description": "Hides all ads by making the app's own ads-disabled check always pass.",
+     "default": true,
+     "versions": [
+      "com.estmob.android.sendanywhere@23.3.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

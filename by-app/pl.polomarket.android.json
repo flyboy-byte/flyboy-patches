@@ -1,0 +1,97 @@
+{
+ "package": "pl.polomarket.android",
+ "name": "POLOmarket",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 30,
+   "updated": "2026-12-29",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps, just like adblocker - but for Android ⚠️ ONLY patches - no proprietary code, extracted or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Block telemetry",
+     "description": "Blocks AppsFlyer, Firebase Analytics, Sentry and the usage events sent to User.com and Redlink, and removes the advertising ID permissions. Push notifications keep working.",
+     "default": true,
+     "versions": [
+      "pl.polomarket.android@2.3.3"
+     ]
+    },
+    {
+     "name": "Hide FriKasy",
+     "description": "Removes the FriKasy, FriKasowa oferta dnia and other loyalty campaign sections from the home screen.",
+     "versions": [
+      "pl.polomarket.android@2.3.3"
+     ]
+    },
+    {
+     "name": "Hide leaflets",
+     "description": "Removes the leaflet carousel from the home screen. The leaflets tab stays.",
+     "default": true,
+     "versions": [
+      "pl.polomarket.android@2.3.3"
+     ]
+    },
+    {
+     "name": "Hide online shop tab",
+     "description": "Removes the online shop (E-zakupy) from the bottom navigation bar.",
+     "default": true,
+     "versions": [
+      "pl.polomarket.android@2.3.3"
+     ]
+    },
+    {
+     "name": "Hide popups",
+     "description": "Stops the popups that the server shows at startup, on chosen screens and after chosen actions.",
+     "default": true,
+     "versions": [
+      "pl.polomarket.android@2.3.3"
+     ]
+    },
+    {
+     "name": "Hide product carousels",
+     "description": "Removes the product carousels (weekly hits, offers with the app or POLOkarta) from the home screen.",
+     "default": true,
+     "versions": [
+      "pl.polomarket.android@2.3.3"
+     ]
+    },
+    {
+     "name": "Hide promo banners",
+     "description": "Removes the promotional and partner offer banners from the home screen.",
+     "default": true,
+     "versions": [
+      "pl.polomarket.android@2.3.3"
+     ]
+    },
+    {
+     "name": "Hide recipes",
+     "description": "Removes the recipe sections from the home screen. They stay in the menu under \"Na szlaku smaku\".",
+     "default": true,
+     "versions": [
+      "pl.polomarket.android@2.3.3"
+     ]
+    },
+    {
+     "name": "Hide store brands",
+     "description": "Removes the store brands carousel from the home screen.",
+     "default": true,
+     "versions": [
+      "pl.polomarket.android@2.3.3"
+     ]
+    },
+    {
+     "name": "Skip offer of the day animation",
+     "description": "Reveals the FriKasowa oferta dnia at once, without the video and shaking the phone.",
+     "default": true,
+     "versions": [
+      "pl.polomarket.android@2.3.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

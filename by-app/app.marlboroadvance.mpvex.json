@@ -1,0 +1,49 @@
+{
+ "package": "app.marlboroadvance.mpvex",
+ "name": "mpvEx",
+ "bundles": [
+  {
+   "repo": "kyurem39/mpvEx-patches",
+   "url": "https://github.com/kyurem39/mpvEx-patches",
+   "stars": 4,
+   "updated": "2026-12-01",
+   "author": "kyurem39",
+   "description": "Morphe patches for mpvEx. Unofficial, not affiliated with Morphe or the mpvEx developers.",
+   "changelogUrl": "https://raw.githubusercontent.com/kyurem39/mpvEx-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=kyurem39/mpvEx-patches",
+   "patches": [
+    {
+     "name": "Auto fill screen",
+     "description": "Automatically crops or stretches videos that do not fill the height at playback start in landscape.",
+     "default": true,
+     "versions": [
+      "app.marlboroadvance.mpvex@1.3.1-playstore"
+     ]
+    },
+    {
+     "name": "Independent audio",
+     "description": "Prevents mpvEx from requesting audio focus or reacting to audio focus changes.",
+     "default": true,
+     "versions": [
+      "app.marlboroadvance.mpvex@1.3.1-playstore"
+     ]
+    },
+    {
+     "name": "Subtitle translation",
+     "description": "Translates the subtitles of the videos you play into a language you choose, including subtitles embedded in the video file. The on/off switch and the target language live in the kyurem39's patches settings panel.",
+     "default": true,
+     "versions": [
+      "app.marlboroadvance.mpvex@1.3.1-playstore"
+     ]
+    },
+    {
+     "name": "Vietnamese interface",
+     "description": "Translates the application interface into Vietnamese.",
+     "versions": [
+      "app.marlboroadvance.mpvex@1.3.1-playstore"
+     ]
+    }
+   ]
+  }
+ ]
+}

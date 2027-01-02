@@ -1,0 +1,46 @@
+{
+ "package": "com.speexx.speexxapp",
+ "name": "Speexx",
+ "bundles": [
+  {
+   "repo": "gogamid/morphed",
+   "url": "https://github.com/gogamid/morphed",
+   "stars": 1,
+   "updated": "2026-12-24",
+   "author": "gogamid",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/gogamid/morphed/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=gogamid/morphed",
+   "patches": [
+    {
+     "name": "Auth cookie",
+     "description": "Signs the embedded Speexx portal in automatically by setting the AUTHENTICATION_TOKEN cookie before the WebView loads.",
+     "default": true,
+     "options": [
+      {
+       "key": "auth_token",
+       "title": "Authentication token",
+       "description": "AUTHENTICATION_TOKEN cookie value for portal.speexx.com.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "auth_expires",
+       "title": "Cookie expiry",
+       "description": "Cookie expiry as ISO-8601 UTC (e.g. 2027-02-22T07:41:33.507Z) or epoch milliseconds.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "2027-02-22T07:41:33.507Z",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.speexx.speexxapp@45.12.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

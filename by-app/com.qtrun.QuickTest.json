@@ -1,0 +1,41 @@
+{
+ "package": "com.qtrun.QuickTest",
+ "name": "Network Signal Guru",
+ "bundles": [
+  {
+   "repo": "jzl1/morphe-patches",
+   "url": "https://github.com/jzl1/morphe-patches",
+   "stars": 5,
+   "updated": "2026-11-12",
+   "author": "jzl1",
+   "description": "Patches for some apps I use myself.",
+   "changelogUrl": "https://raw.githubusercontent.com/jzl1/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jzl1/morphe-patches",
+   "patches": [
+    {
+     "name": "Bundle QuickTest configuration",
+     "description": "Adds the stock QTRUN-signed configuration.xml and skips the native config-integrity mismatch gate, so the app can start without a fresh /cgi/report response.",
+     "default": true,
+     "versions": [
+      "com.qtrun.QuickTest@4.8.8"
+     ]
+    },
+    {
+     "name": "Export AdvancedActivity (test only)",
+     "description": "Marks AdvancedActivity as exported for adb-based license-state verification. Disabled by default; not needed for normal use.",
+     "versions": [
+      "com.qtrun.QuickTest@4.8.8"
+     ]
+    },
+    {
+     "name": "Unlock Ultimate",
+     "description": "Unlocks all Ultimate features and makes the app usable on a clean install by bundling a signed config and bypassing the native config-integrity gate.",
+     "default": true,
+     "versions": [
+      "com.qtrun.QuickTest@4.8.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

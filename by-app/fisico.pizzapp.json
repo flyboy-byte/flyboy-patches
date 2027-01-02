@@ -1,0 +1,27 @@
+{
+ "package": "fisico.pizzapp",
+ "name": "Pizzapp",
+ "bundles": [
+  {
+   "repo": "Ch4s3r/morphe-patches",
+   "url": "https://github.com/Ch4s3r/morphe-patches",
+   "stars": 1,
+   "updated": "2027-01-02",
+   "author": "Ch4s3r",
+   "description": "Ch4s3r Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Ch4s3r/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Ch4s3r/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove GDPR consent popup",
+     "description": "Stops the Google UMP / GDPR consent dialog from appearing on launch so the app opens straight to the menu. Reports consent as already obtained; client-side only.",
+     "default": true,
+     "versions": [
+      "fisico.pizzapp@1.9.8.0",
+      "fisico.pizzapp@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

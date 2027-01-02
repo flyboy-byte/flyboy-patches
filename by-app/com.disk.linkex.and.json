@@ -1,0 +1,58 @@
+{
+ "package": "com.disk.linkex.and",
+ "name": "Linkex",
+ "bundles": [
+  {
+   "repo": "totto357/mini-games-patches",
+   "url": "https://github.com/totto357/mini-games-patches",
+   "stars": 4,
+   "updated": "2026-12-22",
+   "author": "totto357",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/totto357/mini-games-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=totto357/mini-games-patches",
+   "patches": [
+    {
+     "name": "Allow Screenshots & Screen Recording",
+     "description": "Removes FLAG_SECURE restrictions from no_screenshot and screen_protector plugins.",
+     "default": true,
+     "versions": [
+      "com.disk.linkex.and@2.11.0"
+     ]
+    },
+    {
+     "name": "Bypass PairIP License Check",
+     "description": "Bypasses Google Play Integrity / PairIP license check on launch.",
+     "default": true,
+     "versions": [
+      "com.disk.linkex.and@2.11.0"
+     ]
+    },
+    {
+     "name": "Disable Ads",
+     "description": "Disables ThinkUp (TopOn) and Google Mobile Ads (AdMob) splash, interstitial, banner, and native ads.",
+     "default": true,
+     "versions": [
+      "com.disk.linkex.and@2.11.0"
+     ]
+    },
+    {
+     "name": "Disable In-App Update & Review Prompts",
+     "description": "Disables Google Play in-app update prompts and in-app review dialogs.",
+     "default": true,
+     "versions": [
+      "com.disk.linkex.and@2.11.0"
+     ]
+    },
+    {
+     "name": "Instant Rewarded Ads",
+     "description": "Grants the AdMob reward as soon as a rewarded ad is shown and closes the ad automatically.",
+     "default": true,
+     "versions": [
+      "com.disk.linkex.and@2.11.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

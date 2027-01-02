@@ -1,0 +1,90 @@
+{
+ "package": "com.anonyome.mysudo",
+ "name": "MySudo",
+ "bundles": [
+  {
+   "repo": "yair-654/Yairs-Morphe-Patches",
+   "url": "https://github.com/yair-654/Yairs-Morphe-Patches",
+   "stars": 1,
+   "updated": "2026-12-31",
+   "author": "yair-654",
+   "description": "Morphe patches that I wanted but couldn't find",
+   "changelogUrl": "https://raw.githubusercontent.com/yair-654/Yairs-Morphe-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=yair-654/Yairs-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Backup to a file",
+     "description": "Saves your encrypted account backup to any file or folder you choose, without Google Drive, and restores it after a reinstall. You need your recovery password to restore.",
+     "default": true,
+     "versions": [
+      "com.anonyome.mysudo@2.19.0"
+     ]
+    },
+    {
+     "name": "Disable call statistics",
+     "description": "Twilio, the company that carries MySudo's calls, no longer gets quality and usage statistics about them from your phone. Twilio still handles the calls themselves.",
+     "default": true,
+     "versions": [
+      "com.anonyome.mysudo@2.19.0"
+     ]
+    },
+    {
+     "name": "Disable crash reports",
+     "description": "Google's Crashlytics gets nothing from the app, and the crash report switch in Settings stays off.",
+     "default": true,
+     "versions": [
+      "com.anonyome.mysudo@2.19.0"
+     ]
+    },
+    {
+     "name": "Disable install tracking",
+     "description": "MySudo no longer records which ad or link you installed or opened the app from.",
+     "default": true,
+     "versions": [
+      "com.anonyome.mysudo@2.19.0"
+     ]
+    },
+    {
+     "name": "Install next to the original",
+     "description": "Renames the app to \"MySudo Patched\", so you can keep the original MySudo. You need the original to create an account and to buy or change a plan.",
+     "default": true,
+     "versions": [
+      "com.anonyome.mysudo@2.19.0"
+     ]
+    },
+    {
+     "name": "Keep contacts private",
+     "description": "To see who else has MySudo, the app sends your contacts' phone numbers and email addresses to its server when it opens and when you look at a contact. Now it only checks a person when you call or message them. Until then, they have no video call button and aren't suggested for group video calls. Names still show.",
+     "default": true,
+     "versions": [
+      "com.anonyome.mysudo@2.19.0"
+     ]
+    },
+    {
+     "name": "Move account guide",
+     "description": "Shows how to bring your account from the original app: by QR code from another device or from this phone, or from a backup file. Adds a \"Share QR code\" button, and a notification that keeps the app running while it waits. Accounts can only be created in the original app.",
+     "default": true,
+     "versions": [
+      "com.anonyome.mysudo@2.19.0"
+     ]
+    },
+    {
+     "name": "Remove battery popup",
+     "description": "The popup that keeps asking to turn off battery optimization never shows. If calls or messages come late, you can still allow background use in Android's settings.",
+     "default": true,
+     "versions": [
+      "com.anonyome.mysudo@2.19.0"
+     ]
+    },
+    {
+     "name": "Remove marketing tracker",
+     "description": "Turns off Braze, which reports how you use the app and sends marketing messages.",
+     "default": true,
+     "versions": [
+      "com.anonyome.mysudo@2.19.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

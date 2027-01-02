@@ -1,0 +1,26 @@
+{
+ "package": "com.columnapp.column",
+ "name": "Column",
+ "bundles": [
+  {
+   "repo": "danieleavolio/lovaion-patches",
+   "url": "https://github.com/danieleavolio/lovaion-patches",
+   "stars": 5,
+   "updated": "2026-11-06",
+   "author": "danieleavolio",
+   "description": "Morphe patches for Cinemaniac and Column",
+   "changelogUrl": "https://raw.githubusercontent.com/danieleavolio/lovaion-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=danieleavolio/lovaion-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Forces the premium entitlement to always resolve as active, hides the feed's premium activation banner, shows the active plan as MORHPE in the profile and disables the app's over-the-air updates, which would otherwise replace the patched bundle on the next launch.",
+     "default": true,
+     "versions": [
+      "com.columnapp.column@2.0.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

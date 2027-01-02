@@ -1,0 +1,57 @@
+{
+ "package": "com.mail.mobile.android.mail",
+ "name": "mail.com",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 180,
+   "updated": "2026-12-29",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes ads and stops their tracking pixels. Promo cards that come with the ads go away too.",
+     "default": true,
+     "versions": [
+      "com.mail.mobile.android.mail@9.23.4"
+     ]
+    },
+    {
+     "name": "Disable rating prompts",
+     "description": "Disables the rating prompt.",
+     "default": true,
+     "versions": [
+      "com.mail.mobile.android.mail@9.23.4"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off usage tracking, audience measurement and crash reporting. The app's own crash log switch then stays off.",
+     "default": true,
+     "versions": [
+      "com.mail.mobile.android.mail@9.23.4"
+     ]
+    },
+    {
+     "name": "Hide Files",
+     "description": "Hides the bottom bar with the Photos/Files tab.",
+     "versions": [
+      "com.mail.mobile.android.mail@9.23.4"
+     ]
+    },
+    {
+     "name": "Hide upsells",
+     "description": "Hides the upgrade offers in the mail list. Upgrade in Settings stays.",
+     "default": true,
+     "versions": [
+      "com.mail.mobile.android.mail@9.23.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

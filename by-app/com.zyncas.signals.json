@@ -1,0 +1,34 @@
+{
+ "package": "com.zyncas.signals",
+ "name": "Signals",
+ "bundles": [
+  {
+   "repo": "MOD-PROD/signal-patch",
+   "url": "https://github.com/MOD-PROD/signal-patch",
+   "stars": 2,
+   "updated": "2026-11-16",
+   "author": "MOD-PROD",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=MOD-PROD/signal-patch",
+   "patches": [
+    {
+     "name": "Enable Auto Trading tab",
+     "description": "Shows the 5th bottom navigation item as Auto Trading and adds assets/modprod/autotrading/index.html.",
+     "default": true,
+     "versions": [
+      "com.zyncas.signals@14.3.1"
+     ]
+    },
+    {
+     "name": "Wire Auto Trading fragment",
+     "description": "Replaces LaunchPad (5th ViewPager page) with AutoTradingFragment WebView.",
+     "default": true,
+     "versions": [
+      "com.zyncas.signals@14.3.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

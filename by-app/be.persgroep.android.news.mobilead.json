@@ -1,0 +1,66 @@
+{
+ "package": "be.persgroep.android.news.mobilead",
+ "name": "AD",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Android Auto nieuws",
+     "description": "Makes Nieuws the primary Android Auto tab with publisher-supplied spoken audio from the audio bundles the app itself renders. Selecting a headline restores the full ordered feed inside the app, so playback, Up next and premium entitlement follow the app's own player. The replaced Start content is never shown.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilead@9.22.0"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Disables audited native event collectors, queued uploads, analytics re-enable paths, advertising identifiers and FIAM while preserving push, real login, manual feedback and player session synchronization.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilead@9.22.0"
+     ]
+    },
+    {
+     "name": "Hide Premium banner",
+     "description": "Suppresses automatic marketing templates and Premium markers while retaining LIVE labels, editorial promotions and manual account navigation.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilead@9.22.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Filters commercial feed/article rows and disables banner technologies, video advertising and game prerolls using existing no-ad feature paths while preserving editorial media.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilead@9.22.0"
+     ]
+    },
+    {
+     "name": "Read full articles",
+     "description": "Requests complete article components through the shipped article API and completes both marketing resolvers with their supported empty results, preserving account and purchase state.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilead@9.22.0"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Skips automatic consent, startup login and topic-notification prompts. Defaults to guest reading and manual notification opt-in while retaining city selection, saved choices and manual login/privacy controls.",
+     "default": true,
+     "versions": [
+      "be.persgroep.android.news.mobilead@9.22.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "package": "com.suntv.sunnxt",
+ "name": "Sun NXT",
+ "bundles": [
+  {
+   "repo": "WZSE/aapam-patches",
+   "url": "https://github.com/WZSE/aapam-patches",
+   "stars": 12,
+   "updated": "2027-01-01",
+   "author": "WZSE",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WZSE/aapam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WZSE/aapam-patches",
+   "patches": [
+    {
+     "name": "Auto-mute live ads",
+     "description": "Automatically mutes the TV during live ad breaks and unmutes when the show returns. Use your remote's volume buttons to unmute anytime. Supported on select live channels only (e.g., Sun TV HD, KTV HD, Surya HD).",
+     "default": true,
+     "category": "Android TV",
+     "versions": [
+      "com.suntv.sunnxt@5.1.21"
+     ]
+    },
+    {
+     "name": "Auto-skip ad breaks",
+     "description": "Automatically skips past ad breaks to the next part of the show when watching behind live. Supported on select live channels only (e.g., Sun TV HD, KTV HD, Surya HD).",
+     "default": true,
+     "category": "Android TV",
+     "versions": [
+      "com.suntv.sunnxt@5.1.21"
+     ]
+    }
+   ]
+  }
+ ]
+}

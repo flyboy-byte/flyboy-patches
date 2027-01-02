@@ -1,0 +1,492 @@
+{
+ "package": "com.google.android.gm",
+ "name": "Gmail",
+ "bundles": [
+  {
+   "repo": "bearinmindcat/morphe-patches",
+   "url": "https://github.com/bearinmindcat/morphe-patches",
+   "stars": 487,
+   "updated": "2027-01-02",
+   "author": "bearinmindcat",
+   "description": "Morphe android app patches (for apps that I use) - stable releases",
+   "changelogUrl": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=bearinmindcat/morphe-patches",
+   "patches": [
+    {
+     "name": "Add microG-RE support",
+     "description": "Builds microG Gmail, a separate app next to the built-in Gmail that signs in through microG-RE. Not for root installs.",
+     "category": "microG-RE",
+     "options": [
+      {
+       "key": "keepIconAndName",
+       "title": "Keep Gmail's icon and name",
+       "description": "No microG badge on the icon and no \"microG\" in the name. Still a separate app.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package microG Gmail installs under. com.google.android.gm only on phones without Gmail.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "org.ungoogled.android.gm.microg",
+       "values": null
+      },
+      {
+       "key": "syncMinutes",
+       "title": "Background sync (minutes)",
+       "description": "Extra mail check besides push (push needs MicroG-RE 7.4.0+). 0 = off.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 15,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "Pure black dark mode.",
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Block remote images",
+     "description": "Loads images in mail only when you tap Show pictures, so tracking pixels don't fire when you open it.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Block tracking pixels",
+     "description": "Drops tiny or hidden images and known tracker hosts once pictures are shown, not normal images.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Renames Gmail on the home screen.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Shown on the home screen and in the app switcher.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Mail",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Extra compact list",
+     "description": "A list-density switch in Settings (off by default) that tightens the conversation list further than Gmail's own Compact.",
+     "default": true,
+     "options": [
+      {
+       "key": "squareAvatars",
+       "title": "Square sender pictures",
+       "description": "Sender pictures in the conversation list as squares, as before 2014.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Hide AI",
+     "description": "Hides Gemini, Help me write, Polish, summaries, the AI inbox and Gemini replies.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Hide Compose button",
+     "description": "A Settings switch (off by default, stock otherwise) that removes the floating Compose button from the conversation list.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes sponsored mail from the inbox, Promotions and Social.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Hide sender pictures",
+     "description": "A Settings switch (off by default, stock otherwise) that hides sender pictures and letter tiles in the conversation list.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Hide upsells",
+     "description": "Hides storage nags and Google One, Gemini and Workspace upgrade offers.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Mark as read in notifications",
+     "description": "Adds Mark as read to new-mail notifications of Exchange, IMAP and POP3 accounts.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Open to All inboxes",
+     "description": "A Settings switch (off by default, stock otherwise) that makes a plain launch open All inboxes.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops logging, surveys, promo fetches and link-click tracking.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Skip Play Protect screen",
+     "description": "Keeps Gmail working where Google shows \"This device isn't Play Protect certified\".",
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Strip link trackers",
+     "description": "Opens links without Google's redirect and without utm and click-tracking parameters.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    },
+    {
+     "name": "Turn off Smart Compose",
+     "description": "Turns off Smart Compose and Smart Reply, so what you type isn't sent to Google for suggestions.",
+     "default": true,
+     "versions": [
+      "com.google.android.gm@2026.12.07.1044564123.Release",
+      "com.google.android.gm@2026.11.02.1012472355.Release"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "k4z3x0r/kazexor-patches",
+   "url": "https://github.com/k4z3x0r/kazexor-patches",
+   "stars": 139,
+   "updated": "2027-01-02",
+   "author": "k4z3x0r",
+   "description": "Bản vá Android cho Morphe trên thiết bị không cần root. Tùy chỉnh từng ứng dụng trong Aurora X0R và kiểm tra nguồn gốc bản dựng.",
+   "changelogUrl": "https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=k4z3x0r/kazexor-patches",
+   "patches": [
+    {
+     "name": "Account switcher visibility",
+     "description": "Hide or show individual accounts in Gmail's account switcher via Gmail X0R Settings without removing accounts or stopping mail sync (GPL-3.0 credit: https://github.com/Mlkem/Morphe).",
+     "default": true,
+     "category": "Privacy & Security",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Add microG-RE support",
+     "description": "Builds Gmail X0R side-by-side next to stock Gmail with MicroG-RE sign-in, push routing, and background sync (strictly preserves Play Protect checks; non-root; GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "category": "MicroG-RE",
+     "options": [
+      {
+       "key": "keepIconAndName",
+       "title": "Keep Gmail's icon and name",
+       "description": "No microG badge on the icon and no \"microG\" in the name. Still a separate app.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package microG Gmail installs under. com.google.android.gm only on phones without built-in Gmail.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "app.zaxor.android.gm.microg",
+       "values": null
+      },
+      {
+       "key": "syncMinutes",
+       "title": "Background sync (minutes)",
+       "description": "Extra mail check besides push (push needs MicroG-RE 7.4.0+). 0 = off.",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 15,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Biometric & PIN mail lock",
+     "description": "Original X0R non-root local BiometricPrompt and Android Device-Credential lock for Gmail with configurable grace period (excluded from JSON backups).",
+     "category": "Privacy & Security",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Black theme",
+     "description": "Pure #000000 AMOLED dark mode for Gmail Material 3 surfaces and message WebView stylesheets (GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "category": "Theme & Layout",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Block remote images",
+     "description": "Live-toggleably sets account external images to Ask before displaying so tracking pixels do not load automatically (GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "default": true,
+     "category": "Privacy & Security",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Change app name",
+     "description": "Renames Gmail cleanly on the home screen and app switcher without disturbing localized in-app text (GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "category": "Display & System",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Shown on the home screen and in the app switcher.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Mail",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Confirm before Send & Delete",
+     "description": "Original X0R live-toggleable confirmation guard preventing accidental email sends or conversation deletions.",
+     "category": "Privacy & Security",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Display comfort & Floating X0R pill",
+     "description": "Original X0R OLED warm eye-comfort dimmer, Keep Screen Awake, 120Hz+ preferred refresh rate, non-blocking draggable X0R launcher pill, and CrashGuard Safe Mode diagnostics.",
+     "default": true,
+     "category": "Display & System",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "External link safety guard",
+     "description": "Original X0R opt-in link preview dialog displaying the cleaned destination host before opening external http(s) links from email messages.",
+     "category": "Privacy & Security",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Extra compact list",
+     "description": "Tightens the conversation list across all densities so more mail fits on screen, with optional live-toggleable square avatars (GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "category": "Theme & Layout",
+     "options": [
+      {
+       "key": "squareAvatars",
+       "title": "Square sender pictures",
+       "description": "Sender pictures in the conversation list as classic rounded squares (live-toggleable in Aurora Hub).",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide AI",
+     "description": "Hides Gemini, Help me write, Polish, summaries, AI inbox, search/toolbar/Meet Gemini buttons while keeping scheduling & calendar detection (GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "default": true,
+     "category": "Inbox & AI",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Live-toggleable removal of sponsored mail from Primary, Promotions, and Social tabs (GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "default": true,
+     "category": "Privacy & Security",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide bottom Meet & Chat tabs",
+     "description": "Original X0R live-toggleable option hiding Gmail's bottom Chat, Spaces, and Meet navigation bar for a clean Mail-focused inbox.",
+     "category": "Inbox & AI",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide upsells",
+     "description": "Hides dismissible storage nags, Google One storage cards, Gemini AI Pro promos, and Workspace offers while preserving critical storage-full alerts (GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "default": true,
+     "category": "Inbox & AI",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Mark as read in notifications",
+     "description": "Live-toggleably adds a native Mark as read button to new-mail notifications for Exchange, IMAP, and POP3 accounts (GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "default": true,
+     "category": "Inbox & AI",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Privacy recents shield",
+     "description": "Original X0R live-toggleable FLAG_SECURE privacy shield hiding sensitive Gmail messages in Android Recents and screenshots.",
+     "category": "Privacy & Security",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Stops Clearcut/Primes/Cronet telemetry, surveys, promo fetches, GrowthKit, and live-toggleable link-click tracking (GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "default": true,
+     "category": "Privacy & Security",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Settings menu",
+     "description": "Integrates the Aurora X0R Control Hub (Global Offline Localization + RTL, 5-Mode Theme Studio, Support Center, Quick Profiles & CrashGuard) into Gmail via Settings overflow menu, account avatar long-press, zaxor-gmail://settings, launcher shortcut, and floating X0R pill.",
+     "default": true,
+     "category": "Settings",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Strip link trackers",
+     "description": "Live-toggleably opens links without Google's redirect and without utm/click-tracking parameters while preserving phishing warnings (GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "default": true,
+     "category": "Privacy & Security",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    },
+    {
+     "name": "Turn off Smart Compose",
+     "description": "Live-toggleably turns off Smart Compose and Smart Reply so typed drafts are not sent to Google for suggestions (GPL-3.0 credit: https://github.com/bearinmindcat/morphe-patches).",
+     "default": true,
+     "category": "Privacy & Security",
+     "versions": [
+      "com.google.android.gm@2026.11.09.1019722178.Release",
+      "com.google.android.gm@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Mlkem/Morphe",
+   "url": "https://github.com/Mlkem/Morphe",
+   "stars": 6,
+   "updated": "2027-01-02",
+   "author": "Mlkem",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Mlkem/Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Mlkem/Morphe",
+   "patches": [
+    {
+     "name": "Gmail account visibility",
+     "description": "Adds Account visibility to Gmail settings and a long press on the account avatar. Hide or show individual switcher accounts, with Show all recovery. Keeps the current account visible. Does not hide mail, All inboxes, notifications or Android accounts. Creates a separate GmsCore copy; phone testing pending.",
+     "versions": [
+      "com.google.android.gm@2026.10.26.1012468012.Release (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

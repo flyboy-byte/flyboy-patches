@@ -1,0 +1,137 @@
+{
+ "package": "com.tencent.mobileqq",
+ "name": "QQ",
+ "bundles": [
+  {
+   "repo": "Critok/qq-lite-patches",
+   "url": "https://github.com/Critok/qq-lite-patches",
+   "stars": 3,
+   "updated": "2026-11-05",
+   "author": "Critok",
+   "description": "Morphe patches that slim down QQ 9.3.75 (com.tencent.mobileqq)",
+   "changelogUrl": "https://raw.githubusercontent.com/Critok/qq-lite-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Critok/qq-lite-patches",
+   "patches": [
+    {
+     "name": "Slim QQ",
+     "description": "Reproduces the QQ Lite build: removes game center / mini games, Super QQ Show (ZPlan, UE4, Filament), crash/monitoring native libraries and other bundled extras, together with their AndroidManifest components.",
+     "default": true,
+     "options": [
+      {
+       "key": "removeGameCenter",
+       "title": "Remove game center",
+       "description": "Game center, cloud games, mini games and game widgets.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeZPlan",
+       "title": "Remove Super QQ Show",
+       "description": "ZPlan / Zootopia / CMShow 3D avatars with the UE4, Filament and Wwise engines.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeTelemetry",
+       "title": "Remove telemetry libraries",
+       "description": "Bugly, Matrix, RMonitor, Beacon, QIMEI and WeChat crash native libraries.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeMisc",
+       "title": "Remove miscellaneous extras",
+       "description": "VIP ad guide, bundled plugin APKs, payment SDK archive and festival red-packet assets.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.tencent.mobileqq@9.3.75"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "paparei/qq-english-patches",
+   "url": "https://github.com/paparei/qq-english-patches",
+   "stars": 3,
+   "updated": "2026-12-08",
+   "author": "paparei",
+   "description": "Morphe patches that slim down QQ 9.3.75 (com.tencent.mobileqq)",
+   "changelogUrl": "https://raw.githubusercontent.com/paparei/qq-english-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=paparei/qq-english-patches",
+   "patches": [
+    {
+     "name": "English UI",
+     "description": "Replaces QQ's Chinese UI strings with English translations.",
+     "versions": [
+      "com.tencent.mobileqq@9.3.95"
+     ]
+    },
+    {
+     "name": "Google Translate",
+     "description": "Adds Google Translate alongside QQ's Translate action in the text message menu.",
+     "versions": [
+      "com.tencent.mobileqq@9.3.95"
+     ]
+    },
+    {
+     "name": "Slim QQ",
+     "description": "Reproduces the QQ Lite build: removes game center / mini games, Super QQ Show (ZPlan, UE4, Filament), crash/monitoring native libraries and other bundled extras, together with their AndroidManifest components.",
+     "default": true,
+     "options": [
+      {
+       "key": "removeGameCenter",
+       "title": "Remove game center",
+       "description": "Game center, cloud games, mini games and game widgets.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeZPlan",
+       "title": "Remove Super QQ Show",
+       "description": "ZPlan / Zootopia / CMShow 3D avatars with the UE4, Filament and Wwise engines.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeTelemetry",
+       "title": "Remove telemetry libraries",
+       "description": "Bugly, Matrix, RMonitor, Beacon, QIMEI and WeChat crash native libraries.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeMisc",
+       "title": "Remove miscellaneous extras",
+       "description": "VIP ad guide, bundled plugin APKs, payment SDK archive and festival red-packet assets.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.tencent.mobileqq@9.3.75",
+      "com.tencent.mobileqq@9.3.95"
+     ]
+    }
+   ]
+  }
+ ]
+}

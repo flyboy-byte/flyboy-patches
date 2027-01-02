@@ -1,0 +1,27 @@
+{
+ "package": "ru.poas.englishwords",
+ "name": "ReWord: Learn English Language",
+ "bundles": [
+  {
+   "repo": "l-Nuril-l/morphe-patches",
+   "url": "https://github.com/l-Nuril-l/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-30",
+   "author": "l-Nuril-l",
+   "description": "Repo template for creating and releasing custom Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/l-Nuril-l/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=l-Nuril-l/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Full Version",
+     "description": "Unlocks the full version (premium features, no ads, full-version UI state) by making the premium state check return true and every plan lookup report a lifetime purchase.",
+     "default": true,
+     "versions": [
+      "ru.poas.englishwords@4.5.0",
+      "ru.poas.englishwords@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

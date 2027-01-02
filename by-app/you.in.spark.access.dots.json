@@ -1,0 +1,42 @@
+{
+ "package": "you.in.spark.access.dots",
+ "name": "Access Dots",
+ "bundles": [
+  {
+   "repo": "mwbra130/Retro-Bowl-College",
+   "url": "https://github.com/mwbra130/Retro-Bowl-College",
+   "stars": 21,
+   "updated": "2026-12-16",
+   "author": "mwbra130",
+   "description": "Morphe Patches for requested apps, and also some of my favorites",
+   "changelogUrl": "https://raw.githubusercontent.com/mwbra130/Retro-Bowl-College/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mwbra130/Retro-Bowl-College",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Removes all ads. The ads in Settings never load, and app-open and rewarded ads are stopped before they can load.",
+     "default": true,
+     "versions": [
+      "you.in.spark.access.dots@AD_4.6_BETA"
+     ]
+    },
+    {
+     "name": "Remove telemetry",
+     "description": "Turns off Firebase Analytics and Crashlytics collection and removes the advertising ID permissions. The app itself sends no usage data of its own.",
+     "default": true,
+     "versions": [
+      "you.in.spark.access.dots@AD_4.6_BETA"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks every Support Dev Pack feature: changing the dot size, custom dot position, Around Cam location and viewing all access logs.",
+     "default": true,
+     "versions": [
+      "you.in.spark.access.dots@AD_4.6_BETA"
+     ]
+    }
+   ]
+  }
+ ]
+}

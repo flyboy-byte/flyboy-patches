@@ -1,0 +1,81 @@
+{
+ "package": "com.creative.apps.creative",
+ "name": "Creative",
+ "bundles": [
+  {
+   "repo": "Adrianoowo/morphe-patches",
+   "url": "https://github.com/Adrianoowo/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-12",
+   "author": "Adrianoowo",
+   "description": "Morphe patches for various Android apps",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Adrianoowo/morphe-patches",
+   "patches": [
+    {
+     "name": "Allow single-earbud controls",
+     "description": "Removes Both Earbuds Required restrictions on Equalizer, Super X-Fi, and Mimi so controls work with one earbud or out-of-sync TWS state.",
+     "default": true,
+     "versions": [
+      "com.creative.apps.creative@2.11.08",
+      "com.creative.apps.creative@any (experimental)"
+     ]
+    },
+    {
+     "name": "Bypass Sound Personalization sign-in",
+     "description": "Allows using Mimi Sound Personalization without signing in to a Creative account by using the built-in anonymous Mimi profile.",
+     "default": true,
+     "versions": [
+      "com.creative.apps.creative@2.11.08",
+      "com.creative.apps.creative@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable sign-in prompt",
+     "description": "Prevents the Creative app from automatically launching the sign-in screen on startup while keeping manual sign-in available.",
+     "default": true,
+     "versions": [
+      "com.creative.apps.creative@2.11.08",
+      "com.creative.apps.creative@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable telemetry and analytics",
+     "description": "Disables Creative event tracking, screen view logging, and background analytics network uploads.",
+     "default": true,
+     "versions": [
+      "com.creative.apps.creative@2.11.08",
+      "com.creative.apps.creative@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable update dialogs",
+     "description": "Disables recurring app update and firmware update popup prompts while keeping manual firmware checks working.",
+     "default": true,
+     "versions": [
+      "com.creative.apps.creative@2.11.08",
+      "com.creative.apps.creative@any (experimental)"
+     ]
+    },
+    {
+     "name": "Enable app data backup",
+     "description": "Enables Android app data backup in AndroidManifest.xml so custom EQ presets and settings can be backed up.",
+     "default": true,
+     "versions": [
+      "com.creative.apps.creative@2.11.08",
+      "com.creative.apps.creative@any (experimental)"
+     ]
+    },
+    {
+     "name": "Force enable ANC controls",
+     "description": "Bypasses faulty in-ear/TWS checks blocking ANC controls (e.g. Aurvana Ace 3) and always sends ANC mode commands on slider release.",
+     "default": true,
+     "versions": [
+      "com.creative.apps.creative@2.11.08",
+      "com.creative.apps.creative@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

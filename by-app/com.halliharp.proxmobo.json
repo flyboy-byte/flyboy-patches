@@ -1,0 +1,34 @@
+{
+ "package": "com.halliharp.proxmobo",
+ "name": "ProxMobo",
+ "bundles": [
+  {
+   "repo": "chicco-carone/morphe-patches-chicco",
+   "url": "https://github.com/chicco-carone/morphe-patches-chicco",
+   "stars": 5,
+   "updated": "2026-08-23",
+   "author": "chicco-carone",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/chicco-carone/morphe-patches-chicco/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=chicco-carone/morphe-patches-chicco",
+   "patches": [
+    {
+     "name": "ProxMobo License Check Bypass",
+     "description": "Disables Google's Play app-licensing (PairIP) check so ProxMobo does not show license errors or close when it is not installed/licensed through Google Play.",
+     "default": true,
+     "versions": [
+      "com.halliharp.proxmobo@1.0.3"
+     ]
+    },
+    {
+     "name": "ProxMobo Premium Unlock",
+     "description": "Unlocks Premium by reporting the lifetime product (proxmobo.premium.lifetime) as purchased. On first launch, open Settings and press “Restore Purchases” to activate Premium.",
+     "default": true,
+     "versions": [
+      "com.halliharp.proxmobo@1.0.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

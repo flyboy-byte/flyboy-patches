@@ -1,0 +1,50 @@
+{
+ "package": "ca.cbc.mobile.android.cbcnewsandroidwebview",
+ "name": "CBC News",
+ "bundles": [
+  {
+   "repo": "LimeLimes/cbc-patches",
+   "url": "https://github.com/LimeLimes/cbc-patches",
+   "stars": 2,
+   "updated": "2026-09-16",
+   "author": "LimeLimes",
+   "description": "Morphe patches that remove ads from the CBC News Android app",
+   "changelogUrl": "https://raw.githubusercontent.com/LimeLimes/cbc-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=LimeLimes/cbc-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Prevents the app from requesting banner, in-read and mediated ads.",
+     "default": true,
+     "versions": [
+      "ca.cbc.mobile.android.cbcnewsandroidwebview@7.11.0"
+     ]
+    },
+    {
+     "name": "Disable article ads",
+     "description": "Prevents ads from being inserted into article bodies.",
+     "default": true,
+     "versions": [
+      "ca.cbc.mobile.android.cbcnewsandroidwebview@7.11.0"
+     ]
+    },
+    {
+     "name": "Disable interstitial ads",
+     "description": "Prevents the app from showing full-screen interstitial ads.",
+     "default": true,
+     "versions": [
+      "ca.cbc.mobile.android.cbcnewsandroidwebview@7.11.0"
+     ]
+    },
+    {
+     "name": "Disable video ads",
+     "description": "Prevents pre-roll and mid-roll ads from playing in the video player.",
+     "default": true,
+     "versions": [
+      "ca.cbc.mobile.android.cbcnewsandroidwebview@7.11.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

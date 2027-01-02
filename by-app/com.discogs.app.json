@@ -1,0 +1,57 @@
+{
+ "package": "com.discogs.app",
+ "name": "Discogs",
+ "bundles": [
+  {
+   "repo": "blurp76/vintage-discogs-patch",
+   "url": "https://github.com/blurp76/vintage-discogs-patch",
+   "stars": 2,
+   "updated": "2026-12-25",
+   "author": "blurp76",
+   "description": "morphe patch to re-enable functionality of old Android client",
+   "changelogUrl": "https://raw.githubusercontent.com/blurp76/vintage-discogs-patch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=blurp76/vintage-discogs-patch",
+   "patches": [
+    {
+     "name": "64-bit collection instance IDs",
+     "description": "Preserves collection instance IDs larger than a signed 32-bit integer.",
+     "default": true,
+     "versions": [
+      "com.discogs.app@2.39.8"
+     ]
+    },
+    {
+     "name": "Auth0 compatibility",
+     "description": "Uses the Auth0 flow and callback configuration expected by Discogs 2.39.8.",
+     "default": true,
+     "versions": [
+      "com.discogs.app@2.39.8"
+     ]
+    },
+    {
+     "name": "Install alongside Discogs",
+     "description": "Changes the package name to com.discogs_mod.app.",
+     "default": true,
+     "versions": [
+      "com.discogs.app@2.39.8"
+     ]
+    },
+    {
+     "name": "Restore collection value sorting",
+     "description": "Fetches collection sales statistics for the existing value display and sort options.",
+     "versions": [
+      "com.discogs.app@2.39.8"
+     ]
+    },
+    {
+     "name": "Skip legacy update screen",
+     "description": "Skip the in-app update-required screen on Discogs 2.39.8.",
+     "default": true,
+     "versions": [
+      "com.discogs.app@2.39.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

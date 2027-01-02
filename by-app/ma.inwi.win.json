@@ -1,0 +1,74 @@
+{
+ "package": "ma.inwi.win",
+ "name": "WIN by inwi",
+ "bundles": [
+  {
+   "repo": "mben25/morphe-patches",
+   "url": "https://github.com/mben25/morphe-patches",
+   "stars": 2,
+   "updated": "2027-01-01",
+   "author": "mben25",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/mben25/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mben25/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable All Telemetry",
+     "description": "Stops Smartlook session recording, Adjust attribution, Facebook app events and Salesforce Marketing Cloud analytics, location and beacon tracking. Facebook login and push notifications keep working.",
+     "default": true,
+     "versions": [
+      "ma.inwi.win@3.2.1"
+     ]
+    },
+    {
+     "name": "Disable Google Telemetry",
+     "description": "Blocks Firebase / Google Analytics events, Crashlytics, Performance Monitoring, Sessions and FCM delivery metrics, and removes the Advertising ID and AdServices attribution permissions. Push notifications and Remote Config keep working.",
+     "default": true,
+     "versions": [
+      "ma.inwi.win@3.2.1"
+     ]
+    },
+    {
+     "name": "Hide Promotions",
+     "description": "Hides the Wheel of Fortune (banner and pop-up), the stories row on Home and the What's New pop-up.",
+     "default": true,
+     "versions": [
+      "ma.inwi.win@3.2.1"
+     ]
+    },
+    {
+     "name": "Hide Rate App Popup",
+     "description": "Stops the \"Do you like the win app?\" rating pop-up from showing.",
+     "default": true,
+     "versions": [
+      "ma.inwi.win@3.2.1"
+     ]
+    },
+    {
+     "name": "Mben Patches Settings",
+     "description": "Adds a \"Mben patches\" section to Settings with switches for a pure black (AMOLED) theme and for using the system font instead of the app's fonts. Open it from the \"Mben patches\" card at the bottom of the Menu tab or by long-pressing the app icon.",
+     "default": true,
+     "versions": [
+      "ma.inwi.win@3.2.1"
+     ]
+    },
+    {
+     "name": "Remove Social Login",
+     "description": "Removes Facebook and Google sign-in: hides their buttons on the login, register and profile screens and strips the Facebook SDK and Google Sign-In components. Email login keeps working.",
+     "default": true,
+     "versions": [
+      "ma.inwi.win@3.2.1"
+     ]
+    },
+    {
+     "name": "Skip Update & Maintenance Screens",
+     "description": "Stops the app from locking you out behind the forced update screen or the maintenance screen that WIN turns on remotely.",
+     "default": true,
+     "versions": [
+      "ma.inwi.win@3.2.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

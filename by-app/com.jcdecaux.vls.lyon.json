@@ -1,0 +1,94 @@
+{
+ "package": "com.jcdecaux.vls.lyon",
+ "name": "Vélo'v",
+ "bundles": [
+  {
+   "repo": "cesbar/zpatches",
+   "url": "https://github.com/cesbar/zpatches",
+   "stars": 21,
+   "updated": "2026-12-14",
+   "author": "cesbar",
+   "description": "morphe patches by cesbar",
+   "changelogUrl": "https://raw.githubusercontent.com/cesbar/zpatches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=cesbar/zpatches",
+   "patches": [
+    {
+     "name": "Block data collection",
+     "description": "Block Didomi & Matomo tracking SDKs, hide consent prompts for 3rd party & geolocation data",
+     "default": true,
+     "versions": [
+      "com.jcdecaux.vls.lyon@3.1.1"
+     ]
+    },
+    {
+     "name": "Disable map animations",
+     "description": "Disable the map zoom-in animation",
+     "default": true,
+     "versions": [
+      "com.jcdecaux.vls.lyon@3.1.1"
+     ]
+    },
+    {
+     "name": "Easy deeplinks configuration",
+     "description": "Allows easy configuration of deeplinks (velov.cyclocity.fr, velov.grandlyon.com) required by the app to sign-in",
+     "default": true,
+     "versions": [
+      "com.jcdecaux.vls.lyon@3.1.1"
+     ]
+    },
+    {
+     "name": "Google Maps API key",
+     "description": "Use a different Google Maps API key to fix modified apps",
+     "default": true,
+     "options": [
+      {
+       "key": "mapApiKey",
+       "title": "Google Maps API key",
+       "description": "Google Maps API key",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.citymapper.app.release@11.63",
+      "com.jcdecaux.vls.lyon@3.1.1"
+     ]
+    },
+    {
+     "name": "Hide onboarding screen",
+     "description": "Hide the onboarding \"Plan your journey\" screen",
+     "default": true,
+     "versions": [
+      "com.jcdecaux.vls.lyon@3.1.1"
+     ]
+    },
+    {
+     "name": "No geolocalisation check",
+     "description": "Allows you to unlock a bike even if you're not near the station.",
+     "default": true,
+     "versions": [
+      "com.jcdecaux.vls.lyon@3.1.1"
+     ]
+    },
+    {
+     "name": "Spoof package signature",
+     "description": "Spoofs the package signature required for Firebase, fixes notifications",
+     "default": true,
+     "versions": [
+      "com.jcdecaux.vls.lyon@3.1.1"
+     ]
+    },
+    {
+     "name": "Use multiple devices",
+     "description": "Fix the login error \"Access denied. This account is already in use on another device.\" by pretending to be the web client",
+     "default": true,
+     "versions": [
+      "com.jcdecaux.vls.lyon@3.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

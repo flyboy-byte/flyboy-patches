@@ -1,0 +1,27 @@
+{
+ "package": "com.merkury.geeni.morphe",
+ "name": "Merkury Smart",
+ "bundles": [
+  {
+   "repo": "ispacecase/patchweaver",
+   "url": "https://github.com/ispacecase/patchweaver",
+   "stars": 3,
+   "updated": "2026-10-20",
+   "author": "ispacecase",
+   "description": "Personal Morphe patches (F-Droid selectable install backend)",
+   "changelogUrl": "https://raw.githubusercontent.com/ispacecase/patchweaver/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ispacecase/patchweaver",
+   "patches": [
+    {
+     "name": "Own premium plan",
+     "description": "Reports the account as an active premium subscription with a fully featured, zero-cost premium plan in every plan catalog, so no premium upsell/trial UI appears.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.merkury.geeni.morphe@3.21.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "package": "at.bitfire.davdroid",
+ "name": "DAVx5",
+ "bundles": [
+  {
+   "repo": "KoenHHH/KH-Patches-for-Morphe",
+   "url": "https://github.com/KoenHHH/KH-Patches-for-Morphe",
+   "stars": 1,
+   "updated": "2027-01-01",
+   "author": "KoenHHH",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/KoenHHH/KH-Patches-for-Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=KoenHHH/KH-Patches-for-Morphe",
+   "patches": [
+    {
+     "name": "AMOLED Black Theme",
+     "description": "Makes the dark theme, setup screens and sidebar header pure black.",
+     "default": true,
+     "versions": [
+      "at.bitfire.davdroid@4.5.24.1-ose"
+     ]
+    },
+    {
+     "name": "Accent Color",
+     "description": "Changes the accent color. Pick it in the patch options.",
+     "default": true,
+     "options": [
+      {
+       "key": "accentColor",
+       "title": "Accent color",
+       "description": "A hex color such as #E91E63.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "#E91E63",
+       "values": {
+        "Pink": "#E91E63",
+        "Red": "#F44336",
+        "Orange": "#FF9800",
+        "Green": "#4CAF50",
+        "Blue": "#2196F3",
+        "Purple": "#9C27B0"
+       }
+      }
+     ],
+     "versions": [
+      "at.bitfire.davdroid@4.5.24.1-ose"
+     ]
+    },
+    {
+     "name": "Skip Setup Screens",
+     "description": "Closes the setup screens as soon as they open. Set permissions and battery optimization yourself.",
+     "default": true,
+     "versions": [
+      "at.bitfire.davdroid@4.5.24.1-ose"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "package": "com.mercadolibre",
+ "name": "Mercado Libre",
+ "bundles": [
+  {
+   "repo": "DiogoGra/morphe-patches",
+   "url": "https://github.com/DiogoGra/morphe-patches",
+   "stars": 3,
+   "updated": "2026-10-12",
+   "author": "DiogoGra",
+   "description": "Morphe patches for apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/DiogoGra/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=DiogoGra/morphe-patches",
+   "patches": [
+    {
+     "name": "Dark Theme",
+     "description": "Adds an option to enable a dark theme across native UI and supported public WebViews, preserving brand colors and media.",
+     "default": true,
+     "versions": [
+      "com.mercadolibre@10.574.1"
+     ]
+    },
+    {
+     "name": "Replace Videos with My purchases",
+     "description": "Replaces the Videos tab with the native My purchases tab and places it in the center. Keeps the cart tab and its badge.",
+     "versions": [
+      "com.mercadolibre@10.574.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

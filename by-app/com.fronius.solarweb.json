@@ -1,0 +1,26 @@
+{
+ "package": "com.fronius.solarweb",
+ "name": "SOLARWEB",
+ "bundles": [
+  {
+   "repo": "mattiasploesch-cpu/mattis-patches",
+   "url": "https://github.com/mattiasploesch-cpu/mattis-patches",
+   "stars": 1,
+   "updated": "2026-12-30",
+   "author": "mattiasploesch-cpu",
+   "description": "Matti's Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/mattiasploesch-cpu/mattis-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mattiasploesch-cpu/mattis-patches",
+   "patches": [
+    {
+     "name": "Replace Strings",
+     "description": "Replace Fronius with Onkel",
+     "default": true,
+     "versions": [
+      "com.fronius.solarweb@4.2.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

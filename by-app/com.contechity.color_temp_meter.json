@@ -1,0 +1,27 @@
+{
+ "package": "com.contechity.color_temp_meter",
+ "name": "White Balance Kelvin Meter",
+ "bundles": [
+  {
+   "repo": "yuuki-kagura/morphe-patches",
+   "url": "https://github.com/yuuki-kagura/morphe-patches",
+   "stars": 1,
+   "updated": "2026-11-23",
+   "author": "yuuki-kagura",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/yuuki-kagura/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=yuuki-kagura/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Reports an active \"pro\" entitlement to the Flutter side so every Pro feature (calibration, custom white balance presets, extra measurement modes, ad free usage) is unlocked without a RevenueCat purchase.",
+     "default": true,
+     "versions": [
+      "com.contechity.color_temp_meter@3.15.0",
+      "com.contechity.color_temp_meter@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

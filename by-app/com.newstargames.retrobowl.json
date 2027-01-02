@@ -1,0 +1,33 @@
+{
+ "package": "com.newstargames.retrobowl",
+ "name": "Retro Bowl",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Free Coaching Credits",
+     "description": "Grants the paid Coaching Credit packs automatically each time the game launches.",
+     "versions": [
+      "com.newstargames.retrobowl@1.6.54"
+     ]
+    },
+    {
+     "name": "Unlock Full Version",
+     "description": "Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, kickoff returns and 25 Coaching Credits.",
+     "default": true,
+     "versions": [
+      "com.newstargames.retrobowl@1.6.54"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "package": "com.playstack.balatro.android",
+ "name": "Balatro (AN1 or APKVision)",
+ "bundles": [
+  {
+   "repo": "smtgpm/morphe-patches-smtgpm",
+   "url": "https://github.com/smtgpm/morphe-patches-smtgpm",
+   "stars": 5,
+   "updated": "2026-12-31",
+   "author": "smtgpm",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/smtgpm/morphe-patches-smtgpm/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=smtgpm/morphe-patches-smtgpm",
+   "patches": [
+    {
+     "name": "In-game mods",
+     "description": "Adds a Mods tab to Settings with gameplay controls and optional content packs.",
+     "default": true,
+     "versions": [
+      "com.playstack.balatro.android@1.9"
+     ]
+    },
+    {
+     "name": "In-game mods (Play Store)",
+     "description": "Adds a Mods tab to Settings with gameplay controls and optional content packs.",
+     "versions": [
+      "com.playstack.balatro.android@1.8 (experimental)"
+     ]
+    },
+    {
+     "name": "Offline sandbox",
+     "description": "Disables Google sign-in, cloud saves, the offline warning, tracking and billing. Removes network access and keeps only vibration and the app’s private receiver permission.",
+     "default": true,
+     "versions": [
+      "com.playstack.balatro.android@1.9"
+     ]
+    },
+    {
+     "name": "Pokermon",
+     "description": "Downloads and verifies Pokermon and Steamodded from GitHub (55 MB) for the in-game Mods catalog.",
+     "versions": [
+      "com.playstack.balatro.android@1.9"
+     ]
+    },
+    {
+     "name": "Pokermon (Play Store)",
+     "description": "Downloads and verifies Pokermon and Steamodded from GitHub (55 MB) for the in-game Mods catalog.",
+     "versions": [
+      "com.playstack.balatro.android@1.8 (experimental)"
+     ]
+    },
+    {
+     "name": "Remove potential malicious code (AN1 or APKVision)",
+     "description": "Removes the AN1 updater and toast or the APKVision startup loader, plus the shared string library.",
+     "default": true,
+     "versions": [
+      "com.playstack.balatro.android@1.9"
+     ]
+    },
+    {
+     "name": "Skip intro animation",
+     "description": "Opens the main menu directly at launch, without the animated logo and the menu's entrance animation.",
+     "default": true,
+     "versions": [
+      "com.playstack.balatro.android@1.9"
+     ]
+    },
+    {
+     "name": "Skip intro animation (Play Store)",
+     "description": "Opens the main menu directly at launch, without the animated logo and the menu's entrance animation.",
+     "versions": [
+      "com.playstack.balatro.android@1.8 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "package": "com.requapp.requ",
+ "name": "AttaPoll",
+ "bundles": [
+  {
+   "repo": "taee0/ForgePatches",
+   "url": "https://github.com/taee0/ForgePatches",
+   "stars": 1,
+   "updated": "2027-01-01",
+   "author": "taee0",
+   "description": "Custom Morphe patches by gimmejimmi",
+   "changelogUrl": "https://raw.githubusercontent.com/taee0/ForgePatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=taee0/ForgePatches",
+   "patches": [
+    {
+     "name": "AttaPoll local VPN detection",
+     "description": "Changes local VPN status checks in AttaPoll and AppsFlyer for AttaPoll 6.6.3. Server-side checks may still apply.\n\nUse Morphe patches. Doesn't work alone. Google sign-in won't work, tried microgre - didnt work; use email sign-in instead",
+     "default": true,
+     "versions": [
+      "com.requapp.requ@6.6.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

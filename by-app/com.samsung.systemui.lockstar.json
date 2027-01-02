@@ -1,0 +1,40 @@
+{
+ "package": "com.samsung.systemui.lockstar",
+ "name": "LockStar",
+ "bundles": [
+  {
+   "repo": "sebsebseb9b/lockstar-clock-patch",
+   "url": "https://github.com/sebsebseb9b/lockstar-clock-patch",
+   "stars": 2,
+   "updated": "2026-11-12",
+   "author": "sebsebseb9b",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sebsebseb9b/lockstar-clock-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sebsebseb9b/lockstar-clock-patch",
+   "patches": [
+    {
+     "name": "Center lock screen clock",
+     "description": "Anchors the lock screen clock to the horizontal center of the screen. Your vertical position is kept. Re-save the clock in LockStar after installing.",
+     "default": true,
+     "versions": [
+      "com.samsung.systemui.lockstar@9.5.00.0"
+     ]
+    },
+    {
+     "name": "Re-sign only (test)",
+     "description": "Does nothing. Select only this patch to test whether a re-signed LockStar opens at all.",
+     "versions": [
+      "com.samsung.systemui.lockstar@9.5.00.0"
+     ]
+    },
+    {
+     "name": "Use default clock position",
+     "description": "Alternative to 'Center lock screen clock': makes SystemUI use its stock (centered) clock position. Your vertical position is not kept. Enable only one of the two.",
+     "versions": [
+      "com.samsung.systemui.lockstar@9.5.00.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

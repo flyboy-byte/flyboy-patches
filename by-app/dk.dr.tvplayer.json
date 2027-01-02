@@ -1,0 +1,28 @@
+{
+ "package": "dk.dr.tvplayer",
+ "name": "DRTV",
+ "bundles": [
+  {
+   "repo": "zenthora/drtv-morphe-patches",
+   "url": "https://github.com/zenthora/drtv-morphe-patches",
+   "stars": 3,
+   "updated": "2026-11-15",
+   "author": "zenthora",
+   "description": "Permanent dark theme patch for the DRTV Android TV app (dk.dr.tvplayer)",
+   "changelogUrl": "https://raw.githubusercontent.com/zenthora/drtv-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=zenthora/drtv-morphe-patches",
+   "patches": [
+    {
+     "name": "Dark theme",
+     "description": "Applies a permanent dark theme across all views, cards, carousels, and dialogs in DRTV.",
+     "default": true,
+     "versions": [
+      "dk.dr.tvplayer@any (experimental)",
+      "dk.dr.tvplayer@4.39.0",
+      "dk.dr.tvplayer@4.40.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "package": "jp.co.yamahamotor.yamahamotorcycleconnect.sccu",
+ "name": "Y-Connect",
+ "bundles": [
+  {
+   "repo": "Plyrs1/morphe-patches",
+   "url": "https://github.com/Plyrs1/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-19",
+   "author": "Plyrs1",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Plyrs1/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Plyrs1/morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Debuggable",
+     "description": "Sets android:debuggable=\"true\" on the application element in AndroidManifest.xml.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "jp.co.yamahamotor.yamahamotorcycleconnect.sccu@3.9.0",
+      "jp.co.yamahamotor.yamahamotorcycleconnect.sccu@any (experimental)"
+     ]
+    },
+    {
+     "name": "Inject Frida Gadget",
+     "description": "Embeds libfrida-gadget.so (arm64-v8a) and its config into the APK and loads it in SccuApplication.onCreate().",
+     "default": true,
+     "preRelease": true,
+     "options": [
+      {
+       "key": "fridaVersion",
+       "title": "Frida Version",
+       "description": "Frida release version to download if gadgetPath is not set.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "17.30.2",
+       "values": null
+      },
+      {
+       "key": "gadgetPath",
+       "title": "Local Frida Gadget Path",
+       "description": "Optional path to a local arm64-v8a libfrida-gadget.so file (skips download).",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "listenAddress",
+       "title": "Listen Address",
+       "description": "IP address for Frida Gadget listener.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "127.0.0.1",
+       "values": null
+      },
+      {
+       "key": "listenPort",
+       "title": "Listen Port",
+       "description": "TCP port for Frida Gadget listener.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 27042,
+       "values": null
+      },
+      {
+       "key": "pauseOnLaunch",
+       "title": "Pause on Launch",
+       "description": "If true, sets on_load=\"wait\" so Frida must attach before app startup continues.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "jp.co.yamahamotor.yamahamotorcycleconnect.sccu@3.9.0",
+      "jp.co.yamahamotor.yamahamotorcycleconnect.sccu@any (experimental)"
+     ]
+    },
+    {
+     "name": "Optional Permissions",
+     "description": "Makes all blocking runtime permission checks optional so Y-Connect features remain usable when permissions are denied.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "jp.co.yamahamotor.yamahamotorcycleconnect.sccu@3.9.0",
+      "jp.co.yamahamotor.yamahamotorcycleconnect.sccu@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

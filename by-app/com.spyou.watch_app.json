@@ -1,0 +1,26 @@
+{
+ "package": "com.spyou.watch_app",
+ "name": "Zangetsu",
+ "bundles": [
+  {
+   "repo": "kabukabu-a11y/force-tv-patches",
+   "url": "https://github.com/kabukabu-a11y/force-tv-patches",
+   "stars": 5,
+   "updated": "2026-12-17",
+   "author": "kabukabu-a11y",
+   "description": "Morphe patches that make any Android app treat your device as an Android TV",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=kabukabu-a11y/force-tv-patches",
+   "patches": [
+    {
+     "name": "Force TV mode for Zangetsu",
+     "description": "Makes Zangetsu treat the device as an Android TV, so the regular phone build shows its TV interface on any device, without the yellow focus box phones draw, in fullscreen.",
+     "default": true,
+     "versions": [
+      "com.spyou.watch_app@2.3.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

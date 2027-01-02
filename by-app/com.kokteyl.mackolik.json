@@ -1,0 +1,34 @@
+{
+ "package": "com.kokteyl.mackolik",
+ "name": "Mackolik",
+ "bundles": [
+  {
+   "repo": "farm911-tech/farm911tech-Patches",
+   "url": "https://github.com/farm911-tech/farm911tech-Patches",
+   "stars": 3,
+   "updated": "2027-01-01",
+   "author": "farm911-tech",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/farm911-tech/farm911tech-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=farm911-tech/farm911tech-Patches",
+   "patches": [
+    {
+     "name": "Remove Ads",
+     "description": "Disables Mackolik ads by forcing the ads-blocked gates (wr/b i/S0) and the overlay interstitial gate (wr/b A2) to true. Tested on 8.5.9 (8590).",
+     "default": true,
+     "versions": [
+      "com.kokteyl.mackolik@8.5.9"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Mackolik PRO by forcing the ads-blocked/PRO gates (wr/b i/S0), the pro-account prefs (R/Z) and the per-sport isPro header getters to true. Tested on 8.5.9 (8590).",
+     "default": true,
+     "versions": [
+      "com.kokteyl.mackolik@8.5.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

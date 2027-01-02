@@ -1,0 +1,34 @@
+{
+ "package": "com.iptvprostreamplayer.v1",
+ "name": "IPTV Pro Stream Player",
+ "bundles": [
+  {
+   "repo": "Okazakee/iptv-morphe-patches",
+   "url": "https://github.com/Okazakee/iptv-morphe-patches",
+   "stars": 5,
+   "updated": "2026-11-26",
+   "author": "Okazakee",
+   "description": "Morphe patches - Unlock Pro for IPTV Pro Stream Player (com.iptvprostreamplayer.v1)",
+   "changelogUrl": "https://raw.githubusercontent.com/Okazakee/iptv-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Okazakee/iptv-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro (IPTV)",
+     "description": "Deactivates subscription_needed, forces the pro entitlement active, and spoofs Google Play for app-internal installer-source checks.",
+     "default": true,
+     "versions": [
+      "com.iptvprostreamplayer.v1@1.2.7",
+      "com.iptvprostreamplayer.v1@2.7.17",
+      "com.iptvprostreamplayer.v1@2.7.21",
+      "com.iptvprostreamplayer.v1@2.7.24",
+      "com.iptvprostreamplayer.v1@2.7.27",
+      "com.iptvprostreamplayer.v1@2.7.28",
+      "com.iptvprostreamplayer.v1.fr@2.7.21",
+      "com.iptvprostreamplayer.v1.fr@2.7.24",
+      "com.iptvprostreamplayer.v1.fr@2.7.28"
+     ]
+    }
+   ]
+  }
+ ]
+}

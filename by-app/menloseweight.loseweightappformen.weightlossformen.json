@@ -1,0 +1,116 @@
+{
+ "package": "menloseweight.loseweightappformen.weightlossformen",
+ "name": "Lose Weight App for Men",
+ "bundles": [
+  {
+   "repo": "Entree3k/Morning-Entree-Patches",
+   "url": "https://github.com/Entree3k/Morning-Entree-Patches",
+   "stars": 69,
+   "updated": "2026-12-22",
+   "author": "Entree3k",
+   "description": "A collection of unofficial Android patches built with the Morphe framework. Patches are for educational purposes only, modifying apps can be against terms and services",
+   "changelogUrl": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches",
+   "patches": [
+    {
+     "name": "Enable Premium",
+     "description": "Unlocks Lose Weight App for Men Premium. Use with Spoof App Signature",
+     "default": true,
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.37"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ray1997/morphe-patches",
+   "url": "https://github.com/ray1997/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-27",
+   "author": "ray1997",
+   "description": "Ray's Patches - Icon replace",
+   "changelogUrl": "https://raw.githubusercontent.com/ray1997/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ray1997/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove sound effects",
+     "description": "Mutes the workout cheer and countdown cues. Music, video and voice guidance are unchanged.",
+     "default": true,
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.37"
+     ]
+    },
+    {
+     "name": "Self-hosted sync",
+     "description": "Syncs the cloud backup through a self-hosted server instead of Google Firebase Storage. You need to host a private sync server.",
+     "default": true,
+     "options": [
+      {
+       "key": "storageUrl",
+       "title": "Storage server URL",
+       "description": "Base URL of the self-hosted Firebase Storage server, ending in /v0. See https://git.toonwk.uk/ray1997/fit-sync for the Docker setup and guide.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.37"
+     ]
+    },
+    {
+     "name": "Sync without sign-in",
+     "description": "Syncs the cloud backup without signing in to Google. Forces the signed-in check on and pins the backup id to \"local\". Use with a self-hosted sync server (Self-hosted sync patch).",
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.37"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "binolus/bino-morphe-patch",
+   "url": "https://github.com/binolus/bino-morphe-patch",
+   "stars": 2,
+   "updated": "2027-01-01",
+   "author": "binolus",
+   "description": "Open-source Kotlin Morphe patches for Android apps (Badminton 27, Yoga for Weight Loss, Lose Weight App for Men, Warung Life Simulator) with MicroG-RE Google login.",
+   "changelogUrl": "https://raw.githubusercontent.com/binolus/bino-morphe-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=binolus/bino-morphe-patch",
+   "patches": [
+    {
+     "name": "Bypass certificate checks",
+     "description": "Makes the app's signature checks see the original signing certificate.",
+     "default": true,
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.45"
+     ]
+    },
+    {
+     "name": "Bypass native signature check",
+     "description": "Disables the native liblpcore signature check so the repatched APK can decrypt its resources.",
+     "default": true,
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.45"
+     ]
+    },
+    {
+     "name": "Google login via MicroG-RE",
+     "description": "Routes Google sign-in to MicroG-RE (supports both the app.revanced.android.gms and app.morphe.android.gms packages). Requires MicroG-RE installed and signed in.",
+     "default": true,
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.45"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium features and removes ads by forcing the premium check to true.",
+     "default": true,
+     "versions": [
+      "menloseweight.loseweightappformen.weightlossformen@2.4.45"
+     ]
+    }
+   ]
+  }
+ ]
+}

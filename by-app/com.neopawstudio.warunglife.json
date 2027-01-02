@@ -1,0 +1,299 @@
+{
+ "package": "com.neopawstudio.warunglife",
+ "name": "Warung Life Simulator",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 53,
+   "updated": "2027-01-02",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Clone",
+     "description": "Installs the app as a separate app next to the Play Store version, under its own name. Progress is not shared between the two.",
+     "category": "Mods",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the launcher icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Warung Life Simulator (Clone)",
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package the clone installs as. Lowercase letters, digits and underscores, starting with a letter; dots separate parts. A different name installs another clone.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.neopawstudio.warunglife.fakh",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Daily bonus",
+     "description": "Adds money to your wallet at the start of every day.",
+     "default": true,
+     "category": "Mods",
+     "options": [
+      {
+       "key": "amount",
+       "title": "Amount",
+       "description": "The money added at the start of each day, in rupiah.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 1000000,
+       "values": {
+        "Rp10000": 10000,
+        "Rp50000": 50000,
+        "Rp100000": 100000,
+        "Rp200000": 200000,
+        "Rp1000000": 1000000,
+        "Rp2000000": 2000000
+       }
+      }
+     ],
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics, crash reporting, Play Integrity checks, and device-ID telemetry, and spoofs the Android device ID. Google cloud save still works.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Makes \"Tautkan akun\" with Google work by signing in through Morphe MicroG (or legacy ReVanced MicroG) (GmsCore) instead of Google Play services, so the warung saved to your Google account comes back. Needs Morphe MicroG (or legacy ReVanced MicroG) installed and signed in to a Google account.",
+     "default": true,
+     "category": "Mods",
+     "options": [
+      {
+       "key": "gmsCoreProvider",
+       "title": "GmsCore provider",
+       "description": "Use Morphe for MicroG 8.0 or ReVanced for the legacy app.revanced.android.gms package.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Morphe",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Instant ad rewards",
+     "description": "Gives the rewards of rewarded ads without watching them and skips the level-up ads.",
+     "default": true,
+     "category": "Mods",
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Legendary fish chance",
+     "description": "Makes the legendary fish (Ikan dewa) bite more often than the usual 0.6% of catches.",
+     "default": true,
+     "category": "Mods",
+     "options": [
+      {
+       "key": "chance",
+       "title": "Chance (%)",
+       "description": "The chance in percent that a fish that bites is the legendary fish. The game's own chance is 0.6%.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 75,
+       "values": {
+        "5%": 5,
+        "10%": 10,
+        "25%": 25,
+        "50%": 50,
+        "75%": 75,
+        "100%": 100
+       }
+      }
+     ],
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Sales income multiplier",
+     "description": "Makes every sale to a customer pay several times its price.",
+     "default": true,
+     "category": "Mods",
+     "options": [
+      {
+       "key": "multiplier",
+       "title": "Multiplier",
+       "description": "How many times the price a sale pays.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 2,
+       "values": {
+        "2x": 2,
+        "3x": 3,
+        "4x": 4,
+        "5x": 5,
+        "10x": 10,
+        "20x": 20,
+        "50x": 50,
+        "100x": 100
+       }
+      }
+     ],
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Themed icon",
+     "description": "Adds the themed app icon of Android 13 and later, which follows the wallpaper colors.",
+     "default": true,
+     "category": "Theme",
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Unlimited ad rewards",
+     "description": "Lets you use the energy refill and the upgrade discount of rewarded ads as often as you like, instead of once a day and six times per upgrade.",
+     "default": true,
+     "category": "Mods",
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Unlock tester outfit",
+     "description": "Unlocks the Kaos & sarung outfit that is a reward for the game's testers.",
+     "default": true,
+     "category": "Mods",
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "binolus/bino-morphe-patch",
+   "url": "https://github.com/binolus/bino-morphe-patch",
+   "stars": 2,
+   "updated": "2027-01-01",
+   "author": "binolus",
+   "description": "Open-source Kotlin Morphe patches for Android apps (Badminton 27, Yoga for Weight Loss, Lose Weight App for Men, Warung Life Simulator) with MicroG-RE Google login.",
+   "changelogUrl": "https://raw.githubusercontent.com/binolus/bino-morphe-patch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=binolus/bino-morphe-patch",
+   "patches": [
+    {
+     "name": "Clone",
+     "description": "Installs the app as a separate app next to the Play Store version, under its own name. Progress is not shared between the two.",
+     "category": "Mods",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "The name shown under the launcher icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "Warung Life Simulator (Clone)",
+       "values": null
+      },
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "The package the clone installs as. Lowercase letters, digits and underscores, starting with a letter; dots separate parts. A different name installs another clone.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.neopawstudio.warunglife.bino",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Turns off analytics, crash reporting, Play Integrity checks, and device-ID telemetry, and spoofs the Android device ID. Google cloud save still works.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Google login via MicroG-RE",
+     "description": "Makes \"Tautkan akun\" with Google work by signing in through MicroG-RE (supports both the app.revanced.android.gms and app.morphe.android.gms packages) instead of Google Play services, so the warung saved to your Google account comes back. Requires MicroG-RE installed and signed in to a Google account.",
+     "default": true,
+     "category": "Mods",
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Instant ad rewards",
+     "description": "Gives the rewards of rewarded ads without watching them and skips the level-up ads.",
+     "default": true,
+     "category": "Mods",
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Legendary fish chance",
+     "description": "Makes the legendary fish (Ikan dewa) bite more often than the usual 0.6% of catches.",
+     "default": true,
+     "category": "Mods",
+     "options": [
+      {
+       "key": "chance",
+       "title": "Chance (%)",
+       "description": "The chance in percent (1-100) that a fish that bites is the legendary fish. The game's own chance is 0.6%.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "75",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Skip intro",
+     "description": "Skips the opening logo/intro videos and goes straight to the menu (the tap-to-skip delay too).",
+     "default": true,
+     "category": "Mods",
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    },
+    {
+     "name": "Warga Peduli status (local)",
+     "description": "Turns on the local supporter status (gold shop name, supporter code). The Warga Peduli title on the online board is decided by the server and is not changed.",
+     "default": true,
+     "category": "Mods",
+     "versions": [
+      "com.neopawstudio.warunglife@2.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

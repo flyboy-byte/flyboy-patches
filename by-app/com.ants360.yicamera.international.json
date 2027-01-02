@@ -1,0 +1,174 @@
+{
+ "package": "com.ants360.yicamera.international",
+ "name": "YI Home",
+ "bundles": [
+  {
+   "repo": "prat89/Yi-Home-Patches",
+   "url": "https://github.com/prat89/Yi-Home-Patches",
+   "stars": 1,
+   "updated": "2026-12-25",
+   "author": "prat89",
+   "description": "Independent Morphe patches for YI Home - cleaner interface, dark mode, app cloning and enhanced camera playback.",
+   "changelogUrl": "https://raw.githubusercontent.com/prat89/Yi-Home-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=prat89/Yi-Home-Patches",
+   "patches": [
+    {
+     "name": "Auto-play SD card recordings",
+     "description": "Adds an App Settings switch to play eligible SD recordings directly with a stable player header and unified loading screen, using the original SD action.",
+     "default": true,
+     "category": "​Video & Playback",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Clone app",
+     "description": "Installs YI Home Clone beside the original, with its own package, provider authorities, permissions and local app data.",
+     "default": true,
+     "category": "General",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Dark mode",
+     "description": "Adds a Dark Mode switch to App Settings (Android 12+). Uses Android Force Dark.",
+     "default": true,
+     "category": "​Appearance & Interface",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Default video quality",
+     "description": "Selects Auto or the highest supported live quality up to your preference for each direct camera connection.",
+     "category": "​Video & Playback",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Digital zoom",
+     "description": "Adds local focal-point pinch-to-zoom and drag for the received single-camera image (1–4x).",
+     "category": "​Video & Playback",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Fix SD card playback seeking",
+     "description": "Adds an App Settings switch for improved SD recording and timeline seeking, timestamp verification, and bounded retries.",
+     "default": true,
+     "category": "​Video & Playback",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Fix player overlay",
+     "description": "Fixes playback-controls shade and restores the portrait video layout after rotation.",
+     "default": true,
+     "category": "​Video & Playback",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Hide AI tab",
+     "description": "Hides the AI button in bottom navigation and lets the remaining tabs distribute their width equally.",
+     "default": true,
+     "category": "​Appearance & Interface",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Hide Activity risk banner",
+     "description": "Hides Know what matters / Unlock in Activity without changing risk filters or alerts.",
+     "default": true,
+     "category": "​Appearance & Interface",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Hide Explore section",
+     "description": "Hides the Explore heading and promotional cards on Home.",
+     "default": true,
+     "category": "​Appearance & Interface",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Hide Kami Cloud promotion",
+     "description": "Hides the entire Kami Cloud card in Account, including Try Free, Purchase Another Plan and Order History.",
+     "default": true,
+     "category": "​Ads & Promotions",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Hide floating assistant",
+     "description": "Prevents creation of the floating support robot and its expandable feedback bubble.",
+     "default": true,
+     "category": "​Appearance & Interface",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Picture-in-Picture",
+     "description": "Adds an optional native Picture-in-Picture mode for single-camera preview (Android 8+).",
+     "default": true,
+     "category": "​Video & Playback",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Blocks ads, promotional popups and banners; disables advertising consent locally. Does not unlock paid features.",
+     "default": true,
+     "category": "​Ads & Promotions",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Video quality selection",
+     "description": "Allows requesting available live video resolutions over a direct camera connection. Device support may vary.",
+     "category": "​Video & Playback",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    },
+    {
+     "name": "Video stream information",
+     "description": "Adds an optional stream information button with live refresh of available playback statistics.",
+     "category": "​Video & Playback",
+     "versions": [
+      "com.ants360.yicamera.international@7.0.4_20261208034542",
+      "com.ants360.yicamera.international@7.0.5_20261223112652"
+     ]
+    }
+   ]
+  }
+ ]
+}

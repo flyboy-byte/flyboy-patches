@@ -1,0 +1,64 @@
+{
+ "package": "de.knowunity.app",
+ "name": "Knowunity",
+ "bundles": [
+  {
+   "repo": "mich111discord/MightyMichs-Patches",
+   "url": "https://github.com/mich111discord/MightyMichs-Patches",
+   "stars": 96,
+   "updated": "2027-01-01",
+   "author": "mich111discord",
+   "description": "Making patches for play store apps and manyyyyy others :)",
+   "changelogUrl": "https://raw.githubusercontent.com/mich111discord/MightyMichs-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mich111discord/MightyMichs-Patches",
+   "patches": [
+    {
+     "name": "Bypass Play installer check",
+     "description": "Skips client checks that force a Google Play reinstall after sideload (installer package, force-update, redirect-to-Play). Soft-success.",
+     "default": true,
+     "versions": [
+      "de.knowunity.app@6.49.6",
+      "de.knowunity.app@6.49.5 (experimental)",
+      "de.knowunity.app@6.49.4 (experimental)",
+      "de.knowunity.app@6.48.5 (experimental)",
+      "de.knowunity.app@6.50.0 (experimental)",
+      "de.knowunity.app@6.51.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks Knowunity Pro (and optional Max flags) via local isPro / isMax / RevenueCat isActive gates. Soft-success on 6.49.6.",
+     "default": true,
+     "options": [
+      {
+       "key": "unlockPro",
+       "title": "Unlock Pro",
+       "description": "Force Pro / isPro style entitlement flags.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockMax",
+       "title": "Unlock Max (experimental)",
+       "description": "Also force isMax-style flags. Max is legacy for many accounts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "de.knowunity.app@6.49.6",
+      "de.knowunity.app@6.49.5 (experimental)",
+      "de.knowunity.app@6.49.4 (experimental)",
+      "de.knowunity.app@6.48.5 (experimental)",
+      "de.knowunity.app@6.50.0 (experimental)",
+      "de.knowunity.app@6.51.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

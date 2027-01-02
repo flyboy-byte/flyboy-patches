@@ -1,0 +1,144 @@
+{
+ "package": "com.yoosee",
+ "name": "Yoosee",
+ "bundles": [
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 75,
+   "updated": "2026-12-28",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Yoosee AMOLED Black Theme",
+     "description": "Forces true-black screen surfaces with dark-gray cards and bottom bar, and turns black text light gray (AMOLED-friendly).",
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    },
+    {
+     "name": "Yoosee Remove Ads",
+     "description": "Removes the opening ad, banners and rewarded videos, and stops the ad service from starting.",
+     "default": true,
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    },
+    {
+     "name": "Yoosee Remove Pop-ups",
+     "description": "Hides the promotional notice window, promo banners and the floating promotion icons.",
+     "default": true,
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "longhangoc/yoosee-morphe-patches",
+   "url": "https://github.com/longhangoc/yoosee-morphe-patches",
+   "stars": 1,
+   "updated": "2027-01-02",
+   "author": "longhangoc",
+   "description": "Custom Morphe patches for Yoosee (com.yoosee 6.48.1) with in-app Mod Settings",
+   "changelogUrl": "https://raw.githubusercontent.com/longhangoc/yoosee-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=longhangoc/yoosee-morphe-patches",
+   "patches": [
+    {
+     "name": "Block Yoosee Ad & Sensors Tracking",
+     "description": "Disables ad impression uploads, SensorsData tracking, Firebase Analytics events, and Bugly crash reporting. Controlled from in-app Mod Settings.",
+     "default": true,
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    },
+    {
+     "name": "Block Yoosee Ads",
+     "description": "Blocks Splash, Banner, Floating Banner, and optionally Rewarded ads, H5/Mall tab, and FreeAdButton. Controlled from in-app Mod Settings.",
+     "default": true,
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    },
+    {
+     "name": "Block Yoosee Promo Banners & Popups",
+     "description": "Hides first-party promotion banners (home, my page, event, monitor), corner floating promo icons, and fullscreen promo popups (AI, community, gifts) served by NoticeMgrApiImpl.",
+     "default": true,
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    },
+    {
+     "name": "Clean Yoosee UI",
+     "description": "Hides expired/inactive Cloud & 4G badges on camera cards, cleans up promotional cards on the My tab (Equity Services, My Orders, SVIP, Coins), and optionally hides the support headset icon. Controlled from in-app Mod Settings.",
+     "default": true,
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    },
+    {
+     "name": "Disable Yoosee App Updates",
+     "description": "Disables in-app update checks and update prompt dialogs so the patched app is not overwritten. Controlled from in-app Mod Settings.",
+     "default": true,
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Redirects Google Play Services & Google Sign-In (AndroidX Credential Manager -> IdentitySignInService) to Morphe MicroG-RE (app.morphe.android.gms) with signature spoofing.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Target package name when patching. Keep 'app.morphe.com.yoosee' to install alongside the official Yoosee app, or set to 'com.yoosee' to replace it.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "app.morphe.com.yoosee",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    },
+    {
+     "name": "Yoosee Camera & Player Enhancements",
+     "description": "Removes the Yoosee logo watermark from camera snapshots/recordings, controls hardware video decoding (Live & SD playback), keeps the screen awake while viewing cameras, and removes FLAG_SECURE screenshot restrictions. Controlled from in-app Mod Settings.",
+     "default": true,
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    },
+    {
+     "name": "Yoosee Fast Start",
+     "description": "Removes ad/tracking startup providers from AndroidManifest.xml, skips ad SDK initialization on launch when all ads including rewarded ones are blocked, and removes the forced 500ms splash screen delay for faster startup and lower RAM usage.",
+     "default": true,
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    },
+    {
+     "name": "Yoosee Mod Settings",
+     "description": "Adds a customizable 'Cài đặt Yoosee Mod' menu inside Yoosee Settings (and long-press shortcut on the gear icon).",
+     "default": true,
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    },
+    {
+     "name": "Yoosee Text-to-Speech Talk",
+     "description": "Adds a function next to Talk in the camera live view that speaks typed text through the camera speaker, using the phone's text-to-speech voices.",
+     "default": true,
+     "versions": [
+      "com.yoosee@6.48.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

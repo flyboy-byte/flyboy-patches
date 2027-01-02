@@ -1,0 +1,156 @@
+{
+ "package": "jp.co.bandainamcoent.BNEI0242",
+ "name": "デレステ",
+ "bundles": [
+  {
+   "repo": "koonplo/dimen",
+   "url": "https://github.com/koonplo/dimen",
+   "stars": 1,
+   "updated": "2026-12-29",
+   "author": "koonplo",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/koonplo/dimen/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=koonplo/dimen",
+   "patches": [
+    {
+     "name": "Change app icon",
+     "description": "Replaces the app launcher icon (adaptive foreground/background and legacy icons) with a bundled icon or a custom icon folder.",
+     "options": [
+      {
+       "key": "icon",
+       "title": "App icon",
+       "description": "Bundled launcher icon preset to apply when no custom icon folder is set.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "default",
+       "values": {
+        "Default (Shibuya Rin)": "default"
+       }
+      },
+      {
+       "key": "customIconFolder",
+       "title": "Custom icon folder",
+       "description": "Optional folder containing mipmap-* subfolders (or a res/ folder with them) holding app_icon.png, app_icon_round.png, ic_launcher_foreground.png, and ic_launcher_background.png. Overrides the bundled preset when set.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Change app name",
+     "description": "Changes the app name shown on the home screen and in system settings.",
+     "options": [
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Custom name displayed for the app on the home screen and in Android settings.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "デレステHQ",
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Clone app",
+     "description": "Changes the app package name so the patched game can be installed alongside the original app or another clone.",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Unique Android package name for the cloned app.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "jp.co.bandainamcoent.BNEI0346",
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "High resolution",
+     "description": "Unlocks native device rendering resolution and 3D Rich graphics quality for 3D Live, MV, Photo Studio, and Starlight Spot, and optionally removes ultrawide and vertical letterboxing.",
+     "default": true,
+     "options": [
+      {
+       "key": "photoStudioScale",
+       "title": "Photo Studio resolution scale",
+       "description": "Resolution multiplier applied in classic Photo Studio (GetGalleryPsResolution). Higher scales increase GPU and memory usage.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "1x",
+       "values": {
+        "1x (Native)": "1x",
+        "1.5x": "1.5x",
+        "2x": "2x"
+       }
+      },
+      {
+       "key": "unlockRichGraphics",
+       "title": "Unlock 3D Rich & GPU quality tier",
+       "description": "Forces GPU quality to Level 4 (prevents 0.5x half-resolution fallback on unlisted GPUs), marks 3D Rich as recommended, and enables the High Resolution UI option.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removeLetterbox",
+       "title": "Remove letterboxing",
+       "description": "Removes 16:9 / 3:4 black bars and ultrawide Hor- FOV cropping across UI, 3D Live, MV, Vertical Live, and Photo Studio.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockStarlightSpotResolution",
+       "title": "Unlock Starlight Spot resolution",
+       "description": "Unlocks native resolution in Starlight Spot (Photo Studio Re, Live VR, and 3D Spot scenes) while keeping 4K/8K screenshot scaling and VR stereo mode intact.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "unlockMenuResolution",
+       "title": "Unlock non-live menu/room resolution",
+       "description": "Removes the 1280px cap in home, room, and menu scenes (QualityManager.LimitResolution). Off by default because 2D UI assets target 720p and higher menu resolution uses more battery.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Unlock frame rate",
+     "description": "Unlocks the frame rate limit across menus, 3D/2D live stages, MVs, and Photo Studio and synchronizes Photo Studio spring physics to the selected frame rate. Values above 60 FPS require a high-refresh-rate display.",
+     "default": true,
+     "options": [
+      {
+       "key": "targetFrameRate",
+       "title": "Target frame rate",
+       "description": "Target frame rate applied globally via Application.targetFrameRate. Choose 60 FPS on a 60 Hz display.",
+       "required": true,
+       "type": "kotlin.Int",
+       "default": 120,
+       "values": {
+        "60 FPS": 60,
+        "90 FPS": 90,
+        "120 FPS": 120,
+        "144 FPS": 144
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

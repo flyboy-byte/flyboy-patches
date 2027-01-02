@@ -1,0 +1,51 @@
+{
+ "package": "com.etsy.android",
+ "name": "Etsy",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 1018,
+   "updated": "2027-01-01",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Block shop",
+     "description": "Adds Block shop to a listing's menu and hides that shop's listings in search and image search results. The same menu unblocks the shop.",
+     "versions": [
+      "com.etsy.android@8.8.0",
+      "com.etsy.android@8.10.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes promoted listings and the \"with Ads\" label from search results.",
+     "default": true,
+     "versions": [
+      "com.etsy.android@8.8.0",
+      "com.etsy.android@8.10.0"
+     ]
+    },
+    {
+     "name": "Remove screenshot restriction",
+     "description": "Allows screenshots and screen recording of checkout and the order confirmation.",
+     "versions": [
+      "com.etsy.android@8.8.0",
+      "com.etsy.android@8.10.0"
+     ]
+    },
+    {
+     "name": "Show You tab",
+     "description": "Adds the You tab with your account, orders and messages to the bottom bar when you are signed in.",
+     "versions": [
+      "com.etsy.android@8.8.0",
+      "com.etsy.android@8.10.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

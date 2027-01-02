@@ -1,0 +1,43 @@
+{
+ "package": "com.brouken.player",
+ "name": "Just (Video) Player",
+ "bundles": [
+  {
+   "repo": "trustosas/morphe-patches",
+   "url": "https://github.com/trustosas/morphe-patches",
+   "stars": 3,
+   "updated": "2027-01-01",
+   "author": "trustosas",
+   "description": "Patches for apps I use daily.",
+   "changelogUrl": "https://raw.githubusercontent.com/trustosas/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=trustosas/morphe-patches",
+   "patches": [
+    {
+     "name": "Open in Just Player share target",
+     "description": "Adds an \"Open Video\" entry to the Android share sheet so a video shared from another app (Gallery, Files, Telegram, ...) plays in Just Player.",
+     "default": true,
+     "versions": [
+      "com.brouken.player@any (experimental)"
+     ]
+    },
+    {
+     "name": "Use title tag instead of filename",
+     "description": "Reads the title from the media's embedded tags instead of forcing the filename, so media session consumers such as scrobblers get the real track title.",
+     "default": true,
+     "versions": [
+      "com.brouken.player@any (experimental)"
+     ]
+    },
+    {
+     "name": "Fix Vorbis cover art with lowercase tags",
+     "description": "Vorbis comment names are case-insensitive, but the player only recognises the cover art tag (METADATA_BLOCK_PICTURE) in capitals. Files tagged \"metadata_block_picture\" (lowercase) showed no cover art. Makes that comparison ignore case.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.brouken.player@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

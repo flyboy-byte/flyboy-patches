@@ -1,0 +1,49 @@
+{
+ "package": "com.sony.songpal.mdr",
+ "name": "Sound Connect",
+ "bundles": [
+  {
+   "repo": "Mouchoir/sound-connect-patches",
+   "url": "https://github.com/Mouchoir/sound-connect-patches",
+   "stars": 2,
+   "updated": "2026-10-23",
+   "author": "Mouchoir",
+   "description": "ReVanced patches for Sony | Sound Connect: block the Speak-to-Chat touch gesture",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Mouchoir/sound-connect-patches",
+   "patches": [
+    {
+     "name": "Block Speak-to-Chat gesture",
+     "description": "Turns Speak-to-Chat back off whenever the headset switches it on by itself, such as the two-finger hold on the WH-1000XM4 touch panel. The other touch controls and the in-app Speak-to-Chat switch keep working.",
+     "default": true,
+     "versions": [
+      "com.sony.songpal.mdr@13.3.0",
+      "com.sony.songpal.mdr@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rafag00/morphe-patches",
+   "url": "https://github.com/rafag00/morphe-patches",
+   "stars": 2,
+   "updated": "2026-11-16",
+   "author": "rafag00",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/rafag00/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rafag00/morphe-patches",
+   "patches": [
+    {
+     "name": "Use patched YouTube Music in Scene",
+     "description": "Redirects the YouTube Music Scene integration to the patched YouTube Music package.",
+     "versions": [
+      "com.sony.songpal.mdr@13.2.1",
+      "com.sony.songpal.mdr@13.2.2",
+      "com.sony.songpal.mdr@13.3.0",
+      "com.sony.songpal.mdr@13.3.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

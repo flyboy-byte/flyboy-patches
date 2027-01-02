@@ -1,0 +1,81 @@
+{
+ "package": "com.pro.cricpk",
+ "name": "CricPK TV",
+ "bundles": [
+  {
+   "repo": "ginDoki19/gin-patches",
+   "url": "https://gitlab.com/ginDoki19/gin-patches",
+   "stars": 4,
+   "updated": "",
+   "author": "ginDoki19",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=ginDoki19/gin-patches",
+   "patches": [
+    {
+     "name": "Hide playback controls at stream open",
+     "description": "Keeps playback controls hidden when a stream opens or switches between embedded and fullscreen. The controls remain available.",
+     "default": true,
+     "versions": [
+      "com.pro.cricpk@2.5"
+     ]
+    },
+    {
+     "name": "Remove ads & restrictions",
+     "description": "Suppresses in-app banners/startup promos and playback-launched external ads, removes the automatic Telegram join prompt, and provides push, update, environment and native/telemetry controls.",
+     "default": true,
+     "options": [
+      {
+       "key": "hidePromoMarquee",
+       "title": "Hide promo announcement bar",
+       "description": "Hides CricPK's scrolling notice bar on the Events and Player screens.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "removePushNotifications",
+       "title": "Remove push notifications",
+       "description": "Disables CricPK push delivery and skips Android notification permission prompts.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassUpdateGate",
+       "title": "Bypass update & force-update screen",
+       "description": "Skips configured update lockouts on Splash startup and Player exit.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassEnvironmentChecks",
+       "title": "Bypass root & sniffer checks",
+       "description": "Bypasses root, capture-app, proxy-certificate and startup tamper lockouts. Enable only if CricPK blocks this device.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripNativeAndTelemetryBloat",
+       "title": "Strip native & telemetry bloat",
+       "description": "Removes selected telemetry components and unused native libraries; Firebase Remote Config and core startup providers are retained.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.pro.cricpk@2.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

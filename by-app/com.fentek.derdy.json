@@ -1,0 +1,27 @@
+{
+ "package": "com.fentek.derdy",
+ "name": "Derdy",
+ "bundles": [
+  {
+   "repo": "early.egg3707/ee-morphe-patches",
+   "url": "https://gitlab.com/early.egg3707/ee-morphe-patches",
+   "stars": 6,
+   "updated": "2026-08-08",
+   "author": "early.egg3707",
+   "description": "",
+   "changelogUrl": "https://gitlab.com/early.egg3707/ee-morphe-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=early.egg3707/ee-morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Enables pro and unlocks all features (Übersetzungen, Notizen, Ordner/PDF) by bypassing pairip DRM via processResponse spoofing, forcing IAP purchase states to PURCHASED, and forcing SharedPreferences & RemoteConfig booleans to true.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.fentek.derdy@0.21.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

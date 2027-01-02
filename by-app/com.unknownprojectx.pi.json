@@ -1,0 +1,42 @@
+{
+ "package": "com.unknownprojectx.pi",
+ "name": "Memorize Pi Digits",
+ "bundles": [
+  {
+   "repo": "Jo-Patches/jo-patches",
+   "url": "https://github.com/Jo-Patches/jo-patches",
+   "stars": 2,
+   "updated": "2026-11-14",
+   "author": "Jo-Patches",
+   "description": "Morphe patch source for Android apps: ad-free and tracker-free builds",
+   "changelogUrl": "https://raw.githubusercontent.com/Jo-Patches/jo-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Jo-Patches/jo-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Disables the Play PairIP license check that forces a re-signed build to the Play Store on launch. Required for a sideloaded (non-root) install of the patched APK.",
+     "default": true,
+     "versions": [
+      "com.unknownprojectx.pi@11.01"
+     ]
+    },
+    {
+     "name": "Remove cross-promotion (Prime Button and game icons)",
+     "description": "Removes the \"Prime Button\" and the six side-panel game icons from the Unity menu scenes (data.unity3d). The objects are deactivated and scaled to zero, so the menu scripts cannot bring them back at runtime. AdMob banner, interstitial and rewarded ads are not touched.",
+     "default": true,
+     "versions": [
+      "com.unknownprojectx.pi@11.01"
+     ]
+    },
+    {
+     "name": "Remove home screen ads",
+     "description": "Removes the AdMob banner ads shown on the home screen pages. All Java entry points (DeviceManager, AdManager, AdmobAdapter) are blocked, so no banner view is created or shown. The area simply shows the black Unity background afterwards.",
+     "default": true,
+     "versions": [
+      "com.unknownprojectx.pi@11.01"
+     ]
+    }
+   ]
+  }
+ ]
+}

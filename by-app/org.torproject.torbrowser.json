@@ -1,0 +1,26 @@
+{
+ "package": "org.torproject.torbrowser",
+ "name": "Tor Browser",
+ "bundles": [
+  {
+   "repo": "xvoid-nullptr/morphe-patches",
+   "url": "https://github.com/xvoid-nullptr/morphe-patches",
+   "stars": 1,
+   "updated": "2026-11-09",
+   "author": "xvoid-nullptr",
+   "description": "Handcrafted Morphe patches for Android apps.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=xvoid-nullptr/morphe-patches",
+   "patches": [
+    {
+     "name": "Remove 'Connected to Tor' Toast",
+     "description": "Удаляет появляющийся после успешного соединения к Tor Toast",
+     "default": true,
+     "versions": [
+      "org.torproject.torbrowser@16.0 (153.6.0esr)"
+     ]
+    }
+   ]
+  }
+ ]
+}

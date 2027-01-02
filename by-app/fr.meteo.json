@@ -1,0 +1,89 @@
+{
+ "package": "fr.meteo",
+ "name": "Météo-France",
+ "bundles": [
+  {
+   "repo": "PionicLithium/lithium-patches",
+   "url": "https://github.com/PionicLithium/lithium-patches",
+   "stars": 1,
+   "updated": "2026-12-31",
+   "author": "PionicLithium",
+   "description": "My Morphe patches for the apps I use, in one source for Morphe Manager.",
+   "changelogUrl": "https://raw.githubusercontent.com/PionicLithium/lithium-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=PionicLithium/lithium-patches",
+   "patches": [
+    {
+     "name": "Fix Météo-France ART profile filenames",
+     "description": "Restores the filename used by AndroidX to check the reference and current profiles.",
+     "default": true,
+     "versions": [
+      "fr.meteo@8.8.0"
+     ]
+    },
+    {
+     "name": "Fix Météo-France CCT destination initialization",
+     "description": "Restores the missing DataTransport CCT API-key fragment in Météo-France 8.8.0.",
+     "default": true,
+     "versions": [
+      "fr.meteo@8.8.0"
+     ]
+    },
+    {
+     "name": "Fix Météo-France Crashlytics session filename",
+     "description": "Restores the missing filename prefix when persisting an app quality session.",
+     "default": true,
+     "versions": [
+      "fr.meteo@8.8.0"
+     ]
+    },
+    {
+     "name": "Fix Météo-France Firebase startup",
+     "description": "Restores the empty-string sentinel used by DataTransport EventStoreConfig in Météo-France 8.8.0.",
+     "default": true,
+     "versions": [
+      "fr.meteo@8.8.0"
+     ]
+    },
+    {
+     "name": "Fix Météo-France MainActivity lifecycle",
+     "description": "Restores Compose startup and missing strings for consent, navigation, forecasts and browser links.",
+     "default": true,
+     "versions": [
+      "fr.meteo@8.8.0"
+     ]
+    },
+    {
+     "name": "Fix Météo-France Room database creation",
+     "description": "Restores the Room empty-schema query and missing WorkManager schema strings.",
+     "default": true,
+     "versions": [
+      "fr.meteo@8.8.0"
+     ]
+    },
+    {
+     "name": "Fix Météo-France application startup",
+     "description": "Starts Koin with Android services, screens and the built-in no-op ad module (8.8.0).",
+     "default": true,
+     "versions": [
+      "fr.meteo@8.8.0"
+     ]
+    },
+    {
+     "name": "Show relative humidity",
+     "description": "Uses Open-Meteo’s Météo-France models for current and hourly humidity. Sends rounded forecast coordinates to Open-Meteo. For personal, non-commercial use.",
+     "versions": [
+      "fr.meteo@8.8.0"
+     ]
+    },
+    {
+     "name": "Skip startup app-open ad",
+     "description": "Opens Home after the splash checks without waiting for ad loading or dismissal.",
+     "default": true,
+     "versions": [
+      "fr.meteo@8.8.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

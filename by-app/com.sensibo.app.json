@@ -1,0 +1,42 @@
+{
+ "package": "com.sensibo.app",
+ "name": "Sensibo",
+ "bundles": [
+  {
+   "repo": "liongalahad/morphe-patches",
+   "url": "https://github.com/liongalahad/morphe-patches",
+   "stars": 2,
+   "updated": "2027-01-02",
+   "author": "liongalahad",
+   "description": "A shared Morphe Manager patch source for Android apps.",
+   "changelogUrl": "https://raw.githubusercontent.com/liongalahad/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=liongalahad/morphe-patches",
+   "patches": [
+    {
+     "name": "0.5°C Climate React slider",
+     "description": "Step the Celsius sliders by 0.5°C and allow a 0.5°C gap between thresholds.",
+     "default": true,
+     "versions": [
+      "com.sensibo.app@3.8.24"
+     ]
+    },
+    {
+     "name": "Phone Auto Off",
+     "description": "Adds a recurring phone-based Auto Off timer with your Sensibo API key. Turns off Climate React and the AC.",
+     "default": true,
+     "versions": [
+      "com.sensibo.app@3.8.24"
+     ]
+    },
+    {
+     "name": "enable climate react premium features",
+     "description": "Adds local power sync, scheduled actions and geofencing using your Sensibo API key. Requires Android 12L or newer.",
+     "default": true,
+     "versions": [
+      "com.sensibo.app@3.8.24"
+     ]
+    }
+   ]
+  }
+ ]
+}

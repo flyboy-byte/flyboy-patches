@@ -1,0 +1,183 @@
+{
+ "package": "com.andreasabbatini.townandcountry",
+ "name": "Town and Country",
+ "bundles": [
+  {
+   "repo": "slyakot/slyakot-patches",
+   "url": "https://gitlab.com/slyakot/slyakot-patches",
+   "stars": 0,
+   "updated": "2027-01-02",
+   "author": "slyakot",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/slyakot/slyakot-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=slyakot/slyakot-patches",
+   "patches": [
+    {
+     "name": "Backup and restore progress",
+     "description": "Exports and restores solved levels and saved boards in Settings using the Android file picker.",
+     "default": true,
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    },
+    {
+     "name": "Compact board layout",
+     "description": "Moves the board controls closer to the puzzle when the banner area is empty. Keeps quick input available.",
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    },
+    {
+     "name": "Hide timer and move counter",
+     "description": "Starts with both counters hidden. Change them anytime in Settings → Counters.",
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    },
+    {
+     "name": "Next unsolved level",
+     "description": "Offers the next unfinished level on the Solved screen, wrapping around at the end.",
+     "default": true,
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    },
+    {
+     "name": "Puzzle favorites and search",
+     "description": "Search puzzle names and keep a list of favorites on the puzzle list.",
+     "default": true,
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    },
+    {
+     "name": "Puzzle page navigation",
+     "description": "Replaces the More button on the level pages with previous and next buttons and a menu to jump to any page.",
+     "default": true,
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    },
+    {
+     "name": "QoL tweaks",
+     "description": "Quality-of-life tweaks for the LogicGames family of apps: unlocks all puzzle sets without sharing, reviewing or installing other games; removes review prompts, the \"More Free Logic Games\" promo and other-game promo pages, the \"More free apps\" section at the bottom of the puzzle list, and the staggered tile-by-tile reveal animation on puzzle level pages; removes Play Games Services (settings row and sign-in); hides the dead \"Upgrade to Remove Ads\" and other-games settings rows; stops config downloads from the developer's server; makes the puzzle list, Settings and Game Services pages follow the dark theme; makes Instructions text fully visible instead of truncated lines with a toast; removes the empty ad-slot border on board pages; adds \"Hint wait\" and \"Counters\" settings; lets boards open without downloaded configuration; fixes buttons that ignored the first tap after an app update; and stops offering Resume for solved levels.",
+     "default": true,
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Blocks all ads in the LogicGames family of apps (LogicGames, LogicGames2-5, Parks: Seasons, Town and Country): disables the Google Mobile Ads SDK and the in-app promotional banner by neutralising the banner, interstitial, rewarded and SDK initialisation paths in the app's managed DLL, removes the first-visit help labels that sit in the ad slot and the share/email buttons on the main page, fixes bottom-anchored content (board buttons, level-list and main-page buttons) being cut off at the bottom edge on modern Android, and disables the Mobile Ads auto-initialisation provider.",
+     "default": true,
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    },
+    {
+     "name": "Resume last puzzle",
+     "description": "Automatically opens the last unfinished board on a fresh launch. Back returns to the menu.",
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    },
+    {
+     "name": "Skip puzzle loading animation",
+     "description": "Opens puzzles immediately instead of revealing the board tile by tile behind a loading icon.",
+     "default": true,
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    },
+    {
+     "name": "Skip startup animations",
+     "description": "Shows the home screen immediately, keeping the first-launch instructions.",
+     "default": true,
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    },
+    {
+     "name": "True black OLED",
+     "description": "Uses pure black (#000000) as the window background instead of the Holo theme gradient, so pages that do not paint their own background (such as the first-launch info page) are fully black on OLED screens. The main and board pages already use pure black from the app's dark theme.",
+     "default": true,
+     "versions": [
+      "com.andreasabbatini.logicgamestk@1.2.4.2",
+      "com.andreasabbatini.logicgames2tk@1.0.6.8",
+      "com.andreasabbatini.logicgames3tk@1.0.4.1",
+      "com.andreasabbatini.logicgames4tk@1.0.4.1",
+      "com.andreasabbatini.logicgames5tk@1.0.3.9",
+      "com.andreasabbatini.parksseasons@1.0.9.4",
+      "com.andreasabbatini.townandcountry@1.6.0.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

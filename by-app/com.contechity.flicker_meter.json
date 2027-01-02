@@ -1,0 +1,34 @@
+{
+ "package": "com.contechity.flicker_meter",
+ "name": "Flicker Meter",
+ "bundles": [
+  {
+   "repo": "W0nderh0y/morphe-patches",
+   "url": "https://github.com/W0nderh0y/morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-28",
+   "author": "W0nderh0y",
+   "description": "Morphe patches for Flicker Meter and other apps I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/W0nderh0y/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=W0nderh0y/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable Play Store Install Check",
+     "description": "Skips the PairIP local installer check so sideloaded installs do not show the Play Store paywall screen.",
+     "default": true,
+     "versions": [
+      "com.contechity.flicker_meter@3.6.0"
+     ]
+    },
+    {
+     "name": "Unlock Full Access",
+     "description": "Skips the paid-plan entitlement check for measurement access.",
+     "default": true,
+     "versions": [
+      "com.contechity.flicker_meter@3.6.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

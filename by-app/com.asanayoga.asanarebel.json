@@ -1,0 +1,42 @@
+{
+ "package": "com.asanayoga.asanarebel",
+ "name": "Asana Rebel",
+ "bundles": [
+  {
+   "repo": "alexandreL/morphe-patches",
+   "url": "https://github.com/alexandreL/morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-13",
+   "author": "alexandreL",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/alexandreL/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=alexandreL/morphe-patches",
+   "patches": [
+    {
+     "name": "Skip privacy consent screen",
+     "description": "A fresh guest account has no privacyPolicy/termsOfService flags, so the app would open the consent screen right after the splash. This disables that check.",
+     "default": true,
+     "versions": [
+      "com.asanayoga.asanarebel@6.29.0.7409"
+     ]
+    },
+    {
+     "name": "Skip sign up and login",
+     "description": "Lands on the home screen instead of the onboarding funnel: the app keeps using the anonymous guest account it already creates in the background.",
+     "default": true,
+     "versions": [
+      "com.asanayoga.asanarebel@6.29.0.7409"
+     ]
+    },
+    {
+     "name": "Unlock Asana Rebel Pro",
+     "description": "Makes the app always behave as if an active subscription exists: premium workouts, yoga stories, recipes, songs and downloads are unlocked.",
+     "default": true,
+     "versions": [
+      "com.asanayoga.asanarebel@6.29.0.7409"
+     ]
+    }
+   ]
+  }
+ ]
+}

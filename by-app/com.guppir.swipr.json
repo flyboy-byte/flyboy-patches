@@ -1,0 +1,63 @@
+{
+ "package": "com.guppir.swipr",
+ "name": "BeFriend",
+ "bundles": [
+  {
+   "repo": "taee0/ForgePatches",
+   "url": "https://github.com/taee0/ForgePatches",
+   "stars": 1,
+   "updated": "2027-01-01",
+   "author": "taee0",
+   "description": "Custom Morphe patches by gimmejimmi",
+   "changelogUrl": "https://raw.githubusercontent.com/taee0/ForgePatches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=taee0/ForgePatches",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Skips the PairIP check that requires the app to be installed by the Play Store.",
+     "default": true,
+     "versions": [
+      "com.guppir.swipr@11.7.3",
+      "com.guppir.swipr@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide online status and read receipts",
+     "description": "Stops the app from sending read receipts and forces the \"show online status\" profile setting off, so other users never see you as online or see that you read their messages.",
+     "default": true,
+     "versions": [
+      "com.guppir.swipr@11.7.3",
+      "com.guppir.swipr@any (experimental)"
+     ]
+    },
+    {
+     "name": "MicroG support",
+     "description": "Replaces Google Play services with MicroG, allowing Google sign-in without the Play Store version of the app.",
+     "default": true,
+     "versions": [
+      "com.guppir.swipr@11.7.3",
+      "com.guppir.swipr@any (experimental)"
+     ]
+    },
+    {
+     "name": "Unlock BeFriend+ and BeFriendX",
+     "description": "Unlocks all subscription features, including BeFriend+ and BeFriendX.",
+     "default": true,
+     "versions": [
+      "com.guppir.swipr@11.7.3",
+      "com.guppir.swipr@any (experimental)"
+     ]
+    },
+    {
+     "name": "Upload photo for pose verification",
+     "description": "Replaces the live camera capture in the pose verification step with a photo picker, so an existing image can be uploaded instead of taking a new picture.",
+     "default": true,
+     "versions": [
+      "com.guppir.swipr@11.7.3",
+      "com.guppir.swipr@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

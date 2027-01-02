@@ -1,0 +1,33 @@
+{
+ "package": "chk.kingnet.app",
+ "name": "智生活",
+ "bundles": [
+  {
+   "repo": "pigfoot/morphe-patches",
+   "url": "https://github.com/pigfoot/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-04",
+   "author": "pigfoot",
+   "description": "App-scoped Morphe patches built with the official Gradle template",
+   "changelogUrl": "https://raw.githubusercontent.com/pigfoot/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pigfoot/morphe-patches",
+   "patches": [
+    {
+     "name": "智生活: Block platform message notifications (experimental)",
+     "description": "Experimental. Stop the promotional platform messages from showing as phone notifications in the original 智生活 4.21.0 APK. Parcel, order, announcement and community notifications are not changed. It only recognizes messages the app itself labels as platform messages, so some promotions may still arrive. You must uninstall the original app and sign in again.",
+     "versions": [
+      "chk.kingnet.app@4.21.0 (experimental)"
+     ]
+    },
+    {
+     "name": "智生活: Remove ads and marketing messages",
+     "description": "Hide the in-app ad cards, banners and pop-ups, the notification-box platform messages and their unread count, stop the third-party marketing message service and cancel the automatic come-back reminder in the original 智生活 4.21.0 APK. Parcel, order and community notifications are not changed. You must uninstall the original app and sign in again.",
+     "default": true,
+     "versions": [
+      "chk.kingnet.app@4.21.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

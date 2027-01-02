@@ -1,0 +1,33 @@
+{
+ "package": "com.git.agriconnect",
+ "name": "AgriConnect",
+ "bundles": [
+  {
+   "repo": "cosm1c-matcha/hris-apn",
+   "url": "https://github.com/cosm1c-matcha/hris-apn",
+   "stars": 3,
+   "updated": "2026-10-22",
+   "author": "cosm1c-matcha",
+   "description": "Morphe Patches for Kopdes HRIS APN",
+   "changelogUrl": "https://raw.githubusercontent.com/cosm1c-matcha/hris-apn/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=cosm1c-matcha/hris-apn",
+   "patches": [
+    {
+     "name": "Disable mock GPS detection",
+     "description": "Forces the background-geolocation 'simulated' flag to false so the check-in/out mock-location guard never blocks submission.",
+     "default": true,
+     "versions": [
+      "com.git.agriconnect@1.0.2"
+     ]
+    },
+    {
+     "name": "Disable mock GPS detection (JS fallback)",
+     "description": "Neutralises the isMockLocation assignment in the check-in/out web bundle.",
+     "versions": [
+      "com.git.agriconnect@1.0.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

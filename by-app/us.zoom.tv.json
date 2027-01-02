@@ -1,0 +1,34 @@
+{
+ "package": "us.zoom.tv",
+ "name": "Zoom for Home TV",
+ "bundles": [
+  {
+   "repo": "thekiefs/android-tv-patches",
+   "url": "https://github.com/thekiefs/android-tv-patches",
+   "stars": 1,
+   "updated": "2026-12-25",
+   "author": "thekiefs",
+   "description": "Patches for Android TV apps",
+   "changelogUrl": "https://raw.githubusercontent.com/thekiefs/android-tv-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=thekiefs/android-tv-patches",
+   "patches": [
+    {
+     "name": "Hide UN-certified label",
+     "description": "Hides the \"UN-certified\" device status label on the main screen and in meetings.",
+     "default": true,
+     "versions": [
+      "us.zoom.tv@6.7.0.9021"
+     ]
+    },
+    {
+     "name": "Unlock on all devices (crash fix)",
+     "description": "Runs Zoom for Home TV on any Android TV device and fixes the silent startup crash after re-signing.",
+     "default": true,
+     "versions": [
+      "us.zoom.tv@6.7.0.9021"
+     ]
+    }
+   ]
+  }
+ ]
+}

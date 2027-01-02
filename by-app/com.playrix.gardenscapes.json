@@ -1,0 +1,26 @@
+{
+ "package": "com.playrix.gardenscapes",
+ "name": "Gardenscapes",
+ "bundles": [
+  {
+   "repo": "dawidd612/dudeks-morphe-patches",
+   "url": "https://github.com/dawidd612/dudeks-morphe-patches",
+   "stars": 6,
+   "updated": "2026-11-06",
+   "author": "dawidd612",
+   "description": "App patches by Dudek, for use with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/dawidd612/dudeks-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=dawidd612/dudeks-morphe-patches",
+   "patches": [
+    {
+     "name": "Repair negative stars once",
+     "description": "Repairs a negative saved star balance to 2 when the garden reads it, once per installation, and skips the local unofficial-install dialog. No level completion needed. Gardenscapes 9.9.0 ARM64 only. Experimental.",
+     "default": true,
+     "versions": [
+      "com.playrix.gardenscapes@9.9.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

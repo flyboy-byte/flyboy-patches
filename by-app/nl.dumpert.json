@@ -1,0 +1,62 @@
+{
+ "package": "nl.dumpert",
+ "name": "Dumpert",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Suppresses audited native analytics, queued Piano/Facebook sends, optional diagnostics and advertising identifiers. Preserves content, accounts, purchases, push and initialized privacy services.",
+     "default": true,
+     "versions": [
+      "nl.dumpert@5.8.0"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes native ads, prerolls and subscription promotions; uses the local ad-free account presentation while preserving real accounts and Deluxe purchases.",
+     "default": true,
+     "versions": [
+      "nl.dumpert@5.8.0"
+     ]
+    },
+    {
+     "name": "Skip consent screens",
+     "description": "Skips automatic Didomi advertising-choice UI without granting consent. Includes ad and tracking controls; manual privacy settings and readiness callbacks remain available.",
+     "default": true,
+     "versions": [
+      "nl.dumpert@5.8.0"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ns1207/nl.dumpert.nopatch",
+   "url": "https://github.com/ns1207/nl.dumpert.nopatch",
+   "stars": 2,
+   "updated": "2026-09-24",
+   "author": "ns1207",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/ns1207/nl.dumpert.nopatch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ns1207/nl.dumpert.nopatch",
+   "patches": [
+    {
+     "name": "dumpert-premium",
+     "description": "Schakelt Premium/Ad-vrij in voor alle gebruikers.",
+     "default": true,
+     "versions": [
+      "nl.dumpert@5.5.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

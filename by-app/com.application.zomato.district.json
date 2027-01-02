@@ -1,0 +1,34 @@
+{
+ "package": "com.application.zomato.district",
+ "name": "District",
+ "bundles": [
+  {
+   "repo": "ineednotitle/Proteus-Patches",
+   "url": "https://github.com/ineednotitle/Proteus-Patches",
+   "stars": 40,
+   "updated": "2026-12-16",
+   "author": "ineednotitle",
+   "description": "Unlock your digital freedom. Free yourself from Big tech Corporations ",
+   "changelogUrl": "https://raw.githubusercontent.com/ineednotitle/Proteus-Patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ineednotitle/Proteus-Patches",
+   "patches": [
+    {
+     "name": "Block analytics & data collection",
+     "description": "Neutralizes Firebase Analytics, AppsFlyer, CleverTap event fan-out and the in-house crash-report enqueue of District by Zomato.",
+     "default": true,
+     "versions": [
+      "com.application.zomato.district@2.76.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Block location tracking",
+     "description": "Stops District by Zomato from acquiring GPS fixes (continuous updates + one-shot fetch). Manual city selection still works.",
+     "default": true,
+     "versions": [
+      "com.application.zomato.district@2.76.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

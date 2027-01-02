@@ -1,0 +1,79 @@
+{
+ "package": "com.google.android.apps.antigravity",
+ "name": "Google Antigravity",
+ "bundles": [
+  {
+   "repo": "Roaham/Roas-Patches",
+   "url": "https://github.com/Roaham/Roas-Patches",
+   "stars": 1,
+   "updated": "2027-01-01",
+   "author": "Roaham",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Roaham/Roas-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Roaham/Roas-Patches",
+   "patches": [
+    {
+     "name": "Android 11 compatibility",
+     "description": "Lowers minSdkVersion to Android 11 (API 30) and shims Android 12-14 (API 31-34) framework calls so Google Antigravity runs on Android 11, 12, and 13 devices.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.antigravity@2026.12.18.1048586977",
+      "com.google.android.apps.antigravity@any (experimental)"
+     ]
+    },
+    {
+     "name": "MicroG support",
+     "description": "Routes Google Play Services and Google account auth calls in Google Antigravity to Morphe MicroG (8.0.2+ recommended for GoogleAuthAangService) with package signature spoofing.",
+     "default": true,
+     "options": [
+      {
+       "key": "gmsCoreVendorGroupId",
+       "title": "MicroG / GmsCore vendor",
+       "description": "Package prefix of the installed GmsCore fork (app.morphe for Morphe MicroG 8.0+).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe",
+       "values": {
+        "Morphe MicroG (8.0+)": "app.morphe",
+        "ReVanced GmsCore": "app.revanced"
+       }
+      },
+      {
+       "key": "packageName",
+       "title": "Target package name",
+       "description": "Package name for the patched app (must start with app.morphe. for Morphe MicroG or match the original package name).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe.android.apps.antigravity",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.android.apps.antigravity@2026.12.18.1048586977",
+      "com.google.android.apps.antigravity@any (experimental)"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ryuya0124/antigravity-microg-patches",
+   "url": "https://github.com/ryuya0124/antigravity-microg-patches",
+   "stars": 1,
+   "updated": "2026-12-28",
+   "author": "ryuya0124",
+   "description": "Experimental Android sign-in support for Antigravity with microG RE. Pre-login testing only.",
+   "changelogUrl": "https://raw.githubusercontent.com/ryuya0124/antigravity-microg-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ryuya0124/antigravity-microg-patches",
+   "patches": [
+    {
+     "name": "Antigravity microG support",
+     "description": "Sign in to Antigravity on Android 13 and later with Morphe MicroG 8.0+ or legacy microG RE 7.x automatically, with faster startup and update notifications.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.antigravity@2026.12.18.1048586977"
+     ]
+    }
+   ]
+  }
+ ]
+}

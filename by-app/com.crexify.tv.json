@@ -1,0 +1,50 @@
+{
+ "package": "com.crexify.tv",
+ "name": "CrexiFy TV",
+ "bundles": [
+  {
+   "repo": "ginDoki19/gin-patches",
+   "url": "https://gitlab.com/ginDoki19/gin-patches",
+   "stars": 4,
+   "updated": "",
+   "author": "ginDoki19",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=ginDoki19/gin-patches",
+   "patches": [
+    {
+     "name": "Hide playback controls at stream open",
+     "description": "Keeps playback controls hidden when a stream opens or the player switches between embedded and fullscreen. The controls remain available.",
+     "default": true,
+     "versions": [
+      "com.crexify.tv@4.5"
+     ]
+    },
+    {
+     "name": "Improve Android TV playback controls",
+     "description": "Helps the Android TV remote reveal native playback controls and focus the seekbar when available. Live streams may not be seekable.",
+     "default": true,
+     "versions": [
+      "com.crexify.tv@4.5"
+     ]
+    },
+    {
+     "name": "Pin favourite categories to the top",
+     "description": "Long-press categories to pin, reorder or unpin them. Your order is saved.",
+     "default": true,
+     "versions": [
+      "com.crexify.tv@4.5"
+     ]
+    },
+    {
+     "name": "Remove ads & restrictions",
+     "description": "Suppresses configured startup/banner ads, push notifications, the Telegram prompt and message ticker.",
+     "default": true,
+     "versions": [
+      "com.crexify.tv@4.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "package": "com.stepsappgmbh.stepsapp",
+ "name": "StepsApp",
+ "bundles": [
+  {
+   "repo": "WunderWungiel/morphe-patches",
+   "url": "https://github.com/WunderWungiel/morphe-patches",
+   "stars": 4,
+   "updated": "2026-12-30",
+   "author": "WunderWungiel",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WunderWungiel/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WunderWungiel/morphe-patches",
+   "patches": [
+    {
+     "name": "MicroG support",
+     "description": "Uses Morphe MicroG 8 for Google sign-in, maps and notifications. Google Fit is not supported.",
+     "versions": [
+      "com.stepsappgmbh.stepsapp@6.21.1"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Ultra features with lifetime access.",
+     "default": true,
+     "versions": [
+      "com.stepsappgmbh.stepsapp@6.21.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "package": "com.roadlords.android",
+ "name": "Eurowag Navi",
+ "bundles": [
+  {
+   "repo": "georgewoodall82/eurowag-patches",
+   "url": "https://gitlab.com/georgewoodall82/eurowag-patches",
+   "stars": 0,
+   "updated": "",
+   "author": "georgewoodall82",
+   "description": "Morphe patches for Eurowag Navi (com.roadlords.android): unlock Premium and the full truck feature set. Pinned to 4.18.1.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=georgewoodall82/eurowag-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Forces Eurowag Navi's subscription state to Premium and enables the complete feature set: truck vehicle profiles with all parameters, traffic, speed cameras, voice instructions, lane guidance, favourites/search history, incidents and driving notifications.",
+     "default": true,
+     "versions": [
+      "com.roadlords.android@4.18.1-7eb59b0f",
+      "com.roadlords.android@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

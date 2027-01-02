@@ -1,0 +1,26 @@
+{
+ "package": "com.teamsnap.teamsnap",
+ "name": "TeamSnap",
+ "bundles": [
+  {
+   "repo": "osirisad/teamsnap-patches",
+   "url": "https://github.com/osirisad/teamsnap-patches",
+   "stars": 7,
+   "updated": "2026-06-22",
+   "author": "osirisad",
+   "description": "Morphe patches for TeamSnap",
+   "changelogUrl": "https://raw.githubusercontent.com/osirisad/teamsnap-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=osirisad/teamsnap-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes ads by forcing TeamSnap+ Tier 1 subscription status.",
+     "default": true,
+     "versions": [
+      "com.teamsnap.teamsnap@7.63.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

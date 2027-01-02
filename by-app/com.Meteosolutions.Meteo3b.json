@@ -1,0 +1,50 @@
+{
+ "package": "com.Meteosolutions.Meteo3b",
+ "name": "3B Meteo",
+ "bundles": [
+  {
+   "repo": "PilaScat/pilascat-morphe-patches",
+   "url": "https://github.com/PilaScat/pilascat-morphe-patches",
+   "stars": 1,
+   "updated": "2026-12-31",
+   "author": "PilaScat",
+   "description": "Morphe patches proposed upstream, to use before they are merged",
+   "changelogUrl": "https://raw.githubusercontent.com/PilaScat/pilascat-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=PilaScat/pilascat-morphe-patches",
+   "patches": [
+    {
+     "name": "Block data collection",
+     "description": "Disables Sentry crash/telemetry upload so no diagnostic data leaves the device.",
+     "default": true,
+     "versions": [
+      "com.Meteosolutions.Meteo3b@4.9.24"
+     ]
+    },
+    {
+     "name": "Bypass consent manager",
+     "description": "Never launches the iubenda consent notice/popup activity.",
+     "default": true,
+     "versions": [
+      "com.Meteosolutions.Meteo3b@4.9.24"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Stops the in-app banner/promo slot from loading or adding any ad view.",
+     "default": true,
+     "versions": [
+      "com.Meteosolutions.Meteo3b@4.9.24"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Reports the user as premium so premium maps, radar and features are enabled.",
+     "default": true,
+     "versions": [
+      "com.Meteosolutions.Meteo3b@4.9.24"
+     ]
+    }
+   ]
+  }
+ ]
+}

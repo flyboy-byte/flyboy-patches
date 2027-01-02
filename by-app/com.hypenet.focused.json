@@ -1,0 +1,45 @@
+{
+ "package": "com.hypenet.focused",
+ "name": "blockit",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 1018,
+   "updated": "2027-01-01",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Free parachutes",
+     "description": "Adds parachute packs without a purchase.",
+     "default": true,
+     "versions": [
+      "com.hypenet.focused@2.3.9",
+      "com.hypenet.focused@2.3.10"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks Premium, the big suitcase and the sound pack.",
+     "default": true,
+     "versions": [
+      "com.hypenet.focused@2.3.9",
+      "com.hypenet.focused@2.3.10"
+     ]
+    },
+    {
+     "name": "Use all suitcases at once",
+     "description": "Keeps the apps of all three suitcases usable during a block. Turn it off in the app's settings to use only the suitcase in hand. Suitcases two and three need Premium.",
+     "default": true,
+     "versions": [
+      "com.hypenet.focused@2.3.9",
+      "com.hypenet.focused@2.3.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

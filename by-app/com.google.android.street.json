@@ -1,0 +1,34 @@
+{
+ "package": "com.google.android.street",
+ "name": "Street View",
+ "bundles": [
+  {
+   "repo": "Arlangue/SalmonPatches",
+   "url": "https://github.com/Arlangue/SalmonPatches",
+   "stars": 1,
+   "updated": "",
+   "author": "Arlangue",
+   "description": "Morphe Patch/Patches",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Arlangue/SalmonPatches",
+   "patches": [
+    {
+     "name": "Fix Photo Sphere save",
+     "description": "Saves captured Photo Spheres to Pictures/panoramas on Android 11+ by skipping the obsolete WRITE_EXTERNAL_STORAGE permission check that leaves the saved file empty.",
+     "default": true,
+     "versions": [
+      "com.google.android.street@2.0.0.484371618"
+     ]
+    },
+    {
+     "name": "Open local Photo Spheres without sign-in",
+     "description": "Hides the signed-out profile content scrim so local Photo Sphere cards can be opened from the profile tab without signing in to a Google account.",
+     "default": true,
+     "versions": [
+      "com.google.android.street@2.0.0.484371618"
+     ]
+    }
+   ]
+  }
+ ]
+}

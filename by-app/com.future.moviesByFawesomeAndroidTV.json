@@ -1,0 +1,176 @@
+{
+ "package": "com.future.moviesByFawesomeAndroidTV",
+ "name": "Fawesome",
+ "bundles": [
+  {
+   "repo": "semicoloncolonel/mobile-enhancement-patches",
+   "url": "https://github.com/semicoloncolonel/mobile-enhancement-patches",
+   "stars": 46,
+   "updated": "2027-01-01",
+   "author": "semicoloncolonel",
+   "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/mobile-enhancement-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/mobile-enhancement-patches",
+   "patches": [
+    {
+     "name": "Auto-skip (experimental)",
+     "description": "Presses the player's Skip Intro button when it appears. Experimental and not yet confirmed on a device.",
+     "category": "Playback",
+     "versions": [
+      "com.future.moviesByFawesomeAndroidTV@21.6"
+     ]
+    },
+    {
+     "name": "Respect rotation lock (experimental)",
+     "description": "Stops the player from flipping upside down when you turn the phone with auto-rotate off. Experimental and not yet confirmed on a device.",
+     "category": "Playback",
+     "versions": [
+      "com.bydeluxe.d3.android.program.starz@6.12.3",
+      "com.epix.epix.now@243.0.2026243000",
+      "com.dramafever.docclub@5.0.30.1",
+      "com.future.moviesByFawesomeAndroidTV@21.6"
+     ]
+    },
+    {
+     "name": "Skip ads",
+     "description": "Removes the video ads and promo videos before and during movies and shows.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.future.moviesByFawesomeAndroidTV@20.8"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "semicoloncolonel/tv-stream-patches",
+   "url": "https://github.com/semicoloncolonel/tv-stream-patches",
+   "stars": 25,
+   "updated": "2027-01-02",
+   "author": "semicoloncolonel",
+   "description": "Patches for Android TV streaming apps",
+   "changelogUrl": "https://raw.githubusercontent.com/semicoloncolonel/tv-stream-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=semicoloncolonel/tv-stream-patches",
+   "patches": [
+    {
+     "name": "Block analytics & tracking (experimental)",
+     "description": "Stops the app's analytics, ad measurement, and marketing services. Not yet tested on a device.",
+     "category": "Privacy",
+     "preRelease": true,
+     "versions": [
+      "com.future.moviesByFawesomeAndroidTV@19.7 (experimental)",
+      "com.future.moviesByFawesomeAndroidTV@21.7 (experimental)"
+     ]
+    },
+    {
+     "name": "Disable auto-updates",
+     "description": "Stops the Play Store from replacing the patched app with the official version.",
+     "preRelease": true,
+     "versions": [
+      "com.tubitv@10.44.5001",
+      "com.tubitv@10.46.5000",
+      "com.tubitv@10.48.5000",
+      "com.tubitv@10.49.5000",
+      "com.tubitv@10.50.5001",
+      "com.disney.disneyplus@26.20.0+rc3-2026.11.02",
+      "com.disney.disneyplus@26.21.0+rc3-2026.11.17",
+      "com.disney.disneyplus@26.22.0+rc3-2026.12.02",
+      "com.disney.disneyplus@26.23.1+rc1-2026.12.17",
+      "tv.pluto.android@17.6.0",
+      "tv.pluto.android@17.4.0",
+      "tv.pluto.android@17.3.0",
+      "com.cbs.ott@17.6.0 (experimental)",
+      "com.wbd.hbomax@22.0.0.36",
+      "com.wbd.hbomax@22.1.0.82",
+      "com.wbd.hbomax@22.2.0.77",
+      "com.wbd.stream@22.0.0.36",
+      "com.wbd.stream@22.1.0.82",
+      "com.wbd.stream@22.2.0.77",
+      "com.discovery.discoveryplus.mobile@22.2.0.69 (experimental)",
+      "com.peacocktv.peacockandroid@7.11.200",
+      "com.peacocktv.peacockandroid@7.10.200",
+      "com.epix.epix.now@241.0.2026241001",
+      "com.epix.epix.now@244.0.2026244001",
+      "com.fox.foxone@1.20.0",
+      "com.fox.foxone@1.21.0",
+      "com.fox.foxone@1.22.0",
+      "com.fox.foxone@1.23.0",
+      "com.bydeluxe.d3.android.program.starz@6.12.1",
+      "com.bydeluxe.d3.android.program.starz@6.12.2",
+      "com.bydeluxe.d3.android.program.starz@6.12.3",
+      "com.bydeluxe.d3.android.program.starz@6.12.4",
+      "com.bydeluxe.d3.android.program.starz@6.12.0",
+      "com.pbs.video@5.27.0",
+      "com.pbs.video@5.28.0",
+      "com.espn.score_center@6.13.2",
+      "com.espn.score_center@6.14.0",
+      "com.gotv.nflgamecenter.us.lite@18.27.0",
+      "com.gotv.nflgamecenter.us.lite@18.28.0",
+      "com.gotv.nflgamecenter.us.lite@18.29.0",
+      "com.gotv.nflgamecenter.us.lite@18.30.0",
+      "com.gotv.nflgamecenter.us.lite@18.31.0 (experimental)",
+      "com.nbaimd.gametime.nba2011@1.2.0.20261103221954",
+      "com.nbaimd.gametime.nba2011@1.4.0.20261113201204",
+      "com.nbaimd.gametime.nba2011@1.5.0.20261130160807",
+      "com.nbaimd.gametime.nba2011@1.6.0.20261209170255",
+      "com.nbaimd.gametime.nba2011@1.1.0.20261026155843",
+      "com.justwatch.justwatch@26.43.8",
+      "com.justwatch.justwatch@26.44.5",
+      "com.justwatch.justwatch@26.45.4",
+      "com.justwatch.justwatch@26.48.2",
+      "com.justwatch.justwatch@26.48.9",
+      "com.justwatch.justwatch@26.49.8",
+      "com.bamnetworks.mobile.android.gameday.atbat@26.21.0.76",
+      "com.bamnetworks.mobile.android.gameday.atbat@26.22.0.23",
+      "com.nexstar.newsnation@4.94",
+      "com.nexstar.newsnation@4.71",
+      "com.moviesanywhere.goo@1.33.0-tv",
+      "air.com.vudu.air.DownloaderTablet@10.20.a016",
+      "air.com.vudu.air.DownloaderTablet@10.21.a012",
+      "com.cnbc.client@7.10.0",
+      "com.zumobi.msnbc@7.9.1",
+      "com.nbcnews.msnbc.mobile@7.10.2",
+      "com.abc.abcnews@11.12.0",
+      "com.abc.abcnews@11.13.0",
+      "com.abc.abcnews@11.14.0",
+      "com.cbsnews.ott@8.6.0-1792693002",
+      "com.cnn.mobile.android.tv@26.10.1",
+      "com.cnn.mobile.android.tv@26.11.0",
+      "com.fox.fts.android@2.18.1",
+      "com.fox.fts.android@2.19.1",
+      "com.fox.fts.android@2.19.2",
+      "com.fox.fts.android@2.19.3",
+      "com.foxnews.android@5.6.0",
+      "com.amcplus.amcandroidtv@2.1.0",
+      "com.amcplus.amcandroidtv@2.2.0",
+      "com.future.moviesByFawesomeAndroidTV@19.7 (experimental)",
+      "com.future.moviesByFawesomeAndroidTV@21.7 (experimental)",
+      "com.xumo.xumo.tv@4.9.147 (experimental)"
+     ]
+    },
+    {
+     "name": "Hide update prompt",
+     "description": "Stops the app from asking for an update each time it opens.",
+     "default": true,
+     "category": "Interface",
+     "preRelease": true,
+     "versions": [
+      "com.future.moviesByFawesomeAndroidTV@19.7 (experimental)",
+      "com.future.moviesByFawesomeAndroidTV@21.7 (experimental)"
+     ]
+    },
+    {
+     "name": "Skip ads (experimental)",
+     "description": "Removes the video ads, the pause ads, and the banner ads. Not yet tested on a device.",
+     "default": true,
+     "category": "Ads",
+     "preRelease": true,
+     "versions": [
+      "com.future.moviesByFawesomeAndroidTV@19.7 (experimental)",
+      "com.future.moviesByFawesomeAndroidTV@21.7 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

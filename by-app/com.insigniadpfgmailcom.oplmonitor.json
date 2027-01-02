@@ -1,0 +1,77 @@
+{
+ "package": "com.insigniadpfgmailcom.oplmonitor",
+ "name": "OPL Monitor",
+ "bundles": [
+  {
+   "repo": "Bugg4/bugg4s-patches",
+   "url": "https://github.com/Bugg4/bugg4s-patches",
+   "stars": 2,
+   "updated": "2026-10-03",
+   "author": "Bugg4",
+   "description": "My Morphe Patches",
+   "changelogUrl": "https://raw.githubusercontent.com/Bugg4/bugg4s-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Bugg4/bugg4s-patches",
+   "patches": [
+    {
+     "name": "Change installer source",
+     "description": "Passes the startup license check by making the app appear installed from an app store. Only works on Android 10 and newer. On Android 9 and older use 'Remove license check' instead.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageInstallerName",
+       "title": "Spoofed package installer name",
+       "description": "Package name of the app store the app will appear to be installed from.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.android.vending",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.insigniadpfgmailcom.oplmonitor@1.0.3.65"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes banner, interstitial, rewarded and native ads by preventing the Google Mobile Ads SDK from loading them.",
+     "default": true,
+     "versions": [
+      "com.insigniadpfgmailcom.oplmonitor@1.0.3.65"
+     ]
+    },
+    {
+     "name": "Remove internet permission",
+     "description": "Removes the INTERNET permission, blocking all network access including update checks. Breaks DTC descriptions, VIN decoder gauges and function downloads.",
+     "versions": [
+      "com.insigniadpfgmailcom.oplmonitor@1.0.3.65"
+     ]
+    },
+    {
+     "name": "Remove license check",
+     "description": "Removes the startup license check (PairIP). Use this on Android 9 and older, where 'Change installer source' has no effect. Does not affect purchases or premium features.",
+     "versions": [
+      "com.insigniadpfgmailcom.oplmonitor@1.0.3.65"
+     ]
+    },
+    {
+     "name": "Spoof app version",
+     "description": "Reports a high app version (default 9.9.9) to prevent the in-app update prompt. Also changes the version shown in the app's about screen.",
+     "options": [
+      {
+       "key": "version",
+       "title": "Spoofed version",
+       "description": "Version name to report. Must be higher than the latest released app version.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "9.9.9",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.insigniadpfgmailcom.oplmonitor@1.0.3.65"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "package": "com.tribalfs.gmh",
+ "name": "Galaxy MaxHz",
+ "bundles": [
+  {
+   "repo": "0x11DFE/morphe-patches",
+   "url": "https://github.com/0x11DFE/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-02",
+   "author": "0x11DFE",
+   "description": "Patches for use with Morphe by 0x11DFE",
+   "changelogUrl": "https://raw.githubusercontent.com/0x11DFE/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=0x11DFE/morphe-patches",
+   "patches": [
+    {
+     "name": "Random device ID",
+     "description": "Replaces the fixed salt in the native device fingerprint with a random salt baked in when the patch is applied, so each patched APK reports its own stable device id to the licensing server. Re-patch for a new id. The local license check does not use the salt and keeps working.",
+     "default": true,
+     "versions": [
+      "com.tribalfs.gmh@9.2.0x",
+      "com.tribalfs.gmh@9.2.1x"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium locally and fully offline. Every signed licence and config request is answered with a valid premium response, the startup APK self-check that would keep the app loading forever is bypassed, and refresh-rate profiles come from the app's own bundled device table. The licence server never validates a re-signed install, so no server connection is needed or attempted.",
+     "default": true,
+     "versions": [
+      "com.tribalfs.gmh@9.2.0x",
+      "com.tribalfs.gmh@9.2.1x"
+     ]
+    }
+   ]
+  }
+ ]
+}

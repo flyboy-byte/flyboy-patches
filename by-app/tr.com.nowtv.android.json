@@ -1,0 +1,53 @@
+{
+ "package": "tr.com.nowtv.android",
+ "name": "NOW TV",
+ "bundles": [
+  {
+   "repo": "MrRaita/Karma-Patches",
+   "url": "https://github.com/MrRaita/Karma-Patches",
+   "stars": 1,
+   "updated": "2026-11-04",
+   "author": "MrRaita",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=MrRaita/Karma-Patches",
+   "patches": [
+    {
+     "name": "Keep player controls during live ads",
+     "description": "Stops the app from hiding the player controls when a live ad starts, so you can seek past it.",
+     "default": true,
+     "versions": [
+      "tr.com.nowtv.android@7.6.258",
+      "tr.com.nowtv.android@7.0.305"
+     ]
+    },
+    {
+     "name": "Live stream without ad insertion (experimental)",
+     "description": "Bypasses DAION and plays the plain live URL. May not work if the server rejects it.",
+     "versions": [
+      "tr.com.nowtv.android@7.6.258",
+      "tr.com.nowtv.android@7.0.305"
+     ]
+    },
+    {
+     "name": "Remove banner ads",
+     "description": "Removes Google Ad Manager banners across the NOW app.",
+     "default": true,
+     "versions": [
+      "tr.com.nowtv.android@7.6.258",
+      "tr.com.nowtv.android@7.0.305"
+     ]
+    },
+    {
+     "name": "Remove video ads",
+     "description": "Disables IMA/VMAP pre-roll and mid-roll ads in on-demand videos.",
+     "default": true,
+     "versions": [
+      "tr.com.nowtv.android@7.6.258",
+      "tr.com.nowtv.android@7.0.305"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "package": "com.cricfytv.sports",
+ "name": "CRICFy TV",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-31",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass integrity check",
+     "description": "Disables the native tamper check that makes a re-signed build fail to decrypt the server configuration on startup.",
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Fix next/previous channel buttons",
+     "description": "Makes the player's on-screen next/previous buttons and the TV remote's channel up/down keys switch through every channel of the list in order, instead of cycling a shuffled subset or not switching at all.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the sponsor ads (banner and gate screens) and the full-screen ads. The locked channel dialog is kept.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Remove bandwidth sharing (CashRaven)",
+     "description": "Disables the CashRaven P2P bandwidth-sharing SDK: no opt-in, no consent dialog, no background sharing service, no restart on boot, and the sharing menu entry is hidden.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Remove unnecessary permissions",
+     "description": "Removes the boot-persistence, advertising-ID, install-referrer and package-query permissions the patched build no longer needs.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ginDoki19/gin-patches",
+   "url": "https://gitlab.com/ginDoki19/gin-patches",
+   "stars": 4,
+   "updated": "",
+   "author": "ginDoki19",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=ginDoki19/gin-patches",
+   "patches": [
+    {
+     "name": "Bypass native integrity check",
+     "description": "Allows Live Events and playlist data to work in modified builds. No native libraries are removed.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.6"
+     ]
+    },
+    {
+     "name": "Improve Search & Playback Experience",
+     "description": "Fixes search focus, hides playback controls at stream open and fullscreen changes, improves Android TV control focus, and hides the player app logo. Choose each change independently.",
+     "default": true,
+     "options": [
+      {
+       "key": "fixSearchFocus",
+       "title": "Fix search keyboard focus",
+       "description": "Focuses the search input when opened and dismisses the keyboard when search closes.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideControlsOnOpen",
+       "title": "Hide playback controls at stream open",
+       "description": "Hides controls at stream open and after entering or exiting fullscreen. Tap the player to show them; PiP behavior is unchanged.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "improveTvControls",
+       "title": "Improve Android TV playback controls",
+       "description": "Prefers the seekbar when controls open on TV and avoids stealing focus from it. Seeking depends on the stream.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hidePlayerLogo",
+       "title": "Hide player app logo",
+       "description": "Hides the CricFy watermark over the player while retaining the view and its initialization.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.cricfytv.sports@7.6"
+     ]
+    },
+    {
+     "name": "Pin favourite categories to the top",
+     "description": "Long-press categories to pin, reorder or unpin them. Your order is saved.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.6"
+     ]
+    },
+    {
+     "name": "Remove ads & restrictions",
+     "description": "Removes ad and sponsor interruptions, promo messages, and push notifications (silent Remote Config refreshes remain). Optional switches bypass forced-update and clone/sniffer checks and can auto-decline a fresh CashRaven consent request.",
+     "default": true,
+     "options": [
+      {
+       "key": "hidePromoMarquee",
+       "title": "Hide promo message card",
+       "description": "Hides the message and its link on Home, Player, and Floating Player.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassUpdateGate",
+       "title": "Skip forced-update block",
+       "description": "Keeps Remote Config and optional update information; only the forced block is bypassed.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "blockPromoPushNotifications",
+       "title": "Block push notifications",
+       "description": "Suppresses push notifications while preserving silent Remote Config refreshes.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "bypassEnvironmentChecks",
+       "title": "Bypass clone and sniffer checks",
+       "description": "Skips clone, work-profile, and network-inspection checks. TV detection and notification permission handling remain.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "autoDeclineCashRavenOnFreshInstall",
+       "title": "Auto-decline fresh CashRaven consent",
+       "description": "On the verified Splash startup path, declines when no consent decision is saved. Manual requests and saved decisions keep the stock flow.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.cricfytv.sports@7.6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "CursedXenxz/cricfy-patches",
+   "url": "https://github.com/CursedXenxz/cricfy-patches",
+   "stars": 2,
+   "updated": "2026-12-08",
+   "author": "CursedXenxz",
+   "description": "Morphe patches for CricFy TV",
+   "changelogUrl": "https://raw.githubusercontent.com/CursedXenxz/cricfy-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=CursedXenxz/cricfy-patches",
+   "patches": [
+    {
+     "name": "Remove ads",
+     "description": "Stops Unity Ads from initializing, loading or showing. Ad load requests report success instantly so the app never waits on an ad.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Rewarded-ad unlocks complete instantly without watching an ad, so locked channels and streams open right away.",
+     "default": true,
+     "versions": [
+      "com.cricfytv.sports@7.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

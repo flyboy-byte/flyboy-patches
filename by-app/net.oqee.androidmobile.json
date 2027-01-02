@@ -1,0 +1,49 @@
+{
+ "package": "net.oqee.androidmobile",
+ "name": "Free TV",
+ "bundles": [
+  {
+   "repo": "garnajee/gngpatch",
+   "url": "https://github.com/garnajee/gngpatch",
+   "stars": 1,
+   "updated": "2026-12-28",
+   "author": "garnajee",
+   "description": "patches for morhpe",
+   "changelogUrl": "https://raw.githubusercontent.com/garnajee/gngpatch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=garnajee/gngpatch",
+   "patches": [
+    {
+     "name": "Allow seeking during ads",
+     "description": "Allows skipping the ad breaks of TV channels when watching with a delay, in start over or in recordings.",
+     "default": true,
+     "versions": [
+      "net.oqee.androidmobile@3.19.0"
+     ]
+    },
+    {
+     "name": "Disable forced update",
+     "description": "Keeps the app usable when a newer version is required. Not selected by default.",
+     "versions": [
+      "net.oqee.androidmobile@3.19.0"
+     ]
+    },
+    {
+     "name": "Disable video ads",
+     "description": "Removes the ads played before and during replays and videos on demand.",
+     "default": true,
+     "versions": [
+      "net.oqee.androidmobile@3.19.0"
+     ]
+    },
+    {
+     "name": "Hide home ads",
+     "description": "Hides the ads shown on the home screen.",
+     "default": true,
+     "versions": [
+      "net.oqee.androidmobile@3.19.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

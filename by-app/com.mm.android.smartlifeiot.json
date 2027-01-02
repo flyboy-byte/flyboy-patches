@@ -1,0 +1,90 @@
+{
+ "package": "com.mm.android.smartlifeiot",
+ "name": "Imou Life",
+ "bundles": [
+  {
+   "repo": "V1b3Harshal/morphe-patches",
+   "url": "https://github.com/V1b3Harshal/morphe-patches",
+   "stars": 3,
+   "updated": "2026-12-22",
+   "author": "V1b3Harshal",
+   "description": "V1b3Harshal Morphe patches: VPN Gate premium unlock and ad removal",
+   "changelogUrl": "https://raw.githubusercontent.com/V1b3Harshal/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=V1b3Harshal/morphe-patches",
+   "patches": [
+    {
+     "name": "Block telemetry and promo pushes",
+     "description": "No-ops the app telemetry sinks and drops silent promotional push messages in Imou Life 10.10.0.",
+     "default": true,
+     "versions": [
+      "com.mm.android.smartlifeiot@10.10.0"
+     ]
+    },
+    {
+     "name": "Capture raw .dav evidence",
+     "description": "Captures raw .dav parts and manifests before MP4 combine and exposes the root-only ACTION_PROBE/ACTION_CAPTURE trigger in Imou Life 10.10.0.",
+     "default": true,
+     "versions": [
+      "com.mm.android.smartlifeiot@10.10.0"
+     ]
+    },
+    {
+     "name": "Disable tracker providers and register evidence receiver",
+     "description": "Disables SensorsData/Facebook manifest providers, adds Facebook auto-init opt-out metadata and registers the DUMP-protected evidence trigger receiver.",
+     "default": true,
+     "versions": [
+      "com.mm.android.smartlifeiot@10.10.0"
+     ]
+    },
+    {
+     "name": "Disable trackers",
+     "description": "No-ops SensorsData analytics and Facebook SDK auto-init/AppEvents in Imou Life 10.10.0 while preserving FCM and Google account login.",
+     "default": true,
+     "versions": [
+      "com.mm.android.smartlifeiot@10.10.0"
+     ]
+    },
+    {
+     "name": "Enable Imou premium",
+     "description": "Unlocks Imou VAS/premium rights (storage, cloud record, AI, alarm, pet/vehicle/parcel/human detection) in Imou Life 10.10.0.",
+     "default": true,
+     "versions": [
+      "com.mm.android.smartlifeiot@10.10.0"
+     ]
+    },
+    {
+     "name": "Google Sign-In support",
+     "description": "Routes Google Play Services to MicroG RE (app.revanced.android.gms) and injects Imou's original-certificate metadata, package visibility, account permissions and GMS availability answers so classic Google Sign-In works after re-signing. Also restores the original cert hash sent by Firebase Installations. Requires MicroG RE installed on the device; Google and Imou server-side account checks still apply.",
+     "default": true,
+     "versions": [
+      "com.mm.android.smartlifeiot@10.10.0"
+     ]
+    },
+    {
+     "name": "Lock main stream and UHD quality",
+     "description": "Forces the main stream at the highest clarity constant (UHD/4K) for Imou exports, downloads and playback.",
+     "default": true,
+     "versions": [
+      "com.mm.android.smartlifeiot@10.10.0"
+     ]
+    },
+    {
+     "name": "Spoof installer source",
+     "description": "Reports com.android.vending (Google Play Store, source 2) from GetInstallerPackageName and InstallSourceInfo lookups in Imou Life 10.10.0.",
+     "default": true,
+     "versions": [
+      "com.mm.android.smartlifeiot@10.10.0"
+     ]
+    },
+    {
+     "name": "Spoof signature verification",
+     "description": "Reports Imou's original signing certificate hash to the startup signature check so independently patched and re-signed APKs do not show \"Please download the official version of the Imou Life App\" and exit.",
+     "default": true,
+     "versions": [
+      "com.mm.android.smartlifeiot@10.10.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

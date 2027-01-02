@@ -1,0 +1,41 @@
+{
+ "package": "com.talpa.kijk",
+ "name": "KIJK Android TV",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Limits the native advertising-ID bridge, disables hosted ID5/Conviva/GA/Sentry configuration and omits identified Tealium and measurement requests. Retains real consent, account and media services.",
+     "default": true,
+     "versions": [
+      "com.talpa.kijk@7.2.7"
+     ]
+    },
+    {
+     "name": "Enable WebView debugging",
+     "description": "Diagnostic only: permits local inspection of KIJK's hosted frontend. Disabled by default; use for test builds.",
+     "versions": [
+      "com.talpa.kijk@7.2.7"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Disables KIJK TV's client VAST/VMAP schedules, FreeWheel decisions and pause-ad display. Preserves content playback; broadcast or server-stitched ads require separate evidence.",
+     "default": true,
+     "versions": [
+      "com.talpa.kijk@7.2.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

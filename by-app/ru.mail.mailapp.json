@@ -1,0 +1,50 @@
+{
+ "package": "ru.mail.mailapp",
+ "name": "Mail.ru",
+ "bundles": [
+  {
+   "repo": "PerfLite/morphe-patches-MailRu",
+   "url": "https://github.com/PerfLite/morphe-patches-MailRu",
+   "stars": 2,
+   "updated": "2026-12-24",
+   "author": "PerfLite",
+   "description": "Патчи Morphe для Mail.ru",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=PerfLite/morphe-patches-MailRu",
+   "patches": [
+    {
+     "name": "Отключение рекламы",
+     "description": "Отключает рекламные баннеры в списке писем, нижний рекламный блок (AdFloor), полноэкранную рекламу и блоки MyTarget.",
+     "default": true,
+     "versions": [
+      "ru.mail.mailapp@15.120.1.157682"
+     ]
+    },
+    {
+     "name": "Отключение уведомлений об обновлении",
+     "description": "Отключает встроенную проверку и всплывающее окно обновления приложения через RuStore и Google Play.",
+     "default": true,
+     "versions": [
+      "ru.mail.mailapp@15.120.1.157682"
+     ]
+    },
+    {
+     "name": "Скрытие лишних вкладок",
+     "description": "Скрывает вкладки «Облако», «Календарь» и «Сервисы» на нижней панели, оставляя только «Почта» и «Аккаунт».",
+     "default": true,
+     "versions": [
+      "ru.mail.mailapp@15.120.1.157682"
+     ]
+    },
+    {
+     "name": "Скрытие панели Нейропочты",
+     "description": "Скрывает верхнюю выдвижную панель «Ваша нейропочта» с виджетами над списком писем.",
+     "default": true,
+     "versions": [
+      "ru.mail.mailapp@15.120.1.157682"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "package": "com.atomic.apps.ringtone.cutter",
+ "name": "MP3 Cutter and Ringtone Maker",
+ "bundles": [
+  {
+   "repo": "shuhaibnc/morphe-patches",
+   "url": "https://github.com/shuhaibnc/morphe-patches",
+   "stars": 25,
+   "updated": "2026-12-05",
+   "author": "shuhaibnc",
+   "description": "🐈‍⬛ Patches for niche apps",
+   "changelogUrl": "https://raw.githubusercontent.com/shuhaibnc/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=shuhaibnc/morphe-patches",
+   "patches": [
+    {
+     "name": "Amoled Theme",
+     "description": "Replaces the app background graphics.",
+     "default": true,
+     "versions": [
+      "com.atomic.apps.ringtone.cutter@4.1"
+     ]
+    },
+    {
+     "name": "Remove Ads",
+     "description": "Removes AdActivities and the internet permission from the manifest and hides ad containers.",
+     "default": true,
+     "versions": [
+      "com.atomic.apps.ringtone.cutter@4.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

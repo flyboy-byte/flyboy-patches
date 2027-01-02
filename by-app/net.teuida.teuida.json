@@ -1,0 +1,35 @@
+{
+ "package": "net.teuida.teuida",
+ "name": "TEUIDA",
+ "bundles": [
+  {
+   "repo": "MangoTornado/morphe-patches-suchi",
+   "url": "https://github.com/MangoTornado/morphe-patches-suchi",
+   "stars": 2,
+   "updated": "2026-11-02",
+   "author": "MangoTornado",
+   "description": "Suchi's patches for Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/MangoTornado/morphe-patches-suchi/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MangoTornado/morphe-patches-suchi",
+   "patches": [
+    {
+     "name": "Enable local Premium controls",
+     "description": "Overrides TEUIDA's local Premium getters for research. Does not alter server-side account entitlement.",
+     "versions": [
+      "net.teuida.teuida@1.23.0 (experimental)"
+     ]
+    },
+    {
+     "name": "MicroG integration",
+     "description": "Experimental native Google-service routing through app.revanced.android.gms. Requires MicroG; sign-in and notification delivery need device verification.",
+     "versions": [
+      "com.renshuu.renshuu_org@1.2.20260311 (experimental)",
+      "org.sinamon.duchinese@3.6.1 (experimental)",
+      "com.simonandschuster.pimsleur.unified.android@8.1 (experimental)",
+      "net.teuida.teuida@1.23.0 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

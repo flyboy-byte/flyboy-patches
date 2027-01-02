@@ -1,0 +1,66 @@
+{
+ "package": "com.instagram.basel",
+ "name": "Edits",
+ "bundles": [
+  {
+   "repo": "supSugam/edits-morphe-patches",
+   "url": "https://github.com/supSugam/edits-morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-16",
+   "author": "supSugam",
+   "description": "Morphe patches for Instagram Edits (com.instagram.basel) — unrestricted audio export, native TTF/OTF font export, custom/gated font unlocks, telemetry removal.",
+   "changelogUrl": "https://raw.githubusercontent.com/supSugam/edits-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=supSugam/edits-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Disables Meta Analytics2/Falco event logging, batch uploads, periodic device info reporting, and DetectKit telemetry.",
+     "default": true,
+     "versions": [
+      "com.instagram.basel@410.0.0.62.71"
+     ]
+    },
+    {
+     "name": "Export Instagram fonts",
+     "description": "Long-press any font in the text editor font picker to save or share its native TTF/OTF file.",
+     "default": true,
+     "versions": [
+      "com.instagram.basel@410.0.0.62.71"
+     ]
+    },
+    {
+     "name": "Hide update banner",
+     "description": "Hides the out-of-date app build update banner on the Projects screen.",
+     "default": true,
+     "versions": [
+      "com.instagram.basel@410.0.0.62.71"
+     ]
+    },
+    {
+     "name": "Restore Meta signature trust",
+     "description": "Spoofs Meta's signing certificate for re-signed Edits APKs to preserve app integrity and IG sharing.",
+     "default": true,
+     "versions": [
+      "com.instagram.basel@410.0.0.62.71"
+     ]
+    },
+    {
+     "name": "Unlock custom font import and gated fonts",
+     "description": "Enables importing custom .ttf/.otf fonts and unlocks MobileConfig-gated fonts and font tabs.",
+     "default": true,
+     "versions": [
+      "com.instagram.basel@410.0.0.62.71"
+     ]
+    },
+    {
+     "name": "Unrestricted audio export",
+     "description": "Prevents Edits from blocking local export or muting copyrighted/licensed audio during export and IG sharing.",
+     "default": true,
+     "versions": [
+      "com.instagram.basel@410.0.0.62.71"
+     ]
+    }
+   ]
+  }
+ ]
+}

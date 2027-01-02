@@ -1,0 +1,26 @@
+{
+ "package": "com.rp.rpdiet",
+ "name": "RP Diet",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-31",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks RP Diet premium access by rewriting the client-side subscription gates in the Hermes bytecode bundle: the onboarding `showSubscribeModal` check that routes to the Subscribe screen, the `validateSubscription` thunk that throws `SubExpiredError` for accounts without a diet subscription, and the periodic `PurchaseManager.check` validator. The stock bundle is verified before patching and the bundle's SHA-1 trailer is refreshed. Server-side account data and Google Play Billing are not affected.",
+     "default": true,
+     "versions": [
+      "com.rp.rpdiet@1.58.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

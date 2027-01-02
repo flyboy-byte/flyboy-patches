@@ -1,0 +1,36 @@
+{
+ "package": "com.sidefeed.TCViewer",
+ "name": "ツイキャス",
+ "bundles": [
+  {
+   "repo": "t1224-dev/twitcasting-patches",
+   "url": "https://github.com/t1224-dev/twitcasting-patches",
+   "stars": 1,
+   "updated": "2026-12-11",
+   "author": "t1224-dev",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/t1224-dev/twitcasting-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=t1224-dev/twitcasting-patches",
+   "patches": [
+    {
+     "name": "Danmaku chat",
+     "description": "Shows comments flowing across the video, like niconico, in live streams and recordings. The comments are the ones the app itself receives, so it works on password- and member-only streams too. Tap the chip in the video's top corner to switch it on and off.",
+     "default": true,
+     "versions": [
+      "com.sidefeed.TCViewer@any (experimental)",
+      "com.sidefeed.TCViewer@6.433"
+     ]
+    },
+    {
+     "name": "ツイキャス-Next app name",
+     "description": "Names the app \"ツイキャス-Next\" on the launcher, so it can be told from the original TwitCasting when both are installed (with Morphe's Clone app patch).",
+     "default": true,
+     "versions": [
+      "com.sidefeed.TCViewer@any (experimental)",
+      "com.sidefeed.TCViewer@6.433"
+     ]
+    }
+   ]
+  }
+ ]
+}

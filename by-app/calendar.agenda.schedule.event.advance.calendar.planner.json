@@ -1,0 +1,74 @@
+{
+ "package": "calendar.agenda.schedule.event.advance.calendar.planner",
+ "name": "Calendar",
+ "bundles": [
+  {
+   "repo": "BlazeFTL/FTL-Patches",
+   "url": "https://codeberg.org/BlazeFTL/FTL-Patches",
+   "stars": 10,
+   "updated": "2026-11-23",
+   "author": "BlazeFTL",
+   "description": "Morphe patches to remove ads, analytics, apk junk, debug info, duplicate graphics, unused languages, and use custom dpi☠️",
+   "changelogUrl": "https://codeberg.org/BlazeFTL/FTL-Patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=BlazeFTL/FTL-Patches",
+   "patches": [
+    {
+     "name": "Boost splash screen",
+     "description": "Skips splash ads and the consent request and opens the app immediately.",
+     "default": true,
+     "versions": [
+      "calendar.agenda.schedule.event.advance.calendar.planner@1.0.35"
+     ]
+    },
+    {
+     "name": "Disable caller features",
+     "description": "Disables the after call screen and hides its entry in settings.",
+     "default": true,
+     "versions": [
+      "calendar.agenda.schedule.event.advance.calendar.planner@1.0.35"
+     ]
+    },
+    {
+     "name": "Disable rate us prompts",
+     "description": "Disables the rate us feedback screen and the periodic rate us prompt.",
+     "default": true,
+     "versions": [
+      "calendar.agenda.schedule.event.advance.calendar.planner@1.0.35"
+     ]
+    },
+    {
+     "name": "Remove battery optimization prompt",
+     "description": "Removes the battery optimization request on the dashboard.",
+     "default": true,
+     "versions": [
+      "calendar.agenda.schedule.event.advance.calendar.planner@1.0.35"
+     ]
+    },
+    {
+     "name": "Skip initial setup pages",
+     "description": "Skips the permission and call setup pages shown after the language selection.",
+     "default": true,
+     "versions": [
+      "calendar.agenda.schedule.event.advance.calendar.planner@1.0.35"
+     ]
+    },
+    {
+     "name": "Stop hiding navigation keys",
+     "description": "Keeps the system navigation keys visible.",
+     "default": true,
+     "versions": [
+      "calendar.agenda.schedule.event.advance.calendar.planner@1.0.35"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium features and hides the premium entry in settings.",
+     "default": true,
+     "versions": [
+      "calendar.agenda.schedule.event.advance.calendar.planner@1.0.35"
+     ]
+    }
+   ]
+  }
+ ]
+}

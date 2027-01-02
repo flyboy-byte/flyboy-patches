@@ -1,0 +1,179 @@
+{
+ "package": "jp.co.airfront.android.a2chMate",
+ "name": "ChMate",
+ "bundles": [
+  {
+   "repo": "areteruhiro/Haiagaru-Morphe",
+   "url": "https://github.com/areteruhiro/Haiagaru-Morphe",
+   "stars": 69,
+   "updated": "2027-01-02",
+   "author": "areteruhiro",
+   "description": "Haiagaru Morphe patch for ChMate 0.8.10.191-242",
+   "changelogUrl": "https://raw.githubusercontent.com/areteruhiro/Haiagaru-Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=areteruhiro/Haiagaru-Morphe",
+   "patches": [
+    {
+     "name": "Change ChMate package name",
+     "description": "Change ChMate's package name, app name, icon, and version code.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Choose a valid Android package name. ChMate's package-dependent startup values are adjusted during patching.",
+       "required": true,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "jp.co.airfront.android.a2chMate.haiagaru",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Launcher name for the separately installed app. Leave empty to keep the original name.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "Haiagaru",
+       "values": null
+      },
+      {
+       "key": "appIcon",
+       "title": "App icon",
+       "description": "PNG or WebP launcher icon file path (not a folder). Leave empty to keep the original icon.",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "versionCode",
+       "title": "Version code",
+       "description": "Defaults to the maximum signed 32-bit version code (2147483647) for sideloaded APKs. This exceeds Google Play's distribution limit. Allows switching between supported ChMate versions when package and signing key match. A lower-code APK cannot normally overwrite it. Clear to keep the original version code. Does not add support for unsupported versions.",
+       "required": false,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 2147483647,
+       "values": null
+      }
+     ],
+     "versions": [
+      "jp.co.airfront.android.a2chMate@0.8.10.191 dev",
+      "jp.co.airfront.android.a2chMate@0.8.10.226 dev (experimental)",
+      "jp.co.airfront.android.a2chMate@0.8.10.242 dev"
+     ]
+    },
+    {
+     "name": "Haiagaru",
+     "description": "Haiagaruの機能と設定を追加します。対応:191／226／242 dev。画像・GIF・動画ビューアも標準で組み込まれます。基本機能は追加ダウンロード不要です。追加ライブラリはインストール後にHaiagaru設定の「基本設定 → 追加ライブラリ」からダウンロードできます。初めての方向け手順・配布元: https://github.com/areteruhiro/Haiagaru-Morphe/blob/dev/docs/optional-assets.md",
+     "default": true,
+     "options": [
+      {
+       "key": "additionalOpenUrls",
+       "title": "アプリで開くURLを追加",
+       "description": "http(s)://から始まるURLをカンマ区切りで指定。末尾/*は配下も対象です。ChMateが解析できる板・スレURLに使用してください。",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "emojiMode",
+       "title": "絵文字フォントの適用範囲",
+       "description": "missing=端末にない絵文字だけ（推奨）、all=全絵文字、off=無効。",
+       "required": false,
+       "type": "java.lang.String (Kotlin reflection is not available)",
+       "default": "missing",
+       "values": null
+      }
+     ],
+     "versions": [
+      "jp.co.airfront.android.a2chMate@0.8.10.191 dev",
+      "jp.co.airfront.android.a2chMate@0.8.10.226 dev (experimental)",
+      "jp.co.airfront.android.a2chMate@0.8.10.242 dev"
+     ]
+    },
+    {
+     "name": "Imgurログインアップロード（開発中）",
+     "description": "アプリ内でImgurにログインし、既存の画像アップロードからアカウントへ送信します。初期状態は未選択。導入後もログインと有効化が必要です。非公式Web方式で動作保証はなく、利用規約・利用制限が適用されます。失敗時に匿名送信へ切り替えません。",
+     "versions": [
+      "jp.co.airfront.android.a2chMate@0.8.10.191 dev",
+      "jp.co.airfront.android.a2chMate@0.8.10.226 dev",
+      "jp.co.airfront.android.a2chMate@0.8.10.242 dev"
+     ]
+    },
+    {
+     "name": "MEGAバックアップ・同期",
+     "description": "MEGAアカウントへのバックアップ・復元・起動時同期を追加します。注意：Android 7.0以降が必要です。初期状態は未選択で、自動同期も初期OFFです。このパッチを選択しなくてもローカルバックアップ・復元は利用できます。",
+     "versions": [
+      "jp.co.airfront.android.a2chMate@0.8.10.191 dev",
+      "jp.co.airfront.android.a2chMate@0.8.10.226 dev (experimental)",
+      "jp.co.airfront.android.a2chMate@0.8.10.242 dev"
+     ]
+    },
+    {
+     "name": "Migrate ChMate data with Shizuku",
+     "description": "Shizukuを使い、移行元ChMateの共有データフォルダを個別／全選択して上書き移行します。任意パッチ・Android 7以降・Shizuku v13以降が必要です。アプリ内部の設定領域は対象外です。",
+     "versions": [
+      "jp.co.airfront.android.a2chMate@0.8.10.191 dev",
+      "jp.co.airfront.android.a2chMate@0.8.10.226 dev (experimental)",
+      "jp.co.airfront.android.a2chMate@0.8.10.242 dev"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rikunode/chmate-ua-spoof-patches",
+   "url": "https://github.com/rikunode/chmate-ua-spoof-patches",
+   "stars": 2,
+   "updated": "2026-11-20",
+   "author": "rikunode",
+   "description": "Morphe add-on patch: optional full User-Agent spoofing for ChMate 0.8.10.226 dev, used with Haiagaru 1.46.0",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=rikunode/chmate-ua-spoof-patches",
+   "patches": [
+    {
+     "name": "ChMate UA Spoof",
+     "description": "Optional full User-Agent spoofing for ChMate 0.8.10.226 dev (default OFF, own settings screen \"UA Spoof\"). Applies after Haiagaru's viewing UA and keeps Haiagaru's eddibb reading-auth UA.",
+     "default": true,
+     "versions": [
+      "jp.co.airfront.android.a2chMate@0.8.10.226 dev"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rikunode/chmate-mark-width-patches",
+   "url": "https://github.com/rikunode/chmate-mark-width-patches",
+   "stars": 1,
+   "updated": "2026-12-19",
+   "author": "rikunode",
+   "description": "ChMateの書き込み・返信マークの左帯だけを太くする非公式Morphe追加パッチ",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=rikunode/chmate-mark-width-patches",
+   "patches": [
+    {
+     "name": "書き込み・返信マークの帯を太くする",
+     "description": "レス左端の色帯を太くし、太くした分だけ本文を右へずらします。色は変更しません。",
+     "default": true,
+     "options": [
+      {
+       "key": "widthMultiplierTenths",
+       "title": "左帯の太さ",
+       "description": "元の幅に掛ける倍率。太くした分だけ本文も右へずれます。アプリ設定で個別に上書きできます。",
+       "required": true,
+       "type": "int (Kotlin reflection is not available)",
+       "default": 15,
+       "values": {
+        "1.5倍": 15,
+        "2倍": 20,
+        "3倍": 30,
+        "4倍": 40
+       }
+      }
+     ],
+     "versions": [
+      "jp.co.airfront.android.a2chMate@0.8.10.226 dev"
+     ]
+    }
+   ]
+  }
+ ]
+}

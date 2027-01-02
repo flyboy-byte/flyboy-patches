@@ -1,0 +1,163 @@
+{
+ "package": "com.google.ar.lens",
+ "name": "Google Lens",
+ "bundles": [
+  {
+   "repo": "jxjoel/delens",
+   "url": "https://github.com/jxjoel/delens",
+   "stars": 17,
+   "updated": "2026-12-30",
+   "author": "jxjoel",
+   "description": "DeLens brings local cropping, offline barcode scanning and a choice of image search providers to Google Lens through patches compatible with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/jxjoel/delens/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=jxjoel/delens",
+   "patches": [
+    {
+     "name": "AMOLED review screen",
+     "description": "Use a black background in the local review interface.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Allow screenshots",
+     "description": "Allow screenshots and screen recording in Lens Enhanced review, its dialogs and local camera. Other apps and system policies are unchanged.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Bing Visual Search",
+     "description": "Experimental Bing form upload. Open validated results in a Custom Tab.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Install as DeLens alongside Lens. Use a unique package name. Untick to keep the original package and app name.",
+     "default": true,
+     "category": "General",
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Unique Android application ID for DeLens. Keep it unchanged for updates.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.lensenhanced.delens",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Compact review screen",
+     "description": "Hide the introductory help and shorten local controls. Keep destination warnings.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Google Lens",
+     "description": "Add Google Lens to the provider box. Only Search shares the cropped JPEG with the installed Google app. Requires a compatible image receiver.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Liquid glass (translucent fallback)",
+     "description": "Adds Settings → Liquid glass. Starts on when patched. Translucent camera controls and review sheet, without live blur or refraction.",
+     "default": true,
+     "category": "Appearance",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Local camera",
+     "description": "Open directly in the rear camera. Capture the preview for local cropping. Only the separate Search button sends a photo.",
+     "default": true,
+     "category": "Local tools",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Offline QR and barcode scan",
+     "description": "Automatically detect QR codes and barcodes offline in the camera and on gallery images. Results appear as a chip. Links open only after a tap.",
+     "default": true,
+     "category": "Local tools",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Offline only",
+     "description": "Remove INTERNET and all online options, including the browser shortcut. Overrides provider selections. Includes local code scanning.",
+     "category": "Advanced",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Reduce launcher telemetry",
+     "description": "Remove advertising ID and GServices permissions, measurement services and the Primes receiver. Does not change other apps.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Search provider selector",
+     "description": "Review shared or picked images full screen. Adjust the crop and choose a patched provider. Only the named Search button sends the cleaned selection.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Strict privacy mode",
+     "description": "Remove stock startup, secondary activities and background components. Google photo sharing requires the separate Google Lens patch and a Search tap.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "TinEye website",
+     "description": "Open the TinEye website manually. No pixels, files or search terms are sent by the patch.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    },
+    {
+     "name": "Yandex Images",
+     "description": "Send the reviewed JPEG directly to Yandex. Open results in a Custom Tab.",
+     "default": true,
+     "category": "Search",
+     "versions": [
+      "com.google.ar.lens@1.18.250731009 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

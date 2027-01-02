@@ -1,0 +1,34 @@
+{
+ "package": "com.mc.xiaomi1",
+ "name": "Notify for Xiaomi",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-31",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Disables banner and interstitial ads. Banners are never created or loaded, interstitials are never shown (the post-ad action still runs), and the pre-ad confirmation dialog is suppressed. The rewarded ad that grants AI credits is left untouched because it is server-verified.",
+     "default": true,
+     "versions": [
+      "com.mc.xiaomi1@25.0.4"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks PRO/EXT features by returning licensed states from the app's license-module entry points (EXT and PRO modules return their valid state bytes; blocked-only modules return a sentinel that never matches the blocked state). This bypasses the modules' signing-certificate checks, which would otherwise lock every gate on a re-signed build. Play Billing purchases are not forged: billing and server-side entitlements (e.g. watchface upload) remain subject to the vendor server.",
+     "default": true,
+     "versions": [
+      "com.mc.xiaomi1@25.0.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

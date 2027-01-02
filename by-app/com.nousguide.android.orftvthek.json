@@ -1,0 +1,58 @@
+{
+ "package": "com.nousguide.android.orftvthek",
+ "name": "ORF ON",
+ "bundles": [
+  {
+   "repo": "Sudashiii/at-tv-patches",
+   "url": "https://github.com/Sudashiii/at-tv-patches",
+   "stars": 4,
+   "updated": "2026-10-16",
+   "author": "Sudashiii",
+   "description": "Unofficial Morphe patches for ServusTV On and ORF on",
+   "changelogUrl": "https://raw.githubusercontent.com/Sudashiii/at-tv-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Sudashiii/at-tv-patches",
+   "patches": [
+    {
+     "name": "Block forced updates",
+     "description": "Makes the 'Update required' dialog dismissible, so the patched app can't be locked out by a forced update.",
+     "default": true,
+     "versions": [
+      "com.nousguide.android.orftvthek@6.13.5-mobile",
+      "com.nousguide.android.orftvthek@6.14.15-tv",
+      "com.nousguide.android.orftvthek@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Stops ÖWA/INFOnline reach measurement, GfK video measurement, Bitmovin player analytics and Sentry crash reporting from starting.",
+     "default": true,
+     "versions": [
+      "com.nousguide.android.orftvthek@6.13.5-mobile",
+      "com.nousguide.android.orftvthek@6.14.15-tv",
+      "com.nousguide.android.orftvthek@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable video ads",
+     "description": "Removes pre-roll and post-roll ads from videos, live channels and timeshift.",
+     "default": true,
+     "versions": [
+      "com.nousguide.android.orftvthek@6.13.5-mobile",
+      "com.nousguide.android.orftvthek@6.14.15-tv",
+      "com.nousguide.android.orftvthek@any (experimental)"
+     ]
+    },
+    {
+     "name": "Reject cookie banner",
+     "description": "Skips the cookie consent banner and saves 'Disagree to all' instead, as if you declined it. The privacy settings in the app stay available.",
+     "default": true,
+     "versions": [
+      "com.nousguide.android.orftvthek@6.13.5-mobile",
+      "com.nousguide.android.orftvthek@6.14.15-tv",
+      "com.nousguide.android.orftvthek@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

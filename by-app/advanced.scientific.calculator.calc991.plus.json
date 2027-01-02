@@ -1,0 +1,194 @@
+{
+ "package": "advanced.scientific.calculator.calc991.plus",
+ "name": "Scientific Calculator 991+",
+ "bundles": [
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 36,
+   "updated": "2027-01-02",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP",
+     "description": "Removes the PairIP VM so the repacked app starts without its signature, installer and Play redirect checks.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Bypass PairIP",
+     "description": "Removes the PairIP VM so the repacked app starts without its signature, installer and Play redirect checks.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Disable AppLovin crash reporter",
+     "description": "Prevents the AppLovin native crash reporter library and its signal handlers from being installed.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Disable AppLovin crash reporter",
+     "description": "Prevents the AppLovin native crash reporter library and its signal handlers from being installed.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Disable Play Store auto-updates",
+     "description": "Sets manifest android:versionCode to Int.MAX_VALUE so Google Play never overwrites patched Scientific Calculator 991+, while returning the genuine versionCode inside the app. Applied at APK build time (not runtime-toggleable).",
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Disable Play Store auto-updates",
+     "description": "Sets manifest android:versionCode to Int.MAX_VALUE so Google Play never overwrites patched Scientific Calculator 991+, while returning the genuine versionCode inside the app. Applied at APK build time (not runtime-toggleable).",
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Disable ad SDK components",
+     "description": "Removes AppLovin, Google Ads, InMobi, Vungle and Fyber/FairBid manifest components and metadata, and stops their runtime startup: AppLovin is never initialized and the AdMob setters the app calls on launch become no-ops.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Disable ad SDK components",
+     "description": "Removes AppLovin, Google Ads, InMobi, Vungle and Fyber/FairBid manifest components and metadata, and stops their runtime startup: AppLovin is never initialized and the AdMob setters the app calls on launch become no-ops.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Disable analytics / telemetry",
+     "description": "Disables Firebase Analytics, Crashlytics, Sessions and Google Analytics collection, removes the AppMeasurement upload services and drops every queued Firebase Analytics event before it reaches the measurement SDK. Remote Config, Firebase Auth and Firestore stay available.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Disable analytics / telemetry",
+     "description": "Disables Firebase Analytics, Crashlytics, Sessions and Google Analytics collection, removes the AppMeasurement upload services and drops every queued Firebase Analytics event before it reaches the measurement SDK. Remote Config, Firebase Auth and Firestore stay available.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Disable rate app prompt",
+     "description": "Stops the RateThisApp prompt from appearing on launch and makes the \"Rate the app\" drawer action a no-op; no RateThisApp preferences are written.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Disable rate app prompt",
+     "description": "Stops the RateThisApp prompt from appearing on launch and makes the \"Rate the app\" drawer action a no-op; no RateThisApp preferences are written.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Hide rate and feedback rows",
+     "description": "Hides the \"Rate the app\" and \"Feedback\" buttons in the calculator drawer header while keeping the views in the layout so other screens that bind them keep working.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Hide rate and feedback rows",
+     "description": "Hides the \"Rate the app\" and \"Feedback\" buttons in the calculator drawer header while keeping the views in the layout so other screens that bind them keep working.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Remove ad ID permissions",
+     "description": "Removes advertising ID, ad-services and Play install-referrer permissions.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Remove ad ID permissions",
+     "description": "Removes advertising ID, ad-services and Play install-referrer permissions.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Trust user certificates",
+     "description": "Trusts user-installed certificates for app traffic (OkHttp and WebView) so HTTPS can be inspected.",
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Trust user certificates",
+     "description": "Trusts user-installed certificates for app traffic (OkHttp and WebView) so HTTPS can be inspected.",
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all premium features and removes ads.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    },
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks all premium features and removes ads.",
+     "default": true,
+     "versions": [
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99",
+      "advanced.scientific.calculator.calc991.plus@7.8.4.99"
+     ]
+    }
+   ]
+  }
+ ]
+}

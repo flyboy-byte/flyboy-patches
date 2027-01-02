@@ -1,0 +1,42 @@
+{
+ "package": "com.oceanwing.FDMPrint",
+ "name": "Anker Make",
+ "bundles": [
+  {
+   "repo": "artur9010/artur-morphe",
+   "url": "https://github.com/artur9010/artur-morphe",
+   "stars": 2,
+   "updated": "2026-12-07",
+   "author": "artur9010",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/artur9010/artur-morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=artur9010/artur-morphe",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Disables ShenCe (SensorsData) event reporting and the Firebase Analytics, Crashlytics, Performance and Sessions collection flags. Push notifications keep working; scheduled log uploads to Anker support are left alone.",
+     "default": true,
+     "versions": [
+      "com.oceanwing.FDMPrint@v5.1.0_9454"
+     ]
+    },
+    {
+     "name": "Remove file handler registration",
+     "description": "Removes the VIEW intent filters of ReceiveFileActivity, so Anker Make stops offering itself in \"Open with\" for every file extension. Sharing files into the app keeps working.",
+     "default": true,
+     "versions": [
+      "com.oceanwing.FDMPrint@v5.1.0_9454"
+     ]
+    },
+    {
+     "name": "Remove promotional popups",
+     "description": "Stops the CMS popups the app shows over the home screen after launch. The news center, firmware notices and the rest of the CMS content keep working.",
+     "default": true,
+     "versions": [
+      "com.oceanwing.FDMPrint@v5.1.0_9454"
+     ]
+    }
+   ]
+  }
+ ]
+}

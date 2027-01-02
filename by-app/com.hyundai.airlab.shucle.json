@@ -1,0 +1,35 @@
+{
+ "package": "com.hyundai.airlab.shucle",
+ "name": "셔클",
+ "bundles": [
+  {
+   "repo": "ssch71/wear-patches",
+   "url": "https://github.com/ssch71/wear-patches",
+   "stars": 3,
+   "updated": "2026-11-17",
+   "author": "ssch71",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/ssch71/wear-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ssch71/wear-patches",
+   "patches": [
+    {
+     "name": "Wear UI",
+     "description": "원형 워치 화면에 맞게 density를 낮추고 원형 인셋 패딩을 적용합니다.",
+     "default": true,
+     "versions": [
+      "com.hyundai.airlab.shucle@any (experimental)"
+     ]
+    },
+    {
+     "name": "Wear Widget",
+     "description": "Wear OS 7 위젯(반 크기 타일)으로 집/학교 호출 버튼을 추가합니다.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.hyundai.airlab.shucle@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

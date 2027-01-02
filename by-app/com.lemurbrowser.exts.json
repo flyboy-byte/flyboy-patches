@@ -1,0 +1,347 @@
+{
+ "package": "com.lemurbrowser.exts",
+ "name": "Lemur Browser",
+ "bundles": [
+  {
+   "repo": "heval99/Heval-Morphe-Patches",
+   "url": "https://github.com/heval99/Heval-Morphe-Patches",
+   "stars": 180,
+   "updated": "2026-12-29",
+   "author": "heval99",
+   "description": "Custom Morphe patches by heval99",
+   "changelogUrl": "https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=heval99/Heval-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Disable ads",
+     "description": "Removes Lemur's banners, pop-ups, sponsored tiles and feed ads.",
+     "default": true,
+     "versions": [
+      "com.lemurbrowser.exts@2.7.6.049"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Turns off analytics, crash reporting and usage beacons.",
+     "default": true,
+     "versions": [
+      "com.lemurbrowser.exts@2.7.6.049"
+     ]
+    },
+    {
+     "name": "External download manager",
+     "description": "Lets you send downloads to another app, such as a download manager.",
+     "versions": [
+      "com.brave.browser@1.101.68",
+      "com.lemurbrowser.exts@2.7.6.049"
+     ]
+    },
+    {
+     "name": "Scroll with volume keys",
+     "description": "Scrolls the page with the volume keys while no sound is playing.",
+     "versions": [
+      "com.brave.browser@1.101.68",
+      "com.lemurbrowser.exts@2.7.6.049",
+      "org.mozilla.firefox@162.0.2"
+     ]
+    },
+    {
+     "name": "Strip tracking parameters",
+     "description": "Removes tracking parameters from links you copy or share.",
+     "versions": [
+      "com.lemurbrowser.exts@2.7.6.049"
+     ]
+    },
+    {
+     "name": "Customize menu",
+     "description": "Hides menu entries you choose and moves others to the top.",
+     "preRelease": true,
+     "options": [
+      {
+       "key": "hideUseDesktopMode",
+       "title": "Hide Use desktop mode",
+       "description": "Removes Use desktop mode from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideReadingMode",
+       "title": "Hide Reading mode",
+       "description": "Removes Reading mode from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideImmersiveMode",
+       "title": "Hide Immersive mode",
+       "description": "Removes Immersive mode from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideSuperVideo",
+       "title": "Hide Super Video",
+       "description": "Removes Super Video from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideWindowManagement",
+       "title": "Hide Window Management",
+       "description": "Removes Window Management from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideCommunity",
+       "title": "Hide Community",
+       "description": "Removes Community from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "hideExtensions",
+       "title": "Hide Extensions",
+       "description": "Removes Extensions from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideOpenInIncognito",
+       "title": "Hide Open in Incognito",
+       "description": "Removes Open in Incognito from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideBookmarkPage",
+       "title": "Hide Bookmark page",
+       "description": "Removes Bookmark page from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideAddToHomeShortcuts",
+       "title": "Hide Add to home shortcuts",
+       "description": "Removes Add to home shortcuts from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideCopyLink",
+       "title": "Hide Copy link",
+       "description": "Removes Copy link from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideAddToScreen",
+       "title": "Hide Add to screen",
+       "description": "Removes Add to screen from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideDevtools",
+       "title": "Hide Devtools",
+       "description": "Removes Devtools from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideHome",
+       "title": "Hide Home",
+       "description": "Removes Home from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTabs",
+       "title": "Hide Tabs",
+       "description": "Removes Tabs from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideBack",
+       "title": "Hide Back",
+       "description": "Removes Back from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideForward",
+       "title": "Hide Forward",
+       "description": "Removes Forward from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideOpenInApp",
+       "title": "Hide Open in app",
+       "description": "Removes Open in app from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideNewTab",
+       "title": "Hide New Tab",
+       "description": "Removes New Tab from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideIncognitoMode",
+       "title": "Hide Incognito Mode",
+       "description": "Removes Incognito Mode from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideDarkMode",
+       "title": "Hide Dark Mode",
+       "description": "Removes Dark Mode from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hidePasswordManagement",
+       "title": "Hide Password Management",
+       "description": "Removes Password Management from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideClearBrowsingHistory",
+       "title": "Hide Clear Browsing History",
+       "description": "Removes Clear Browsing History from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideBookmarksIcon",
+       "title": "Hide Bookmarks",
+       "description": "Removes Bookmarks (the icon) from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideHistoryIcon",
+       "title": "Hide History",
+       "description": "Removes History (the icon) from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideDownloadIcon",
+       "title": "Hide Download",
+       "description": "Removes Download (the icon) from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideDesktopModeIcon",
+       "title": "Hide Desktop mode",
+       "description": "Removes Desktop mode (the icon) from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideTranslateIcon",
+       "title": "Hide Translate",
+       "description": "Removes Translate (the icon) from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideFindInPageIcon",
+       "title": "Hide Find in page",
+       "description": "Removes Find in page (the icon) from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "hideZoomIcon",
+       "title": "Hide Zoom",
+       "description": "Removes Zoom (the icon) from the menu.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "topEntries",
+       "title": "Entries at the top",
+       "description": "Entries to show first in the list, in this order, separated by commas. Use the English names of the options above. A hidden entry stays hidden, and the icons cannot move.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "Extensions, Bookmark page, Copy link, Back, Forward, Add to home shortcuts",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.lemurbrowser.exts@2.7.6.049"
+     ]
+    }
+   ]
+  }
+ ]
+}

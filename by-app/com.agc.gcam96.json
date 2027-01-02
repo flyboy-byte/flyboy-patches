@@ -1,0 +1,138 @@
+{
+ "package": "com.agc.gcam96",
+ "name": "AGC 9.6.19 V5.0",
+ "bundles": [
+  {
+   "repo": "tyanochkuby/agc-clean",
+   "url": "https://github.com/tyanochkuby/agc-clean",
+   "stars": 1,
+   "updated": "2026-12-28",
+   "author": "tyanochkuby",
+   "description": "Morphe patches that make AGC 9.6 look like the stock Pixel Camera, and faster in long photo series",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=tyanochkuby/agc-clean",
+   "patches": [
+    {
+     "name": "Faster series",
+     "description": "Merges 5 frames instead of up to 11 for photos taken within 3 seconds of the last one. Adds slight grain in dark areas. Only tested on a Pixel 9.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "Finish photos on the GPU",
+     "description": "Moves the slowest processing steps from the CPU to the graphics chip and reuses image memory between photos. Works best with 1-2 GB of free memory, see the README. Falls back to the CPU if the graphics chip fails. Only tested on a Pixel 9.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "Fix crash in long series",
+     "description": "Skips one photo when memory runs out, instead of closing the app and losing every photo in the queue.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "Install next to AGC",
+     "description": "Installs as its own app named Camera (Clean), so the original AGC can stay.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "Load a config at launch",
+     "description": "Imports Download/AGC.9.6/configs/Natural.agc whenever that file changes, so no config menu is needed.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "No contact with AGC's server",
+     "description": "AGC sends your device details to its own server at launch, and crash reports. This stops both, and the debug log.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "No frozen camera after a restart",
+     "description": "After an update or a restart of the phone, the camera could open frozen and ignore the shutter. This handles the error that caused it.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "No lost photos in quick series",
+     "description": "Starts a photo only when there is room for its frames. Without this, a photo in a quick series can end up without frames and fail.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "Open photos from the lock screen",
+     "description": "Opens the photos just taken while the phone is locked. AGC asked for a gallery in a way that Google Photos doesn't answer.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "Preview of an unfinished photo",
+     "description": "Lets the gallery show a photo that is still being processed. AGC sent the gallery to Google's camera for the preview.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "Quick access controls",
+     "description": "Shows brightness and shadow sliders after a tap on the viewfinder. Google built this into 9.6 but kept it hidden.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "Remember an early shutter press",
+     "description": "Takes a photo pressed too early as soon as the camera can, instead of ignoring the press.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "Save photos as HEIC",
+     "description": "Saves smaller files faster with the phone's video encoder. Portraits stay JPEG. Only tested on a Pixel 9.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "Silent when the phone is silent",
+     "description": "Plays camera sounds only when the ringer is on, not in vibrate or silent mode.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    },
+    {
+     "name": "Stock look",
+     "description": "Removes AGC's buttons, its roughly 1,100 extra settings, filters, watermarks and the first-start advert.",
+     "default": true,
+     "versions": [
+      "com.agc.gcam96@9.6.080.695519101.19"
+     ]
+    }
+   ]
+  }
+ ]
+}

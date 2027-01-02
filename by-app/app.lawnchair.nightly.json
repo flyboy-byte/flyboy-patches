@@ -1,0 +1,95 @@
+{
+ "package": "app.lawnchair.nightly",
+ "name": "Lawnchair Nightly",
+ "bundles": [
+  {
+   "repo": "kartikbillimoria/gdiscover-lawnchair-morphe",
+   "url": "https://github.com/kartikbillimoria/gdiscover-lawnchair-morphe",
+   "stars": 1,
+   "updated": "2027-01-02",
+   "author": "kartikbillimoria",
+   "description": "Morphe patch bundle for side-by-side Google Discover (-1) via MicroG/GmsCore and Lawnchair launcher fixes & enhancements",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=kartikbillimoria/gdiscover-lawnchair-morphe",
+   "patches": [
+    {
+     "name": "Add app drawer apps to folder",
+     "description": "Adds an 'Add to folder' option when long-pressing an app in the Lawnchair 16 app drawer, with multi-select folder management and inline 'New folder' creation.",
+     "versions": []
+    },
+    {
+     "name": "Add app drawer folders to home screen",
+     "description": "Adds an 'Add to home screen' option when long-pressing an app drawer folder, placing a copy of the folder and its items onto the workspace (upstream #5975).",
+     "versions": []
+    },
+    {
+     "name": "Allow Discover activity starts (Android 14-17 QPR1)",
+     "description": "Adds Context.BIND_ALLOW_ACTIVITY_STARTS when binding the Discover overlay service so card taps can launch activities on Android 14 through Android 17 QPR1. For Android 17 QPR2+, use a Lawnchair build with transaction 30 relay support (PR #7694).",
+     "versions": []
+    },
+    {
+     "name": "Fix search bar mic for Gemini",
+     "description": "Fixes the Lawnchair dock search bar microphone (upstream #7444/#7673) by replacing the broken ACTION_VOICE_COMMAND intent for Google with Gemini or Voice Assist.",
+     "options": [
+      {
+       "key": "micMode",
+       "title": "Microphone target",
+       "description": "Intent fired when tapping the Lawnchair dock search bar mic with the Google provider. Defaults to Google App's exported GeminiGatewayActivity (AI_ASSIST). If that doesn't open Gemini on your device, switch to 'Gemini app' or 'Google Voice Assist'.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "gemini_gateway",
+       "values": {
+        "Gemini gateway (AI_ASSIST)": "gemini_gateway",
+        "Google Voice Assist (VOICE_ASSIST)": "voice_assist",
+        "Google Assist (ASSIST)": "assist",
+        "Gemini app (com.google.android.apps.bard)": "gemini_app"
+       }
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Hide Play Store search row",
+     "description": "Removes the 'Search for more apps' (Play Store) row from Lawnchair 16 App Search results while keeping web search.",
+     "versions": []
+    },
+    {
+     "name": "Hide app from app drawer",
+     "description": "Adds a quick 'Hide app' option when long-pressing an app in the Lawnchair 16 app drawer, and lets you long-press the empty drawer search bar to open Hidden apps.",
+     "versions": []
+    },
+    {
+     "name": "Open web search in Google App or Custom Tabs",
+     "description": "Routes Lawnchair App Search web suggestions to the stock Google App like Pixel Launcher (with Custom Tabs fallback), and opens QSB website launches in Custom Tabs.",
+     "options": [
+      {
+       "key": "useGoogleApp",
+       "title": "Search in Google App",
+       "description": "When enabled, tapping a web search suggestion in Lawnchair opens the stock Google App (ACTION_WEB_SEARCH) like Pixel Launcher, falling back to a Custom Tab if Google App is unavailable. Disable to always open web suggestions in a Custom Tab.",
+       "required": true,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": []
+    },
+    {
+     "name": "Put web search before Play Store search",
+     "description": "Swaps Lawnchair's App Search action rows so 'Search on Google' (web search) appears above 'Search for more apps'.",
+     "versions": []
+    },
+    {
+     "name": "Rename and delete drawer folders inline",
+     "description": "Adds 'Rename folder' and 'Delete folder' options when long-pressing an app drawer folder in Lawnchair 16, updating the drawer live without opening Settings.",
+     "versions": []
+    },
+    {
+     "name": "Reorder icons in drawer folders",
+     "description": "Enables dragging and dropping icons to rearrange apps inside Lawnchair 16 custom app drawer folders, saving the new order to the database live.",
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

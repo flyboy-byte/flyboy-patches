@@ -1,0 +1,59 @@
+{
+ "package": "co.trkit.trackit",
+ "name": "Track it",
+ "bundles": [
+  {
+   "repo": "Rajdave69/rajs-morphe-patches",
+   "url": "https://github.com/Rajdave69/rajs-morphe-patches",
+   "stars": 2,
+   "updated": "2026-11-10",
+   "author": "Rajdave69",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=Rajdave69/rajs-morphe-patches",
+   "patches": [
+    {
+     "name": "Bypass PairIP license check",
+     "description": "Skip PairIP's local installer and Play licensing check so a re-signed Track it XAPK can launch.",
+     "default": true,
+     "versions": [
+      "co.trkit.trackit@1.4.5",
+      "co.trkit.trackit@1.4.6"
+     ]
+    },
+    {
+     "name": "Disable Firebase telemetry collection",
+     "description": "Opt out of Firebase Analytics, Crashlytics and Performance data collection via AndroidManifest metadata flags.",
+     "default": true,
+     "versions": [
+      "co.trkit.trackit@1.4.6"
+     ]
+    },
+    {
+     "name": "Disable Talsec freeRASP checks",
+     "description": "Prevent Talsec/freeRASP from starting integrity, root, hook and debugger checks while still acknowledging the Dart start call.",
+     "default": true,
+     "versions": [
+      "co.trkit.trackit@1.4.5",
+      "co.trkit.trackit@1.4.6"
+     ]
+    },
+    {
+     "name": "Remove AliExpress promotions and Save More",
+     "description": "Remove the AliExpress promotion share target, Save More tab and swipe page, bottom navigation bar, drawer Extras and unread dot, Force AliExpress and promo settings, promo slides/popups/sync/routes and the disclaimer countdown.",
+     "default": true,
+     "versions": [
+      "co.trkit.trackit@1.4.6"
+     ]
+    },
+    {
+     "name": "Suppress outdated-version notification prompt",
+     "description": "Disable the notification openPage fallback that shows 'Please use the last update of the app to use this feature.'",
+     "versions": [
+      "co.trkit.trackit@1.4.6"
+     ]
+    }
+   ]
+  }
+ ]
+}

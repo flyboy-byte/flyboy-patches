@@ -1,0 +1,101 @@
+{
+ "package": "com.thetransitapp.droid",
+ "name": "Transit",
+ "bundles": [
+  {
+   "repo": "rushiforai/morphe-patches",
+   "url": "https://github.com/rushiforai/morphe-patches",
+   "stars": 1178,
+   "updated": "2026-12-28",
+   "author": "rushiforai",
+   "description": "New mask, same task.                                                                 All patches answer to Doom.",
+   "changelogUrl": "https://raw.githubusercontent.com/rushiforai/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rushiforai/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Royale",
+     "description": "Unlocks Transit Royale Membership.",
+     "default": true,
+     "versions": [
+      "com.thetransitapp.droid@6.3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "urroxyz/morphe-patches",
+   "url": "https://github.com/urroxyz/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-28",
+   "author": "urroxyz",
+   "description": "Morphe APK patches I coded for myself to make life better.",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=urroxyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Bike mode",
+     "description": "Bicycle-specific GO reminders (Get bike in N stops / SOON / NOW) with editable templates. Exact stock Transit 6.3.5 build.",
+     "versions": [
+      "com.thetransitapp.droid@6.3.5"
+     ]
+    },
+    {
+     "name": "Personal Maps API key",
+     "description": "Uses your own Maps SDK for Android key so the map renders in patched Transit. Enter the key in this patch's options.",
+     "options": [
+      {
+       "key": "transitMapsApiKey",
+       "title": "Maps SDK for Android key",
+       "description": "Required. Your Google Maps SDK for Android API key (starts with AIza, 39 characters).",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.thetransitapp.droid@6.3.5"
+     ]
+    },
+    {
+     "name": "Physical Activity spoof [TRANSMITTER]",
+     "description": "Publishes IN_VEHICLE immediately while GO confirms you are aboard a vehicle. Requires a same-signer app patched with Physical Activity spoof [RECEIVER].",
+     "versions": [
+      "com.thetransitapp.droid@6.3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "xiliav/bens-morphe-patches",
+   "url": "https://github.com/xiliav/bens-morphe-patches",
+   "stars": 2,
+   "updated": "2026-12-23",
+   "author": "xiliav",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/xiliav/bens-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=xiliav/bens-morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Royale",
+     "description": "Enables Transit's local Royale membership checks.",
+     "default": true,
+     "options": [
+      {
+       "key": "mapsApiKey",
+       "title": "Google Maps API key (optional)",
+       "description": "Leave blank to use the bundled Maps key or supply a compatible Android Maps key.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.thetransitapp.droid@6.4.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

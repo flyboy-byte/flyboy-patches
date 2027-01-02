@@ -1,0 +1,26 @@
+{
+ "package": "com.google.android.apps.automotive.gamesnacks",
+ "name": "GameSnacks",
+ "bundles": [
+  {
+   "repo": "johninnld/nl-morphe-patches",
+   "url": "https://gitlab.com/johninnld/nl-morphe-patches",
+   "stars": 18,
+   "updated": "2026-11-27",
+   "author": "johninnld",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=johninnld/nl-morphe-patches",
+   "patches": [
+    {
+     "name": "Parked app for Android Auto",
+     "description": "Declares GameSnacks a parked game app and lets it install outside Android Automotive OS, so Android Auto and car hosts like DriveDeck and Gearslip list it on the car screen by themselves. Android Auto still needs Unknown sources in its developer settings for a patched app.",
+     "default": true,
+     "versions": [
+      "com.google.android.apps.automotive.gamesnacks@1.40.827663177"
+     ]
+    }
+   ]
+  }
+ ]
+}

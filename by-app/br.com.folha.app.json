@@ -1,0 +1,58 @@
+{
+ "package": "br.com.folha.app",
+ "name": "Folha de S.Paulo",
+ "bundles": [
+  {
+   "repo": "70ny0/morphe-patches",
+   "url": "https://github.com/70ny0/morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-31",
+   "author": "70ny0",
+   "description": "Mods for various Android apps",
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?github=70ny0/morphe-patches",
+   "patches": [
+    {
+     "name": "Local access",
+     "description": "Removes the client-side article overlay in the app's WebViews so articles open in full without a login.",
+     "default": true,
+     "versions": [
+      "br.com.folha.app@5.15.4"
+     ]
+    },
+    {
+     "name": "Local profile",
+     "description": "Runs the app with a local profile on the device, with an active subscription and edition entitlements, so the account menus and the digital edition reader work without a login. The gift action that needs a server entitlement is hidden.",
+     "default": true,
+     "versions": [
+      "br.com.folha.app@5.15.4"
+     ]
+    },
+    {
+     "name": "Remove Firebase and analytics",
+     "description": "Removes the Firebase Analytics connector, Measurement and Sessions components and turns Firebase Analytics and Crashlytics collection off, so no analytics or crash data is gathered or sent. Messaging, Installations and Remote Config stay, so push notifications and Remote Config keep working.",
+     "default": true,
+     "versions": [
+      "br.com.folha.app@5.15.4"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the advertising-ID and ad-services permissions and the Ad Manager application id from the manifest, answers ad and tracker requests inside the app's WebViews with an empty response, and removes the interactive advertisement drawn over print edition pages. Folha and UOL content requests are left untouched.",
+     "default": true,
+     "versions": [
+      "br.com.folha.app@5.15.4"
+     ]
+    },
+    {
+     "name": "Remove tracking",
+     "description": "Opts the legacy Google Analytics tracker out so no screen or event hit is sent and removes its service components, and stops the Facebook SDK from auto-initialising by removing its init provider and its app-event logging and advertiser-id collection flags. Firebase is handled by a separate patch.",
+     "default": true,
+     "versions": [
+      "br.com.folha.app@5.15.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

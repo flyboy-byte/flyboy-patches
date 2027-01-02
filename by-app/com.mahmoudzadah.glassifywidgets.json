@@ -1,0 +1,102 @@
+{
+ "package": "com.mahmoudzadah.glassifywidgets",
+ "name": "Glassify",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 1018,
+   "updated": "2027-01-01",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics and Firebase Sessions from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.mahmoudzadah.glassifywidgets@1.8.3",
+      "com.mahmoudzadah.glassifywidgets@1.8.4"
+     ]
+    },
+    {
+     "name": "Disable update prompts",
+     "description": "Stops the Google Play update dialog, the in-app Update available and Update ready prompts and the Widget Updates battery prompt at launch.",
+     "default": true,
+     "versions": [
+      "com.mahmoudzadah.glassifywidgets@1.8.3",
+      "com.mahmoudzadah.glassifywidgets@1.8.4"
+     ]
+    },
+    {
+     "name": "Fix clock widgets",
+     "description": "Updates clock widgets when the screen turns on, even with Live updates off.",
+     "default": true,
+     "versions": [
+      "com.mahmoudzadah.glassifywidgets@1.8.3",
+      "com.mahmoudzadah.glassifywidgets@1.8.4"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks all widgets and glass styles and removes ads. The Walls tab needs a root mount install on a device that passes Play Integrity.",
+     "default": true,
+     "versions": [
+      "com.mahmoudzadah.glassifywidgets@1.8.3",
+      "com.mahmoudzadah.glassifywidgets@1.8.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "WaggBR/Wagg13Patch_Morphe",
+   "url": "https://github.com/WaggBR/Wagg13Patch_Morphe",
+   "stars": 75,
+   "updated": "2026-12-28",
+   "author": "WaggBR",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/WaggBR/Wagg13Patch_Morphe/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=WaggBR/Wagg13Patch_Morphe",
+   "patches": [
+    {
+     "name": "Glassify Remove Ads",
+     "description": "Removes the full-screen ads and stops the app from requesting them.",
+     "default": true,
+     "versions": [
+      "com.mahmoudzadah.glassifywidgets@1.6.1"
+     ]
+    },
+    {
+     "name": "Glassify Unlock Pro",
+     "description": "Unlocks all Pro widgets and features without buying a license.",
+     "default": true,
+     "versions": [
+      "com.mahmoudzadah.glassifywidgets@1.6.1"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Sabrina-Moonlight/gracie-patches",
+   "url": "https://github.com/Sabrina-Moonlight/gracie-patches",
+   "stars": 3,
+   "updated": "2027-01-02",
+   "author": "Sabrina-Moonlight",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Sabrina-Moonlight/gracie-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Sabrina-Moonlight/gracie-patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium, turns off analytics, and bypasses PairIP so the app stays open.",
+     "default": true,
+     "versions": [
+      "com.mahmoudzadah.glassifywidgets@1.8.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

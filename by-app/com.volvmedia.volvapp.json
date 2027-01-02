@@ -1,0 +1,34 @@
+{
+ "package": "com.volvmedia.volvapp",
+ "name": "Volv",
+ "bundles": [
+  {
+   "repo": "mohammeddtariq/tariq-morphe-patches",
+   "url": "https://github.com/mohammeddtariq/tariq-morphe-patches",
+   "stars": 1,
+   "updated": "2027-01-01",
+   "author": "mohammeddtariq",
+   "description": "Morph your Apps!",
+   "changelogUrl": "https://raw.githubusercontent.com/mohammeddtariq/tariq-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=mohammeddtariq/tariq-morphe-patches",
+   "patches": [
+    {
+     "name": "Fix Notifications",
+     "description": "Makes push notifications arrive when enabled.",
+     "default": true,
+     "versions": [
+      "com.volvmedia.volvapp@3.9.32"
+     ]
+    },
+    {
+     "name": "Unlock Pro",
+     "description": "Unlocks the Pro features.",
+     "default": true,
+     "versions": [
+      "com.volvmedia.volvapp@3.9.32"
+     ]
+    }
+   ]
+  }
+ ]
+}

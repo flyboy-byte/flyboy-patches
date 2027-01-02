@@ -1,0 +1,518 @@
+{
+ "package": "com.baidu.tieba",
+ "name": "百度贴吧",
+ "bundles": [
+  {
+   "repo": "sjshb57/Morphe-Patches",
+   "url": "https://github.com/sjshb57/Morphe-Patches",
+   "stars": 33,
+   "updated": "2026-12-29",
+   "author": "sjshb57",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sjshb57/Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sjshb57/Morphe-Patches",
+   "patches": [
+    {
+     "name": "Copy Video Link",
+     "description": "Adds a direct video link menu when long-pressing the share button on the video page.",
+     "category": "Player",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Disable Ad Preloading",
+     "description": "Skips automatic DSP initialization, ad preloading and FunAd cache refill requests.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Disable Ad Statistics",
+     "description": "Disables ad request, impression, click and bidding statistics.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Disable Clipboard Commands",
+     "description": "Skips automatic clipboard checks for share commands on startup and resume.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Disable DSP Ad Requests",
+     "description": "Uses the built-in DSP request interceptor for splash and feed ads.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Disable Feed Ad Requests",
+     "description": "Uses the built-in ad request blocks for home, forum and post feeds.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Disable Live Keep Alive",
+     "description": "Disables the background keep-alive service for live streams.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Disable Personalized Ads",
+     "description": "Uses the local opt-out for personalized ads without changing account settings.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Disable Search Ad Tracking",
+     "description": "Stops the search ad bridge from sharing location and device identifiers.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Disable Usage Statistics",
+     "description": "Disables usage events, UBC telemetry and extra home feed logs.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Fix Signature Compatibility",
+     "description": "Uses the original APK certificate for local signature queries after re-signing.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Comment Emoji Promotions",
+     "description": "Hides reuse and AI emoji creation prompts below comments.",
+     "default": true,
+     "category": "Posts",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Discussion Cards",
+     "description": "Hides discussion recommendation cards in feeds.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Easter Egg Ads",
+     "description": "Skips home screen Easter egg ads and Chinese New Year campaign dialogs.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Forum Banner Ads",
+     "description": "Hides forum banners marked as ads while keeping ordinary announcements.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Forum Entry Bubbles",
+     "description": "Hides activity and trending forum guide bubbles on the forum tab.",
+     "default": true,
+     "category": "Forum",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Forum Feed Ads",
+     "description": "Prevents ad insertion in forum feeds while keeping pinned threads and recommendations.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Forum Feedback Cards",
+     "description": "Hides forum moderation rating cards while keeping pinned threads.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Forum Promotion Cards",
+     "description": "Hides promotional cards between forum albums on the forum tab.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Forum Topic Bubble",
+     "description": "Hides topic inspiration prompts in forums without affecting message bubbles.",
+     "default": true,
+     "category": "Forum",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Game Promotion Bars",
+     "description": "Hides game download and reservation bars at the bottom of forums and posts.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Home Feed Ads",
+     "description": "Prevents ad insertion in the current and legacy home feeds.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Home Floating Ads",
+     "description": "Hides the floating ad on the home feed without changing post pages.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Home Game Entry",
+     "description": "Hides the top bar game icon and its promotional tips on the home page.",
+     "default": true,
+     "category": "Home",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Home Interstitial Ads",
+     "description": "Skips home interstitial requests and lets the dialog queue continue.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Horizontal Recommendations",
+     "description": "Hides horizontal strips of vertical recommendation cards in feeds.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Hot Topic Cards",
+     "description": "Hides trending topics and hot thread cards in home and forum feeds.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Image Viewer Ads",
+     "description": "Skips ad requests and embedded ads when browsing images.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Live Recommendations",
+     "description": "Hides live stream and voice room recommendations in feeds, forums and media viewers.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Native Ad Cards",
+     "description": "Rejects native ad cards before they are inserted into lists and banners.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Navigation Promotions",
+     "description": "Hides live tab prompts, forum entry guides and timed profile tab animations.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Post App Cards",
+     "description": "Hides attached app download cards while keeping the main item and ordinary reviews.",
+     "default": true,
+     "category": "Posts",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Post Banner Ads",
+     "description": "Hides post header banners, including cached, fallback and deferred ads.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Post Comment Ads",
+     "description": "Prevents inline ads and game promotions in post replies, including reloaded comments.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Post Falling Ads",
+     "description": "Prevents falling ad animations on regular and video posts.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Post Floating Ads",
+     "description": "Hides post page floating ads from both page responses and cached data.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Post Game Popups",
+     "description": "Prevents delayed game download and reservation web popups in posts.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Post Novel Recommendations",
+     "description": "Hides novel recommendation cards in the first post of a thread.",
+     "default": true,
+     "category": "Posts",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Post Product Cards",
+     "description": "Hides product lists in the first post while keeping ordinary links.",
+     "default": true,
+     "category": "Posts",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Profile Banners",
+     "description": "Hides promotional banners below the profile shortcuts and keeps the membership header.",
+     "default": true,
+     "category": "Profile",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Profile Games",
+     "description": "Hides the games section on the profile tab.",
+     "default": true,
+     "category": "Profile",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Profile Task Cards",
+     "description": "Hides the store, badge and task cards below the profile shortcuts.",
+     "default": true,
+     "category": "Profile",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Profile Wallet",
+     "description": "Hides the wallet and loan offers on the profile tab.",
+     "default": true,
+     "category": "Profile",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Promotional Dialogs",
+     "description": "Skips known campaign, game and live promotions in the cloud dialog queue.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Promotional Red Dots",
+     "description": "Hides promotional red dots on the home, profile and membership tabs while keeping unread notifications.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Recommended Forums",
+     "description": "Hides recommended forum cards in home and forum feeds.",
+     "default": true,
+     "category": "Forum",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Search Promotions",
+     "description": "Hides image banners and game reservation cards in search results.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Sidebar Promotions",
+     "description": "Hides sign-in rewards, campaign tasks, mini apps, games, store and wallet entries in the sidebar.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Splash Ads",
+     "description": "Uses the built-in splash skip path on startup and resume.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Store Tab",
+     "description": "Replaces the store tab with the original bottom post button.",
+     "default": true,
+     "category": "Navigation",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Update Dialogs",
+     "description": "Skips automatic update prompts while keeping manual checks and required updates.",
+     "default": true,
+     "category": "Misc",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Video Feed Ads",
+     "description": "Hides embedded video ads, vertical video feed ads and post video recommendations.",
+     "default": true,
+     "category": "Ads",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Hide Video Posts",
+     "description": "Filters video posts from the home and forum feeds.",
+     "default": true,
+     "category": "Feed",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Restore Native One-Click Sign-In",
+     "description": "Opens the original native one-click sign-in page instead of the web promotion page.",
+     "category": "Forum",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Save Original Images",
+     "description": "Prefers the original image when saving, with the normal save path as a fallback.",
+     "category": "Images",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    },
+    {
+     "name": "Show Original Image Button",
+     "description": "Shows the original image button when an original image is available.",
+     "category": "Images",
+     "versions": [
+      "com.baidu.tieba@23.0.1.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

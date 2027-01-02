@@ -1,0 +1,36 @@
+{
+ "package": "com.tvp.vodtv.tv",
+ "name": "TVP VOD (Android TV)",
+ "bundles": [
+  {
+   "repo": "resurface-group/tvp-morphe-patches",
+   "url": "https://gitlab.com/resurface-group/tvp-morphe-patches",
+   "stars": 0,
+   "updated": "",
+   "author": "resurface-group",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=resurface-group/tvp-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable video ads",
+     "description": "Removes the ad breaks before, during and after videos by not passing the ad schedule to the player.",
+     "default": true,
+     "versions": [
+      "com.tvp.vodtv.mobile@3.6.4",
+      "com.tvp.vodtv.tv@3.3.11"
+     ]
+    },
+    {
+     "name": "Install next to the original",
+     "description": "Changes the package name and names the app \"TVP VOD Morphe\", so it installs next to the original app.",
+     "default": true,
+     "versions": [
+      "com.tvp.vodtv.mobile@3.6.4",
+      "com.tvp.vodtv.tv@3.3.11"
+     ]
+    }
+   ]
+  }
+ ]
+}

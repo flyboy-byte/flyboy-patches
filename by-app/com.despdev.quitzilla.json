@@ -1,0 +1,58 @@
+{
+ "package": "com.despdev.quitzilla",
+ "name": "Quitzilla",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 1018,
+   "updated": "2027-01-01",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces the dark theme background with pure black.",
+     "default": true,
+     "versions": [
+      "com.despdev.quitzilla@3.0.2"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Stops Firebase Analytics, Crashlytics and Firebase Sessions from collecting usage data.",
+     "default": true,
+     "versions": [
+      "com.despdev.quitzilla@3.0.2"
+     ]
+    },
+    {
+     "name": "Quick reset",
+     "description": "Resets the timer when you hold Reset Timer, with Undo for 10 seconds. A tap still opens the form.",
+     "default": true,
+     "versions": [
+      "com.despdev.quitzilla@3.0.2"
+     ]
+    },
+    {
+     "name": "Remove nags",
+     "description": "Removes the rating prompts, the trial and upgrade screens at the end of onboarding, and the Go Premium, Follow us on Instagram, Recommended for You, Send Feedback and More apps entries in Settings.",
+     "default": true,
+     "versions": [
+      "com.despdev.quitzilla@3.0.2"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium features and removes ads.",
+     "default": true,
+     "versions": [
+      "com.despdev.quitzilla@3.0.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

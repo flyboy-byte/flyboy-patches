@@ -1,0 +1,89 @@
+{
+ "package": "com.aurora.store",
+ "name": "Aurora Store",
+ "bundles": [
+  {
+   "repo": "better-patched/enhanced-morphe-patches",
+   "url": "https://github.com/better-patched/enhanced-morphe-patches",
+   "stars": 5,
+   "updated": "2026-12-21",
+   "author": "better-patched",
+   "description": "Adding functionality to apps that I use.",
+   "changelogUrl": "https://raw.githubusercontent.com/better-patched/enhanced-morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=better-patched/enhanced-morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED theme",
+     "description": "Adds Dark (AMOLED) option to Aurora Store theme settings with pure #000000 black surfaces (supports Dynamic Colors).",
+     "default": true,
+     "versions": [
+      "com.aurora.store@4.8.6",
+      "com.aurora.store@4.8.5"
+     ]
+    },
+    {
+     "name": "Custom accent color",
+     "description": "Adds a LocalSend-style custom accent color picker (15 presets + custom HEX code) with instant live theme updates to appearance settings.",
+     "default": true,
+     "versions": [
+      "com.aurora.store@4.8.6",
+      "com.aurora.store@4.8.5",
+      "org.fdroid.fdroid@2.0.3",
+      "org.fdroid.fdroid@2.0.2",
+      "org.fdroid.fdroid@2.0.1",
+      "org.fdroid.fdroid@2.0.0"
+     ]
+    },
+    {
+     "name": "Dhizuku & native installer picker",
+     "description": "Adds direct Dhizuku (Device Owner) installer with split APK & shared library support, silent background updates, and manual system installer picker (4.8.5 only — Dhizuku is built into Aurora Store 4.8.6+).",
+     "default": true,
+     "versions": [
+      "com.aurora.store@4.8.5"
+     ]
+    },
+    {
+     "name": "MicroG-RE & GmsCore support",
+     "description": "Allows signing in via Morphe MicroG-RE & GmsCore with a native MicroG-RE account picker alongside vanilla microG.",
+     "default": true,
+     "versions": [
+      "com.aurora.store@4.8.6",
+      "com.aurora.store@4.8.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "inotia00/aurora-patches",
+   "url": "https://gitlab.com/inotia00/aurora-patches",
+   "stars": 2,
+   "updated": "2026-12-25",
+   "author": "inotia00",
+   "description": "Patch sample for Aurora Store",
+   "changelogUrl": "https://gitlab.com/inotia00/aurora-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=inotia00/aurora-patches",
+   "patches": [
+    {
+     "name": "MicroG support",
+     "description": "Allow sign-in via Morphe MicroG.",
+     "default": true,
+     "options": [
+      {
+       "key": "microGAccountType",
+       "title": "MicroG account type",
+       "description": "The account type is a unique string token that corresponds to an authenticator and the valid domain for that account. Do not change this option, if you do not know what you are doing.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe",
+       "values": {
+        "Morphe MicroG 8+": "app.morphe",
+        "MicroG-RE 7.6.2": "app.revanced"
+       }
+      }
+     ],
+     "versions": []
+    }
+   ]
+  }
+ ]
+}

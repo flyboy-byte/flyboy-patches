@@ -1,0 +1,129 @@
+{
+ "package": "com.gampark.belote",
+ "name": "Exoty Belote",
+ "bundles": [
+  {
+   "repo": "smtgpm/morphe-patches-smtgpm",
+   "url": "https://github.com/smtgpm/morphe-patches-smtgpm",
+   "stars": 5,
+   "updated": "2026-12-31",
+   "author": "smtgpm",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/smtgpm/morphe-patches-smtgpm/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=smtgpm/morphe-patches-smtgpm",
+   "patches": [
+    {
+     "name": "Claim completed quests automatically",
+     "description": "Collect standard rewards when the game reports a newly completed quest.",
+     "default": true,
+     "versions": [
+      "com.gampark.belote@7.6.0",
+      "com.gampark.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Claim daily login automatically",
+     "description": "Collect the standard daily reward when available, without the video multiplier.",
+     "default": true,
+     "versions": [
+      "com.gampark.belote@7.6.0",
+      "com.gampark.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable analytics and tracking",
+     "description": "Disable Adjust and GameAnalytics startup, Firebase analytics, automatic Facebook events and advertising IDs.",
+     "default": true,
+     "versions": [
+      "com.gampark.belote@7.6.0",
+      "com.gampark.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Disable rewarded videos",
+     "description": "Stop loading optional video ads. Video bonuses will be unavailable.",
+     "versions": [
+      "com.gampark.belote@7.6.0",
+      "com.gampark.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Hide purchase promotions",
+     "description": "Hide automatic offers, post-game promotions, lobby sales widgets and the shop promotion badge.",
+     "default": true,
+     "versions": [
+      "com.gampark.belote@7.6.0",
+      "com.gampark.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Keep the game connection in the background",
+     "description": "Switching to another app for a few minutes, e.g. to read a message, no longer drops you from the table.",
+     "default": true,
+     "versions": [
+      "com.gampark.belote@7.6.0",
+      "com.gampark.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "MicroG support",
+     "description": "Allows Google sign-in through MicroG-Morphe 8+ or MicroG-RE 7.6.",
+     "options": [
+      {
+       "key": "microGProvider",
+       "title": "MicroG provider",
+       "description": "Choose the version installed on the device. Changing providers requires patching again.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.morphe",
+       "values": {
+        "MicroG-Morphe 8+": "app.morphe",
+        "MicroG-RE 7.6": "app.revanced"
+       }
+      }
+     ],
+     "versions": [
+      "com.gampark.belote@7.6.0",
+      "com.gampark.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Remove full-screen ads",
+     "description": "Stop interstitial requests. Optional rewarded videos remain available.",
+     "default": true,
+     "versions": [
+      "com.gampark.belote@7.6.0",
+      "com.gampark.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Rotate in both landscape directions",
+     "description": "The game turns with the phone when it is held upside down in landscape.",
+     "default": true,
+     "versions": [
+      "com.gampark.belote@7.6.0",
+      "com.gampark.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Skip first-run tutorial",
+     "description": "Go straight to the lobby without the welcome cinematic or guided first game.",
+     "default": true,
+     "versions": [
+      "com.gampark.belote@7.6.0",
+      "com.gampark.belote@any (experimental)"
+     ]
+    },
+    {
+     "name": "Speed up reward animations",
+     "description": "Shorten both reward counters from one second to a quarter second.",
+     "default": true,
+     "versions": [
+      "com.gampark.belote@7.6.0",
+      "com.gampark.belote@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

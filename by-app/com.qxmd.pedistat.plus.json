@@ -1,0 +1,78 @@
+{
+ "package": "com.qxmd.pedistat.plus",
+ "name": "STAT EM",
+ "bundles": [
+  {
+   "repo": "slyakot/slyakot-patches",
+   "url": "https://gitlab.com/slyakot/slyakot-patches",
+   "stars": 0,
+   "updated": "2027-01-02",
+   "author": "slyakot",
+   "description": null,
+   "changelogUrl": "https://gitlab.com/slyakot/slyakot-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=slyakot/slyakot-patches",
+   "patches": [
+    {
+     "name": "Disable telemetry",
+     "description": "Removes the Firebase Analytics/Crashlytics/Installations KTX and library-version registrars and the Firebase Sessions registrar, disables the AppMeasurement/datatransport services and receivers, writes Firebase Analytics/Crashlytics opt-out metadata, and removes the advertising ID, ad measurement and install-referrer permissions. The minimal Firebase Core/Analytics/Crashlytics/Installations/Transport components stay so the Flutter Firebase initialisation path completes without crashing, while collection and upload are switched off.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.qxmd.pedistat.plus@1.4.0",
+      "com.qxmd.pedistat.plus@1.3.2"
+     ]
+    },
+    {
+     "name": "Fully offline mode",
+     "description": "Removes the INTERNET permission so the app cannot send or receive network data. All bundled calculators, drug data, PDFs and favorites remain available offline. On a fresh install, pair this with Skip onboarding and terms (or complete onboarding once while online).",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.qxmd.pedistat.plus@1.4.0",
+      "com.qxmd.pedistat.plus@1.3.2"
+     ]
+    },
+    {
+     "name": "Hide subscription buttons",
+     "description": "Removes the \"Restore subscription\" and \"Purchase subscription\" rows from STAT EM's drawer menu. The app's trial stays unlocked by Unlock subscription; no purchase or account is faked. 64-bit (arm64-v8a) bundles only; skipped on others.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.qxmd.pedistat.plus@1.4.0",
+      "com.qxmd.pedistat.plus@1.3.2"
+     ]
+    },
+    {
+     "name": "Keep screen on",
+     "description": "Keeps the display awake while STAT EM is open, so it does not dim or lock while you follow a dosing calculation or code sheet. Android's volume and power buttons still work.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.qxmd.pedistat.plus@1.4.0",
+      "com.qxmd.pedistat.plus@1.3.2"
+     ]
+    },
+    {
+     "name": "Skip onboarding and terms",
+     "description": "Skips the first-run profile form, Terms of Use scroll/accept and privacy-policy prompt, and opens straight to the app with a placeholder clinician profile. A profile you already saved is kept. Also marks the 1.4 What's New screen as seen. The stored onboarding values are only reported as complete to the app; the real secure-storage entries are left untouched.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.qxmd.pedistat.plus@1.4.0",
+      "com.qxmd.pedistat.plus@1.3.2"
+     ]
+    },
+    {
+     "name": "Unlock subscription",
+     "description": "Unlocks all STAT EM content and features by keeping the app's 30-day trial active indefinitely: reads of the trial start date report a far-future date and reads of the expired flag report false, so the Subscription Required paywall never appears. Also suppresses the one-time trial explanation dialog. Everything is local and offline; no purchase or account is faked.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.qxmd.pedistat.plus@1.4.0",
+      "com.qxmd.pedistat.plus@1.3.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

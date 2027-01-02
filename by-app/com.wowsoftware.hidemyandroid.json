@@ -1,0 +1,72 @@
+{
+ "package": "com.wowsoftware.hidemyandroid",
+ "name": "Hide My Android",
+ "bundles": [
+  {
+   "repo": "Arsylk/arsylk-patches",
+   "url": "https://github.com/Arsylk/arsylk-patches",
+   "stars": 5,
+   "updated": "2026-10-26",
+   "author": "Arsylk",
+   "description": "Arsylk's Morphe patches for Android — HideMyAndroid, HideMyEmulator, Android privacy, device fingerprinting and emulator compatibility.",
+   "changelogUrl": "https://raw.githubusercontent.com/Arsylk/arsylk-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Arsylk/arsylk-patches",
+   "patches": [
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the premium feature set offline, without a subscription.",
+     "default": true,
+     "versions": [
+      "com.wowsoftware.hidemyandroid@1.7.1"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the premium feature set offline, without a subscription.",
+     "default": true,
+     "versions": [
+      "com.wowsoftware.hidemyandroid@1.7.2"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks the premium feature set offline, without a subscription.",
+     "default": true,
+     "versions": [
+      "com.wowsoftware.hidemyandroid@1.7.5"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ilker-binzet/hma-premium-patches",
+   "url": "https://github.com/ilker-binzet/hma-premium-patches",
+   "stars": 1,
+   "updated": "2026-12-26",
+   "author": "ilker-binzet",
+   "description": "Morphe patches for Hide My Android (premium unlock)",
+   "changelogUrl": "https://raw.githubusercontent.com/ilker-binzet/hma-premium-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ilker-binzet/hma-premium-patches",
+   "patches": [
+    {
+     "name": "Keep original signature",
+     "description": "Keeps the original v2 signature so the app is not treated as re-signed (the certificate digest sent to the license server stays unchanged).",
+     "default": true,
+     "versions": [
+      "com.wowsoftware.hidemyandroid@1.8.7",
+      "com.wowsoftware.hidemyandroid@1.9.0"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium: license validation, the offline decision, every write to the premium flag and its default value are pinned to true.",
+     "default": true,
+     "versions": [
+      "com.wowsoftware.hidemyandroid@1.8.7",
+      "com.wowsoftware.hidemyandroid@1.9.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

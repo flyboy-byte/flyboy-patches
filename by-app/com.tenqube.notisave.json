@@ -1,0 +1,41 @@
+{
+ "package": "com.tenqube.notisave",
+ "name": "Notisave",
+ "bundles": [
+  {
+   "repo": "rimixyz/morphe-patches",
+   "url": "https://github.com/rimixyz/morphe-patches",
+   "stars": 12,
+   "updated": "2026-12-12",
+   "author": "rimixyz",
+   "description": "Personal Android app & game patches for use with Morphe, tested on a real device before release.",
+   "changelogUrl": "https://raw.githubusercontent.com/rimixyz/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rimixyz/morphe-patches",
+   "patches": [
+    {
+     "name": "Disable ads and tracking",
+     "description": "Blocks ads, disables analytics and tracking SDKs, and prevents advertising ID lookups.",
+     "default": true,
+     "versions": [
+      "com.tenqube.notisave@274.1.3.2"
+     ]
+    },
+    {
+     "name": "Translate to Brazilian Portuguese",
+     "description": "Adds Brazilian Portuguese translations when the device language is set to Portuguese (Brazil).",
+     "versions": [
+      "com.tenqube.notisave@274.1.3.2"
+     ]
+    },
+    {
+     "name": "Unlock premium",
+     "description": "Unlocks premium features, locked settings, and the ad-free UI locally.",
+     "default": true,
+     "versions": [
+      "com.tenqube.notisave@274.1.3.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

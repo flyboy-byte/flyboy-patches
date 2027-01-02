@@ -1,0 +1,37 @@
+{
+ "package": "com.pdga.mobile",
+ "name": "PDGA Live",
+ "bundles": [
+  {
+   "repo": "tedcook94/pebble-patches",
+   "url": "https://github.com/tedcook94/pebble-patches",
+   "stars": 1,
+   "updated": "2026-12-27",
+   "author": "tedcook94",
+   "description": "Morphe-compatible patches that add Pebble smartwatch support to disc golf apps",
+   "changelogUrl": "https://raw.githubusercontent.com/tedcook94/pebble-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=tedcook94/pebble-patches",
+   "patches": [
+    {
+     "name": "Pebble support",
+     "description": "Adds scoring on Pebble smartwatches. Requires the PDGA Live Pebble watchapp and the Pebble phone app.",
+     "default": true,
+     "options": [
+      {
+       "key": "openWatchappOnRoundStart",
+       "title": "Open watchapp when a round starts",
+       "description": "Opens the PDGA Live watchapp on the Pebble when a scorecard is opened on the phone, and closes it when the scorecard is submitted.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.pdga.mobile@1.10.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "package": "com.scannerradio",
+ "name": "Scanner Radio",
+ "bundles": [
+  {
+   "repo": "JacobPlaysGames/CrimeRadar-Morphe-Patches",
+   "url": "https://github.com/JacobPlaysGames/CrimeRadar-Morphe-Patches",
+   "stars": 2,
+   "updated": "2026-09-10",
+   "author": "JacobPlaysGames",
+   "description": "Morphe patches for CrimeRadar - premium bypass and modifications",
+   "changelogUrl": "https://raw.githubusercontent.com/JacobPlaysGames/CrimeRadar-Morphe-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=JacobPlaysGames/CrimeRadar-Morphe-Patches",
+   "patches": [
+    {
+     "name": "Branding",
+     "description": "Changes app name to 'Scanner Radio+' for easy identification.",
+     "default": true,
+     "versions": [
+      "com.scannerradio@8.29"
+     ]
+    },
+    {
+     "name": "Change package name",
+     "description": "Changes the app package name to allow installing alongside the original.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "New package name",
+       "description": null,
+       "required": true,
+       "type": "kotlin.String",
+       "default": "com.scannerradio.patched",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.scannerradio@8.29"
+     ]
+    },
+    {
+     "name": "Pairip DRM Bypass",
+     "description": "Disables Pairip DRM/integrity checks that crash patched APKs on startup.",
+     "default": true,
+     "versions": [
+      "com.scannerradio@8.29"
+     ]
+    },
+    {
+     "name": "Premium Bypass",
+     "description": "Bypasses premium subscription checks to unlock all premium features.",
+     "default": true,
+     "versions": [
+      "com.scannerradio@8.29"
+     ]
+    },
+    {
+     "name": "Telemetry Kill",
+     "description": "Disables InMobi, FairBid telemetry/ad SDKs and ad display for privacy.",
+     "default": true,
+     "versions": [
+      "com.scannerradio@8.29"
+     ]
+    }
+   ]
+  }
+ ]
+}

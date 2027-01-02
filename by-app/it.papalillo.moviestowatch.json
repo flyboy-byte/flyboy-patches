@@ -1,0 +1,26 @@
+{
+ "package": "it.papalillo.moviestowatch",
+ "name": "Cinemaniac",
+ "bundles": [
+  {
+   "repo": "danieleavolio/lovaion-patches",
+   "url": "https://github.com/danieleavolio/lovaion-patches",
+   "stars": 5,
+   "updated": "2026-11-06",
+   "author": "danieleavolio",
+   "description": "Morphe patches for Cinemaniac and Column",
+   "changelogUrl": "https://raw.githubusercontent.com/danieleavolio/lovaion-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=danieleavolio/lovaion-patches",
+   "patches": [
+    {
+     "name": "Unlock Pro",
+     "description": "Forces the Pro entitlement to always resolve as active, regardless of purchase or backend status.",
+     "default": true,
+     "versions": [
+      "it.papalillo.moviestowatch@5.0.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

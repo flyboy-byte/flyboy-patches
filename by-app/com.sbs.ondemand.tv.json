@@ -1,0 +1,53 @@
+{
+ "package": "com.sbs.ondemand.tv",
+ "name": "SBS On Demand for Android TV",
+ "bundles": [
+  {
+   "repo": "Supperelias2/sbs-tv-morphe-patches",
+   "url": "https://github.com/Supperelias2/sbs-tv-morphe-patches",
+   "stars": 3,
+   "updated": "2026-11-21",
+   "author": "Supperelias2",
+   "description": "Morphe patches for SBS On Demand on Android TV",
+   "changelogUrl": "https://raw.githubusercontent.com/Supperelias2/sbs-tv-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Supperelias2/sbs-tv-morphe-patches",
+   "patches": [
+    {
+     "name": "Allow sideloaded installation",
+     "description": "Prevents the Play licensing redirect when launching a sideloaded SBS TV build.",
+     "default": true,
+     "versions": [
+      "com.sbs.ondemand.tv@6.4.0",
+      "com.sbs.ondemand.tv@6.3.1"
+     ]
+    },
+    {
+     "name": "Prefer direct VOD stream",
+     "description": "Removes pre-roll and mid-roll video ads by selecting SBS's direct VOD stream when available.",
+     "default": true,
+     "versions": [
+      "com.sbs.ondemand.tv@6.4.0",
+      "com.sbs.ondemand.tv@6.3.1"
+     ]
+    },
+    {
+     "name": "Prefer direct live stream",
+     "description": "Removes extra video ads from live TV by selecting the direct stream when available. Ads in the broadcast remain.",
+     "default": true,
+     "versions": [
+      "com.sbs.ondemand.tv@6.4.0",
+      "com.sbs.ondemand.tv@6.3.1"
+     ]
+    },
+    {
+     "name": "SBS playback compatibility check",
+     "description": "Verifies the playback methods required by the TV VOD and live ad-removal patches.",
+     "versions": [
+      "com.sbs.ondemand.tv@6.4.0",
+      "com.sbs.ondemand.tv@6.3.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

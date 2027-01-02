@@ -1,0 +1,61 @@
+{
+ "package": "com.JindoBlu.OfflineGames",
+ "name": "Offline Games",
+ "bundles": [
+  {
+   "repo": "ggYasin/ggyasin-morphe-patches",
+   "url": "https://github.com/ggYasin/ggyasin-morphe-patches",
+   "stars": 13,
+   "updated": "2026-12-24",
+   "author": "ggYasin",
+   "description": "Morphe patches maintained by ggYasin",
+   "changelogUrl": "https://raw.githubusercontent.com/ggYasin/ggyasin-morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=ggYasin/ggyasin-morphe-patches",
+   "patches": [
+    {
+     "name": "Fast Offline Games startup",
+     "description": "Stops the loading screen waiting for Firebase/Remote Config and country lookup, and initializes ads in the background. On 3.17.1 the consent information request gets a one-second timeout.",
+     "versions": [
+      "com.JindoBlu.OfflineGames@3.17.1",
+      "com.JindoBlu.OfflineGames@3.15.3",
+      "com.JindoBlu.OfflineGames@3.14.1"
+     ]
+    },
+    {
+     "name": "In-house ad only",
+     "description": "Stops Offline Games from requesting rewarded ads, so the game always falls back to its own in-house ad. Banners and interstitials are untouched.",
+     "versions": [
+      "com.JindoBlu.OfflineGames@3.17.1",
+      "com.JindoBlu.OfflineGames@3.15.3",
+      "com.JindoBlu.OfflineGames@3.14.1"
+     ]
+    },
+    {
+     "name": "Instant in-house ad close",
+     "description": "Shows the house-ad close button on opening, hides the countdown, and initializes its counter as complete. Loads patched native code for mounted installs.",
+     "versions": [
+      "com.JindoBlu.OfflineGames@3.17.1",
+      "com.JindoBlu.OfflineGames@3.15.3",
+      "com.JindoBlu.OfflineGames@3.14.1"
+     ]
+    },
+    {
+     "name": "Tap to close in-house ads",
+     "description": "Tapping the ad closes it just like the X button, including the usual reward callback.",
+     "versions": [
+      "com.JindoBlu.OfflineGames@3.17.1",
+      "com.JindoBlu.OfflineGames@3.15.3",
+      "com.JindoBlu.OfflineGames@3.14.1"
+     ]
+    },
+    {
+     "name": "Unlimited Save me",
+     "description": "Removes the per-run limit in Jump and the stage and session limits in Matching Numbers when a rescue is available. The usual reward and board checks still apply.",
+     "versions": [
+      "com.JindoBlu.OfflineGames@3.17.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

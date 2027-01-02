@@ -1,0 +1,41 @@
+{
+ "package": "xyz.quaver.pupil",
+ "name": "Pupil",
+ "bundles": [
+  {
+   "repo": "rikunode/pupil-swipe-disable-patches",
+   "url": "https://github.com/rikunode/pupil-swipe-disable-patches",
+   "stars": 2,
+   "updated": "2026-11-25",
+   "author": "rikunode",
+   "description": "Minimal Morphe patch to disable left swipes on Pupil gallery cards",
+   "changelogUrl": "https://raw.githubusercontent.com/rikunode/pupil-swipe-disable-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=rikunode/pupil-swipe-disable-patches",
+   "patches": [
+    {
+     "name": "Disable automatic update checks",
+     "description": "Stop Pupil 6.1.1 checking for updates at startup and showing update prompts. Manual update checking in Settings remains available.",
+     "default": true,
+     "versions": [
+      "xyz.quaver.pupil@6.1.1"
+     ]
+    },
+    {
+     "name": "Disable gallery left swipe",
+     "description": "Disable the left-swipe action tray on Pupil 6.1.1 gallery cards. Preserve taps, long taps, reader gestures and vertical scrolling.",
+     "default": true,
+     "versions": [
+      "xyz.quaver.pupil@6.1.1"
+     ]
+    },
+    {
+     "name": "Favorites random shortcut",
+     "description": "Random Favorites shortcuts on the Favorites tab, gallery details and optional Downloads navigation slot, with runtime settings.",
+     "versions": [
+      "xyz.quaver.pupil@6.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

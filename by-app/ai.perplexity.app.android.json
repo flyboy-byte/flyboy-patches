@@ -1,0 +1,100 @@
+{
+ "package": "ai.perplexity.app.android",
+ "name": "Perplexity",
+ "bundles": [
+  {
+   "repo": "hxreborn/morphe-patches",
+   "url": "https://github.com/hxreborn/morphe-patches",
+   "stars": 1018,
+   "updated": "2027-01-01",
+   "author": "hxreborn",
+   "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
+   "changelogUrl": "https://raw.githubusercontent.com/hxreborn/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+   "patches": [
+    {
+     "name": "AMOLED dark theme",
+     "description": "Replaces the dark theme background with pure black.",
+     "default": true,
+     "versions": [
+      "ai.perplexity.app.android@2.107.0",
+      "ai.perplexity.app.android@2.109.2"
+     ]
+    },
+    {
+     "name": "Disable tracking",
+     "description": "Stops usage events, crash reports and performance data from reaching Perplexity, Singular and Firebase.",
+     "default": true,
+     "versions": [
+      "ai.perplexity.app.android@2.107.0",
+      "ai.perplexity.app.android@2.109.2"
+     ]
+    },
+    {
+     "name": "GmsCore support",
+     "description": "Signs in through MicroG instead of Google Play Services. Requires MicroG 8, or MicroG 7 if selected in the options.",
+     "options": [
+      {
+       "key": "microGVersion",
+       "title": "MicroG version",
+       "description": "The MicroG that must be installed. MicroG 7 is app.revanced.android.gms. MicroG 8 is app.morphe.android.gms.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "8",
+       "values": {
+        "MicroG 7": "7",
+        "MicroG 8": "8"
+       }
+      }
+     ],
+     "versions": [
+      "ai.perplexity.app.android@2.107.0",
+      "ai.perplexity.app.android@2.109.2"
+     ]
+    },
+    {
+     "name": "Hide Discover button",
+     "description": "Hides the Discover button on the Home screen and turns off the swipe that opens the news page. Links and the widget still open it.",
+     "versions": [
+      "ai.perplexity.app.android@2.107.0",
+      "ai.perplexity.app.android@2.109.2"
+     ]
+    },
+    {
+     "name": "Hide assistant promotions",
+     "description": "Hides the Perplexity Assistant banner and the assistant setup card from the Home screen.",
+     "default": true,
+     "versions": [
+      "ai.perplexity.app.android@2.107.0",
+      "ai.perplexity.app.android@2.109.2"
+     ]
+    },
+    {
+     "name": "Hide search mode and model buttons",
+     "description": "Hides the search mode switch and the model picker below the ask box. Keeps the plus, microphone, voice mode and Send buttons.",
+     "versions": [
+      "ai.perplexity.app.android@2.107.0",
+      "ai.perplexity.app.android@2.109.2"
+     ]
+    },
+    {
+     "name": "Hide upgrade promotions",
+     "description": "Hides the subscription offer after signing in, the Upgrade plan banner, home screen promotions and upgrade cards in answers. Plan limits still apply.",
+     "default": true,
+     "versions": [
+      "ai.perplexity.app.android@2.107.0",
+      "ai.perplexity.app.android@2.109.2"
+     ]
+    },
+    {
+     "name": "Hide voice buttons",
+     "description": "Hides the microphone and voice mode buttons in the ask box and the Home header. Keeps the plus, search mode, model and Send buttons.",
+     "versions": [
+      "ai.perplexity.app.android@2.107.0",
+      "ai.perplexity.app.android@2.109.2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "package": "vn.vtv.vtvgotv",
+ "name": "VTV Go for Smart TV",
+ "bundles": [
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 36,
+   "updated": "2027-01-02",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Block product ad banners",
+     "description": "Blocks in-player shopping/product ad overlays and banners. Promotional rows returned by content APIs are not affected.",
+     "default": true,
+     "versions": [
+      "vn.vtv.vtvgotv@13.01.01"
+     ]
+    },
+    {
+     "name": "Bypass client-side plan checks",
+     "description": "Treats the account as subscribed for client-side preview quotas, source gating and premium prompts. Entitlements enforced by the VTV server are unchanged.",
+     "versions": [
+      "vn.vtv.vtvgotv@13.01.01"
+     ]
+    },
+    {
+     "name": "Bypass forced updates",
+     "description": "Prevents the remote force-update check from showing soft or blocking update screens.",
+     "versions": [
+      "vn.vtv.vtvgotv@13.01.01"
+     ]
+    },
+    {
+     "name": "Disable Play Store auto-updates",
+     "description": "Sets manifest android:versionCode to Int.MAX_VALUE so Google Play never overwrites patched VTV Go for Smart TV, while returning the genuine versionCode inside the app. Applied at APK build time (not runtime-toggleable).",
+     "versions": [
+      "vn.vtv.vtvgotv@13.01.01"
+     ]
+    },
+    {
+     "name": "Disable analytics / telemetry",
+     "description": "Disables the app event tracker, Sentry crash/trace reporting and Firebase Analytics collection while keeping Firebase Cloud Messaging push notifications.",
+     "default": true,
+     "versions": [
+      "vn.vtv.vtvgotv@13.01.01"
+     ]
+    },
+    {
+     "name": "Remove ad ID permissions",
+     "description": "Removes advertising ID, ad-services and install-referrer permissions.",
+     "default": true,
+     "versions": [
+      "vn.vtv.vtvgotv@13.01.01"
+     ]
+    },
+    {
+     "name": "Remove video ads",
+     "description": "Removes the startup video ad and in-player pre-roll/mid-roll ads.",
+     "default": true,
+     "versions": [
+      "vn.vtv.vtvgotv@13.01.01"
+     ]
+    },
+    {
+     "name": "Spoof Firebase signing certificate",
+     "description": "Uses the original signing-certificate SHA-1 for Firebase requests after repackaging.",
+     "default": true,
+     "options": [
+      {
+       "key": "originalCertSha1",
+       "title": "Original Firebase SHA-1",
+       "description": "SHA-1 of VTV Go for Smart TV's original signing certificate, sent as X-Android-Cert.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "4A659E758C7170C3A2252F21FAC6362DFA353FF5",
+       "values": null
+      }
+     ],
+     "versions": [
+      "vn.vtv.vtvgotv@13.01.01"
+     ]
+    },
+    {
+     "name": "Trust user certificates",
+     "description": "Trusts user-installed certificates for native and WebView traffic so HTTPS traffic can be inspected.",
+     "versions": [
+      "vn.vtv.vtvgotv@13.01.01"
+     ]
+    },
+    {
+     "name": "Unlock 1080p quality",
+     "description": "Unlocks the player's FullHD/2K/4K quality options without a premium plan and removes the low-RAM 720p cap.",
+     "default": true,
+     "versions": [
+      "vn.vtv.vtvgotv@13.01.01"
+     ]
+    }
+   ]
+  }
+ ]
+}

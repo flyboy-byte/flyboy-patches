@@ -1,0 +1,38 @@
+{
+ "package": "com.t3tools.t3code",
+ "name": "T3 Code",
+ "bundles": [
+  {
+   "repo": "DomCogan/T3-t3code-morphe-patches",
+   "url": "https://gitlab.com/DomCogan/T3-t3code-morphe-patches",
+   "stars": 0,
+   "updated": "",
+   "author": "DomCogan",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=DomCogan/T3-t3code-morphe-patches",
+   "patches": [
+    {
+     "name": "MaxProUltraUnicorn",
+     "description": "Each project is its chat, with an unread dot and a read-aloud voice. Adds the intro and a self-hosted T3 Connect relay setting, and turns telemetry off.",
+     "default": true,
+     "versions": [
+      "com.t3tools.t3code@2.3.0",
+      "com.t3tools.t3code@2.4.0",
+      "com.t3tools.t3code@2.6.3"
+     ]
+    },
+    {
+     "name": "Rainbow app icon",
+     "description": "Makes the home screen icon rainbow. Turn it off to keep the original black icon.",
+     "default": true,
+     "versions": [
+      "com.t3tools.t3code@2.3.0",
+      "com.t3tools.t3code@2.4.0",
+      "com.t3tools.t3code@2.6.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

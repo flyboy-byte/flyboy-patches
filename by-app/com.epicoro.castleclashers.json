@@ -1,0 +1,45 @@
+{
+ "package": "com.epicoro.castleclashers",
+ "name": "Castle Busters",
+ "bundles": [
+  {
+   "repo": "HASANALI117/castle-busters-patches",
+   "url": "https://github.com/HASANALI117/castle-busters-patches",
+   "stars": 2,
+   "updated": "2026-12-16",
+   "author": "HASANALI117",
+   "description": "Morphe patches for Castle Busters",
+   "changelogUrl": "https://raw.githubusercontent.com/HASANALI117/castle-busters-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=HASANALI117/castle-busters-patches",
+   "patches": [
+    {
+     "name": "Disable Play license check",
+     "description": "Stops the Google Play license check that closes the game when it is not installed from Google Play. Required for any patched install.",
+     "default": true,
+     "versions": [
+      "com.epicoro.castleclashers@1.24.0"
+     ]
+    },
+    {
+     "name": "Old character designs",
+     "description": "Brings back the original character designs, card art, and engineer and trainer art from before the redesign, with their animations. Needs the Castle Busters 1.16.2 APKM (or its datapack.unity3d) as the art source. The result runs on 64-bit ARM devices only.",
+     "default": true,
+     "options": [
+      {
+       "key": "legacyFile",
+       "title": "Castle Busters 1.16.2",
+       "description": "Castle Busters 1.16.2 as downloaded from APKMirror (.apkm), a 1.16.2 APK that contains assets/bin/Data/datapack.unity3d, or that datapack.unity3d itself. The old art is copied from it; the patch ships none. Download it (BUNDLE) from https://www.apkmirror.com/apk/voodoo/castle-clashers/castle-clashers-1-16-2-release/",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.epicoro.castleclashers@1.24.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

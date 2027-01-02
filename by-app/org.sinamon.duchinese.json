@@ -1,0 +1,42 @@
+{
+ "package": "org.sinamon.duchinese",
+ "name": "Du Chinese",
+ "bundles": [
+  {
+   "repo": "MangoTornado/morphe-patches-suchi",
+   "url": "https://github.com/MangoTornado/morphe-patches-suchi",
+   "stars": 2,
+   "updated": "2026-11-02",
+   "author": "MangoTornado",
+   "description": "Suchi's patches for Morphe",
+   "changelogUrl": "https://raw.githubusercontent.com/MangoTornado/morphe-patches-suchi/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=MangoTornado/morphe-patches-suchi",
+   "patches": [
+    {
+     "name": "Enable local Premium controls",
+     "description": "Overrides Du Chinese's local subscription and next-lesson checks for research. Server entitlement and content availability remain unverified.",
+     "versions": [
+      "org.sinamon.duchinese@3.6.1 (experimental)"
+     ]
+    },
+    {
+     "name": "MicroG integration",
+     "description": "Experimental native Google-service routing through app.revanced.android.gms. Requires MicroG; sign-in and notification delivery need device verification.",
+     "versions": [
+      "com.renshuu.renshuu_org@1.2.20260311 (experimental)",
+      "org.sinamon.duchinese@3.6.1 (experimental)",
+      "com.simonandschuster.pimsleur.unified.android@8.1 (experimental)",
+      "net.teuida.teuida@1.23.0 (experimental)"
+     ]
+    },
+    {
+     "name": "Show reading download errors",
+     "description": "Adds the Volley error class, HTTP status, cause locations, lesson and request URL presence, and safe response metadata to Du Chinese's reading download dialog. Does not change requests or account entitlement.",
+     "versions": [
+      "org.sinamon.duchinese@3.6.1 (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

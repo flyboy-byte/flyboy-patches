@@ -1,0 +1,89 @@
+{
+ "package": "com.viettel.tv360.tv",
+ "name": "TV360 SmartTV",
+ "bundles": [
+  {
+   "repo": "toidicakhia/morphe-app-patches",
+   "url": "https://github.com/toidicakhia/morphe-app-patches",
+   "stars": 36,
+   "updated": "2027-01-02",
+   "author": "toidicakhia",
+   "description": "Morphe patches for Android apps",
+   "changelogUrl": "https://raw.githubusercontent.com/toidicakhia/morphe-app-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=toidicakhia/morphe-app-patches",
+   "patches": [
+    {
+     "name": "Bypass forced updates",
+     "description": "Reports the server's forced-update and update-prompt flags as off so TV360 SmartTV never blocks on or asks about a newer release.",
+     "versions": [
+      "com.viettel.tv360.tv@6.5"
+     ]
+    },
+    {
+     "name": "Disable Play Store auto-updates",
+     "description": "Sets manifest android:versionCode to Int.MAX_VALUE so Google Play never overwrites patched TV360 SmartTV, while returning the genuine versionCode inside the app. Applied at APK build time (not runtime-toggleable).",
+     "versions": [
+      "com.viettel.tv360.tv@6.5"
+     ]
+    },
+    {
+     "name": "Disable analytics / telemetry",
+     "description": "Disables Firebase Analytics, Crashlytics and Performance collection, TV360 KPI/API-error log uploads and Bitmovin player analytics while keeping Firebase Cloud Messaging notifications.",
+     "default": true,
+     "versions": [
+      "com.viettel.tv360.tv@6.5"
+     ]
+    },
+    {
+     "name": "Remove ad ID permissions",
+     "description": "Removes advertising ID, ad-services and install-referrer permissions.",
+     "default": true,
+     "versions": [
+      "com.viettel.tv360.tv@6.5"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes Wiinvent in-stream pre-roll/mid-roll video ads, the startup welcome video ad and Wiinvent banner ad slots.",
+     "default": true,
+     "versions": [
+      "com.viettel.tv360.tv@6.5"
+     ]
+    },
+    {
+     "name": "Remove legacy storage permissions",
+     "description": "Removes the legacy READ/WRITE_EXTERNAL_STORAGE permissions. Some storage features may be affected on older Android versions.",
+     "versions": [
+      "com.viettel.tv360.tv@6.5"
+     ]
+    },
+    {
+     "name": "Spoof Firebase signing certificate",
+     "description": "Uses the original signing-certificate SHA-1 for Firebase requests after repackaging.",
+     "default": true,
+     "options": [
+      {
+       "key": "originalCertSha1",
+       "title": "Original Firebase SHA-1",
+       "description": "SHA-1 of TV360 SmartTV's original signing certificate, sent as X-Android-Cert.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "AF4428B83277DA55A5183541CEA64029F3D704FF",
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.viettel.tv360.tv@6.5"
+     ]
+    },
+    {
+     "name": "Trust user certificates",
+     "description": "Trusts user-installed certificates for app traffic (OkHttp and WebView) for TLS inspection.",
+     "versions": [
+      "com.viettel.tv360.tv@6.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

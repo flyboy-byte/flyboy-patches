@@ -1,0 +1,34 @@
+{
+ "package": "pl.gadugadu",
+ "name": "GG",
+ "bundles": [
+  {
+   "repo": "RikoDEV/morphed-pl",
+   "url": "https://github.com/RikoDEV/morphed-pl",
+   "stars": 30,
+   "updated": "2026-12-29",
+   "author": "RikoDEV",
+   "description": "Morphe patches for 🇵🇱 Polish apps, just like adblocker - but for Android ⚠️ ONLY patches - no proprietary code, extracted or rebuilded apks! ⚠️",
+   "changelogUrl": "https://raw.githubusercontent.com/RikoDEV/morphed-pl/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=RikoDEV/morphed-pl",
+   "patches": [
+    {
+     "name": "Block telemetry",
+     "description": "Blocks Firebase Analytics, Crashlytics, Sessions and the ML Kit usage logs, stops the reports about delivered push notifications (network type, charging state, GG number) and removes the advertising ID permissions. Push notifications are left on.",
+     "default": true,
+     "versions": [
+      "pl.gadugadu@4.39.18.20779"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Removes the banners in the contact list, chats and Lucky Pick (Szczęśliwy traf), the full screen ads and the ads in the people directory, and stops the Google and Meta ad SDKs from starting with the app. The optional button that resets the message limit after watching an ad keeps working.",
+     "default": true,
+     "versions": [
+      "pl.gadugadu@4.39.18.20779"
+     ]
+    }
+   ]
+  }
+ ]
+}

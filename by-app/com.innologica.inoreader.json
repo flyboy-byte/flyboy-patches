@@ -1,0 +1,36 @@
+{
+ "package": "com.innologica.inoreader",
+ "name": "Inoreader",
+ "bundles": [
+  {
+   "repo": "early.egg3707/ee-morphe-patches",
+   "url": "https://gitlab.com/early.egg3707/ee-morphe-patches",
+   "stars": 6,
+   "updated": "2026-08-08",
+   "author": "early.egg3707",
+   "description": "",
+   "changelogUrl": "https://gitlab.com/early.egg3707/ee-morphe-patches/-/raw/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?gitlab=early.egg3707/ee-morphe-patches",
+   "patches": [
+    {
+     "name": "Enable Pro",
+     "description": "Forces Inoreader to always pass pro checks and disables free.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.innologica.inoreader@7.9.11"
+     ]
+    },
+    {
+     "name": "Increase Daily Limits",
+     "description": "Forces daily usage and other limits to 500 when loading from server.",
+     "default": true,
+     "preRelease": true,
+     "versions": [
+      "com.innologica.inoreader@7.9.11"
+     ]
+    }
+   ]
+  }
+ ]
+}

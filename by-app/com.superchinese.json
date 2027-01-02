@@ -1,0 +1,42 @@
+{
+ "package": "com.superchinese",
+ "name": "SuperChinese",
+ "bundles": [
+  {
+   "repo": "hoodles/morphe-patches",
+   "url": "https://codeberg.org/hoodles/morphe-patches",
+   "stars": 29,
+   "updated": "2026-12-02",
+   "author": "hoodles",
+   "description": "",
+   "changelogUrl": "https://codeberg.org/hoodles/morphe-patches/raw/branch/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=hoodles/morphe-patches",
+   "patches": [
+    {
+     "name": "Block launch upsell",
+     "description": "Prevents the premium upsell popup on app launch.",
+     "default": true,
+     "versions": [
+      "com.superchinese@6.8.1"
+     ]
+    },
+    {
+     "name": "Disable telemetry",
+     "description": "Blocks SuperChinese's custom telemetry reporting.",
+     "default": true,
+     "versions": [
+      "com.superchinese@6.8.1"
+     ]
+    },
+    {
+     "name": "Unlock all lessons",
+     "description": "Only unlocks lessons on the client UI! This is useful for pre-downloading content during free trial periods.",
+     "default": true,
+     "versions": [
+      "com.superchinese@6.8.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

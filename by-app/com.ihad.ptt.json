@@ -1,0 +1,34 @@
+{
+ "package": "com.ihad.ptt",
+ "name": "PiTT",
+ "bundles": [
+  {
+   "repo": "pigfoot/morphe-patches",
+   "url": "https://github.com/pigfoot/morphe-patches",
+   "stars": 7,
+   "updated": "2026-12-04",
+   "author": "pigfoot",
+   "description": "App-scoped Morphe patches built with the official Gradle template",
+   "changelogUrl": "https://raw.githubusercontent.com/pigfoot/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=pigfoot/morphe-patches",
+   "patches": [
+    {
+     "name": "PiTT Google account sign-in",
+     "description": "Enable Google-account sign-in to PiTT, not PTT BBS login. Reuse compatible app.revanced.android.gms (MicroG-RE 7.2.2 reference); guide missing/disabled MicroG only when starting Google login. No automatic sign-in or installation. Keeps PiTT package and original Google client; restores the original certificate metadata only in the qualified Firebase Auth HTTP header, preserving real Firebase verification; does not fabricate tokens, accounts or purchases.",
+     "default": true,
+     "versions": [
+      "com.ihad.ptt@12.0.0"
+     ]
+    },
+    {
+     "name": "PiTT local sponsored features",
+     "description": "Keep the qualified local sponsored state enabled for original ad suppression and IP-detail quota gates, and suppress only the false no-purchased-subscription expiry notice. Subscription UI may reflect this local override. Preserves receipt verification and network code; does not create purchases, valid receipts, backend subscription rights or a zero-telemetry guarantee.",
+     "default": true,
+     "versions": [
+      "com.ihad.ptt@12.0.0"
+     ]
+    }
+   ]
+  }
+ ]
+}

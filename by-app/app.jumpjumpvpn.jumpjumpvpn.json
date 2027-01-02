@@ -1,0 +1,297 @@
+{
+ "package": "app.jumpjumpvpn.jumpjumpvpn",
+ "name": "JumpJump VPN",
+ "bundles": [
+  {
+   "repo": "NaxonM/morphe-jumpjump-patches",
+   "url": "https://github.com/NaxonM/morphe-jumpjump-patches",
+   "stars": 2,
+   "updated": "2026-12-29",
+   "author": "NaxonM",
+   "description": "Modular Morphe patch bundle for JumpJump VPN 3.6.5 (ad removal, unlimited session, Hide VIP Servers, Quick Settings tile, custom DNS, Iran split tunneling, and localized changelog splash)",
+   "changelogUrl": "https://raw.githubusercontent.com/NaxonM/morphe-jumpjump-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=NaxonM/morphe-jumpjump-patches",
+   "patches": [
+    {
+     "name": "Bypass Iran domains & IPs",
+     "description": "Send Iranian domains, Iranian IPs and private IPs outside the VPN. Optionally block ad domains and add custom direct or blocked rules.",
+     "default": true,
+     "options": [
+      {
+       "key": "blockAds",
+       "title": "Block ad domains",
+       "description": "Block listed ad domains (geosite:ads & geosite:category-ads from Iran-v2ray-rules) on Xray nodes.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      },
+      {
+       "key": "customDirectDomains",
+       "title": "Extra direct domains",
+       "description": "Optional comma-separated domains/rules to send outside the VPN (e.g. example.ir, domain:mybank.com).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "customBlockedDomains",
+       "title": "Extra blocked domains",
+       "description": "Optional comma-separated domains/rules to block inside the VPN (e.g. ads.example.com).",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      }
+     ],
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Clean Home & Settings UI",
+     "description": "Remove Mail from Home and Security from Settings. Keep Languages and Versions under App.",
+     "default": true,
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Custom DNS & LAN bypass",
+     "description": "Set two IPv4 DNS servers for the tunnel (94.140.14.14 and 1.1.1.1 by default). Mark it unmetered on Android 10+ and exclude LAN, CGNAT/Tailscale, link-local and multicast ranges on Android 13+.",
+     "default": true,
+     "options": [
+      {
+       "key": "primaryDns",
+       "title": "Primary DNS",
+       "description": "Primary IPv4 DNS server used inside the VPN tunnel.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "94.140.14.14",
+       "values": {
+        "AdGuard (Default)": "94.140.14.14",
+        "Cloudflare": "1.1.1.1",
+        "Quad9": "9.9.9.9",
+        "Google": "8.8.8.8"
+       }
+      },
+      {
+       "key": "secondaryDns",
+       "title": "Secondary DNS",
+       "description": "Fallback IPv4 DNS server used inside the VPN tunnel.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "1.1.1.1",
+       "values": {
+        "Cloudflare (Default)": "1.1.1.1",
+        "AdGuard Secondary": "94.140.15.15",
+        "Google": "8.8.8.8",
+        "Quad9": "9.9.9.9"
+       }
+      }
+     ],
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Custom app icon",
+     "description": "Use the navy J launcher icon, including round and adaptive variants.",
+     "default": true,
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Custom package name",
+     "description": "Install alongside JumpJumpVPN as app.jumpjumpvpn.mod by default. Optionally change the package ID and launcher name.",
+     "default": true,
+     "options": [
+      {
+       "key": "packageName",
+       "title": "Package name",
+       "description": "Android application ID used for side-by-side installation.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "app.jumpjumpvpn.mod",
+       "values": null
+      },
+      {
+       "key": "appName",
+       "title": "App name",
+       "description": "Launcher label shown under the app icon.",
+       "required": true,
+       "type": "kotlin.String",
+       "default": "JumpJumpVPN",
+       "values": null
+      }
+     ],
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Hide Account section",
+     "description": "Hide the Account section in Settings. Leave this off to keep sign-in and registration.",
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Hide locked VIP servers",
+     "description": "Hide locked VIP groups in the server picker. Requires Unlock features & strip prompts.",
+     "default": true,
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Low-RAM & performance tuning",
+     "description": "Optionally switch Flutter to Skia (EnableImpeller=false) for older GPUs. Go env options (GOGC/GOMEMLIMIT/GOMAXPROCS) are left blank by default because Android Go c-shared libgojni.so passes envv=NULL to runtime.goenvs_unix, so Os.setenv is ignored by the Go runtime.",
+     "options": [
+      {
+       "key": "goMemLimit",
+       "title": "Go memory limit (GOMEMLIMIT, unverified/ineffective on c-shared)",
+       "description": "Sets GOMEMLIMIT via Os.setenv before loadLibrary. Confirmed ignored by Android Go 1.26 c-shared startup (envv=NULL); leave blank.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "goGc",
+       "title": "Go GC target (GOGC, unverified/ineffective on c-shared)",
+       "description": "Sets GOGC via Os.setenv before loadLibrary. Confirmed ignored by Android Go 1.26 c-shared startup (envv=NULL); leave blank.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "goMaxProcs",
+       "title": "Go max OS threads (GOMAXPROCS, unverified/ineffective on c-shared)",
+       "description": "Sets GOMAXPROCS via Os.setenv before loadLibrary. Confirmed ignored by Android Go 1.26 c-shared startup (envv=NULL); leave blank.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "",
+       "values": null
+      },
+      {
+       "key": "disableImpeller",
+       "title": "Use Skia renderer (disable Impeller)",
+       "description": "Set EnableImpeller=false for older GPUs or lower graphics memory.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "MOD version label",
+     "description": "Show the MOD suffix in the app version label (e.g. 3.6.6 MOD).",
+     "default": true,
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Mod info, changelog & updates",
+     "description": "Open MOD for release notes, installed patches and updates. Show notes once per version unless you opt out.",
+     "default": true,
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Preset Iran bypass list",
+     "description": "Preset Split Tunneling to send 48 Iranian apps outside the VPN and safely add missing defaults when upgrading in Bypass VPN mode.",
+     "default": true,
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Quick Settings tile",
+     "description": "Connect or disconnect from Android Quick Settings. Add the JumpJump MOD tile from the tile editor.",
+     "default": true,
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Remove ads & telemetry",
+     "description": "Remove ad and billing components, reduce analytics and replace device identifiers. Strip unused SDKs and assets to reduce app size.",
+     "default": true,
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Skip onboarding screens",
+     "description": "Skip the language and data collection prompts by setting first-launch preferences automatically.",
+     "default": true,
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Unlock features & strip prompts",
+     "description": "Enable Split Tunneling, hide VIP, invite and forced update prompts, and disable app-side session timers.",
+     "default": true,
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "VPN status notification",
+     "description": "Show a silent persistent VPN notification (v2rayNG-style) with localized server location, real exit IP, protocol, elapsed timer, and Stop / Restart actions.",
+     "default": true,
+     "options": [
+      {
+       "key": "lookupEgressIp",
+       "title": "Show exit IP & location",
+       "description": "Query ipwho.is / api.ipify.org after connecting to display real exit IP and localized location in the notification.",
+       "required": false,
+       "type": "kotlin.Boolean",
+       "default": true,
+       "values": null
+      }
+     ],
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    },
+    {
+     "name": "Verify bypass & no timeout",
+     "description": "Remove the native 90-minute cutoff, change how the app reports its signing certificate and disable native telemetry.",
+     "default": true,
+     "versions": [
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.6",
+      "app.jumpjumpvpn.jumpjumpvpn@3.6.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

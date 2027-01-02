@@ -1,0 +1,34 @@
+{
+ "package": "com.cpplusworld.ezykamp",
+ "name": "CP ezyKam+",
+ "bundles": [
+  {
+   "repo": "vipulog/ezykam-patches",
+   "url": "https://github.com/vipulog/ezykam-patches",
+   "stars": 2,
+   "updated": "2026-10-31",
+   "author": "vipulog",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/vipulog/ezykam-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=vipulog/ezykam-patches",
+   "patches": [
+    {
+     "name": "Add 4x playback speed",
+     "description": "Adds 4x fast-forward speed option to camera SD card playback.",
+     "default": true,
+     "versions": [
+      "com.cpplusworld.ezykamp@4.1.4"
+     ]
+    },
+    {
+     "name": "Fix playback freeze at clip boundaries",
+     "description": "Fixes SD card playback freezing at clip ends by auto-advancing to consecutive fragments.",
+     "default": true,
+     "versions": [
+      "com.cpplusworld.ezykamp@4.1.4"
+     ]
+    }
+   ]
+  }
+ ]
+}

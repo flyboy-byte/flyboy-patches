@@ -1,0 +1,114 @@
+{
+ "package": "com.sube.app",
+ "name": "SUBE",
+ "bundles": [
+  {
+   "repo": "kveld9/kveld-extra-morphe-patches",
+   "url": "https://codeberg.org/kveld9/kveld-extra-morphe-patches",
+   "stars": 9,
+   "updated": "2027-01-02",
+   "author": "kveld9",
+   "description": "Android patches for extra apps",
+   "changelogUrl": "https://codeberg.org/kveld9/kveld-extra-morphe-patches/raw/branch/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?codeberg=kveld9/kveld-extra-morphe-patches",
+   "patches": [
+    {
+     "name": "Block Telemetry & Trackers",
+     "description": "Neutralizes Google AppMeasurement, Firebase Analytics, and Firebase Crashlytics event dispatchers at bytecode entrypoints.",
+     "default": true,
+     "versions": [
+      "com.sube.app@2.7.28"
+     ]
+    },
+    {
+     "name": "Bypass NFC Antenna Check",
+     "description": "Bypasses the NXP Mifare feature check so the app runs without it.",
+     "versions": [
+      "com.sube.app@2.7.28"
+     ]
+    },
+    {
+     "name": "Disable Firebase Messaging",
+     "description": "Redirects the Firebase installations endpoint to 0.0.0.0 and disables FCM components. Keeps FirebaseInitProvider enabled; breaks push notifications.",
+     "versions": [
+      "com.sube.app@2.7.28"
+     ]
+    },
+    {
+     "name": "Disable Firebase Messaging (Setup)",
+     "description": "Disables Firebase Cloud Messaging service and InstanceID receiver in the manifest. Breaks push notifications.",
+     "versions": [
+      "com.sube.app@2.7.28"
+     ]
+    },
+    {
+     "name": "Fix NFC Card Loop",
+     "description": "Keeps 7-byte cards active while fetching keys to stop repeated NFC detection loops on affected phones.",
+     "versions": [
+      "com.sube.app@2.7.28"
+     ]
+    },
+    {
+     "name": "Prevent Unexpected Logout",
+     "description": "Keeps you signed in when a temporary network or server error interrupts session renewal; an expired or revoked session still asks you to log in again.",
+     "default": true,
+     "versions": [
+      "com.sube.app@2.7.28"
+     ]
+    },
+    {
+     "name": "SUBE Telemetry Manifest Purge",
+     "description": "Strips advertising permissions, disables measurement services, providers, and install receivers, and injects opt-out metadata flags in AndroidManifest.xml.",
+     "versions": [
+      "com.sube.app@2.7.28"
+     ]
+    },
+    {
+     "name": "Strip Optional Permissions",
+     "description": "Removes optional SUBE permissions you select, disabling the matching feature when stripped.",
+     "options": [
+      {
+       "key": "stripCamera",
+       "title": "Camera",
+       "description": "WARNING: Removes the camera permission; QR and barcode scanning (DNI QR reading, code scanning) stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripLocation",
+       "title": "Location access",
+       "description": "WARNING: Removes location permissions; the branch map and nearby-location search stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripNotifications",
+       "title": "Notifications",
+       "description": "WARNING: Removes the notification permission; trip status and service notifications stop being displayed.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      },
+      {
+       "key": "stripBiometrics",
+       "title": "Biometric unlock",
+       "description": "WARNING: Removes biometric permissions; fingerprint or face unlock may stop working.",
+       "required": false,
+       "type": "boolean (Kotlin reflection is not available)",
+       "default": false,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.sube.app@2.7.28"
+     ]
+    }
+   ]
+  }
+ ]
+}

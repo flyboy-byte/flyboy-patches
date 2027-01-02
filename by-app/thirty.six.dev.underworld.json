@@ -1,0 +1,74 @@
+{
+ "package": "thirty.six.dev.underworld",
+ "name": "Caves (Roguelike)",
+ "bundles": [
+  {
+   "repo": "Sevoni/caves-patches",
+   "url": "https://github.com/Sevoni/caves-patches",
+   "stars": 1,
+   "updated": "2026-12-13",
+   "author": "Sevoni",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/Sevoni/caves-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Sevoni/caves-patches",
+   "patches": [
+    {
+     "name": "Free purchases (gold and emeralds)",
+     "description": "Gold and emeralds are never deducted and always read +1000, so a fresh save shows 1000 of each. Higher balances keep working.",
+     "default": true,
+     "versions": [
+      "thirty.six.dev.underworld@0.95.3.93"
+     ]
+    },
+    {
+     "name": "Infinite resources",
+     "description": "The Shelter storage always reports at least 1000 of every material and recipes require no materials, so everything is craftable.",
+     "default": true,
+     "versions": [
+      "thirty.six.dev.underworld@0.95.3.93"
+     ]
+    },
+    {
+     "name": "Remove ads",
+     "description": "Blocks Appodeal banners and interstitials by neutralising the single Appodeal.show(Activity, int) method every ad call in the game goes through.",
+     "default": true,
+     "versions": [
+      "thirty.six.dev.underworld@0.95.3.93"
+     ]
+    },
+    {
+     "name": "Unlimited shop stock",
+     "description": "The Vending Machine never runs out: its per-row \"still in stock\" check is forced to true.",
+     "default": true,
+     "versions": [
+      "thirty.six.dev.underworld@0.95.3.93"
+     ]
+    },
+    {
+     "name": "Unlock all characters",
+     "description": "Unlocks every armor type (character) by forcing both armor-unlocked checks the selection screen reads.",
+     "default": true,
+     "versions": [
+      "thirty.six.dev.underworld@0.95.3.93"
+     ]
+    },
+    {
+     "name": "Unlock all crafting recipes",
+     "description": "Marks every workbench recipe as known by forcing the single recipe-unlocked check the crafting station reads. Ingredient costs are untouched.",
+     "default": true,
+     "versions": [
+      "thirty.six.dev.underworld@0.95.3.93"
+     ]
+    },
+    {
+     "name": "Unlock all shop items",
+     "description": "Removes the padlocks from both shelter shops (Оружейная and Торговый автомат) by answering \"already discovered\" for every catalogue entry.",
+     "default": true,
+     "versions": [
+      "thirty.six.dev.underworld@0.95.3.93"
+     ]
+    }
+   ]
+  }
+ ]
+}

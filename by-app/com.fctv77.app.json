@@ -1,0 +1,128 @@
+{
+ "package": "com.fctv77.app",
+ "name": "FCTV77",
+ "bundles": [
+  {
+   "repo": "amfakh/fakh-patches",
+   "url": "https://github.com/amfakh/fakh-patches",
+   "stars": 53,
+   "updated": "2027-01-02",
+   "author": "amfakh",
+   "description": "Patch of things I daily use.",
+   "changelogUrl": "https://raw.githubusercontent.com/amfakh/fakh-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=amfakh/fakh-patches",
+   "patches": [
+    {
+     "name": "Disable P2P sharing",
+     "description": "Stops the app from sharing your connection with other viewers while you watch.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.rblive.app@3.0.325",
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Disable analytics",
+     "description": "Stops Google Analytics events and turns off Firebase Analytics, Crashlytics, Performance and Sessions.",
+     "default": true,
+     "category": "Privacy",
+     "versions": [
+      "com.rblive.app@3.0.325",
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Fix app startup",
+     "description": "Allows the app to start when it is signed with the Morphe Manager key.",
+     "default": true,
+     "category": "Fix",
+     "versions": [
+      "com.rblive.app@3.0.325",
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Hide ads",
+     "description": "Removes the ad link that opens in the browser before a match plays.",
+     "default": true,
+     "category": "Ads & promotions",
+     "versions": [
+      "com.rblive.app@3.0.325",
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Hide player ads",
+     "description": "Skips AdMaven player interstitials on mobile and TV.",
+     "default": true,
+     "category": "Ads & promotions",
+     "versions": [
+      "com.fctv77.app@3.0.325",
+      "com.rblive.app@3.0.325"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ginDoki19/gin-patches",
+   "url": "https://gitlab.com/ginDoki19/gin-patches",
+   "stars": 4,
+   "updated": "",
+   "author": "ginDoki19",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=ginDoki19/gin-patches",
+   "patches": [
+    {
+     "name": "Add fullscreen back button",
+     "description": "Adds a fullscreen back button and hides the embedded back arrow along with the player controls.",
+     "default": true,
+     "versions": [
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Allow patched install",
+     "description": "Lets the app open after it has been re-signed. Without this it closes itself on the splash screen.",
+     "default": true,
+     "versions": [
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Enable player swipe controls",
+     "description": "Swipe vertically on the left for brightness or the right for volume. Live-stream seeking remains disabled.",
+     "default": true,
+     "versions": [
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Fit or stretch video in fullscreen",
+     "description": "The expansion button switches between fit and stretch without cropping. Stretch may distort the picture.",
+     "default": true,
+     "versions": [
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Remove forced update",
+     "description": "Stops the app from requiring an update before it opens. The update prompt can be dismissed and the app keeps working.",
+     "default": true,
+     "versions": [
+      "com.fctv77.app@3.0.325"
+     ]
+    },
+    {
+     "name": "Remove stream ads",
+     "description": "Stops the full-screen ad that appears when you tap a stream. Playback is not affected, videos start straight away.",
+     "default": true,
+     "versions": [
+      "com.fctv77.app@3.0.325"
+     ]
+    }
+   ]
+  }
+ ]
+}

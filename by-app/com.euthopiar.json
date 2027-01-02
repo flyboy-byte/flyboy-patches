@@ -1,0 +1,76 @@
+{
+ "package": "com.euthopiar",
+ "name": "Euthopiar",
+ "bundles": [
+  {
+   "repo": "sofianeO1/euthopiar-patches",
+   "url": "https://github.com/sofianeO1/euthopiar-patches",
+   "stars": 2,
+   "updated": "2026-12-20",
+   "author": "sofianeO1",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/sofianeO1/euthopiar-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=sofianeO1/euthopiar-patches",
+   "patches": [
+    {
+     "name": "Custom branding",
+     "description": "Cambia il nome e l'icona dell'app. Non funziona con le installazioni montate (root): usa l'installazione normale.",
+     "default": true,
+     "options": [
+      {
+       "key": "customName",
+       "title": "App name",
+       "description": "Il nome dell'app mostrato sotto l'icona. Lascia vuoto per tenere quello originale.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "iconImage",
+       "title": "Icona (immagine)",
+       "description": "Scegli un'immagine (PNG, JPG o WEBP) da usare come icona. Meglio quadrata, almeno 512x512. Un PNG con sfondo trasparente viene messo sopra il colore di sfondo scelto qui sotto.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      },
+      {
+       "key": "iconBackground",
+       "title": "Colore di sfondo icona",
+       "description": "Il colore dietro l'immagine dell'icona.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": "#140C24",
+       "values": null
+      },
+      {
+       "key": "customIcon",
+       "title": "Cartella icona (avanzato)",
+       "description": "            Alternativa all'immagine singola: una cartella con l'icona già preparata.\n            Se scegli un'immagine qui sopra, questa cartella viene ignorata.\n\n            Per prepararla a mano, la cartella deve contenere una o più di queste cartelle:\n            - mipmap-mdpi\n- mipmap-hdpi\n- mipmap-xhdpi\n- mipmap-xxhdpi\n- mipmap-xxxhdpi\n\n            Ognuna con:\n            morphe_adaptive_foreground_custom.png\n            morphe_adaptive_background_custom.png\n\n            Dimensioni:\n            - mipmap-mdpi: 108x108 px\n- mipmap-hdpi: 162x162 px\n- mipmap-xhdpi: 216x216 px\n- mipmap-xxhdpi: 324x324 px\n- mipmap-xxxhdpi: 432x432 px\n\n            Facoltativo: 'drawable/morphe_adaptive_monochrome_custom.xml' per l'icona a tema.\n            In alternativa basta un 'ic_launcher.png' in ogni cartella mipmap.",
+       "required": false,
+       "type": "kotlin.String",
+       "default": null,
+       "values": null
+      }
+     ],
+     "versions": [
+      "com.euthopiar@1.8.1",
+      "com.euthopiar@1.8.0",
+      "com.euthopiar@any (experimental)"
+     ]
+    },
+    {
+     "name": "Custom intro",
+     "description": "Sostituisce l'animazione di avvio con l'intro animata SF.",
+     "default": true,
+     "versions": [
+      "com.euthopiar@1.8.1",
+      "com.euthopiar@1.8.0",
+      "com.euthopiar@any (experimental)"
+     ]
+    }
+   ]
+  }
+ ]
+}

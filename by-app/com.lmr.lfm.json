@@ -1,0 +1,46 @@
+{
+ "package": "com.lmr.lfm",
+ "name": "LMR - Copyleft Music",
+ "bundles": [
+  {
+   "repo": "legendsciber/morphe-patches",
+   "url": "https://github.com/legendsciber/morphe-patches",
+   "stars": 24,
+   "updated": "2026-12-28",
+   "author": "legendsciber",
+   "description": "legendsciber's Patches - Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/legendsciber/morphe-patches/main/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=legendsciber/morphe-patches",
+   "patches": [
+    {
+     "name": "Premium",
+     "description": "Unlocks premium permanently: ad-free playback, no premium prompts and no active subscription requirement. The re-sign tamper check is also neutralised so the app does not fall back into limited mode after patching.",
+     "default": true,
+     "versions": [
+      "com.lmr.lfm@6.8.4"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "farm911-tech/farm911tech-Patches",
+   "url": "https://github.com/farm911-tech/farm911tech-Patches",
+   "stars": 3,
+   "updated": "2027-01-01",
+   "author": "farm911-tech",
+   "description": null,
+   "changelogUrl": "https://raw.githubusercontent.com/farm911-tech/farm911tech-Patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=farm911-tech/farm911tech-Patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks LMR premium permanently: ad-free playback, no premium prompts and no active subscription requirement. The signing-certificate check is also passed so the app does not fall back into limited mode after patching. Tested on 6.8.8 (688).",
+     "default": true,
+     "versions": [
+      "com.lmr.lfm@6.8.8"
+     ]
+    }
+   ]
+  }
+ ]
+}

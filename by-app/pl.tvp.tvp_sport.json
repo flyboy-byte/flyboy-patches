@@ -1,0 +1,43 @@
+{
+ "package": "pl.tvp.tvp_sport",
+ "name": "TVP Sport",
+ "bundles": [
+  {
+   "repo": "resurface-group/tvp-morphe-patches",
+   "url": "https://gitlab.com/resurface-group/tvp-morphe-patches",
+   "stars": 0,
+   "updated": "",
+   "author": "resurface-group",
+   "description": null,
+   "changelogUrl": null,
+   "deepLink": "https://morphe.software/add-source?gitlab=resurface-group/tvp-morphe-patches",
+   "patches": [
+    {
+     "name": "Disable image ads",
+     "description": "Removes the full screen ad at the start of the app and the ad images in the logos and backgrounds.",
+     "default": true,
+     "versions": [
+      "pl.tvp.tvp_sport@4.3.2"
+     ]
+    },
+    {
+     "name": "Disable video ads",
+     "description": "Removes the ads the app plays before and during videos and live streams. Ads that are part of the broadcast picture stay.",
+     "default": true,
+     "versions": [
+      "pl.tvp.tvp_sport@4.3.2"
+     ]
+    },
+    {
+     "name": "Install next to the original",
+     "description": "Changes the package name and names the app \"TVP Sport Morphe\", so it installs next to the original app.",
+     "default": true,
+     "versions": [
+      "pl.tvp.tvp_sport@4.3.2",
+      "pl.tvp.sport.tv@1.0.19"
+     ]
+    }
+   ]
+  }
+ ]
+}

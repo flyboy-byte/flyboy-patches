@@ -1,0 +1,63 @@
+{
+ "package": "com.angkin.keyflow",
+ "name": "Keyflow",
+ "bundles": [
+  {
+   "repo": "Globberry/morphe-patches",
+   "url": "https://github.com/Globberry/morphe-patches",
+   "stars": 5,
+   "updated": "2026-11-12",
+   "author": "Globberry",
+   "description": "A collection of Morphe patches.",
+   "changelogUrl": "https://raw.githubusercontent.com/Globberry/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=Globberry/morphe-patches",
+   "patches": [
+    {
+     "name": "PairIP License Check",
+     "description": "Neuters PairIP license verification so the app runs without a valid license.",
+     "default": true,
+     "versions": [
+      "com.angkin.keyflow@1.5.10"
+     ]
+    },
+    {
+     "name": "Pro Unlock",
+     "description": "Forces all Pro features enabled, keeps Pro active after signer checks, and unlocks Pro exports (including the paid-export receipt check).",
+     "default": true,
+     "versions": [
+      "com.angkin.keyflow@1.5.10"
+     ]
+    },
+    {
+     "name": "Signer Identity",
+     "description": "Forces the app's signer identity, signature checks, and signer-identity string to match the original publisher certificate.",
+     "default": true,
+     "versions": [
+      "com.angkin.keyflow@1.5.10"
+     ]
+    },
+    {
+     "name": "[Export] 12 Purchase Allow",
+     "description": "Always accept the paid-export purchase check (LP0JcGi9.MeOIJuj).",
+     "versions": [
+      "com.angkin.keyflow@1.5.10"
+     ]
+    },
+    {
+     "name": "[Export] 8 Diagnostics",
+     "description": "Log the whole export flow to logcat (tag KFPro). Read with: adb logcat -s KFPro",
+     "versions": [
+      "com.angkin.keyflow@1.5.10"
+     ]
+    },
+    {
+     "name": "[Export] 9 Toast",
+     "description": "Show a toast naming the reason the export was cancelled.",
+     "versions": [
+      "com.angkin.keyflow@1.5.10"
+     ]
+    }
+   ]
+  }
+ ]
+}

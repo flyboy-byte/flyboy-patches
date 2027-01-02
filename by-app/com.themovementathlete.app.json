@@ -1,0 +1,26 @@
+{
+ "package": "com.themovementathlete.app",
+ "name": "The Movement Athlete",
+ "bundles": [
+  {
+   "repo": "callMeBeyonder/morphe-patches",
+   "url": "https://github.com/callMeBeyonder/morphe-patches",
+   "stars": 17,
+   "updated": "2026-12-31",
+   "author": "callMeBeyonder",
+   "description": "Beyonder Morphe patches",
+   "changelogUrl": "https://raw.githubusercontent.com/callMeBeyonder/morphe-patches/dev/CHANGELOG.md",
+   "deepLink": "https://morphe.software/add-source?github=callMeBeyonder/morphe-patches",
+   "patches": [
+    {
+     "name": "Unlock Premium",
+     "description": "Unlocks premium features by forcing every `isPremiumUser` / `isPremiumFromProfile` check in the Hermes bundle to return true. Content generated server-side for premium accounts is not affected.",
+     "default": true,
+     "versions": [
+      "com.themovementathlete.app@1.70.64"
+     ]
+    }
+   ]
+  }
+ ]
+}
